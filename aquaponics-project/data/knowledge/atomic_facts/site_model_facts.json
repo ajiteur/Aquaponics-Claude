@@ -7,8 +7,7 @@
       "domain": "climate_light",
       "type": "parameter",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "scope": "outdoor global (shortwave) radiation to PAR photons",
         "basis": "Faust and Logan 2018 p. 1251 give 0.0072664 mol per Wh; mol per MJ is our arithmetic (x 277.8)"
@@ -31,9 +30,16 @@
             "faust_logan_2018_dli_maps",
             "runkle_faust_2018_gpn_dli"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-30",
+          "scope": "truth SLM_0001 (B1: Tier 1, high, corroborated)",
+          "record": "Approval Batch 007, approved as recommended (Ajit's 'Yes' to the Batch 007 list, project chat 2026-11-30 06:30 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-30"
+      "added_date_local": "2026-11-30",
+      "approval_batch": "batch_007"
     },
     {
       "fact_id": "SLM_0002",
