@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-11-30: Grow-light values approved
+
+- **Approve the three grow-light values in PR #43 for scenario use:** truth SLM_0004 (the Hammock 2023 lit-basil trial), the light output of the three lamps (Lumatek 1,770, SANlight 725, India 100 W derived 250 µmol/s), and 18 lamp hours a day as the default maximum. SLM_0004 stays provisional because it rests on one source (AGENTS.md 6A). Decided by Ajit ("Sounds good", 19:08 Europe/Amsterdam).
+
 ## 2026-11-30: Grow lights as a component
 
 - **Model grow lights as a switch-on rule plus a supplement level, not as "season only vs lights".** Why: Ajit asked under what conditions lights should switch on and how much supplement makes a difference. Asked by Ajit.

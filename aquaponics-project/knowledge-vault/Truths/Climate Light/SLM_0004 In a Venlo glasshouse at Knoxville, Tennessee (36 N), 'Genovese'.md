@@ -18,7 +18,7 @@ tags:
 
 > In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese' basil given 100 umol/m2/s of supplemental LED or HPS light for 3 to 24 h a day over four seasons (natural DLI 6.9 to 13.9 mol/m2/d by season) did not always out-yield the unlit control: the authors report that 'some SL treatments had lower yields than the non-supplemented NL control'.
 
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
+**Candidate truth.** Not yet approved (`single_source_approved_for_scenario_use`).
 
 ## Context
 
