@@ -32,6 +32,15 @@
       "heating": {
         "enabled": false
       },
+      "site_models": {
+        "_site_models": "Site models (scenario estimate). cooling: fan-pad electricity, run every day (upper bound); set cooling.days_per_year to change. light_limited_yield: needs Bengaluru global radiation, which is not recorded yet, so yield stays at the UVI anchor (shown as a gap). ph_base_dosing: base per kg feed, UQ-019 scenario range; borewell water may need acid instead. Heating is off: a naturally ventilated polyhouse has no heater.",
+        "climate": "climate_normals_bengaluru_1991_2020",
+        "cooling": {
+          "method": "fan_pad"
+        },
+        "light_limited_yield": true,
+        "ph_base_dosing": true
+      },
       "labour_regime": "owner_operated_uncosted",
       "_labour_regime": "uvi_whole_system_hired | hawaii_lean_hired | purdue_per_kg_hired | owner_operated_uncosted",
       "design_overrides": {},

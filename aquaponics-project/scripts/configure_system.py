@@ -40,6 +40,8 @@ DEFAULT_COMPONENTS = PROJECT_ROOT / "data" / "catalog" / "components_v0.json"
 DEFAULT_SPECIES = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
 DEFAULT_LOCATIONS = PROJECT_ROOT / "data" / "scenarios" / "unit_configuration_candidates_v0.json"
 CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
+HEAT_DEMAND_SCRIPT = PROJECT_ROOT / "src" / "heat_demand.py"
+DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
 CASES = ("low_cost", "mid", "high_cost")
@@ -151,6 +153,163 @@ class Catalog:
         return out
 
 
+# --- site models ------------------------------------------------------------
+# Opt-in through the build's "site_models" block, so older builds are unchanged. Each model
+# turns a site (climate, structure, source water) into a range the costing uses:
+#   heat_demand          greenhouse heat from src/heat_demand.py (replaces the transferred
+#                        greenhouse_heat_demand_m3_gas_per_m2_yr running input)
+#   cooling              fan-pad electricity per m2 of structure (heat model's Karnataka record)
+#   light_limited_yield  plant yield x the crop's light factor, from monthly DLI inside the cover
+#   ph_base_dosing       base bought per kg of feed (UQ-019 scenario range) at the base price
+
+def load_module(path: Path, name: str):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def interp_points(points: list, x: float, above_last: float) -> float:
+    if x >= points[-1][0]:
+        return float(above_last)
+    for (x0, y0), (x1, y1) in zip(points, points[1:]):
+        if x0 <= x <= x1:
+            return y0 + (y1 - y0) * (x - x0) / (x1 - x0) if x1 > x0 else y1
+    return float(points[0][1])
+
+
+def light_response_for(plant: dict) -> dict | None:
+    ref = plant.get("canon_ref")
+    if not ref:
+        return None
+    path = project_path(ref)
+    if not path.exists():
+        return None
+    canon = json.loads(path.read_text(encoding="utf-8"))
+    return (canon.get("yield_response_model") or {}).get("light_response")
+
+
+def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
+    """Ranges from the site models a build turns on. Missing inputs become gaps, never numbers."""
+    spec = build.get("site_models") or {}
+    site: dict = {"enabled": sorted(k for k in spec if not k.startswith("_") and spec[k]), "gaps": [], "notes": []}
+    if not site["enabled"]:
+        return site
+    hd = load_module(HEAT_DEMAND_SCRIPT, "heat_demand")
+    models = hd.load_models()
+    climate_id = spec.get("climate")
+    climate = models.get(climate_id) if climate_id else None
+    if climate_id and climate is None:
+        raise ConfigError(f"Unknown site_models.climate '{climate_id}'. See data/knowledge/models/greenhouse_heat_models.json.")
+    site["climate"] = climate_id
+
+    heat_spec = spec.get("heat_demand")
+    if heat_spec:
+        cases = heat_spec.get("setpoint_cases") or []
+        if not cases:
+            raise ConfigError("site_models.heat_demand needs setpoint_cases (see greenhouse_heat_models.json setpoint_cases).")
+        results = hd.build_results(models=models)
+        pools = {
+            results["netherlands_glasshouse"]["climate"]: results["netherlands_glasshouse"]["cases"],
+            results["karnataka_polyhouse"]["climate"]: results["karnataka_polyhouse"]["heating"]["cases"],
+        }
+        pool = {c["case_id"]: c for c in pools.get(climate_id, [])}
+        if not pool:
+            raise ConfigError(f"The heat model has no cases for climate '{climate_id}'.")
+        chosen = []
+        for cid in cases:
+            if cid not in pool:
+                raise ConfigError(f"Unknown heat setpoint case '{cid}' for {climate_id}. Known: {', '.join(pool)}")
+            chosen.append(pool[cid])
+        heat = {"setpoint_cases": cases, "model_id": results["model_id"], "approval_batch": results["approval_batch"]}
+        heat["heat_kwh_th_m2_yr"] = {"low": min(c["heat_demand_kwh_th_m2_yr"]["low"] for c in chosen),
+                                     "high": max(c["heat_demand_kwh_th_m2_yr"]["high"] for c in chosen)}
+        if all("gas_m3_m2_yr" in c for c in chosen):
+            heat["gas_m3_m2_yr"] = {"low": min(c["gas_m3_m2_yr"]["low"] for c in chosen),
+                                    "high": max(c["gas_m3_m2_yr"]["high"] for c in chosen)}
+        else:
+            heat["gas_m3_m2_yr"] = None
+            site["gaps"].append(f"heat model: no boiler gas figure for {climate_id} (heat in kWh only)")
+        if any(c.get("extrapolated_beyond_calibration") for c in chosen):
+            site["notes"].append("Heat demand: basil setpoints extrapolate the heat model beyond its 8-15 C calibration range.")
+        site["heat"] = heat
+
+    cool_spec = spec.get("cooling")
+    if cool_spec:
+        method = cool_spec.get("method") if isinstance(cool_spec, dict) else None
+        if method != "fan_pad":
+            raise ConfigError("site_models.cooling needs {\"method\": \"fan_pad\"} (the only cooling model so far).")
+        fan = models["greenhouse_heat_demand_degree_hour"]["karnataka_polyhouse"]["fan_pad_electricity"]
+        days = as_range(cool_spec.get("days_per_year", 365))
+        site["cooling"] = {
+            "method": "fan_pad",
+            "kwh_m2_yr": {"low": fan["kwh_per_day"]["min"] / fan["house_floor_m2"] * float(days["low"]),
+                          "high": fan["kwh_per_day"]["max"] / fan["house_floor_m2"] * float(days["high"])},
+            "days_per_year": days,
+            "basis": fan["basis"],
+            "confidence": fan["review_metadata"]["confidence"],
+        }
+        if "days_per_year" not in cool_spec:
+            site["notes"].append("Cooling: fan-pad assumed to run every day (upper bound; days of use per year are not sourced).")
+        site["gaps"].append("cooling hardware: fan-pad fans, pads and pump are not priced as a part; only their electricity is counted")
+
+    if spec.get("light_limited_yield"):
+        plant = catalog.plants[build["plant"]]
+        light = light_response_for(plant)
+        conv = as_range(catalog.rules.get("global_radiation_to_par_mol_per_mj"))
+        structure = next((c for c in components if c["category"] == "structure"), None)
+        trans = as_range((structure or {}).get("light_transmission_fraction"))
+        rad = (climate or {}).get("monthly", {}).get("global_radiation_mj_m2_month")
+        missing = []
+        if light is None:
+            missing.append(f"light response for {build['plant']} (canon yield_response_model.light_response)")
+        if climate is None:
+            missing.append("site_models.climate")
+        elif not rad:
+            missing.append(f"monthly global radiation for {climate_id}")
+        if conv is None:
+            missing.append("design rule global_radiation_to_par_mol_per_mj")
+        if trans is None:
+            missing.append(f"light_transmission_fraction of the structure ({(structure or {}).get('component_id', 'none chosen')})")
+        if missing:
+            site["gaps"].append("light-limited yield not applied (yield left at the anchor): missing " + "; ".join(missing))
+        else:
+            monthly, factor = [], {}
+            for end in ("low", "high"):
+                total = 0.0
+                for m in range(12):
+                    dli = rad[m] / DAYS_IN_MONTH[m] * float(conv[end]) * float(trans[end])
+                    f = interp_points(light["points_dli_factor"], dli, light["above_last_point"])
+                    total += f * DAYS_IN_MONTH[m]
+                    if end == "low":
+                        monthly.append({"month": m + 1, "dli_low": round(dli, 2)})
+                    else:
+                        monthly[m]["dli_high"] = round(dli, 2)
+                        monthly[m]["factor_high"] = round(f, 3)
+                factor[end] = total / 365.0
+            for m in range(12):
+                d = monthly[m]["dli_low"]
+                monthly[m]["factor_low"] = round(interp_points(light["points_dli_factor"], d, light["above_last_point"]), 3)
+            site["light"] = {
+                "annual_light_factor": {"low": round(factor["low"], 4), "high": round(factor["high"], 4), "favourable": "high"},
+                "monthly_inside_dli_mol_m2_day": monthly,
+                "structure": structure["component_id"],
+                "basis": "DLI inside = global radiation x PAR photons per MJ x cover transmission; factor from the "
+                         "crop's DLI points, averaged over the days of the year. Light only: no supplementary "
+                         "lighting, temperature effect or cut-timing change is modelled.",
+            }
+            site["notes"].append("Yield: anchor yield x annual light factor (no supplementary lighting).")
+
+    if spec.get("ph_base_dosing"):
+        rule = catalog.rules.get("ph_base_g_per_kg_feed")
+        if rule is None:
+            site["gaps"].append("pH base dosing: design rule ph_base_g_per_kg_feed missing")
+        else:
+            site["ph"] = {"rule": "ph_base_g_per_kg_feed", "open_question": rule.get("open_question")}
+            site["notes"].append("pH base: scenario range for UQ-019 (open), from UVI's recorded use to nitrification only.")
+    return site
+
+
 # --- sizing -----------------------------------------------------------------
 
 def rule_value(catalog: Catalog, build: dict, key: str, case: str) -> float | None:
@@ -174,7 +333,7 @@ def species_value(entry: dict, key: str, case: str, build: dict, kind: str) -> f
     return pick(as_range(spec), case, spec.get("favourable"))
 
 
-def size_system(catalog: Catalog, build: dict, case: str, gaps: set) -> dict:
+def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict | None = None) -> dict:
     arch = build["grow_architecture"]
     plant = catalog.plants[build["plant"]]
     fish = catalog.fish[build["fish"]]
@@ -195,6 +354,10 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set) -> dict:
             yld = None
     if yld is None:
         gaps.add(f"plant yield for {build['plant']} in {arch} (no sourced value; set species_overrides.plant.yield_kg_per_m2_yr)")
+    light = (site or {}).get("light")
+    if yld is not None and light is not None:
+        yld = yld * pick(light["annual_light_factor"], case, "high")
+        yield_basis += " x annual light factor (site light model)"
 
     if target.get("grow_area_m2"):
         area = float(target["grow_area_m2"])
@@ -405,9 +568,12 @@ def location_value(catalog: Catalog, build: dict, key: str, case: str) -> float 
     return pick(as_range(loc.get(key)), case, "low")
 
 
-def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dict]) -> dict:
+def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dict], site: dict | None = None) -> dict:
     gaps: set = set()
-    drivers = size_system(catalog, build, case, gaps)
+    if site is None:
+        site = site_models(catalog, build, components)
+    gaps.update(site.get("gaps", []))
+    drivers = size_system(catalog, build, case, gaps, site)
     region = build["region"]
     power_price = location_value(catalog, build, "electricity_per_kwh", case)
     wage = location_value(catalog, build, "wage_per_hour", case)
@@ -476,7 +642,12 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     heating_source = heating.get("source", "gas_boiler")
     if heating.get("enabled"):
         # Heat demand is recorded as m3 of gas a boiler-heated greenhouse burns per m2 per year.
-        demand, _ = running_value(catalog, "greenhouse_heat_demand_m3_gas_per_m2_yr", region, case, build)
+        site_heat = site.get("heat")
+        if site_heat is not None:
+            # Site heat model: boiler gas per m2 from src/heat_demand.py for the chosen setpoints.
+            demand = pick(site_heat["gas_m3_m2_yr"], case, "low") if site_heat["gas_m3_m2_yr"] else None
+        else:
+            demand, _ = running_value(catalog, "greenhouse_heat_demand_m3_gas_per_m2_yr", region, case, build)
         gas_qty = drivers["structure_area_m2"] * demand if demand is not None else None
         if heating_source == "gas_boiler":
             add_running("heating", "Heating gas", gas_qty, "m3 gas/yr", "natural_gas_price_per_m3")
@@ -488,6 +659,9 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             heat_per_m3, _ = running_value(catalog, "gas_heat_kwh_per_m3", region, case, build)
             cop, _ = running_value(catalog, "heat_pump_seasonal_cop", region, case, build)
             heat_kwh = gas_qty * heat_per_m3 if gas_qty is not None and heat_per_m3 is not None else None
+            if site_heat is not None:
+                # The heat model gives the heat itself, so no gas-to-heat conversion is needed.
+                heat_kwh = drivers["structure_area_m2"] * pick(site_heat["heat_kwh_th_m2_yr"], case, "low")
             drivers["heat_demand_kwh_yr"] = heat_kwh
             if heat_kwh is None:
                 gaps.add("heat pump: heat demand in kWh (needs greenhouse_heat_demand and gas_heat_kwh_per_m3)")
@@ -507,6 +681,26 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
                 gaps.add("heat pump: no heating component chosen, so its build cost is left out")
         else:
             raise ConfigError(f"Unknown heating.source '{heating_source}'. Known: gas_boiler, heat_pump")
+
+    cooling_kwh = 0.0
+    site_cool = site.get("cooling")
+    if site_cool is not None:
+        # Fan-pad electricity per m2 of covered floor (site cooling model), at the location's tariff.
+        cooling_kwh = drivers["structure_area_m2"] * pick(site_cool["kwh_m2_yr"], case, "low")
+        if power_price is None:
+            gaps.add("cooling: electricity price")
+        running.append({
+            "line_id": "cooling", "label": "Cooling electricity (fan-pad)", "quantity": r(cooling_kwh, 0),
+            "quantity_unit": "kWh/yr", "unit_price": r(power_price, 4),
+            "cost_per_year": r(cooling_kwh * power_price) if power_price is not None else None,
+            "input_id": "site_models.cooling",
+        })
+    if site.get("ph") is not None:
+        # Base bought to hold pH: g per kg of feed (scenario range, UQ-019 open) x feed, priced as KOH.
+        g_per_kg = rule_value(catalog, build, "ph_base_g_per_kg_feed", case)
+        base_kg = drivers["feed_kg_yr"] * g_per_kg / 1000.0 if drivers["feed_kg_yr"] is not None and g_per_kg is not None else None
+        drivers["ph_base_kg_yr"] = base_kg
+        add_running("ph_base", "pH base (priced as KOH)", base_kg, "kg/yr", "ph_base_koh_price_per_kg")
 
     regime_id = build.get("labour_regime")
     labour = {"regime_id": regime_id, "hours_per_year": None, "cost_per_year": None, "costed": False}
@@ -544,7 +738,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             "electricity_kwh_yr": None, "electricity_cost_per_year": None, "missing": [],
         })
 
-    elec_kwh = sum(l["electricity_kwh_yr"] or 0 for l in lines) + heat_pump_kwh
+    elec_kwh = sum(l["electricity_kwh_yr"] or 0 for l in lines) + heat_pump_kwh + cooling_kwh
     capex_total = sum(l["capex_total"] or 0 for l in lines)
     cost_rows = []
     for l in lines:
@@ -580,6 +774,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         "cost_per_kg_all_output": r(total / (plant_kg + fish_kg), 3) if plant_kg else None,
         "cost_per_m2_grow_yr": r(total / drivers["grow_area_m2"], 3) if drivers["grow_area_m2"] else None,
         "heating_source": heating_source if heating.get("enabled") else None,
+        "site_models": site.get("enabled", []),
         "breakdown": breakdown,
         "gaps": sorted(gaps),
     }
@@ -622,7 +817,7 @@ def compare_alternatives(catalog: Catalog, build: dict, components: list[dict], 
     for comp in components:
         for alt in catalog.alternatives(comp, build["region"], build["grow_architecture"]):
             swapped = [alt if c is comp else c for c in components]
-            res = evaluate_case(catalog, build, "mid", swapped)
+            res = evaluate_case(catalog, build, "mid", swapped, site_models(catalog, build, swapped))
             alt_line = next(l for l in res["components"] if l["component_id"] == alt["component_id"])
             out.append({
                 "category": comp["category"],
@@ -751,7 +946,8 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
     validate_build(catalog, build)
     components = resolve_components(catalog, build)
     market = market_check(catalog, build, components)
-    cases = {case: evaluate_case(catalog, build, case, components) for case in CASES}
+    site = site_models(catalog, build, components)
+    cases = {case: evaluate_case(catalog, build, case, components, site) for case in CASES}
     currency = catalog.locations.get(build["location"], {}).get("currency_code")
     result = {
         "estimate_status": "scenario_estimate",
@@ -769,6 +965,7 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
         "cases": cases,
         "alternatives_mid": compare_alternatives(catalog, build, components, cases["mid"]),
         "gaps": sorted(set().union(*(set(c["gaps"]) for c in cases.values()))),
+        "site_models": {k: v for k, v in site.items() if k != "gaps"},
         "market": market,
         "not_included": SCOPE_NOTE,
     }
@@ -841,6 +1038,22 @@ def summary_lines(result: dict) -> list[str]:
             )
         else:
             lines.append(f"    not run: {sim['reason']}")
+    site = result.get("site_models") or {}
+    if site.get("enabled"):
+        lines += ["", "  SITE MODELS (" + ", ".join(site["enabled"]) + ")"]
+        if site.get("heat"):
+            h = site["heat"]
+            gas = h.get("gas_m3_m2_yr")
+            lines.append(f"    heat demand {h['heat_kwh_th_m2_yr']['low']:,.0f}-{h['heat_kwh_th_m2_yr']['high']:,.0f} kWh/m2/yr"
+                         + (f" ({gas['low']}-{gas['high']} m3 gas/m2/yr)" if gas else "")
+                         + f", setpoints: {', '.join(h['setpoint_cases'])}")
+        if site.get("cooling"):
+            k = site["cooling"]["kwh_m2_yr"]
+            lines.append(f"    fan-pad cooling {k['low']:,.0f}-{k['high']:,.0f} kWh/m2/yr (confidence {site['cooling']['confidence']})")
+        if site.get("light"):
+            f = site["light"]["annual_light_factor"]
+            lines.append(f"    annual light factor on yield {f['low']:.2f}-{f['high']:.2f} (structure {site['light']['structure']})")
+        lines += [f"    note: {n}" for n in site.get("notes", [])]
     flags = result.get("market", {}).get("flags", [])
     if flags:
         lines += ["", "  MARKET FLAGS (prices used but not fully tied to this market and year)"]
