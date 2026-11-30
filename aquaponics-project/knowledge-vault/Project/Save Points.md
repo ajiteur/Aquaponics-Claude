@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-007 (2026-11-30)
+
+- **Commit:** the merge commit of the Batch 007 record PR on `main`, after PRs #39, #40 and #41.
+- **What it holds:** cost sensitivity (top 10 drivers, NL and Karnataka), the site models connected to the configurator, and the Batch 007 record.
+- **Checks:** on the PR head: tests, `check_mvp_integrity.py --quick`, the runtime sync dry run and the vault export dry run.
+- **Open at this point:** UQ-017, UQ-019 (which also holds the pH base range), the phreeqc.dat check on the carbonate constants, Karnataka light-limited yield (no Bengaluru radiation data), every model still a candidate, and the Telangana rates gap.
+
 ### save-point-006 (2026-11-26)
 
 - **Commit:** the merge commit of this PR (Batch 006 record) on `main`, after PRs #36 and #37.

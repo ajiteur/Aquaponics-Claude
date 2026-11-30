@@ -1,6 +1,6 @@
 # Approval Batch 007
 
-Open. When it's ready, reply "approve batch 007 as recommended", or list the item numbers you want changed. Approvals are then recorded next to each value (who, date, scope).
+**Status: approved as recommended by Ajit on 2026-11-30 (06:30 Europe/Amsterdam).** Each approval is recorded next to its value. PR #40 was merged directly and #41 then landed this note.
 
 Opened: 2026-11-30, against `main` at `7f82151` (after PR #39; `save-point-006` is `2c11590`). Rule used (AGENTS.md 6A): approve medium or high confidence items that are corroborated; single-source, low-confidence and model-dependent items stay candidates.
 

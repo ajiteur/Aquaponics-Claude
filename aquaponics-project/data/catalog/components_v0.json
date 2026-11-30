@@ -819,8 +819,14 @@
         ]
       },
       "status": "candidate",
-      "approval_status": "pending_user_review",
-      "used_by": "site_models.light_limited_yield"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "site_models.light_limited_yield",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-11-30",
+        "scope": "B1: global radiation to PAR 1.96-2.02 mol/MJ, scenario use only",
+        "record": "Approval Batch 007, approved as recommended (Ajit's 'Yes' to the Batch 007 list, project chat 2026-11-30 06:30 Europe/Amsterdam)"
+      }
     },
     "ph_base_g_per_kg_feed": {
       "low": 11.0,
