@@ -114,7 +114,7 @@
       "type": "observation",
       "confidence": "medium",
       "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "provisional_reason": "single_source_approved_for_scenario_use",
       "context": {
         "location": "Knoxville, Tennessee, USA (35.9 N)",
         "structure": "Venlo glass greenhouse, ebb-and-flow hydroponics",
@@ -142,7 +142,13 @@
             "hammock_kopsell_sams_2023_basil_supplemental_light"
           ]
         },
-        "used_by": "scripts/configure_system.py supplemental_lighting caveat: the model counts lamp photons like sunlight on the DLI curve, which this trial suggests can overstate the gain"
+        "used_by": "scripts/configure_system.py supplemental_lighting caveat: the model counts lamp photons like sunlight on the DLI curve, which this trial suggests can overstate the gain",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-30",
+          "scope": "truth SLM_0004 for scenario use (caveat on grow-light results); stays provisional as a single source (AGENTS.md 6A) until a second Tier 1 or 2 source corroborates it",
+          "record": "Ajit's 'Sounds good' to the grow-lights summary (PR #43), project chat 2026-11-30 19:08 Europe/Amsterdam"
+        }
       },
       "added_date_local": "2026-11-30"
     }
