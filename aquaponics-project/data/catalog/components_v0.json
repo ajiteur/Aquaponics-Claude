@@ -485,6 +485,18 @@
       "url": "https://tuinzaden.eu/en/pelleted-seeds-other/920397-milan-pilstar.html",
       "read_date": "2026-11-25",
       "source_tier": "tier_3"
+    },
+    "faust_logan_2018_dli_maps": {
+      "citation": "Faust and Logan 2018, Daily Light Integral: A Research Review and High-resolution Maps of the United States, HortScience 53(9):1250-1257",
+      "url": "https://doi.org/10.21273/HORTSCI13144-18",
+      "read_date": "2026-11-30",
+      "source_tier": "tier_1"
+    },
+    "runkle_faust_2018_gpn_dli": {
+      "citation": "Runkle and Faust 2018, New, High-Resolution, Interactive DLI Maps, GPN magazine Technically Speaking column, October 2018, p. 46",
+      "url": "https://www.canr.msu.edu/floriculture/uploads/files/new%20dli%20maps.pdf",
+      "read_date": "2026-11-30",
+      "source_tier": "tier_3"
     }
   },
   "design_rules": {
@@ -784,6 +796,57 @@
           "heidemann_bailey_2015_uvi_economics"
         ]
       }
+    },
+    "global_radiation_to_par_mol_per_mj": {
+      "low": 1.96,
+      "high": 2.02,
+      "unit": "mol PAR photons (400-700 nm) per MJ of global solar radiation",
+      "favourable": "high",
+      "derivation": "Faust and Logan 2018 (p. 1251): 0.0072664 mol per Wh = 45% of the solar spectrum in PAR x 4.484 umol/J (Blonquist and Bugbee 2017) -> 2.02 mol/MJ (our arithmetic: 0.0072664 x 277.8). The older factor they replaced, 42.9% x 4.57 umol/J (Thimijan and Heins 1983), gives 1.96 mol/MJ. Both kept as the range ends.",
+      "source_ids": [
+        "faust_logan_2018_dli_maps"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "trusted",
+      "source_gate_reason": "Peer-reviewed review paper used for the US DLI maps.",
+      "confidence": "high",
+      "confidence_reason": "Physical conversion; the two published factors differ by 3%.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "faust_logan_2018_dli_maps",
+          "runkle_faust_2018_gpn_dli"
+        ]
+      },
+      "status": "candidate",
+      "approval_status": "pending_user_review",
+      "used_by": "site_models.light_limited_yield"
+    },
+    "ph_base_g_per_kg_feed": {
+      "low": 11.0,
+      "high": 168.0,
+      "unit": "g of base (KOH and Ca(OH)2 mix, by mass) bought per kg of fish feed",
+      "favourable": "low",
+      "derivation": "Low: UVI's recorded base use, 11 to 12.5 g per kg feed (truth PHB_0003, our arithmetic on Rakocy ISTA6 doses). High: the candidate carbonate buffer model with nitrification only, 168 g per kg feed to hold pH 7.25 at UVI's make-up (Simulation Findings Log 2026-11-26). With every alkalinity return at its upper bound the model needs 24 to 27 g/kg. Which returns to credit is open question UQ-019, so the whole span is kept as a scenario range.",
+      "source_ids": [
+        "rakocy_ista6_uvi_update"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "conditional",
+      "source_gate_reason": "Low end is arithmetic on one operator's recorded doses; high end is a model result, not a measurement.",
+      "confidence": "low",
+      "confidence_reason": "The span is 15x and depends on UQ-019 (open, Ajit's call) and on source-water alkalinity, which is not in the build.",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "rakocy_ista6_uvi_update"
+        ]
+      },
+      "open_question": "UQ-019",
+      "status": "candidate",
+      "approval_status": "scenario_range_pending_UQ_019",
+      "note": "Source water matters: Dutch tap water (95-155 mg/L alkalinity) still needs base; South Indian borewells (88-530 mg/L) may need acid instead (PHB_0009, PHB_0011). Acid is not modelled.",
+      "used_by": "site_models.ph_base_dosing"
     }
   },
   "components": [
@@ -2628,7 +2691,32 @@
           ]
         }
       },
-      "role": "structure"
+      "role": "structure",
+      "light_transmission_fraction": {
+        "low": 0.35,
+        "high": 0.7,
+        "unit": "fraction of outside light reaching the crop, year average",
+        "favourable": "high",
+        "derivation": "Faust and Logan 2018 (p. 1251): 'The percentage of light transmission may range from 35% to 70% for a given location during the course of the year'. Runkle and Faust 2018: 'typically 40 to 65 percent'. Generic greenhouses, not a measured Venlo value.",
+        "source_ids": [
+          "faust_logan_2018_dli_maps",
+          "runkle_faust_2018_gpn_dli"
+        ],
+        "source_tier": "tier_1",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, but a generic greenhouse range (US), not specific to modern Venlo glass with screens.",
+        "confidence": "low",
+        "confidence_reason": "Two sources agree on the band; no Dutch Venlo transmission was read, and modern diffuse glass may sit above it.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "faust_logan_2018_dli_maps",
+            "runkle_faust_2018_gpn_dli"
+          ]
+        },
+        "status": "candidate",
+        "approval_status": "pending_user_review"
+      }
     },
     {
       "component_id": "structure_polyhouse_nvph_in",

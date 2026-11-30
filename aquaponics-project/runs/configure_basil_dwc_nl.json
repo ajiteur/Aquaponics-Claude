@@ -24,6 +24,13 @@
       "structure_area_basis": "planning_area_m2_uvi_ratio",
       "_structure_area_basis": "planning_area_m2_uvi_ratio (grow area x UVI land ratio) or minimum_area_m2 (grow area + equipment footprint).",
       "heating": {"enabled": true},
+      "site_models": {
+        "_site_models": "Site models (scenario estimate). heat_demand: src/heat_demand.py for the setpoints listed, replacing the sweet-pepper gas figure. light_limited_yield: yield x light factor from De Bilt radiation inside the glass (no grow lights). ph_base_dosing: base per kg feed, UQ-019 scenario range. Remove a key to switch a model off.",
+        "climate": "climate_normals_de_bilt_1991_2020",
+        "heat_demand": {"setpoint_cases": ["basil_trial_24_night_screen", "basil_preferred_26_night_screen"]},
+        "light_limited_yield": true,
+        "ph_base_dosing": true
+      },
       "labour_regime": "owner_operated_uncosted",
       "_labour_regime": "uvi_whole_system_hired | hawaii_lean_hired | purdue_per_kg_hired | owner_operated_uncosted",
       "design_overrides": {},

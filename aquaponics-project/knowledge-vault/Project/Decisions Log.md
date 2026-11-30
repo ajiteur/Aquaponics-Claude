@@ -2,6 +2,14 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-11-30: Site models in the cost tool
+
+- **Connect the site models (heat, light-limited yield, fan-pad cooling, pH base) to the configurator as opt-in `site_models`, and turn them on in the two 100 m² basil runs.** Builds without the block give the same numbers as before. Why: the review found these models moved cost per kg far more than build prices. Asked by Ajit (step 1 of the new phase).
+- **Use the night-screen basil setpoints (24 and 26 °C) for NL heat.** Why: the Venlo catalog part includes screens. The unscreened cases stay selectable. Proposed by Claude, pending Ajit's review.
+- **Run fan-pad cooling every day by default.** Why: days of use are not sourced, so the heat model's every-day figure is kept as the upper bound, and `cooling.days_per_year` can lower it. Proposed by Claude, pending Ajit's review.
+- **Keep pH base as the full UQ-019 range (11 to 168 g per kg feed), priced as KOH.** Why: UQ-019 is still Ajit's call, and no Ca(OH)2 price is in the catalog. NL has no base price, so it shows as a gap. Proposed by Claude.
+- **Leave Karnataka yield at the UVI anchor and show it as a gap.** Why: no Bengaluru radiation series was found (only GKVK sunshine hours), and converting sunshine to radiation would need coefficients that are not sourced. Proposed by Claude.
+
 ## 2026-11-30: Next phase order (make the cost model trustworthy)
 
 - **Wire the site models (heating, cooling, light-limited yield, pH dosing) into the configurator, and add a cost sensitivity report, before firming up prices.** Why: build costs are only about 6% (NL) and 12% (Karnataka) of cost per kg, so firming up all ~60 weak part prices would barely move results. Then firm up only the top 5 or 6 prices from the ranking. Decided by Ajit ("Start 1 and 2"), proposed by Claude.
