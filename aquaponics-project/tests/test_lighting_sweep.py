@@ -69,8 +69,26 @@ class SupplementalLightingTests(unittest.TestCase):
         mol = (lit["lamp_mol_m2_yr"]["low"] + lit["lamp_mol_m2_yr"]["high"]) / 2 * 100  # 100 m2
         ppf = 1770.0
         watts = 610.0  # mid of the 600-620 W rating
-        expected_kwh = mol * 1e6 / ppf * watts / 3.6e6
+        util = 0.885  # mid of the candidate photon utilisation fraction 0.86-0.91
+        self.assertEqual(lit["photon_utilisation_fraction"]["low"], 0.86)
+        self.assertEqual(lit["photon_utilisation_fraction"]["high"], 0.91)
+        expected_kwh = mol / util * 1e6 / ppf * watts / 3.6e6
         self.assertAlmostEqual(lamp["electricity_kwh_yr"], expected_kwh, delta=expected_kwh * 0.002)
+
+    def test_photon_utilisation_scales_lamp_energy_and_fixtures(self):
+        full = result(nl_build(fill_fraction=1.0, photon_utilisation_fraction=1.0))
+        half = result(nl_build(fill_fraction=1.0, photon_utilisation_fraction=0.5))
+        lamp = lambda r: next(l for l in r["cases"]["mid"]["components"] if l["category"] == "lighting")
+        self.assertAlmostEqual(lamp(half)["electricity_kwh_yr"], 2 * lamp(full)["electricity_kwh_yr"],
+                               delta=lamp(full)["electricity_kwh_yr"] * 0.01)
+        self.assertGreater(lamp(half)["quantity"], lamp(full)["quantity"])
+        # Same canopy light, so the same yield.
+        self.assertEqual(half["cases"]["mid"]["sizing"]["plant_kg_yr"], full["cases"]["mid"]["sizing"]["plant_kg_yr"])
+        self.assertEqual(half["site_models"]["lighting"]["photon_utilisation_fraction"]["basis"], "set in the build")
+        # Worse utilisation is the high-cost end.
+        lit = result(nl_build(fill_fraction=1.0))["cases"]
+        self.assertEqual(lit["high_cost"]["sizing"]["lamp_photon_utilisation_fraction"], 0.86)
+        self.assertEqual(lit["low_cost"]["sizing"]["lamp_photon_utilisation_fraction"], 0.91)
 
     def test_switch_on_threshold_and_months_limit_lighting(self):
         res = result(nl_build(fill_fraction=1.0, switch_on_below_dli=5.0))
@@ -97,7 +115,9 @@ class SupplementalLightingTests(unittest.TestCase):
         self.assertTrue(any("supplemental lighting not applied" in g for g in res["gaps"]))
 
     def test_bad_inputs_raise(self):
-        for bad in ({"fill_fraction": 1.5}, {"max_lamp_hours_per_day": 30}, {"fixture": "pump_aquaforte_dme_10000_nl"}):
+        for bad in ({"fill_fraction": 1.5}, {"max_lamp_hours_per_day": 30}, {"fixture": "pump_aquaforte_dme_10000_nl"},
+                    {"photon_utilisation_fraction": 0}, {"photon_utilisation_fraction": 1.2},
+                    {"photon_utilisation_fraction": {"low": 0.9, "high": 0.8}}):
             with self.assertRaises(cs.ConfigError):
                 result(nl_build(**bad))
         build = nl_build(fill_fraction=1.0)

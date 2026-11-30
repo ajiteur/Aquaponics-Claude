@@ -198,9 +198,12 @@ def supplemental_lighting(catalog: Catalog, build: dict, spec: dict, site: dict,
     Rule, month by month: lamps run only in months whose natural DLI inside the cover is below
     switch_on_below_dli (and, if given, only in the listed months). In a lit month they add
     fill_fraction x (target DLI - natural DLI), capped by what the installed intensity can give in
-    max_lamp_hours_per_day. Installed intensity (umol/m2/s) is the build's value or, if not set,
-    the intensity that meets the darkest lit month's need (dim end of the light range) in the
-    maximum hours. Electricity = lamp photons / fixture efficacy (PPF / watts).
+    max_lamp_hours_per_day. Installed intensity (umol/m2/s at the canopy) is the build's value or,
+    if not set, the intensity that meets the darkest lit month's need (dim end of the light range)
+    in the maximum hours. Only a fraction of fixture photons lands on the growing area (walls,
+    aisles, edges): photon_utilisation_fraction, from the build or the catalog design rule
+    lamp_photon_utilisation_fraction. Fixtures and electricity are sized on fixture photons =
+    canopy photons / utilisation; electricity = fixture photons / fixture efficacy (PPF / watts).
     Lamp photons are assumed to count like sunlight on the crop's DLI curve (not sourced; see the
     caveat in the result). Ranges: 'low' = dim end of the light model, 'high' = bright end.
     """
@@ -219,6 +222,19 @@ def supplemental_lighting(catalog: Catalog, build: dict, spec: dict, site: dict,
     if ppf is None or watts is None:
         site["gaps"].append(f"supplemental lighting not applied: {fixture['component_id']} has no photon output or power rating")
         return None
+    if spec.get("photon_utilisation_fraction") is not None:
+        util = dict(as_range(spec["photon_utilisation_fraction"]), basis="set in the build")
+    else:
+        rule = catalog.rules.get("lamp_photon_utilisation_fraction")
+        util = dict(as_range(rule), basis="catalog design rule lamp_photon_utilisation_fraction "
+                    f"({rule.get('status', 'status not recorded')})") if rule else None
+    if util is None:
+        util = {"low": 1.0, "high": 1.0, "basis": "not set: every fixture photon assumed to reach the canopy"}
+        site["gaps"].append("grow lights: no photon utilisation fraction (design rule lamp_photon_utilisation_fraction), "
+                            "so lamp energy assumes every fixture photon reaches the canopy")
+    if not 0.0 < float(util["low"]) <= float(util["high"]) <= 1.0:
+        raise ConfigError("photon_utilisation_fraction must be a fraction above 0 and at most 1 (low <= high).")
+    util["favourable"] = "high"
     points = light["points_dli_factor"]
     plateau = next((x for x, y in points if y >= light["above_last_point"]), points[-1][0])
     target = float(spec.get("target_dli_mol_m2_day", plateau))
@@ -273,6 +289,9 @@ def supplemental_lighting(catalog: Catalog, build: dict, spec: dict, site: dict,
                  "months": months_on, "max_lamp_hours_per_day": max_h},
         "installed_ppfd_umol_m2_s": round(ppfd, 1),
         "installed_ppfd_basis": "sized to the darkest lit month (dim end) at the maximum lamp hours" if sized else "set in the build",
+        "photon_utilisation_fraction": util,
+        "fixture_ppfd_umol_m2_s": {"low": round(ppfd / float(util["high"]), 1), "high": round(ppfd / float(util["low"]), 1),
+                                   "basis": "installed canopy intensity / photon utilisation fraction"},
         "annual_light_factor": {"low": round(ends["low"]["factor"], 4), "high": round(ends["high"]["factor"], 4), "favourable": "high"},
         "annual_light_factor_unlit": site["light"]["annual_light_factor"],
         "lamp_mol_m2_yr": {"low": round(min(ends["low"]["mol"], ends["high"]["mol"]), 1),
@@ -282,8 +301,9 @@ def supplemental_lighting(catalog: Catalog, build: dict, spec: dict, site: dict,
         "lit_months": {"low": ends["low"]["on_months"], "high": ends["high"]["on_months"]},
         "lamp_heat_credit": spec.get("lamp_heat_credit", "none"),
         "monthly": months,
-        "caveat": "Lamp photons are counted like sunlight on the crop's DLI curve, with every fixture photon reaching "
-                  "the canopy. Hammock et al. 2023 (greenhouse basil, 100 umol/m2/s, 3 to 24 h) found some "
+        "caveat": f"Lamp photons reaching the canopy are counted like sunlight on the crop's DLI curve; "
+                  f"{float(util['low']):.0%}-{float(util['high']):.0%} of fixture photons are assumed to reach the "
+                  f"growing area ({util['basis']}). Lamp ageing and dirt are not counted. Hammock et al. 2023 (greenhouse basil, 100 umol/m2/s, 3 to 24 h) found some "
                   "supplemental-light treatments yielded less than the unlit control, so real gains may be smaller.",
     }
 
@@ -753,7 +773,10 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         if any(c["category"] == "lighting" for c in components):
             raise ConfigError("Choose grow lights through site_models.supplemental_lighting.fixture, not components.lighting.")
         fixture = catalog.component(lit["fixture"])
-        ppf = pick(lit["fixture_ppf_umol_s"], case, "high")
+        # Photons that reach the growing area per fixture: rated PPF x utilisation fraction.
+        util = pick(lit["photon_utilisation_fraction"], case, "high")
+        drivers["lamp_photon_utilisation_fraction"] = util
+        ppf = pick(lit["fixture_ppf_umol_s"], case, "high") * util
         mol_m2 = pick(lit["lamp_mol_m2_yr"], case, "low")
         qty = math.ceil(drivers["grow_area_m2"] * lit["installed_ppfd_umol_m2_s"] / ppf - 1e-9) if lit["installed_ppfd_umol_m2_s"] > 0 else 0
         drivers["lamp_fixtures"] = qty
@@ -1231,6 +1254,7 @@ def summary_lines(result: dict) -> list[str]:
             g = site["lighting"]
             fl = g["annual_light_factor"]
             lines.append(f"    grow lights {g['fixture']}: {g['installed_ppfd_umol_m2_s']:.0f} umol/m2/s installed, "
+                         f"photon utilisation {g['photon_utilisation_fraction']['low']:.2f}-{g['photon_utilisation_fraction']['high']:.2f}, "
                          f"lamp light {g['lamp_mol_m2_yr']['low']:.0f}-{g['lamp_mol_m2_yr']['high']:.0f} mol/m2/yr, "
                          f"light factor with lights {fl['low']:.2f}-{fl['high']:.2f}, lit months {g['lit_months']['low']}, "
                          f"lamp heat credit: {g['lamp_heat_credit']}")
