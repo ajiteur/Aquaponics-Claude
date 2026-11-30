@@ -9,8 +9,8 @@ Opened: 2026-11-30, against `main` at `7f82151` (after PR #39; `save-point-006` 
 | # | PR | Recommendation |
 |---|---|---|
 | A1 | #39 (merged): cost sensitivity, top 10 drivers for NL and Karnataka | Reviewed after the merge: tests, integrity and syncs pass on `main`, outputs are labelled scenario estimates, and it adds no new values. Nothing to approve. |
-| A2 | #40: connect the site models to the configurator (heat demand, light-limited yield, fan-pad cooling, pH base) | **Merge.** Tests, integrity and syncs pass, and it merges cleanly with main. |
-| A3 | This note | Merge after #40. |
+| A2 | #40: connect the site models to the configurator (heat demand, light-limited yield, fan-pad cooling, pH base) | **Carried in this PR.** #40 conflicted with main after #39 (Findings Log, Decisions Log, truths index) and its thread is closed, so this PR merges #40's head with both log entries kept and the truths re-exported. Merging this PR lands #40. 278 tests, integrity and syncs pass. |
+| A3 | This PR | **Merge**, then tag `save-point-007` on the exact merge commit I give you. |
 
 ## B. Values and truths from PR #40
 
