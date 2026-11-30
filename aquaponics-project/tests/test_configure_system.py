@@ -305,6 +305,93 @@ class NewDriverTests(unittest.TestCase):
         self.assertIsNotNone(prop["cost_per_year"])
 
 
+class SiteModelTests(unittest.TestCase):
+    """Site models (heat, cooling, light-limited yield, pH base) on the real catalog (scenario values)."""
+
+    def base(self, name):
+        spec = json.loads((PROJECT_ROOT / "runs" / f"{name}.json").read_text(encoding="utf-8"))
+        return spec["configurator"]["build"]
+
+    def without(self, build, *keys):
+        b = json.loads(json.dumps(build))
+        for k in keys:
+            b["site_models"].pop(k)
+        return b
+
+    def mid(self, build):
+        return cs.build_result(build, run_simulation=False)["cases"]["mid"]
+
+    def test_no_site_models_keeps_old_numbers(self):
+        build = self.base("configure_basil_dwc_nl")
+        build.pop("site_models")
+        res = cs.build_result(build, run_simulation=False)
+        self.assertEqual(res["site_models"]["enabled"], [])
+        self.assertEqual(res["cases"]["mid"]["sizing"]["plant_kg_yr"], 2420.0)
+
+    def test_heat_model_replaces_transferred_gas_figure(self):
+        build = self.base("configure_basil_dwc_nl")
+        res = cs.build_result(self.without(build, "light_limited_yield", "ph_base_dosing"), run_simulation=False)
+        gas = res["site_models"]["heat"]["gas_m3_m2_yr"]
+        mid = res["cases"]["mid"]
+        heat = next(r for r in mid["running"] if r["line_id"] == "heating")
+        area = mid["sizing"]["structure_area_m2"]
+        self.assertAlmostEqual(heat["quantity"], area * (gas["low"] + gas["high"]) / 2, delta=1)
+        self.assertGreater(gas["low"], 30.0)  # above the 21-30 sweet-pepper figure it replaces
+
+    def test_heat_pump_uses_model_heat(self):
+        build = self.without(self.base("configure_basil_dwc_nl"), "light_limited_yield", "ph_base_dosing")
+        build["heating"] = {"enabled": True, "source": "heat_pump"}
+        res = cs.build_result(build, run_simulation=False)
+        kwh = res["site_models"]["heat"]["heat_kwh_th_m2_yr"]
+        mid = res["cases"]["mid"]
+        self.assertAlmostEqual(mid["sizing"]["heat_demand_kwh_yr"],
+                               mid["sizing"]["structure_area_m2"] * (kwh["low"] + kwh["high"]) / 2, delta=1)
+
+    def test_light_factor_lowers_dutch_yield_and_orders_cases(self):
+        res = cs.build_result(self.base("configure_basil_dwc_nl"), run_simulation=False)
+        f = res["site_models"]["light"]["annual_light_factor"]
+        self.assertLess(0, f["low"])
+        self.assertLess(f["low"], f["high"])
+        self.assertLessEqual(f["high"], 1.0)
+        c = res["cases"]
+        self.assertLess(c["high_cost"]["sizing"]["plant_kg_yr"], c["low_cost"]["sizing"]["plant_kg_yr"])
+        self.assertLess(c["mid"]["sizing"]["plant_kg_yr"], 2420.0)
+        months = res["site_models"]["light"]["monthly_inside_dli_mol_m2_day"]
+        self.assertLess(months[11]["dli_high"], months[5]["dli_low"])  # December darker than June
+
+    def test_missing_radiation_is_a_gap_not_a_yield_change(self):
+        res = cs.build_result(self.base("configure_basil_dwc_karnataka"), run_simulation=False)
+        self.assertNotIn("light", res["site_models"])
+        self.assertTrue(any("light-limited yield not applied" in g for g in res["gaps"]))
+        self.assertEqual(res["cases"]["mid"]["sizing"]["plant_kg_yr"], 2420.0)
+
+    def test_cooling_adds_fan_pad_electricity(self):
+        build = self.base("configure_basil_dwc_karnataka")
+        off = self.mid(self.without(build, "cooling"))
+        on = self.mid(build)
+        cool = next(r for r in on["running"] if r["line_id"] == "cooling")
+        self.assertGreater(cool["cost_per_year"], 0)
+        self.assertAlmostEqual(on["annual_cost_counted"] - off["annual_cost_counted"], cool["cost_per_year"], delta=0.05)
+        self.assertAlmostEqual(on["electricity_kwh_yr"] - off["electricity_kwh_yr"], cool["quantity"], delta=1)
+
+    def test_ph_base_is_a_range_and_a_gap_without_a_price(self):
+        ka = cs.build_result(self.base("configure_basil_dwc_karnataka"), run_simulation=False)
+        lines = {k: next(r for r in ka["cases"][k]["running"] if r["line_id"] == "ph_base") for k in cs.CASES}
+        self.assertLess(lines["low_cost"]["cost_per_year"], lines["high_cost"]["cost_per_year"])
+        nl = cs.build_result(self.base("configure_basil_dwc_nl"), run_simulation=False)
+        self.assertTrue(any("ph_base_koh_price_per_kg for netherlands" in g for g in nl["gaps"]))
+
+    def test_bad_site_model_inputs_raise(self):
+        build = self.base("configure_basil_dwc_nl")
+        build["site_models"]["heat_demand"] = {"setpoint_cases": ["no_such_case"]}
+        with self.assertRaises(cs.ConfigError):
+            cs.build_result(build, run_simulation=False)
+        build = self.base("configure_basil_dwc_karnataka")
+        build["site_models"]["cooling"] = {"method": "chiller"}
+        with self.assertRaises(cs.ConfigError):
+            cs.build_result(build, run_simulation=False)
+
+
 class RunFileTests(unittest.TestCase):
     def test_run_py_configurator_block(self):
         spec = importlib.util.spec_from_file_location("run_local_cfg", PROJECT_ROOT / "run.py")

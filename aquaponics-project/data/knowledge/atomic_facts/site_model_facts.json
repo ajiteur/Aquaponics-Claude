@@ -1,0 +1,105 @@
+{
+  "description": "Atomic facts for the site models wired into the configurator (light-limited yield), 2026-11-30. Candidates until Ajit approves them. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "SLM_0001",
+      "statement": "Daily global solar radiation converts to a PAR daily light integral at about 2.02 mol per MJ (45 percent of the solar spectrum in 400 to 700 nm at 4.484 umol/J, used for the 2018 US DLI maps); the older factor it replaced (42.9 percent at 4.57 umol/J) gives about 1.96 mol per MJ.",
+      "domain": "climate_light",
+      "type": "parameter",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "scope": "outdoor global (shortwave) radiation to PAR photons",
+        "basis": "Faust and Logan 2018 p. 1251 give 0.0072664 mol per Wh; mol per MJ is our arithmetic (x 277.8)"
+      },
+      "source_metadata": {
+        "source_id": "faust_logan_2018_dli_maps",
+        "section_id": "Materials and Methods, Results p. 1251",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "journals.ashs.org HortScience 53(9):1250-1257, doi:10.21273/HORTSCI13144-18",
+        "read_date_local": "2026-11-30",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed review used for national DLI maps.",
+        "confidence_reason": "Physical conversion; the old and new published factors differ by 3 percent. The paper prints 'mmol/J', which must be umol/J to match its own 0.0072664 mol/Wh.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "faust_logan_2018_dli_maps",
+            "runkle_faust_2018_gpn_dli"
+          ]
+        }
+      },
+      "added_date_local": "2026-11-30"
+    },
+    {
+      "fact_id": "SLM_0002",
+      "statement": "Greenhouse covers pass roughly 35 to 70 percent of outside light to the crop, varying through the year at one site (Faust and Logan 2018); a trade column by the same group gives typically 40 to 65 percent. Measured transmission is needed for an accurate inside DLI.",
+      "domain": "climate_light",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "generic greenhouses (US); not a measured Venlo glasshouse value"
+      },
+      "source_metadata": {
+        "source_id": "faust_logan_2018_dli_maps",
+        "section_id": "Results p. 1251",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "journals.ashs.org HortScience 53(9):1250-1257; canr.msu.edu GPN October 2018 column",
+        "read_date_local": "2026-11-30",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed but generic; not specific to modern Dutch glass with screens.",
+        "confidence_reason": "Two sources from one group agree on the band; no Dutch Venlo measurement was read, and diffuse glass may sit higher.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "faust_logan_2018_dli_maps",
+            "runkle_faust_2018_gpn_dli"
+          ]
+        }
+      },
+      "added_date_local": "2026-11-30"
+    },
+    {
+      "fact_id": "SLM_0003",
+      "statement": "At GKVK (UAS Bangalore) mean bright sunshine runs about 8.8 to 9.6 hours from January to April and falls to 4.5 to 4.7 in July and August (1976 to 2022 normals; unit not printed, read as hours per day); no Bengaluru global radiation series was found.",
+      "domain": "climate_light",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "GKVK campus, Bengaluru, Karnataka",
+        "period": "1976-2022"
+      },
+      "source_metadata": {
+        "source_id": "uas_bangalore_gkvk_normals",
+        "section_id": "Mean monthly normals table, Sunshine Hours row",
+        "source_type": "university_agromet_station_record",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "reviewed_from": "uasbangalore.edu.in/images/Agrometerology/pdf/gkvk-monthly-weather-normals-1972-2020.pdf",
+        "read_date_local": "2026-11-30",
+        "source_gate": "conditional",
+        "source_gate_reason": "University agromet station table; no authors or units printed, filename period differs from the row label.",
+        "confidence_reason": "Station record, plausible values; units inferred. Not yet turned into radiation (would need Angstrom coefficients, not sourced).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "uas_bangalore_gkvk_normals"
+          ]
+        }
+      },
+      "added_date_local": "2026-11-30"
+    }
+  ]
+}
