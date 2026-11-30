@@ -3,7 +3,7 @@ fact_id: "SLM_0001"
 domain: "climate_light"
 type: "parameter"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "faust_logan_2018_dli_maps"
 source_tier: "tier_1"
 source_gate: "trusted"
@@ -11,14 +11,12 @@ source_file: "data/knowledge/atomic_facts/site_model_facts.json"
 tags:
   - truth
   - climate_light
-  - candidate
+  - accepted
 ---
 
 # SLM_0001
 
 > Daily global solar radiation converts to a PAR daily light integral at about 2.02 mol per MJ (45 percent of the solar spectrum in 400 to 700 nm at 4.484 umol/J, used for the 2018 US DLI maps); the older factor it replaced (42.9 percent at 4.57 umol/J) gives about 1.96 mol per MJ.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 

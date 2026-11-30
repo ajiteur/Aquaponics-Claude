@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+
+## 2026-11-30: Approval Batch 007
+
+- **Approve Batch 007 as recommended.** Approved: truth SLM_0001 and the global-radiation-to-PAR conversion (1.96 to 2.02 mol per MJ) for scenario use. SLM_0002, SLM_0003 and the pH base range stay candidates. Decided by Ajit (06:30 Europe/Amsterdam).
 ## 2026-11-30: Site models in the cost tool
 
 - **Connect the site models (heat, light-limited yield, fan-pad cooling, pH base) to the configurator as opt-in `site_models`, and turn them on in the two 100 m² basil runs.** Builds without the block give the same numbers as before. Why: the review found these models moved cost per kg far more than build prices. Asked by Ajit (step 1 of the new phase).
