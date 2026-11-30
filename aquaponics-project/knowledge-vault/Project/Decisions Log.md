@@ -2,6 +2,14 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-11-30: Site models in the cost tool
+
+- **Connect the site models (heat, light-limited yield, fan-pad cooling, pH base) to the configurator as opt-in `site_models`, and turn them on in the two 100 m² basil runs.** Builds without the block give the same numbers as before. Why: the review found these models moved cost per kg far more than build prices. Asked by Ajit (step 1 of the new phase).
+- **Use the night-screen basil setpoints (24 and 26 °C) for NL heat.** Why: the Venlo catalog part includes screens. The unscreened cases stay selectable. Proposed by Claude, pending Ajit's review.
+- **Run fan-pad cooling every day by default.** Why: days of use are not sourced, so the heat model's every-day figure is kept as the upper bound, and `cooling.days_per_year` can lower it. Proposed by Claude, pending Ajit's review.
+- **Keep pH base as the full UQ-019 range (11 to 168 g per kg feed), priced as KOH.** Why: UQ-019 is still Ajit's call, and no Ca(OH)2 price is in the catalog. NL has no base price, so it shows as a gap. Proposed by Claude.
+- **Leave Karnataka yield at the UVI anchor and show it as a gap.** Why: no Bengaluru radiation series was found (only GKVK sunshine hours), and converting sunshine to radiation would need coefficients that are not sourced. Proposed by Claude.
+
 ## 2026-11-26: pH buffer (UQ-018)
 
 - **Model pH from an alkalinity balance and a held dissolved CO2, opt-in per scenario.** Why: the old fixed drift had no buffer. CO2 is held, not modelled, because no CO2 transfer rate for rafts or media beds was found. Proposed by Claude, pending Ajit's review.

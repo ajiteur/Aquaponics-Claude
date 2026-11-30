@@ -2,6 +2,26 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-11-30: Site models wired into the cost tool (scenario estimate, not validated)
+
+`scripts/configure_system.py` now takes a `site_models` block. The 100 m² tilapia + basil DWC runs (`run.bat configure_basil_dwc_nl` and `configure_basil_dwc_karnataka`) turn them on. Owner labour is not costed in either.
+
+- **Dutch light matters more than Dutch heat.** Without grow lights, inside DLI falls to about 1 to 3 mol/m²/d from November to January (De Bilt radiation × 1.96 to 2.02 mol/MJ × 35 to 70% cover transmission), so the year-average light factor on the UVI yield is 0.38 to 0.65. Mid-case basil output falls from 2,420 to about 1,250 kg/yr.
+- **The basil heat model raises heating by about 2.6 times.** With a night screen at 24 to 26 °C the model gives 66.6 to 87.9 m³ gas/m²/yr instead of the sweet-pepper 21 to 30. That alone takes NL from €11.68 to €18.67/kg (mid). With the light limit too, it reaches €36.09/kg (range €22.84 to €59.84), and heating is 56% of counted cost.
+- **Karnataka cooling and pH base add about a quarter.** Fan-pad electricity run every day (an upper bound) adds ₹25.6/kg mid. pH base at the UQ-019 range (11 to 168 g per kg feed, priced as KOH) adds ₹0.9 (low-cost case) to ₹20.8/kg (high-cost case), ₹9.1 mid. Karnataka moves from ₹134.46 to ₹169.19/kg (range ₹126 to ₹221).
+- **Still left out:** Bengaluru radiation (so no light limit there), fan-pad hardware, boiler and heating installation, the NL base price, and acid for hard borewell water.
+
+| Run (cost per kg basil) | Low cost | Mid | High cost |
+|---|---|---|---|
+| NL before | €9.15 | €11.68 | €14.55 |
+| NL + heat model | €14.87 | €18.67 | €22.97 |
+| NL + light limit | €14.06 | €22.58 | €37.91 |
+| NL all site models | €22.84 | €36.09 | €59.84 |
+| Karnataka before | ₹110.41 | ₹134.46 | ₹160.91 |
+| Karnataka + cooling | ₹125.14 | ₹160.06 | ₹199.78 |
+| Karnataka + pH base | ₹111.31 | ₹143.59 | ₹181.66 |
+| Karnataka all site models | ₹126.04 | ₹169.19 | ₹220.53 |
+
 ## 2026-11-26: pH buffer added, validation re-run with pH free (scenario estimate, not validated)
 
 New candidate model: pH now comes from an alkalinity balance and a carbonate solve (ticket UQ-018). Rerun of `python scripts/validate_published_systems.py`; the scored runs still hold pH at the published mean (approved in Batch 005), and the pH-free runs are **reported, not scored**, because none of the papers gives start alkalinity, source-water alkalinity or base use. Research: `data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md`.

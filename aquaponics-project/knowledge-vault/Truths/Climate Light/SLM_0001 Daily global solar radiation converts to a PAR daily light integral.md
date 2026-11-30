@@ -1,0 +1,45 @@
+---
+fact_id: "SLM_0001"
+domain: "climate_light"
+type: "parameter"
+confidence: "high"
+status: "provisional"
+source_id: "faust_logan_2018_dli_maps"
+source_tier: "tier_1"
+source_gate: "trusted"
+source_file: "data/knowledge/atomic_facts/site_model_facts.json"
+tags:
+  - truth
+  - climate_light
+  - candidate
+---
+
+# SLM_0001
+
+> Daily global solar radiation converts to a PAR daily light integral at about 2.02 mol per MJ (45 percent of the solar spectrum in 400 to 700 nm at 4.484 umol/J, used for the 2018 US DLI maps); the older factor it replaced (42.9 percent at 4.57 umol/J) gives about 1.96 mol per MJ.
+
+**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
+
+## Context
+
+- scope: outdoor global (shortwave) radiation to PAR photons
+- basis: Faust and Logan 2018 p. 1251 give 0.0072664 mol per Wh; mol per MJ is our arithmetic (x 277.8)
+
+## Source
+
+- Source ID: `faust_logan_2018_dli_maps`
+- Section: `Materials and Methods, Results p. 1251`
+- Source type: `peer_reviewed_journal`
+
+## Reliability
+
+- Source tier: tier_1
+- Source gate: trusted (Peer-reviewed review used for national DLI maps.)
+- Confidence: high. Reason: Physical conversion; the old and new published factors differ by 3 percent. The paper prints 'mmol/J', which must be umol/J to match its own 0.0072664 mol/Wh.
+- Corroboration: corroborated; `faust_logan_2018_dli_maps`, `runkle_faust_2018_gpn_dli`
+
+## Related Notes
+
+- [[Truths/Climate Light/Climate Light|Climate Light]]
+- [[Truths/Truths|Truths]]
+- [[Sources/Source Register|Source Register]]
