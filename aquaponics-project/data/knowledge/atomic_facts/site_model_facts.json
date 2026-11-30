@@ -151,6 +151,45 @@
         }
       },
       "added_date_local": "2026-11-30"
+    },
+    {
+      "fact_id": "SLM_0005",
+      "statement": "In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental lamps rated at 187 umol/m2/s (LED, above the crop rows) and 198 umol/m2/s (HPS, above two paths) per m2 of floor gave 170 umol/m2/s measured above the crop in both compartments, i.e. about 91% (LED) and 86% (HPS layout) of the rated lamp photons reached the crop plane (our arithmetic). Nelson and Bugbee 2014 state that canopy photon capture can exceed 90% in large greenhouses with narrow aisles, whatever the fixture type.",
+      "domain": "climate_light",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Bleiswijk-type Dutch trial greenhouse compartments (Wageningen University & Research)",
+        "structure": "Venlo glass greenhouse compartments, ceiling-hung top-lights",
+        "species": "tomato (the trial crop; the fraction is a geometry and lamp property, not a crop property)",
+        "supplemental_light": "LED 116 W/m2 and HPS 110 W/m2 electrical input; target 170 umol/m2/s above the crop"
+      },
+      "source_metadata": {
+        "source_id": "katzin_2020_greenlight",
+        "citation": "Katzin D, van Mourik S, Kempkes F, van Henten EJ 2020. GreenLight: an open source model for greenhouses with supplemental lighting: evaluation of heat requirements under LED and HPS lamps. Biosystems Engineering 194: 61-81.",
+        "url": "https://edepot.wur.nl/520969",
+        "section_id": "Table 2 (lamp parameters) and its note; Section 2.2 (lamp layout)",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://edepot.wur.nl/520969; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0099010",
+        "read_date_local": "2026-11-30",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, but the fraction is derived (rated vs measured intensity), not measured as such; the paper does not explain the gap.",
+        "confidence_reason": "One greenhouse and two lamp layouts; the gap may also include lamp output loss or measurement differences. Nelson and Bugbee 2014 give only an achievable bound (above 90%), not a measured value, and their Tables 3-4 were not read.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "katzin_2020_greenlight",
+            "nelson_bugbee_2014_greenhouse_lighting"
+          ]
+        },
+        "used_by": "catalog design rule lamp_photon_utilisation_fraction (0.86-0.91), used by site_models.supplemental_lighting"
+      },
+      "added_date_local": "2026-11-30"
     }
   ]
 }
