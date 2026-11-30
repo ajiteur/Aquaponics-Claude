@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-11-30: Grow lights as a component
+
+- **Model grow lights as a switch-on rule plus a supplement level, not as "season only vs lights".** Why: Ajit asked under what conditions lights should switch on and how much supplement makes a difference. Asked by Ajit.
+- **Count lamp photons like sunlight on the basil DLI curve, and show the Hammock 2023 caveat with every result.** Why: no sourced lamp-versus-sun response for basil was found; the one greenhouse trial read (SLM_0004) found some lit treatments yielded less than unlit. Proposed by Claude, pending Ajit's review.
+- **Report every result with and without the lamp heat credit.** Why: LED power ends up as heat in the glasshouse, but how much of it replaces gas is not sourced. The credit is capped at each month's heat demand. Proposed by Claude.
+- **Use 18 lamp hours a day as the default maximum.** Why: a design choice, not a sourced limit (Hammock 2023 tested 3 to 24 h). It sets how many fixtures are needed and can be changed in the run file. Proposed by Claude, pending Ajit's review.
+
 ## 2026-11-30: Approval Batch 007
 
 - **Approve Batch 007 as recommended.** Approved: truth SLM_0001 and the global-radiation-to-PAR conversion (1.96 to 2.02 mol per MJ) for scenario use. SLM_0002, SLM_0003 and the pH base range stay candidates. Decided by Ajit (06:30 Europe/Amsterdam).

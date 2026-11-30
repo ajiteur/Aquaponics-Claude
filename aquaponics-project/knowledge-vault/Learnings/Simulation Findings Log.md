@@ -2,6 +2,25 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-11-30: When grow lights pay, and how much (scenario estimate, not validated)
+
+New: grow lights as a site model (`site_models.supplemental_lighting` in `scripts/configure_system.py`) with a switch-on rule (lights run in months whose natural inside DLI is below a threshold) and a supplement level (fill a share of the shortfall to a target DLI). `scripts/lighting_sweep.py` (`run.bat lighting_basil_nl`) sweeps it on the 100 m² NL basil build, Lumatek 600 W LED (2.9 µmol/J), at most 18 lamp hours a day, owner labour not costed. Mid case unless stated. Lamp photons are counted like sunlight on the basil DLI curve; a basil trial (SLM_0004) found some lit treatments yielded less than unlit, so real gains may be smaller.
+
+- **Lights pay for themselves on cost per kg in every lit case.** Unlit: 1,252 kg/yr at €36.09/kg (€22.84 to €59.84). Topping every month up to the basil plateau (DLI 16.5) needs 14 fixtures (about €8,900, 236 µmol/m²/s) and 26,100 kWh/yr, gives 2,420 kg/yr and €21.69/kg (€16.84 to €27.22). Counting lamp heat against heating gas, €19.73/kg (€15.63 to €24.34). Heating is fixed per m², so more kg spreads it thinner.
+- **When to switch on: natural DLI below about 13 mol/m²/d.** One more mol of lamp light costs about €0.026 (power + lamp wear). It is worth most where the basil curve is steep: from DLI 5.5 to 12.9 each extra kg costs €3.7 to €4.6 in running cost, which stays under the €7 to €9 basil price up to a tariff of about €0.39 to €0.63/kWh. Above 12.9 the curve flattens and the extra kg costs about €10, above the price, unless lamp heat replaces gas (then about €3.3).
+- **How much: a small supplement is wasted.** Topping up to less than 40% of the plateau (DLI 6.6) adds little yield (marginal €14 to €25 per extra kg). The 40 to 80% band (DLI 6.6 to 13.2) adds the most kg per euro (€4.0 to €5.3 per extra kg, fixtures included). Topping up to 80% of plateau gets 2,186 kg (90% of the full-light yield) at €22.89/kg; the last 20% costs about €10.5 per extra kg.
+- **Filling half the shortfall** to DLI 16.5 gives 1,932 kg and €25.28/kg, with lamps supplying 16 to 41% of the crop's yearly light.
+- **By month** (full top-up, no heat credit): September to April each extra kg costs €5.5 to €6.5; May to July €8.2 to €9.3. At the €7/kg low price, June lighting stops paying above a tariff of about €0.18/kWh; October to March stay worth it up to about €0.30/kWh.
+- **Karnataka not run**: Bengaluru radiation and the polyhouse's light transmission are missing, so there is no natural DLI to top up.
+
+| Supplement (top up to % of plateau DLI 16.5) | kg/yr | Fixtures | Lamp kWh/yr | Cost per kg mid (low to high) | Cost per extra kg |
+|---|---:|---:|---:|---|---:|
+| 0% (unlit) | 1,252 | 0 | 0 | €36.09 (22.84 to 59.84) | |
+| 40% (DLI 6.6) | 1,420 | 5 | 4,630 | €32.78 (21.80 to 49.99) | €5.00 |
+| 60% (DLI 9.9) | 1,792 | 8 | 10,015 | €26.81 (19.16 to 37.07) | €4.13 |
+| 80% (DLI 13.2) | 2,186 | 11 | 17,201 | €22.89 (17.36 to 29.50) | €5.27 |
+| 100% (DLI 16.5) | 2,420 | 14 | 26,085 | €21.69 (16.84 to 27.22) | €10.53 |
+
 ## 2026-11-30: Site models wired into the cost tool (scenario estimate, not validated)
 
 `scripts/configure_system.py` now takes a `site_models` block. The 100 m² tilapia + basil DWC runs (`run.bat configure_basil_dwc_nl` and `configure_basil_dwc_karnataka`) turn them on. Owner labour is not costed in either.
