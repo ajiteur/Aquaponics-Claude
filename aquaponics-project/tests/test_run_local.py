@@ -87,6 +87,15 @@ class RunTests(unittest.TestCase):
         path.write_text(json.dumps(spec), encoding="utf-8")
         return path
 
+    def test_sensitivity_run_writes_ranking_csv(self):
+        path = self.write_run({"sensitivity": {"build_file": "runs/configure_basil_dwc_karnataka.json", "top": 3}})
+        with redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(run_local.run(path), 0)
+        self.assertIn("TOP 3 DRIVERS", out.getvalue())
+        rows = list(csv.DictReader(open(run_local.OUT_ROOT / "t" / "sensitivity_ranking.csv", encoding="utf-8")))
+        self.assertTrue(rows)
+        self.assertTrue(all(r["estimate_status"] == "scenario_estimate" for r in rows))
+
     def test_short_simulation_writes_summary_and_csv(self):
         path = self.write_run({
             "simulation": {
@@ -141,7 +150,7 @@ class RunTests(unittest.TestCase):
     def test_example_run_files_are_valid_json(self):
         for f in run_local.RUNS_DIR.glob("*.json"):
             spec = json.loads(f.read_text(encoding="utf-8"))
-            self.assertTrue(spec.get("simulation") or spec.get("unit_economics") or spec.get("configurator") or spec.get("swaps"), f.name)
+            self.assertTrue(spec.get("simulation") or spec.get("unit_economics") or spec.get("configurator") or spec.get("swaps") or spec.get("sensitivity"), f.name)
 
 
 if __name__ == "__main__":

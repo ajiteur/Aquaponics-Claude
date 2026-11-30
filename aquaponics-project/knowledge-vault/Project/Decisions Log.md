@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-11-30: Next phase order (make the cost model trustworthy)
+
+- **Wire the site models (heating, cooling, light-limited yield, pH dosing) into the configurator, and add a cost sensitivity report, before firming up prices.** Why: build costs are only about 6% (NL) and 12% (Karnataka) of cost per kg, so firming up all ~60 weak part prices would barely move results. Then firm up only the top 5 or 6 prices from the ranking. Decided by Ajit ("Start 1 and 2"), proposed by Claude.
+- **The sensitivity report is a separate tool that calls the configurator and never changes the cost calculation.** Why: the site-model work changes the configurator in parallel, and the report should pick those changes up automatically. Proposed by Claude.
+
 ## 2026-11-26: pH buffer (UQ-018)
 
 - **Model pH from an alkalinity balance and a held dissolved CO2, opt-in per scenario.** Why: the old fixed drift had no buffer. CO2 is held, not modelled, because no CO2 transfer rate for rafts or media beds was found. Proposed by Claude, pending Ajit's review.

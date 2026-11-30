@@ -38,6 +38,7 @@ COMPARE_SCRIPT = PROJECT_ROOT / "scripts" / "compare_unit_configurations.py"
 CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
 CONFIGURATOR_SCRIPT = PROJECT_ROOT / "scripts" / "configure_system.py"
 SWAPS_SCRIPT = PROJECT_ROOT / "scripts" / "compare_swaps.py"
+SENSITIVITY_SCRIPT = PROJECT_ROOT / "scripts" / "cost_sensitivity.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -320,6 +321,29 @@ def run_swaps(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, swaps.summary_lines(result)
 
 
+def run_sensitivity(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Rank which inputs move cost per kg (scripts/cost_sensitivity.py)."""
+    sens = load_module(SENSITIVITY_SCRIPT, "cost_sensitivity")
+    try:
+        if spec.get("build_file"):
+            build = sens.load_build(json.loads(project_path(spec["build_file"]).read_text(encoding="utf-8")))
+        else:
+            build = sens.load_build({"sensitivity": spec})
+        result = sens.run_sensitivity(build, top=int(spec.get("top", 10)))
+    except sens.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "sensitivity_result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    fields = ["rank", "input_id", "label", "group", "low", "high", "cost_per_kg_at_low", "cost_per_kg_at_high",
+              "swing_per_kg", "swing_share_of_mid", "change_share_per_10pct", "flags", "source_tier", "confidence"]
+    with open(out_dir / "sensitivity_ranking.csv", "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["estimate_status", "currency"] + fields, extrasaction="ignore")
+        writer.writeheader()
+        for row in result["ranked"] + result["hidden_uncertainty"]:
+            writer.writerow({"estimate_status": "scenario_estimate", "currency": result["currency_code"],
+                             **row, "flags": ";".join(row["flags"])})
+    return result, sens.summary_lines(result)
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -346,8 +370,11 @@ def run(run_file: Path) -> int:
     if spec.get("swaps") is not None:
         _, sw_lines = run_swaps(spec["swaps"], out_dir)
         lines += sw_lines + [""]
-    if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps")):
-        raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator' or 'swaps' block.")
+    if spec.get("sensitivity") is not None:
+        _, se_lines = run_sensitivity(spec["sensitivity"], out_dir)
+        lines += se_lines + [""]
+    if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity")):
+        raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps' or 'sensitivity' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)
