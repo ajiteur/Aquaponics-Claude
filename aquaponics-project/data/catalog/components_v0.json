@@ -3675,7 +3675,14 @@
         "basis": "Maker PPF in the listing (1,770 umol/s at 600 W, about 2.9 umol/J; the '2.9' in the model name).",
         "source_tier": "tier_3",
         "confidence": "medium",
-        "confidence_reason": "Maker specification repeated by two EU sellers; not independently measured."
+        "confidence_reason": "Maker specification repeated by two EU sellers; not independently measured.",
+        "approval_status": "approved_for_scenario_use",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-30",
+          "scope": "photon output of light_led_lumatek_zeus600_nl, scenario use only",
+          "record": "Ajit's 'Sounds good' to the grow-lights summary (PR #43), project chat 2026-11-30 19:08 Europe/Amsterdam"
+        }
       }
     },
     {
@@ -3759,7 +3766,14 @@
         "basis": "Maker PPF (725 umol/s at 265 W, about 2.7 umol/J).",
         "source_tier": "tier_3",
         "confidence": "medium",
-        "confidence_reason": "Maker specification; not independently measured."
+        "confidence_reason": "Maker specification; not independently measured.",
+        "approval_status": "approved_for_scenario_use",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-30",
+          "scope": "photon output of light_led_sanlight_evo4120_nl, scenario use only",
+          "record": "Ajit's 'Sounds good' to the grow-lights summary (PR #43), project chat 2026-11-30 19:08 Europe/Amsterdam"
+        }
       }
     },
     {
@@ -3836,7 +3850,14 @@
         "basis": "Derived: 100 W x 2.5 umol/J (one seller states 2.5-2.8 umol/J; the low end is used).",
         "source_tier": "tier_3",
         "confidence": "low",
-        "confidence_reason": "Efficacy stated by one seller only; seller-entered specs."
+        "confidence_reason": "Efficacy stated by one seller only; seller-entered specs.",
+        "approval_status": "approved_for_scenario_use",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-30",
+          "scope": "photon output of light_led_100w_in, scenario use only",
+          "record": "Ajit's 'Sounds good' to the grow-lights summary (PR #43), project chat 2026-11-30 19:08 Europe/Amsterdam"
+        }
       }
     },
     {

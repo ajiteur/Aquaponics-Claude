@@ -6,7 +6,7 @@
     "lighting": {
       "fixture": "light_led_lumatek_zeus600_nl",
       "max_lamp_hours_per_day": 18,
-      "_max_lamp_hours_per_day": "Design choice, not a sourced limit. Hammock et al. 2023 ran greenhouse basil with LED supplements of 3 to 24 h a day; 18 h is used here and can be changed."
+      "_max_lamp_hours_per_day": "Design choice, not a sourced limit. Hammock et al. 2023 ran greenhouse basil with LED supplements of 3 to 24 h a day; 18 h is used here and can be changed. Approved as the default by Ajit on 2026-11-30 (PR #43, project chat 19:08 Europe/Amsterdam)."
     },
     "plant_price_key": "basil_wholesale_price_per_kg"
   }
