@@ -2,6 +2,45 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-11-30: Which inputs move basil cost per kg (scenario estimate, not validated)
+
+New tool: `scripts/cost_sensitivity.py` (`run.bat sensitivity_basil_nl` / `sensitivity_basil_karnataka`). It holds every input at the middle of its range, moves one input at a time to its own low and high, and re-runs the configurator. Swing = change in mid-case cost per kg, as a share of the mid case. Builds: 100 m² tilapia + basil DWC, owner-operated (labour not costed). One-at-a-time swings ignore interactions and are not a probability range.
+
+**Netherlands glasshouse, mid case €11.68/kg** (running 79%, electricity 15%, build 6%)
+
+| # | Input (range) | € per kg, low to high | Swing | Flags |
+|---|---|---|---:|---|
+| 1 | Basil feeding-rate ratio (60 to 100 g feed per m² per day) | 9.75 to 13.69 | 34% | design choice |
+| 2 | Fingerling price (€0.50 to 1.50 each) | 10.87 to 12.50 | 14% | single source |
+| 3 | Greenhouse heat demand (21 to 30 m³ gas per m² per yr, pepper figure) | 11.08 to 12.29 | 10% | single source |
+| 4 | Fish feed price (€2.92 to 3.67/kg) | 11.23 to 12.14 | 8% | single source |
+| 5 | Basil yield (23.4 to 25 kg/m²/yr) | 12.08 to 11.31 | 7% | |
+| 6 | Air per kg feed (187 to 249 L/min) | 11.52 to 12.02 | 4% | |
+| 7 | Tilapia FCR (1.5 to 1.8) | 11.86 to 11.54 | 3% | |
+| 8 | Natural gas price (€1.34 to 1.45/m³) | 11.54 to 11.82 | 2% | single source |
+| 9 | Electricity tariff (€0.24 to 0.26/kWh) | 11.61 to 11.76 | 1% | |
+| 10 | Venlo glasshouse price (€50 to 63/m²) | 11.64 to 11.72 | 1% | single source |
+
+**Karnataka polyhouse, mid case ₹134/kg** (running 56%, electricity 32%, build 12%)
+
+| # | Input (range) | ₹ per kg, low to high | Swing | Flags |
+|---|---|---|---:|---|
+| 1 | Basil feeding-rate ratio (60 to 100 g/m²/day) | 118 to 151 | 25% | design choice |
+| 2 | Electricity tariff (₹3.45 to 7.10/kWh) | 120 to 149 | 22% | |
+| 3 | Basil yield (23.4 to 25 kg/m²/yr) | 139 to 130 | 7% | |
+| 4 | Water price (₹99 to 163/m³) | 131 to 138 | 5% | single source |
+| 5 | Fish feed price (₹45 to 47/kg) | 133 to 136 | 2% | conflicting |
+| 6 | Tilapia FCR (1.5 to 1.8) | 136 to 134 | 1.5% | |
+| 7 | Polyhouse lifetime (10 to 12 yr) | 135 to 134 | 1.3% | conflicting |
+| 8 | Polyhouse price (₹1,000 to 1,200/m²) | 134 to 135 | 1.3% | |
+| 9 | Raft trough width (1.22 to 2.44 m) | 135 to 134 | 0.6% | single source |
+| 10 | Clarifier retention (15 to 30 min) | 134 to 135 | 0.4% | |
+
+- **The biggest lever is a design choice, not a price.** Fish feed per m² of grow area sets feed, fingerlings and aeration together, so the UVI range of 60 to 100 g/m²/day moves cost per kg by a quarter to a third. Yield is held fixed across that range, so the low end may be optimistic: less feed likely means less basil.
+- **Few prices matter.** In the Netherlands, fingerlings, fish feed and gas are the prices worth firming up; in Karnataka, the electricity tariff category (agricultural, horticultural or commercial) and water. All build parts together are 6% (NL) and 12% (Karnataka) of cost per kg.
+- **Hidden uncertainty.** 26 NL and 27 Karnataka inputs have low = high (mostly single listings), so they show no swing. A 10% probe shows which would matter if wrong: NL land-to-grow-area ratio (+3.2% per 10%), air pump power (+1.5%) and raft air share (+1.4%); Karnataka blower power (+2.1%), pump power (+1.1%) and make-up water rate (+1.0%).
+- **These rankings will change** once heating (basil heat model), Karnataka cooling, light-limited yield and pH dosing are wired into the configurator. Re-run the two sensitivity runs then.
+
 ## 2026-11-26: pH buffer added, validation re-run with pH free (scenario estimate, not validated)
 
 New candidate model: pH now comes from an alkalinity balance and a carbonate solve (ticket UQ-018). Rerun of `python scripts/validate_published_systems.py`; the scored runs still hold pH at the published mean (approved in Batch 005), and the pH-free runs are **reported, not scored**, because none of the papers gives start alkalinity, source-water alkalinity or base use. Research: `data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md`.
