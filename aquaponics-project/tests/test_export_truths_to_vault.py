@@ -47,6 +47,38 @@ class ExportTruthsTests(unittest.TestCase):
         self.assertIn("- Source tier: not recorded", bare)
         self.assertIn("- Corroboration: not recorded", bare)
 
+    def test_approval_is_shown(self):
+        approval = {"approved_by": "Ajit", "approved_date_local": "2026-12-01",
+                    "scope": "scenario use only", "record": "Batch 008"}
+        scenario = {"fact_id": "T_4", "statement": "x", "domain": "biology", "status": "provisional",
+                    "provisional_reason": "single_source_approved_for_scenario_use",
+                    "review_metadata": {"approval": approval}}
+        note = exporter.render_truth(scenario, exporter.FACTS_DIR / "example.json")
+        self.assertNotIn("Not yet approved", note)
+        self.assertIn("approved for scenario use", note)
+        self.assertIn("Approved by Ajit on 2026-12-01.", note)
+        self.assertIn('approved_by: "Ajit"', note)
+        self.assertIn("- Record: Batch 008", note)
+        accepted = dict(scenario, status="accepted")
+        self.assertIn("- Accepted. Approved by Ajit on 2026-12-01.",
+                      exporter.render_truth(accepted, exporter.FACTS_DIR / "example.json"))
+        legacy = {"fact_id": "T_5", "statement": "x", "domain": "biology", "status": "accepted"}
+        self.assertIn("who and when are not recorded",
+                      exporter.render_truth(legacy, exporter.FACTS_DIR / "example.json"))
+        pending = {"fact_id": "T_6", "statement": "x", "domain": "biology", "status": "provisional"}
+        self.assertIn("- Not yet approved.", exporter.render_truth(pending, exporter.FACTS_DIR / "example.json"))
+
+
+    def test_cross_check_and_backfill_are_shown(self):
+        fact = {"fact_id": "T_7", "statement": "x", "domain": "biology", "status": "accepted",
+                "review_metadata": {"cross_check_note": "Checked against FA031.",
+                                    "source_tier_reason": "University extension.",
+                                    "reliability_backfill": {"date_local": "2026-12-01", "by": "Claude"}}}
+        note = exporter.render_truth(fact, exporter.FACTS_DIR / "example.json")
+        self.assertIn("- Cross-check: Checked against FA031.", note)
+        self.assertIn("- Why this tier: University extension.", note)
+        self.assertIn("Reliability check added 2026-12-01 by Claude; waiting for Ajit's review.", note)
+
 
 if __name__ == "__main__":
     unittest.main()
