@@ -24,7 +24,8 @@
     "components": {"type": "array", "items": {"$ref": "#/$defs/component"}},
     "running_inputs": {"type": "array", "items": {"$ref": "#/$defs/running_input"}},
     "labour_regimes": {"type": "array", "items": {"$ref": "#/$defs/labour_regime"}},
-    "known_gaps": {"type": "array", "items": {"type": "string"}}
+    "known_gaps": {"type": "array", "items": {"type": "string"}},
+    "tax_rules": {"type": "object", "description": "VAT/GST rules per market (rates, what they apply to, who can reclaim them), with sources and reliability."}
   },
   "$defs": {
     "range": {
@@ -38,7 +39,21 @@
         "source_ids": {"type": "array", "items": {"type": "string"}},
         "derivation": {"type": "string"},
         "price_basis": {"type": "string"},
-        "market": {"$ref": "#/$defs/market"}
+        "tax": {
+      "type": "object",
+      "description": "VAT/GST basis of a price. Only VAT/GST moves between tax views; other taxes stay as listed. Unknown fields are null, never guessed.",
+      "required": ["vat_included", "vat_rate"],
+      "properties": {
+        "vat_included": {"type": ["boolean", "null"]},
+        "vat_rate": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "vat_rate_basis": {"type": ["string", "null"], "description": "stated_in_source or tax_rules.<region>"},
+        "vat_applicable": {"type": "boolean"},
+        "other_taxes_included": {"type": "array", "items": {"type": "string"}},
+        "note": {"type": "string"}
+      }
+    },
+    "market": {"$ref": "#/$defs/market"},
+        "tax": {"$ref": "#/$defs/tax"}
       }
     },
     "market": {
@@ -131,7 +146,8 @@
         "value": {"$ref": "#/$defs/range"},
         "favourable": {"enum": ["low", "high"]},
         "currency_code": {"type": ["string", "null"]},
-        "market": {"$ref": "#/$defs/market"}
+        "market": {"$ref": "#/$defs/market"},
+        "tax": {"$ref": "#/$defs/tax"}
       }
     },
     "labour_regime": {
