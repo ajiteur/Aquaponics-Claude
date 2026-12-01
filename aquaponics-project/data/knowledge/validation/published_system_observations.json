@@ -96,7 +96,8 @@
         "tan_basis_note": "Printed as NH3-N 0.21 +/- 0.16 mg/L (global mean of fish tank, clarifier and sump); read as total ammonia N (photometric method), since 0.21 mg/L un-ionised NH3 at pH 8.0 would imply about 3.6 mg/L TAN (our arithmetic, Emerson pKa at 26.3 C). Hydroponic boxes 0.16 +/- 0.08.",
         "basil_fresh_g_per_plant_sd": 13.8,
         "basil_note": "Table 2, 'Basil fresh biomass [g]', unit II 16.1 +/- 13.8 (unit I, carp, 22.1 +/- 17.5; not significantly different). The SD is 86 percent of the mean."
-      }
+      },
+      "validation_split": "tuned_against"
     },
     {
       "system_id": "savidov_2005_alberta_basil",
@@ -148,7 +149,8 @@
           "max": 640.0,
           "basis": "report text: '0.50 to 0.64 kg per fish' (already recorded in fish_harvest_basis); used as the scored range from 2026-11-26 because the 630 g point assumes no mortality"
         }
-      }
+      },
+      "validation_split": "tuned_against"
     },
     {
       "system_id": "khater_2023_benha_tilapia_lettuce",
@@ -196,7 +198,124 @@
           "max": 1.85
         },
         "fcr_quality_note": "Eq. 5 prints FCR = FI / (WG x nt), with WG defined as per-fish mass gained and nt the final fish count; feed intake (FI) is not printed, so the FCR cannot be recomputed. FER = 1/FCR in every row (consistent). The values (0.92 to 1.20) are below the Tier 1 range of 1.4 to 1.8 (SRAC 282, FAO 589) and below UVI's measured 1.71 to 1.92. Not scored in validation (UQ-017)."
-      }
+      },
+      "validation_split": "tuned_against"
+    },
+    {
+      "system_id": "subramanian_2025_al_ain_tilapia_lettuce",
+      "name": "Subramanian et al. 2025, UAE University, Al Ain, Nile tilapia + iceberg lettuce, three feed rations",
+      "source": "Integrated nutrient and feeding optimization strategies in aquaponics for sustainable urban food production and water conservation. Frontiers in Sustainable Food Systems 9:1681782",
+      "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1681782/full",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added after the model was frozen at save-point-008; nothing in the model was tuned to this system. Scored as an out-of-sample check.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Open-access peer-reviewed journal, but the paper has unreconciled internal inconsistencies (see quality_notes).",
+        "confidence": "low",
+        "confidence_reason": "Table 3, 5 and 8 values were read through a fetch summary of the article (two separate fetches agree on Table 5), not checked against the PDF. Fish production in Table 8 (125.77 / 292.07 / 520.22 kg) does not match final biomass in Table 5; stocking density 80 fish/m3 (abstract) does not match 800 fish in 2 x 8.48 m3 (47 fish/m3, our arithmetic). Trial length in days is not printed.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "subramanian_2025_front_sustain_food_syst"
+          ],
+          "note": "The 60 g ration FCR (1.67) sits inside the Tier 1 range 1.4 to 1.8 (SRAC 282, FAO 589), so the value itself is plausible; the cool-water reading it implies is single-source."
+        }
+      },
+      "context": {
+        "system": "coupled RAS with floating-raft lettuce (4 x 25.5 m2 = 102 m2), HDPE moving-media biofilters (2 x 0.746 m3), regenerative blower; agricultural limestone in the stripping tank",
+        "location": "greenhouse, Al Ain, United Arab Emirates (120 m2); dates not printed",
+        "fish": "Nile tilapia (Oreochromis niloticus), 800 per system in 2 tanks of 8.48 m3; system volume 64.07 m3",
+        "design": "three treatments of 20, 40 and 60 g feed per m2 plant area per day (2.04, 4.08, 6.12 kg/day), 32 percent protein floating pellets; three phases of 3 months each"
+      },
+      "inputs": {
+        "feed_protein_fraction": 0.32,
+        "fish_count_start": 800,
+        "water_temperature_c_by_treatment_derived": {
+          "g20": 22.2,
+          "g40": 22.2,
+          "g60": 22.59,
+          "basis": "mean of the three period means in Table 3 (20 and 40: 22.07, 21.44, 23.09; 60: 22.79, 21.39, 23.59), our arithmetic"
+        },
+        "daily_feed_kg_by_treatment": {
+          "g20": 2.04,
+          "g40": 4.08,
+          "g60": 6.12
+        },
+        "feed_intake_g_per_fish": {
+          "g20": 382.5,
+          "g40": 752.25,
+          "g60": 1141.13,
+          "basis": "Table 5 (read via fetch summary)"
+        },
+        "fish_start_mean_g": {
+          "g20": 84.97,
+          "g40": 85.73,
+          "g60": 85.37
+        },
+        "feeding_days_derived": {
+          "g20": 138.8,
+          "g40": 139.5,
+          "g60": 142.0,
+          "basis": "Table 8 total feed (283.24 / 569.16 / 869.14 kg) divided by the daily feed, our arithmetic; the paper does not print a duration and also describes three 3-month phases, so the length is uncertain. The scored metrics do not depend on it (water temperature is close to constant)."
+        }
+      },
+      "observed": {
+        "fish_end_mean_g": {
+          "g20": 254.9,
+          "g40": 471.53,
+          "g60": 768.3
+        },
+        "fish_gain_g_per_fish": {
+          "g20": 169.93,
+          "g40": 385.8,
+          "g60": 682.93
+        },
+        "fcr": {
+          "g20": 2.25,
+          "g40": 1.95,
+          "g60": 1.67
+        },
+        "sgr_pct_day": {
+          "g20": 0.96,
+          "g40": 1.46,
+          "g60": 1.89
+        },
+        "survival_pct": {
+          "g20": 92.5,
+          "g40": 94.58,
+          "g60": 95.21
+        },
+        "water_quality_period_3": {
+          "ammonia_mg_L": {
+            "g20": 0.53,
+            "g40": 0.82,
+            "g60": 1.1
+          },
+          "nitrate_mg_L": {
+            "g20": 13.2,
+            "g40": 20.5,
+            "g60": 27.38
+          },
+          "note": "Column headers 'Ammonia (mg/L)' and 'Nitrate (mg/L)': the N form is not stated, so these are not scored."
+        },
+        "lettuce_yield_kg_m2": {
+          "g20": 8.38,
+          "g40": 11.19,
+          "g60": 14.51,
+          "note": "Table 8; 4,438.61 kg / 14.51 kg/m2 = 306 m2 (3 x 102), so the yield looks summed over three phases (our arithmetic). Not scored: lettuce has no yield model yet."
+        }
+      },
+      "quality_notes": [
+        "Table 8 fish production differs from Table 5 final biomass.",
+        "80 fish/m3 (abstract) vs 47 fish/m3 from the Methods numbers.",
+        "Table 6 lettuce, 60 g month 1 (529.84 kg) is identical to 20 g month 3.",
+        "Read through fetch summaries: check every number against the PDF before promotion."
+      ]
     }
   ],
   "scoring_choices_approval": {
