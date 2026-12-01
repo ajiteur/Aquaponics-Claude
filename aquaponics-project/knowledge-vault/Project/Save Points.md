@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-009 (2026-12-01)
+
+- **Commit:** `29f6742` on `main` (merge of PR #48), after PRs #46, #47 and #48.
+- **What it holds:** Batch 008 approvals as defaults (Karnataka LT-5 electricity ₹4.40 to ₹5.20/kWh, a Karnataka-only Bengaluru water slot ₹60 to ₹99/kL, the Dutch BTW rate list), a VAT/GST tag on every price with cost per kg shown with and without VAT, and the first held-out validation (Subramanian 2025, UAE: 3 of 6 metrics within 25%, UQ-020). Karnataka cost per kg 134 / 158 / 187 Rs (scenario estimate, not validated).
+- **Checks:** on `29f6742`: tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, vault export dry run 0 to write.
+- **Open at this point:** UQ-017 and UQ-020 (FCR at high ration and temperature), UQ-019, the phreeqc.dat check, India GST rates not recorded, NL fingerling and feed quotes, Karnataka fixed electricity charge, India fingerlings still a candidate, the truths export wording, every model still a candidate, and the Telangana rates gap.
+
 ### save-point-008 (2026-12-01)
 
 - **Commit:** `897df17` on `main` (merge of PR #45), after PRs #43, #44 and #45. Tag verified on GitHub.

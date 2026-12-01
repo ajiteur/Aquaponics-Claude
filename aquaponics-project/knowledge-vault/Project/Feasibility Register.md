@@ -2,7 +2,7 @@
 
 What the current evidence can support building now, and what is blocked and on what. Kept by the Gatekeeper. Hand-written, not generated.
 
-Last reviewed: 2026-11-25 (against `main` after PRs #1 to #7)
+Last reviewed: 2026-12-01 (against `main` at `29f6742`, save-point-009, plus open PR #50). The farm go/no-go is shelved (Ajit, 2026-11-25); the goal is the strongest simulation for the Netherlands and India.
 
 Status key: **Buildable now** = canon and tests support it. **Buildable with labels** = allowed only as a labelled scenario estimate. **Blocked** = missing evidence or input; don't build it as fact.
 
@@ -10,43 +10,43 @@ Status key: **Buildable now** = canon and tests support it. **Buildable with lab
 
 | Item | Why it's supported |
 |---|---|
-| Daily simulation with direct feed input (Mode A) | Current MVP baseline; integrity check and tests pass. |
-| TAN-N load and NH3 fraction as chemistry context | Water-chemistry truths (pH and temperature drive NH3 share). Context only, not fish safety. |
-| Aeration and dry-solids context (P1.5) | MVP baseline. Context only, not aeration adequacy or solids-removal capacity. |
-| Basil grown to a 28-day harvest, calibrated to UVI | Accepted UVI facts: 8 plants/m², 28 days, 2.0 kg/m² batch and 1.8 kg/m² staggered per harvest (CROP_0001 to CROP_0004). Output is harvested cut mass, labelled scenario estimate. |
-| Feed + electricity cost pressure (P2a) | MVP baseline. Selected costs only, not total operating cost. |
-| Obsidian truths export, one note per truth, with a Reliability section | PRs #2 and #7; dry run matches the JSON. |
+| Daily simulation with direct feed input (Mode A), TAN-N/NH3 context, aeration and dry-solids context (P1.5), feed + electricity cost pressure (P2a) | MVP baseline; tests and the integrity check pass. Context only: not fish safety, aeration adequacy, solids-removal capacity or total operating cost. |
+| Basil grown to a 28-day harvest, calibrated to UVI | Accepted UVI facts CROP_0001 to CROP_0004. Output is harvested cut mass, labelled scenario estimate. |
+| Component catalog and configurator for the Netherlands and four Indian states | PRs #15, #29, #32, #47: every part role has an NL and an India price (or a written reason), every price carries its market and a VAT/GST tag, and a test shows a new country needs data only. |
+| Side-by-side swaps and trade-off report | PR #29 (`compare_swaps.py`, Learnings/Swap Trade-offs). |
+| Cost sensitivity report | PR #39 onward: ranks which inputs move cost per kg in NL and Karnataka. |
+| Obsidian truths export with Reliability and Approval sections, generated Source Register and open-questions log | PRs #2, #7, and #50 (in review). |
 
 ## Buildable with labels (scenario estimate, not validated)
 
+Every model below is a candidate. Done in the Progress Tracker means built, not validated.
+
 | Item | Condition |
 |---|---|
-| Basil revenue range | Built (PRs #3 and #5). Price and saleability inputs are research-pack values still pending Ajit's approval, and the canonical `pricing_models.json` prices are all `todo`. Ranges only. |
-| Biofilm nitrification capacity | Built in PR #6 as a candidate model: SRAC 454 raft capacity (E4, medium) with TAN, pH, temperature and DO limits. It runs about ten times above trickling-filter and RBC biofilm rates. That is the largest open question, so it waits for Ajit's review. |
-| Basil score in coupled aquaponic loops | Built in PR #6 as a candidate: preferred pH 5.8 to 7.6. The 6.2 to 6.9 band is a low-confidence assumption, and above pH 7.6 there is no evidence. |
-| Basil at UVI feed ratio (81.4 g/day/m²) | With the candidate nitrification model, TAN settles near 2 mg/L and basil reaches about 2.0 kg/m². That TAN is above the NMSU guidance of under 1 mg/L, so it is not a fish-safety result. |
-| Unit economics example | The `variable_cost_per_saleable_kg` (6.8) and `fixed_batch_cost` (500.0) are constructed placeholders. Any output that uses them must say so. |
+| Cost per kg by market, with and without VAT | Karnataka ₹134 / ₹158 / ₹187 per kg after Batch 008 (KERC LT-5 electricity, BWSSB water). NL fingerling and feed prices are weak (single seller, no quote); Karnataka fixed electricity charge not counted; India GST rates not recorded, so India's VAT view uses prices as listed. Ranges only. |
+| Basil revenue range | Bangalore price ₹100-250/kg approved (Batch 001). Ranges only; never total revenue or profitability as fact. |
+| Biofilm nitrification and nitrate sinks | Candidate models (SRAC 454 raft capacity; calibrated residual nitrate loss). The residual loss is calibrated at UVI's feed ratio only. |
+| Heating and climate, fish growth and feed | Candidates (PR #30). In-sample validation: 0 of 10 scored metrics fail, 3 reported unscored (Batch 005 wording). Held out (Subramanian 2025): 3 of 6 within 25%; fish gain is underpredicted at high ration and in cool water (UQ-017, UQ-020). |
+| pH and alkalinity buffer | Candidate, opt-in (PR #37). Which alkalinity returns to credit is UQ-019 (Ajit's call). The carbonate constants still need checking against phreeqc.dat. |
+| Grow lights and light-loss factor | PRs #43 to #45. Light-loss 0.86 to 0.91 (SLM_0005) approved for scenario use, low confidence, one trial. |
 
 ## Blocked
 
 | Item | Blocked on |
 |---|---|
-| Fish-safe stocking or feed rate | Fish safety is a blocked claim (AGENTS.md 1B). The nitrification model is still a candidate, and nitrite and organic-carbon effects aren't modelled. |
-| Nitrate balance and basil yield at low fish load | Uptake is growth-based and nitrate sinks are modelled (candidates). The residual loss is a fixed fraction calibrated at UVI's feed ratio; whether it holds at much lower feed is not known. |
-| Feed-protein TAN | Both basil scenarios have feed protein set to null, so TAN per gram of feed uses the 30 mg/g scenario placeholder. |
-| Standing basil biomass over time | `average_biomass_g` still grows at a fixed 4 g per plant per day. Only harvested cut mass is calibrated. |
-| `saleable_harvest_mass_kg` | Needs observed output or a reviewed manual value approved by Ajit for that scope. The UVI papers don't quantify culled mass. |
-| Revenue, margin, payback, break-even as fact | Blocked by AGENTS.md. Allowed only as labelled scenario estimates (AGENTS.md 1C). |
-| Farm go/no-go for Ajit's site | Needs Ajit's inputs: location, scale, budget, energy and heating costs, local basil prices, labour. Farm inputs thread is gathering them. |
-| CAPEX, labour, channel terms | All canonical records are `todo` with null values. |
-| Batch basil at UVI scale without deficiencies | CROP_0006: UVI found batch production unsustainable with its fish output. |
-| Lettuce and tilapia growth to harvest | Tilapia growth model is in review (PR #30). After the measured temperature curve it is within 10 to 25 percent at 23.5 to 25 °C (UQ-013, candidate fix). No lettuce crop-cycle calibration yet. |
-| Basil yield at densities or light levels other than UVI's | Candidate density and DLI responses are in review (PR #30), but Savidov is still +68 percent and Knaus +30 to +441 percent (UQ-014). |
+| Fish safety, aeration adequacy, oxygen-transfer or solids-removal capacity | Blocked claims (AGENTS.md 1B). |
+| `saleable_harvest_mass_kg` | Needs observed output or a reviewed manual value approved by Ajit for that scope. |
+| Revenue, margin, payback, break-even, viability as fact | Blocked by AGENTS.md; scenario estimates only (1C). |
+| Validated model | Only one held-out farm, and it fails 3 of 6 metrics. Needs more held-out farms, especially basil and an NL or India site. |
+| Karnataka basil yield under local light | No Bengaluru radiation data in the repo, so light-limited yield is not modelled for Karnataka. |
+| Telangana state rates | The MIDH PDF can't be downloaded from here (needs an Indian network). |
+| Firm NL fingerling and feed prices | Need a supplier quote (second-biggest NL lever, about 8%). |
+| Feed-protein TAN, standing basil biomass over time, lettuce crop-cycle calibration | Carried from the 2026-11-25 review; not re-checked in this pass. |
 
 ## Evidence notes from review
 
+- PR #50 backfills tier, confidence reason and corroboration for the 47 oldest truths (34 corroborated, 13 single source, 9 candidates lowered from high to medium confidence; no status changes). Two accepted truths rest on one source (CORE_0012, WARN_0001); see Approval Batch 009.
 - The UVI yield values 2.0, 1.8 and 0.6 kg/m² are in the Basil corroboration report in the repo. The other UVI values (8 plants/m², 28 days, annual yields, 81.4 and 99.6 g/day/m² feed) came from a web read of the primary papers, which are not stored in the repo. Ajit approved them on 2026-11-24 (UTC).
-- None of the 53 existing truths records a source tier, a confidence reason or corroboration yet. Their notes now show "not recorded" under Reliability. Backfilling those fields is a follow-up canon pass, with each fact staying as it is until then.
 - The basil anchor conditions use one stated assumption: air temperature equals water temperature at the 26.5 °C midpoint. It is calibration only, not a measured value.
 
 ## Related Notes
