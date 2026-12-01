@@ -2,12 +2,14 @@
 fact_id: "PROV_CORE_0004"
 domain: "biology"
 type: "process"
-confidence: "high"
+confidence: "medium"
 status: "provisional"
 source_id: "nelson_pade_ph_blog"
-source_tier: null
+source_tier: "tier_3"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/provisional_core_candidates.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -28,10 +30,17 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_3
 - Source gate: conditional (source_conditional)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: medium. Reason: Tier 3 source; SRAC 454 (NITR_0004: practically stops below pH 6.0) and Tyson 2008 (PHB_0006) agree on the direction. Confidence lowered from high to medium on 2026-12-01.
+- Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`, `tyson_2008_hortscience_43_719`
+- Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
+- Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim); canon truth PHB_0006 (Tyson 2008: nitrification about four times faster at pH 8 than pH 6).
+- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

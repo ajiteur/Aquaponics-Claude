@@ -5,9 +5,11 @@ type: "parameter"
 confidence: "high"
 status: "accepted"
 source_id: "rakocy_2004_uvi_tilapia_basil_acta_hort_648"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/crop_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - biology
@@ -32,10 +34,18 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: high. Reason: Primary UVI measurement (Tier 1). SRAC 454 (same research group, separate publication) gives about 11,000 lb basil a year; over UVI's 214 m2 of rafts that is about 23 kg/m2 (our arithmetic), matching the staggered figure.
+- Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
+- Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
+- Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim).
+- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6
 
 ## Related Notes
 

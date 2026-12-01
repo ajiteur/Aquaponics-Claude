@@ -8,6 +8,8 @@ source_id: "abd_el_hack_2022_ijb"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (Read through a peer-reviewed review and a Tier 3 trade summary; primary tables not read.)
 - Confidence: low. Reason: No numbers read from the primary papers; the directions conflict.
 - Corroboration: conflicting; `abd_el_hack_2022_ijb`, `azaza_2008`, `mirea_2013`, `workagegn_2014`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

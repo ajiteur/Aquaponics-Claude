@@ -8,6 +8,8 @@ source_id: "zappernick_2022_techno_economic"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/unit_economics_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - business
@@ -37,6 +39,13 @@ tags:
 - Source gate: trusted (peer_reviewed_journal)
 - Confidence: medium. Reason: Peer-reviewed; the abstract and methods were read verbatim, later results only through a summary.
 - Corroboration: corroborated; `tokunaga_2015_hawaii_aquaponics_economics`
+- Cross-check: Labour as a top driver agrees with Tokunaga et al.; the harvest rate is much slower than the Hawaii task table implies.
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: truth UE_0005 (medium confidence, Tier 1-2 corroborated)
+- Record: Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)
 
 ## Related Notes
 

@@ -8,6 +8,8 @@ source_id: "delphy_wur_2020_edepot_565382"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (Trial report; a climate-cell condition, not a commercial setpoint.)
 - Confidence: medium. Reason: Absence of evidence from a targeted search, not proof none exists.
 - Corroboration: single_source; `delphy_wur_2020_edepot_565382`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

@@ -8,6 +8,8 @@ source_id: "midh_hmneh_cost_norms_2018_19"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (official_norms_but_old_and_regional)
 - Confidence: low. Reason: Norms are subsidy ceilings, not quotes; the plains norm for 2026 was not read.
 - Corroboration: corroborated; `nhb_cost_norms_2008`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

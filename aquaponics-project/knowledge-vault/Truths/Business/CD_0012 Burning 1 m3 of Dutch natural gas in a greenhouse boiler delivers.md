@@ -8,6 +8,8 @@ source_id: "kema_2012_kas_energiebron_heat_pumps"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - business
@@ -36,6 +38,12 @@ tags:
 - Source gate: conditional (kema_value_read_through_summary)
 - Confidence: medium. Reason: Two Tier 2 sources within 2%; the KEMA figure was not read verbatim.
 - Corroboration: corroborated; `glastuinbouw_nl_bax_heat_pump`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth CD_0012 (B2: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

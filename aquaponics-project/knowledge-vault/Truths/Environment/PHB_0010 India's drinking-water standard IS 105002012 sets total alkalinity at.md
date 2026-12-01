@@ -8,6 +8,8 @@ source_id: "bis_is_10500_2012"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (National standard.)
 - Confidence: high. Reason: Official text, Tables 1 and 2.
 - Corroboration: single_source; `bis_is_10500_2012`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

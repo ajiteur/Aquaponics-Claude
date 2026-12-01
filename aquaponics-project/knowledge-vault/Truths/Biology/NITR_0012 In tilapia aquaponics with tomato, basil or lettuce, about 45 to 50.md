@@ -8,6 +8,8 @@ source_id: "yang_kim_2020_j_clean_prod_274_122619"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (E3 peer-reviewed journal with DOI; abstract only, read via FAO AGRIS.)
 - Confidence: medium. Reason: Peer-reviewed mass balance, but only the abstract was read and ranges span three crops. Scale and feed rate not known.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

@@ -8,6 +8,8 @@ source_id: "srac_454_rakocy_masser_losordo_aquaponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - system_design
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: Extension fact sheet by UVI's lead researcher. It does not say at what TAN level this applies, or whether plant ammonium uptake is included. Cross-check: Consistent with UVI's statement that the raft gives adequate biofiltration at the design feed ratio; about 10x higher per m2 than trickling-filter and RBC biofilm rates, which are not directly comparable.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

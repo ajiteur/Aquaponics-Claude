@@ -8,6 +8,8 @@ source_id: "heidemann_bailey_2015_uvi_economics"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (derived_share_from_one_system)
 - Confidence: low. Reason: Derived share; 'other parts' is not itemised.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

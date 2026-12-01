@@ -8,6 +8,8 @@ source_id: "imd_bengaluru_climatological_table_1991_2020"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - environment
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Official IMD table.)
 - Confidence: high. Reason: Direct read; reproduced exactly by a Wikipedia template citing IMD.
 - Corroboration: corroborated; `imd_bengaluru_climatological_table_1991_2020`, `wikipedia_bengaluru_weather_box_mirror`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth HEAT_0002 (C1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

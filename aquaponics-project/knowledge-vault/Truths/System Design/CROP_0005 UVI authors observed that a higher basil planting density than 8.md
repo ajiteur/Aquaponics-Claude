@@ -5,9 +5,11 @@ type: "guidance"
 confidence: "medium"
 status: "accepted"
 source_id: "rakocy_2004_uvi_tilapia_basil_acta_hort_648"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/crop_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - system_design
@@ -32,10 +34,17 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
-- Confidence: medium. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: medium. Reason: Author observation in one Tier 1 paper; no second source.
+- Corroboration: single_source
+- Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6
 
 ## Related Notes
 

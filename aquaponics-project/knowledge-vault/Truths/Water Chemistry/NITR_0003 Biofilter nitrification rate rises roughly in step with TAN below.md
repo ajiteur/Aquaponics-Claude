@@ -8,6 +8,8 @@ source_id: "losordo_delong_guerdat_2015_gaa_advocate"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -36,6 +38,10 @@ tags:
 - Source gate: conditional (source level E1 host summarising E2 textbook; direct_quote; context partial)
 - Confidence: low. Reason: Industry magazine article by recognised RAS engineers, drawn from a Woodhead textbook chapter. Generic RAS, not aquaponics.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

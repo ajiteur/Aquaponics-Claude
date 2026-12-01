@@ -8,6 +8,8 @@ source_id: "rakocy_ista6_uvi_update"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (Measured means and ranges from the operator.)
 - Confidence: medium. Reason: Measured, but from one system.
 - Corroboration: single_source; `rakocy_ista6_uvi_update`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

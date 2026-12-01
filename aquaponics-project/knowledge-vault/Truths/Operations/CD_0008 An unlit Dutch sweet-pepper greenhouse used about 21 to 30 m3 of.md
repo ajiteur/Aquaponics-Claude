@@ -8,6 +8,8 @@ source_id: "wecr_2017_070_greenhouse_quickscan"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - operations
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (modelled_values_for_another_crop)
 - Confidence: low. Reason: Not basil: used in the configurator only as a transferred heating range.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

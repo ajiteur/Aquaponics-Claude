@@ -8,6 +8,8 @@ source_id: "uvi_ista6_rakocy_2004"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -34,6 +36,12 @@ tags:
 - Source gate: trusted (UVI developers.)
 - Confidence: high. Reason: SRAC 282 (32 to 40 percent finishing feed) and NCRAC 114 (28 to 32 percent above 40 g) agree.
 - Corroboration: corroborated; `uvi_ista6_rakocy_2004`, `uvi_design_operation`, `srac_282`, `ncrac_114`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth FISH_0007 (D1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

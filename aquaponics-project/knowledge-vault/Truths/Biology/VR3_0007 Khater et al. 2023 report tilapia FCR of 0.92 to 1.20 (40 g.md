@@ -8,6 +8,8 @@ source_id: "khater_2023_sci_rep"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (Peer-reviewed, but the fish results table was read through a fetch summary and feed intake is missing.)
 - Confidence: low. Reason: Below the Tier 1 range (1.4 to 1.8) and UVI's 1.71 to 1.92 with no stated reason.
 - Corroboration: conflicting; `khater_2023_sci_rep`, `srac_282`, `fao_tp_589`, `rakocy_2004_tilapia_basil`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

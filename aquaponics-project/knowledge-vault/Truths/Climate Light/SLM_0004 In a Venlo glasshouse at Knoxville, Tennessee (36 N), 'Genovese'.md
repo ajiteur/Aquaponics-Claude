@@ -8,6 +8,8 @@ source_id: "hammock_kopsell_sams_2023_basil_supplemental_light"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/site_model_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-30"
 tags:
   - truth
   - climate_light
@@ -18,7 +20,7 @@ tags:
 
 > In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese' basil given 100 umol/m2/s of supplemental LED or HPS light for 3 to 24 h a day over four seasons (natural DLI 6.9 to 13.9 mol/m2/d by season) did not always out-yield the unlit control: the authors report that 'some SL treatments had lower yields than the non-supplemented NL control'.
 
-**Candidate truth.** Not yet approved (`single_source_approved_for_scenario_use`).
+**Candidate truth, approved for scenario use.** Approved by Ajit on 2026-11-30. It stays a candidate until it is accepted as a truth (`single_source_approved_for_scenario_use`).
 
 ## Context
 
@@ -40,6 +42,12 @@ tags:
 - Source gate: trusted (Peer-reviewed university greenhouse trial.)
 - Confidence: medium. Reason: Treatments and natural DLI read from the paper text; per-treatment yield changes were only read from a summary of Table 7, so they are not recorded here. One site, one cultivar, a red-blue LED spectrum and night-time lamp timing (lamps started 1 h before sunset), so it may not transfer to full-spectrum daytime top-up.
 - Corroboration: single_source; `hammock_kopsell_sams_2023_basil_supplemental_light`
+
+## Approval
+
+- Approved for scenario use only, still a candidate. Approved by Ajit on 2026-11-30.
+- Scope: truth SLM_0004 for scenario use (caveat on grow-light results); stays provisional as a single source (AGENTS.md 6A) until a second Tier 1 or 2 source corroborates it
+- Record: Ajit's 'Sounds good' to the grow-lights summary (PR #43), project chat 2026-11-30 19:08 Europe/Amsterdam
 
 ## Related Notes
 

@@ -5,9 +5,11 @@ type: "process"
 confidence: "high"
 status: "accepted"
 source_id: "osu_nitrification_media_bed_hla_6729"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/atomic_facts_core.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -26,10 +28,17 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: high. Reason: Tier 1 extension; SRAC 454 says bacteria convert ammonia to nitrite and then to nitrate, and FAO TP 589 (CORE_0009) agrees.
+- Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
+- Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
+- Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim).
+- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+
+## Approval
+
+- Accepted before approvals were recorded per truth: who and when are not recorded.
 
 ## Related Notes
 

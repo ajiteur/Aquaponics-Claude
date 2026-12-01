@@ -8,6 +8,8 @@ source_id: "srac_454_rakocy_masser_losordo_aquaponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -34,6 +36,12 @@ tags:
 - Source gate: trusted (E4 university extension; direct quotes.)
 - Confidence: medium. Reason: Two UVI-authored sources agree on mechanism and direction. No denitrification rate is given by either.
 - Corroboration: corroborated; `uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth NITR_0010 (medium confidence, Tier 1 corroborated)
+- Record: Approval Batch 002, approved as recommended (thread message 2026-11-26 01:33 Europe/Amsterdam)
 
 ## Related Notes
 

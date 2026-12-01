@@ -8,6 +8,8 @@ source_id: "hamad_2024_aquaculture_590_741038"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: trusted (Peer-reviewed physiology study.)
 - Confidence: medium. Reason: Lab respirometry only; growth effects not measured.
 - Corroboration: single_source; `hamad_2024_aquaculture_590_741038`, `srac_452`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

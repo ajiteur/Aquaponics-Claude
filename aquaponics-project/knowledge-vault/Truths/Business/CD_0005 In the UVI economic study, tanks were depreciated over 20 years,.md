@@ -8,6 +8,8 @@ source_id: "heidemann_bailey_2015_uvi_economics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -38,6 +40,10 @@ tags:
 - Source gate: trusted (university_extension_case_study)
 - Confidence: medium. Reason: Itemised table, but a draft and depreciation lives are accounting choices, not durability tests.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

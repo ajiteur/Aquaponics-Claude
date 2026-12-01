@@ -8,6 +8,8 @@ source_id: "knaus_appelbaum_palm_2018_aacl"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (Open-access peer-reviewed, low-impact journal.)
 - Confidence: low. Reason: Large spread (SD 86 percent of the mean); the pH attribution is the authors' view, not a controlled test.
 - Corroboration: single_source; `knaus_appelbaum_palm_2018_aacl`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

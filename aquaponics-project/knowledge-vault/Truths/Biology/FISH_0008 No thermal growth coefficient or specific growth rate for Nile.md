@@ -8,6 +8,8 @@ source_id: "none"
 source_tier: "tier_3"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -36,6 +38,10 @@ tags:
 - Source gate: conditional (Absence from a targeted search.)
 - Confidence: medium. Reason: Candidate papers (Azaza et al. 2008) were behind bot checks.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 
