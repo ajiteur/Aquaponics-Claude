@@ -393,6 +393,50 @@ def khater_case(rec: dict) -> dict:
     }
 
 
+def subramanian_case(rec: dict) -> dict:
+    """Held-out check: fish gain and FCR from the printed feed intake at three rations.
+
+    Model gain = feed eaten x f_T / FCR, so with near-constant water temperature the
+    result does not depend on the trial length, which the paper does not print.
+    """
+    i, o = rec["inputs"], rec["observed"]
+    model = fish_growth.load_model()
+    fcr_default = model["feed_conversion_ratio"]["simulation_default"]
+    metrics, flat_fcr = [], {}
+    for key in ("g20", "g40", "g60"):
+        temp = i["water_temperature_c_by_treatment_derived"][key]
+        f_t = fish_growth.temperature_factor(temp, model)
+        intake = i["feed_intake_g_per_fish"][key]
+        gain = fish_growth.daily_gain_kg(intake, temp, model)  # g in, g out (linear)
+        ration = key[1:]
+        metrics.append(metric(f"fish_gain_g_per_fish_from_printed_intake_{ration}g_m2", gain, o["fish_gain_g_per_fish"][key],
+                              f"intake {intake} g/fish at {temp} C; f_T {f_t:.3f}; FCR {fcr_default} / f_T"))
+        metrics.append(metric(f"fcr_{ration}g_m2", fcr_default / f_t, o["fcr"][key], f"model FCR = {fcr_default} / f_T({temp} C)"))
+        flat = intake / fcr_default
+        flat_fcr[f"{ration}g_m2"] = {"gain_g_per_fish": round(flat, 1),
+                                     "error_fraction": round(flat / o["fish_gain_g_per_fish"][key] - 1, 3)}
+    g = o["fish_gain_g_per_fish"]
+    fi = i["feed_intake_g_per_fish"]
+    slope = (g["g60"] - g["g20"]) / (fi["g60"] - fi["g20"])
+    return {
+        "system_id": rec["system_id"],
+        "validation_split": rec.get("validation_split", "held_out"),
+        "assumptions": [
+            "Feed intake per fish (Table 5) is taken as eaten; the paper reports it as intake.",
+            "Water temperature is the mean of the three period means in Table 3 (22.2 to 22.6 C); the model is run at that constant temperature.",
+            "Tables read through a fetch summary (low confidence); the trial length is not printed, and the scored metrics do not need it.",
+            "Nothing in the model was changed for this system (held out).",
+        ],
+        "sensitivity": {
+            "gain_if_cool_water_lowers_intake_not_conversion_fcr_1_7": flat_fcr,
+            "observed_marginal_fcr_20_to_60_g_m2": round(1 / slope, 2),
+            "observed_feed_not_converted_g_per_fish": round(fi["g20"] - g["g20"] / slope, 1),
+            "note": "Arithmetic on the printed rations only (not fitted into the model): extra feed between the 20 and 60 g rations converted at about FCR 1.5, and about 130 g of feed per fish went to upkeep over the trial. A fixed FCR (current model) misses this ration effect. See UQ-017 and UQ-020.",
+        },
+        "metrics": metrics,
+    }
+
+
 def build() -> dict:
     obs = {r["system_id"]: r for r in json.loads(OBS_PATH.read_text(encoding="utf-8"))["records"]}
     base = json.loads(BASE_SCENARIO.read_text(encoding="utf-8"))
@@ -400,7 +444,10 @@ def build() -> dict:
         knaus_case(obs["knaus_2018_rostock_tilapia"], base),
         savidov_case(obs["savidov_2005_alberta_basil"], base),
         khater_case(obs["khater_2023_benha_tilapia_lettuce"]),
+        subramanian_case(obs["subramanian_2025_al_ain_tilapia_lettuce"]),
     ]
+    for c in cases:
+        c.setdefault("validation_split", obs[c["system_id"]].get("validation_split", "tuned_against"))
     failures = [
         f"{c['system_id']}: {m['metric']} ({m['error_fraction']:+.0%})"
         for c in cases for m in c["metrics"] if m["scored"] and m["within_25_percent"] is False
@@ -410,12 +457,23 @@ def build() -> dict:
         for c in cases for m in c["metrics"] if not m["scored"]
     ]
     scored = [m for c in cases for m in c["metrics"] if m["scored"]]
+    by_split = {}
+    for split in ("tuned_against", "held_out"):
+        ms = [(c, m) for c in cases if c["validation_split"] == split for m in c["metrics"] if m["scored"]]
+        by_split[split] = {
+            "systems": sorted({c["system_id"] for c, _ in ms}),
+            "scored_metric_count": len(ms),
+            "within_25_percent": sum(1 for _, m in ms if m["within_25_percent"]),
+            "failures": [f"{c['system_id']}: {m['metric']} ({m['error_fraction']:+.0%})" for c, m in ms if m["within_25_percent"] is False],
+        }
     return {
         "estimate_status": "scenario_estimate",
         "label": "scenario estimate, not validated",
         "fail_threshold_abs_error_fraction": FAIL_THRESHOLD,
         "cases": cases,
         "scored_metric_count": len(scored),
+        "score_by_split": by_split,
+        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning; this is the out-of-sample score.",
         "failures": failures,
         "excluded_from_score": excluded,
         "ph_buffer_checks": {"uvi_base_use": uvi_base_check(base)},
@@ -431,6 +489,8 @@ def main() -> None:
         for m in case["metrics"]:
             print(f"  {m['metric']}: model {m['model']} vs {m['observed']} -> {m['error_fraction']}")
     print(f"Failures ({len(results['failures'])} of {results['scored_metric_count']} scored):", *results["failures"], sep="\n  ")
+    for split, v in results["score_by_split"].items():
+        print(f"{split}: {v['within_25_percent']} of {v['scored_metric_count']} within 25 percent")
     print("Reported, not scored:", *results["excluded_from_score"], sep="\n  ")
     for case in results["cases"]:
         for label, run in case.get("ph_free", {}).get("runs", {}).items():

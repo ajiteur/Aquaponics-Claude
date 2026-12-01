@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Score validation in two parts, tuned and held out
+
+- **Report the validation score separately for farms the model was adjusted after ("tuned against") and farms added after it was frozen ("held out").** Why: all three earlier farms were used to fix the model, so their pass rate cannot show whether the sim predicts new farms. Held-out farms are never used to tune; once a held-out farm leads to a model change, it moves to "tuned against" and a new farm takes its place. Proposed by Claude, pending Ajit's review.
+- **Do not change the fish model on the first held-out miss.** Why: one Tier 2 source with internal inconsistencies, read through a fetch summary. Logged as UQ-017 evidence and new ticket UQ-020 instead. Proposed by Claude.
+
 ## 2026-12-01: Approval Batch 008
 
 - **Approve Batch 008 as recommended.** Approved for scenario use: Karnataka electricity ₹4.40 to ₹5.20/kWh (LT-5 tariff, medium confidence; replaces the Batch 001 range, kept as prior approval), Bengaluru water ₹60 to ₹99/kL for Karnataka builds (medium confidence), and the Dutch BTW rate list (21% standard, 9% food and water, feed and seeds 21% from 2025). India fingerlings ₹2 to ₹4 stay a candidate. Decided by Ajit (23:14 Europe/Amsterdam).

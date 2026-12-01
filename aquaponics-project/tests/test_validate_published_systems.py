@@ -19,6 +19,11 @@ class ObservationRecordTests(unittest.TestCase):
             self.assertIn(rec["source_metadata"]["source_tier"], ("tier_1", "tier_2", "tier_3"))
             for key in ("source_gate", "confidence", "confidence_reason", "corroboration"):
                 self.assertIn(key, rec["review_metadata"], rec["system_id"])
+            self.assertIn(rec["validation_split"], ("tuned_against", "held_out"))
+
+    def test_at_least_one_held_out_system(self):
+        data = json.loads(vps.OBS_PATH.read_text(encoding="utf-8"))
+        self.assertTrue(any(r["validation_split"] == "held_out" for r in data["records"]))
 
 
 class MetricTests(unittest.TestCase):
@@ -56,12 +61,29 @@ class CommittedResultTests(unittest.TestCase):
     def test_results_file_is_labelled_and_lists_failures(self):
         results = json.loads(vps.RESULTS_PATH.read_text(encoding="utf-8"))
         self.assertEqual(results["estimate_status"], "scenario_estimate")
-        self.assertEqual(len(results["cases"]), 3)
+        self.assertEqual(len(results["cases"]), 4)
         flagged = [
             f"{c['system_id']}: {m['metric']}"
             for c in results["cases"] for m in c["metrics"] if m["scored"] and m["within_25_percent"] is False
         ]
         self.assertEqual(len(flagged), len(results["failures"]))
+
+    def test_score_is_split_into_tuned_and_held_out(self):
+        results = json.loads(vps.RESULTS_PATH.read_text(encoding="utf-8"))
+        splits = results["score_by_split"]
+        self.assertEqual(set(splits), {"tuned_against", "held_out"})
+        self.assertEqual(sum(v["scored_metric_count"] for v in splits.values()), results["scored_metric_count"])
+        self.assertEqual(sum(len(v["failures"]) for v in splits.values()), len(results["failures"]))
+        self.assertGreater(splits["held_out"]["scored_metric_count"], 0)
+
+    def test_held_out_gain_uses_printed_intake(self):
+        data = json.loads(vps.OBS_PATH.read_text(encoding="utf-8"))
+        rec = next(r for r in data["records"] if r["system_id"] == "subramanian_2025_al_ain_tilapia_lettuce")
+        case = vps.subramanian_case(rec)
+        self.assertEqual(case["validation_split"], "held_out")
+        self.assertEqual(len(case["metrics"]), 6)
+        gain60 = next(m for m in case["metrics"] if m["metric"].endswith("_60g_m2") and m["metric"].startswith("fish_gain"))
+        self.assertAlmostEqual(gain60["observed"], 682.93)
 
     def test_ph_free_runs_are_reported_not_scored(self):
         results = json.loads(vps.RESULTS_PATH.read_text(encoding="utf-8"))
