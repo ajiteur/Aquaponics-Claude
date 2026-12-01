@@ -2,6 +2,16 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-12-01: First held-out check, tilapia growth on a farm the model never saw (scenario estimate, not validated)
+
+Until now every validation farm (Knaus, Savidov, Khater) was also used to adjust the model, so "0 of 10 off by more than 25%" is an in-sample score: it shows the model can be fitted, not that it predicts. The report now splits the score into **tuned against** and **held out**. The first held-out farm is Subramanian et al. 2025 (UAE greenhouse, Nile tilapia + lettuce rafts, three feed rations, 22.2 to 22.6 °C; Tier 2, low confidence, tables read through a fetch summary). Nothing in the model was changed for it.
+
+- **Held-out score: 3 of 6 within 25%.** At the low ration the model is close (gain -9%, FCR +10%). At the high ration it is well off: gain -30% (478 vs 683 g per fish) and FCR +43% (2.39 vs 1.67). Gain and FCR come from the same feed numbers, so this is really 3 independent checks, of which 1 passes cleanly.
+- **Why it misses: two simple rules, both too simple.** (1) The model makes cool water worsen feed conversion (FCR = 1.7 / temperature factor). This farm converted feed at 1.67 at 22.6 °C, normal for warm water. If cool water only lowers how much fish eat, the high-ration gain is within 2%. That leans one way on the open question UQ-017. (2) The model converts every gram of feed at one rate. This farm shows that is wrong: FCR was 2.25, 1.95 and 1.67 from low to high ration, because a fixed share of feed goes to upkeep (about 130 g per fish over the trial; extra feed converted at about 1.5). New ticket UQ-020.
+- **What it means for the sim:** fish growth and feed cost per kg of fish are least reliable in cool water and at low feeding, which is exactly the Netherlands case without heating. Warm-water results (India, heated NL) are not affected by this finding.
+- **Not changed yet:** one low-confidence source is not enough to change the model. The fix needs a sourced tilapia upkeep ration by size and temperature, and the paper's tables checked by hand.
+- **Still not scorable:** lettuce yield (no lettuce yield model) and this farm's ammonia and nitrate (the paper does not say whether they are as N).
+
 ## 2026-11-30: Light lost between the lamps and the crop (scenario estimate, not validated)
 
 The grow-light model now counts only the share of lamp photons that lands on the growing area: candidate design rule `lamp_photon_utilisation_fraction` 0.86 to 0.91 (truth SLM_0005, low confidence; 0.86 in the high-cost case, 0.91 in the low-cost case). Fixtures and lamp electricity are sized on canopy light ÷ utilisation; yield is unchanged. Rerun of `run.bat lighting_basil_nl` (100 m² NL basil, Lumatek 600 W), mid case:

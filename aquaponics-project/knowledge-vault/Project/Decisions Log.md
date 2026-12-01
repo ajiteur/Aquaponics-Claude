@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Score validation in two parts, tuned and held out
+
+- **Report the validation score separately for farms the model was adjusted after ("tuned against") and farms added after it was frozen ("held out").** Why: all three earlier farms were used to fix the model, so their pass rate cannot show whether the sim predicts new farms. Held-out farms are never used to tune; once a held-out farm leads to a model change, it moves to "tuned against" and a new farm takes its place. Proposed by Claude, pending Ajit's review.
+- **Do not change the fish model on the first held-out miss.** Why: one Tier 2 source with internal inconsistencies, read through a fetch summary. Logged as UQ-017 evidence and new ticket UQ-020 instead. Proposed by Claude.
+
 ## 2026-12-01: Light-loss value approved
 
 - **Approve the light-loss value 0.86 to 0.91 (SLM_0005, `lamp_photon_utilisation_fraction`) for scenario use.** It stays provisional and low confidence because it rests on one trial (AGENTS.md 6A). Why use a low-confidence value: leaving it out means assuming 100% of lamp light reaches the crop, which is known to be too high; a sourced range with its confidence shown is closer to reality, and results show the range. Decided by Ajit ("Then lets go ahead with it", 22:25 Europe/Amsterdam).
