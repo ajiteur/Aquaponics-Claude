@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Light-loss value approved
+
+- **Approve the light-loss value 0.86 to 0.91 (SLM_0005, `lamp_photon_utilisation_fraction`) for scenario use.** It stays provisional and low confidence because it rests on one trial (AGENTS.md 6A). Why use a low-confidence value: leaving it out means assuming 100% of lamp light reaches the crop, which is known to be too high; a sourced range with its confidence shown is closer to reality, and results show the range. Decided by Ajit ("Then lets go ahead with it", 22:25 Europe/Amsterdam).
+
 ## 2026-11-30: Light lost between lamps and crop
 
 - **Size grow lights on the photons that reach the growing area, using a candidate utilisation of 0.86 to 0.91 (SLM_0005).** Why: the Gatekeeper's review of PR #43 found the model assumed every lamp photon reaches the crop, which understates lamp power and cost. The range is our arithmetic on one Wageningen trial (rated versus measured intensity above the crop); Nelson and Bugbee 2014 agree that above 90% is achievable in large narrow-aisle houses. Low confidence, single source, so it stays a candidate until Ajit approves it. A build can override it. Asked by Ajit ("Yes please" to the follow-up); value proposed by Claude, pending Ajit's review.

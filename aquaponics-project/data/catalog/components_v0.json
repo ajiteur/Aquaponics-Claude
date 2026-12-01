@@ -891,8 +891,14 @@
         "note": "The numeric range is from Katzin et al. 2020 only; Nelson and Bugbee 2014 supports the high end (above 0.90 is achievable in large narrow-aisle houses) without a number of its own."
       },
       "status": "candidate",
-      "approval_status": "candidate_pending_user_review",
-      "used_by": "site_models.supplemental_lighting (fixture count and lamp electricity) and scripts/lighting_sweep.py"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "site_models.supplemental_lighting (fixture count and lamp electricity) and scripts/lighting_sweep.py",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-01",
+        "scope": "lamp_photon_utilisation_fraction 0.86-0.91 (truth SLM_0005), scenario use only; stays a low-confidence, single-source provisional value (AGENTS.md 6A)",
+        "record": "Ajit's 'Then lets go ahead with it' after asking whether a low-confidence value should be used, project chat 2026-12-01 22:25 Europe/Amsterdam"
+      }
     }
   },
   "components": [
