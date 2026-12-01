@@ -5779,7 +5779,13 @@
       },
       "read_date": "2026-12-01",
       "status": "candidate",
-      "approval_status": "pending_batch_008"
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-01",
+        "scope": "B8.4 Netherlands BTW rate list, scenario use only",
+        "record": "Approval Batch 008, approved as recommended (project chat 2026-12-01 23:14 Europe/Amsterdam)"
+      }
     },
     "india": {
       "tax_name": "GST",
