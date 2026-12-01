@@ -1,8 +1,0 @@
-{
-  "label": "Cost sensitivity, Karnataka polyhouse build with Batch 008 candidate prices",
-  "_how_to_edit": "build_file points at a configurator run; edit that build, not this file.",
-  "sensitivity": {
-    "build_file": "runs/configure_basil_dwc_karnataka_batch008.json",
-    "top": 10
-  }
-}

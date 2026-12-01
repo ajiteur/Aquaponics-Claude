@@ -137,9 +137,10 @@ def collect_inputs(catalog: Any, build: dict, components: list[dict]) -> list[In
                 rate if isinstance(rate, dict) else None, running_ov)
 
     # Running inputs priced for this region (feed, fingerlings, seed, water, gas, heat demand, ...)
-    for (input_id, reg), item in sorted(catalog.running.items()):
-        if reg != region:
-            continue
+    # A location's own value (locations[<id>].running_inputs) replaces the region's catalog value.
+    loc_running = loc.get("running_inputs") or {}
+    region_items = {input_id: item for (input_id, reg), item in catalog.running.items() if reg == region}
+    for input_id, item in sorted({**region_items, **loc_running}.items()):
         add(f"running.{input_id}", item.get("label") or input_id.replace("_", " "), "running input",
             item.get("unit"), item, "value", item, running_ov, input_id)
 

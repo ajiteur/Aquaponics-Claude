@@ -743,10 +743,17 @@ def cost_component(comp: dict, drivers: dict, case: str, power_price: float | No
     return line
 
 
+def location_running(catalog: Catalog, build: dict) -> dict:
+    """Running inputs priced for the build's location (state or city), keyed by input_id."""
+    return (catalog.locations.get(build.get("location")) or {}).get("running_inputs") or {}
+
+
 def running_value(catalog: Catalog, input_id: str, region: str, case: str, build: dict,
                   gaps: set | None = None) -> tuple[float | None, dict | None]:
     overrides = build.get("running_overrides", {})
-    item = catalog.running.get((input_id, region))
+    # A location can hold its own value for a running input (a city water tariff, say), which wins
+    # over the region's catalog value: locations[<id>].running_inputs[<input_id>].
+    item = location_running(catalog, build).get(input_id) or catalog.running.get((input_id, region))
     # Only prices carry VAT: a catalog input with a currency, or an override for one.
     is_price = (item is not None and item.get("currency_code") is not None) or "price" in input_id
     if input_id in overrides:
@@ -1186,9 +1193,13 @@ def market_check(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         if cp is not None:
             check("component", comp["component_id"], cp.get("market"), comp.get("currency_code"))
     overrides = build.get("running_overrides", {})
+    loc_running = location_running(catalog, build)
     for (input_id, region), item in sorted(catalog.running.items()):
-        if region == build["region"] and input_id not in overrides:
+        if region == build["region"] and input_id not in overrides and input_id not in loc_running:
             check("running_input", input_id, item.get("market"), item.get("currency_code"))
+    for input_id, item in sorted(loc_running.items()):
+        if input_id not in overrides:
+            check("running_input", f"{input_id} (location {build['location']})", item.get("market"), item.get("currency_code"))
     for key in ("wage_per_hour", "electricity_per_kwh"):
         rate = loc.get(key)
         if isinstance(rate, dict) and key not in overrides:
