@@ -159,7 +159,7 @@
       "type": "observation",
       "confidence": "low",
       "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "provisional_reason": "single_source_approved_for_scenario_use",
       "context": {
         "location": "Bleiswijk-type Dutch trial greenhouse compartments (Wageningen University & Research)",
         "structure": "Venlo glass greenhouse compartments, ceiling-hung top-lights",
@@ -187,7 +187,13 @@
             "nelson_bugbee_2014_greenhouse_lighting"
           ]
         },
-        "used_by": "catalog design rule lamp_photon_utilisation_fraction (0.86-0.91), used by site_models.supplemental_lighting"
+        "used_by": "catalog design rule lamp_photon_utilisation_fraction (0.86-0.91), used by site_models.supplemental_lighting",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-01",
+          "scope": "lamp_photon_utilisation_fraction 0.86-0.91 (truth SLM_0005), scenario use only; stays a low-confidence, single-source provisional value (AGENTS.md 6A)",
+          "record": "Ajit's 'Then lets go ahead with it' after asking whether a low-confidence value should be used, project chat 2026-12-01 22:25 Europe/Amsterdam"
+        }
       },
       "added_date_local": "2026-11-30"
     }
