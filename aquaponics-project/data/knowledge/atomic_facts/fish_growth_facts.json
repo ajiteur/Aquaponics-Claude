@@ -341,6 +341,111 @@
         }
       },
       "added_date_local": "2026-11-26"
+    },
+    {
+      "fact_id": "FISH_0010",
+      "statement": "In the FAO bioenergetic growth model for Nile tilapia, growth is food assimilated for growth (b(1 - a) = 0.7108 x 0.9441) minus fasting catabolism; temperature scales food consumption and catabolism (catabolism rises by exp(0.0288 per C)), not the conversion terms b and a.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_009",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "fertilised and fed earthen ponds (Honduras), model calibration"
+      },
+      "source_metadata": {
+        "source_id": "fao_w5268e_annex3",
+        "section_id": "Annex 3, Table A3.1, Eq. A3.5-A3.6",
+        "source_type": "fao_technical_paper",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical paper; model by Bolte, Nath and Ernst 1995.",
+        "confidence_reason": "Published model parameters read from the FAO page (equation images unreadable, terms quoted in text). Pond-calibrated; the structure (temperature on intake and upkeep) agrees with Mirea 2013 and Hamed 2024 on conversion, but Workagegn 2014 and Azaza 2008 disagree.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "fao_w5268e_annex3",
+            "mirea_2013",
+            "hamed_2024_bmc_vet_res",
+            "workagegn_2014",
+            "azaza_2008"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-01"
+    },
+    {
+      "fact_id": "FISH_0011",
+      "statement": "Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80 percent of satiation needed about 1.1 to 1.7 g feed per kg^0.8 body weight per day just for upkeep (our arithmetic on Table 2); maintenance energy was 56 to 62 kJ ME per kg^0.8 per day at 28 C.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_009",
+      "context": {
+        "species": "Nile tilapia, male GMT",
+        "system": "200 L aquaria on one recirculation system, purified fat or starch diets"
+      },
+      "source_metadata": {
+        "source_id": "schrama_2012_bjn",
+        "section_id": "Table 2; Results and Discussion",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "British Journal of Nutrition, measured balance trial.",
+        "confidence_reason": "Table 2 and the maintenance energy read verbatim, but the g feed upkeep is our two-point arithmetic, the feed basis is probably dry matter, and aquaponic and pond sources imply higher apparent upkeep.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "schrama_2012_bjn"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-01"
+    },
+    {
+      "fact_id": "FISH_0012",
+      "statement": "Feed conversion of Nile tilapia improves as intake rises from restricted rations: in Konnert 2022 (63 g start, 27.6 C) FCR fell linearly with digestible protein intake, and in Schrama 2012 the 80 percent of satiation ration converted better than the 30 percent ration (FGR 0.83 vs 0.99 and 0.91 vs 1.16).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_009",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "lab tanks on recirculation, restricted feeding"
+      },
+      "source_metadata": {
+        "source_id": "konnert_2022_animal",
+        "section_id": "Table 4",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed balance trials.",
+        "confidence_reason": "Two independent Tier 2 trials agree on direction; Subramanian 2025 aquaponics (low confidence) also shows FCR 2.25 to 1.67 from low to high ration. Chowdhury 2011 (MSc thesis, summary only) shows FCR worsening near and above full ration, so the effect holds below appetite only.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "konnert_2022_animal",
+            "schrama_2012_bjn",
+            "subramanian_2025_front_sustain_food_syst"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-01"
     }
   ]
 }

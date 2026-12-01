@@ -1,9 +1,18 @@
 """Tilapia growth from feed, FCR and water temperature.
 
-Candidate model, pending review (Batch 003). Canon is the "growth_feed_model" block
-of data/knowledge/species/fish/tilapia.json:
+Candidate model, pending review. Canon is the "growth_feed_model" block of
+data/knowledge/species/fish/tilapia.json. Two structures are kept:
 
-    daily gain (kg) = feed offered (kg) x f_T(water temperature) / FCR
+    intake_limited_maintenance (default, candidate from 2026-12-01, UQ-017 and UQ-020):
+        eaten  = min(feed offered, intake capacity)
+        intake capacity = SRAC 282 high band (% body weight) x f_T(water temperature)
+        upkeep = m x (W kg)^0.8 x exp(s x (T - 28))
+        gain   = (eaten - upkeep) / marginal FCR
+    fcr_over_temperature (legacy, Batch 003, kept for sensitivity):
+        daily gain (kg) = feed offered (kg) x f_T(water temperature) / FCR
+
+In the default, cool water lowers how much the fish can eat, not how well they convert
+what they eat; a fixed upkeep makes small rations convert worse.
 
 f_T is piecewise linear through sourced points (feeding stops near 17 C, one third of
 optimum growth at 22 C, full rate 27 to 32 C, zero at the bioenergetic-model Tmax).
@@ -53,8 +62,66 @@ def feeding_rate_pct(average_weight_g: float, model: dict, pick: str = "mid") ->
 
 
 def daily_gain_kg(feed_kg: float, water_temp_c: float, model: dict, fcr: float | None = None) -> float:
+    """Legacy structure (fcr_over_temperature): gain = feed x f_T / FCR."""
     fcr = fcr or model["feed_conversion_ratio"]["simulation_default"]
     return feed_kg * temperature_factor(water_temp_c, model) / fcr
+
+
+def structure(model: dict) -> str:
+    return model.get("structure", {}).get("simulation_default", "fcr_over_temperature")
+
+
+def maintenance_feed_g(average_weight_g: float, water_temp_c: float, model: dict, m_ref: float | None = None) -> float:
+    """Feed per fish per day that only covers upkeep (no gain)."""
+    rr = model["ration_response"]
+    m = rr["maintenance_feed"]["simulation_default_g_per_kg08_day"] if m_ref is None else m_ref
+    t = rr["maintenance_temperature_scaling"]
+    return m * (average_weight_g / 1000.0) ** rr["maintenance_feed"]["body_weight_exponent"] * math.exp(
+        t["s_per_c"] * (water_temp_c - t["reference_temp_c"]))
+
+
+def intake_capacity_g(average_weight_g: float, water_temp_c: float, model: dict) -> float:
+    """Most a fish eats per day: SRAC 282 high band at optimum, times f_T."""
+    pct = feeding_rate_pct(average_weight_g, model, model["ration_response"]["intake_capacity"]["size_table_pick"])
+    return average_weight_g * pct / 100.0 * temperature_factor(water_temp_c, model)
+
+
+def fish_day(feed_offered_g: float, average_weight_g: float, water_temp_c: float, model: dict,
+             m_ref: float | None = None, marginal_fcr: float | None = None, cap: bool = True) -> dict:
+    """One fish, one day, intake-limited structure. Grams in, grams out."""
+    rr = model["ration_response"]
+    fcr_m = marginal_fcr or rr["marginal_fcr"]["simulation_default"]
+    capacity = intake_capacity_g(average_weight_g, water_temp_c, model)
+    eaten = min(feed_offered_g, capacity) if cap else feed_offered_g
+    upkeep = maintenance_feed_g(average_weight_g, water_temp_c, model, m_ref)
+    return {
+        "eaten_g": eaten,
+        "uneaten_g": feed_offered_g - eaten,
+        "intake_capacity_g": capacity,
+        "maintenance_feed_g": upkeep,
+        "gain_g": (eaten - upkeep) / fcr_m,
+    }
+
+
+def batch_gain_kg(feed_kg: float, fish_count: int, average_weight_g: float, water_temp_c: float, model: dict,
+                  **kwargs) -> dict:
+    """Batch gain under the model's default structure; feed shared evenly across fish."""
+    if structure(model) != "intake_limited_maintenance":
+        return {"gain_kg": daily_gain_kg(feed_kg, water_temp_c, model), "eaten_kg": feed_kg, "uneaten_kg": 0.0,
+                "structure": "fcr_over_temperature"}
+    n = max(fish_count, 1)
+    d = fish_day(feed_kg * 1000.0 / n, average_weight_g, water_temp_c, model, **kwargs)
+    return {"gain_kg": d["gain_g"] * n / 1000.0, "eaten_kg": d["eaten_g"] * n / 1000.0,
+            "uneaten_kg": d["uneaten_g"] * n / 1000.0, "maintenance_feed_kg": d["maintenance_feed_g"] * n / 1000.0,
+            "structure": "intake_limited_maintenance"}
+
+
+def gain_g(feed_offered_g: float, average_weight_g: float, water_temp_c: float, model: dict,
+           legacy: bool = False, **kwargs) -> float:
+    if legacy or structure(model) != "intake_limited_maintenance":
+        return daily_gain_kg(feed_offered_g, water_temp_c, model, kwargs.get("fcr"))
+    kwargs.pop("fcr", None)
+    return fish_day(feed_offered_g, average_weight_g, water_temp_c, model, **kwargs)["gain_g"]
 
 
 def seasonal_temp_c(day: int, winter_c: float, summer_c: float, start_day_of_year: int = 0) -> float:
@@ -65,12 +132,27 @@ def seasonal_temp_c(day: int, winter_c: float, summer_c: float, start_day_of_yea
     return mid - amp * math.cos(2 * math.pi * (doy - 15) / 365.0)
 
 
-def grow_out(start_g: float, days: int, model: dict, temp_for_day, pick: str = "mid", fcr: float | None = None) -> float:
-    """Single-fish grow-out with feed from the size table. Returns final weight in g."""
+def grow_out(start_g: float, days: int, model: dict, temp_for_day, pick: str = "mid", fcr: float | None = None,
+             legacy: bool = False, feed_totals: dict | None = None) -> float:
+    """Single-fish grow-out with feed offered from the size table. Returns final weight in g.
+
+    Pass a dict as feed_totals to get offered and eaten feed (g) back.
+    """
     w = start_g
+    offered = eaten = 0.0
     for day in range(days):
         feed_g = w * feeding_rate_pct(w, model, pick) / 100.0
-        w += daily_gain_kg(feed_g, temp_for_day(day), model, fcr)
+        t = temp_for_day(day)
+        offered += feed_g
+        if legacy or structure(model) != "intake_limited_maintenance":
+            eaten += feed_g
+            w += daily_gain_kg(feed_g, t, model, fcr)
+        else:
+            d = fish_day(feed_g, w, t, model)
+            eaten += d["eaten_g"]
+            w += d["gain_g"]
+    if feed_totals is not None:
+        feed_totals.update({"offered_g": offered, "eaten_g": eaten})
     return w
 
 

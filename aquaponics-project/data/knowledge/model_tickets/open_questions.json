@@ -178,8 +178,9 @@
       "evidence_still_needed": "Measured FCR and feed intake by temperature for Nile tilapia above 30 g (Azaza 2008 and Mirea 2013 tables), to decide whether cool water lowers intake, conversion, or both. Until then the Khater FCR is reported but not scored.",
       "source_section": "Validation checkpoint 3, 2026-11-26",
       "priority": "medium",
-      "status": "open",
-      "new_evidence_2026_12_01": "Held-out check (Subramanian et al. 2025, UAE, Tier 2, low confidence): at 22.2 to 22.6 C the printed FCR is 1.67 at the highest ration, inside the Tier 1 range, while the model gives 2.39 (1.7 / f_T). With FCR held at 1.7 and only intake lowered by cool water, the model's gain at that ration is within 2 percent. This leans towards 'cool water lowers intake, not conversion', but it is one source read through a fetch summary, and the lower rations (FCR 1.95 and 2.25) show ration also matters (UQ-020). Not acted on: the model is unchanged."
+      "status": "model_changed_candidate",
+      "new_evidence_2026_12_01": "Held-out check (Subramanian et al. 2025, UAE, Tier 2, low confidence): at 22.2 to 22.6 C the printed FCR is 1.67 at the highest ration, inside the Tier 1 range, while the model gives 2.39 (1.7 / f_T). With FCR held at 1.7 and only intake lowered by cool water, the model's gain at that ration is within 2 percent. This leans towards 'cool water lowers intake, not conversion', but it is one source read through a fetch summary, and the lower rations (FCR 1.95 and 2.25) show ration also matters (UQ-020). Not acted on: the model is unchanged.",
+      "resolution_note": "2026-12-01 (fish growth pass): the default fish structure is now intake-limited (candidate, pending Batch 009): f_T scales how much a fish can eat (SRAC 282 high band x f_T), not how well it converts what it eats. Basis: FAO W5268E Annex 3 bioenergetic model for Nile tilapia (temperature acts on consumption and on fasting catabolism; b and a are temperature-free); Mirea 2013 abstract (20 to 30 C, FCR rose with temperature, growth not significantly lower at 20 and 24 C); Hamed 2024 (26 to 30 C fixed ration, no significant temperature effect on intake or FCR). Still conflicting: Workagegn 2014 (24 C worst feed use, Tier 3 summary) and Azaza 2008 (FCR better at 26 and 30 than 22 C, via review). The legacy rule (FCR = 1.7 / f_T) is kept as a sensitivity case. How far appetite falls in cool water is now UQ-021."
     },
     {
       "ticket_id": "UQ-018",
@@ -210,7 +211,19 @@
       "evidence_still_needed": "A Tier 1 or 2 maintenance-ration value for Nile tilapia by size and temperature (for example a bioenergetic model or a ration-level growth trial), and the Subramanian PDF tables checked by hand.",
       "source_section": "Held-out validation, 2026-12-01",
       "priority": "medium",
-      "status": "open"
+      "status": "model_changed_candidate",
+      "resolution_note": "2026-12-01 (fish growth pass): gain = (eaten - upkeep) / marginal FCR. Marginal FCR 1.5 (FAO W5268E 1 / b(1 - a) = 1.49, our arithmetic; Subramanian ration slope 1.5). Upkeep 1.4 g feed per kg^0.8 per day at 28 C (range 1.1 to 1.7, Schrama 2012 Table 2, our arithmetic), scaled with temperature by exp(0.0288 x (T - 28)) (FAO W5268E). Konnert 2022 corroborates FCR falling as intake rises. Higher apparent upkeep in ponds (FAO, about 6) and in Subramanian (about 4.7 at 28 C) is kept as a sensitivity case (4.7). Low confidence: one lab trial, purified diets."
+    },
+    {
+      "ticket_id": "UQ-021",
+      "topic": "tilapia_appetite_in_cool_water",
+      "issue": "The model caps intake at the SRAC 282 high band x f_T (about 2.1 percent of body weight per day above 75 g at 22 C). Subramanian 2025 printed intake equal to feed offered at 22 C: 7.65 g/fish/day for the 60 g ration (about 9 percent of body weight at stocking, about 3 percent on average) with FCR 1.67. The model eats 61 percent of that and underpredicts gain by 37 percent; with no cap it is within 3 percent.",
+      "why_unresolved": "Sources disagree on appetite at 20 to 24 C. Lower: Santos 2013 growth rate 0.67 of optimum at 22 C (used as f_T), FAO W5268E anabolism scalar 0.27 at 22.4 C, Workagegn 2014. Higher: Mirea 2013 (growth not significantly lower at 20 and 24 C), Subramanian 2025. No source measures satiation intake by temperature for Nile tilapia above 30 g in tanks. Subramanian is low confidence (fetch summary, Table 5 vs Table 8 mismatch, stocking density mismatch).",
+      "evidence_still_needed": "A satiation-fed Nile tilapia trial at 20 to 26 C with printed feed intake (for example Azaza 2008 Tables, Mirea 2013 full text, Workagegn 2014 full report); the Subramanian PDF Tables 5 and 8 checked by hand.",
+      "source_section": "Fish growth pass, 2026-12-01",
+      "priority": "high",
+      "status": "open",
+      "decision_pending": "Ajit: keep the appetite cap (cautious) or drop it above 17 C. The cap stays on by default until he decides; the no-cap case is in the validation sensitivity block."
     }
   ]
 }

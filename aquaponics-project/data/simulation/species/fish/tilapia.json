@@ -145,8 +145,144 @@
     "approval_batch": "pending_batch_003",
     "added_utc": "2026-11-26",
     "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
-    "equation_text": "daily_gain_kg = feed_offered_kg * f_T(water_temp) / FCR; optional feed_offered = biomass * feeding_rate_pct(size) / 100",
+    "equation_text": "Default (intake_limited_maintenance): eaten = min(feed offered, W x SRAC 282 high-band % / 100 x f_T(T)); upkeep = m x (W/1000)^0.8 x exp(s x (T - 28)); gain = (eaten - upkeep) / marginal FCR. Legacy (fcr_over_temperature, sensitivity only): daily_gain_kg = feed_offered_kg * f_T(water_temp) / FCR. Optional feed_offered = biomass * feeding_rate_pct(size) / 100.",
     "replaces": "simulate_day placeholder gain = feed / FCR * overall_fish_score * 0.8 (opt-in per scenario via feeding.growth_model)",
+    "structure": {
+      "simulation_default": "intake_limited_maintenance",
+      "options": [
+        "intake_limited_maintenance",
+        "fcr_over_temperature"
+      ],
+      "status": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_009",
+      "added_utc": "2026-12-01",
+      "reason": "Held-out validation (Subramanian 2025) and UQ-017/UQ-020: the legacy rule made cool water worsen conversion (FCR = 1.7 / f_T) and converted every gram of feed at one FCR. Sources on the mechanism put temperature on appetite and upkeep, not on how well eaten feed is converted (FAO W5268E bioenergetic model: temperature acts on consumption and fasting catabolism; Mirea 2013: FCR not worse at 20 and 24 C; Hamed 2024: no temperature effect on FCR at 26 to 30 C), and a fixed upkeep makes small rations convert worse (FAO W5268E; Schrama 2012; Konnert 2022).",
+      "conflicting_evidence": "Workagegn 2014 (Tier 3 summary: poorest feed use at 24 C) and Azaza 2008 (via review: FCR better at 26 and 30 C than at 22 C) point the other way; kept in UQ-017.",
+      "fcr_note": "feed_conversion_ratio (1.7, range 1.4 to 1.8) stays the sourced whole-cycle FCR. In the default structure it is an output to check against, not an input."
+    },
+    "ration_response": {
+      "status": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_009",
+      "added_utc": "2026-12-01",
+      "marginal_fcr": {
+        "simulation_default": 1.5,
+        "values_found": [
+          {
+            "value": 1.49,
+            "basis": "1 / (b x (1 - a)) with b = 0.7108 (assimilation efficiency) and a = 0.0559 (feeding catabolism) for Nile tilapia, FAO W5268E Annex 3 Table A3.1 (our arithmetic)",
+            "source_id": "fao_w5268e_annex3"
+          },
+          {
+            "value": 1.5,
+            "basis": "slope of gain on printed feed intake across the 20 and 60 g/m2 rations, Subramanian et al. 2025 Table 5 (our arithmetic, read through a fetch summary)",
+            "source_id": "subramanian_2025_front_sustain_food_syst"
+          }
+        ],
+        "meaning": "grams of feed per gram of extra gain once upkeep is covered (as-fed feed, wet fish)",
+        "context_split": "Schrama 2012 and Konnert 2022 lab diets give a marginal feed (dry matter) to gain ratio of about 0.73 to 0.77 (our arithmetic on Schrama Table 2) for 75 to 170 g fish on purified diets at 27.7 C. That is a different feed basis and diet and is not used for commercial pellets.",
+        "source_metadata": {
+          "source_tier": "tier_1",
+          "source_type": "fao_technical_paper"
+        },
+        "review_metadata": {
+          "source_gate": "trusted",
+          "source_gate_reason": "FAO technical paper parameter table for a published bioenergetic model (Bolte, Nath and Ernst 1995; calibrated on Nile tilapia ponds, Teichert-Coddington 1991); corroborated by one peer-reviewed aquaponic ration trial.",
+          "confidence": "medium",
+          "confidence_reason": "Two independent routes agree (1.49 and 1.5), but the FAO value is pond-calibrated and the Subramanian value is single-source, read through a fetch summary, low confidence. Equation images in the FAO annex were not readable; the b(1 - a) term is quoted in the text.",
+          "corroboration": {
+            "status": "corroborated",
+            "source_ids": [
+              "fao_w5268e_annex3",
+              "subramanian_2025_front_sustain_food_syst"
+            ]
+          }
+        }
+      },
+      "maintenance_feed": {
+        "simulation_default_g_per_kg08_day": 1.4,
+        "range_g_per_kg08_day": {
+          "min": 1.1,
+          "max": 1.7
+        },
+        "sensitivity_high_g_per_kg08_day": 4.7,
+        "body_weight_exponent": 0.8,
+        "reference_temp_c": 28.0,
+        "basis": "Schrama et al. 2012 Table 2 (75 to 170 g male GMT Nile tilapia, 27.7 C, 42 days): two ration levels per diet. Fat diet: feed 4.5 and 9.9, growth 4.6 and 12.0 g/kg^0.8/d gives upkeep 1.1; starch diet: feed 5.1 and 11.0, growth 4.4 and 12.1 gives upkeep 1.7 g feed/kg^0.8/d (feed intake at zero gain on a straight line through the two points, our arithmetic). Default is the midpoint (derived).",
+        "corroborating_values": [
+          "Schrama 2012 text: metabolisable energy for maintenance 56 to 62 kJ/kg^0.8/d at 28 C (digestible 62 to 67); a literature average for Nile tilapia of 61 kJ DE/kg^0.8/d.",
+          "UVI check (derived, not a source): with marginal FCR 1.5, upkeep 1.4 gives a whole-cycle FCR of about 1.6 at the SRAC 282 mid ration, inside the Tier 1 range 1.4 to 1.8."
+        ],
+        "context_split": "Higher apparent upkeep elsewhere: FAO W5268E pond model gives about 6 g feed/kg^0.8/d at 28 C for a 100 g fish (fasting catabolism / b(1 - a), our arithmetic; ponds with natural food); Subramanian 2025 implies about 4 at 22 C (about 4.7 at 28 C) from the feed not converted, which also includes any uneaten feed (low confidence). 4.7 is kept as the high sensitivity case.",
+        "source_metadata": {
+          "source_tier": "tier_2",
+          "source_type": "peer_reviewed_journal"
+        },
+        "review_metadata": {
+          "source_gate": "trusted",
+          "source_gate_reason": "British Journal of Nutrition, measured balance trial in a recirculation system; Table 2 read verbatim.",
+          "confidence": "low",
+          "confidence_reason": "One lab trial on purified diets with two ration points per diet; feed basis probably dry matter; aquaponic and pond sources imply a higher apparent upkeep (context split). The value matters most at small rations.",
+          "corroboration": {
+            "status": "single_source",
+            "source_ids": [
+              "schrama_2012_bjn"
+            ],
+            "note": "Order of magnitude agrees with Schrama's own MEm; FAO and Subramanian are higher, recorded as context split, not as contradiction."
+          }
+        }
+      },
+      "maintenance_temperature_scaling": {
+        "s_per_c": 0.0288,
+        "reference_temp_c": 28.0,
+        "equation": "upkeep(T) = upkeep(28 C) x exp(s x (T - 28)); FAO W5268E Eq. A3.6 k = kmin exp(s (T - Tmin)) rewritten around 28 C",
+        "source": "FAO W5268E Annex 3, Table A3.1, Nile tilapia temperature parameter for catabolism s = 0.0288 per C",
+        "source_metadata": {
+          "source_tier": "tier_1",
+          "source_type": "fao_technical_paper"
+        },
+        "review_metadata": {
+          "source_gate": "trusted",
+          "source_gate_reason": "FAO technical paper parameter table.",
+          "confidence": "low",
+          "confidence_reason": "Pond-calibrated fit; Schrama 2012 says temperature alters maintenance but gives no relation, and the cross-study points it cites (red tilapia 54 and 77 kJ/kg^0.8/d at 21 and 24 C, Nile 57 at 26 C) are not consistent with a single curve.",
+          "corroboration": {
+            "status": "single_source",
+            "source_ids": [
+              "fao_w5268e_annex3"
+            ]
+          }
+        }
+      },
+      "intake_capacity": {
+        "size_table_pick": "high",
+        "rule": "most a fish eats per day = SRAC 282 high band (% body weight) at optimum temperature, times f_T (temperature_response). Feed offered above this is reported as uneaten and does not grow fish (its nitrogen still enters the water).",
+        "basis": "SRAC 282 suggested feeding table (Tier 1, already canon) upper bound as an appetite proxy; f_T (Santos 2013 growth-rate ratio) applied to appetite rather than to conversion, following the FAO W5268E structure in which temperature scales consumption.",
+        "cross_check": "Tran-Duy et al. satiation 16.0 g/kg^0.8/d at 28 C (cited by Schrama 2012): 2.5 percent body weight at 100 g, 1.4 percent at 500 g; SRAC high band 3 percent above 75 g. FAO anabolism scalar at 22.4 C is 0.27 (steeper than f_T 0.70).",
+        "review_metadata": {
+          "source_gate": "conditional",
+          "source_gate_reason": "Both inputs are canon, but using the feeding table's upper end as appetite, and f_T as an appetite ratio, are our assumptions.",
+          "confidence": "low",
+          "confidence_reason": "No source measures satiation intake by temperature for Nile tilapia above 30 g in tanks. Subramanian 2025 printed intake (about 3 percent body weight per day at 22 C, 9 percent at stocking for the 60 g ration) is above this cap (contradiction ticket UQ-021).",
+          "corroboration": {
+            "status": "conflicting",
+            "source_ids": [
+              "srac_282",
+              "santos_mareco_silva_2013",
+              "fao_w5268e_annex3",
+              "subramanian_2025_front_sustain_food_syst"
+            ]
+          }
+        }
+      },
+      "sources": {
+        "fao_w5268e_annex3": "https://www.fao.org/4/w5268e/W5268E09.htm",
+        "schrama_2012_bjn": "Schrama, Saravanan, Geurden, Heinsbroek, Kaushik and Verreth 2012, British Journal of Nutrition 108:277-289, doi 10.1017/S0007114511005654",
+        "konnert_2022_animal": "Konnert et al. 2022, Animal 16:100494 (edepot.wur.nl/568030): FCR fell linearly with digestible protein intake (Table 4), no optimum inside the tested range",
+        "subramanian_2025_front_sustain_food_syst": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1681782/full",
+        "mirea_2013": "https://www.uaiasi.ro/firaa/en/journal/vol-60/Catalina_Mirea2.html (abstract only)",
+        "hamed_2024_bmc_vet_res": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11571909 (Table 3; FCR column does not equal TFI/TWG, check the PDF)"
+      }
+    },
     "feed_conversion_ratio": {
       "simulation_default": 1.7,
       "range": {
@@ -393,12 +529,15 @@
       "FCR by fish size not found.",
       "No upper temperature where growth stops.",
       "Water-quality stress (DO, NH3) on growth not modelled in this candidate; the old fish score is reported but not applied.",
-      "No sex, strain or density effect."
+      "No sex, strain or density effect.",
+      "No measured satiation intake by temperature for Nile tilapia above 30 g in tanks (intake capacity uses the SRAC 282 high band x f_T as a proxy).",
+      "Maintenance feed for commercial pellets in aquaponics not measured; lab value used with a high sensitivity case.",
+      "Overfeeding above appetite: feed waste is reported as uneaten, but Chowdhury 2011 (MSc thesis) shows FCR worsening at rations near and above the target, which the cap only approximates."
     ]
   },
   "runtime_sync": {
     "scope": "species",
-    "generated_at_utc": "2026-11-26T04:20:18Z",
+    "generated_at_utc": "2026-12-01T22:29:32Z",
     "canonical_source": "data/knowledge/species/fish/tilapia.json",
     "runtime_target": "data/simulation/species/fish/tilapia.json",
     "ownership": "data/knowledge is canonical; data/simulation is a derived runtime mirror."
