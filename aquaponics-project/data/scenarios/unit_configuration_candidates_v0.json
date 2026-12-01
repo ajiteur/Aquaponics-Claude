@@ -377,7 +377,17 @@
           "high": 2025
         },
         "price_year_basis": "stated_in_source",
-        "price_year_note": "CBS non-household 500-2,000 MWh/yr band, 2024 H1 to 2025 H2 (research pack)"
+        "price_year_note": "CBS non-household 500-2,000 MWh/yr band, 2024 H1 to 2025 H2 (research pack)",
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "other_taxes_included": [
+            "energy_tax",
+            "network_charges"
+          ],
+          "note": "CBS: including VAT and tax."
+        }
       },
       "basil_saleability_rate": {
         "low": 0.85,
@@ -505,27 +515,50 @@
         "price_year_note": "wage order valid 1 Apr 2025 to 31 Mar 2026"
       },
       "electricity_per_kwh": {
-        "low": 3.45,
-        "high": 7.1,
+        "low": 4.4,
+        "high": 5.2,
         "origin": "sourced_candidate",
-        "source": "Low: LT-4c private horticultural nurseries Rs 3.45/kWh (electricbill.in aggregator). High: LT-3a commercial Rs 7.10/kWh (KERC review order, PTI via ThePrint, 4 Mar 2026)",
-        "source_tier": "grey_literature",
-        "confidence": "low",
-        "confidence_reason": "No primary KERC order read; aggregator and news values conflict for LT-3a and LT-5; aquaponics tariff category unknown",
-        "excluded": "fixed charges (about Rs 165-235 per kW or HP per month)",
+        "tariff_category": "LT-5 (industrial): the KERC schedule lists aquaculture, prawn culture, green houses and hatcheries under LT-5; loads of 50 kW / 67 HP and above move to HT-2(a).",
+        "source": "Low: KERC Tariff Order 2025 (27 Mar 2025), LT-5 energy charge 440 paise/kWh for FY2026-27 (Hukeri RECS tariff sheet reproducing Annexure-2). High: KERC review order of 3 Mar 2026, LT-5 Rs 5.20/unit (PTI via ThePrint, 4 Mar 2026), start date not stated.",
+        "source_tier": "tier_2",
+        "source_gate": "conditional",
+        "source_gate_reason": "Licensed co-operative's tariff sheet reproducing the KERC order (Tier 2); high end from PTI news on the review order (Tier 3).",
+        "confidence": "medium",
+        "confidence_reason": "Category now known from the tariff schedule; the exact current rate depends on when the March 2026 review order applies. HRECS LT-3(a) 7.00 vs PTI 7.10 fits the reported 10 paise rise.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kerc_tariff_order_2025_via_hrecs",
+            "pti_theprint_kerc_review_2026_03_04"
+          ]
+        },
+        "excluded": "fixed charge Rs 150 per HP per month (or Rs 200 per kW on the optional demand-based tariff), electricity tax, fuel-cost adjustment",
         "approval_status": "approved",
         "approval": {
           "approved_by": "Ajit",
-          "approved_date_local": "2026-11-25",
-          "scope": "B5 Karnataka electricity_per_kwh, scenario use only, low confidence",
-          "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
+          "approved_date_local": "2026-12-01",
+          "scope": "B8.1 Karnataka electricity_per_kwh (LT-5), scenario use only, medium confidence",
+          "record": "Approval Batch 008, approved as recommended (project chat 23:14 Europe/Amsterdam)"
         },
         "price_year": {
-          "low": null,
+          "low": 2026,
           "high": 2026
         },
         "price_year_basis": "stated_in_source",
-        "price_year_note": "low end from an undated aggregator; high end KERC review order reported 4 Mar 2026"
+        "price_year_note": "FY2026-27 schedule of the 2025 order; March 2026 review order",
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Tariff energy charge; whether any tax sits in it is not recorded (electricity tax and fixed charges are billed on top)."
+        },
+        "supersedes": "Rs 3.45-7.10 (Batch 001: LT-4c nursery aggregator vs LT-3a commercial guess)",
+        "prior_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-25",
+          "scope": "B5 Karnataka electricity_per_kwh 3.45-7.10, scenario use only, low confidence",
+          "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
+        }
       },
       "currency_code": "INR",
       "eur_per_currency_unit_for_comparison": {
@@ -571,7 +604,65 @@
         "confidence_reason": "operator assumption, not measured"
       },
       "provenance_note": "Copied from the Farm inputs thread file india_state_location_inputs_v0.json (project files, 2026-11-25). Values are candidates; see that file for full caveats.",
-      "label": "Karnataka at Ajit's Bangalore price read (INR 100-250/kg, depends on processed, fresh or organic)"
+      "label": "Karnataka at Ajit's Bangalore price read (INR 100-250/kg, depends on processed, fresh or organic)",
+      "running_inputs": {
+        "water_price_per_m3": {
+          "input_id": "water_price_per_m3",
+          "unit": "INR/m3",
+          "value": {
+            "low": 60.0,
+            "high": 99.0
+          },
+          "price_basis": "Bengaluru BWSSB non-domestic tariff from 10 Apr 2025, per kL by monthly slab: 0-10 kL 60; 10-25 kL 70; 25-50 kL 80; 50-75 kL 95; 75-100 kL 98; above 100 kL 99. Sewerage/sanitary charges and the 3% April 2026 rise not included.",
+          "source_ids": [
+            "citizenmatters_bwssb_2025_05_02",
+            "southfirst_bwssb_2025_04_10",
+            "deccanherald_bwssb_2025_04_10"
+          ],
+          "urls": [
+            "https://citizenmatters.in/?p=84384",
+            "https://thesouthfirst.com/karnataka/water-gets-dearer-in-bengaluru-bwssb-announces-price-hike-effective-10-april/"
+          ],
+          "source_tier": "tier_3",
+          "source_gate": "conditional",
+          "source_gate_reason": "News reports (Tier 3); the BWSSB notification itself was not read.",
+          "confidence": "medium",
+          "confidence_reason": "Citizen Matters prints old and new rupee rates per kL; the per-slab rises match South First and Deccan Herald. A borewell farm pays no tariff.",
+          "corroboration": {
+            "status": "corroborated",
+            "source_ids": [
+              "citizenmatters_bwssb_2025_05_02",
+              "southfirst_bwssb_2025_04_10",
+              "deccanherald_bwssb_2025_04_10"
+            ]
+          },
+          "currency_code": "INR",
+          "market": {
+            "region": "india",
+            "currency_code": "INR",
+            "price_year": {
+              "low": 2025,
+              "high": 2025
+            },
+            "price_year_basis": "stated_in_source",
+            "place": "Bengaluru (BWSSB), Karnataka"
+          },
+          "tax": {
+            "vat_included": null,
+            "vat_rate": null,
+            "vat_rate_basis": null,
+            "note": "BWSSB tariff; GST treatment not recorded."
+          },
+          "approval_status": "approved",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "B8.2 Bengaluru water_price_per_m3 for Karnataka builds, scenario use only, medium confidence",
+            "record": "Approval Batch 008, approved as recommended (project chat 23:14 Europe/Amsterdam)"
+          },
+          "replaces_for_this_location": "catalog India slot (Chennai CMWSSB Rs 99-163/kL), which other Indian locations keep"
+        }
+      }
     },
     "tamil_nadu": {
       "wage_per_hour": {
@@ -887,20 +978,44 @@
         "price_year_note": "wage order valid 1 Apr 2025 to 31 Mar 2026"
       },
       "electricity_per_kwh": {
-        "low": 3.45,
-        "high": 7.1,
+        "low": 4.4,
+        "high": 5.2,
         "origin": "sourced_candidate",
-        "source": "Low: LT-4c private horticultural nurseries Rs 3.45/kWh (electricbill.in aggregator). High: LT-3a commercial Rs 7.10/kWh (KERC review order, PTI via ThePrint, 4 Mar 2026)",
-        "source_tier": "grey_literature",
-        "confidence": "low",
-        "confidence_reason": "No primary KERC order read; aggregator and news values conflict for LT-3a and LT-5; aquaponics tariff category unknown",
-        "excluded": "fixed charges (about Rs 165-235 per kW or HP per month)",
+        "tariff_category": "LT-5 (industrial): the KERC schedule lists aquaculture, prawn culture, green houses and hatcheries under LT-5; loads of 50 kW / 67 HP and above move to HT-2(a).",
+        "source": "Low: KERC Tariff Order 2025 (27 Mar 2025), LT-5 energy charge 440 paise/kWh for FY2026-27 (Hukeri RECS tariff sheet reproducing Annexure-2). High: KERC review order of 3 Mar 2026, LT-5 Rs 5.20/unit (PTI via ThePrint, 4 Mar 2026), start date not stated.",
+        "source_tier": "tier_2",
+        "source_gate": "conditional",
+        "source_gate_reason": "Licensed co-operative's tariff sheet reproducing the KERC order (Tier 2); high end from PTI news on the review order (Tier 3).",
+        "confidence": "medium",
+        "confidence_reason": "Category now known from the tariff schedule; the exact current rate depends on when the March 2026 review order applies. HRECS LT-3(a) 7.00 vs PTI 7.10 fits the reported 10 paise rise.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kerc_tariff_order_2025_via_hrecs",
+            "pti_theprint_kerc_review_2026_03_04"
+          ]
+        },
+        "excluded": "fixed charge Rs 150 per HP per month (or Rs 200 per kW on the optional demand-based tariff), electricity tax, fuel-cost adjustment",
+        "approval_status": "approved",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-01",
+          "scope": "B8.1 Karnataka electricity_per_kwh (LT-5), scenario use only, medium confidence",
+          "record": "Approval Batch 008, approved as recommended (project chat 23:14 Europe/Amsterdam)"
+        },
         "price_year": {
-          "low": null,
+          "low": 2026,
           "high": 2026
         },
         "price_year_basis": "stated_in_source",
-        "price_year_note": "low end from an undated aggregator; high end KERC review order reported 4 Mar 2026"
+        "price_year_note": "FY2026-27 schedule of the 2025 order; March 2026 review order",
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Tariff energy charge; whether any tax sits in it is not recorded (electricity tax and fixed charges are billed on top)."
+        },
+        "supersedes": "Rs 3.45-7.10 (Batch 001: LT-4c nursery aggregator vs LT-3a commercial guess)"
       },
       "currency_code": "INR",
       "eur_per_currency_unit_for_comparison": {
@@ -944,7 +1059,65 @@
         "confidence_reason": "operator assumption, not measured"
       },
       "provenance_note": "Copied from the Farm inputs thread file india_state_location_inputs_v0.json (project files, 2026-11-25). Values are candidates; see that file for full caveats.",
-      "label": "Sensitivity case: Karnataka at the Bengaluru B2B listing prices (INR 65-180/kg)"
+      "label": "Sensitivity case: Karnataka at the Bengaluru B2B listing prices (INR 65-180/kg)",
+      "running_inputs": {
+        "water_price_per_m3": {
+          "input_id": "water_price_per_m3",
+          "unit": "INR/m3",
+          "value": {
+            "low": 60.0,
+            "high": 99.0
+          },
+          "price_basis": "Bengaluru BWSSB non-domestic tariff from 10 Apr 2025, per kL by monthly slab: 0-10 kL 60; 10-25 kL 70; 25-50 kL 80; 50-75 kL 95; 75-100 kL 98; above 100 kL 99. Sewerage/sanitary charges and the 3% April 2026 rise not included.",
+          "source_ids": [
+            "citizenmatters_bwssb_2025_05_02",
+            "southfirst_bwssb_2025_04_10",
+            "deccanherald_bwssb_2025_04_10"
+          ],
+          "urls": [
+            "https://citizenmatters.in/?p=84384",
+            "https://thesouthfirst.com/karnataka/water-gets-dearer-in-bengaluru-bwssb-announces-price-hike-effective-10-april/"
+          ],
+          "source_tier": "tier_3",
+          "source_gate": "conditional",
+          "source_gate_reason": "News reports (Tier 3); the BWSSB notification itself was not read.",
+          "confidence": "medium",
+          "confidence_reason": "Citizen Matters prints old and new rupee rates per kL; the per-slab rises match South First and Deccan Herald. A borewell farm pays no tariff.",
+          "corroboration": {
+            "status": "corroborated",
+            "source_ids": [
+              "citizenmatters_bwssb_2025_05_02",
+              "southfirst_bwssb_2025_04_10",
+              "deccanherald_bwssb_2025_04_10"
+            ]
+          },
+          "currency_code": "INR",
+          "market": {
+            "region": "india",
+            "currency_code": "INR",
+            "price_year": {
+              "low": 2025,
+              "high": 2025
+            },
+            "price_year_basis": "stated_in_source",
+            "place": "Bengaluru (BWSSB), Karnataka"
+          },
+          "tax": {
+            "vat_included": null,
+            "vat_rate": null,
+            "vat_rate_basis": null,
+            "note": "BWSSB tariff; GST treatment not recorded."
+          },
+          "approval_status": "approved",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "B8.2 Bengaluru water_price_per_m3 for Karnataka builds, scenario use only, medium confidence",
+            "record": "Approval Batch 008, approved as recommended (project chat 23:14 Europe/Amsterdam)"
+          },
+          "replaces_for_this_location": "catalog India slot (Chennai CMWSSB Rs 99-163/kL), which other Indian locations keep"
+        }
+      }
     }
   }
 }

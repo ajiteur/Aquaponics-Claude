@@ -433,12 +433,12 @@
       },
       "fan_pad_confidence": "low",
       "electricity_cost_inr_m2_yr_if_run_every_day": {
-        "low": 157,
-        "high": 389
+        "low": 201,
+        "high": 285
       },
       "electricity_tariff_inr_kwh": {
-        "low": 3.45,
-        "high": 7.1,
+        "low": 4.4,
+        "high": 5.2,
         "basis": "Karnataka electricity_per_kwh in data/scenarios/unit_configuration_candidates_v0.json (Batch 001 approved for scenario use only, low confidence; fixed charges excluded)"
       }
     }
