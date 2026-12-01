@@ -107,6 +107,44 @@ def pick(rng: dict | None, case: str, favourable: str | None) -> float | None:
     return good if case == "low_cost" else bad
 
 
+TAX_VIEWS = ("as_listed", "incl_vat", "excl_vat")
+TAX_VIEW_NOTES = {
+    "as_listed": "every price as its source lists it (some with VAT/GST, some without)",
+    "incl_vat": "every price with VAT/GST, as a buyer who cannot reclaim it pays",
+    "excl_vat": "every price without VAT/GST, as a VAT/GST-registered business that reclaims it pays",
+}
+
+
+def apply_tax(rng: dict | None, tax: dict | None, build: dict | None, label: str, gaps: set | None) -> dict | None:
+    """Put a price on the build's tax view (build['tax_view']; 'as_listed' by default, which changes nothing).
+
+    A price carries a tax tag: {vat_included: true | false | null, vat_rate: fraction | null, ...}.
+    VAT here means any value-added or goods-and-services tax (BTW, GST). Only VAT is moved; other
+    taxes stay as listed (see the tag's other_taxes_included). A price whose tag does not say
+    whether VAT is in it, or at what rate, is used as listed and reported as a tax gap.
+    """
+    view = (build or {}).get("tax_view", "as_listed")
+    if rng is None or view == "as_listed":
+        return rng
+    tax = tax or {}
+    if tax.get("vat_applicable") is False:
+        return rng
+    inc = tax.get("vat_included")
+    if inc is None:
+        if gaps is not None:
+            gaps.add(f"tax: VAT basis not recorded for {label}, used as listed")
+        return rng
+    if (view == "excl_vat") != bool(inc):
+        return rng
+    rate = tax.get("vat_rate")
+    if rate is None:
+        if gaps is not None:
+            gaps.add(f"tax: VAT rate not recorded for {label}, used as listed")
+        return rng
+    f = 1.0 / (1.0 + float(rate)) if inc else 1.0 + float(rate)
+    return {**rng, "low": float(rng["low"]) * f, "high": float(rng["high"]) * f}
+
+
 def r(x: float | None, nd: int = 2) -> float | None:
     return None if x is None else round(x, nd)
 
@@ -657,7 +695,9 @@ def duty_hours(comp: dict, build: dict | None) -> float | None:
 def cost_component(comp: dict, drivers: dict, case: str, power_price: float | None, gaps: set,
                    build: dict | None = None) -> dict:
     qty = quantity(comp, drivers, build)
-    capex_unit = pick(as_range(comp.get("capex_per_unit")), case, "low")
+    capex = comp.get("capex_per_unit")
+    capex_unit = pick(apply_tax(as_range(capex), (capex or {}).get("tax") if isinstance(capex, dict) else None,
+                                build, f"{comp['component_id']} price", gaps), case, "low")
     life = pick(as_range(comp.get("lifetime_years")), case, "high")
     hours = duty_hours(comp, build)
     if life is None and comp.get("lifetime_hours") and hours:
@@ -703,25 +743,54 @@ def cost_component(comp: dict, drivers: dict, case: str, power_price: float | No
     return line
 
 
-def running_value(catalog: Catalog, input_id: str, region: str, case: str, build: dict) -> tuple[float | None, dict | None]:
+def location_running(catalog: Catalog, build: dict) -> dict:
+    """Running inputs priced for the build's location (state or city), keyed by input_id."""
+    return (catalog.locations.get(build.get("location")) or {}).get("running_inputs") or {}
+
+
+def running_value(catalog: Catalog, input_id: str, region: str, case: str, build: dict,
+                  gaps: set | None = None) -> tuple[float | None, dict | None]:
     overrides = build.get("running_overrides", {})
+    # A location can hold its own value for a running input (a city water tariff, say), which wins
+    # over the region's catalog value: locations[<id>].running_inputs[<input_id>].
+    item = location_running(catalog, build).get(input_id) or catalog.running.get((input_id, region))
+    # Only prices carry VAT: a catalog input with a currency, or an override for one.
+    is_price = (item is not None and item.get("currency_code") is not None) or "price" in input_id
     if input_id in overrides:
-        return pick(as_range(overrides[input_id]), case, None), {"origin": "user_supplied_in_build_file"}
-    item = catalog.running.get((input_id, region))
+        ov = overrides[input_id]
+        rng = as_range(ov)
+        if is_price:
+            rng = apply_tax(rng, ov.get("tax") if isinstance(ov, dict) else None, build,
+                            f"{input_id} (build override)", gaps)
+        return pick(rng, case, None), {"origin": "user_supplied_in_build_file"}
     if item is None:
         return None, None
     favourable = item.get("favourable", "low")
-    return pick(as_range(item.get("value")), case, favourable), item
+    rng = as_range(item.get("value"))
+    if is_price:
+        rng = apply_tax(rng, item.get("tax"), build, f"{input_id} ({region})", gaps)
+    return pick(rng, case, favourable), item
 
 
-def location_value(catalog: Catalog, build: dict, key: str, case: str) -> float | None:
+def location_value(catalog: Catalog, build: dict, key: str, case: str, gaps: set | None = None) -> float | None:
     overrides = build.get("running_overrides", {})
+    # Wages carry no VAT; tariffs and other location prices may.
+    taxable = key != "wage_per_hour"
     if key in overrides:
-        return pick(as_range(overrides[key]), case, None)
+        ov = overrides[key]
+        rng = as_range(ov)
+        if taxable:
+            rng = apply_tax(rng, ov.get("tax") if isinstance(ov, dict) else None, build, f"{key} (build override)", gaps)
+        return pick(rng, case, None)
     loc = catalog.locations.get(build["location"])
     if loc is None:
         raise ConfigError(f"Unknown location '{build['location']}'. Known: {', '.join(catalog.locations)}")
-    return pick(as_range(loc.get(key)), case, "low")
+    raw = loc.get(key)
+    rng = as_range(raw)
+    if taxable:
+        rng = apply_tax(rng, raw.get("tax") if isinstance(raw, dict) else None, build,
+                        f"location {build['location']}.{key}", gaps)
+    return pick(rng, case, "low")
 
 
 def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dict], site: dict | None = None) -> dict:
@@ -731,8 +800,8 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     gaps.update(site.get("gaps", []))
     drivers = size_system(catalog, build, case, gaps, site)
     region = build["region"]
-    power_price = location_value(catalog, build, "electricity_per_kwh", case)
-    wage = location_value(catalog, build, "wage_per_hour", case)
+    power_price = location_value(catalog, build, "electricity_per_kwh", case, gaps)
+    wage = location_value(catalog, build, "wage_per_hour", case, gaps)
 
     # Structure covers the whole minimum footprint, so work that out first.
     equip_footprint = 0.0
@@ -800,7 +869,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     running = []
 
     def add_running(line_id: str, label: str, qty: float | None, unit: str, input_id: str):
-        price, item = running_value(catalog, input_id, region, case, build)
+        price, item = running_value(catalog, input_id, region, case, build, gaps)
         row = {"line_id": line_id, "label": label, "quantity": r(qty, 2), "quantity_unit": unit,
                "unit_price": r(price, 4), "cost_per_year": None, "input_id": input_id}
         if qty is None:
@@ -996,6 +1065,8 @@ def resolve_components(catalog: Catalog, build: dict) -> list[dict]:
 
 
 def validate_build(catalog: Catalog, build: dict) -> None:
+    if build.get("tax_view", "as_listed") not in TAX_VIEWS:
+        raise ConfigError(f"Unknown tax_view '{build.get('tax_view')}'. Known: {', '.join(TAX_VIEWS)}")
     for key in ("region", "location", "fish", "plant", "grow_architecture"):
         if not build.get(key):
             raise ConfigError(f"The build needs '{key}'.")
@@ -1122,9 +1193,13 @@ def market_check(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         if cp is not None:
             check("component", comp["component_id"], cp.get("market"), comp.get("currency_code"))
     overrides = build.get("running_overrides", {})
+    loc_running = location_running(catalog, build)
     for (input_id, region), item in sorted(catalog.running.items()):
-        if region == build["region"] and input_id not in overrides:
+        if region == build["region"] and input_id not in overrides and input_id not in loc_running:
             check("running_input", input_id, item.get("market"), item.get("currency_code"))
+    for input_id, item in sorted(loc_running.items()):
+        if input_id not in overrides:
+            check("running_input", f"{input_id} (location {build['location']})", item.get("market"), item.get("currency_code"))
     for key in ("wage_per_hour", "electricity_per_kwh"):
         rate = loc.get(key)
         if isinstance(rate, dict) and key not in overrides:
@@ -1134,6 +1209,29 @@ def market_check(catalog: Catalog, build: dict, components: list[dict]) -> dict:
             elif None in (year.get("low"), year.get("high")):
                 flags.append(f"location {build['location']}.{key}: price year recorded for one end of the range only")
     return {"currency_code": currency, "tags": tags, "flags": sorted(set(flags))}
+
+
+def tax_views(catalog: Catalog, build: dict, components: list[dict], site: dict) -> dict:
+    """Cost per kg with every price put on the same VAT basis: with VAT and without VAT.
+
+    The main cases use prices as listed (or the build's own tax_view). These two views let the same
+    build be compared as a buyer who pays VAT/GST and as a registered business that reclaims it, so
+    tax treatments (and later subsidies) can be compared across markets.
+    """
+    out = {}
+    for view in ("incl_vat", "excl_vat"):
+        b = copy.deepcopy(build)
+        b["tax_view"] = view
+        cases = {case: evaluate_case(catalog, b, case, components, site) for case in CASES}
+        tax_gaps = sorted({g for c in cases.values() for g in c["gaps"] if g.startswith("tax: ")})
+        out[view] = {
+            "note": TAX_VIEW_NOTES[view],
+            "cost_per_kg_plant": {case: cases[case]["cost_per_kg_plant"] for case in CASES},
+            "cost_per_kg_all_output": {case: cases[case]["cost_per_kg_all_output"] for case in CASES},
+            "annual_cost_counted": {case: cases[case]["annual_cost_counted"] for case in CASES},
+            "prices_used_as_listed": tax_gaps,
+        }
+    return out
 
 
 def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
@@ -1164,6 +1262,8 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
         "gaps": sorted(set().union(*(set(c["gaps"]) for c in cases.values()))),
         "site_models": {k: v for k, v in site.items() if k != "gaps"},
         "market": market,
+        "tax_view": build.get("tax_view", "as_listed"),
+        "tax_views": tax_views(catalog, build, components, site),
         "not_included": SCOPE_NOTE,
     }
     sim = build.get("simulation_check") if run_simulation is None else ({"days": 28} if run_simulation else None)
@@ -1194,6 +1294,17 @@ def summary_lines(result: dict) -> list[str]:
         f"  Cost per kg of plant output (low cost / mid / high cost): {cur} {three('cost_per_kg_plant')}",
         f"  Cost per kg of all output, fish included:                 {cur} {three('cost_per_kg_all_output')}",
         f"  Annual cost counted:  {cur} {three('annual_cost_counted', 0)}     Build cost (total): {cur} {three('capex_total', 0)}",
+    ]
+    tv = result.get("tax_views") or {}
+    if tv:
+        lines.append(f"  Prices used: {TAX_VIEW_NOTES[result.get('tax_view', 'as_listed')]}.")
+        for view, label in (("incl_vat", "with VAT/GST   "), ("excl_vat", "without VAT/GST")):
+            v = tv[view]
+            vals = " / ".join("n/a" if v["cost_per_kg_plant"][k] is None else f"{v['cost_per_kg_plant'][k]:,.2f}" for k in CASES)
+            n = len(v["prices_used_as_listed"])
+            lines.append(f"  Cost per kg of plant, {label} (low / mid / high): {cur} {vals}"
+                         + (f"  [{n} price(s) with unknown VAT basis or rate used as listed]" if n else ""))
+    lines += [
         "",
         "  SYSTEM (mid case)",
         f"    grow area {fmt(s['grow_area_m2'])} m2 | minimum area {fmt(s['minimum_area_m2'])} m2 (grow + equipment)"

@@ -30,14 +30,44 @@
         "paid_hours_per_day": 8
       },
       "electricity_per_kwh": {
-        "low": 3.45,
-        "high": 7.1,
+        "low": 4.4,
+        "high": 5.2,
         "origin": "sourced_candidate",
-        "source": "Low: LT-4c private horticultural nurseries Rs 3.45/kWh (electricbill.in aggregator). High: LT-3a commercial Rs 7.10/kWh (KERC review order, PTI via ThePrint, 4 Mar 2026)",
-        "source_tier": "grey_literature",
-        "confidence": "low",
-        "confidence_reason": "No primary KERC order read; aggregator and news values conflict for LT-3a and LT-5; aquaponics tariff category unknown",
-        "excluded": "fixed charges (about Rs 165-235 per kW or HP per month)"
+        "tariff_category": "LT-5 (industrial): the KERC schedule lists aquaculture, prawn culture, green houses and hatcheries under LT-5; loads of 50 kW / 67 HP and above move to HT-2(a).",
+        "source": "Low: KERC Tariff Order 2025 (27 Mar 2025), LT-5 energy charge 440 paise/kWh for FY2026-27 (Hukeri RECS tariff sheet reproducing Annexure-2). High: KERC review order of 3 Mar 2026, LT-5 Rs 5.20/unit (PTI via ThePrint, 4 Mar 2026), start date not stated.",
+        "source_tier": "tier_2",
+        "source_gate": "conditional",
+        "source_gate_reason": "Licensed co-operative's tariff sheet reproducing the KERC order (Tier 2); high end from PTI news on the review order (Tier 3).",
+        "confidence": "medium",
+        "confidence_reason": "Category now known from the tariff schedule; the exact current rate depends on when the March 2026 review order applies. HRECS LT-3(a) 7.00 vs PTI 7.10 fits the reported 10 paise rise.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kerc_tariff_order_2025_via_hrecs",
+            "pti_theprint_kerc_review_2026_03_04"
+          ]
+        },
+        "excluded": "fixed charge Rs 150 per HP per month (or Rs 200 per kW on the optional demand-based tariff), electricity tax, fuel-cost adjustment",
+        "approval_status": "approved",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-01",
+          "scope": "B8.1 Karnataka electricity_per_kwh (LT-5), scenario use only, medium confidence",
+          "record": "Approval Batch 008, approved as recommended (project chat 23:14 Europe/Amsterdam)"
+        },
+        "price_year": {
+          "low": 2026,
+          "high": 2026
+        },
+        "price_year_basis": "stated_in_source",
+        "price_year_note": "FY2026-27 schedule of the 2025 order; March 2026 review order",
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Tariff energy charge; whether any tax sits in it is not recorded (electricity tax and fixed charges are billed on top)."
+        },
+        "supersedes": "Rs 3.45-7.10 (Batch 001: LT-4c nursery aggregator vs LT-3a commercial guess)"
       },
       "currency_code": "INR",
       "eur_per_currency_unit_for_comparison": {

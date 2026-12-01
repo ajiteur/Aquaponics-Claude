@@ -2,6 +2,26 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-12-01: Cost per kg with and without VAT (scenario estimate, not validated)
+
+Every price in the catalog now carries a tax tag: whether VAT/GST is in the listed price, at what rate, and where the rate comes from. The configurator reports cost per kg both ways: with VAT (a buyer who can't reclaim it) and without VAT (a VAT-registered farm that reclaims it). Prices whose VAT basis isn't recorded are used as listed and named in the output, never guessed.
+
+- **Netherlands, 100 m² unlit:** €22.84 / 36.09 / 59.84 per kg with VAT, **€20.16 / 31.91 / 52.90 without VAT** (about 12% lower). Six prices still have an unknown basis and are used as listed: fingerlings, fish feed, the glasshouse, the air pump, the XPS rafts and the trough walls. Fingerlings and feed are the big ones, so the true without-VAT figure is a little lower still.
+- **Karnataka:** no change yet. No Indian price in the catalog records its GST basis and rate (except one inverter), so both views equal the listed prices, with 12 to 14 prices flagged.
+- The tags make room for comparing tax treatment, and later subsidies, across markets: a subsidy would be a separate tag, not folded into the VAT rate.
+
+## 2026-12-01: Which prices are worth firming up (scenario estimate, not validated)
+
+Reran `scripts/cost_sensitivity.py` on the 100 m² tilapia + basil DWC builds: Netherlands unlit (mid €36.09/kg), Netherlands lit to DLI 13.2 (mid €23.18/kg) and Karnataka (mid ₹169.19/kg). Owner labour not costed.
+
+- **The weak part prices don't matter much.** 43 of the 50 catalog parts have a single-listing or low-confidence price, but all build costs together are only 4% of cost per kg in the Netherlands and 9 to 10% in Karnataka. The largest single part is the glasshouse or polyhouse (0.4 to 1.1% swing). Firming them up would barely move results, so they stay weak on purpose.
+- **The prices that matter are running prices.** Netherlands: fingerlings (8 to 9% swing), fish feed (4 to 5%), gas (4 to 5%), electricity (1.5% at its narrow range, but 18% of cost once lights are on). Karnataka: electricity tariff (28%), water (4%), KOH base (2%), feed (1.4%).
+- **Karnataka electricity is now pinned to a tariff category.** The KERC 2025 schedule lists aquaculture and greenhouses under LT-5 (industrial): ₹4.40 per kWh for FY2026-27, ₹5.20 after the March 2026 review order (candidate, Batch 008). That replaces the old ₹3.45 to ₹7.10 guess between nursery and commercial tariffs. Both were approved in Batch 008 (2026-12-01) and are now the Karnataka defaults (water in a Karnataka-only slot, so other Indian states keep the Chennai value). With Bengaluru's own water tariff (₹60 to ₹99/kL non-domestic) in place of the Chennai proxy, Karnataka cost per kg goes from ₹126 / 169 / 221 (low / mid / high) to **₹134 / 158 / 187**, and the electricity swing drops from 28% to 7% (`run.bat configure_basil_dwc_karnataka`). Fan-pad cooling at the new tariff is ₹201 to ₹285 per m² a year (was ₹157 to ₹389). The LT-5 fixed charge (₹150 per HP per month) is still not counted.
+- **Netherlands gas and electricity values are confirmed but sit on the wrong basis.** CBS confirms €1.34 to €1.45/m³ gas and €0.24 to €0.26/kWh, but both are for much larger users than a 100 m² farm, and both include 21% VAT that a VAT-registered farm reclaims. Left unchanged pending Ajit's call on the VAT basis.
+- **Netherlands fingerling and feed prices could not be firmed up from public pages.** They need a supplier quote.
+- **Next biggest non-price levers** (not prices, so out of scope here): the basil feeding-rate design choice (19 to 23% swing), pH base dose (UQ-019, 10% in Karnataka) and the UVI land-to-grow-area ratio (about 5% per 10% in the Netherlands, no range).
+- **Tool gap:** the sensitivity report doesn't vary the grow-light fixture's price or lifetime, because lights are chosen through `site_models.supplemental_lighting` rather than as a component.
+
 ## 2026-11-30: Light lost between the lamps and the crop (scenario estimate, not validated)
 
 The grow-light model now counts only the share of lamp photons that lands on the growing area: candidate design rule `lamp_photon_utilisation_fraction` 0.86 to 0.91 (truth SLM_0005, low confidence; 0.86 in the high-cost case, 0.91 in the low-cost case). Fixtures and lamp electricity are sized on canopy light ÷ utilisation; yield is unchanged. Rerun of `run.bat lighting_basil_nl` (100 m² NL basil, Lumatek 600 W), mid case:

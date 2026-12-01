@@ -58,6 +58,10 @@ A new country is data only. No code changes are needed, and `tests/test_multi_ma
 
 The plain-language summary of each swap (what you gain, what you give up, and the confidence) is in [[Learnings/Swap Trade-offs|Swap Trade-offs]]. Regenerate it with `python scripts/compare_swaps.py --vault` after changing the catalog or the swap runs.
 
+## Tax tag (VAT / GST)
+
+Every price gets a `tax` block next to it: `{"vat_included": true | false | null, "vat_rate": 0.21 | null, "vat_rate_basis": "stated_in_source" | "tax_rules.<region>" | null}`, plus optional `other_taxes_included` and `note`. Write `null` when the source doesn't say; never guess. Market rates live in `tax_rules` in `components_v0.json`. Wages carry no VAT. Every configurator run reports cost per kg with VAT and without VAT; set `"tax_view": "excl_vat"` (or `incl_vat`) in a build to use one basis for the main results.
+
 ## Reliability check (every new value)
 
 Check the source and look for a second one. Tier 1 is peer-reviewed or official, tier 2 is research notes and extension packs, tier 3 is shop listings and anecdote. Tier 3 or single-source values stay candidate.

@@ -97,9 +97,23 @@ class MarketTagTests(unittest.TestCase):
 
     def test_untagged_years_are_flagged_in_results(self):
         spec = json.loads((PROJECT_ROOT / "runs" / "configure_basil_dwc_karnataka.json").read_text(encoding="utf-8"))
-        res = cs.build_result(spec["configurator"]["build"], run_simulation=False)
+        locs = json.loads(cs.DEFAULT_LOCATIONS.read_text(encoding="utf-8"))
+        # Test-only edit: drop the low end of the tariff's price year.
+        locs["locations"]["karnataka"]["electricity_per_kwh"]["price_year"] = {"low": None, "high": 2026}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "l.json"
+            path.write_text(json.dumps(locs), encoding="utf-8")
+            res = cs.build_result(spec["configurator"]["build"], locations_path=path, run_simulation=False)
         self.assertTrue(any("electricity_per_kwh" in f and "one end" in f for f in res["market"]["flags"]))
         self.assertEqual(res["market"]["currency_code"], "INR")
+
+    def test_location_running_input_wins_over_region_value(self):
+        spec = json.loads((PROJECT_ROOT / "runs" / "configure_basil_dwc_karnataka.json").read_text(encoding="utf-8"))
+        res = cs.build_result(spec["configurator"]["build"], run_simulation=False)
+        water = next(r for r in res["cases"]["low_cost"]["running"] if r["line_id"] == "water")
+        loc = json.loads(cs.DEFAULT_LOCATIONS.read_text(encoding="utf-8"))["locations"]["karnataka"]
+        self.assertEqual(water["unit_price"], loc["running_inputs"]["water_price_per_m3"]["value"]["low"])
+        self.assertTrue(any("water_price_per_m3 (location karnataka)" in f for f in res["market"]["flags"]))
 
     def test_currency_mismatch_is_an_error(self):
         spec = json.loads((PROJECT_ROOT / "runs" / "configure_basil_dwc_nl.json").read_text(encoding="utf-8"))
