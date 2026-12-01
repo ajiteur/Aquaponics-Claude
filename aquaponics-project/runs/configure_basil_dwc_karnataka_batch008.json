@@ -51,11 +51,23 @@
       "running_overrides": {
         "electricity_per_kwh": {
           "low": 4.4,
-          "high": 5.2
+          "high": 5.2,
+          "tax": {
+            "vat_included": null,
+            "vat_rate": null,
+            "vat_rate_basis": null,
+            "note": "KERC energy charge; electricity tax and fixed charge billed on top."
+          }
         },
         "water_price_per_m3": {
           "low": 60,
-          "high": 99
+          "high": 99,
+          "tax": {
+            "vat_included": null,
+            "vat_rate": null,
+            "vat_rate_basis": null,
+            "note": "BWSSB tariff; GST treatment not recorded."
+          }
         }
       },
       "simulation_check": {

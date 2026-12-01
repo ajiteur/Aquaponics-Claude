@@ -377,7 +377,17 @@
           "high": 2025
         },
         "price_year_basis": "stated_in_source",
-        "price_year_note": "CBS non-household 500-2,000 MWh/yr band, 2024 H1 to 2025 H2 (research pack)"
+        "price_year_note": "CBS non-household 500-2,000 MWh/yr band, 2024 H1 to 2025 H2 (research pack)",
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "other_taxes_included": [
+            "energy_tax",
+            "network_charges"
+          ],
+          "note": "CBS: including VAT and tax."
+        }
       },
       "basil_saleability_rate": {
         "low": 0.85,
@@ -525,7 +535,13 @@
           "high": 2026
         },
         "price_year_basis": "stated_in_source",
-        "price_year_note": "low end from an undated aggregator; high end KERC review order reported 4 Mar 2026"
+        "price_year_note": "low end from an undated aggregator; high end KERC review order reported 4 Mar 2026",
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Tariff energy charge; whether any tax sits in it is not recorded (electricity tax and fixed charges are billed on top)."
+        }
       },
       "currency_code": "INR",
       "eur_per_currency_unit_for_comparison": {
@@ -900,7 +916,13 @@
           "high": 2026
         },
         "price_year_basis": "stated_in_source",
-        "price_year_note": "low end from an undated aggregator; high end KERC review order reported 4 Mar 2026"
+        "price_year_note": "low end from an undated aggregator; high end KERC review order reported 4 Mar 2026",
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Tariff energy charge; whether any tax sits in it is not recorded (electricity tax and fixed charges are billed on top)."
+        }
       },
       "currency_code": "INR",
       "eur_per_currency_unit_for_comparison": {

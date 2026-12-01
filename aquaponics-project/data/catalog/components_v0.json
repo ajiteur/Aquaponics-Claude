@@ -933,6 +933,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "stated_in_source"
         }
       },
       "lifetime_years": {
@@ -1021,6 +1026,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": false,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": {
@@ -1106,6 +1116,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -1181,6 +1197,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -1256,6 +1278,12 @@
           },
           "price_year_basis": "not_recorded",
           "note": "NFDB RAS model unit cost; the document's price year was not recorded"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -1335,6 +1363,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": {
@@ -1423,6 +1456,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Belgian listing, VAT basis not stated."
         }
       },
       "lifetime_years": {
@@ -1515,6 +1554,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "note": "VAT basis not stated."
         }
       },
       "lifetime_years": {
@@ -1606,6 +1651,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "note": "VAT not stated (likely included)."
         }
       },
       "lifetime_years": {
@@ -1688,6 +1739,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -1765,6 +1822,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -1857,6 +1920,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Bengaluru (Karnataka)",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -1938,6 +2007,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -2026,6 +2101,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": {
@@ -2110,6 +2190,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": {
@@ -2194,6 +2279,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "MRP incl. all taxes; GST rate not stated."
         }
       },
       "lifetime_years": {
@@ -2288,6 +2379,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Irish retailer, VAT basis and rate not stated."
         }
       },
       "lifetime_years": {
@@ -2381,6 +2478,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -2467,6 +2570,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -2543,6 +2652,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "stated_in_source"
         }
       },
       "lifetime_years": {
@@ -2628,6 +2742,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -2701,6 +2821,12 @@
             "high": 2017
           },
           "price_year_basis": "stated_in_source"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "note": "2017 builder quotes; VAT basis not stated."
         }
       },
       "lifetime_years": {
@@ -2807,6 +2933,12 @@
           },
           "price_year_basis": "stated_in_source",
           "note": "MIDH 2025 norm (dated 31.12.2024)"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -2906,6 +3038,12 @@
           },
           "price_year_basis": "stated_in_source",
           "note": "MIDH 2025 norm (dated 31.12.2024)"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -3063,6 +3201,12 @@
           },
           "price_year_basis": "stated_in_source",
           "note": "case totals presented Sep 2024"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "note": "VAT not stated."
         }
       },
       "lifetime_years": {
@@ -3144,6 +3288,12 @@
           "approved_date_local": "2026-11-26",
           "scope": "F1: MIDH 2025 norm as India reference for protected structures, scenario use only, labelled subsidy cost ceiling not market price",
           "record": "Approval Batch 002 (price only; this catalog entry is new and pending Batch 003)"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": {
@@ -3221,6 +3371,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": {
@@ -3301,6 +3456,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Mixed: Belgian listing (VAT not stated) and Dutch listing."
         }
       },
       "lifetime_years": {
@@ -3368,6 +3529,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "stated_in_source"
         }
       },
       "lifetime_years": {
@@ -3447,6 +3613,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Belgium (gamma.be) used for NL",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Belgian store, VAT not stated."
         }
       },
       "lifetime_years": {
@@ -3526,6 +3698,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Germany (wiltec.de) used for NL",
           "note": "listing price on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "German shop (wiltec.de); German VAT rate applies to the listed price, not recorded."
         }
       },
       "lifetime_years": {
@@ -3601,6 +3779,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": null,
@@ -3662,6 +3846,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Poland and Spain online shops used for NL",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Mixed: Polish listing (VAT not stated) to Spanish regular price."
         }
       },
       "lifetime_years": null,
@@ -3763,6 +3953,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Austria and Czech online shops used for NL",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Mixed: VAT basis differs between sellers."
         }
       },
       "lifetime_years": null,
@@ -3853,6 +4049,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": null,
@@ -3937,6 +4139,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": false,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": null,
@@ -3994,6 +4201,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Mixed: one listing excl. taxes, others not stated."
         }
       },
       "lifetime_years": null,
@@ -4051,6 +4264,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "note": "Seller also shows the price excl. BTW."
         }
       },
       "lifetime_years": null,
@@ -4114,6 +4333,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Bengaluru (Karnataka)",
           "note": "listing prices on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": null,
@@ -4170,6 +4395,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Imported from the USA via ubuy.co.nl; customs and VAT basis not stated."
         }
       },
       "lifetime_years": null,
@@ -4226,6 +4457,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Mixed: Rs 2,550 excl. taxes to Rs 5,499 incl. GST."
         }
       },
       "lifetime_years": null,
@@ -4282,6 +4519,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": {
@@ -4367,6 +4609,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Chennai (Tamil Nadu)",
           "note": "listing price on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": null,
@@ -4433,6 +4681,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": null,
@@ -4497,6 +4750,11 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
         }
       },
       "lifetime_years": null,
@@ -4561,6 +4819,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "stated_in_source",
+          "note": "Seller shows EUR 407.86 excl. VAT."
         }
       },
       "lifetime_years": null,
@@ -4619,6 +4883,12 @@
           },
           "price_year_basis": "retail_listing_read_date",
           "note": "listing price on 2026-11-25"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": 0.18,
+          "vat_rate_basis": "stated_in_source",
+          "note": "Rs 19,973 + Rs 3,596 GST (18%)."
         }
       },
       "lifetime_years": null,
@@ -4677,6 +4947,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Belgium (logistiekdirect.be) used for NL",
           "note": "listing price on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": false,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Belgian shop, excl. VAT; Belgian vs Dutch rate not recorded."
         }
       },
       "lifetime_years": null,
@@ -4734,6 +5010,12 @@
           "price_year_basis": "retail_listing_read_date",
           "place": "Bengaluru (Karnataka)",
           "note": "listing prices on 2026-11-26"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated."
         }
       },
       "lifetime_years": null,
@@ -4793,6 +5075,12 @@
           "high": 2026
         },
         "price_year_basis": "retail_listing_read_date"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": 0.21,
+        "vat_rate_basis": "tax_rules.netherlands",
+        "note": "Retail bag prices, VAT basis not stated. Animal feed moved from 9% to 21% from 2025 (fish feed not named)."
       }
     },
     {
@@ -4829,6 +5117,12 @@
           "high": 2026
         },
         "price_year_basis": "retail_listing_read_date"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "GST basis not stated."
       }
     },
     {
@@ -4866,6 +5160,12 @@
         },
         "price_year_basis": "stated_in_source",
         "note": "KVAFSU Hebbal rate list 2020; the NFDB model is undated."
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "Government model cost; GST basis not stated."
       }
     },
     {
@@ -4903,6 +5203,15 @@
         },
         "price_year_basis": "stated_in_source",
         "place": "Vitens supply area"
+      },
+      "tax": {
+        "vat_included": true,
+        "vat_rate": 0.09,
+        "vat_rate_basis": "stated_in_source",
+        "other_taxes_included": [
+          "tap_water_tax (high end)"
+        ],
+        "note": "High end also includes the tap-water tax (Belasting op Leidingwater)."
       }
     },
     {
@@ -4937,6 +5246,16 @@
           "high": 2026
         },
         "price_year_basis": "stated_in_source"
+      },
+      "tax": {
+        "vat_included": true,
+        "vat_rate": 0.21,
+        "vat_rate_basis": "tax_rules.netherlands",
+        "other_taxes_included": [
+          "energy_tax",
+          "network_charges"
+        ],
+        "note": "CBS: including VAT and tax."
       }
     },
     {
@@ -5006,6 +5325,12 @@
         "price_year_basis": "stated_in_source",
         "place": "Chennai (CMWSSB), Tamil Nadu",
         "note": "used for every Indian location until a city tariff for each state is added"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "Utility tariff; GST treatment not recorded."
       }
     },
     {
@@ -5041,6 +5366,12 @@
           "high": 2026
         },
         "price_year_basis": "retail_listing_read_date"
+      },
+      "tax": {
+        "vat_included": false,
+        "vat_rate": 0.21,
+        "vat_rate_basis": "tax_rules.netherlands",
+        "note": "Seeds moved from 9% to 21% from 2025."
       }
     },
     {
@@ -5173,7 +5504,13 @@
         "place": "Vienna (Austria) seller used for NL",
         "note": "shop prices on 2026-11-26"
       },
-      "note": "Catfish fingerlings in northern Germany cost EUR 0.07-0.33 per 12 g fish in 2021 (Pasch and Palm 2021, tier_1): a different species, kept for context only."
+      "note": "Catfish fingerlings in northern Germany cost EUR 0.07-0.33 per 12 g fish in 2021 (Pasch and Palm 2021, tier_1): a different species, kept for context only.",
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "Austrian seller; VAT basis and rate for live fish not recorded."
+      }
     },
     {
       "input_id": "basil_seed_price_each",
@@ -5210,6 +5547,12 @@
         "price_year_basis": "retail_listing_read_date",
         "place": "Surat (Gujarat) online seller used for India",
         "note": "listing price on 2026-11-25"
+      },
+      "tax": {
+        "vat_included": true,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "Tax included; GST rate not stated."
       }
     },
     {
@@ -5248,6 +5591,12 @@
         },
         "price_year_basis": "stated_in_source",
         "note": "Bingenheimer 2025 price list (low); NL listing read 2026-11-25 (high)"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": 0.21,
+        "vat_rate_basis": "tax_rules.netherlands",
+        "note": "Mixed: low end excl. VAT, high end basis not stated."
       }
     },
     {
@@ -5285,6 +5634,12 @@
         "price_year_basis": "retail_listing_read_date",
         "place": "Czech and German online shops used for NL",
         "note": "listing prices on 2026-11-26"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": 0.21,
+        "vat_rate_basis": "tax_rules.netherlands",
+        "note": "Mixed: low end excl. VAT, high end basis not stated."
       }
     },
     {
@@ -5321,6 +5676,12 @@
         },
         "price_year_basis": "retail_listing_read_date",
         "note": "listing prices on 2026-11-26"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "GST basis not stated."
       }
     },
     {
@@ -5364,9 +5725,72 @@
         "approved_date_local": "2026-11-26",
         "scope": "C1: ph_base_koh_price_per_kg, Tier 3 corroborated price, scenario use only",
         "record": "Approval Batch 004, approved as recommended (thread message 2026-11-26 15:57 Europe/Amsterdam)"
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "GST not stated."
       }
     }
   ],
+  "tax_rules": {
+    "_tax_rules": "VAT / GST rules by market, used by the tax tag on each price ({vat_included, vat_rate, vat_rate_basis, other_taxes_included, note}). A configurator build reports cost per kg with VAT and without VAT (tax_views); build.tax_view picks which basis the main cases use (as_listed by default). Only VAT/GST is moved; other taxes (energy tax, tap-water tax) stay as listed. Room for subsidies later: add them as their own tag, not inside these rates.",
+    "netherlands": {
+      "tax_name": "BTW (VAT)",
+      "standard_rate": 0.21,
+      "reduced_rate": 0.09,
+      "reduced_rate_applies_to": [
+        "food (incl. fresh herbs and vegetables sold as food)",
+        "water"
+      ],
+      "standard_rate_applies_to": [
+        "equipment",
+        "natural gas and electricity (general rule; not named on the pages read)",
+        "from 2025: animal feed, agricultural and horticultural seeds, plants for growing vegetables and fruit"
+      ],
+      "not_resolved": [
+        "live fish / fingerlings",
+        "fish feed is not named (animal feed is)"
+      ],
+      "reclaimable_by": "VAT-registered businesses (input VAT)",
+      "source_ids": [
+        "belastingdienst_goederen_9_btw",
+        "business_gov_nl_vat_rates",
+        "sra_2023_agri_goods_to_21"
+      ],
+      "urls": [
+        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/goederen_9_btw",
+        "https://business.gov.nl/regulation/vat-rates-exemptions/",
+        "https://www.sra.nl/nieuws/004501/2023/11/btw-bepaalde-dieren-teeltplanten-zaden-en-andere-agrarische-goederen-naar-21"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "trusted",
+      "source_gate_reason": "Tax authority and government business portal (Tier 1); SRA accountancy news (Tier 3) for the 2025 agricultural change.",
+      "confidence": "high",
+      "confidence_reason": "21% and 9% read from the Belastingdienst and business.gov.nl. The 2025 move of feed and seeds to 21% rests on SRA (Nov 2023, before final approval) and is medium confidence; the Belastingdienst 9% list no longer names agricultural goods, which agrees.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "belastingdienst_goederen_9_btw",
+          "business_gov_nl_vat_rates",
+          "sra_2023_agri_goods_to_21"
+        ]
+      },
+      "read_date": "2026-12-01",
+      "status": "candidate",
+      "approval_status": "pending_batch_008"
+    },
+    "india": {
+      "tax_name": "GST",
+      "standard_rate": null,
+      "reduced_rate": null,
+      "note": "GST rates differ by item and were not researched in this pass. Item rates are recorded only where a listing states them (inverter 18%). Electricity and water bills are outside GST in practice; not sourced here, so their tags say not recorded.",
+      "reclaimable_by": "GST-registered businesses (input tax credit), subject to the item's eligibility",
+      "status": "candidate",
+      "approval_status": "pending_batch_008"
+    }
+  },
   "labour_regimes": [
     {
       "regime_id": "uvi_whole_system_hired",
