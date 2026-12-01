@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Firm up only the prices that move cost per kg
+
+- **Research only the prices that rank high in the cost sensitivity report, and leave the rest of the weak part prices as they are.** Why: all build costs together are 4 to 10% of cost per kg, so firming up the 43 weak part prices would barely change results. Asked by Ajit (priority 1 of the 2026-12-01 plan); scope proposed by Claude.
+- **Apply replacement values for already-approved inputs only as run-file overrides until they are approved.** Why: the Karnataka tariff and water candidates replace Batch 001 / shared India values, so the default builds stay unchanged until Ajit approves them. Proposed by Claude.
+
 ## 2026-12-01: Light-loss value approved
 
 - **Approve the light-loss value 0.86 to 0.91 (SLM_0005, `lamp_photon_utilisation_fraction`) for scenario use.** It stays provisional and low confidence because it rests on one trial (AGENTS.md 6A). Why use a low-confidence value: leaving it out means assuming 100% of lamp light reaches the crop, which is known to be too high; a sourced range with its confidence shown is closer to reality, and results show the range. Decided by Ajit ("Then lets go ahead with it", 22:25 Europe/Amsterdam).
