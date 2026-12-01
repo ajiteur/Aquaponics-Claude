@@ -18,7 +18,7 @@ tags:
 
 > In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental lamps rated at 187 umol/m2/s (LED, above the crop rows) and 198 umol/m2/s (HPS, above two paths) per m2 of floor gave 170 umol/m2/s measured above the crop in both compartments, i.e. about 91% (LED) and 86% (HPS layout) of the rated lamp photons reached the crop plane (our arithmetic). Nelson and Bugbee 2014 state that canopy photon capture can exceed 90% in large greenhouses with narrow aisles, whatever the fixture type.
 
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
+**Candidate truth.** Not yet approved (`single_source_approved_for_scenario_use`).
 
 ## Context
 
