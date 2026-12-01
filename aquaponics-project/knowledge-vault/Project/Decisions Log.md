@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Approval Batch 008
+
+- **Approve Batch 008 as recommended.** Approved for scenario use: Karnataka electricity ₹4.40 to ₹5.20/kWh (LT-5 tariff, medium confidence; replaces the Batch 001 range, kept as prior approval), Bengaluru water ₹60 to ₹99/kL for Karnataka builds (medium confidence), and the Dutch BTW rate list (21% standard, 9% food and water, feed and seeds 21% from 2025). India fingerlings ₹2 to ₹4 stay a candidate. Decided by Ajit (23:14 Europe/Amsterdam).
+- **Give locations their own running-input slot** (`locations.<id>.running_inputs`), so a city tariff like Bengaluru water applies only to that location and other Indian states keep the Chennai value. Proposed by the Gatekeeper and Claude.
+
 ## 2026-12-01: Show costs with and without VAT
 
 - **Tag every price with its VAT/GST basis and report cost per kg both with and without VAT, rather than picking one.** Why: so different tax situations, and later government subsidies, can be compared across markets. Decided by Ajit.

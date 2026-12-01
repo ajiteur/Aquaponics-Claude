@@ -129,11 +129,11 @@ Base: EUR 9.15 / 11.68 / 14.55 per kg of basil (low / mid / high cost).
 
 ## Karnataka (polyhouse)
 
-Base: INR 110.41 / 134.46 / 160.91 per kg of basil (low / mid / high cost).
+Base: INR 113.85 / 125.27 / 138.25 per kg of basil (low / mid / high cost).
 
 ### Media bed with expanded clay (LECA) instead of DWC raft
 
-- **You gain:** INR 1,528 less cost per m2 of grow area per year; 3,267 kWh less electricity per year; 230 m3 less top-up water per year.
+- **You gain:** INR 1,393 less cost per m2 of grow area per year; 3,267 kWh less electricity per year; 230 m3 less top-up water per year.
 - **You give up:** INR 541,938 more to build; 1,327 kg less fish per year; no sourced basil yield, so no cost per kg.
 - **Risk, labour and practice:** Beds clog with solids and need labour-intensive washing (FAO 589); the media doubles as solids filter and biofilter in small systems. Washing clogged media; no raft handling.
 - **Left out of the cost (not like-for-like):** media_expanded_clay_in: lifetime; plant yield for basil in media_bed (no sourced value; set species_overrides.plant.yield_kg_per_m2_yr); water held in the media_bed grow unit (not sourced; system water counts tanks and filters only).
@@ -142,7 +142,7 @@ Base: INR 110.41 / 134.46 / 160.91 per kg of basil (low / mid / high cost).
 
 ### NFT with uPVC channels instead of DWC raft
 
-- **You gain:** INR 61.97 less cost per kg of basil; INR 86,741 less to build; 3,267 kWh less electricity per year; 230 m3 less top-up water per year.
+- **You gain:** INR 56.89 less cost per kg of basil; INR 86,741 less to build; 3,267 kWh less electricity per year; 230 m3 less top-up water per year.
 - **You give up:** 272 kg less basil per year; 1,327 kg less fish per year.
 - **Risk, labour and practice:** Most sensitive to pump stops: a thin film dries out within hours, while a raft holds water. Needs fine solids removal and a separate biofilter. Channels need flushing and root clearing after each crop.
 - **Left out of the cost (not like-for-like):** NFT channel metres per m2 of grow area (no sourced layout; set design_overrides.nft_channel_m_per_m2); nft_channel_upvc_100x50_in: sizing driver nft_channel_length_m; water held in the nft grow unit (not sourced; system water counts tanks and filters only).
@@ -187,7 +187,7 @@ Base: INR 110.41 / 134.46 / 160.91 per kg of basil (low / mid / high cost).
 ### Add a UV steriliser
 
 - **You gain:** nothing measurable in the model.
-- **You give up:** INR 0.46 more cost per kg of basil; INR 5,202 more to build; 184 kWh more electricity per year.
+- **You give up:** INR 0.42 more cost per kg of basil; INR 5,202 more to build; 184 kWh more electricity per year.
 - **Risk, labour and practice:** Clearer water; UVI ran without UV, so it is optional. Yearly lamp change.
 - **Left out of the cost (not like-for-like):** uv_steriliser_21w_in: lifetime.
 - **Confidence:** low. Single Tier 3 listing.
