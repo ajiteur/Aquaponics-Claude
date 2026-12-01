@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Show costs with and without VAT
+
+- **Tag every price with its VAT/GST basis and report cost per kg both with and without VAT, rather than picking one.** Why: so different tax situations, and later government subsidies, can be compared across markets. Decided by Ajit.
+- **Leave a price's VAT basis or rate empty when the source doesn't state it, and use that price as listed.** Why: no invented numbers; the output lists every such price. Proposed by Claude.
+
 ## 2026-12-01: Firm up only the prices that move cost per kg
 
 - **Research only the prices that rank high in the cost sensitivity report, and leave the rest of the weak part prices as they are.** Why: all build costs together are 4 to 10% of cost per kg, so firming up the 43 weak part prices would barely change results. Asked by Ajit (priority 1 of the 2026-12-01 plan); scope proposed by Claude.

@@ -2,6 +2,14 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-12-01: Cost per kg with and without VAT (scenario estimate, not validated)
+
+Every price in the catalog now carries a tax tag: whether VAT/GST is in the listed price, at what rate, and where the rate comes from. The configurator reports cost per kg both ways: with VAT (a buyer who can't reclaim it) and without VAT (a VAT-registered farm that reclaims it). Prices whose VAT basis isn't recorded are used as listed and named in the output, never guessed.
+
+- **Netherlands, 100 m² unlit:** €22.84 / 36.09 / 59.84 per kg with VAT, **€20.16 / 31.91 / 52.90 without VAT** (about 12% lower). Six prices still have an unknown basis and are used as listed: fingerlings, fish feed, the glasshouse, the air pump, the XPS rafts and the trough walls. Fingerlings and feed are the big ones, so the true without-VAT figure is a little lower still.
+- **Karnataka:** no change yet. No Indian price in the catalog records its GST basis and rate (except one inverter), so both views equal the listed prices, with 12 to 14 prices flagged.
+- The tags make room for comparing tax treatment, and later subsidies, across markets: a subsidy would be a separate tag, not folded into the VAT rate.
+
 ## 2026-12-01: Which prices are worth firming up (scenario estimate, not validated)
 
 Reran `scripts/cost_sensitivity.py` on the 100 m² tilapia + basil DWC builds: Netherlands unlit (mid €36.09/kg), Netherlands lit to DLI 13.2 (mid €23.18/kg) and Karnataka (mid ₹169.19/kg). Owner labour not costed.
