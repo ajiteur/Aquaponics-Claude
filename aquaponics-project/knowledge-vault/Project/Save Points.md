@@ -32,9 +32,16 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-008 (2026-12-01)
+
+- **Commit:** `897df17` on `main` (merge of PR #45), after PRs #43, #44 and #45. Tag verified on GitHub.
+- **What it holds:** grow lights in the configurator and `lighting_sweep.py` (lamp photons counted like sunlight, labelled), and the light-loss factor 0.86 to 0.91 (SLM_0005, approved for scenario use, still low confidence and single source).
+- **Checks:** tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, vault export dry run 0 to write.
+- **Open at this point:** the truths export labels approved-but-provisional truths "Not yet approved" (wording fix), UQ-017, UQ-019, the phreeqc.dat check, every model still a candidate, and the Telangana rates gap.
+
 ### save-point-007 (2026-11-30)
 
-- **Commit:** the merge commit of the Batch 007 record PR on `main`, after PRs #39, #40 and #41.
+- **Commit:** `a38d036` on `main` (merge of PR #42), after PRs #39 to #42. Tag verified on GitHub.
 - **What it holds:** cost sensitivity (top 10 drivers, NL and Karnataka), the site models connected to the configurator, and the Batch 007 record.
 - **Checks:** on the PR head: tests, `check_mvp_integrity.py --quick`, the runtime sync dry run and the vault export dry run.
 - **Open at this point:** UQ-017, UQ-019 (which also holds the pH base range), the phreeqc.dat check on the carbonate constants, Karnataka light-limited yield (no Bengaluru radiation data), every model still a candidate, and the Telangana rates gap.
