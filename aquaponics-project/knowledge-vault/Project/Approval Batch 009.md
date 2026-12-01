@@ -1,6 +1,6 @@
 # Approval Batch 009
 
-Open. When it's ready, reply "approve batch 009 as recommended", or list the item numbers you want changed. Approvals are then recorded next to each value (who, date, scope).
+Status: approved as recommended by Ajit on 2026-12-01 ("approve batch 009 as recommended", 23:39 Europe/Amsterdam). B1: CORE_0012 and WARN_0001 move back to candidate. B2: the backfilled reliability fields are accepted. Both are recorded on the truths in PR #50.
 
 Opened: 2026-12-01, against `main` at `29f6742` (save-point-009). Covers PR #50 (Obsidian gaps and the source check of the 47 oldest truths). Rule used (AGENTS.md 6A): single-source items stay provisional unless Tier 1 or 2 sources corroborate them.
 
