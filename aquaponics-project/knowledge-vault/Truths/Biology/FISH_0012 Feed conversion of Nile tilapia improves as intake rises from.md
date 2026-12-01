@@ -1,0 +1,45 @@
+---
+fact_id: "FISH_0012"
+domain: "biology"
+type: "parameter"
+confidence: "medium"
+status: "provisional"
+source_id: "konnert_2022_animal"
+source_tier: "tier_2"
+source_gate: "trusted"
+source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+tags:
+  - truth
+  - biology
+  - candidate
+---
+
+# FISH_0012
+
+> Feed conversion of Nile tilapia improves as intake rises from restricted rations: in Konnert 2022 (63 g start, 27.6 C) FCR fell linearly with digestible protein intake, and in Schrama 2012 the 80 percent of satiation ration converted better than the 30 percent ration (FGR 0.83 vs 0.99 and 0.91 vs 1.16).
+
+**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
+
+## Context
+
+- species: Nile tilapia
+- system: lab tanks on recirculation, restricted feeding
+
+## Source
+
+- Source ID: `konnert_2022_animal`
+- Section: `Table 4`
+- Source type: `peer_reviewed_journal`
+
+## Reliability
+
+- Source tier: tier_2
+- Source gate: trusted (Peer-reviewed balance trials.)
+- Confidence: medium. Reason: Two independent Tier 2 trials agree on direction; Subramanian 2025 aquaponics (low confidence) also shows FCR 2.25 to 1.67 from low to high ration. Chowdhury 2011 (MSc thesis, summary only) shows FCR worsening near and above full ration, so the effect holds below appetite only.
+- Corroboration: corroborated; `konnert_2022_animal`, `schrama_2012_bjn`, `subramanian_2025_front_sustain_food_syst`
+
+## Related Notes
+
+- [[Truths/Biology/Biology|Biology]]
+- [[Truths/Truths|Truths]]
+- [[Sources/Source Register|Source Register]]

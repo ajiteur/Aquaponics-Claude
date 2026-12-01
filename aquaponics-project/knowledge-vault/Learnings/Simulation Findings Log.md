@@ -2,6 +2,15 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-12-01: Fish growth now limited by appetite and upkeep (scenario estimate, not validated)
+
+The fish model changed (candidate, pending Batch 009). Before, cool water made fish convert feed worse (FCR = 1.7 / temperature factor), and every gram of feed converted at the same rate. Now **cool water lowers how much a fish can eat** (appetite = the SRAC 282 feeding table's upper end × the temperature factor), **a fixed upkeep is paid first** (1.4 g feed per kg^0.8 per day at 28 °C, lower in cool water), and the rest converts at 1.5 g feed per g gain. Sources: FAO bioenergetic model for Nile tilapia, Schrama 2012, Konnert 2022, Mirea 2013, Hamed 2024 (truths FISH_0010 to FISH_0012). The old rule is kept as a sensitivity case.
+
+- **Tuned farms still pass:** Knaus fish -7% (FCR +18%), Savidov 576 g (inside 500 to 640 g), Khater both feed levels inside the published range. UVI grow-out at the mid feeding rate: 793 g vs 814 g (-3%).
+- **The UAE farm (Subramanian 2025) is still 3 of 6, but the misses moved.** Middle ration now passes (gain -12%, FCR +13%). Low ration: gain +26%. High ration: gain -37%, FCR +59% (was -30% and +43%). The high ration is 7.65 g feed per fish per day, about 9% of body weight at stocking and 3% on average at 22 °C; no other source lets tilapia eat that much at 22 °C, so the model leaves about 40% of it uneaten. Without the appetite cap the farm fits (gain +32%, +18%, +3%), so the whole miss is the question "how much do tilapia eat in cool water?" (new ticket UQ-021, decision with Ajit).
+- **This farm now counts as "tuned against"** (it prompted the change), so there is no held-out farm until new ones are added. In-sample: 13 of 16 within 25%.
+- **What it means:** at fixed feeding in warm water the change is small (the shipped basil scenarios move by about 2% in fish weight). The cap matters for unheated Dutch water and any scenario that feeds more than fish can eat: the model now reports that feed as uneaten (it still adds nitrogen to the water).
+
 ## 2026-12-01: First held-out check, tilapia growth on a farm the model never saw (scenario estimate, not validated)
 
 Until now every validation farm (Knaus, Savidov, Khater) was also used to adjust the model, so "0 of 10 off by more than 25%" is an in-sample score: it shows the model can be fitted, not that it predicts. The report now splits the score into **tuned against** and **held out**. The first held-out farm is Subramanian et al. 2025 (UAE greenhouse, Nile tilapia + lettuce rafts, three feed rations, 22.2 to 22.6 °C; Tier 2, low confidence, tables read through a fetch summary). Nothing in the model was changed for it.
