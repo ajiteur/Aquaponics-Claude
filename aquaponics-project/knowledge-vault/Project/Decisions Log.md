@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-11-30: Light lost between lamps and crop
+
+- **Size grow lights on the photons that reach the growing area, using a candidate utilisation of 0.86 to 0.91 (SLM_0005).** Why: the Gatekeeper's review of PR #43 found the model assumed every lamp photon reaches the crop, which understates lamp power and cost. The range is our arithmetic on one Wageningen trial (rated versus measured intensity above the crop); Nelson and Bugbee 2014 agree that above 90% is achievable in large narrow-aisle houses. Low confidence, single source, so it stays a candidate until Ajit approves it. A build can override it. Asked by Ajit ("Yes please" to the follow-up); value proposed by Claude, pending Ajit's review.
+- **Measure utilisation at the canopy plane, not as leaf absorption.** Why: the sunlight DLI curve the lamp light is added to is also per m² of growing area, so leaf absorption is already inside the yield curve. Proposed by Claude.
+
 ## 2026-11-30: Grow-light values approved
 
 - **Approve the three grow-light values in PR #43 for scenario use:** truth SLM_0004 (the Hammock 2023 lit-basil trial), the light output of the three lamps (Lumatek 1,770, SANlight 725, India 100 W derived 250 µmol/s), and 18 lamp hours a day as the default maximum. SLM_0004 stays provisional because it rests on one source (AGENTS.md 6A). Decided by Ajit ("Sounds good", 19:08 Europe/Amsterdam).

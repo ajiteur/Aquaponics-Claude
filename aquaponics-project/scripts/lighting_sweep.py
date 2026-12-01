@@ -119,7 +119,8 @@ def location_range(catalog, build: dict, key: str) -> dict | None:
 def segment_table(runner: Runner, light: dict, lit_base: dict, price: dict | None, tariff: dict | None) -> dict:
     """Cost of the extra kg from one more mol of lamp light, on each straight piece of the DLI curve.
 
-    Run cost per mol = electricity (tariff / (3.6 x efficacy)) + lamp wear (fixture price over its
+    Per mol reaching the canopy (fixture mol = canopy mol / photon utilisation fraction):
+    run cost per mol = electricity (tariff / (3.6 x efficacy x utilisation)) + lamp wear (fixture price over its
     rated photon output); with the heat credit, minus the heating gas the lamp heat replaces.
     Extra kg per mol = anchor yield per day x the curve's slope. Fixture purchase is left out
     (it is sized by the darkest month, not by each mol), so this is the switch-on test for lights
@@ -134,10 +135,11 @@ def segment_table(runner: Runner, light: dict, lit_base: dict, price: dict | Non
     fixture = cat.component(lit["fixture"])
     eff = (lit["fixture_efficacy_umol_per_j"]["low"] + lit["fixture_efficacy_umol_per_j"]["high"]) / 2
     p = (tariff["low"] + tariff["high"]) / 2 if tariff else None
-    kwh_per_mol = 1.0 / (3.6 * eff)
+    util = cs.pick(lit["photon_utilisation_fraction"], "mid", "high")
+    kwh_per_mol = 1.0 / (3.6 * eff * util)
     capex = cs.pick(cs.as_range(fixture.get("capex_per_unit")), "mid", "low")
     life_h = cs.pick(cs.as_range(fixture.get("lifetime_hours")), "mid", "high") if fixture.get("lifetime_hours") else None
-    ppf = cs.pick(lit["fixture_ppf_umol_s"], "mid", "high")
+    ppf = cs.pick(lit["fixture_ppf_umol_s"], "mid", "high") * util
     wear = capex / (life_h * ppf * 3600 / 1e6) if capex and life_h else None
     credit = None
     heat = site.get("heat")
@@ -171,8 +173,10 @@ def segment_table(runner: Runner, light: dict, lit_base: dict, price: dict | Non
                         top = row["dli_to"]
                 best.setdefault(key, {})[f"at_price_{k}"] = top
     return {
-        "basis": "Mid case: anchor yield, fixture efficacy and tariff at the middle of their ranges.",
+        "basis": "Mid case: anchor yield, fixture efficacy, photon utilisation and tariff at the middle of their ranges; "
+                 "costs are per mol reaching the canopy.",
         "anchor_yield_kg_m2_yr": anchor, "fixture_efficacy_umol_per_j": round(eff, 3),
+        "photon_utilisation_fraction_mid": round(util, 3),
         "kwh_per_mol": round(kwh_per_mol, 4), "tariff_mid": p, "lamp_wear_per_mol": round(wear, 5) if wear else None,
         "heat_credit_per_mol": round(credit, 4) if credit is not None else None,
         "segments": rows,
@@ -304,7 +308,8 @@ def summary_lines(res: dict) -> list[str]:
         lines.append(f"  plant price used for the cover-its-cost test: {cur} {pr['low']}-{pr['high']}/kg ({pr['key']})")
     seg = res["dli_segments"]
     lines += ["", f"  SWITCH-ON TEST: cost of the extra kg from one more mol of lamp light (lights already installed; "
-                  f"tariff {cur} {seg['tariff_mid']}/kWh, {seg['kwh_per_mol']} kWh per mol)",
+                  f"tariff {cur} {seg['tariff_mid']}/kWh, {seg['kwh_per_mol']} kWh per mol at the canopy, "
+                  f"photon utilisation {seg['photon_utilisation_fraction_mid']})",
               "   natural DLI    extra kg/m2 per mol   cost per extra kg (no credit / heat credit)   breakeven tariff at price low-high"]
     for row in seg["segments"]:
         be = row.get("breakeven_tariff") or {}

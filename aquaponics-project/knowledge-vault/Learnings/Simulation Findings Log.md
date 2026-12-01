@@ -2,6 +2,15 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-11-30: Light lost between the lamps and the crop (scenario estimate, not validated)
+
+The grow-light model now counts only the share of lamp photons that lands on the growing area: candidate design rule `lamp_photon_utilisation_fraction` 0.86 to 0.91 (truth SLM_0005, low confidence; 0.86 in the high-cost case, 0.91 in the low-cost case). Fixtures and lamp electricity are sized on canopy light ÷ utilisation; yield is unchanged. Rerun of `run.bat lighting_basil_nl` (100 m² NL basil, Lumatek 600 W), mid case:
+
+- **Full top-up (DLI 16.5):** 16 fixtures instead of 14, lamp power 29,500 kWh/yr instead of 26,100 (+13%), cost per kg €22.08 instead of €21.69 (+1.8%; range €17.03 to €27.91, was €16.84 to €27.22). With the lamp heat credit, €19.87 instead of €19.73.
+- **80% of plateau (DLI 13.2):** €23.18/kg instead of €22.89; the extra kg in the 40 to 80% band now costs €4.3 to €5.9 (was €4.0 to €5.3).
+- **Switch-on tariff falls by about 12%.** Each mol at the canopy now needs 0.108 kWh (was 0.096). In the steep DLI 5.5 to 12.9 band the lights cover their running cost at the €7 to €9 basil price up to €0.34 to €0.56/kWh (was €0.39 to €0.63). By month, October to March stay worth it up to about €0.26 to €0.28/kWh at the €7 price (was about €0.30); June stops paying above €0.16/kWh (was €0.18).
+- **The conclusions hold:** lights still lower cost per kg in every lit case, and the switch-on point (natural DLI below about 13) does not move. Lamp ageing and dirt (up to 10 to 15% each, Runkle 2018, HPS) are still not counted.
+
 ## 2026-11-30: When grow lights pay, and how much (scenario estimate, not validated)
 
 New: grow lights as a site model (`site_models.supplemental_lighting` in `scripts/configure_system.py`) with a switch-on rule (lights run in months whose natural inside DLI is below a threshold) and a supplement level (fill a share of the shortfall to a target DLI). `scripts/lighting_sweep.py` (`run.bat lighting_basil_nl`) sweeps it on the 100 m² NL basil build, Lumatek 600 W LED (2.9 µmol/J), at most 18 lamp hours a day, owner labour not costed. Mid case unless stated. Lamp photons are counted like sunlight on the basil DLI curve; a basil trial (SLM_0004) found some lit treatments yielded less than unlit, so real gains may be smaller.

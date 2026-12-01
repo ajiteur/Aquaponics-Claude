@@ -497,6 +497,18 @@
       "url": "https://www.canr.msu.edu/floriculture/uploads/files/new%20dli%20maps.pdf",
       "read_date": "2026-11-30",
       "source_tier": "tier_3"
+    },
+    "nelson_bugbee_2014_greenhouse_lighting": {
+      "citation": "Nelson JA, Bugbee B 2014. Economic analysis of greenhouse lighting: light emitting diodes vs. high intensity discharge fixtures. PLoS ONE 9(6): e99010",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0099010",
+      "read_date": "2026-11-30",
+      "source_tier": "tier_1"
+    },
+    "katzin_2020_greenlight": {
+      "citation": "Katzin D, van Mourik S, Kempkes F, van Henten EJ 2020. GreenLight: an open source model for greenhouses with supplemental lighting: evaluation of heat requirements under LED and HPS lamps. Biosystems Engineering 194: 61-81 (Table 2 and its note)",
+      "url": "https://edepot.wur.nl/520969",
+      "read_date": "2026-11-30",
+      "source_tier": "tier_1"
     }
   },
   "design_rules": {
@@ -853,6 +865,34 @@
       "approval_status": "scenario_range_pending_UQ_019",
       "note": "Source water matters: Dutch tap water (95-155 mg/L alkalinity) still needs base; South Indian borewells (88-530 mg/L) may need acid instead (PHB_0009, PHB_0011). Acid is not modelled.",
       "used_by": "site_models.ph_base_dosing"
+    },
+    "lamp_photon_utilisation_fraction": {
+      "low": 0.86,
+      "high": 0.91,
+      "unit": "fraction of the fixtures' rated photon output (PPF) that reaches the growing area (canopy plane) in a greenhouse",
+      "favourable": "high",
+      "derivation": "Katzin et al. 2020 (Wageningen trial greenhouse, Table 2): the lamps' rated PPFD per floor area was 187 umol/m2/s (LED, hung above the crop rows) and 198 (HPS, hung above two paths), while the note under the table gives 170 umol/m2/s measured above the crop in both compartments. Our arithmetic: 170/187 = 0.91 (LED) and 170/198 = 0.86 (HPS layout). The paper does not explain the gap, so it may also hold lamp output loss or measurement differences. Nelson and Bugbee 2014 (Discussion, 'Importance of photon capture'): canopy photon capture 'can be maximized, to above 90%, for large greenhouses with narrow aisles regardless of fixture type', which agrees with the high end. This is the fraction landing on the growing area, not leaf absorption: the sunlight DLI curve the lamps are added to is also per m2 of growing area.",
+      "applies_to": "Ceiling-hung supplemental lights over a large, closely spaced crop area (rafts or narrow aisles). Small houses, wide aisles or benches lose more (Nelson and Bugbee 2014); lamp ageing and dirt (Runkle 2018: up to 10-15% each for dirty bulbs and reflectors, HPS) are not included.",
+      "source_ids": [
+        "katzin_2020_greenlight",
+        "nelson_bugbee_2014_greenhouse_lighting"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "conditional",
+      "source_gate_reason": "Peer-reviewed sources, but neither measures the fraction directly: the range is our arithmetic on one trial's rated versus measured intensity, and the second source gives an achievable bound, not a measurement.",
+      "confidence": "low",
+      "confidence_reason": "One greenhouse, two lamp layouts, an unexplained gap that may include more than geometric loss; the second source agrees only on 'above 90%' as the best case.",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "katzin_2020_greenlight",
+          "nelson_bugbee_2014_greenhouse_lighting"
+        ],
+        "note": "The numeric range is from Katzin et al. 2020 only; Nelson and Bugbee 2014 supports the high end (above 0.90 is achievable in large narrow-aisle houses) without a number of its own."
+      },
+      "status": "candidate",
+      "approval_status": "candidate_pending_user_review",
+      "used_by": "site_models.supplemental_lighting (fixture count and lamp electricity) and scripts/lighting_sweep.py"
     }
   },
   "components": [
