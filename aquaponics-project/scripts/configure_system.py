@@ -189,6 +189,138 @@ def light_response_for(plant: dict) -> dict | None:
     return (canon.get("yield_response_model") or {}).get("light_response")
 
 
+MOL_PER_UMOL_S_HOUR = 0.0036  # 1 umol/m2/s for 1 h = 0.0036 mol/m2
+
+
+def supplemental_lighting(catalog: Catalog, build: dict, spec: dict, site: dict, light: dict | None) -> dict | None:
+    """Grow lights as a component with a switch-on rule and a supplement level.
+
+    Rule, month by month: lamps run only in months whose natural DLI inside the cover is below
+    switch_on_below_dli (and, if given, only in the listed months). In a lit month they add
+    fill_fraction x (target DLI - natural DLI), capped by what the installed intensity can give in
+    max_lamp_hours_per_day. Installed intensity (umol/m2/s at the canopy) is the build's value or,
+    if not set, the intensity that meets the darkest lit month's need (dim end of the light range)
+    in the maximum hours. Only a fraction of fixture photons lands on the growing area (walls,
+    aisles, edges): photon_utilisation_fraction, from the build or the catalog design rule
+    lamp_photon_utilisation_fraction. Fixtures and electricity are sized on fixture photons =
+    canopy photons / utilisation; electricity = fixture photons / fixture efficacy (PPF / watts).
+    Lamp photons are assumed to count like sunlight on the crop's DLI curve (not sourced; see the
+    caveat in the result). Ranges: 'low' = dim end of the light model, 'high' = bright end.
+    """
+    if site.get("light") is None:
+        site["gaps"].append("supplemental lighting not applied: it needs site_models.light_limited_yield (natural DLI)")
+        return None
+    if not spec.get("fixture"):
+        raise ConfigError("site_models.supplemental_lighting needs 'fixture' (a lighting component id).")
+    fixture = catalog.component(spec["fixture"])
+    if fixture["category"] != "lighting":
+        raise ConfigError(f"site_models.supplemental_lighting.fixture '{fixture['component_id']}' is not a lighting part.")
+    if fixture["region"] not in (build["region"], "any"):
+        raise ConfigError(f"Lighting part '{fixture['component_id']}' is priced for {fixture['region']}, not {build['region']}.")
+    ppf = as_range(fixture.get("photon_output_umol_s"))
+    watts = as_range((fixture.get("energy") or {}).get("power_w_per_unit"))
+    if ppf is None or watts is None:
+        site["gaps"].append(f"supplemental lighting not applied: {fixture['component_id']} has no photon output or power rating")
+        return None
+    if spec.get("photon_utilisation_fraction") is not None:
+        util = dict(as_range(spec["photon_utilisation_fraction"]), basis="set in the build")
+    else:
+        rule = catalog.rules.get("lamp_photon_utilisation_fraction")
+        util = dict(as_range(rule), basis="catalog design rule lamp_photon_utilisation_fraction "
+                    f"({rule.get('status', 'status not recorded')})") if rule else None
+    if util is None:
+        util = {"low": 1.0, "high": 1.0, "basis": "not set: every fixture photon assumed to reach the canopy"}
+        site["gaps"].append("grow lights: no photon utilisation fraction (design rule lamp_photon_utilisation_fraction), "
+                            "so lamp energy assumes every fixture photon reaches the canopy")
+    if not 0.0 < float(util["low"]) <= float(util["high"]) <= 1.0:
+        raise ConfigError("photon_utilisation_fraction must be a fraction above 0 and at most 1 (low <= high).")
+    util["favourable"] = "high"
+    points = light["points_dli_factor"]
+    plateau = next((x for x, y in points if y >= light["above_last_point"]), points[-1][0])
+    target = float(spec.get("target_dli_mol_m2_day", plateau))
+    fill = float(spec.get("fill_fraction", 1.0))
+    if not 0.0 <= fill <= 1.0:
+        raise ConfigError("supplemental_lighting.fill_fraction must be between 0 and 1.")
+    switch = float(spec.get("switch_on_below_dli", target))
+    months_on = spec.get("months")
+    max_h = spec.get("max_lamp_hours_per_day")
+    if max_h is None:
+        raise ConfigError("supplemental_lighting needs max_lamp_hours_per_day (a design choice: longest lamp day allowed).")
+    max_h = float(max_h)
+    if not 0 < max_h <= 24:
+        raise ConfigError("supplemental_lighting.max_lamp_hours_per_day must be above 0 and at most 24.")
+    monthly_in = site["light"]["monthly_inside_dli_mol_m2_day"]
+
+    def wanted(nat: float, m: int) -> float:
+        lit = nat < switch and (months_on is None or (m + 1) in months_on)
+        return fill * max(0.0, target - nat) if lit else 0.0
+
+    need = max(wanted(monthly_in[m]["dli_low"], m) for m in range(12))
+    sized = spec.get("installed_ppfd_umol_m2_s") is None
+    ppfd = need / (max_h * MOL_PER_UMOL_S_HOUR) if sized else float(spec["installed_ppfd_umol_m2_s"])
+    cap = ppfd * max_h * MOL_PER_UMOL_S_HOUR
+
+    ends, months = {}, []
+    for end in ("low", "high"):
+        factor = mol = 0.0
+        on_months = []
+        for m in range(12):
+            nat = monthly_in[m][f"dli_{end}"]
+            s = min(wanted(nat, m), cap)
+            f = interp_points(points, nat + s, light["above_last_point"])
+            factor += f * DAYS_IN_MONTH[m]
+            mol += s * DAYS_IN_MONTH[m]
+            if s > 0:
+                on_months.append(m + 1)
+            row = months[m] if end == "high" else {"month": m + 1}
+            row.update({f"natural_dli_{end}": nat, f"lamp_dli_{end}": round(s, 2),
+                        f"lamp_hours_per_day_{end}": round(s / (ppfd * MOL_PER_UMOL_S_HOUR), 2) if ppfd > 0 else 0.0,
+                        f"factor_{end}": round(f, 3)})
+            if end == "low":
+                months.append(row)
+        ends[end] = {"factor": factor / 365.0, "mol": mol, "on_months": on_months}
+    natural_mol = {e: sum(monthly_in[m][f"dli_{e}"] * DAYS_IN_MONTH[m] for m in range(12)) for e in ("low", "high")}
+    return {
+        "fixture": fixture["component_id"],
+        "fixture_ppf_umol_s": ppf,
+        "fixture_power_w": watts,
+        "fixture_efficacy_umol_per_j": {"low": round(ppf["low"] / watts["high"], 3), "high": round(ppf["high"] / watts["low"], 3)},
+        "rule": {"target_dli_mol_m2_day": target, "fill_fraction": fill, "switch_on_below_dli": switch,
+                 "months": months_on, "max_lamp_hours_per_day": max_h},
+        "installed_ppfd_umol_m2_s": round(ppfd, 1),
+        "installed_ppfd_basis": "sized to the darkest lit month (dim end) at the maximum lamp hours" if sized else "set in the build",
+        "photon_utilisation_fraction": util,
+        "fixture_ppfd_umol_m2_s": {"low": round(ppfd / float(util["high"]), 1), "high": round(ppfd / float(util["low"]), 1),
+                                   "basis": "installed canopy intensity / photon utilisation fraction"},
+        "annual_light_factor": {"low": round(ends["low"]["factor"], 4), "high": round(ends["high"]["factor"], 4), "favourable": "high"},
+        "annual_light_factor_unlit": site["light"]["annual_light_factor"],
+        "lamp_mol_m2_yr": {"low": round(min(ends["low"]["mol"], ends["high"]["mol"]), 1),
+                           "high": round(max(ends["low"]["mol"], ends["high"]["mol"]), 1), "favourable": "low"},
+        "lamp_share_of_crop_light": {e: round(ends[e]["mol"] / (ends[e]["mol"] + natural_mol[e]), 3) if ends[e]["mol"] else 0.0
+                                     for e in ("low", "high")},
+        "lit_months": {"low": ends["low"]["on_months"], "high": ends["high"]["on_months"]},
+        "lamp_heat_credit": spec.get("lamp_heat_credit", "none"),
+        "monthly": months,
+        "caveat": f"Lamp photons reaching the canopy are counted like sunlight on the crop's DLI curve; "
+                  f"{float(util['low']):.0%}-{float(util['high']):.0%} of fixture photons are assumed to reach the "
+                  f"growing area ({util['basis']}). Lamp ageing and dirt are not counted. Hammock et al. 2023 (greenhouse basil, 100 umol/m2/s, 3 to 24 h) found some "
+                  "supplemental-light treatments yielded less than the unlit control, so real gains may be smaller.",
+    }
+
+
+def lamp_month_shares(lighting: dict, case: str) -> list[float]:
+    """Each month's share of the year's lamp photons for a case (dim end for high_cost, bright for low_cost)."""
+    rows = lighting["monthly"]
+    if case == "low_cost":
+        vals = [r["lamp_dli_high"] * DAYS_IN_MONTH[i] for i, r in enumerate(rows)]
+    elif case == "high_cost":
+        vals = [r["lamp_dli_low"] * DAYS_IN_MONTH[i] for i, r in enumerate(rows)]
+    else:
+        vals = [(r["lamp_dli_low"] + r["lamp_dli_high"]) / 2 * DAYS_IN_MONTH[i] for i, r in enumerate(rows)]
+    tot = sum(vals)
+    return [v / tot for v in vals] if tot else [0.0] * 12
+
+
 def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
     """Ranges from the site models a build turns on. Missing inputs become gaps, never numbers."""
     spec = build.get("site_models") or {}
@@ -230,6 +362,15 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         else:
             heat["gas_m3_m2_yr"] = None
             site["gaps"].append(f"heat model: no boiler gas figure for {climate_id} (heat in kWh only)")
+        # Monthly share of the year's heat (average of the chosen cases' high-end profiles), so
+        # lamp heat can be set against the months that need heating.
+        shares = []
+        for c in chosen:
+            prof = c.get("monthly_heat_demand_mj_m2_high") or []
+            tot = sum(prof)
+            if len(prof) == 12 and tot > 0:
+                shares.append([v / tot for v in prof])
+        heat["monthly_share"] = [sum(s[m] for s in shares) / len(shares) for m in range(12)] if shares else None
         if any(c.get("extrapolated_beyond_calibration") for c in chosen):
             site["notes"].append("Heat demand: basil setpoints extrapolate the heat model beyond its 8-15 C calibration range.")
         site["heat"] = heat
@@ -300,6 +441,17 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
             }
             site["notes"].append("Yield: anchor yield x annual light factor (no supplementary lighting).")
 
+    lit_spec = spec.get("supplemental_lighting")
+    if lit_spec:
+        lighting = supplemental_lighting(catalog, build, lit_spec, site, light_response_for(catalog.plants[build["plant"]]))
+        if lighting is not None:
+            site["lighting"] = lighting
+            site["notes"] = [n for n in site["notes"] if not n.startswith("Yield: anchor yield x annual light factor (no")]
+            site["notes"].append(
+                f"Yield: anchor yield x annual light factor with grow lights ({lighting['rule']['fill_fraction']:.0%} of the "
+                f"shortfall to DLI {lighting['rule']['target_dli_mol_m2_day']} filled in months below DLI "
+                f"{lighting['rule']['switch_on_below_dli']}). Lamp photons are treated like sunlight photons.")
+
     if spec.get("ph_base_dosing"):
         rule = catalog.rules.get("ph_base_g_per_kg_feed")
         if rule is None:
@@ -355,7 +507,11 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
     if yld is None:
         gaps.add(f"plant yield for {build['plant']} in {arch} (no sourced value; set species_overrides.plant.yield_kg_per_m2_yr)")
     light = (site or {}).get("light")
-    if yld is not None and light is not None:
+    lighting = (site or {}).get("lighting")
+    if yld is not None and lighting is not None:
+        yld = yld * pick(lighting["annual_light_factor"], case, "high")
+        yield_basis += " x annual light factor with grow lights (site light model + supplemental lighting)"
+    elif yld is not None and light is not None:
         yld = yld * pick(light["annual_light_factor"], case, "high")
         yield_basis += " x annual light factor (site light model)"
 
@@ -609,6 +765,33 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     drivers["critical_load_w"] = critical_w
 
     lines = [cost_component(c, drivers, case, power_price, gaps, build) for c in components]
+    lamp_kwh_by_month = None
+    lit = site.get("lighting")
+    if lit is not None:
+        # Grow lights: fixtures from installed intensity, burning hours from the lamp photons the
+        # switch-on rule asks for. The generic cost_component then prices build, wear and power.
+        if any(c["category"] == "lighting" for c in components):
+            raise ConfigError("Choose grow lights through site_models.supplemental_lighting.fixture, not components.lighting.")
+        fixture = catalog.component(lit["fixture"])
+        # Photons that reach the growing area per fixture: rated PPF x utilisation fraction.
+        util = pick(lit["photon_utilisation_fraction"], case, "high")
+        drivers["lamp_photon_utilisation_fraction"] = util
+        ppf = pick(lit["fixture_ppf_umol_s"], case, "high") * util
+        mol_m2 = pick(lit["lamp_mol_m2_yr"], case, "low")
+        qty = math.ceil(drivers["grow_area_m2"] * lit["installed_ppfd_umol_m2_s"] / ppf - 1e-9) if lit["installed_ppfd_umol_m2_s"] > 0 else 0
+        drivers["lamp_fixtures"] = qty
+        drivers["lamp_mol_m2_yr"] = mol_m2
+        if qty > 0 and mol_m2 > 0:
+            hours_yr = mol_m2 * drivers["grow_area_m2"] * 1e6 / (qty * ppf * 3600.0)
+            drivers["lamp_hours_per_yr"] = hours_yr
+            lamp_build = copy.deepcopy(build)
+            lamp_build.setdefault("component_overrides", {})[fixture["component_id"]] = {
+                "quantity": qty, "duty_hours_per_day": hours_yr / 365.0}
+            line = cost_component(fixture, drivers, case, power_price, gaps, lamp_build)
+            line["quantity_unit"] = "fixtures (supplemental lighting)"
+            lines.append(line)
+            if line["electricity_kwh_yr"] is not None:
+                lamp_kwh_by_month = [line["electricity_kwh_yr"] * s for s in lamp_month_shares(lit, case)]
     if (drivers.get("biofilter_media_m3") or 0) > 0 and not any(c["category"] == "biofilter" for c in components):
         gaps.add(f"biofilter: {build['grow_architecture']} needs a separate biofilter, but none is chosen, so its cost is left out")
     if not any(c["category"] == "grow_unit" for c in components):
@@ -649,6 +832,18 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         else:
             demand, _ = running_value(catalog, "greenhouse_heat_demand_m3_gas_per_m2_yr", region, case, build)
         gas_qty = drivers["structure_area_m2"] * demand if demand is not None else None
+        # Lamp heat: LED electricity ends up as heat inside the cover. With lamp_heat_credit
+        # "capped_monthly" it replaces heating month by month, never more than that month's demand.
+        lamp_credit_kwh = 0.0
+        if (lit is not None and lit.get("lamp_heat_credit") == "capped_monthly" and lamp_kwh_by_month
+                and site_heat is not None and site_heat.get("monthly_share")):
+            heat_yr = drivers["structure_area_m2"] * pick(site_heat["heat_kwh_th_m2_yr"], case, "low")
+            lamp_credit_kwh = sum(min(lamp_kwh_by_month[m], heat_yr * site_heat["monthly_share"][m]) for m in range(12))
+            if gas_qty is not None and heat_yr > 0:
+                gas_qty = gas_qty * (1 - lamp_credit_kwh / heat_yr)
+        elif lit is not None and lit.get("lamp_heat_credit") == "capped_monthly":
+            gaps.add("lamp heat credit: needs site_models.heat_demand (monthly heat) and a priced lamp electricity line")
+        drivers["lamp_heat_credit_kwh_yr"] = lamp_credit_kwh
         if heating_source == "gas_boiler":
             add_running("heating", "Heating gas", gas_qty, "m3 gas/yr", "natural_gas_price_per_m3")
             if not any(c["category"] == "heating" for c in components):
@@ -662,6 +857,8 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             if site_heat is not None:
                 # The heat model gives the heat itself, so no gas-to-heat conversion is needed.
                 heat_kwh = drivers["structure_area_m2"] * pick(site_heat["heat_kwh_th_m2_yr"], case, "low")
+            if heat_kwh is not None:
+                heat_kwh = max(0.0, heat_kwh - lamp_credit_kwh)
             drivers["heat_demand_kwh_yr"] = heat_kwh
             if heat_kwh is None:
                 gaps.add("heat pump: heat demand in kWh (needs greenhouse_heat_demand and gas_heat_kwh_per_m3)")
@@ -1053,6 +1250,15 @@ def summary_lines(result: dict) -> list[str]:
         if site.get("light"):
             f = site["light"]["annual_light_factor"]
             lines.append(f"    annual light factor on yield {f['low']:.2f}-{f['high']:.2f} (structure {site['light']['structure']})")
+        if site.get("lighting"):
+            g = site["lighting"]
+            fl = g["annual_light_factor"]
+            lines.append(f"    grow lights {g['fixture']}: {g['installed_ppfd_umol_m2_s']:.0f} umol/m2/s installed, "
+                         f"photon utilisation {g['photon_utilisation_fraction']['low']:.2f}-{g['photon_utilisation_fraction']['high']:.2f}, "
+                         f"lamp light {g['lamp_mol_m2_yr']['low']:.0f}-{g['lamp_mol_m2_yr']['high']:.0f} mol/m2/yr, "
+                         f"light factor with lights {fl['low']:.2f}-{fl['high']:.2f}, lit months {g['lit_months']['low']}, "
+                         f"lamp heat credit: {g['lamp_heat_credit']}")
+            lines.append(f"    caveat: {g['caveat']}")
         lines += [f"    note: {n}" for n in site.get("notes", [])]
     flags = result.get("market", {}).get("flags", [])
     if flags:

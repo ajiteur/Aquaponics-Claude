@@ -24,6 +24,7 @@ From `aquaponics-project`:
 | Configurator: build a system from parts, cost per kg (NL / Karnataka) | `.\run.bat configure_basil_dwc_nl` or `.\run.bat configure_basil_dwc_karnataka` |
 | Swaps: architecture, heating and part swaps side by side (NL / Karnataka) | `.\run.bat swaps_basil_nl` or `.\run.bat swaps_basil_karnataka` |
 | Cost sensitivity: which inputs move cost per kg most (NL / Karnataka) | `.\run.bat sensitivity_basil_nl` or `.\run.bat sensitivity_basil_karnataka` |
+| Grow lights: when to switch on and how much supplement (NL) | `.\run.bat lighting_basil_nl` |
 | Health check | `python scripts/check_mvp_integrity.py --quick` then `python -m unittest discover -s tests` |
 
 `run.bat` picks `.venv` if it exists, else the real Python path above, else `python`.

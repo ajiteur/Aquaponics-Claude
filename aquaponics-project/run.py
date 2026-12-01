@@ -39,6 +39,7 @@ CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
 CONFIGURATOR_SCRIPT = PROJECT_ROOT / "scripts" / "configure_system.py"
 SWAPS_SCRIPT = PROJECT_ROOT / "scripts" / "compare_swaps.py"
 SENSITIVITY_SCRIPT = PROJECT_ROOT / "scripts" / "cost_sensitivity.py"
+LIGHTING_SCRIPT = PROJECT_ROOT / "scripts" / "lighting_sweep.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -344,6 +345,32 @@ def run_sensitivity(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, sens.summary_lines(result)
 
 
+def run_lighting(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Grow lights: when to switch on and how much supplement (scripts/lighting_sweep.py)."""
+    sweep = load_module(LIGHTING_SCRIPT, "lighting_sweep")
+    try:
+        block = dict(spec)
+        if block.get("build_file"):
+            run_spec = json.loads(project_path(block["build_file"]).read_text(encoding="utf-8"))
+            block["build"] = run_spec["configurator"]["build"]
+        result = sweep.sweep(block)
+    except sweep.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "lighting_result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    fields = ["lamp_heat_credit", "fraction_of_plateau", "target_dli", "plant_kg_yr_mid", "lamp_fixtures",
+              "lamp_kwh_yr_mid", "cost_per_kg_low", "cost_per_kg_mid", "cost_per_kg_high", "marginal_cost_per_extra_kg"]
+    with open(out_dir / "lighting_ladder.csv", "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["estimate_status", "currency"] + fields, extrasaction="ignore")
+        writer.writeheader()
+        for credit, rows in result["ladder"].items():
+            for row in rows:
+                c = row["cost_per_kg_plant"]
+                writer.writerow({"estimate_status": "scenario_estimate", "currency": result["currency_code"],
+                                 "lamp_heat_credit": credit, **row, "cost_per_kg_low": c["low_cost"],
+                                 "cost_per_kg_mid": c["mid"], "cost_per_kg_high": c["high_cost"]})
+    return result, sweep.summary_lines(result)
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -373,8 +400,12 @@ def run(run_file: Path) -> int:
     if spec.get("sensitivity") is not None:
         _, se_lines = run_sensitivity(spec["sensitivity"], out_dir)
         lines += se_lines + [""]
-    if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity")):
-        raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps' or 'sensitivity' block.")
+    if spec.get("lighting_sweep") is not None:
+        _, li_lines = run_lighting(spec["lighting_sweep"], out_dir)
+        lines += li_lines + [""]
+    if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity", "lighting_sweep")):
+        raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity' "
+                       "or 'lighting_sweep' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

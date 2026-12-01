@@ -106,6 +106,90 @@
         }
       },
       "added_date_local": "2026-11-30"
+    },
+    {
+      "fact_id": "SLM_0004",
+      "statement": "In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese' basil given 100 umol/m2/s of supplemental LED or HPS light for 3 to 24 h a day over four seasons (natural DLI 6.9 to 13.9 mol/m2/d by season) did not always out-yield the unlit control: the authors report that 'some SL treatments had lower yields than the non-supplemented NL control'.",
+      "domain": "climate_light",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "single_source_approved_for_scenario_use",
+      "context": {
+        "location": "Knoxville, Tennessee, USA (35.9 N)",
+        "structure": "Venlo glass greenhouse, ebb-and-flow hydroponics",
+        "species": "basil (Ocimum basilicum 'Genovese')",
+        "period": "September 2016 to June 2017",
+        "supplemental_light": "100 umol/m2/s; HPS 6 and 12 h, 20B/80R LED 3, 6, 9, 12, 18 and 24 h per day"
+      },
+      "source_metadata": {
+        "source_id": "hammock_kopsell_sams_2023_basil_supplemental_light",
+        "citation": "Hammock HA, Kopsell DA, Sams CE 2023. Application timing and duration of LED and HPS supplements differentially influence yield, nutrient bioaccumulation, and light use efficiency of greenhouse basil across seasons. Frontiers in Plant Science 14:1174823.",
+        "url": "https://doi.org/10.3389/fpls.2023.1174823",
+        "section_id": "Abstract, Methods (light treatments), Table 1 (natural DLI by season)",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10644351/",
+        "read_date_local": "2026-11-30",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed university greenhouse trial.",
+        "confidence_reason": "Treatments and natural DLI read from the paper text; per-treatment yield changes were only read from a summary of Table 7, so they are not recorded here. One site, one cultivar, a red-blue LED spectrum and night-time lamp timing (lamps started 1 h before sunset), so it may not transfer to full-spectrum daytime top-up.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hammock_kopsell_sams_2023_basil_supplemental_light"
+          ]
+        },
+        "used_by": "scripts/configure_system.py supplemental_lighting caveat: the model counts lamp photons like sunlight on the DLI curve, which this trial suggests can overstate the gain",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-11-30",
+          "scope": "truth SLM_0004 for scenario use (caveat on grow-light results); stays provisional as a single source (AGENTS.md 6A) until a second Tier 1 or 2 source corroborates it",
+          "record": "Ajit's 'Sounds good' to the grow-lights summary (PR #43), project chat 2026-11-30 19:08 Europe/Amsterdam"
+        }
+      },
+      "added_date_local": "2026-11-30"
+    },
+    {
+      "fact_id": "SLM_0005",
+      "statement": "In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental lamps rated at 187 umol/m2/s (LED, above the crop rows) and 198 umol/m2/s (HPS, above two paths) per m2 of floor gave 170 umol/m2/s measured above the crop in both compartments, i.e. about 91% (LED) and 86% (HPS layout) of the rated lamp photons reached the crop plane (our arithmetic). Nelson and Bugbee 2014 state that canopy photon capture can exceed 90% in large greenhouses with narrow aisles, whatever the fixture type.",
+      "domain": "climate_light",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Bleiswijk-type Dutch trial greenhouse compartments (Wageningen University & Research)",
+        "structure": "Venlo glass greenhouse compartments, ceiling-hung top-lights",
+        "species": "tomato (the trial crop; the fraction is a geometry and lamp property, not a crop property)",
+        "supplemental_light": "LED 116 W/m2 and HPS 110 W/m2 electrical input; target 170 umol/m2/s above the crop"
+      },
+      "source_metadata": {
+        "source_id": "katzin_2020_greenlight",
+        "citation": "Katzin D, van Mourik S, Kempkes F, van Henten EJ 2020. GreenLight: an open source model for greenhouses with supplemental lighting: evaluation of heat requirements under LED and HPS lamps. Biosystems Engineering 194: 61-81.",
+        "url": "https://edepot.wur.nl/520969",
+        "section_id": "Table 2 (lamp parameters) and its note; Section 2.2 (lamp layout)",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://edepot.wur.nl/520969; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0099010",
+        "read_date_local": "2026-11-30",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, but the fraction is derived (rated vs measured intensity), not measured as such; the paper does not explain the gap.",
+        "confidence_reason": "One greenhouse and two lamp layouts; the gap may also include lamp output loss or measurement differences. Nelson and Bugbee 2014 give only an achievable bound (above 90%), not a measured value, and their Tables 3-4 were not read.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "katzin_2020_greenlight",
+            "nelson_bugbee_2014_greenhouse_lighting"
+          ]
+        },
+        "used_by": "catalog design rule lamp_photon_utilisation_fraction (0.86-0.91), used by site_models.supplemental_lighting"
+      },
+      "added_date_local": "2026-11-30"
     }
   ]
 }
