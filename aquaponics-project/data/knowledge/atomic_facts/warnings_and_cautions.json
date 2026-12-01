@@ -10,12 +10,25 @@
       "source_metadata": {
         "source_id": "wur_aquaponics_basics",
         "section_id": "section_001",
-        "source_type": "peer_reviewed_article"
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_wur_aquaponics_basics_20260404T214315Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 book chapter, but only one source states it and no second source was found. Accepted earlier; candidate for Ajit's re-review.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Wageningen/Springer open-access aquaponics book chapter; Tier 1 in the Trusted Source Map.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T214315Z"
     },
@@ -29,12 +42,28 @@
       "source_metadata": {
         "source_id": "nmsu_cr680_water_quality_parameters",
         "section_id": "ph_section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension statement of standard ammonia equilibrium chemistry; UF/IFAS FA031 states the same dependence and gives the table.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "uf_ifas_fa031_ammonia_in_aquatic_systems"
+          ]
+        },
+        "source_tier_reason": "New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.",
+        "cross_check_note": "Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T222043Z"
     },
@@ -48,12 +77,28 @@
       "source_metadata": {
         "source_id": "nmsu_cr680_water_quality_parameters",
         "section_id": "ph_section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension statement of standard ammonia equilibrium chemistry; UF/IFAS FA031 states the same dependence and gives the table.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "uf_ifas_fa031_ammonia_in_aquatic_systems"
+          ]
+        },
+        "source_tier_reason": "New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.",
+        "cross_check_note": "Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T222043Z"
     }

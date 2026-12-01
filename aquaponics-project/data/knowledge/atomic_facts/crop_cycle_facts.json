@@ -16,7 +16,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -26,6 +27,18 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Primary measurement from the UVI system (Tier 1). The Basil corroboration report and VR3 truths restate the same UVI study, so they are not independent.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25"
@@ -45,7 +58,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -55,6 +69,18 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Primary measurement from the UVI system (Tier 1). No independent second source; the Basil corroboration report restates the same study.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25"
@@ -74,7 +100,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -84,6 +111,18 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Primary measurement from the UVI system (Tier 1). The Basil corroboration report uses the same 2.0 kg/m2 figure from the same study, so not independent.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25",
@@ -104,7 +143,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -114,6 +154,21 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Primary UVI measurement (Tier 1). SRAC 454 (same research group, separate publication) gives about 11,000 lb basil a year; over UVI's 214 m2 of rafts that is about 23 kg/m2 (our arithmetic), matching the staggered figure.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454_rakocy_masser_losordo_aquaponics"
+          ]
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "cross_check_note": "Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25"
@@ -133,7 +188,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -143,6 +199,18 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Author observation in one Tier 1 paper; no second source.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25"
@@ -162,7 +230,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -172,6 +241,18 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Author conclusion in one Tier 1 paper; no second source.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25"
@@ -191,7 +272,8 @@
       "source_metadata": {
         "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
         "section_id": "materials_methods_results_tables_2_to_6",
-        "source_type": "peer_reviewed_journal"
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "web_read_2026-11-25_archive.uvi.edu Tilapia_and_Basil.pdf and ISTA6 676.pdf",
@@ -201,6 +283,18 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-11-25",
           "scope": "UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6"
+        },
+        "confidence_reason": "Primary UVI trial values (Tier 1); no independent second source read.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
         }
       },
       "added_date_local": "2026-11-25",

@@ -5,17 +5,32 @@
       "statement": "A pH range of 6.5-7.0 is a compromise between the needs of fish, beneficial bacteria, and plants.",
       "domain": "water_chemistry",
       "type": "definition",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source. The compromise idea is corroborated by OSU (Tier 1), which gives 6.5 to 7.5 and 6.8 to 7.2; the exact 6.5 to 7.0 bounds are Tier 3 only (context split). Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "osu_nitrification_media_bed_hla_6729"
+          ]
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"
@@ -25,17 +40,32 @@
       "statement": "A pH range of 6.5-7.0 creates an environment that is hospitable for fish, beneficial bacteria, and plants.",
       "domain": "system_design",
       "type": "dependency",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source. OSU (Tier 1) gives a similar compromise range (6.5 to 7.5, or 6.8 to 7.2); the exact bounds differ. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "osu_nitrification_media_bed_hla_6729"
+          ]
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"
@@ -45,17 +75,33 @@
       "statement": "When system water becomes more basic and pH rises, plants' ability to uptake specific nutrients needed for healthy growth is limited.",
       "domain": "biology",
       "type": "process",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source; e-GRO (Tier 1) says micronutrient availability falls as pH rises, and the Basil corroboration report says Fe uptake is inhibited above pH 6.5. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "uky_egro_managing_micronutrients_hydroponics"
+          ]
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "cross_check_note": "Checked against: e-GRO Alert 'Managing micronutrients in hydroponic culture' (University of Kentucky extension), https://greenhousehort.ca.uky.edu/sites/greenhousehort.ca.uky.edu/files/2022-03/Managinf%20Micronutrients%20in%20Hydroponic%20Culture.pdf (read 2026-12-01).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"
@@ -65,17 +111,34 @@
       "statement": "When pH decreases and becomes more acidic, nitrifying bacteria performance is affected.",
       "domain": "biology",
       "type": "process",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source; SRAC 454 (NITR_0004: practically stops below pH 6.0) and Tyson 2008 (PHB_0006) agree on the direction. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454_rakocy_masser_losordo_aquaponics",
+            "tyson_2008_hortscience_43_719"
+          ]
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "cross_check_note": "Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim); canon truth PHB_0006 (Tyson 2008: nitrification about four times faster at pH 8 than pH 6).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"
@@ -85,17 +148,30 @@
       "statement": "When nitrification slows down, ammonia increases and nitrate decreases.",
       "domain": "water_chemistry",
       "type": "process",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source. It follows logically from slower nitrification, but no Tier 1-2 source stating it was read. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "candidate_pending_user_review",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"
