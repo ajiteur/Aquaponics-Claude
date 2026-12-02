@@ -1,0 +1,2052 @@
+{
+  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Candidates until Ajit approves them (Approval Batch 013). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+  "facts": [
+    {
+      "fact_id": "OWQ_0001",
+      "statement": "Extension guidance for tank-cultured Nile tilapia gives an operating dissolved oxygen range of 5.0-7.5 mg/L; chronic DO below 3.5 mg/L reduces growth and feed conversion, and fish survive under 10 minutes at 0.8 mg/L.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tank or RAS culture"
+      },
+      "source_metadata": {
+        "source_id": "srac_282",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "DeLong, Losordo & Rakocy 2009, SRAC 282 Tank Culture of Tilapia, https://www.srac.msstate.edu/pdfs/Fact%20Sheets/282%20Tank%20Culture%20of%20Tilapia.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension fact sheet (SRAC), Tier 1.",
+        "confidence_reason": "Extension range agrees with Tran-Duy 2008 (intake higher at 5.6 than 3.0 mg/L), Tsadik & Kutty 1987 and SRAC 453 (5-6 mg/L for warm-water RAS). DO context only, not fish safety.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_282",
+            "tran_duy_2008_aquaculture_275_152",
+            "tsadik_kutty_1987_fao_arac_87_wp_10",
+            "srac_453"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "system_type": "tank_ras"
+      }
+    },
+    {
+      "fact_id": "OWQ_0002",
+      "statement": "Nile tilapia feed intake keeps rising with dissolved oxygen up to an incipient level of about 5.5 mg/L in fish over 200 g; at about 3.0 versus 5.6 mg/L, 21 g and 147 g fish ate and grew less, and larger fish were more oxygen-limited.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tank trials, satiation feeding"
+      },
+      "source_metadata": {
+        "source_id": "tran_duy_2011_aquac_res_43_730",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Tran-Duy, van Dam & Schrama 2011, Aquaculture Research 43:730-744, doi:10.1111/j.1365-2109.2011.02882.x; Tran-Duy et al. 2008, Aquaculture 275:152-162, doi:10.1016/j.aquaculture.2007.12.024"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed trials (Tier 1).",
+        "confidence_reason": "Two Wageningen trials agree; read from abstracts and the WUR record, temperature not on the pages read. A satiation-intake endpoint, a context split with SRAC's 3.5 mg/L chronic limit.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tran_duy_2011_aquac_res_43_730",
+            "tran_duy_2008_aquaculture_275_152"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "life_stage": "over 200 g (2011); 21 and 147 g (2008)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0003",
+      "statement": "In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen from about 7 to 3.4 mg/L cut daily gain from 0.032-0.034 to 0.014 g/day, and at 1.1-1.3 mg/L to 0.004-0.006 g/day, with FCR rising from 1.45 to 6.75.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "lab tanks"
+      },
+      "source_metadata": {
+        "source_id": "tsadik_kutty_1987_fao_arac_87_wp_10",
+        "source_type": "working_paper",
+        "source_tier": "tier_2",
+        "citation": "Tsadik & Kutty 1987, FAO ARAC/87/WP/10, https://www.fao.org/4/ac168e/ac168e00.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO working paper, not peer-reviewed.",
+        "confidence_reason": "Direction agrees with SRAC 282 and Tran-Duy; one small-fish trial in an FAO working paper (grey literature).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tsadik_kutty_1987_fao_arac_87_wp_10",
+            "srac_282",
+            "tran_duy_2008_aquaculture_275_152"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "feed-conversion"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "temperature_c": "28 +/- 2",
+        "species": "Oreochromis niloticus",
+        "life_stage": "8.1 g juveniles"
+      }
+    },
+    {
+      "fact_id": "OWQ_0004",
+      "statement": "Lettuce in floating rafts at 24 C showed no growth difference across root-zone dissolved oxygen from 2.1 to 16.8 mg/L, so its critical DO is below 2.1 mg/L; lettuce root respiration stopped near 78 umol/L (about 2.5 mg/L) at 23 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "DWC raft, lab"
+      },
+      "source_metadata": {
+        "source_id": "goto_1996_acta_hort_440",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Goto et al. 1996, Acta Horticulturae 440:205-210, doi:10.17660/ActaHortic.1996.440.36; Chun & Takakura 1994, Environ. Control Biol. 32:125-135, doi:10.2525/ecb1963.32.125"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed horticulture studies (Tier 1).",
+        "confidence_reason": "Two peer-reviewed lab studies agree that lettuce tolerates low DO; later cultivar studies (Ouyang 2020, Kurashina 2019, secondary citations) report gains from enrichment and Cornell practice targets 7-8 ppm: context split by cultivar and temperature.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "goto_1996_acta_hort_440",
+            "chun_takakura_1994_ecb_32_125",
+            "mattson_2016_gpn_cornell_leafy_greens"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "plants-light"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "temperature_c": "23-24",
+        "species": "Lactuca sativa",
+        "system_type": "dwc_raft"
+      }
+    },
+    {
+      "fact_id": "OWQ_0005",
+      "statement": "No root-zone dissolved oxygen threshold has been established for basil; basil in unaerated deep-water culture formed hypoxia-response root tissue (aerenchyma).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "DWC, unaerated"
+      },
+      "source_metadata": {
+        "source_id": "huntenburg_2026_jhsb_101_778",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Huntenburg et al. 2026, J. Hortic. Sci. Biotechnol. 101(6):778-787, doi:10.1080/14620316.2026.2661609"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One study, which itself says a threshold is still to be defined; this records a gap, not a value.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "huntenburg_2026_jhsb_101_778"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "plants-light"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Ocimum basilicum",
+        "system_type": "dwc_raft"
+      }
+    },
+    {
+      "fact_id": "OWQ_0006",
+      "statement": "In an NFT lettuce trough fed at 7.0 mg/L dissolved oxygen, outlet DO fell to 4.10 mg/L at 1.0 L/min and to 5.08, 5.20 and 5.80 mg/L at 2.0, 2.5 and 3.0 L/min.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "NFT"
+      },
+      "source_metadata": {
+        "source_id": "stoica_2022_scientific_papers_horticulture",
+        "source_type": "peer_reviewed_journal_regional",
+        "source_tier": "tier_2",
+        "citation": "Stoica et al. 2022, Scientific Papers Series B Horticulture (USAMV Bucharest), https://www.horticulturejournal.usamv.ro/pdf/2022/issue_1/Art79.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Regional peer-reviewed journal, treated as Tier 2.",
+        "confidence_reason": "One small regional study; shows DO falls along an NFT channel, no growth endpoint.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "stoica_2022_scientific_papers_horticulture"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "components-design"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "nft"
+      }
+    },
+    {
+      "fact_id": "OWQ_0007",
+      "statement": "Recirculating-aquaculture design keeps biofilter effluent dissolved oxygen at 2 mg/L or more; ammonia oxidisers are barely affected above 2 mg/L while Nitrobacter growth declines below 4 mg/L, so low biofilter oxygen is likely to show first as nitrite build-up.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS biofilter"
+      },
+      "source_metadata": {
+        "source_id": "ebeling_ista7_biofiltration_overview",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Ebeling 2006, Biofiltration-Nitrification Design Overview, ISTA7 RAS workshop (citing Wheaton 1985; Malone et al. 1998; Knowles et al. 1965), https://cals.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Short-course material by a recognised RAS author, Tier 2.",
+        "confidence_reason": "Course material citing two design originals; agrees with the existing canon nitrifier threshold (<2 mg/L inefficient). The nitrite-first reading is an inference.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ebeling_ista7_biofiltration_overview",
+            "pump_aeration_models_do_operational_thresholds"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "nitrification"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "biofilter"
+      }
+    },
+    {
+      "fact_id": "OWQ_0008",
+      "statement": "Oxygen half-saturation constants for nitrification span 0.1-2 mg/L in mixed cultures (under 0.1 in pure cultures), with about 0.45-0.56 mg/L fitted for ammonia oxidation in activated sludge at 22-25 C; the spread reflects oxygen diffusion into flocs or biofilm.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "activated sludge, review"
+      },
+      "source_metadata": {
+        "source_id": "stenstrom_song_1991_rjwpcf_63_208",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Stenstrom & Song 1991, Research Journal WPCF 63(3):208, https://www.seas.ucla.edu/stenstro/CEE253paper1.pdf; Straka et al. 2019, ISME J 13:1997-2004, doi:10.1038/s41396-019-0408-x"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "Two peer-reviewed sources agree near 0.5 mg/L for ammonia oxidisers, but both come from wastewater, not aquaculture biofilters; no NOB-specific value found.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "stenstrom_song_1991_rjwpcf_63_208",
+            "straka_2019_isme_j_13_1997"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrification"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "temperature_c": "22-25",
+        "system_type": "activated_sludge"
+      }
+    },
+    {
+      "fact_id": "OWQ_0009",
+      "statement": "A feed-based oxygen budget for recirculating fish culture uses about 0.25 kg O2 per kg feed for fish, 0.12 for nitrifiers and 0.13 for heterotrophs (up to 0.5 when solids stay in the system), about 0.50 in total, with about 1 kg suggested for design when solids handling is poor.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS"
+      },
+      "source_metadata": {
+        "source_id": "timmons_ista7_loading_growth_slides",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Timmons, Loading and Growth, ISTA7 RAS workshop slides (Univ. Arizona, about 2006), https://ag.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Course slides by the RAS textbook author, Tier 2; corroborated by an extension sheet.",
+        "confidence_reason": "SRAC 451 brackets the total at 0.3-0.75 lb O2 per lb feed and Watten et al. give 0.25-0.5 for fish; generic warm-water RAS values, no total measured in a coupled aquaponics system. Not total oxygen demand of a real system.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "timmons_ista7_loading_growth_slides",
+            "srac_451",
+            "watten_ista7_co2_control_slides"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "oxygen-demand"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "ras"
+      }
+    },
+    {
+      "fact_id": "OWQ_0010",
+      "statement": "Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as CaCO3 when bacterial cell growth is included (4.57 g O2 and 7.14 g CaCO3 without it) and releases 5.85 g CO2; TAN produced is feed x protein fraction x 0.092.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS, autotrophic nitrification"
+      },
+      "source_metadata": {
+        "source_id": "ebeling_timmons_bisogni_2006_aquaculture_257_346",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Ebeling, Timmons & Bisogni 2006, Aquaculture 257:346-358, doi:10.1016/j.aquaculture.2006.03.019"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "Peer-reviewed stoichiometry; the 0.092 TAN factor and about 3 percent of feed agree with SRAC 451. 4.18 and 4.57 are different bases, not a conflict.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ebeling_timmons_bisogni_2006_aquaculture_257_346",
+            "timmons_ista7_loading_growth_slides",
+            "srac_451"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrification",
+          "oxygen-demand"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0011",
+      "statement": "Nile tilapia oxygen consumption measured at 20, 25 and 30 C fell with size and rose with temperature: 318.8, 435.2 and 611.1 mg O2/kg/h for 4 g fish and 69.4, 115.9 and 236.0 mg O2/kg/h for 400 g fish, about 1.61 times from 20 to 25 C and 1.53 times from 25 to 30 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "continuous-flow respirometry, 12L:12D"
+      },
+      "source_metadata": {
+        "source_id": "kim_jo_1999_j_aquaculture_korea_12_247",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Kim & Jo 1999, Journal of Aquaculture (Korea) 12(3):247-254, https://koreascience.kr/article/JAKO199911920164768.page?lang=en"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed regional journal (Tier 1), abstract only.",
+        "confidence_reason": "One respirometry study read from abstract and table summary; feeding state unclear; implies 0.38-0.57 kg O2/kg feed for 400 g fish at 30 C (derived), above the 0.25 budget term, so kept as a separate path. No data above 30 C.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "kim_jo_1999_j_aquaculture_korea_12_247"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "oxygen-demand",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "temperature_c": "20, 25, 30",
+        "species": "Oreochromis niloticus",
+        "life_stage": "4-400 g"
+      }
+    },
+    {
+      "fact_id": "OWQ_0012",
+      "statement": "Fresh-water dissolved oxygen saturation follows the Benson & Krause equations adopted by USGS: 9.09, 8.26 and 7.56 mg/L at 20, 25 and 30 C at 1 atm, falling in proportion to (station pressure - water vapour pressure).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "fresh water, salinity 0"
+      },
+      "source_metadata": {
+        "source_id": "usgs_tm_2011_03_do_saturation",
+        "source_type": "official_agency_method",
+        "source_tier": "tier_1",
+        "citation": "USGS Office of Water Quality Technical Memorandum 2011.03, https://water.usgs.gov/water-resources/memos/documents/WQ.2011.03.pdf (Benson & Krause 1980, 1984)"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official USGS method (Tier 1).",
+        "confidence_reason": "Coded equations reproduce the YSI solubility table to two decimals at 20, 25 and 30 C (check values 9.0924, 8.2635, 7.5588).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "usgs_tm_2011_03_do_saturation",
+            "ysi_xa00055_o2_solubility_table"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "oxygen-demand"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0013",
+      "statement": "Dissolved oxygen saturation at altitude is about 90 percent of the sea-level value at 684 mm Hg (about 880 m) and 89 percent at 676 mm Hg (about 972 m); the standard atmosphere gives 90.8 kPa at 914 m.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "fresh water"
+      },
+      "source_metadata": {
+        "source_id": "ysi_xa00055_o2_solubility_table",
+        "source_type": "manufacturer_technical_note",
+        "source_tier": "tier_3",
+        "citation": "YSI XA00055 oxygen solubility table, https://www.ysi.com/File%20Library/Documents/Technical%20Notes/DO-Oxygen-Solubility-Table.pdf; Engineering ToolBox air pressure vs altitude; McGraw-Hill standard atmosphere chapter"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Manufacturer technical note, corroborated by official and textbook sources.",
+        "confidence_reason": "Manufacturer table (Tier 3) consistent with the USGS pressure factor and the textbook standard atmosphere; weather shifts true station pressure by a few percent.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ysi_xa00055_o2_solubility_table",
+            "engineering_toolbox_air_altitude_pressure",
+            "anderson_mcgraw_hill_ch3_standard_atmosphere",
+            "usgs_tm_2011_03_do_saturation"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "energy-climate"
+        ],
+        "concepts": [
+          "oxygen-demand"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0014",
+      "statement": "Diffused-air aerators deliver about 1-3 lb O2 per hp-h (about 0.6-1.8 kg O2/kWh) with diffusers 3-4 ft (0.9-1.2 m) deep under standard test conditions; pond tests (Boyd 1998) average 1.5 lb O2/hp-h for diffused air against 3.6 for paddlewheels.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "ponds and deep tanks, clean water 20 C, DO 0"
+      },
+      "source_metadata": {
+        "source_id": "srac_3700_tucker_2005",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Tucker 2005, SRAC 3700 Pond Aeration, https://srac.tamu.edu/fact-sheets/serve/292; USDA-NRCS AEN-3 (Boyd 1998 table), https://uapb.edu/wp-content/uploads/2023/07/NRCS-AEN-3-Aeration-of-Ponds-Used-in-Aquaculture.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension sources (Tier 1).",
+        "confidence_reason": "Two extension sources agree (0.6-1.8 and 0.67-1.22 kg O2/kWh), but both are pond or 0.9-1.2 m tests; shallow airstones in aquaponics tanks are less efficient and unmeasured.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_3700_tucker_2005",
+            "usda_nrcs_aen_3_pond_aeration",
+            "watten_ista7_co2_control_slides"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality",
+          "energy-climate"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "energy-use"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "pond"
+      }
+    },
+    {
+      "fact_id": "OWQ_0015",
+      "statement": "Aquaculture aerators transfer only about 40-60 percent of their standard aeration efficiency in the field when pond DO is held near 3-4 mg/L.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "ponds"
+      },
+      "source_metadata": {
+        "source_id": "boyd_2015_gsa_efficiency_of_mechanical_aeration",
+        "source_type": "trade_article_by_researcher",
+        "source_tier": "tier_2",
+        "citation": "Boyd 2004 and 2015, Global Aquaculture Advocate (Global Seafood Alliance), https://www.globalseafood.org/advocate/efficiency-of-mechanical-aeration/"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade articles by the leading aeration researcher, Tier 2.",
+        "confidence_reason": "Two articles by the same author (40-50 and 40-60 percent): consistent, but not independent. The candidate field-correction equation gives 0.52 under the same conditions.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "boyd_2015_gsa_efficiency_of_mechanical_aeration",
+            "boyd_2004_gsa_overview_mechanical_pond_aeration"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "pond"
+      }
+    },
+    {
+      "fact_id": "OWQ_0016",
+      "statement": "Pond-water oxygen transfer correction factors measured alpha 0.66-1.07 (mean 0.94) and beta 0.92-1.00 (mean 0.98); the clean-water temperature coefficient theta is 1.024.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pond water"
+      },
+      "source_metadata": {
+        "source_id": "shelton_boyd_1983_tafs_112_120",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Shelton & Boyd 1983, Trans. Am. Fish. Soc. 112:120-122, doi:10.1577/1548-8659(1983)112<120:CFFCOR>2.0.CO;2; Roy et al. 2024, Heliyon 10:e26367, doi:10.1016/j.heliyon.2024.e26367 (theta, citing ASCE 2-06)"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "Alpha and beta from one pond study (abstract level); wastewater alpha is 0.3-0.8 and aquaponics water is unmeasured; theta from one peer-reviewed secondary citation of ASCE.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "shelton_boyd_1983_tafs_112_120",
+            "roy_2024_heliyon_10_e26367"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "pond"
+      }
+    },
+    {
+      "fact_id": "OWQ_0017",
+      "statement": "Clean-water oxygen transfer efficiency is about 6-7.5 percent per metre of submergence for fine-pore diffusers (also stated as 3-4 percent) and up to about 3 percent per metre for coarse bubbles, so diffusers 0.3-1.5 m deep dissolve only a few to about 10 percent of the oxygen in the air.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "wastewater basins, clean water"
+      },
+      "source_metadata": {
+        "source_id": "stenstrom_rosso_2010_ucla_aeration_notes",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Stenstrom & Rosso 2010, Aeration (UCLA course notes), https://www.seas.ucla.edu/stenstro/Aeration.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "University course notes by aeration researchers, Tier 2.",
+        "confidence_reason": "Wastewater basins deeper than aquaponics tanks; the source states two fine-pore ranges. The shallow-depth total is derived arithmetic.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "stenstrom_rosso_2010_ucla_aeration_notes"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "wastewater"
+      }
+    },
+    {
+      "fact_id": "OWQ_0018",
+      "statement": "Recirculating tank design practice injects air no deeper than about 1.5 m to limit dissolved gas pressure, sizes aeration to replace all oxygen in 20-30 minutes at peak feeding with a 1.5 safety factor on the peak ration, and restores power or blowers within 20 minutes.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "commercial RAS"
+      },
+      "source_metadata": {
+        "source_id": "srac_453",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Malone 2013, SRAC 453 Recirculating Aquaculture Tank Production Systems: A Review of Current Design Practice, https://www.srac.msstate.edu/pdfs/Fact%20Sheets/453%20Recirculating%20Aquaculture%20Tank%20Production%20Systems-%20A%20Review%20of%20Current%20Design%20Practice.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension fact sheet (Tier 1).",
+        "confidence_reason": "Design rules, not measurements; SRAC 451 adds that aeration failure can lose a crop in half an hour.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "srac_453"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "system-sizing"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "ras"
+      }
+    },
+    {
+      "fact_id": "OWQ_0019",
+      "statement": "The UVI aquaponic system held raft-tank DO at about 6-7 mg/L (about 80 percent of saturation) with one air diffuser every 4 ft along the hydroponic tanks, using a 1.5 hp blower for the fish and 1 hp for the plants.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "UVI coupled DWC raft, tropical"
+      },
+      "source_metadata": {
+        "source_id": "srac_454",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Rakocy, Masser & Losordo 2006, SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf; Rakocy et al., ISTA9 UVI aquaponic system"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension fact sheet (Tier 1).",
+        "confidence_reason": "UVI documents agree on blower sizes (the existing catalog flags a 1 vs 2 hp plant-blower conflict in the UVI costing).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454",
+            "rakocy_ista9_uvi_aquaponic_system"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "dwc_raft",
+        "location": "St. Croix, USVI"
+      }
+    },
+    {
+      "fact_id": "OWQ_0020",
+      "statement": "A small raft aquaponics system in Baltimore used 19,526 kWh of electricity a year, 56 kWh per kg of crops and 159 kWh per kg of tilapia gain, with in-tank water heaters the largest use; aeration was not reported separately.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small raft aquaponics, Maryland, USA"
+      },
+      "source_metadata": {
+        "source_id": "love_uhl_genello_2015_aquac_eng",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Love, Uhl & Genello 2015, Aquacultural Engineering, https://clf.jhsph.edu/publications/energy-and-water-use-small-scale-raft-aquaponics-system-baltimore-maryland-united"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed measurement (Tier 1).",
+        "confidence_reason": "One measured system (temperate US, small scale); RAS literature spans 3-81 kWh per kg fish (Zoli & Bacenetti 2025), so per-kg energy varies widely.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "love_uhl_genello_2015_aquac_eng"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "published-systems"
+        ],
+        "concepts": [
+          "energy-use",
+          "validation-datasets"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "dwc_raft",
+        "location": "Baltimore, USA"
+      }
+    },
+    {
+      "fact_id": "OWQ_0021",
+      "statement": "Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60 mg/L CO2 operational level often quoted for tilapia rests on unpublished data.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS"
+      },
+      "source_metadata": {
+        "source_id": "watten_ista7_co2_control_slides",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Watten, Timmons, Vinci & Summerfelt, CO2 Control, ISTA7 RAS workshop slides, https://ag.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Course slides citing unpublished data, Tier 2.",
+        "confidence_reason": "The 1.38 ratio is stoichiometry (44/32); the 60 mg/L level is a context split with Hamad 2024 (metabolic effects from 10 mg/L, PHB_0012) and SRAC's under-20 guidance.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "watten_ista7_co2_control_slides",
+            "hamad_2024_aquaculture_590_741038",
+            "srac_452"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-co2"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus"
+      }
+    },
+    {
+      "fact_id": "OWQ_0022",
+      "statement": "At 100 mg/L alkalinity, equilibrium dissolved CO2 is about 70 mg/L at pH 6.5, 20 mg/L at pH 7.0 and 3 mg/L at pH 8.0, and a packed-column stripper removes about 60 percent of CO2 with 1,000 ppm in the stripping air but about 20 percent with 5,000 ppm.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS degassing"
+      },
+      "source_metadata": {
+        "source_id": "watten_ista7_co2_control_slides",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Watten, Timmons, Vinci & Summerfelt, CO2 Control, ISTA7 RAS workshop slides, https://ag.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Course slides, Tier 2.",
+        "confidence_reason": "Values read from graphs in course slides; SRAC 464 gives a consistent pond example (12.8 mg/L at pH 7.2). The stripping result matters for CO2-enriched greenhouse air (inference).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "watten_ista7_co2_control_slides",
+            "srac_464"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "ph-alkalinity"
+        ],
+        "concepts": [
+          "dissolved-co2"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "ph": "6.5-8.0"
+      }
+    },
+    {
+      "fact_id": "OWQ_0023",
+      "statement": "Fish culture produces about 25 percent of the feed fed as dry suspended solids (SRAC 453 says about half of eaten feed is excreted as solids, on a different basis).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS"
+      },
+      "source_metadata": {
+        "source_id": "ebeling_vinci_ista7_solids_control_slides",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Ebeling & Vinci, Solids Control, ISTA7 RAS workshop slides, https://cals.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Course slides, Tier 2.",
+        "confidence_reason": "Two sources on different bases (feed fed vs feed eaten, dry mass); recorded as a context split.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "ebeling_vinci_ista7_solids_control_slides",
+            "srac_453"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "suspended-solids"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "system_type": "ras"
+      }
+    },
+    {
+      "fact_id": "OWQ_0024",
+      "statement": "Fish-culture guidance keeps suspended solids at or below about 15-40 mg/L (Alabaster & Lloyd up to 25, FIFAC under 15, Muir 20-40); tilapia reportedly grow well above 100 mg/L, but only anecdotally, and no numeric limit exists for plant roots.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS and aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "ebeling_vinci_ista7_solids_control_slides",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Ebeling & Vinci, Solids Control, ISTA7 RAS workshop slides; SRAC 454 (roots)"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Course slides, Tier 2.",
+        "confidence_reason": "Secondary compilation of older guidance; the tilapia figure is anecdote; SRAC 454 only says solids on roots cause oxygen-free zones.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "ebeling_vinci_ista7_solids_control_slides",
+            "srac_454"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "suspended-solids"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0025",
+      "statement": "Solids capture differs widely by device: the UVI clarifier removes about 50 percent by design (netting tanks take the rest, keeping solids for mineralisation), a radial-flow settler removed 77.9 percent and a swirl separator 37.1 percent in a trout RAS, and a UVI-type raft trial found no TSS or yield difference between clarifier and swirl separator.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS and UVI-type aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "srac_454",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "SRAC 454; Davidson & Summerfelt 2005 (Global Aquaculture Advocate summary of Aquacultural Engineering paper); Danaher et al. 2013, JWAS 44:374-383, doi:10.1111/jwas.12040"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Extension and peer-reviewed sources (Tier 1).",
+        "confidence_reason": "Removal depends on design flow and inflow TSS (swirl separators 37 vs 80 percent in two studies): context split. Some read as abstracts or summaries.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "srac_454",
+            "davidson_summerfelt_2005_radial_vs_swirl",
+            "danaher_2013_jwas_44_374",
+            "ebeling_vinci_ista7_solids_control_slides"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "suspended-solids",
+          "system-sizing"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0026",
+      "statement": "The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg/L NO2-N (95 percent CI 35-127) in 4.4 g fish to 8 mg/L NO2-N (4-11) in 90.7 g fish; calcium or sodium chloride protected both sizes.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "lab toxicity test"
+      },
+      "source_metadata": {
+        "source_id": "atwood_2001_naja_63_49",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Atwood et al. 2001, North American Journal of Aquaculture 63:49-51, doi:10.1577/1548-8454(2001)063<0049:TONTNT>2.0.CO;2"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "Azevedo et al. 2004 cites the 8 mg/L value (0.57 mM); read from abstracts, temperature and chloride not stated. Acute lethality, not a safe level or fish safety.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "atwood_2001_naja_63_49",
+            "azevedo_2004_alr_17"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "life_stage": "4.4 g and 90.7 g"
+      }
+    },
+    {
+      "fact_id": "OWQ_0027",
+      "statement": "Chloride protects tilapia against nitrite: raising chloride from 35 to 70 mg/L raised the nitrite 96-hour LC50 of 1.8 g fish from 28.18 to 44.67 mg/L; recommended chloride-to-nitrite ratios differ in basis (SRAC 452: 6-10 per NO2-N in text, 5-6 in its table; UF/IFAS: 6 per NO2- ion).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "lab toxicity test; pond guidance"
+      },
+      "source_metadata": {
+        "source_id": "yanbo_2006_fpb_32_49",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Yanbo et al. 2006, Fish Physiology and Biochemistry 32:49-54, doi:10.1007/s10695-005-5744-2; SRAC 452; Francis-Floyd UF/IFAS VM 86"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed plus extension (Tier 1).",
+        "confidence_reason": "Direction is consistent; the LC50 unit basis is unstated and the dosing ratios differ about 3.3-fold depending on NO2-N vs NO2- basis.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "yanbo_2006_fpb_32_49",
+            "srac_452",
+            "uf_ifas_vm86"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "life_stage": "1.8 g juveniles"
+      }
+    },
+    {
+      "fact_id": "OWQ_0028",
+      "statement": "Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish culture (tilapia show little stress below 5 ppm) and under 1 mg/L in aquaponics guides.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS and aquaponics guidance"
+      },
+      "source_metadata": {
+        "source_id": "srac_452",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Masser, Rakocy & Losordo 1999, SRAC 452; FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014); NMSU CR-680"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension and FAO sources (Tier 1).",
+        "confidence_reason": "Three guidance sources in the same range; system-type context split (RAS vs aquaponics); aquaponics values do not state NO2-N or NO2-.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_452",
+            "fao_tp_589",
+            "nmsu_cr_680"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0029",
+      "statement": "Juvenile Nile tilapia held at 1000 mg/L NO3-N and 27.3 C showed 62.5 percent survival and 29 percent lower growth rate, and the authors advise keeping nitrate below 500 mg/L NO3-N.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS"
+      },
+      "source_metadata": {
+        "source_id": "monsees_2017_aquac_res_48_3482",
+        "source_type": "trade_summary_of_peer_reviewed",
+        "source_tier": "tier_3",
+        "citation": "Monsees et al. 2017, Aquaculture Research 48:3482-3492, doi:10.1111/are.13174 (read via The Fish Site summary, https://thefishsite.com/articles/chronic-exposure-to-high-nitrate-concentration-reduces-growth-and-affects-health-of-juvenile-nile-tilapia-in-ras)"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade summary of a peer-reviewed study, Tier 3 until the paper is read.",
+        "confidence_reason": "Full text not read; trade summary only. Extension limits are lower (SRAC 452 about 300, FAO under 400) with unclear N basis.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "monsees_2017_aquac_res_48_3482"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "temperature_c": "27.3",
+        "species": "Oreochromis niloticus",
+        "life_stage": "juveniles"
+      }
+    },
+    {
+      "fact_id": "OWQ_0030",
+      "statement": "Aquaponics guides keep nitrate at 5-150 mg/L as a plant-uptake balance (above 150 means too few plants), separate from fish toxicity limits (SRAC 452 about 300 ppm; FAO under 400 mg/L for warm-water fish).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "aquaponics guidance"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp_589",
+        "source_type": "technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589; NMSU CR-680; SRAC 452"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical manual and extension (Tier 1).",
+        "confidence_reason": "FAO and NMSU agree on 5-150; N basis (NO3-N or NO3-) not stated.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp_589",
+            "nmsu_cr_680",
+            "srac_452"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "plants-light"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits",
+          "plant-nitrogen-uptake"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0031",
+      "statement": "Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS and aquaponics guidance"
+      },
+      "source_metadata": {
+        "source_id": "srac_452",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "SRAC 452; NMSU CR-680; SRAC 454; SRAC 464"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension (Tier 1).",
+        "confidence_reason": "Four extension sources agree; no tilapia-specific calcium target found.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_452",
+            "nmsu_cr_680",
+            "srac_454",
+            "srac_464"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "base-dosing"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    },
+    {
+      "fact_id": "OWQ_0032",
+      "statement": "Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "species fact sheets"
+      },
+      "source_metadata": {
+        "source_id": "fao_nile_tilapia_fact_sheet_rakocy",
+        "source_type": "official_species_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Rakocy, FAO Cultured Aquatic Species fact sheet: Oreochromis niloticus, https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm; SRAC 282; NMSU CR-680"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO and extension (Tier 1).",
+        "confidence_reason": "Growth optimum agrees across SRAC 282 and NMSU; lethal and preferred ranges from one FAO sheet; preference vs culture optimum is a context split.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_nile_tilapia_fact_sheet_rakocy",
+            "srac_282",
+            "nmsu_cr_680"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "water-temperature-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus"
+      }
+    },
+    {
+      "fact_id": "OWQ_0033",
+      "statement": "Aquaponics guides give water temperature ranges of 22-32 C for warm-water fish, 16-30 C for hydroponic plants and 14-34 C for nitrifying bacteria, with 18-30 C as the compromise (NMSU: vegetables 21-24 C); no peer-reviewed root-zone optimum for lettuce or basil was found.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "aquaponics guidance"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp_589",
+        "source_type": "technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589; NMSU CR-680"
+      },
+      "review_metadata": {
+        "reviewed_from": "oxygen and water quality deep research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical manual and extension (Tier 1).",
+        "confidence_reason": "Two guides roughly agree; neither cites trials; crop root-zone, Pythium and bolting thresholds are a gap that matters most for warm water in South India.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp_589",
+            "nmsu_cr_680"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "plants-light"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "lettuce",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+      }
+    }
+  ]
+}

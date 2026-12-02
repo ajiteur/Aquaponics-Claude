@@ -64,7 +64,8 @@
       "evidence_still_needed": "Tier 1-2 RAS or aquaponics engineering manuals, or peer-reviewed aeration efficiency studies, to parameterize energy models.",
       "source_section": "Unresolved item 6",
       "priority": "high",
-      "status": "open"
+      "status": "open",
+      "resolution_note": "2026-12-02 (oxygen and water quality pass): partly answered. Candidate model oxygen_aeration_models.json (src/oxygen_aeration.py, opt-in in the configurator as site_models.oxygen_balance): feed-based O2 budget 0.50-1.12 kg O2/kg feed, Benson & Krause saturation with elevation, diffused-air SAE 0.6-1.8 kg O2/kWh (SRAC 3700, Boyd 1998 via USDA-NRCS) with a field correction (alpha, beta, theta 1.024) that matches Boyd's 40-60 percent field rule. Still open: SAE of airstones in tanks under 0.9 m, aquaponics-water alpha, plant-root O2 demand, a printed source for the full field-correction equation, and measured aeration kWh in any aquaponics system. Candidate truths OWQ_0009 and OWQ_0014-OWQ_0018."
     },
     {
       "ticket_id": "UQ-007",
