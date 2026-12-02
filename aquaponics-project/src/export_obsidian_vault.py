@@ -308,7 +308,8 @@ def render_atomic_facts_index_note(atomic_fact_files: list[Path]) -> str:
     lines.append("")
     lines.append(f"Generated at: `{GENERATED_AT}`")
     lines.append("")
-    lines.append("This index links the currently exported atomic-truth notes.")
+    lines.append("This index links the four April 2026 atomic-truth files. Every truth, including the ones added")
+    lines.append("since, is filed by topic under [[Truths/Truths|Truths]]; that is the main view.")
     lines.append("")
 
     if not atomic_fact_files:
@@ -342,6 +343,32 @@ def title_from_atomic_fact_filename(filename: str) -> str:
     return mapping.get(stem, stem.replace("_", " ").title())
 
 
+def render_empty_file_explanation(source_path: Path) -> list[str]:
+    """Say why an accepted-facts file is empty and point to its candidates, if any."""
+    candidates_path = source_path.with_name(f"provisional_{source_path.name}")
+    candidates = (load_json(candidates_path, default={}) or {}).get("facts", [])
+    lines = [
+        "## Why this is empty",
+        "",
+        "This file holds only **accepted** truths of this kind, and none has been accepted yet.",
+        "It is not a gap in research: no truth of this kind has been through an approval batch.",
+        "",
+    ]
+    if candidates:
+        from export_truths_to_vault import domain_folder, note_title
+        lines.append(f"{len(candidates)} candidate(s) of this kind wait for review in "
+                     f"`{candidates_path.relative_to(PROJECT_ROOT).as_posix()}`:")
+        lines.append("")
+        for fact in candidates:
+            title = note_title(fact)
+            lines.append(f"- [[Truths/{domain_folder(fact)}/{title}|{fact.get('fact_id', '?')}]]: {fact.get('statement', '')}")
+        lines.append("")
+    lines.append("Operational guidance learned since April (dosing, sizing, feeding rules) was filed by topic,")
+    lines.append("not here: see [[Truths/Truths|Truths]]. This Atomic Truths view keeps only the four April files.")
+    lines.append("")
+    return lines
+
+
 def render_atomic_facts_note(title: str, facts_doc: dict, source_path: Path) -> str:
     facts = facts_doc.get("facts", [])
     related_links = [
@@ -371,8 +398,8 @@ def render_atomic_facts_note(title: str, facts_doc: dict, source_path: Path) -> 
     lines.append("")
 
     if not facts:
-        lines.append("- No facts found in this file.")
-        lines.append("")
+        lines.extend(render_empty_file_explanation(source_path))
+        append_related_notes(lines, related_links + [("Truths/Truths", "Truths"), ("Learnings/Knowledge Coverage", "Knowledge Coverage")])
         return "\n".join(lines)
 
     for fact in facts:
