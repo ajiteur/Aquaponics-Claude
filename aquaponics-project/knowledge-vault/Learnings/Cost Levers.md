@@ -9,6 +9,33 @@ How to read it: each lever is run alone against the base build, then the levers 
 - **Karnataka: selling the fish is what gets the unit to break-even.** The unit makes about 1,770 kg of tilapia a year beside 2,420 kg of basil, and the cost tool never credited it. With basil at ₹100/kg (the bottom of your band), the counted cost is covered in the mid case if tilapia sells for **₹79/kg or more** (₹43 in the low-cost case, ₹126 in the high-cost case). Listings found today run ₹100-250/kg (candidate, low confidence). With every conditional lever on as well, basil at ₹100 covers the counted cost on its own in the mid case.
 - **Netherlands: still short, but closer.** Grow lights and a heat pump bring mid cost from €36.09 to €14.38/kg of basil, against a €7-9 price. The unit would then need tilapia to sell for about **€10/kg** to break even with basil at €7. No Dutch farm-gate tilapia price has been found, so this stays open until a buyer quotes.
 
+## Break-even by fish price
+
+Ajit has no live Bangalore tilapia price (2026-12-02), so break-even is shown for a spread of fish prices instead of one number. Each cell is the basil price at which the unit covers its counted cost (low-cost / mid / high-cost case). A negative figure means the fish alone pay for it. The farm-gate fish price is open question UQ-024.
+
+Karnataka, ₹ per kg (basil band ₹100-250):
+
+| Fish sells for | Base build | All levers stacked |
+|---|---|---|
+| ₹0 (not sold) | 134 / 158 / 187 | 67 / 86 / 181 |
+| ₹50 | 95 / 121 / 153 | 28 / 50 / 146 |
+| ₹79 | 72 / 100 / 133 | 5 / 28 / 126 |
+| ₹100 | 56 / 85 / 118 | −11 / 13 / 111 |
+| ₹150 | 17 / 48 / 83 | −50 / −24 / 77 |
+| ₹200 | −22 / 11 / 49 | −89 / −60 / 42 |
+| ₹250 | −61 / −25 / 14 | −128 / −97 / 7 |
+
+Netherlands, € per kg (basil band €7-9):
+
+| Fish sells for | Base build (unlit, gas) | Lights + heat pump | All levers stacked |
+|---|---|---|---|
+| €0 | 22.84 / 36.09 / 59.84 | 10.89 / 14.38 / 18.50 | 7.62 / 10.50 / 16.17 |
+| €4 | 18.06 / 30.44 / 52.62 | 7.78 / 11.45 / 15.72 | 4.50 / 7.58 / 13.39 |
+| €8 | 13.27 / 24.78 / 45.40 | 4.66 / 8.53 / 12.95 | 1.39 / 4.65 / 10.62 |
+| €12 | 8.49 / 19.13 / 38.17 | 1.55 / 5.60 / 10.18 | −1.73 / 1.73 / 7.85 |
+
+How to read it: in Karnataka, if the fish fetch even ₹79/kg, basil at the bottom of your band (₹100) covers the mid case. In the Netherlands, with lights and a heat pump, the fish need about €8-10/kg before basil at €7-9 covers the mid case.
+
 ## Karnataka (₹ per kg of basil, mid case)
 
 Base: ₹134 / 158 / 187 (low / mid / high).
@@ -60,7 +87,7 @@ From Reddit r/aquaponics (2024), permies.com (2012-2016), the Open Source Ecolog
 
 ## What to do next, in order
 
-1. **A tilapia farm-gate price.** Karnataka: one or two buyer quotes for 0.5 kg live fish would firm up the biggest lever. Netherlands: one quote decides whether a ~€10/kg fish price is realistic.
+1. **A tilapia farm-gate price (UQ-024).** Ajit has none today. Karnataka: a state fisheries or NFDB market report, a KVAFSU rate list, or two buyer quotes for 0.5 kg live fish. Netherlands: one quote decides whether €8-10/kg is realistic.
 2. **Your tap or borewell alkalinity test** (also closes UQ-019 for your site).
 3. **A summer heat-stress rule for basil**, so dropping the fan-pad is priced honestly, and fan-pad days per year.
 4. **A part-year season option** for the Netherlands.

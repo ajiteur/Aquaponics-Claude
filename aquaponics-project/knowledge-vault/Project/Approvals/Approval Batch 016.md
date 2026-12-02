@@ -28,7 +28,7 @@ Status: open, waiting for Ajit. Opened 2026-12-02 for the cost-reduction pass ("
 
 ## D. Questions for Ajit
 
-- Do you know what a Bangalore buyer pays for live tilapia of about 0.5 kg? It is the biggest lever for break-even.
+- Do you know what a Bangalore buyer pays for live tilapia of about 0.5 kg? Answered 2026-12-02: Ajit has no live price. The online range stays a low-confidence candidate, break-even is shown by fish price in [[Learnings/Cost Levers|Cost Levers]], and the farm-gate price is open question UQ-024.
 - For the Netherlands, is a buyer quote for whole tilapia worth chasing, given the unit then needs about €10/kg for the fish?
 
 ## Related Notes
