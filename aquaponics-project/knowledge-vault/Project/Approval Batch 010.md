@@ -1,6 +1,6 @@
 # Approval Batch 010
 
-Open. When it's ready, reply "approve batch 010 as recommended", or list the item numbers you want changed. Approvals are then recorded next to each value (who, date, scope).
+Status: approved as recommended by Ajit on 2026-12-02 ("approve batch 010 as recommended", 03:25 Europe/Amsterdam). B1 and B2 are approved for scenario use and C1 (FISH_0012) is accepted; B3, B4, C2 and C3 stay candidates. The approval records go next to each value in PR #51.
 
 Opened: 2026-12-02, against `main` after Approval Batch 009. Covers PR #50 (ready after the Batch 009 record) and PR #51 (tilapia growth: cool water lowers appetite, upkeep is paid before growth). Rule used (AGENTS.md 6A): approve medium or high confidence items that are corroborated; keep low-confidence, single-source and conflicting items as candidates. Low-confidence values may still be used when labelled and run as ranges (Ajit, 2026-12-01).
 
