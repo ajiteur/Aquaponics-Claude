@@ -39,5 +39,5 @@ Opened: 2026-12-01, against `main` at `897df17` (save-point-008). Covers PR #47 
 
 ## Related Notes
 
-- [[Project/Approval Batch 007|Approval Batch 007]]
+- [[Project/Approvals/Approval Batch 007|Approval Batch 007]]
 - [[Project/Save Points|Save Points]]

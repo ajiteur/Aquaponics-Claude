@@ -44,7 +44,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 | uPVC NFT channel 100 x 80 mm, with holes (2.5 m) (`nft_channel_upvc_100x80_nl`) | netherlands | EUR 16.75 to 18.61 per unit (m channel) | incl. VAT/GST (21%) | 10 | tier_3 | low | single_source | pending_batch_003 |
 | UPVC NFT channel 100 x 50 mm (20 ft) (`nft_channel_upvc_100x50_in`) | india | INR 23.80 per unit (m channel) | basis not stated | 10 | tier_3 | low | single_source | approved_for_scenario_use |
 
-## Do meter
+## DO meter
 
 | Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
 |---|---|---|---|---|---|---|---|---|
@@ -103,7 +103,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 | Expanded clay pebbles (hydrokorrels, 4-16 mm) (`media_expanded_clay_nl`) | netherlands | EUR 188 to 440 per unit (m3 media) | basis not stated | not recorded | tier_3 | medium | corroborated | pending_batch_003 |
 | Expanded clay (LECA), bulk bags (`media_expanded_clay_in`) | india | INR 9,500 to 18,760 per unit (m3 media) | basis not stated | not recorded | tier_3 | low | corroborated | pending_batch_004 |
 
-## Ph meter
+## pH meter
 
 | Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
 |---|---|---|---|---|---|---|---|---|
@@ -151,7 +151,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 | Raft trough walls: impregnated pine planks 28x195 mm (`dwc_trough_walls_pine_plank_nl`) | netherlands | EUR 21.90 to 24.36 per unit (m2 wall face) | incl. VAT/GST (21%) | 10 to 15 | tier_3 | low | single_source | pending_batch_004 |
 | Raft trough walls: solid concrete blocks (400x200 mm face, Bengaluru) (`dwc_trough_walls_in`) | india | INR 437.50 to 450 per unit (m2 wall face) | basis not stated | 10 | tier_3 | low | corroborated | pending_batch_004 |
 
-## Uv steriliser
+## UV steriliser
 
 | Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
 |---|---|---|---|---|---|---|---|---|
@@ -184,4 +184,5 @@ rate or VAT is applied here. Missing values show as "not recorded".
 
 - [[Components/Components|Components]]
 - [[Project/How to Add Components|How to Add Components]]
+- [[Markets/Markets|Markets]]
 - [[Sources/Source Register|Source Register]]

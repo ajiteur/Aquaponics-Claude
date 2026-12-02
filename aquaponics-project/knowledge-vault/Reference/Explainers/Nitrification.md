@@ -52,7 +52,7 @@
 - [[Reference/Glossary and Naming Conventions|Glossary and Naming Conventions]]
 - [[Reference/Explainers/TAN|TAN]]
 - [[Reference/Explainers/pH|pH]]
-- [[Components/Water Loop/Biofilter|Biofilter]]
+- [[Components/Catalog/Component Catalog#Biofilter|Biofilter parts in the Component Catalog]]
 - [[Atomic Truths/Core Atomic Truths|Core Atomic Truths]]
 
 ## Open Questions or Caveats

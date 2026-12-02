@@ -45,5 +45,5 @@ Per m² of biofilm, trickling filters and RBCs remove about 0.24 to 0.53 g TAN/m
 
 ## Related Notes
 
-- [[Learnings/Simulation Learnings|Simulation Learnings]]
+- [[Learnings/Learnings|Learnings]]
 - [[Sources/Source Register|Source Register]]

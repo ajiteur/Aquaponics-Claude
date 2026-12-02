@@ -31,6 +31,6 @@ Opened: 2026-11-26, against `main` at `dc07134` (save-point-003). Rule used (AGE
 
 ## Related Notes
 
-- [[Project/Approval Batch 003|Approval Batch 003]]
+- [[Project/Approvals/Approval Batch 003|Approval Batch 003]]
 - [[Project/Save Points|Save Points]]
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]

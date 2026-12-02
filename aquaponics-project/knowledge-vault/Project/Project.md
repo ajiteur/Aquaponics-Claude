@@ -13,12 +13,9 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]: which model pieces are built
 - [[Project/Save Points|Save Points]]: tagged, known-good states of `main`
 
-## Approval batches
+## Approvals
 
-Each batch is a list of values and truths put to Ajit at once. Approvals are recorded next to each value (who, date, scope).
-
-- [[Project/Approval Batch 001|Batch 001]] · [[Project/Approval Batch 002|Batch 002]] · [[Project/Approval Batch 003|Batch 003]] · [[Project/Approval Batch 004|Batch 004]] · [[Project/Approval Batch 005|Batch 005]]
-- [[Project/Approval Batch 006|Batch 006]] · [[Project/Approval Batch 007|Batch 007]] · [[Project/Approval Batch 008|Batch 008]] · [[Project/Approval Batch 009|Batch 009]] · [[Project/Approval Batch 010|Batch 010]]
+- [[Project/Approvals/Approvals|Approvals]]: every approval batch and its outcome. New batches go in `Project/Approvals/`.
 
 ## How knowledge is split
 

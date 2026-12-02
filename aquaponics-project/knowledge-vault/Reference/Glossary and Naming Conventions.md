@@ -142,7 +142,7 @@
 
 - grounding: `repo_grounded`
 - Definition: One list of values and truths put to Ajit at once, with a recommendation per item.
-- Use in this project: `knowledge-vault/Project/Approval Batch 0NN.md`. Approvals are then recorded next to each value.
+- Use in this project: `knowledge-vault/Project/Approvals/Approval Batch 0NN.md`. Approvals are then recorded next to each value.
 
 ### Save Point
 

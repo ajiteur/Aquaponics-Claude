@@ -1,0 +1,24 @@
+# Learnings
+
+What the model shows and what is still open. Simulation output here is a scenario estimate, not validated, and never a truth.
+
+## Logs (written by hand)
+
+- [[Learnings/Simulation Findings Log|Simulation Findings Log]]: dated model findings, newest work first
+- [[Learnings/Nitrification Model Findings|Nitrification Model Findings]]: the nitrification and nitrate fixes in detail
+- [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
+- [[Learnings/Farm Viability Inputs|Farm Viability Inputs]]: inputs for the shelved go/no-go, kept for history
+
+## Generated
+
+- [[Learnings/Swap Trade-offs|Swap Trade-offs]]: what changes when you swap a part (`scripts/compare_swaps.py --vault`)
+- [[Learnings/contradictions_log|Open Questions and Contradictions]]: open UQ tickets and conflicting truths (`src/export_registers_to_vault.py`)
+
+## Retired
+
+- [[Learnings/Simulation Learnings|Simulation Learnings]]: April 2026 summary, replaced by the Findings Log
+
+## Related Notes
+
+- [[Home|Home]]
+- [[Project/Status and Roadmap|Status and Roadmap]]

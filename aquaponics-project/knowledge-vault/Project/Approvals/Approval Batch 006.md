@@ -35,6 +35,6 @@ Opened: 2026-11-26, against `main` at `ee43d55`. Rule used (AGENTS.md 6A): appro
 
 ## Related Notes
 
-- [[Project/Approval Batch 005|Approval Batch 005]]
+- [[Project/Approvals/Approval Batch 005|Approval Batch 005]]
 - [[Project/Save Points|Save Points]]
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]

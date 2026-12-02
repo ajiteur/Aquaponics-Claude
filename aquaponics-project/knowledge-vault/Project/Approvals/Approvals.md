@@ -1,0 +1,19 @@
+# Approvals
+
+Each approval batch is one list of values and truths put to Ajit at once, with a recommendation per item. After Ajit answers, each approval is recorded next to its value (who, date, scope). The Gatekeeper thread compiles the batches; new batches go in this folder.
+
+- [[Project/Approvals/Approval Batch 001|Approval Batch 001]]: approved as recommended by Ajit on 2026-11-25
+- [[Project/Approvals/Approval Batch 002|Approval Batch 002]]: approved as recommended by Ajit on 2026-11-26
+- [[Project/Approvals/Approval Batch 003|Approval Batch 003]]: approved as recommended by Ajit on 2026-11-26
+- [[Project/Approvals/Approval Batch 004|Approval Batch 004]]: approved as recommended by Ajit on 2026-11-26
+- [[Project/Approvals/Approval Batch 005|Approval Batch 005]]: approved as recommended by Ajit on 2026-11-26
+- [[Project/Approvals/Approval Batch 006|Approval Batch 006]]: approved as recommended by Ajit on 2026-11-26
+- [[Project/Approvals/Approval Batch 007|Approval Batch 007]]: approved as recommended by Ajit on 2026-11-30
+- [[Project/Approvals/Approval Batch 008|Approval Batch 008]]: approved as recommended by Ajit on 2026-12-01
+- [[Project/Approvals/Approval Batch 009|Approval Batch 009]]: approved as recommended by Ajit on 2026-12-01
+- [[Project/Approvals/Approval Batch 010|Approval Batch 010]]: approved as recommended by Ajit on 2026-12-02
+
+## Related Notes
+
+- [[Project/Project|Project]]
+- [[Project/Decisions Log|Decisions Log]]

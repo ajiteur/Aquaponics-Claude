@@ -65,6 +65,6 @@ Each PR is stacked on the one before it, so merge them in this order.
 
 ## Related Notes
 
-- [[Project/Approval Batch 002|Approval Batch 002]]
+- [[Project/Approvals/Approval Batch 002|Approval Batch 002]]
 - [[Project/Save Points|Save Points]]
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]

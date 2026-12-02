@@ -23,5 +23,5 @@ Opened: 2026-11-30, against `main` at `7f82151` (after PR #39; `save-point-006` 
 
 ## Related Notes
 
-- [[Project/Approval Batch 006|Approval Batch 006]]
+- [[Project/Approvals/Approval Batch 006|Approval Batch 006]]
 - [[Project/Save Points|Save Points]]

@@ -37,6 +37,6 @@ Opened: 2026-12-02, against `main` after Approval Batch 009. Covers PR #50 (read
 
 ## Related Notes
 
-- [[Project/Approval Batch 009|Approval Batch 009]]
+- [[Project/Approvals/Approval Batch 009|Approval Batch 009]]
 - [[Project/Feasibility Register|Feasibility Register]]
 - [[Project/Save Points|Save Points]]

@@ -20,6 +20,6 @@ Opened: 2026-12-01, against `main` at `29f6742` (save-point-009). Covers PR #50 
 
 ## Related Notes
 
-- [[Project/Approval Batch 008|Approval Batch 008]]
+- [[Project/Approvals/Approval Batch 008|Approval Batch 008]]
 - [[Project/Feasibility Register|Feasibility Register]]
 - [[Project/Save Points|Save Points]]
