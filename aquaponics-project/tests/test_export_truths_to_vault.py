@@ -80,5 +80,17 @@ class ExportTruthsTests(unittest.TestCase):
         self.assertIn("Reliability check added 2026-12-01 by Claude; waiting for Ajit's review.", note)
 
 
+    def test_status_change_and_accepted_backfill_are_shown(self):
+        fact = {"fact_id": "T_8", "statement": "x", "domain": "biology", "status": "provisional",
+                "review_metadata": {
+                    "status_change": {"changed_by": "Ajit", "date_local": "2026-12-01", "from_status": "accepted",
+                                      "to_status": "provisional", "scope": "single source", "record": "Batch 009 B1"},
+                    "reliability_backfill": {"date_local": "2026-12-01", "by": "Claude", "status": "accepted_by_user",
+                                             "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-01"}}}}
+        note = exporter.render_truth(fact, exporter.FACTS_DIR / "example.json")
+        self.assertIn("- Status changed from accepted to provisional by Ajit on 2026-12-01: single source. Record: Batch 009 B1", note)
+        self.assertIn("by Claude; accepted by Ajit on 2026-12-01.", note)
+
+
 if __name__ == "__main__":
     unittest.main()

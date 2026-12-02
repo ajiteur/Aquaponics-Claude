@@ -205,9 +205,12 @@ def render_truth(fact: dict, source_path: Path) -> str:
         lines.append(f"- Cross-check: {review['cross_check_note']}")
     backfill = review.get("reliability_backfill") or {}
     if backfill:
+        accepted = (backfill.get("approval") or {}) if backfill.get("status") == "accepted_by_user" else {}
+        tail = (f"accepted by {accepted.get('approved_by', 'not recorded')} on "
+                f"{accepted.get('approved_date_local', 'date not recorded')}") if accepted else "waiting for Ajit's review"
         lines.append(
             f"- Reliability check added {backfill.get('date_local', 'date not recorded')} by "
-            f"{backfill.get('by', 'not recorded')}; waiting for Ajit's review."
+            f"{backfill.get('by', 'not recorded')}; {tail}."
         )
     lines += [
         "",
@@ -219,6 +222,13 @@ def render_truth(fact: dict, source_path: Path) -> str:
         lines.append(f"- Scope: {approval['scope']}")
     if approval.get("record"):
         lines.append(f"- Record: {approval['record']}")
+    change = review.get("status_change") or {}
+    if change:
+        lines.append(
+            f"- Status changed from {change.get('from_status', 'not recorded')} to {change.get('to_status', 'not recorded')} "
+            f"by {change.get('changed_by', 'not recorded')} on {change.get('date_local', 'date not recorded')}: "
+            f"{change.get('scope', '')}. Record: {change.get('record', 'not recorded')}"
+        )
     lines += [
         "",
         "## Related Notes",
