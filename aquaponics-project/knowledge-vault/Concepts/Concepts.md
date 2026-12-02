@@ -24,7 +24,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (3 truths)
-- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (8 truths)
+- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (13 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (5 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (3 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (15 truths)
@@ -32,10 +32,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (5 truths)
-- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (8 truths)
-- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (12 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (3 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (10 truths)
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (11 truths)
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (16 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (5 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 

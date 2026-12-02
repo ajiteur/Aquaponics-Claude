@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (40)
+## Truths (50)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -40,6 +40,16 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,|FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L|FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60|FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0016 Nile tilapia held at normal oxygen by day and severe hypoxia for 6|FISH_0016 Nile tilapia held at normal oxygen by day and severe hypoxia for 6]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0017 In flow-through tanks, male Nile tilapia (14.9 g start, 60 days)|FISH_0017 In flow-through tanks, male Nile tilapia (14.9 g start, 60 days)]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0018 In a tilapia and lettuce aquaponic system (56 days), monosex Nile|FISH_0018 In a tilapia and lettuce aquaponic system (56 days), monosex Nile]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0019 Juvenile Nile tilapia (about 12 g, 21 days) ate at the same rate and|FISH_0019 Juvenile Nile tilapia (about 12 g, 21 days) ate at the same rate and]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0020 GIFT Nile tilapia (11.28 g start, 45 days) reached 27.13 g at 22 C,|FISH_0020 GIFT Nile tilapia (11.28 g start, 45 days) reached 27.13 g at 22 C,]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0021 Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59|FISH_0021 Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of|FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C]] (accepted, approved)

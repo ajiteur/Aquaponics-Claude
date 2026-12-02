@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Fish growth in cool and crowded water (UQ-021, UQ-022)
+
+- **Keep the cool-water appetite cap and f_T unchanged; record the evidence range (0.53 to 0.67 at 22 °C, full appetite by 25 to 27 °C) as sensitivity cases.** Why: measured satiation at the optimum is at or below the cap, and the one conflicting farm (Subramanian) fits once its feed is spread over the trial length the paper describes. Proposed by Claude, for Ajit in Approval Batch 016.
+- **Add a low-oxygen appetite factor (candidate, default on): full intake above 3 mg/L for fish up to 100 g and 5.5 mg/L from 200 g, falling below.** Why: three controlled trials agree that low DO cuts intake and that bigger fish need more oxygen. DO is a scenario input, so the rule is the same for every location. Proposed by Claude, for Ajit in Approval Batch 016.
+- **Add no crowding (stocking density) term.** Why: tank trials show crowding only at tens of kg/m3 (UVI grows well at about 60 kg/m3); the aquaponic trials that lose growth at 1.5 to 4.5 kg/m3 are a water-quality question, now UQ-023. Proposed by Claude.
+
 ## 2026-12-02: Location factors hub
 
 - **Gather every "why the location matters" factor in one hand-written hub, [[Learnings/Location Factors|Location Factors]], linking existing truths rather than adding new ones.** Why: Ajit asked whether these factors are stored anywhere, and what extra equipment each forces. They were spread across six models and four topics. Asked by Ajit; built by Claude.

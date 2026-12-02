@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-02: Tilapia growth in cool, low-oxygen and crowded water (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #species/tilapia
+
+Research and model pass for UQ-021 and UQ-022 (summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]; report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`). New candidate: low dissolved oxygen lowers how much tilapia can eat (f_DO). No crowding term. Approvals in [[Project/Approvals/Approval Batch 016|Approval Batch 016]].
+
+- **Low DO, one fish from 79 g, 28 °C, high table ration, 168 days:** end weight -11% at 5 mg/L, -32% at 4 mg/L, -50% at 3 mg/L against 6 mg/L. FCR on feed offered rises from 1.58 to 1.86 (4 mg/L) and 2.12 (3 mg/L) because the extra feed is not eaten. Big fish need more oxygen: f_DO at 4 mg/L is 1.0 for a 50 g fish and 0.85 for a 300 g fish.
+- **Shipped scenarios do not change:** they hold DO at 5.5 mg/L, at or above the threshold for every fish size.
+- **Validation unchanged:** tuned against 13 of 16, held out 3 of 4 within 25%. Hadjeb's 3.0 and 4.5 kg/m3 tanks (DO 4.7 and 3.95 mg/L) are still missed by +53% and +91% on weight: their DO is above the threshold for 20-57 g fish, so neither DO nor crowding explains them (new ticket UQ-023, water quality per fish).
+- **Subramanian (22 °C) is explained by trial length:** spreading its printed feed over the three 3-month phases the paper describes (about 274 days) instead of the derived 140 days puts the unchanged model within 25% on all three rations (+17%, +6%, -11%). The appetite cap stays.
+
 ## 2026-12-02: What each location factor adds to cost per kg (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #topic/energy-climate #topic/oxygen-water-quality #species/basil #species/tilapia #market/netherlands #market/india
