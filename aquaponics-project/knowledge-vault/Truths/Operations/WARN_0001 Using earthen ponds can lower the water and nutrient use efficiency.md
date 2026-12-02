@@ -2,8 +2,8 @@
 fact_id: "WARN_0001"
 domain: "operations"
 type: "risk"
-confidence: "high"
-status: "accepted"
+confidence: "medium"
+status: "provisional"
 source_id: "wur_aquaponics_basics"
 source_tier: "tier_1"
 source_gate: "trusted"
@@ -13,12 +13,14 @@ approved_date: null
 tags:
   - truth
   - operations
-  - accepted
+  - candidate
 ---
 
 # WARN_0001
 
 > Using earthen ponds can lower the water and nutrient use efficiency of the system.
+
+**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -30,14 +32,15 @@ tags:
 
 - Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: Tier 1 book chapter, but only one source states it and no second source was found. Accepted earlier; candidate for Ajit's re-review.
+- Confidence: medium. Reason: Tier 1 book chapter, but only one source states it and no second source was found. Moved back to candidate by Ajit on 2026-12-01; confidence lowered from high to medium.
 - Corroboration: single_source
 - Why this tier: Wageningen/Springer open-access aquaponics book chapter; Tier 1 in the Trusted Source Map.
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 
-- Accepted before approvals were recorded per truth: who and when are not recorded.
+- Not yet approved.
+- Status changed from accepted to provisional by Ajit on 2026-12-01: moved from accepted back to candidate: single source (AGENTS.md 6A). Record: Approval Batch 009 B1, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)
 
 ## Related Notes
 

@@ -40,7 +40,7 @@ tags:
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
 - Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim).
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

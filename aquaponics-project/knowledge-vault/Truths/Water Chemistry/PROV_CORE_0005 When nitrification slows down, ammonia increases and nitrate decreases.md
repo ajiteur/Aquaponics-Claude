@@ -35,7 +35,7 @@ tags:
 - Confidence: medium. Reason: Tier 3 source. It follows logically from slower nitrification, but no Tier 1-2 source stating it was read. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

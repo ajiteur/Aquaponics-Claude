@@ -34,7 +34,7 @@ tags:
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

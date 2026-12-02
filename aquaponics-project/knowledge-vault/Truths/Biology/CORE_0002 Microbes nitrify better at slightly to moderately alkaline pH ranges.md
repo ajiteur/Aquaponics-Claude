@@ -34,7 +34,7 @@ tags:
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`, `tyson_2008_hortscience_43_719`
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim); canon truth PHB_0006 (Tyson 2008: nitrification about four times faster at pH 8 than pH 6).
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

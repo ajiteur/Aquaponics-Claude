@@ -41,7 +41,7 @@ Note: Which value belongs to which trial is not recorded here; check the source 
 - Confidence: high. Reason: Primary UVI trial values (Tier 1); no independent second source read.
 - Corroboration: single_source
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

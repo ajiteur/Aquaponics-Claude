@@ -41,7 +41,7 @@ Note: Yield is harvested cut mass; fresh weight is implied but not stated. Culle
 - Confidence: high. Reason: Primary measurement from the UVI system (Tier 1). The Basil corroboration report uses the same 2.0 kg/m2 figure from the same study, so not independent.
 - Corroboration: single_source
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

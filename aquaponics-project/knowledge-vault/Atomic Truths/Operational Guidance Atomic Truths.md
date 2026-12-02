@@ -1,8 +1,8 @@
 # Operational Guidance Atomic Truths
 
-Generated at: `2026-04-14T16:13:16Z`
+Generated at: `2026-12-01T22:40:03Z`
 
-Source JSON: `C:\Users\ajith\Documents\Aquaponics\aquaponics-project\data\knowledge\atomic_facts\operational_guidance.json`
+Source JSON: `data/knowledge/atomic_facts/operational_guidance.json`
 
 Fact count: **0**
 

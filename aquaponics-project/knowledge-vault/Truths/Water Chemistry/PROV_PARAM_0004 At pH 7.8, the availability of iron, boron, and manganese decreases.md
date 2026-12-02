@@ -35,7 +35,7 @@ tags:
 - Confidence: medium. Reason: Tier 3 source for the pH 7.8 threshold. The direction is supported by e-GRO (Tier 1) and the Basil corroboration report (Fe uptake inhibited above pH 6.5), but no Tier 1-2 source gives 7.8 for Fe, B and Mn. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

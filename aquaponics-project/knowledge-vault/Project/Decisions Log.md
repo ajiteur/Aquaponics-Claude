@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Approval Batch 009
+
+- **Approve Batch 009 as recommended.** B1: CORE_0012 and WARN_0001 (earthen ponds, one WUR source each) move from accepted back to candidate, at medium confidence; the change is recorded next to each truth. B2: the source tier, confidence reason and cross-check recorded for the 47 oldest truths are accepted as recorded. No simulation input uses these truths, so no results change. Decided by Ajit (23:39 Europe/Amsterdam).
+
 ## 2026-12-01: Keep everything visible in Obsidian
 
 - **Show every truth's approval in its note, and generate the Source Register and the open-questions log from canon.** Why: approved-for-scenario truths were shown as "Not yet approved", the Source Register was an empty April placeholder, and the vault listed 6 of 20 open questions. Ajit asked that all information is created and stored in Obsidian. Asked by Ajit; built by Claude.

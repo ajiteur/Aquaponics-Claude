@@ -34,7 +34,7 @@ tags:
 - Corroboration: corroborated; `uky_egro_managing_micronutrients_hydroponics`, `nelson_pade_ph_blog`
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: e-GRO Alert 'Managing micronutrients in hydroponic culture' (University of Kentucky extension), https://greenhousehort.ca.uky.edu/sites/greenhousehort.ca.uky.edu/files/2022-03/Managinf%20Micronutrients%20in%20Hydroponic%20Culture.pdf (read 2026-12-01).
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

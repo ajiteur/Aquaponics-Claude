@@ -35,7 +35,7 @@ tags:
 - Confidence: medium. Reason: Tier 3 source. OSU (Tier 1) gives a similar compromise range (6.5 to 7.5, or 6.8 to 7.2); the exact bounds differ. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: corroborated; `osu_nitrification_media_bed_hla_6729`
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 

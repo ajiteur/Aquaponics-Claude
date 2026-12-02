@@ -34,7 +34,7 @@ tags:
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
 - Why this tier: FAO Fisheries and Aquaculture Technical Paper 589; Tier 1 (official) in the Trusted Source Map.
 - Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim).
-- Reliability check added 2026-12-01 by Claude (vault audit thread); waiting for Ajit's review.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
 ## Approval
 
