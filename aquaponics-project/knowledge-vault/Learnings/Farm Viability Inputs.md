@@ -2,6 +2,9 @@
 
 Status: candidate, scenario estimate, not validated. Not canon.
 
+> [!note] Historical (2026-11-25)
+> The farm go/no-go was shelved by Ajit on 2026-11-26; the focus is the strongest simulation for the Netherlands and India. Some values below were later replaced: the Bangalore basil price used for scenarios is ₹100 to ₹250/kg (Batch 001, B3), and the Karnataka electricity energy charge is ₹4.40 to ₹5.20/kWh from the KERC Tariff Order 2025 (Batch 008, B1). Current prices: [[Components/Catalog/Running Inputs|Running Inputs]] and [[Project/Status and Roadmap|Status and Roadmap]].
+
 Inputs record: `data/scenarios/farm_viability_inputs_v0.json`
 Review: `docs/farm_viability_cost_basis_review.md`
 
@@ -33,4 +36,7 @@ Review: `docs/farm_viability_cost_basis_review.md`
 
 Grow area, building type, setup budget, electricity tariff, heating, sales channel and price, hours per week, and whether his own hours count as a cost.
 
-Related: [[Simulation Learnings]]
+## Related Notes
+
+- [[Project/Status and Roadmap|Status and Roadmap]]
+- [[Learnings/Simulation Findings Log|Simulation Findings Log]]
