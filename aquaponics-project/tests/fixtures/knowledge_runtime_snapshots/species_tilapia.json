@@ -160,7 +160,7 @@
       "intake_limited_maintenance",
       "fcr_over_temperature"
     ],
-    "status": "approved_for_scenario_use_candidate_model",
+    "status": "candidate_pending_user_review",
     "approval_batch": "batch_010",
     "added_utc": "2026-12-01",
     "reason": "Held-out validation (Subramanian 2025) and UQ-017/UQ-020: the legacy rule made cool water worsen conversion (FCR = 1.7 / f_T) and converted every gram of feed at one FCR. Sources on the mechanism put temperature on appetite and upkeep, not on how well eaten feed is converted (FAO W5268E bioenergetic model: temperature acts on consumption and fasting catabolism; Mirea 2013: FCR not worse at 20 and 24 C; Hamed 2024: no temperature effect on FCR at 26 to 30 C), and a fixed upkeep makes small rations convert worse (FAO W5268E; Schrama 2012; Konnert 2022).",
@@ -170,8 +170,9 @@
       "approved_by": "Ajit",
       "approved_date_local": "2026-12-02",
       "scope": "B1: intake_limited_maintenance as the default structure for scenario use, still a candidate model; fcr_over_temperature kept as a sensitivity case",
-      "record": "Approval Batch 010, approved as recommended (thread message 2026-12-02 03:25 Europe/Amsterdam)"
-    }
+      "record": "Approval Batch 010 B1, approved as recommended (project chat 03:25 Europe/Amsterdam)"
+    },
+    "approval_status": "approved_for_scenario_use"
   },
   "ration_response": {
     "status": "candidate_pending_user_review",
@@ -213,11 +214,11 @@
           "approved_by": "Ajit",
           "approved_date_local": "2026-12-02",
           "scope": "B2: marginal FCR 1.5 for feed above upkeep, scenario use",
-          "record": "Approval Batch 010, approved as recommended (thread message 2026-12-02 03:25 Europe/Amsterdam)"
+          "record": "Approval Batch 010 B2, approved as recommended (project chat 03:25 Europe/Amsterdam)"
         }
       },
-      "status": "approved_for_scenario_use",
-      "approval_batch": "batch_010"
+      "approval_batch": "batch_010",
+      "approval_status": "approved_for_scenario_use"
     },
     "maintenance_feed": {
       "simulation_default_g_per_kg08_day": 1.4,

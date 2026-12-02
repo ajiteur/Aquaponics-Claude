@@ -211,8 +211,7 @@
           }
         },
         "approval_batch": "batch_010",
-        "approval_status": "approved_for_scenario_use",
-        "status": "approved_for_scenario_use"
+        "approval_status": "approved_for_scenario_use"
       },
       "maintenance_feed": {
         "simulation_default_g_per_kg08_day": 1.4,
