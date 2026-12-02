@@ -16,6 +16,7 @@ tags:
   - operations
   - accepted
   - topic/ph-alkalinity
+  - concept/base-dosing
 ---
 
 # PHB_0005
@@ -38,6 +39,9 @@ tags:
 - Source gate: trusted (USDA-SRAC extension, corroborated by university extension and FAO 589.)
 - Confidence: medium. Reason: Stated targets, not tested in trials.
 - Corroboration: corroborated; `srac_454`, `nmsu_cr_680`, `texas_am_masabni_sink`, `fao_tp_589`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]]

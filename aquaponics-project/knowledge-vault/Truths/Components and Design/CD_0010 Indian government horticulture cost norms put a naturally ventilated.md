@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/components-design
   - topic/costs-economics
+  - concept/greenhouse-structures
+  - concept/capital-costs
   - market/india
 ---
 
@@ -44,6 +46,9 @@ tags:
 - Source gate: conditional (official_norms_but_old_and_regional)
 - Confidence: low. Reason: Norms are subsidy ceilings, not quotes; the plains norm for 2026 was not read.
 - Corroboration: corroborated; `nhb_cost_norms_2008`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Greenhouse Structures|Greenhouse Structures]]
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]]
 - [[Markets/India|India]]

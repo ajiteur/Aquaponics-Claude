@@ -1,0 +1,160 @@
+# Vault Structure Decisions
+
+The record of every structural change to this vault and its exporters: what was done, why, what was rejected, what went wrong, and what to change later and when. Written by hand. Newest first.
+
+**Before any structural change** (new folders, new note types, new tags or fields, exporter changes, graph settings), read this note and the [[Project/Decisions Log|Decisions Log]] first, so an old mistake or a rejected option isn't repeated. **After the change**, add an entry here in the same format. This rule is in `AGENTS.md` section 6A.
+
+Value decisions (approvals, model choices) go in the [[Project/Decisions Log|Decisions Log]], not here.
+
+## How the vault is built today
+
+| Layer | Where | Made by | Holds |
+|---|---|---|---|
+| Canon | `data/knowledge/atomic_facts/*.json` | Hand, through reviewed PRs | The master copy. Every truth has a stable `fact_id` and a `contributes_to` field. |
+| Topics | `Truths/<Topic>/<Topic>.md` | `src/export_truths_to_vault.py` | 10 topic hubs; each truth sits in the folder of its main topic. |
+| Concepts | `Concepts/<Concept>.md` | `src/export_hubs_to_vault.py` | One note per question, with a table of its truths. |
+| Truths | `Truths/<Topic>/<id> <title>.md` | `src/export_truths_to_vault.py` | One note per truth, with reliability fields and links to its topics, concepts, species and markets. |
+| Cross-cuts | `Species/`, `Markets/` | `src/export_hubs_to_vault.py` | One hub per species and per market. |
+| Catalog | `Components/` | `src/export_catalog_to_vault.py` | Parts and running prices per market. |
+| Registers | `Sources/Source Register.md`, `Learnings/contradictions_log.md` | `src/export_registers_to_vault.py` | Sources and open questions. |
+| Hand-written | `Home.md`, `Project/**`, `Inbox/**`, the Findings Log | People and Claude | Decisions, status, approvals, findings. |
+
+Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. Vocabularies live in `src/truth_tags.py`; `tests/test_truth_tags.py` fails on an unknown or missing tag.
+
+---
+
+## 2026-12-02: Obsidian settings no longer tracked by git (after #58)
+
+**What happened (mistake):** PR #58 changed the tracked `.obsidian/graph.json`. Obsidian had already rewritten that file on Ajit's PC, so `git pull` refused to run ("Your local changes ... would be overwritten"). PR #56 had untracked only `workspace.json`, but Obsidian rewrites every settings file in `.obsidian/` while it is open.
+
+**What was done**
+
+- `knowledge-vault/.obsidian/` is now ignored as a whole folder.
+- The shared settings (`app.json`, `appearance.json`, `core-plugins.json`, `graph.json`) moved to `obsidian-defaults/` in the project folder.
+- `python scripts/setup_obsidian.py` copies each one into the vault only when it is missing (`--force` overwrites). `run.bat` runs it, so a normal run sets the vault up.
+- How to Run Locally and How to Read the Graph explain this.
+
+**Alternatives rejected**
+
+- *Keep tracking `graph.json` and tell Ajit to close Obsidian before pulling.* Rejected: it relies on remembering every time, and it still fails after any local graph tweak.
+- *`git update-index --skip-worktree`.* Rejected: it has to be set on each PC, it is invisible, and it breaks quietly when the file changes upstream.
+- *Put the defaults inside the vault (`knowledge-vault/.obsidian-defaults/`).* Rejected: a project folder is easier to find than a hidden one inside the vault.
+
+**Lesson:** never track a file the app rewrites. Ship a template plus a copy step instead. A new shared setting goes in `obsidian-defaults/`, and people who already have the file run the script with `--force` to pick it up.
+
+## 2026-12-02: Concept layer, hidden truths, evidence fields (this PR, after #57)
+
+**Asked by:** Ajit, after seeing the graph still too busy to navigate, and asking for a record of structural reasoning.
+
+**What was done**
+
+- Added a **concept layer** between topics and truths: 33 concepts (for example "pH Operating Range", "Fish Growth and Temperature"), listed in `CONCEPTS` in `src/truth_tags.py`. Every truth now has at least one concept in `contributes_to.concepts`, picked by reading the truth, not by keyword. Each concept note shows its truths as a table: statement, conditions, tier, confidence, GRADE certainty and status.
+- **Truths are hidden in the global graph** by default (`graph.json` filter `-tag:#truth`, now shipped in `obsidian-defaults/`). The global graph shows topics, concepts, species, markets and project notes; the local graph of a concept or topic shows its truths. Concepts got their own colour (gold).
+- **Merged the duplicate pH hub.** The pH explainer is now linked from the pH and Alkalinity topic hub instead of from every truth mentioning pH, so there is one pH centre in the graph.
+- **Added optional evidence fields to the canon schema** (checked by `evidence_field_problems` in `src/truth_tags.py`; no truth uses them yet):
+  - `qualifiers`: the conditions a value holds under (temperature, pH, species, life stage, system type, location, scale), after the Wikidata claim model.
+  - `rank`: preferred, normal or deprecated, so a superseded value stays visible but marked.
+  - `certainty`: GRADE level (high, moderate, low, very low) with named downgrade reasons (risk of bias, inconsistency, indirectness, imprecision, publication bias).
+  - Several references were already possible through `review_metadata.corroboration.source_ids`.
+- Started this record.
+
+**Why**
+
+- 140+ truths each linked straight to a topic hub gave ten large flat stars. A middle layer (Maps of Content style) groups truths by the question they answer, which is how people look things up ("what pH should I run?").
+- Hiding truths keeps the global graph readable as the vault grows; nothing is lost, because each concept's table and local graph show them.
+- Truth notes said "medium confidence" with no reason type. GRADE names why certainty is lower, which tells you what research would raise it. Qualifiers stop a value measured at 28 °C being reused at 20 °C.
+
+**Alternatives rejected**
+
+- *Concepts made by keyword rule.* Rejected: keyword tagging was about a third wrong in PR #56 (see below).
+- *Many small concepts (one per two truths).* Rejected: about 20 to 40 concepts keep each note useful; a concept is added only when several truths share a question.
+- *Live Dataview tables.* Rejected for now: they need a plugin on every reader's Obsidian and break on GitHub. Tables are written as static markdown at export.
+- *Mapping current confidence to GRADE automatically and writing it to canon.* Rejected: a GRADE level is a judgement. The proposed mapping goes to Ajit as a batch item (see Pending).
+- *A database now.* Rejected by Ajit (2026-12-02): not needed at 138 truths. See Future suggestions.
+
+**Pending (for an approval batch)**
+
+- Proposed GRADE mapping: high → high, medium → moderate, low → low, with downgrade reasons read from each `confidence_reason` (for example "one study" → imprecision, "different system" → indirectness). Applied only after Ajit approves.
+- Ranks: none set. Candidates for `deprecated` would be values replaced by a later approval (for example the Batch 001 Karnataka tariff); proposed truth by truth, not in bulk.
+
+## 2026-12-02: Hand review of every truth's tags (PR #57)
+
+**What was done:** read all 138 truths and corrected their topic, species and market tags by hand; `tag_basis` set to `reviewed` with the reviewer recorded.
+
+**Why:** the Gatekeeper sampled 12 keyword-rule tags and found 4 wrong (for example a heating truth tagged as nitrogen cycle because it mentioned "ammonia" once).
+
+**Mistake to avoid:** PR #56 was merged before this review could be added to it, so the review needed a second PR. When a known follow-up is due, say so on the PR before it is merged.
+
+## 2026-12-02: Tag every learning, file truths by topic, fix the graph hairball (PR #56)
+
+**What was done**
+
+- Every truth got `contributes_to` (topics, species, markets, tag basis) in canon; vocabularies and the `--fill` rule in `src/truth_tags.py`; `tests/test_truth_tags.py` enforces it.
+- Truths moved from source-file folders into 10 topic folders; graph colours by topic path.
+- The Source Register lists truth ids as plain text, not links.
+- Every Findings Log entry starts with a `Tags:` line.
+- `.obsidian/workspace.json` is no longer tracked. (Not enough: see the later entry on Obsidian settings.)
+
+**Why:** Ajit's graph screenshot showed one hairball. Two causes: generic links (every truth linked the Source Register and explainers such as pH), which pulled everything to the centre; and folders by source file, which say nothing about meaning.
+
+**Alternatives rejected:** folders by `domain` field (too coarse, "biology" held half the truths); deleting the Source Register links entirely (ids as plain text keep it searchable).
+
+**Mistakes to avoid**
+
+- A link that every note carries is noise in the graph. Link to hubs that mean something.
+- Keyword rules are a first pass only; check them by hand (done in #57).
+- `workspace.json` changes every time Obsidian opens; tracking it caused pull conflicts.
+
+## 2026-12-02: Manual refresh, catalog in the vault, restructure (PR #55)
+
+**What was done**
+
+- Refreshed the MVP operating manual; it now has no numbers and points to Status and Roadmap.
+- `src/export_catalog_to_vault.py` writes the Component Catalog and Running Inputs notes; a test fails if they are stale.
+- Ajit chose all four restructure changes: retired the April 2026 component notes and Simulation Learnings; Components became the catalog hub; Species and Markets hubs were added; approval batches moved to `Project/Approvals/`; a Learnings hub was added.
+
+**Why:** the April notes held placeholder values with no currency, and nothing in the vault showed prices or per-species knowledge.
+
+**Alternatives rejected:** keeping the April notes alongside the catalog (two sources for the same part).
+
+**Deferred:** renaming `contradictions_log.md` to a readable name. Other notes link it by file name, so rename it in a pass that updates every link at once.
+
+**Mistakes to avoid:** Ajit had an old April vault copy open (`aquaponics-project\Claude`) instead of `knowledge-vault`, and had Obsidian open during `git pull`, which looked like `.obsidian` had been deleted. Close Obsidian before pulling, and open `knowledge-vault` only.
+
+## 2026-12-01: Approvals in truth notes, generated registers (PR #50)
+
+**What was done:** truth notes show their approval; `src/export_registers_to_vault.py` generates the Source Register and the open-questions log from canon; source tier, confidence reason and cross-check were recorded for the 47 oldest truths (accepted by Ajit in Batch 009).
+
+**Why:** approved values showed "Not yet approved", the Source Register was an empty placeholder, and the vault listed 6 of 20 open questions. Hand-kept registers go stale; generated ones can't.
+
+**Rule that came out of it:** anything that mirrors canon is generated, never hand-edited.
+
+---
+
+## Future suggestions and their triggers
+
+| Suggestion | Do it when | Why not now |
+|---|---|---|
+| Move canon to SQLite and browse it with Datasette, with the vault still generated from it | About 5,000 to 10,000 truths, or when questions need joins across fields (for example "all tier 1 truths about tilapia below 24 °C") | 138 truths in JSON are easy to review in PRs; a database adds tooling Ajit would have to run (Ajit, 2026-12-02). |
+| Split a concept in two | It passes about 25 truths, or its table mixes two questions | Largest concept today has 15. |
+| Add a concept | Three or more truths share a question no concept covers | Concepts with one or two truths add a layer without grouping anything. |
+| Rename `contradictions_log.md` | In a pass that also updates every link and the exporter | Partial renames break links. |
+| Fill `qualifiers`, `rank` and GRADE `certainty` | After Ajit approves the mapping batch; new truths can carry them from then on | They are judgements and need his review. |
+| Drop the Atomic Truths view | When nobody uses it for history | It still shows the old source-file grouping. |
+| Colour concepts by their topic | If gold for all concepts becomes hard to read | Obsidian colours by path or tag; concepts share one folder. |
+
+## Sources consulted
+
+Read from general knowledge of these methods, not re-checked online in this pass:
+
+- Wikidata data model: statements with qualifiers, several references and a rank (preferred, normal, deprecated).
+- GRADE (Grading of Recommendations, Assessment, Development and Evaluation): certainty levels and the downgrade domains.
+- Maps of Content (Linking Your Thinking, Nick Milo): hub notes between topics and atomic notes.
+- Obsidian graph view: filters, colour groups by path or tag, local graph.
+
+## Related Notes
+
+- [[Project/Decisions Log|Decisions Log]]
+- [[Reference/How to Read the Graph|How to Read the Graph]]
+- [[Concepts/Concepts|Concepts]]
+- [[Home|Home]]

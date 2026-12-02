@@ -16,6 +16,7 @@ tags:
   - environment
   - candidate
   - topic/energy-climate
+  - concept/site-climate
   - market/india
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (Tertiary mirror citing IMD; not checked against an IMD extremes document.)
 - Confidence: low. Reason: Single tertiary source.
 - Corroboration: single_source; `wikipedia_bengaluru_weather_box_mirror`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Site Climate Data|Site Climate Data]]
 - [[Markets/India|India]]

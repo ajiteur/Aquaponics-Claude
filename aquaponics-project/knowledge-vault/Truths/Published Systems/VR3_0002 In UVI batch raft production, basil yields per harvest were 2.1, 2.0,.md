@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/published-systems
   - topic/plants-light
+  - concept/validation-datasets
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
@@ -44,6 +46,9 @@ tags:
 - Source gate: trusted (UVI research report.)
 - Confidence: medium. Reason: Direct table values; conflicts with the same paper's staggered result (VR3_0001), so the context (batch vs staggered planting) matters and the cause is not stated.
 - Corroboration: conflicting; `rakocy_2004_tilapia_basil`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Validation Datasets|Validation Datasets]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

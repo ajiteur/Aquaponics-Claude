@@ -16,12 +16,13 @@ tags:
   - environment
   - accepted
   - topic/ph-alkalinity
+  - concept/source-water-alkalinity
   - market/netherlands
 ---
 
 # PHB_0009
 
-> Dutch tap water typically carries 116 to 190 mg/L bicarbonate (about 95 to 155 mg/L alkalinity as CaCO3; Waternet Leiduin 2022, Dunea Scheveningen 2025, Vitens 2025) at [[Reference/Explainers/pH|pH]] 7.8 to 8.7; the Drinking Water Decree requires at least 60 mg/L bicarbonate.
+> Dutch tap water typically carries 116 to 190 mg/L bicarbonate (about 95 to 155 mg/L alkalinity as CaCO3; Waternet Leiduin 2022, Dunea Scheveningen 2025, Vitens 2025) at pH 7.8 to 8.7; the Drinking Water Decree requires at least 60 mg/L bicarbonate.
 
 ## Context
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (Official water company quality reports.)
 - Confidence: high. Reason: Three utilities agree; soft supplies near the legal minimum exist (ILT 2017).
 - Corroboration: corroborated; `waternet_leiduin_2022`, `dunea_scheveningen_2025`, `vitens_hoenderloo_2025`, `ilt_drinkwater_2017`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Source Water Alkalinity|Source Water Alkalinity]]
 - [[Markets/Netherlands|Netherlands]]

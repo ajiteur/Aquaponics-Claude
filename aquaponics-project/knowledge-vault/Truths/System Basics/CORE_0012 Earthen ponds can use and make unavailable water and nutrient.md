@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - candidate
   - topic/system-basics
+  - concept/aquaponics-principles
 ---
 
 # CORE_0012
@@ -36,6 +37,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: medium. Reason: Tier 1 book chapter, but only one source states it and no second source was found. Moved back to candidate by Ajit on 2026-12-01; confidence lowered from high to medium.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Wageningen/Springer open-access aquaponics book chapter; Tier 1 in the Trusted Source Map.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -47,3 +51,4 @@ tags:
 ## Contributes to
 
 - [[Truths/System Basics/System Basics|System Basics]]
+- [[Concepts/Aquaponics Principles|Aquaponics Principles]]

@@ -16,6 +16,7 @@ tags:
   - business
   - accepted
   - topic/costs-economics
+  - concept/farm-economics-evidence
   - species/basil
   - species/lettuce
 ---
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (university_extension_review)
 - Confidence: medium. Reason: Extension review by an aquaculture economist; secondary summary of older studies.
 - Corroboration: corroborated; `tokunaga_2015_hawaii_aquaponics_economics`, `quagrainie_purdue_indiana_aquaponics`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Consistent with Tokunaga et al. (lettuce 79% of revenue) and Quagrainie et al. (basil price dominates).
 
 ## Approval
@@ -51,5 +55,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Farm Economics Evidence|Farm Economics Evidence]]
 - [[Species/Basil|Basil]]
 - [[Species/Lettuce|Lettuce]]

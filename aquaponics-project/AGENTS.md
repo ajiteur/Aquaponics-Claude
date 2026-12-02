@@ -267,13 +267,20 @@ capture. Keep the four kinds of knowledge separate:
 **Tag every learning with what it contributes to.** Every truth carries
 `contributes_to` in its JSON: `topics` (one or more from the list in
 `src/truth_tags.py`; the first is its main topic and picks its vault folder),
-`species` and `markets` (empty when not specific), and `tag_basis`
+`concepts` (one or more from `CONCEPTS` in `src/truth_tags.py`, picked by reading
+the truth; the rule never fills them), `species` and `markets` (empty when not
+specific), and `tag_basis`
 (`keyword_rule` or `reviewed`). Run `python src/truth_tags.py --fill` to tag new
 truths by rule, then correct the tags and set `tag_basis: "reviewed"` where the
 rule is wrong. Every dated Simulation Findings Log entry starts with a
 `Tags:` line in the same vocabulary (`#topic/...`, `#species/...`,
 `#market/...`). `tests/test_truth_tags.py` fails on an untagged truth or entry.
 Tags say where a learning is used; they are not evidence and never change a value.
+Optional evidence fields, checked by the same test when present: `qualifiers`
+(conditions such as `temperature_c`, `ph`, `species`, `life_stage`,
+`system_type`), `rank` (`preferred`, `normal`, `deprecated`) and `certainty`
+(GRADE `level` plus named `downgrades`). Setting or changing them is a candidate
+change for the user's approval, like any value.
 
 **Reliability check for every new learning.** Before a truth or a manual input
 (price, rate, cost) is saved, check the source and look for corroboration, then
@@ -292,9 +299,21 @@ corroborate them. Unknown fields are written as missing, never guessed. The vaul
 export shows these fields, and shows "not recorded" where one is missing.
 
 Also update `knowledge-vault/Project/Status and Roadmap.md` when status changes.
+**Structural changes to the vault.** Before changing how the vault or its
+exporters are organised (folders, note types, tags, concepts, canon fields,
+graph settings), read `knowledge-vault/Project/Vault Structure Decisions.md` and
+the Decisions Log, so a rejected option or past mistake is not repeated. After
+the change, add a dated entry to that record: what was done, why, alternatives
+rejected, mistakes made, future suggestions with their triggers, and sources
+consulted.
+
+`knowledge-vault/.obsidian/` is not tracked, because Obsidian rewrites it. Shared
+Obsidian settings (graph colours and filters) are edited in `obsidian-defaults/`
+and copied in by `python scripts/setup_obsidian.py`.
+
 Hand-written vault notes: `Home.md`, `Project/**`, `Inbox/**`, `Learnings/Simulation
 Findings Log.md`. Generated vault notes: `Truths/**`, `Atomic Truths/**`,
-`Components/**`, `Species/**`, `Markets/**`, `Sources/Source Register.md`,
+`Components/**`, `Concepts/**`, `Species/**`, `Markets/**`, `Sources/Source Register.md`,
 `Learnings/contradictions_log.md`, `Learnings/Swap Trade-offs.md`. After a canon or
 catalog change, run `src/truth_tags.py --fill`, then re-run `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`,
 `src/export_catalog_to_vault.py` and `src/export_hubs_to_vault.py`. Approval batches

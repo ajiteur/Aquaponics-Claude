@@ -16,6 +16,7 @@ tags:
   - system_design
   - candidate
   - topic/components-design
+  - concept/system-sizing
 ---
 
 # CD_0004
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (land_area_may_include_space_beyond_the_system)
 - Confidence: low. Reason: One site; the land figure is rounded and its boundary is not described.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,3 +54,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/System Sizing Ratios|System Sizing Ratios]]

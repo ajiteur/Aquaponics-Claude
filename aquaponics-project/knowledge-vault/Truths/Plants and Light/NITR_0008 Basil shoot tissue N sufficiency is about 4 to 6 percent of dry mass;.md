@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/plants-light
   - topic/nitrogen-cycle
+  - concept/plant-nitrogen-uptake
   - species/basil
 ---
 
@@ -43,6 +44,9 @@ tags:
 - Source gate: trusted (source level E3; direct_number; context partial)
 - Confidence: medium. Reason: Peer-reviewed; the 4 to 6 percent range is a survey the paper cites, which was not checked itself.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -52,4 +56,5 @@ tags:
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]]
 - [[Species/Basil|Basil]]

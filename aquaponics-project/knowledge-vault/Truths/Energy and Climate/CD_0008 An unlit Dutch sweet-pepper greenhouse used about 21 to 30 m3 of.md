@@ -16,6 +16,7 @@ tags:
   - operations
   - candidate
   - topic/energy-climate
+  - concept/greenhouse-heat-demand
   - market/netherlands
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (modelled_values_for_another_crop)
 - Confidence: low. Reason: Not basil: used in the configurator only as a transferred heating range.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]]
 - [[Markets/Netherlands|Netherlands]]

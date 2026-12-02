@@ -16,5 +16,7 @@ tmp_*/
 # Local runs from run.py (python run.py <name>)
 data/simulation/results/local_runs/
 
-# Obsidian rewrites its window layout constantly; keep it local so pulls do not clash.
-knowledge-vault/.obsidian/workspace.json
+# Obsidian rewrites its settings folder whenever it is open, so the whole folder stays
+# local. The shared starting settings (graph colours and filter) live in
+# obsidian-defaults/; copy them in with: python scripts/setup_obsidian.py
+knowledge-vault/.obsidian/

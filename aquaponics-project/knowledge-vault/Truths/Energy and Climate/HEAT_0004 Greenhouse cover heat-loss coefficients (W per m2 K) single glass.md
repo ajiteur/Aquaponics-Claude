@@ -16,6 +16,7 @@ tags:
   - environment
   - accepted
   - topic/energy-climate
+  - concept/greenhouse-heat-demand
 ---
 
 # HEAT_0004
@@ -38,6 +39,9 @@ tags:
 - Source gate: trusted (ASABE engineering practice, with government and extension corroboration.)
 - Confidence: medium. Reason: Double PE agrees across three sources; single glass and film differ (6.2 vs 7 to 8.5), kept as ranges. Read through fetch summaries.
 - Corroboration: corroborated; `asabe_ep406_4`, `nsw_dpi_heating_greenhouses`, `vt_spes_821`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]]

@@ -16,6 +16,8 @@ tags:
   - biology
   - accepted
   - topic/plants-light
+  - concept/planting-density
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
@@ -40,6 +42,9 @@ tags:
 - Source gate: trusted (Peer-reviewed.)
 - Confidence: medium. Reason: Direction corroborated by Walters and Currey 2015 (DFT spacing trial); magnitude single source at baby-leaf densities.
 - Corroboration: corroborated; `ciriello_2021`, `walters_currey_2015_ashs`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +55,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Planting Density|Planting Density]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

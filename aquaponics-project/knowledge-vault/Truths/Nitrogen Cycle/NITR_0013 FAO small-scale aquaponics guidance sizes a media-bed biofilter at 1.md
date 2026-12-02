@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/nitrogen-cycle
   - topic/components-design
+  - concept/nitrification
 ---
 
 # NITR_0013
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (FAO Fisheries and Aquaculture Technical Paper 589, read via a third-party reproduction (FarmHub).)
 - Confidence: medium. Reason: Stated design minimum, not a measured capacity; read through a reproduction.
 - Corroboration: single_source; `fao_589_somerville_2014`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,3 +55,4 @@ tags:
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

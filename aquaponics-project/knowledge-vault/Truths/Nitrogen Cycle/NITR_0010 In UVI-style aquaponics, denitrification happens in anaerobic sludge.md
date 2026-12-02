@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/nitrogen-cycle
+  - concept/nitrate-removal
 ---
 
 # NITR_0010
@@ -38,6 +39,9 @@ tags:
 - Source gate: trusted (E4 university extension; direct quotes.)
 - Confidence: medium. Reason: Two UVI-authored sources agree on mechanism and direction. No denitrification rate is given by either.
 - Corroboration: corroborated; `uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrate Removal|Nitrate Removal]]

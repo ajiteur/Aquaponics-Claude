@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/plants-light
   - topic/energy-climate
+  - concept/supplemental-lighting
   - species/basil
 ---
 
@@ -46,6 +47,9 @@ tags:
 - Source gate: trusted (Peer-reviewed university greenhouse trial.)
 - Confidence: medium. Reason: Treatments and natural DLI read from the paper text; per-treatment yield changes were only read from a summary of Table 7, so they are not recorded here. One site, one cultivar, a red-blue LED spectrum and night-time lamp timing (lamps started 1 h before sunset), so it may not transfer to full-spectrum daytime top-up.
 - Corroboration: single_source; `hammock_kopsell_sams_2023_basil_supplemental_light`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -57,4 +61,5 @@ tags:
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Supplemental Lighting|Supplemental Lighting]]
 - [[Species/Basil|Basil]]

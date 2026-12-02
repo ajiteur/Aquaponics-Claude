@@ -17,11 +17,12 @@ tags:
   - candidate
   - topic/ph-alkalinity
   - topic/plants-light
+  - concept/ph-nutrient-availability
 ---
 
 # PROV_PARAM_0004
 
-> At [[Reference/Explainers/pH|pH]] 7.8, the availability of iron, boron, and manganese decreases even if they are present in the water.
+> At pH 7.8, the availability of iron, boron, and manganese decreases even if they are present in the water.
 
 **Candidate truth.** Not yet approved (`source_conditional`).
 
@@ -37,6 +38,9 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source for the pH 7.8 threshold. The direction is supported by e-GRO (Tier 1) and the Basil corroboration report (Fe uptake inhibited above pH 6.5), but no Tier 1-2 source gives 7.8 for Fe, B and Mn. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -48,3 +52,4 @@ tags:
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]]

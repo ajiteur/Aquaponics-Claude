@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/nitrogen-cycle
   - topic/components-design
+  - concept/nitrification
 ---
 
 # NITR_0014
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (University extension fact sheet; the TAN rate rests on unpublished data (Losordo).)
 - Confidence: medium. Reason: Design criterion, not a measurement; one edition; the 2013 edition does not restate it.
 - Corroboration: single_source; `srac_453_1999`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,3 +55,4 @@ tags:
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

@@ -17,11 +17,12 @@ tags:
   - candidate
   - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - concept/ph-operating-range
 ---
 
 # PHB_0007
 
-> In media-based aquaponics, nitrogen use efficiency was 50.9, 47.3 and 44.7 percent at [[Reference/Explainers/pH|pH]] 6.0, 7.5 and 9.0, and the share of N lost as N2O fell from 2.0 to 0.6 percent as pH rose; the authors recommend pH 6.0.
+> In media-based aquaponics, nitrogen use efficiency was 50.9, 47.3 and 44.7 percent at pH 6.0, 7.5 and 9.0, and the share of N lost as N2O fell from 2.0 to 0.6 percent as pH rose; the authors recommend pH 6.0.
 
 **Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (Peer-reviewed; full text not read.)
 - Confidence: medium. Reason: Abstract-level read; one system.
 - Corroboration: single_source; `zou_2016_bioresource_technology_210_81`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,3 +55,4 @@ tags:
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/pH Operating Range|pH Operating Range]]

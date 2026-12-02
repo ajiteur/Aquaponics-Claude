@@ -16,6 +16,7 @@ tags:
   - environment
   - accepted
   - topic/energy-climate
+  - concept/site-climate
   - market/india
 ---
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (Official IMD table.)
 - Confidence: high. Reason: Direct read; reproduced exactly by a Wikipedia template citing IMD.
 - Corroboration: corroborated; `imd_bengaluru_climatological_table_1991_2020`, `wikipedia_bengaluru_weather_box_mirror`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Site Climate Data|Site Climate Data]]
 - [[Markets/India|India]]

@@ -16,11 +16,12 @@ tags:
   - operations
   - accepted
   - topic/ph-alkalinity
+  - concept/base-dosing
 ---
 
 # PHB_0002
 
-> At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater make-up about 2.61 m3/day), [[Reference/Explainers/pH|pH]] was held at 7.0 to 7.5 by adding 22.5 kg Ca(OH)2 in 23 doses and 21.5 kg KOH in 22 doses during the basil trials, projected to 40.65 and 38.85 kg a year.
+> At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater make-up about 2.61 m3/day), pH was held at 7.0 to 7.5 by adding 22.5 kg Ca(OH)2 in 23 doses and 21.5 kg KOH in 22 doses during the basil trials, projected to 40.65 and 38.85 kg a year.
 
 ## Context
 
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (Operator's own measured records in symposium proceedings.)
 - Confidence: medium. Reason: Measured dose totals, but the annual figure is a projection and the trial length is not restated.
 - Corroboration: corroborated; `rakocy_ista6_uvi_update`, `srac_454`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,3 +53,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]]

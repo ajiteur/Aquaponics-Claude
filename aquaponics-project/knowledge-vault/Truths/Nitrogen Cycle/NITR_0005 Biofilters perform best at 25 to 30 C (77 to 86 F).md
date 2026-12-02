@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # NITR_0005
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: University extension, generic statement.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

@@ -16,6 +16,7 @@ tags:
   - operations
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrate-removal
 ---
 
 # NITR_0011
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (E4 university extension; direct quote.)
 - Confidence: low. Reason: Stated as guidance without a cited measurement.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrate Removal|Nitrate Removal]]

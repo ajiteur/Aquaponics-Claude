@@ -16,6 +16,7 @@ tags:
   - biology
   - candidate
   - topic/plants-light
+  - concept/daylight-dli
   - species/basil
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: trusted (Peer-reviewed (PLoS ONE).)
 - Confidence: low. Reason: Values are our evaluation of a fitted regression (R2 0.63), not measured means.
 - Corroboration: single_source; `walters_tarr_lopez_2023`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Daylight and DLI|Daylight and DLI]]
 - [[Species/Basil|Basil]]

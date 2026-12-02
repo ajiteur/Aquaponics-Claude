@@ -16,6 +16,7 @@ tags:
   - business
   - candidate
   - topic/costs-economics
+  - concept/market-prices
   - species/basil
   - market/netherlands
 ---
@@ -44,6 +45,9 @@ tags:
 - Source gate: conditional (government_backed_study_but_price_list_examples_from_march_2020)
 - Confidence: low. Reason: Government-backed market study, but price-list examples (not transactions) and more than 5 years old.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Same figures as the repo research pack; no current Dutch basil wholesale series found yet.
 
 ## Approval
@@ -53,5 +57,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Market Prices|Market Prices]]
 - [[Species/Basil|Basil]]
 - [[Markets/Netherlands|Netherlands]]

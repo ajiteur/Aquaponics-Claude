@@ -17,6 +17,8 @@ tags:
   - accepted
   - topic/published-systems
   - topic/plants-light
+  - concept/validation-datasets
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
@@ -42,6 +44,9 @@ tags:
 - Source gate: trusted (Peer-reviewed (MDPI Agronomy).)
 - Confidence: medium. Reason: Per-cut values are only in a figure; the -20 percent is the abstract's figure. Direction agrees with VR3_0002 and VR3_0003.
 - Corroboration: corroborated; `corrado_2020_agronomy`, `modarelli_2023_plants`, `rakocy_2004_tilapia_basil`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Validation Datasets|Validation Datasets]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

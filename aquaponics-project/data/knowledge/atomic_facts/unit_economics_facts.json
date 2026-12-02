@@ -38,6 +38,9 @@
         "topics": [
           "costs-economics"
         ],
+        "concepts": [
+          "labour"
+        ],
         "species": [
           "lettuce"
         ],
@@ -92,6 +95,9 @@
         "topics": [
           "costs-economics"
         ],
+        "concepts": [
+          "labour"
+        ],
         "species": [
           "lettuce"
         ],
@@ -136,6 +142,10 @@
         "topics": [
           "costs-economics",
           "energy-climate"
+        ],
+        "concepts": [
+          "labour",
+          "energy-use"
         ],
         "species": [],
         "markets": [],
@@ -182,6 +192,9 @@
       "contributes_to": {
         "topics": [
           "costs-economics"
+        ],
+        "concepts": [
+          "labour"
         ],
         "species": [
           "tilapia",
@@ -236,6 +249,9 @@
         "topics": [
           "costs-economics"
         ],
+        "concepts": [
+          "labour"
+        ],
         "species": [
           "tilapia",
           "lettuce"
@@ -280,6 +296,9 @@
       "contributes_to": {
         "topics": [
           "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
         ],
         "species": [
           "basil"
@@ -333,6 +352,9 @@
         "topics": [
           "costs-economics"
         ],
+        "concepts": [
+          "market-prices"
+        ],
         "species": [
           "basil"
         ],
@@ -376,6 +398,9 @@
       "contributes_to": {
         "topics": [
           "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
         ],
         "species": [
           "lettuce"
@@ -427,6 +452,9 @@
         "topics": [
           "costs-economics"
         ],
+        "concepts": [
+          "farm-economics-evidence"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -475,6 +503,9 @@
         "topics": [
           "costs-economics"
         ],
+        "concepts": [
+          "farm-economics-evidence"
+        ],
         "species": [
           "basil",
           "lettuce"
@@ -518,6 +549,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "energy-use"
         ],
         "species": [],
         "markets": [

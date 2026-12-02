@@ -16,11 +16,12 @@ tags:
   - system_design
   - candidate
   - topic/ph-alkalinity
+  - concept/ph-operating-range
 ---
 
 # PROV_WARN_0001
 
-> The moderate [[Reference/Explainers/pH|pH]] range of 6.8 to 7.2 may be too restrictive for all situations and systems.
+> The moderate pH range of 6.8 to 7.2 may be too restrictive for all situations and systems.
 
 **Candidate truth.** Not yet approved (`medium_confidence_requires_confirmation`).
 
@@ -36,6 +37,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: medium. Reason: Tier 1 extension caveat; one source.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -46,3 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/pH Operating Range|pH Operating Range]]

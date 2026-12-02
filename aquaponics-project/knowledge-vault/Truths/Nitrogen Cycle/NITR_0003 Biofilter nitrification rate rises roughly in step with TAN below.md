@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # NITR_0003
@@ -40,6 +41,9 @@ tags:
 - Source gate: conditional (source level E1 host summarising E2 textbook; direct_quote; context partial)
 - Confidence: low. Reason: Industry magazine article by recognised RAS engineers, drawn from a Woodhead textbook chapter. Generic RAS, not aquaponics.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

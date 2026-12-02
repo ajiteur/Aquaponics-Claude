@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - accepted
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # NITR_0015
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (Peer-reviewed (Aquacultural Engineering 18:189-200).)
 - Confidence: medium. Reason: Measured rates; the paper's table and text swap the two filter volumes; heavily loaded RAS, not aquaponics.
 - Corroboration: corroborated; `greiner_timmons_1998`, `srac_453_1999`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,3 +53,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

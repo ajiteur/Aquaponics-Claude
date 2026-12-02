@@ -17,6 +17,7 @@ tags:
   - accepted
   - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - concept/nitrification-acidity
 ---
 
 # PHB_0001
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (Peer-reviewed RAS engineering paper, widely used.)
 - Confidence: high. Reason: Standard stoichiometry; the no-growth value from the US EPA manual agrees within 1 percent.
 - Corroboration: corroborated; `ebeling_timmons_bisogni_2006_aquaculture_257_346`, `us_epa_625_4_73_004a_via_cwea`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,3 +55,4 @@ tags:
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Acid from Nitrification|Acid from Nitrification]]

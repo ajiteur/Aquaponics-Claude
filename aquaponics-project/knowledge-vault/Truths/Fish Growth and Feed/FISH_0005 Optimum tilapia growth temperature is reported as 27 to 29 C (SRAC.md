@@ -16,6 +16,7 @@ tags:
   - biology
   - candidate
   - topic/fish-growth-feed
+  - concept/fish-temperature-response
   - species/tilapia
 ---
 
@@ -41,6 +42,9 @@ tags:
 - Source gate: trusted (SRAC and FAO.)
 - Confidence: medium. Reason: Sources overlap at 27 to 30 but differ at the top; kept as a context split.
 - Corroboration: conflicting; `srac_282`, `fao_tp_589`, `srac_283`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,4 +53,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Species/Tilapia|Tilapia]]

@@ -34,6 +34,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -79,6 +82,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -116,6 +122,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrification"
         ],
         "species": [],
         "markets": [],
@@ -163,6 +172,9 @@
           "nitrogen-cycle",
           "ph-alkalinity"
         ],
+        "concepts": [
+          "nitrification"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -200,6 +212,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrification"
         ],
         "species": [],
         "markets": [],
@@ -246,6 +261,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -286,6 +304,9 @@
         "topics": [
           "plants-light",
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "plant-nitrogen-uptake"
         ],
         "species": [
           "basil"
@@ -328,6 +349,9 @@
         "topics": [
           "plants-light",
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "plant-nitrogen-uptake"
         ],
         "species": [
           "basil"
@@ -379,6 +403,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrate-removal"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -425,6 +452,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrate-removal"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -463,6 +493,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrate-removal"
         ],
         "species": [],
         "markets": [],
@@ -504,6 +537,10 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrate-removal",
+          "plant-nitrogen-uptake"
         ],
         "species": [
           "tilapia",
@@ -553,6 +590,9 @@
           "nitrogen-cycle",
           "components-design"
         ],
+        "concepts": [
+          "nitrification"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -596,6 +636,9 @@
         "topics": [
           "nitrogen-cycle",
           "components-design"
+        ],
+        "concepts": [
+          "nitrification"
         ],
         "species": [],
         "markets": [],
@@ -646,6 +689,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -688,6 +734,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrification"
         ],
         "species": [
           "lettuce"

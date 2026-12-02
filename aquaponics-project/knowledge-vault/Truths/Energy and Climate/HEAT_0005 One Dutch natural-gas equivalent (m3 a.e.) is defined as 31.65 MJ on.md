@@ -16,6 +16,7 @@ tags:
   - environment
   - accepted
   - topic/energy-climate
+  - concept/heating-systems
   - market/netherlands
 ---
 
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (Dutch government definition.)
 - Confidence: high. Reason: Definition; KEMA 2012 figures (381.5 MJ = 12.0 m3 a.e.) match.
 - Corroboration: corroborated; `iplo_aardgasequivalenten`, `kema_2012_edepot_289335`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,4 +53,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Heating Systems|Heating Systems]]
 - [[Markets/Netherlands|Netherlands]]

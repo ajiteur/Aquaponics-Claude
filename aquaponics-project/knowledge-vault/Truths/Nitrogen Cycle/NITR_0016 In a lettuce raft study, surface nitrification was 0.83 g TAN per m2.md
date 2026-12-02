@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrification
   - species/lettuce
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: trusted (Peer-reviewed (Aquacultural Engineering 86:101997).)
 - Confidence: medium. Reason: Abstract only; the root value is printed without the 'g' unit; TAN level of the measurement not read.
 - Corroboration: single_source; `anderson_goldstein_timmons_2019`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]
 - [[Species/Lettuce|Lettuce]]

@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/plants-light
+  - concept/planting-density
   - species/basil
 ---
 
@@ -41,6 +42,9 @@ tags:
 - Source gate: conditional (Conference abstract plus the author's trade-press summary; not a full paper.)
 - Confidence: medium. Reason: Two write-ups of one trial agree; applies to young, open canopies only (context split with established cut-and-regrow crops).
 - Corroboration: corroborated; `walters_currey_2015_ashs`, `ciriello_2021`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,4 +55,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Planting Density|Planting Density]]
 - [[Species/Basil|Basil]]

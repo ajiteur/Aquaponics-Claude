@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/energy-climate
   - topic/plants-light
+  - concept/site-climate
   - market/netherlands
 ---
 
@@ -43,6 +44,9 @@ tags:
 - Source gate: trusted (Official KNMI normals.)
 - Confidence: high. Reason: Direct read; radiation column matched by position because PDF headers were garbled, totals fit.
 - Corroboration: single_source; `knmi_klimtab_9120_260`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -52,4 +56,5 @@ tags:
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Site Climate Data|Site Climate Data]]
 - [[Markets/Netherlands|Netherlands]]

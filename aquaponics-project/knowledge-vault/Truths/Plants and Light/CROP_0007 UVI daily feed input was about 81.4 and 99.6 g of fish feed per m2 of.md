@@ -17,6 +17,7 @@ tags:
   - accepted
   - topic/plants-light
   - topic/fish-growth-feed
+  - concept/feed-to-plant-ratio
   - species/basil
 ---
 
@@ -44,6 +45,9 @@ Note: Which value belongs to which trial is not recorded here; check the source 
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
 - Confidence: high. Reason: Primary UVI trial values (Tier 1); no independent second source read.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -56,4 +60,5 @@ Note: Which value belongs to which trial is not recorded here; check the source 
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]]
 - [[Species/Basil|Basil]]

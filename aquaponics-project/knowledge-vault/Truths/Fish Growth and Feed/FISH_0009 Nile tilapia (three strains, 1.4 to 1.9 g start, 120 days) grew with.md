@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/fish-growth-feed
+  - concept/fish-temperature-response
   - species/tilapia
 ---
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (Peer-reviewed measured trial.)
 - Confidence: medium. Reason: Direct table values; consistent in direction with Likongwe 1996 and Workagegn 2014; Azaza 2008 numbers not obtained.
 - Corroboration: corroborated; `santos_mareco_silva_2013`, `likongwe_1996`, `workagegn_2014`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Species/Tilapia|Tilapia]]
