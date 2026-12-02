@@ -459,6 +459,10 @@ truths with reliability fields, a dated Simulation Findings Log entry, a dated
 Decisions Log entry, the inbox sorted, and Status and Roadmap updated when
 status changes.
 
+Before any structural change to the vault (folders, tags, concepts, exporters,
+graph settings), read `knowledge-vault/Project/Vault Structure Decisions.md`
+and the Decisions Log, and add an entry to the record afterwards.
+
 Report: touched files, the diff, the integrity snapshot and test result, and
 git status. Commit and push only when asked.
 
