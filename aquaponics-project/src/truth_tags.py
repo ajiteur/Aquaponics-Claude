@@ -4,6 +4,7 @@ Every fact in data/knowledge/atomic_facts/ carries a `contributes_to` field:
 
     "contributes_to": {
         "topics": ["nitrogen-cycle", "ph-alkalinity"],   # first one is the main topic
+        "concepts": ["nitrification-acidity"],           # one or more, from CONCEPTS
         "species": ["tilapia"],                          # empty = not species-specific
         "markets": ["india"],                            # empty = not market-specific
         "tag_basis": "keyword_rule" | "reviewed"
@@ -43,6 +44,43 @@ TOPICS = {
     "components-design": "Components and Design",
     "published-systems": "Published Systems",
     "system-basics": "System Basics",
+}
+# Concept layer (topic -> concept -> truth): concept slug -> (note name, home topic).
+# Curated by reading the truths; add a concept only when several truths share a question.
+CONCEPTS = {
+    "ammonia-toxicity": ("Ammonia Toxicity (NH3 and TAN)", "nitrogen-cycle"),
+    "nitrification": ("Nitrification Rate and Biofilter Sizing", "nitrogen-cycle"),
+    "nitrate-removal": ("Nitrate Removal", "nitrogen-cycle"),
+    "plant-nitrogen-uptake": ("Plant Nitrogen Uptake", "nitrogen-cycle"),
+    "ph-operating-range": ("pH Operating Range", "ph-alkalinity"),
+    "nitrification-acidity": ("Acid from Nitrification", "ph-alkalinity"),
+    "base-dosing": ("Alkalinity and Base Dosing", "ph-alkalinity"),
+    "source-water-alkalinity": ("Source Water Alkalinity", "ph-alkalinity"),
+    "ph-nutrient-availability": ("pH and Nutrient Availability", "ph-alkalinity"),
+    "dissolved-co2": ("Dissolved CO2", "oxygen-water-quality"),
+    "fish-feeding-ration": ("Fish Feeding and Ration", "fish-growth-feed"),
+    "feed-conversion": ("Feed Conversion (FCR)", "fish-growth-feed"),
+    "fish-temperature-response": ("Fish Growth and Temperature", "fish-growth-feed"),
+    "fish-production-density": ("Fish Production per Tank Volume", "fish-growth-feed"),
+    "basil-yield-harvest": ("Basil Yield and Harvest", "plants-light"),
+    "planting-density": ("Planting Density", "plants-light"),
+    "daylight-dli": ("Daylight and DLI", "plants-light"),
+    "supplemental-lighting": ("Supplemental Lighting", "plants-light"),
+    "feed-to-plant-ratio": ("Feed-to-Plant Ratio", "plants-light"),
+    "site-climate": ("Site Climate Data", "energy-climate"),
+    "greenhouse-heat-demand": ("Greenhouse Heat Demand", "energy-climate"),
+    "heating-systems": ("Heating Systems", "energy-climate"),
+    "greenhouse-cooling": ("Greenhouse Cooling", "energy-climate"),
+    "energy-use": ("Energy Use", "energy-climate"),
+    "labour": ("Labour", "costs-economics"),
+    "market-prices": ("Market Prices", "costs-economics"),
+    "capital-costs": ("Capital Costs and Depreciation", "costs-economics"),
+    "farm-economics-evidence": ("Farm Economics Evidence", "costs-economics"),
+    "system-sizing": ("System Sizing Ratios", "components-design"),
+    "pumps-aeration": ("Pumps and Aeration", "components-design"),
+    "greenhouse-structures": ("Greenhouse Structures", "components-design"),
+    "validation-datasets": ("Validation Datasets", "published-systems"),
+    "aquaponics-principles": ("Aquaponics Principles", "system-basics"),
 }
 SPECIES = {"tilapia": "Tilapia", "basil": "Basil", "lettuce": "Lettuce"}
 MARKETS = {"netherlands": "Netherlands", "india": "India"}
@@ -112,6 +150,8 @@ def suggest_tags(fact: dict) -> dict:
         secondary.append(topic)
     return {
         "topics": [main] + secondary,
+        # Concepts are never guessed: pick them from CONCEPTS by reading the truth.
+        "concepts": [],
         "species": species,
         "markets": [m for m, pattern in MARKET_KEYWORDS.items() if re.search(pattern, text)],
         "tag_basis": "keyword_rule",
@@ -133,10 +173,39 @@ def tag_problems(fact: dict) -> list[str]:
     if not topics:
         problems.append(f"{fid}: no topic")
     problems += [f"{fid}: unknown topic {t!r}" for t in topics if t not in TOPICS]
+    concepts = tags.get("concepts") or []
+    if not concepts:
+        problems.append(f"{fid}: no concept")
+    problems += [f"{fid}: unknown concept {c!r}" for c in concepts if c not in CONCEPTS]
     problems += [f"{fid}: unknown species {s!r}" for s in tags.get("species") or [] if s not in SPECIES]
     problems += [f"{fid}: unknown market {m!r}" for m in tags.get("markets") or [] if m not in MARKETS]
     if tags.get("tag_basis") not in TAG_BASES:
         problems.append(f"{fid}: tag_basis must be one of {sorted(TAG_BASES)}")
+    return problems
+
+
+# Optional evidence fields, proposed 2026-12-02 (see knowledge-vault/Project/Vault
+# Structure Decisions.md). Not populated until Ajit approves the mapping in a batch;
+# validated here so they are written consistently once they are.
+CERTAINTY_LEVELS = ("high", "moderate", "low", "very_low")          # GRADE
+CERTAINTY_DOWNGRADES = ("risk_of_bias", "inconsistency", "indirectness", "imprecision", "publication_bias")
+RANKS = ("preferred", "normal", "deprecated")                       # Wikidata-style rank
+QUALIFIER_KEYS = ("temperature_c", "ph", "species", "life_stage", "system_type", "location", "scale")
+
+
+def evidence_field_problems(fact: dict) -> list[str]:
+    """Check the optional certainty, rank and qualifiers fields when present."""
+    fid = fact.get("fact_id", "?")
+    problems = []
+    certainty = fact.get("certainty")
+    if certainty is not None:
+        if certainty.get("level") not in CERTAINTY_LEVELS:
+            problems.append(f"{fid}: certainty level must be one of {CERTAINTY_LEVELS}")
+        problems += [f"{fid}: unknown certainty downgrade {d!r}" for d in certainty.get("downgrades") or []
+                     if (d.get("reason") if isinstance(d, dict) else d) not in CERTAINTY_DOWNGRADES]
+    if fact.get("rank") is not None and fact.get("rank") not in RANKS:
+        problems.append(f"{fid}: rank must be one of {RANKS}")
+    problems += [f"{fid}: unknown qualifier {k!r}" for k in (fact.get("qualifiers") or {}) if k not in QUALIFIER_KEYS]
     return problems
 
 
@@ -169,8 +238,11 @@ def fill_missing(refresh_rule_tags: bool = False) -> list[str]:
         for fact in data.get("facts", []):
             current = fact.get("contributes_to")
             redo = refresh_rule_tags and current and current.get("tag_basis") == "keyword_rule"
-            if (not current or redo) and current != suggest_tags(fact):
-                fact["contributes_to"] = suggest_tags(fact)
+            suggested = suggest_tags(fact)
+            if current and current.get("concepts"):
+                suggested["concepts"] = current["concepts"]  # concepts are hand-picked; keep them
+            if (not current or redo) and current != suggested:
+                fact["contributes_to"] = suggested
                 filled.append(fact.get("fact_id", "?"))
                 changed = True
         if changed:
@@ -182,7 +254,7 @@ def check_all() -> list[str]:
     problems = []
     for path in fact_files():
         for fact in json.loads(path.read_text(encoding="utf-8")).get("facts", []):
-            problems += tag_problems(fact)
+            problems += tag_problems(fact) + evidence_field_problems(fact)
     return problems
 
 

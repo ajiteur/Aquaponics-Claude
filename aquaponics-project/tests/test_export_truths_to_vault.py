@@ -14,9 +14,10 @@ class ExportTruthsTests(unittest.TestCase):
         self.assertEqual(title, "X_1 Yield was 2.0 kg per m2 high yes")
 
     def test_link_explainers_links_first_mention_only(self):
-        out = exporter.link_explainers("pH affects TAN; pH again.")
-        self.assertEqual(out.count("[[Reference/Explainers/pH|pH]]"), 1)
-        self.assertIn("[[Reference/Explainers/TAN|TAN]]", out)
+        out = exporter.link_explainers("pH affects TAN; TAN again.")
+        self.assertEqual(out.count("[[Reference/Explainers/TAN|TAN]]"), 1)
+        # pH is linked from the pH and Alkalinity hub, not from every truth (one pH centre in the graph)
+        self.assertNotIn("Explainers/pH", out)
 
     def test_every_fact_gets_one_note_and_hub_exists(self):
         outputs = exporter.build_outputs()

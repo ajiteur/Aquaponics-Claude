@@ -24,11 +24,29 @@ class ExportHubsTests(unittest.TestCase):
                 if line.startswith("- [[Truths/"):
                     target = line[4:line.index("|")]
                     self.assertTrue((vault / f"{target}.md").exists(), target)
+                elif line.startswith("| [[Truths/"):
+                    target = line[4:line.index("\\|")]
+                    self.assertTrue((vault / f"{target}.md").exists(), target)
 
     def test_every_hub_is_written(self):
-        names = {p.name for p in exporter.build_outputs()}
+        names = {p.name for p in exporter.build_outputs() if p.parent.name != "Concepts"}
         self.assertEqual(names, {"Tilapia.md", "Basil.md", "Lettuce.md", "Species.md",
                                  "Netherlands.md", "India.md", "Markets.md"})
+
+    def test_one_note_per_concept_with_a_table_row_per_truth(self):
+        outputs = exporter.build_outputs()
+        concepts = {p.stem: text for p, text in outputs.items() if p.parent.name == "Concepts"}
+        expected = {name for name, _ in exporter.CONCEPTS.values()} | {"Concepts"}
+        self.assertEqual(set(concepts), expected)
+        facts = [{"fact_id": "A_1", "statement": "pH 6.5 | 7", "context": {"system": "raft"},
+                  "source_metadata": {"source_tier": "tier_1"}, "confidence": "high", "status": "provisional",
+                  "contributes_to": {"topics": ["ph-alkalinity"], "concepts": ["ph-operating-range"]}}]
+        note = exporter.render_concept_note("ph-operating-range", "pH Operating Range", "ph-alkalinity", facts)
+        row = [l for l in note.splitlines() if l.startswith("| [[Truths/")]
+        self.assertEqual(len(row), 1)
+        self.assertIn("pH 6.5 / 7", row[0])
+        self.assertIn("system: raft", row[0])
+        self.assertIn("tier_1", row[0])
 
 
 if __name__ == "__main__":
