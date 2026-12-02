@@ -50,7 +50,7 @@
 - [[Reference/Explainers/TAN|TAN]]
 - [[Reference/Explainers/Unionized Ammonia NH3|Unionized Ammonia / NH3]]
 - [[Reference/Explainers/Nitrification|Nitrification]]
-- [[Components/Sensors/pH Sensor|pH Sensor]]
+- [[Components/Catalog/Component Catalog#pH meter|pH meters in the Component Catalog]]
 - [[Atomic Truths/Core Atomic Truths|Core Atomic Truths]]
 
 ## Open Questions or Caveats

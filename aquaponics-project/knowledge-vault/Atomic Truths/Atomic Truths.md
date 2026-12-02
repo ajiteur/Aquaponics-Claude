@@ -1,6 +1,6 @@
 # Atomic Truths
 
-Generated at: `2026-04-14T16:13:16Z`
+Generated at: `2026-12-02T02:46:10Z`
 
 This index links the currently exported atomic-truth notes.
 
@@ -14,4 +14,4 @@ This index links the currently exported atomic-truth notes.
 - [[Home|Home]]
 - [[Components/Components|Components]]
 - [[Sources/Source Register|Source Register]]
-- [[Learnings/Simulation Learnings|Simulation Learnings]]
+- [[Learnings/Learnings|Learnings]]

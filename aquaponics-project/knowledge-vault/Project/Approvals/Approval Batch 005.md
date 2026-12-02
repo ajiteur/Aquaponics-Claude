@@ -31,6 +31,6 @@ Round 3 goes from 3 of 13 metrics failing to 0 of 10 scored. Three metrics are n
 
 ## Related Notes
 
-- [[Project/Approval Batch 004|Approval Batch 004]]
+- [[Project/Approvals/Approval Batch 004|Approval Batch 004]]
 - [[Project/Save Points|Save Points]]
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]

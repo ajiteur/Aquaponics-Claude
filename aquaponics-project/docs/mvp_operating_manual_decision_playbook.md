@@ -14,15 +14,20 @@ Use it to answer:
 - when to stop because a claim is blocked
 
 This manual intentionally references current source-of-truth docs instead of
-duplicating their full tables, demo output, source registry, or policies.
+duplicating their full tables, demo output, source registry, or policies. It
+holds no model values on purpose: current numbers live in canon, in the run
+outputs, and in the vault notes named below, so this manual cannot go stale on
+a number.
+
+Last reviewed: 2026-12-02, against `main` after Approval Batch 010.
 
 ## 2. What This Manual Is And Is Not
 
 This manual is:
 
 - a compact operating and decision playbook
-- a current-state starting point for ChatGPT, Codex, Pro, Deep Research, and
-  human planning sessions
+- a current-state starting point for Claude project threads, Claude Code
+  sessions, deep research, and Ajit's own planning
 - workflow guidance for using existing docs, demo commands, and integrity
   checks
 - a guardrail summary for avoiding unsafe MVP claims
@@ -56,11 +61,30 @@ Use this order:
 5. Keep stale docs as history unless the inventory says they are current.
 
 Do not use this manual to justify new calculations, revenue, profitability,
-safety, total operating cost, or basil saleable harvest claims.
+safety, total operating cost, or basil saleable harvest claims. Revenue, cost,
+margin or viability may only appear as a labelled scenario estimate under
+`AGENTS.md` section 1C.
 
 ## 4. Current MVP State
 
-Current MVP spine:
+Current project focus (Ajit, 2026-11-26): the farm go/no-go is shelved. The
+priority is making the simulation as strong as possible, including component
+swaps and trade-offs, for the Netherlands and India in parallel, with a model
+that generalises to other markets. The approach is cost-first: cost of
+production per kg as a component tree, then logistics and market on top. The
+fallback, if a real farm is not viable, is an original aquaponics simulation
+game on the same engine.
+
+Current status, weak spots and open questions live in:
+
+- `knowledge-vault/Project/Status and Roadmap.md`
+- `knowledge-vault/Project/Simulation Progress Tracker.md`
+- `knowledge-vault/Learnings/contradictions_log.md` (open questions, UQ tickets)
+- `knowledge-vault/Project/Save Points.md`
+
+Read those for current numbers instead of copying them here.
+
+MVP spine (the guarded report path, unchanged):
 
 - Mode A direct feed input
 - P1 TAN-N concentration and NH3 chemistry context
@@ -79,6 +103,23 @@ Current demo runner:
 
 - `scripts/build_mvp_mode_a_feed_load_report.py`
 
+Simulation engine beyond the MVP spine (all model values are candidates until
+approved in an approval batch; outputs are scenario estimates, not validated):
+
+- daily simulation: `src/simulate_day.py`, `src/simulate_n_days.py`,
+  `src/simulate_crop_cycle.py`
+- nitrogen: `src/nitrification_model.py`, `src/nitrate_sinks.py`
+- fish growth (feed, FCR and temperature, opt-in): `src/fish_growth.py`
+- pH and alkalinity buffer (opt-in): `src/ph_buffer.py`
+- greenhouse heat demand and cooling: `src/heat_demand.py`
+- component configurator, swaps, cost sensitivity and grow lights:
+  `scripts/configure_system.py`, `scripts/compare_swaps.py`,
+  `scripts/cost_sensitivity.py`, `scripts/lighting_sweep.py`
+- unit economics across configurations and locations:
+  `scripts/compare_unit_configurations.py`
+- validation against published systems:
+  `scripts/validate_published_systems.py`
+
 Current integrity runner:
 
 - `scripts/check_mvp_integrity.py`
@@ -87,6 +128,10 @@ Current basil boundary:
 
 - `saleable_harvest_mass_kg` remains unresolved/null unless observed runtime
   output or explicit reviewed manual input exists.
+- Basil harvest mass in the engine comes from the crop-cycle simulation
+  calibrated to the UVI yield anchor, not from a hand-entered value (Ajit,
+  2026-11-25). That is a scenario estimate of harvestable mass, not a
+  saleable harvest claim.
 - No MVP feed, water-quality, aeration, solids, or cost-pressure output may
   infer basil saleable harvest mass.
 
@@ -105,6 +150,19 @@ Run the four demo levels in this order when demonstrating the current MVP:
 
 Use `docs/mvp_mode_a_p1_p1_5_p2a_customer_demo_walkthrough.md` for the current
 script, output values, and customer/advisor wording.
+
+### 5A. Engine runs (local)
+
+Ajit runs the engine on his own PC with `run.bat` from `aquaponics-project`
+(`.\run.bat` lists the runs; each run is a JSON file in `runs/`). Commands,
+outputs and how to change inputs are in
+`knowledge-vault/Project/How to Run Locally.md`. Every run output is a scenario
+estimate, not validated. Run outputs go to
+`data/simulation/results/local_runs/` and are ignored by git.
+
+Current runs cover the basil crop cycle with Netherlands vs India economics,
+the four southern Indian states, the configurator (NL and Karnataka), part and
+architecture swaps, cost sensitivity, and grow lights (NL).
 
 ## 6. Integrity Snapshot Runner Workflow
 
@@ -142,7 +200,11 @@ profitability, revenue, total operating cost, or basil saleable output.
 roadmap, demo, prompt-library, or validation decision. Do not work around a
 failure by weakening guardrails.
 
-After running the snapshot, paste back:
+The full health check also runs the unit tests:
+`python -m unittest discover -s tests`. All tests and the integrity check must
+pass before asking for a merge.
+
+After running the snapshot, report:
 
 - title line and mode
 - commit
@@ -169,6 +231,11 @@ After running the snapshot, paste back:
 | scenario feed cost | Feed cost calculated only from explicit feed price metadata. |
 | scenario power cost | Equipment electricity cost calculated only from explicit equipment and tariff metadata. |
 | selected operating-cost pressure subtotal | Sum of supplied calculable money categories only when currencies match; not total operating cost. |
+| scenario estimate | A labelled range of revenue, cost, margin or viability built only from canonical, reviewed or user-supplied inputs (`AGENTS.md` 1C); never a single authoritative number, never canon. |
+| cost per kg (configurator) | Scenario-estimate cost of production per kg by component, location and case; not total operating cost unless every component is present, and still not validated. |
+| with / without VAT | Prices are kept and shown both with and without VAT or GST, so tax and subsidy situations can be compared per market (Ajit, 2026-12-01). |
+| candidate | A new value or truth not yet approved by Ajit; usable only when labelled and run as a range. |
+| in-sample vs held-out validation | In-sample: published systems the model was tuned against. Held-out: systems not used for tuning. Only held-out results say anything about prediction. |
 
 ## 8. Guardrails And Forbidden Claims
 
@@ -197,9 +264,27 @@ Do not infer:
 Scenario/demo values are explicit inputs or outputs for the demo path. They are
 not canon and must not become default business, biology, or model assumptions.
 
+Allowed exception: a scenario estimate under `AGENTS.md` section 1C, when Ajit
+asked for it for that scope, every input is labelled with its origin, no price,
+wage, financing, utilization or market value is invented, results are ranges,
+and the output carries "scenario estimate, not validated".
+
+Validation wording: say "within X% of a published system" and name whether it
+is in-sample or held-out. Do not say the model is validated.
+
 ## 9. Source-Of-Truth Docs
 
-Read these first for current MVP work:
+Read these first for current work:
+
+- `AGENTS.md` (repo rules, blocked claims, scenario-estimate mode,
+  knowledge capture)
+- `knowledge-vault/Project/Project Rules.md` and
+  `knowledge-vault/Project/Status and Roadmap.md`
+- `docs/decision_rule_research_simulation_business_audit.md`
+- `docs/mvp_goal_drift_checklist.md`
+- `docs/mvp_prompt_library.md`
+
+For the MVP report path:
 
 - `docs/mvp_docs_source_of_truth_and_archive_inventory.md`
 - `docs/mvp_current_truths_terminology_and_loophole_audit.md`
@@ -260,6 +345,18 @@ or design passes.
 
 ## 12. Decision Gates
 
+Treat a value as usable in a scenario when:
+
+- it is canonical, approved in an approval batch, or a labelled candidate run
+  as a range (low-confidence values are fine if labelled; firm them up when
+  sensitivity shows they matter, Ajit 2026-12-01)
+
+Put a new value or truth to Ajit when:
+
+- it has a source, a source tier, a confidence with a reason, and a
+  cross-check result; it then goes into the next approval batch as a
+  candidate, never straight into canon
+
 Validate with customers/advisors when:
 
 - the integrity snapshot passes
@@ -286,114 +383,94 @@ Use deep research when:
   context-dependent distinctions are needed
 - a value might be promoted toward canon, provisional business assumptions, or
   reusable model structure
-
-Use Pro when:
-
-- strategic priority, roadmap sequencing, investor/advisor framing, or
-  high-stakes synthesis needs a second strong review
-- current options are plausible but tradeoffs are hard to rank
+- a cost sensitivity run shows an input moves cost per kg and that input is
+  low confidence
 
 Stop when:
 
-- a request needs fish/system safety, revenue, profitability, total operating
-  cost, or basil saleable harvest claims that the current repo cannot support
+- a request needs fish/system safety, total operating cost, or basil saleable
+  harvest claims that the current repo cannot support, or revenue or
+  profitability outside a labelled scenario estimate
 - `saleable_harvest_mass_kg` would be inferred from proxies
 - historical docs conflict with current truth
 - implementation scope would touch protected files without explicit approval
 
 ## 13. Next-Step Decision Rules
 
-If users value selected cost pressure most, consider a P2c design pass for
-buffer, water, maintenance, or backup-power cost pressure. Do not implement
-P2c before design.
+Pick the next piece of engine work by what most improves prediction:
 
-If users value oxygen/solids most, deepen P1.5 design before adding new
-outputs. Keep total oxygen demand, aeration capacity, and solids removal
-blocked until required inputs and evidence are explicit.
+- If a held-out validation metric misses, fix the model structure behind it
+  before tuning a number, and log the miss as an open question (UQ ticket).
+- If a cost sensitivity run ranks an input high and it is low confidence or
+  single source, firm it up (research or supplier quote) before adding new
+  components.
+- If a location lacks a running price (electricity, water, feed, fingerlings,
+  labour), source it per market and keep VAT/GST in and out.
+- If a new component or species is needed, add it to the catalog as a
+  candidate (`knowledge-vault/Project/How to Add Components.md`).
+- If an opt-in model (fish growth, pH buffer, heat demand, grow lights)
+  conflicts with a published system, raise a contradiction ticket rather than
+  overwriting canon.
 
-If users need easier input setup, design a seed-demo dashboard or report view
-around existing outputs and guardrails. Do not add calculations just to make
-the dashboard look complete.
+Still blocked unless Ajit asks for it:
 
-If users ask for biomass planning, design Mode B separately. Do not mix biomass
-derived feeding into Mode A.
+- the farm go/no-go (shelved 2026-11-26)
+- Mode B biomass-derived feeding mixed into Mode A
+- revenue or profit claims outside a labelled scenario estimate
+- populating `saleable_harvest_mass_kg` from proxies
 
-If users ask for revenue or profit, keep it blocked unless explicit revenue
-inputs, complete-enough cost inputs, and an observed or reviewed non-null
-saleable harvest source exist.
+## 14. Who Does What
 
-If users ask for basil saleability, use the null-status and runtime-output
-alignment docs. Keep `saleable_harvest_mass_kg` null unless observed or
-explicitly reviewed.
+- Ajit: sets direction, approves batched values and truths, merges PRs, tags
+  save points from his PC, and runs the engine locally with `run.bat`.
+- Coordinator (project chat): splits work into threads and summarises results.
+- Work threads (Claude): one workstream, one branch and one PR each; do not
+  edit files another open PR owns.
+- Gatekeeper thread (Claude): reviews every PR for evidence, source
+  reliability and feasibility, keeps the feasibility register, compiles the
+  batched approval lists, and declares save points.
+- Deep research: external evidence, parameters, prices, source discovery and
+  source-trust comparisons, per market.
 
-## 14. ChatGPT, Codex, Deep Research, And Pro Usage Rules
+Earlier versions of this manual split work across ChatGPT, Codex and Pro.
+That split is historical.
 
-Use ChatGPT for:
+## 15. Work Session Rules
 
-- strategy and prioritization
-- prompt drafting
-- roadmap choices
-- interpreting integrity snapshots
-- deciding which source docs to read next
+Default to review-first design before broad implementation, and prefer work
+that produces a runnable end-to-end result over new planning documents.
 
-Use Codex for:
+Prefer this sequence for new model layers:
 
-- repo inspection
-- bounded file edits
-- implementation
-- validation commands
-- tests
-- diffs, git status, and commits when explicitly requested
-
-Use Deep Research for:
-
-- external evidence review
-- source discovery
-- parameter, cost, and policy research
-- source-trust comparisons
-- geography- or market-specific inputs
-
-Use Pro for:
-
-- high-stakes strategic synthesis
-- roadmap review
-- investor/advisor framing
-- ranking plausible next moves after source docs and integrity results are
-  available
-
-## 15. Codex Workflow Rules
-
-Default to review-first design before broad implementation.
-
-Prefer this implementation sequence for MVP layers:
-
-1. docs-only design or review map
-2. isolated helper
+1. short design note or open-question ticket
+2. isolated helper, opt-in by default
 3. helper tests
-4. optional report integration
-5. report/demo tests
-6. walkthrough or manual update
-7. full integrity snapshot
+4. wire into the simulation or configurator behind an option
+5. validation against published systems (in-sample and held-out)
+6. run note in `How to Run Locally.md` if a new run is added
+7. integrity snapshot and full unit tests
 
-Do not integrate with simulation unless explicitly approved.
+Do not modify `src/build_runtime_from_knowledge.py` unless explicitly
+instructed. Keep canon (`data/knowledge/**`) changes, code changes and vault
+notes in separate commits.
 
-Do not modify `data/knowledge/**`, `data/simulation/**`, ontology files,
-runtime files, `src/**`, `scripts/**`, `tests/**`, or configs unless the user
-explicitly authorizes that scope.
+End every session with knowledge capture (`AGENTS.md` section 6A): candidate
+truths with reliability fields, a dated Simulation Findings Log entry, a dated
+Decisions Log entry, the inbox sorted, and Status and Roadmap updated when
+status changes.
 
-Run `python scripts/check_mvp_integrity.py --full` before major roadmap
-decisions, after implementation work, and before external-facing demo use.
-
-Report:
-
-- touched files
-- exact diff or no-index diff summary for new untracked docs
-- integrity snapshot result
-- protected-path diff result
-- git status
-- no commit unless explicitly instructed
+Report: touched files, the diff, the integrity snapshot and test result, and
+git status. Commit and push only when asked.
 
 ## 16. Definitions Of Done
+
+Model change done:
+
+- new values are candidates with source, tier, confidence and cross-check
+- the change is opt-in or its effect on existing runs is reported
+- focused tests, the full unit tests and the integrity snapshot pass
+- validation is re-run when the change touches a validated output
+- knowledge capture is done in the vault
 
 Design doc done:
 
@@ -442,16 +519,16 @@ Archive inventory done:
 
 ## 17. Recommended Immediate Next Actions
 
-Recommended next actions:
+The live list is in `knowledge-vault/Project/Status and Roadmap.md` and
+`knowledge-vault/Project/Feasibility Register.md`. As of 2026-12-02 the
+themes are:
 
-1. Build a reusable prompt library that references this manual, the inventory,
-   the current-truth audit, and the four-level walkthrough.
-2. Create a seed-demo dashboard/report design that presents existing outputs
-   and guardrails without adding calculations.
-3. Create a customer/advisor validation plan for the four-level demo.
-4. Keep revenue, profitability, total operating cost, and basil saleable output
-   blocked until explicit inputs and reviewed saleable harvest evidence exist.
+1. More held-out validation (basil, India and Netherlands sites) and fixing
+   the structure behind any misses.
+2. Firming up the inputs cost sensitivity ranks highest per market, with
+   supplier quotes where shop listings are all there is.
+3. Settling open questions that block a model choice (for example which
+   alkalinity returns to credit in the pH buffer).
 
-Do not start archive moves, P2c implementation, Mode B implementation, revenue
-work, or saleable-harvest population from this manual alone.
-
+Do not start archive moves, Mode B implementation, the farm go/no-go, or
+saleable-harvest population from this manual alone.

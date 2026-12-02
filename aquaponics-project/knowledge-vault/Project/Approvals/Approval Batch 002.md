@@ -54,6 +54,6 @@ Rule used for the recommendations (AGENTS.md 6A): approve items with medium or h
 
 ## Related Notes
 
-- [[Project/Approval Batch 001|Approval Batch 001]]
+- [[Project/Approvals/Approval Batch 001|Approval Batch 001]]
 - [[Project/Save Points|Save Points]]
 - [[Project/Feasibility Register|Feasibility Register]]

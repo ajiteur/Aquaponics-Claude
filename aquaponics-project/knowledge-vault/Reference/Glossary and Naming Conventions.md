@@ -122,6 +122,65 @@
 - Do not confuse with: `context split` or ordinary uncertainty.
 - Example or note: `knowledge-vault/Learnings/contradictions_log.md` is the current vault note for unresolved issues and open questions.
 
+## Review and Estimate Terms
+
+### Candidate
+
+- grounding: `repo_grounded`
+- Definition: A new value or truth that Ajit has not yet approved.
+- Use in this project: Usable in a scenario only when labelled and run as a range. Truths stay `provisional` with `provisional_reason: "candidate_pending_user_review"`.
+- Do not confuse with: `accepted` or `approved_for_scenario_use`.
+
+### Approved for Scenario Use
+
+- grounding: `repo_grounded`
+- Definition: A price, rate or model value Ajit approved for scenario estimates (cost-per-kg ranges), not as a quote or as canon.
+- Use in this project: `approval_status: "approved_for_scenario_use"`, with an `approval` record (who, date, scope) next to the value.
+- Do not confuse with: `accepted` truths, which are canon.
+
+### Approval Batch
+
+- grounding: `repo_grounded`
+- Definition: One list of values and truths put to Ajit at once, with a recommendation per item.
+- Use in this project: `knowledge-vault/Project/Approvals/Approval Batch 0NN.md`. Approvals are then recorded next to each value.
+
+### Save Point
+
+- grounding: `repo_grounded`
+- Definition: A tagged, known-good state of `main`: tests green, canon synced, vault updated.
+- Use in this project: Declared by the Gatekeeper, tagged by Ajit. See `knowledge-vault/Project/Save Points.md`.
+
+### Scenario Estimate
+
+- grounding: `repo_grounded`
+- Definition: A labelled range of revenue, cost, margin or viability built only from canonical, reviewed or user-supplied inputs.
+- Use in this project: `AGENTS.md` section 1C. Outputs carry `estimate_status: "scenario_estimate"` and the words "scenario estimate, not validated".
+- Do not confuse with: total operating cost, profitability or any claim of fact.
+
+### Source Tier and Confidence
+
+- grounding: `repo_grounded`
+- Definition: `source_tier` says how reliable a source is, per the Source Trust Policy PDF and the domain list in `configs/allowlist.yaml`: `tier_1` for institutional and extension sources (FAO, WUR, university extension, UVI), `tier_2` for peer-reviewed publishers (Springer, ScienceDirect, Wiley, DOI links), `tier_3` for commercial and vendor sources, shop listings and anecdote; `confidence` (`high`, `medium`, `low`) with a reason says how far the value can be trusted here.
+- Use in this project: Recorded with every new truth or manual input, together with `source_gate` and `corroboration` (`AGENTS.md` 6A).
+
+### In-Sample vs Held-Out Validation
+
+- grounding: `repo_grounded`
+- Definition: In-sample compares the model with published systems it was tuned against; held-out compares it with systems not used for tuning.
+- Use in this project: Only held-out results say anything about prediction. Report both, and never call the model validated.
+
+### With and Without VAT
+
+- grounding: `repo_grounded`
+- Definition: Every price carries a tax tag (`vat_included`, `vat_rate`), and cost per kg is reported both with and without VAT or GST.
+- Use in this project: Lets tax and subsidy situations be compared per market (Ajit, 2026-12-01).
+
+### Cost per kg
+
+- grounding: `repo_grounded`
+- Definition: The configurator's scenario estimate of production cost per kg of basil, split by component, per market and case (low, mid, high).
+- Do not confuse with: total operating cost unless every cost line is present; still not validated.
+
 ## Business-Layer Terms
 
 ### architecture_variant_id

@@ -19,6 +19,14 @@ Supporting current-state references:
 - `docs/mvp_docs_source_of_truth_and_archive_inventory.md`
 - `scripts/check_mvp_integrity.py`
 
+## Current Focus
+
+- The farm go/no-go is shelved (Ajit, 2026-11-26). The priority is the
+  strongest possible simulation for the Netherlands and India in parallel,
+  cost-first, with component swaps and trade-offs.
+- Current numbers, weak spots and next steps: [[Project/Status and Roadmap|Status and Roadmap]].
+- Running the engine locally: [[Project/How to Run Locally|How to Run Locally]].
+
 ## Current MVP Spine
 
 - Mode A: direct feed input and load-only outputs.
@@ -62,21 +70,25 @@ Do not claim:
 - fish or system safety
 - aeration adequacy
 - total operating cost
-- revenue or profitability
+- revenue or profitability, except as a labelled scenario estimate
+  (AGENTS.md 1C: Ajit asked for it, sourced inputs, ranges, "scenario
+  estimate, not validated")
 - basil saleable harvest
+- that the model is validated; name in-sample or held-out results instead
 
 Do not infer or populate `saleable_harvest_mass_kg` unless observed runtime
 output or explicit reviewed manual input exists.
 
-## Tool-Use Summary
+## Who Does What
 
-- ChatGPT: strategy, prioritization, prompt drafting, roadmap decisions, and
-  interpretation of integrity snapshots.
-- Codex: repo inspection, file edits, implementation, tests, validation, diffs,
-  and commits only when explicitly requested.
-- Deep Research: external evidence, parameters, costs, source discovery, and
-  source-trust comparisons.
-- Pro: high-stakes synthesis, roadmap review, and strategic framing.
+- Ajit: direction, batched approvals, merges, save-point tags, local runs.
+- Coordinator: splits work into threads.
+- Work threads (Claude): one branch and one PR each.
+- Gatekeeper thread (Claude): reviews every PR, compiles approval batches,
+  declares save points.
+- Deep research: external evidence and per-market prices.
+
+The older ChatGPT / Codex / Pro split is historical.
 
 ## Reminder
 

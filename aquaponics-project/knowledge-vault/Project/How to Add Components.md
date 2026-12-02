@@ -40,6 +40,8 @@ New categories (lighting, monitoring, water_treatment, backup_power, harvest_pos
 
 Then run `python -m unittest tests.test_configure_system`. The catalog test checks the reliability fields and source ids.
 
+Then refresh the Obsidian view with `python src/export_catalog_to_vault.py`. It rewrites [[Components/Catalog/Component Catalog|Component Catalog]] and [[Components/Catalog/Running Inputs|Running Inputs]]; `tests.test_export_catalog_to_vault` fails if they are out of date.
+
 ## Add a species
 
 Add an entry under `fish` or `plants` in `species_sizing_v0.json` with `canon_ref` pointing at its profile in `data/knowledge/species/`. A fish needs FCR, production per m3 of tank per year, harvest weight and survival. A plant needs yield per m2 per year (per architecture), feeding rate ratio, and planting density or heads per m2 per year.

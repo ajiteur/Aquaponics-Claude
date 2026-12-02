@@ -283,7 +283,11 @@ export shows these fields, and shows "not recorded" where one is missing.
 Also update `knowledge-vault/Project/Status and Roadmap.md` when status changes.
 Hand-written vault notes: `Home.md`, `Project/**`, `Inbox/**`, `Learnings/Simulation
 Findings Log.md`. Generated vault notes: `Truths/**`, `Atomic Truths/**`,
-`Components/**`, `Sources/Source Register.md`, `Learnings/Simulation Learnings.md`.
+`Components/**`, `Species/**`, `Markets/**`, `Sources/Source Register.md`,
+`Learnings/contradictions_log.md`, `Learnings/Swap Trade-offs.md`. After a canon or
+catalog change, re-run `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`,
+`src/export_catalog_to_vault.py` and `src/export_hubs_to_vault.py`. Approval batches
+live in `Project/Approvals/`.
 Knowledge-capture commits stay separate from code and canon commits.
 
 ## 7. Automation ladder

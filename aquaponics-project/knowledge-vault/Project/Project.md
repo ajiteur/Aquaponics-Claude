@@ -8,6 +8,14 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Inbox/Inbox|Inbox]]: drop anything here and Claude will sort it
 - [[Project/How to Run Locally|How to Run Locally]]: run simulations and unit economics on your own PC
 - [[Project/How to Add Components|How to Add Components]]: add parts, species and regions to the configurator
+- [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
+- [[Project/Feasibility Register|Feasibility Register]]: what the evidence supports building now (kept by the Gatekeeper)
+- [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]: which model pieces are built
+- [[Project/Save Points|Save Points]]: tagged, known-good states of `main`
+
+## Approvals
+
+- [[Project/Approvals/Approvals|Approvals]]: every approval batch and its outcome. New batches go in `Project/Approvals/`.
 
 ## How knowledge is split
 

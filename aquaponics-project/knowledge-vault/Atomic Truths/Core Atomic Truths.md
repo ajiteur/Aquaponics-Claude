@@ -1,6 +1,6 @@
 # Core Atomic Truths
 
-Generated at: `2026-12-01T22:40:03Z`
+Generated at: `2026-12-02T02:46:10Z`
 
 Source JSON: `data/knowledge/atomic_facts/atomic_facts_core.json`
 
@@ -453,4 +453,4 @@ Fact count: **21**
 - [[Home|Home]]
 - [[Atomic Truths/Atomic Truths|Atomic Truths]]
 - [[Sources/Source Register|Source Register]]
-- [[Learnings/Simulation Learnings|Simulation Learnings]]
+- [[Learnings/Learnings|Learnings]]
