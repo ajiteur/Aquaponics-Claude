@@ -8,6 +8,7 @@
 - [[Species/Species|Species]]: tilapia, basil and lettuce hubs
 - [[Markets/Markets|Markets]]: Netherlands and India hubs
 - [[Learnings/Learnings|Learnings]]: what the model shows, trade-offs, open questions
+- [[Learnings/Knowledge Coverage|Knowledge Coverage]]: which areas are growing, which are thin, and why
 - [[Inbox/Inbox|Inbox]]: drop anything here
 - [[Project/How to Run Locally|How to Run Locally]]: run things yourself
 - [[Project/Status and Roadmap|Status and Roadmap]]: where things stand and what's next
@@ -30,7 +31,7 @@
 - Truths, Concepts, Components, Species, Markets, Atomic Truths, Source Register and Open Questions are [[Reference/Glossary and Naming Conventions#Derived|derived]] exports. Don't edit them by hand.
 - Project, Learnings logs and Inbox notes are written by hand.
 - Every truth and findings entry is tagged with the topics, concepts, species and markets it contributes to (`src/truth_tags.py`).
-- Exports: `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`, `src/export_catalog_to_vault.py`, `src/export_hubs_to_vault.py` and `src/export_obsidian_vault.py` (Atomic Truths). Re-run them after a canon or catalog change.
+- Exports: `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`, `src/export_catalog_to_vault.py`, `src/export_hubs_to_vault.py`, `src/export_coverage_to_vault.py` and `src/export_obsidian_vault.py` (Atomic Truths). Re-run them after a canon or catalog change.
 
 ## Related Notes
 
