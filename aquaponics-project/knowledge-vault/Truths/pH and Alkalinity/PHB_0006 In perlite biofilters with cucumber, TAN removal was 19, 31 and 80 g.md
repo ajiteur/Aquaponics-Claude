@@ -44,7 +44,7 @@ tags:
 - Source gate: conditional (Peer-reviewed, read via abstract record.)
 - Confidence: medium. Reason: Abstract-level read; one system.
 - Corroboration: single_source; `tyson_2008_hortscience_43_719`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (Official IMD table.)
 - Confidence: high. Reason: Direct read; reproduced exactly by a Wikipedia template citing IMD.
 - Corroboration: corroborated; `imd_bengaluru_climatological_table_1991_2020`, `wikipedia_bengaluru_weather_box_mirror`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

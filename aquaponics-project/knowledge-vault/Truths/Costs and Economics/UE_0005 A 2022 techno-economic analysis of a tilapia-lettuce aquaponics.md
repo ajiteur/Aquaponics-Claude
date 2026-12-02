@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (peer_reviewed_journal)
 - Confidence: medium. Reason: Peer-reviewed; the abstract and methods were read verbatim, later results only through a summary.
 - Corroboration: corroborated; `tokunaga_2015_hawaii_aquaponics_economics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Labour as a top driver agrees with Tokunaga et al.; the harvest rate is much slower than the Hawaii task table implies.

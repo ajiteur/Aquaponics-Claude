@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (peer_reviewed_journal_abstract_only_read)
 - Confidence: medium. Reason: Peer-reviewed, but only the abstract was read; associations from a self-selected sample, not causal.
 - Corroboration: corroborated; `engle_2015_srac_5006`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Climate and market-premium findings agree with SRAC 5006 (Engle 2015).

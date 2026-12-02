@@ -42,7 +42,7 @@ tags:
 - Source gate: trusted (Peer-reviewed.)
 - Confidence: medium. Reason: Direction corroborated by Walters and Currey 2015 (DFT spacing trial); magnitude single source at baby-leaf densities.
 - Corroboration: corroborated; `ciriello_2021`, `walters_currey_2015_ashs`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

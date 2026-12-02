@@ -39,7 +39,7 @@ tags:
 - Source gate: trusted (source level E3; direct_number (abstract only); context partial)
 - Confidence: medium. Reason: Peer-reviewed; only the abstract was read. Losordo et al. 2015 make the same qualitative point.
 - Corroboration: corroborated; `losordo_delong_guerdat_2015_gaa_advocate`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

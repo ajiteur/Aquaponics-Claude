@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: medium. Reason: Tier 1 extension guideline; the Water Chemistry corroboration report repeats NMSU only, and no second source with the same limit was read. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.

@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (UVI developers.)
 - Confidence: high. Reason: SRAC 282 (32 to 40 percent finishing feed) and NCRAC 114 (28 to 32 percent above 40 g) agree.
 - Corroboration: corroborated; `uvi_ista6_rakocy_2004`, `uvi_design_operation`, `srac_282`, `ncrac_114`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

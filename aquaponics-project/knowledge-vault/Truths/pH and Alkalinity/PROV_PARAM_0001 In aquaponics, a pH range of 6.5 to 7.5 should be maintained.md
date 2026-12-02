@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; overlaps Nelson and Pade's 6.5 to 7.0 and UVI's operating 7.0 to 7.5 (PHB_0002). Ranges differ by context, so treat as guidance, not a limit.
 - Corroboration: corroborated; `nelson_pade_ph_blog`, `rakocy_ista6_uvi_update`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

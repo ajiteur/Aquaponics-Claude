@@ -45,7 +45,7 @@ tags:
 - Source gate: trusted (Peer-reviewed physiology study.)
 - Confidence: medium. Reason: Lab respirometry only; growth effects not measured.
 - Corroboration: single_source; `hamad_2024_aquaculture_590_741038`, `srac_452`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (government_funded_wur_statistics_series)
 - Confidence: medium. Reason: Government-funded WUR time series; a sector average, not specific to basil or unheated production.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Order of magnitude matches about 95 PJ over about 10,000 ha.

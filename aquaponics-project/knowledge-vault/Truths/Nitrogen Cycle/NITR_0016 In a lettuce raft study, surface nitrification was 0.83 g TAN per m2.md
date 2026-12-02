@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (Peer-reviewed (Aquacultural Engineering 86:101997).)
 - Confidence: medium. Reason: Abstract only; the root value is printed without the 'g' unit; TAN level of the measurement not read.
 - Corroboration: single_source; `anderson_goldstein_timmons_2019`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

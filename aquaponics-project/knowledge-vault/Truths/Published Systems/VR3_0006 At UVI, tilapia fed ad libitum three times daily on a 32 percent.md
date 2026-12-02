@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (UVI research report.)
 - Confidence: high. Reason: Measured over six harvests; matches SRAC 454's 'usual' 1.7 and the SRAC 282 and FAO 589 range of 1.4 to 1.8.
 - Corroboration: corroborated; `rakocy_2004_tilapia_basil`, `srac_454`, `srac_282`, `fao_tp_589`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

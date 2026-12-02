@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (Official water company quality reports.)
 - Confidence: high. Reason: Three utilities agree; soft supplies near the legal minimum exist (ILT 2017).
 - Corroboration: corroborated; `waternet_leiduin_2022`, `dunea_scheveningen_2025`, `vitens_hoenderloo_2025`, `ilt_drinkwater_2017`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

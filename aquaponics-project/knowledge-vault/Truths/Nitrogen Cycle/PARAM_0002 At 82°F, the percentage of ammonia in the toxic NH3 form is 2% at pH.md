@@ -36,7 +36,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; the FA031 table at 28 C gives 1.7 percent at pH 7.4 and 2.7 percent at pH 7.6, which brackets 2 percent at pH 7.5.
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.

@@ -9,12 +9,12 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/System Basics/CORE_0006 Aquaponics integrates aquaculture and hydroponics in one production\|CORE_0006]] | Aquaponics integrates aquaculture and hydroponics in one production system. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/System Basics/CORE_0007 Fish waste and uneaten feed release nutrients into the water\|CORE_0007]] | Fish waste and uneaten feed release nutrients into the water. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/CORE_0008 Fish waste and uneaten feed release ammonia into the water\|CORE_0008]] | Fish waste and uneaten feed release ammonia into the water. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/System Basics/CORE_0011 Plant uptake helps clean the water before it is recirculated back to\|CORE_0011]] | Plant uptake helps clean the water before it is recirculated back to the fish tanks. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/System Basics/CORE_0012 Earthen ponds can use and make unavailable water and nutrient\|CORE_0012]] | Earthen ponds can use and make unavailable water and nutrient resources to associated fish and plants. | not recorded | tier_1 | medium | not recorded | provisional |
-| [[Truths/System Basics/WARN_0001 Using earthen ponds can lower the water and nutrient use efficiency\|WARN_0001]] | Using earthen ponds can lower the water and nutrient use efficiency of the system. | not recorded | tier_1 | medium | not recorded | provisional |
+| [[Truths/System Basics/CORE_0006 Aquaponics integrates aquaculture and hydroponics in one production\|CORE_0006]] | Aquaponics integrates aquaculture and hydroponics in one production system. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/System Basics/CORE_0007 Fish waste and uneaten feed release nutrients into the water\|CORE_0007]] | Fish waste and uneaten feed release nutrients into the water. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/CORE_0008 Fish waste and uneaten feed release ammonia into the water\|CORE_0008]] | Fish waste and uneaten feed release ammonia into the water. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/System Basics/CORE_0011 Plant uptake helps clean the water before it is recirculated back to\|CORE_0011]] | Plant uptake helps clean the water before it is recirculated back to the fish tanks. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/System Basics/CORE_0012 Earthen ponds can use and make unavailable water and nutrient\|CORE_0012]] | Earthen ponds can use and make unavailable water and nutrient resources to associated fish and plants. | not recorded | tier_1 | medium | moderate; downgraded for imprecision (few data points or wide range) | provisional |
+| [[Truths/System Basics/WARN_0001 Using earthen ponds can lower the water and nutrient use efficiency\|WARN_0001]] | Using earthen ponds can lower the water and nutrient use efficiency of the system. | not recorded | tier_1 | medium | moderate; downgraded for imprecision (few data points or wide range) | provisional |
 
 ## Related Notes
 

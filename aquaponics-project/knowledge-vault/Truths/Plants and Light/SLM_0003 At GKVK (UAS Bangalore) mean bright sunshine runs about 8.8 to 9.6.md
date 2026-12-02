@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (University agromet station table; no authors or units printed, filename period differs from the row label.)
 - Confidence: medium. Reason: Station record, plausible values; units inferred. Not yet turned into radiation (would need Angstrom coefficients, not sourced).
 - Corroboration: single_source; `uas_bangalore_gkvk_normals`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

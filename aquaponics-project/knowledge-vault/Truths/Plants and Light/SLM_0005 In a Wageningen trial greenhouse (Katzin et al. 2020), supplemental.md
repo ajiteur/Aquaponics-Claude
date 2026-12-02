@@ -46,7 +46,7 @@ tags:
 - Source gate: conditional (Peer-reviewed, but the fraction is derived (rated vs measured intensity), not measured as such; the paper does not explain the gap.)
 - Confidence: low. Reason: One greenhouse and two lamp layouts; the gap may also include lamp output loss or measurement differences. Nelson and Bugbee 2014 give only an achievable bound (above 90%), not a measured value, and their Tables 3-4 were not read.
 - Corroboration: single_source; `katzin_2020_greenlight`, `nelson_bugbee_2014_greenhouse_lighting`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for inconsistency (sources disagree), imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (FAO Fisheries and Aquaculture Technical Paper 589, read via a third-party reproduction (FarmHub).)
 - Confidence: medium. Reason: Stated design minimum, not a measured capacity; read through a reproduction.
 - Corroboration: single_source; `fao_589_somerville_2014`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

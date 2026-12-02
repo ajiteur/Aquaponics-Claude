@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (university_extension_case_study)
 - Confidence: medium. Reason: Itemised table, but a draft and depreciation lives are accounting choices, not durability tests.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

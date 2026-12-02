@@ -39,7 +39,7 @@ tags:
 - Source gate: trusted (USDA-SRAC extension, corroborated by university extension and FAO 589.)
 - Confidence: medium. Reason: Stated targets, not tested in trials.
 - Corroboration: corroborated; `srac_454`, `nmsu_cr_680`, `texas_am_masabni_sink`, `fao_tp_589`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

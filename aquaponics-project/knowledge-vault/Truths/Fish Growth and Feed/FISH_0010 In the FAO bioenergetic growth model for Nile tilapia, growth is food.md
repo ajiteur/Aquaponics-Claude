@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (FAO technical paper; model by Bolte, Nath and Ernst 1995.)
 - Confidence: medium. Reason: Published model parameters read from the FAO page (equation images unreadable, terms quoted in text). Pond-calibrated; the structure (temperature on intake and upkeep) agrees with Mirea 2013 and Hamed 2024 on conversion, but Workagegn 2014 and Azaza 2008 disagree.
 - Corroboration: conflicting; `fao_w5268e_annex3`, `mirea_2013`, `hamed_2024_bmc_vet_res`, `workagegn_2014`, `azaza_2008`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 

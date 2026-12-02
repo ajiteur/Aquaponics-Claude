@@ -45,7 +45,7 @@ tags:
 - Source gate: conditional (government_backed_study_but_price_list_examples_from_march_2020)
 - Confidence: low. Reason: Government-backed market study, but price-list examples (not transactions) and more than 5 years old.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for risk_of_bias (weaker source (Tier 3 or unclear method))
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Same figures as the repo research pack; no current Dutch basil wholesale series found yet.

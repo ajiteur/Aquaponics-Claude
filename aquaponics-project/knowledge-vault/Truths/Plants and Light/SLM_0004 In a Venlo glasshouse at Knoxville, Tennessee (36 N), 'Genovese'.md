@@ -47,7 +47,7 @@ tags:
 - Source gate: trusted (Peer-reviewed university greenhouse trial.)
 - Confidence: medium. Reason: Treatments and natural DLI read from the paper text; per-treatment yield changes were only read from a summary of Table 7, so they are not recorded here. One site, one cultivar, a red-blue LED spectrum and night-time lamp timing (lamps started 1 h before sunset), so it may not transfer to full-spectrum daytime top-up.
 - Corroboration: single_source; `hammock_kopsell_sams_2023_basil_supplemental_light`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

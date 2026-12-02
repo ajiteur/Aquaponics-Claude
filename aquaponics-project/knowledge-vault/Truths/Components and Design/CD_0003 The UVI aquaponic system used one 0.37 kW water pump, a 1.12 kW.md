@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (university_research_station_design_summary)
 - Confidence: medium. Reason: Rated power, not metered use; metered use (Heidemann and Bailey) was 23,360 kWh/yr, about 2.7 kW average.
 - Corroboration: corroborated; `heidemann_bailey_2015_uvi_economics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

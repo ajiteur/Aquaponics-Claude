@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (SRAC 283.)
 - Confidence: medium. Reason: A 2022 review gives about 30 percent of maximum at 20 to 22 C (secondary citation).
 - Corroboration: corroborated; `srac_283`, `abd_el_hack_2022`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

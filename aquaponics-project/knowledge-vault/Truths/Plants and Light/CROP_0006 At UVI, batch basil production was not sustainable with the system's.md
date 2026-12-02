@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
 - Confidence: high. Reason: Author conclusion in one Tier 1 paper; no second source.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (single source, consistency not checkable)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.

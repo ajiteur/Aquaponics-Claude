@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (government_backed_market_study_qualitative_guidance)
 - Confidence: medium. Reason: Qualitative market guidance from a government-backed study.
 - Corroboration: corroborated; `research_pack_first_slice_basil_wholesale_economics (UC Davis, Rutgers)`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Storage temperature agrees with UC Davis and Rutgers guidance cited in the research pack.

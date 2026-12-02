@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (source level E4; direct_quote and paraphrase; context partial)
 - Confidence: medium. Reason: SRAC 454 and the UVI system page agree on the endpoints; matches existing canon (inhibited at or below pH 6.0).
 - Corroboration: corroborated; `uvi_aquaponic_systems_page`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

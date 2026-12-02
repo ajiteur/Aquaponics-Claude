@@ -42,7 +42,7 @@ tags:
 - Source gate: conditional (kema_value_read_through_summary)
 - Confidence: medium. Reason: Two Tier 2 sources within 2%; the KEMA figure was not read verbatim.
 - Corroboration: corroborated; `glastuinbouw_nl_bax_heat_pump`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

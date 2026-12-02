@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (Peer-reviewed measured trial.)
 - Confidence: medium. Reason: Direct table values; consistent in direction with Likongwe 1996 and Workagegn 2014; Azaza 2008 numbers not obtained.
 - Corroboration: corroborated; `santos_mareco_silva_2013`, `likongwe_1996`, `workagegn_2014`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

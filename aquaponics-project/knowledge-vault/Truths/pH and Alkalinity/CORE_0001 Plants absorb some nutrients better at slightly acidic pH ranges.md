@@ -36,7 +36,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; e-GRO (Tier 1) says micronutrient availability falls as pH rises, and Nelson and Pade (Tier 3) and the Basil corroboration report (Fe uptake inhibited above pH 6.5) agree. General statement, no pH bounds.
 - Corroboration: corroborated; `uky_egro_managing_micronutrients_hydroponics`, `nelson_pade_ph_blog`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

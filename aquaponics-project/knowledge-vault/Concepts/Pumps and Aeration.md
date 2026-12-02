@@ -9,7 +9,7 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW\|CD_0003]] | The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW blower for fish and degassing and a 0.75 kW blower for the hydroponic tanks, 2.24 kW in total for 214 m2 of plant area. | system: UVI commercial-scale coupled DWC raft, 214 m2 grow area, 4 rearing tanks; location: St. Croix, US Virgin Islands, tropical; species: tilapia with lettuce or basil | tier_1 | medium | not recorded | accepted, approved |
+| [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW\|CD_0003]] | The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW blower for fish and degassing and a 0.75 kW blower for the hydroponic tanks, 2.24 kW in total for 214 m2 of plant area. | system: UVI commercial-scale coupled DWC raft, 214 m2 grow area, 4 rearing tanks; location: St. Croix, US Virgin Islands, tropical; species: tilapia with lettuce or basil | tier_1 | medium | moderate; downgraded for imprecision (reason not classified; see confidence reason) | accepted, approved |
 
 ## Related Notes
 

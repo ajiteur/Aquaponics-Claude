@@ -38,7 +38,7 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source for the pH 6.2 threshold. The direction is supported by SRAC 454 (NITR_0004: nitrification practically stops below 6.0) and Tyson 2008 (PHB_0006), but no Tier 1-2 source gives 6.2. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for risk_of_bias (weaker source (Tier 3 or unclear method))
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.

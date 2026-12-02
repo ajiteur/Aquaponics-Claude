@@ -13,6 +13,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 009|Approval Batch 009]]: approved as recommended by Ajit on 2026-12-01
 - [[Project/Approvals/Approval Batch 010|Approval Batch 010]]: approved as recommended by Ajit on 2026-12-02
 - [[Project/Approvals/Approval Batch 011|Approval Batch 011]]: approved as recommended by Ajit on 2026-12-02
+- [[Project/Approvals/Approval Batch 012|Approval Batch 012]]: approved as recommended by Ajit on 2026-12-02
 
 ## Related Notes
 

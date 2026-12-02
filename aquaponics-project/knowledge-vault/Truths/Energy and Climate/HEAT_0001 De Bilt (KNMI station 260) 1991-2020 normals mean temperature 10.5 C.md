@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (Official KNMI normals.)
 - Confidence: high. Reason: Direct read; radiation column matched by position because PDF headers were garbled, totals fit.
 - Corroboration: single_source; `knmi_klimtab_9120_260`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (single source, consistency not checkable)
 - Rank: not recorded
 - Qualifiers: not recorded
 

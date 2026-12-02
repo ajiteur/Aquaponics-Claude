@@ -9,8 +9,8 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's\|CROP_0006]] | At UVI, batch basil production was not sustainable with the system's fish output: nutrient deficiencies would make much of the harvest unmarketable. | species: basil (Genovese); system: UVI coupled DWC raft, 214 m2; location: St. Croix, USVI, tropical, outdoor | tier_1 | high | not recorded | accepted, approved |
-| [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of\|CROP_0007]] | UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of plant growing area in the two basil trials. | species: basil (Genovese); system: UVI coupled DWC raft, 214 m2; location: St. Croix, USVI, tropical, outdoor | tier_1 | high | not recorded | accepted, approved |
+| [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's\|CROP_0006]] | At UVI, batch basil production was not sustainable with the system's fish output: nutrient deficiencies would make much of the harvest unmarketable. | species: basil (Genovese); system: UVI coupled DWC raft, 214 m2; location: St. Croix, USVI, tropical, outdoor | tier_1 | high | moderate; downgraded for inconsistency (single source, consistency not checkable) | accepted, approved |
+| [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of\|CROP_0007]] | UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of plant growing area in the two basil trials. | species: basil (Genovese); system: UVI coupled DWC raft, 214 m2; location: St. Croix, USVI, tropical, outdoor | tier_1 | high | moderate; downgraded for inconsistency (single source, consistency not checkable) | accepted, approved |
 
 ## Related Notes
 

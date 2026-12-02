@@ -35,7 +35,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Definition in FAO TP 589 (Tier 1); SRAC 454 defines aquaponics as the combined culture of fish and plants in recirculating systems.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: FAO Fisheries and Aquaculture Technical Paper 589; Tier 1 (official) in the Trusted Source Map.

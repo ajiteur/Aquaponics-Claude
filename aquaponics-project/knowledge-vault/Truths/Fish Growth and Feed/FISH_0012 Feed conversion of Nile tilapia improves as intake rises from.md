@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (Peer-reviewed balance trials.)
 - Confidence: medium. Reason: Two independent Tier 2 trials agree on direction; Subramanian 2025 aquaponics (low confidence) also shows FCR 2.25 to 1.67 from low to high ration. Chowdhury 2011 (MSc thesis, summary only) shows FCR worsening near and above full ration, so the effect holds below appetite only.
 - Corroboration: corroborated; `konnert_2022_animal`, `schrama_2012_bjn`, `subramanian_2025_front_sustain_food_syst`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

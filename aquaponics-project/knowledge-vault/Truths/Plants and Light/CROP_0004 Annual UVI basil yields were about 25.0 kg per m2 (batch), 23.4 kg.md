@@ -42,7 +42,7 @@ tags:
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
 - Confidence: high. Reason: Primary UVI measurement (Tier 1). SRAC 454 (same research group, separate publication) gives about 11,000 lb basil a year; over UVI's 214 m2 of rafts that is about 23 kg/m2 (our arithmetic), matching the staggered figure.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.

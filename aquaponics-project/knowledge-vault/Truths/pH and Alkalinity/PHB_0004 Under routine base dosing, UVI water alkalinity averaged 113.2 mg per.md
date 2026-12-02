@@ -42,7 +42,7 @@ tags:
 - Source gate: trusted (Measured means and ranges from the operator.)
 - Confidence: medium. Reason: Measured, but from one system.
 - Corroboration: single_source; `rakocy_ista6_uvi_update`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

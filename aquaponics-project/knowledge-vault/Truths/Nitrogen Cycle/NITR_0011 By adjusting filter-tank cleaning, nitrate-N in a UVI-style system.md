@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (E4 university extension; direct quote.)
 - Confidence: low. Reason: Stated as guidance without a cited measurement.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

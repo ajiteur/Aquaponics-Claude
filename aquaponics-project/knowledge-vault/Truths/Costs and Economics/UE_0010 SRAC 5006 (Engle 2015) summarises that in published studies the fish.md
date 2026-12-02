@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (university_extension_review)
 - Confidence: medium. Reason: Extension review by an aquaculture economist; secondary summary of older studies.
 - Corroboration: corroborated; `tokunaga_2015_hawaii_aquaponics_economics`, `quagrainie_purdue_indiana_aquaponics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Consistent with Tokunaga et al. (lettuce 79% of revenue) and Quagrainie et al. (basil price dominates).

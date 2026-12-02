@@ -41,7 +41,7 @@ tags:
 - Source gate: conditional (source level E1 host summarising E2 textbook; direct_quote; context partial)
 - Confidence: low. Reason: Industry magazine article by recognised RAS engineers, drawn from a Woodhead textbook chapter. Generic RAS, not aquaponics.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

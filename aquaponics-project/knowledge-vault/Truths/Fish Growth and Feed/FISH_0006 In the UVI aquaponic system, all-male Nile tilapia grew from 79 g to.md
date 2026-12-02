@@ -42,7 +42,7 @@ tags:
 - Source gate: trusted (UVI developers' measured data.)
 - Confidence: high. Reason: Mean of 20 harvests; reproduced in SRAC 454 Table 1. The 5 t/yr design target is a different figure.
 - Corroboration: corroborated; `uvi_ista6_rakocy_2004`, `srac_454`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

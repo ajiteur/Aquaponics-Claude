@@ -41,7 +41,7 @@ tags:
 - Source gate: conditional (Peer-reviewed but generic; not specific to modern Dutch glass with screens.)
 - Confidence: low. Reason: Two sources from one group agree on the band; no Dutch Venlo measurement was read, and diffuse glass may sit higher.
 - Corroboration: corroborated; `faust_logan_2018_dli_maps`, `runkle_faust_2018_gpn_dli`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

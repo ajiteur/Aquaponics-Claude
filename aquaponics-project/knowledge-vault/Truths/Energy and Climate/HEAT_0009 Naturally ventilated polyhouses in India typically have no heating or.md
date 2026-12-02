@@ -41,7 +41,7 @@ tags:
 - Source gate: conditional (ICAR magazine article; not Karnataka.)
 - Confidence: medium. Reason: Two Indian institutional sources agree; neither is Karnataka.
 - Corroboration: corroborated; `icar_indian_horticulture_singh_2022`, `nabard_kerala_hitech_2015`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

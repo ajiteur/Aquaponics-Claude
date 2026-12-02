@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (University extension fact sheet; the TAN rate rests on unpublished data (Losordo).)
 - Confidence: medium. Reason: Design criterion, not a measurement; one edition; the 2013 edition does not restate it.
 - Corroboration: single_source; `srac_453_1999`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (Peer-reviewed (Plants 12:1355).)
 - Confidence: low. Reason: Per-plant values read from Table 1; the 20 plants/m2 density came from a page summary, not verbatim; table means and abstract disagree slightly (41.7 vs 38.4 g); heavy shade, so light-limited.
 - Corroboration: single_source; `modarelli_2023_plants`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 

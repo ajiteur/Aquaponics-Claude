@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (Peer-reviewed (PLoS ONE).)
 - Confidence: low. Reason: Values are our evaluation of a fitted regression (R2 0.63), not measured means.
 - Corroboration: single_source; `walters_tarr_lopez_2023`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; UVI dosed base routinely (PHB_0002), and nitrification consumes alkalinity (PHB_0001).
 - Corroboration: corroborated; `rakocy_ista6_uvi_update`, `ebeling_timmons_bisogni_2006_aquaculture_257_346`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (Peer-reviewed; full text not read.)
 - Confidence: medium. Reason: Abstract-level read; one system.
 - Corroboration: single_source; `zou_2016_bioresource_technology_210_81`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

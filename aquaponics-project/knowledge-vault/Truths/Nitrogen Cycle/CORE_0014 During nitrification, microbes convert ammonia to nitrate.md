@@ -35,7 +35,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; SRAC 454 says bacteria convert ammonia to nitrite and then to nitrate, and FAO TP 589 (CORE_0009) agrees.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

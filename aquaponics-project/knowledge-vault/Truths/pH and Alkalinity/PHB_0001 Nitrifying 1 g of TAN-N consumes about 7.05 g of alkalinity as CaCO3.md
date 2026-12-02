@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (Peer-reviewed RAS engineering paper, widely used.)
 - Confidence: high. Reason: Standard stoichiometry; the no-growth value from the US EPA manual agrees within 1 percent.
 - Corroboration: corroborated; `ebeling_timmons_bisogni_2006_aquaculture_257_346`, `us_epa_625_4_73_004a_via_cwea`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

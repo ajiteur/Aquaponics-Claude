@@ -46,7 +46,7 @@ tags:
 - Source gate: conditional (research_note_using_builder_quotes)
 - Confidence: low. Reason: 2017 prices for large greenhouses; a small farm greenhouse costs more per m2. KWIN 2026 (paid) has current figures.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

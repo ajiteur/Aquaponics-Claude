@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: medium. Reason: Tier 1 book chapter, but only one source states it and no second source was found. Moved back to candidate by Ajit on 2026-12-01; confidence lowered from high to medium.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Wageningen/Springer open-access aquaponics book chapter; Tier 1 in the Trusted Source Map.

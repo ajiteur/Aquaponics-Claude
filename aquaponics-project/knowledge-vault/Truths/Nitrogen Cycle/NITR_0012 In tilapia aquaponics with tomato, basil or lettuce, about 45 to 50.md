@@ -46,7 +46,7 @@ tags:
 - Source gate: trusted (E3 peer-reviewed journal with DOI; abstract only, read via FAO AGRIS.)
 - Confidence: medium. Reason: Peer-reviewed mass balance, but only the abstract was read and ranges span three crops. Scale and feed rate not known.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

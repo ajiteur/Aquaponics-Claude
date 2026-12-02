@@ -46,7 +46,7 @@ tags:
 - Source gate: trusted (UVI research report.)
 - Confidence: medium. Reason: Direct table values; conflicts with the same paper's staggered result (VR3_0001), so the context (batch vs staggered planting) matters and the cause is not stated.
 - Corroboration: conflicting; `rakocy_2004_tilapia_basil`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 

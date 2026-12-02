@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (land_area_may_include_space_beyond_the_system)
 - Confidence: low. Reason: One site; the land figure is rounded and its boundary is not described.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

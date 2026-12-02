@@ -9,8 +9,8 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or\|HEAT_0009]] | Naturally ventilated polyhouses in India typically have no heating or cooling devices; cooling is by opening side film, sprinkling and shade nets (ICAR, Bundelkhand). Fan-pad cooling is an optional item in NABARD's model project. | region: India (Uttar Pradesh; Kerala); structure: naturally ventilated polyhouse | tier_1 | medium | not recorded | accepted, approved |
-| [[Truths/Energy and Climate/HEAT_0010 A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would\|HEAT_0010]] | A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would use about 15 to 18 kWh per day. | region: North-West India (not Karnataka); structure: fan-pad polyhouse, 120 m2 | tier_3 | low | not recorded | provisional |
+| [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or\|HEAT_0009]] | Naturally ventilated polyhouses in India typically have no heating or cooling devices; cooling is by opening side film, sprinkling and shade nets (ICAR, Bundelkhand). Fan-pad cooling is an optional item in NABARD's model project. | region: India (Uttar Pradesh; Kerala); structure: naturally ventilated polyhouse | tier_1 | medium | moderate; downgraded for imprecision (reason not classified; see confidence reason) | accepted, approved |
+| [[Truths/Energy and Climate/HEAT_0010 A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would\|HEAT_0010]] | A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would use about 15 to 18 kWh per day. | region: North-West India (not Karnataka); structure: fan-pad polyhouse, 120 m2 | tier_3 | low | low; downgraded for imprecision (few data points or wide range) | provisional |
 
 ## Related Notes
 

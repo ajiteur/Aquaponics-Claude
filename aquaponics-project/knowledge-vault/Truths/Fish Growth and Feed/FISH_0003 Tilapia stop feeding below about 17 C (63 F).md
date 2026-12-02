@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (SRAC 283 and FAO TP 589.)
 - Confidence: high. Reason: Two Tier 1 sources agree (17.2 and 17 C); a pond bioenergetic model uses 18.7 C.
 - Corroboration: corroborated; `srac_283`, `fao_tp_589`, `fao_w5268e`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

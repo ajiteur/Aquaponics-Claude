@@ -53,6 +53,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -109,6 +120,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -149,6 +171,13 @@
             "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
             "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
           }
+        },
+        "rank_reason": "duplicate of CORE_0013 (same source)",
+        "rank_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 C1-C3: rank"
         }
       },
       "merged_at_utc": "20260404T213739Z",
@@ -164,7 +193,19 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
-      }
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
+      },
+      "rank": "deprecated"
     },
     {
       "fact_id": "CORE_0004",
@@ -204,6 +245,12 @@
             "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
             "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
           }
+        },
+        "rank_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 C1-C3: rank"
         }
       },
       "merged_at_utc": "20260404T213739Z",
@@ -219,7 +266,19 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
-      }
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
+      },
+      "rank": "preferred"
     },
     {
       "fact_id": "CORE_0005",
@@ -273,6 +332,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -326,6 +396,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -379,6 +460,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -432,6 +524,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -485,6 +588,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -539,6 +653,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -592,6 +717,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -651,6 +787,22 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "few data points or wide range"
+          }
+        ],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -691,6 +843,12 @@
             "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
             "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
           }
+        },
+        "rank_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 C1-C3: rank"
         }
       },
       "merged_at_utc": "20260404T215615Z",
@@ -706,7 +864,19 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
-      }
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
+      },
+      "rank": "preferred"
     },
     {
       "fact_id": "CORE_0014",
@@ -759,6 +929,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -799,6 +980,13 @@
             "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
             "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
           }
+        },
+        "rank_reason": "duplicate of CORE_0004 (same source)",
+        "rank_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 C1-C3: rank"
         }
       },
       "merged_at_utc": "20260404T215615Z",
@@ -814,7 +1002,19 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
-      }
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
+      },
+      "rank": "deprecated"
     },
     {
       "fact_id": "CORE_0016",
@@ -854,6 +1054,12 @@
             "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
             "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
           }
+        },
+        "rank_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 C1-C3: rank"
         }
       },
       "merged_at_utc": "20260404T215615Z",
@@ -869,7 +1075,19 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
-      }
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
+      },
+      "rank": "preferred"
     },
     {
       "fact_id": "CORE_0017",
@@ -923,6 +1141,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -976,6 +1205,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -1029,6 +1269,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -1082,6 +1333,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     },
     {
@@ -1136,6 +1398,17 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "mapped from confidence (high to high, medium to moderate, low to low); downgrade reasons classified by keyword from confidence_reason, to be re-calibrated",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)",
+          "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
+        }
       }
     }
   ]

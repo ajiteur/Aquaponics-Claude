@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (British Journal of Nutrition, measured balance trial.)
 - Confidence: low. Reason: Table 2 and the maintenance energy read verbatim, but the g feed upkeep is our two-point arithmetic, the feed basis is probably dry matter, and aquaponic and pond sources imply higher apparent upkeep.
 - Corroboration: single_source; `schrama_2012_bjn`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -40,7 +40,7 @@ tags:
 - Source gate: conditional (E4 report by the system's developers; read from a third-party copy (tag2grow.org), not UVI-hosted.)
 - Confidence: medium. Reason: Direct number. Undated, and the cause of the loss (evaporation, transpiration, solids discharge) is not stated.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

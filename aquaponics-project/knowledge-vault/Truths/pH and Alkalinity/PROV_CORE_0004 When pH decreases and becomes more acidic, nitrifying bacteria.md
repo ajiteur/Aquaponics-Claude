@@ -38,7 +38,7 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source; SRAC 454 (NITR_0004: practically stops below pH 6.0) and Tyson 2008 (PHB_0006) agree on the direction. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`, `tyson_2008_hortscience_43_719`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for risk_of_bias (weaker source (Tier 3 or unclear method))
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
