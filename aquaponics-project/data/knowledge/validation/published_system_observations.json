@@ -743,6 +743,12 @@
     "scope": "B1-B4: validation-run setup and scoring choices (pH held at the published mean; Knaus basil scored at mid DLI; Savidov fish scored against the report's 0.50-0.64 kg range; Khater FCR reported but not scored). Condition: summaries say '0 of 10 scored, 3 reported unscored', never 'passes' or 'validated'; UQ-017 and UQ-018 stay open. The observations themselves stay candidates.",
     "record": "Approval Batch 005, approved as recommended (thread message 2026-11-26 16:21 Europe/Amsterdam)"
   },
+  "scoring_choices_approval_batch_011": {
+    "approved_by": "Ajit",
+    "approved_date_local": "2026-12-02",
+    "scope": "B1-B4: score Hadjeb 2026 at low density only (3.0 and 4.5 kg/m3 tanks reported unscored, UQ-022); score Solanki 2023 labelled fish-only clear-water tank, not aquaponics; report Hundley 2018, Espinosa-Moya 2018, Harika 2023, Fernandez-Cabanas 2020 and Howell & Askarian 2026 unscored; keep Hadjeb and Solanki held_out (they move to tuned_against if a later model change uses them). Summaries never say 'validated'. The observations themselves stay candidates.",
+    "record": "Approval Batch 011, approved as recommended (project chat 2026-12-02 03:42 Europe/Amsterdam)"
+  },
   "screened_not_usable_2026_12_01": [
     {
       "source": "Yang and Kim 2020, Water 12(5):1259 (Purdue, tilapia + basil raft)",
