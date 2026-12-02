@@ -16,21 +16,28 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Components and Design/CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of|CD_0002]]: The UVI aquaponic system adds make-up water daily at about 1.5% of its 110 m3 system volume.
 - [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW|CD_0003]]: The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW blower for fish and degassing and a 0.75 kW blower for the hydroponic tanks, 2.24 kW in total for 214 m2 of plant area.
 
-## Candidate truths (5)
+## Candidate truths (11)
 
 - [[Truths/Components and Design/CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for|CD_0004]]: The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for 214 m2 of plant growing area, about 2.3 m2 of land per m2 of grow area.
 - [[Truths/Components and Design/CD_0005 In the UVI economic study, tanks were depreciated over 20 years,|CD_0005]]: In the UVI economic study, tanks were depreciated over 20 years, liner, rafts, hydroponic tank walls, blowers, PVC and other parts over 10 years, and the circulating pump over 5 years (2014 prices, total build about USD 40,500).
 - [[Truths/Components and Design/CD_0006 In the UVI build, PVC parts, other parts and equipment were about USD|CD_0006]]: In the UVI build, PVC parts, other parts and equipment were about USD 10,900 of USD 40,500, about 37% on top of the tanks, pumps, blowers, liner and rafts.
 - [[Truths/Components and Design/CD_0007 Dutch Venlo glasshouse investment for structure, glass, screens and|CD_0007]]: Dutch Venlo glasshouse investment for structure, glass, screens and fans was about EUR 50 to 63 per m2 in 2017 builder quotes, with a 16-year structure life; heating installation not included.
 - [[Truths/Components and Design/CD_0010 Indian government horticulture cost norms put a naturally ventilated|CD_0010]]: Indian government horticulture cost norms put a naturally ventilated tubular polyhouse at Rs 935 per m2 (MIDH HMNEH 2018-19) and, earlier, Rs 400 to 650 per m2 excluding micro-irrigation (NHB, 2008).
+- [[Truths/Components and Design/OWQ_0014 Diffused-air aerators deliver about 1-3 lb O2 per hp-h (about 0.6-1.8|OWQ_0014]]: Diffused-air aerators deliver about 1-3 lb O2 per hp-h (about 0.6-1.8 kg O2/kWh) with diffusers 3-4 ft (0.9-1.2 m) deep under standard test conditions; pond tests (Boyd 1998) average 1.5 lb O2/hp-h for diffused air against 3.6 for paddlewheels.
+- [[Truths/Components and Design/OWQ_0015 Aquaculture aerators transfer only about 40-60 percent of their|OWQ_0015]]: Aquaculture aerators transfer only about 40-60 percent of their standard aeration efficiency in the field when pond DO is held near 3-4 mg/L.
+- [[Truths/Components and Design/OWQ_0016 Pond-water oxygen transfer correction factors measured alpha|OWQ_0016]]: Pond-water oxygen transfer correction factors measured alpha 0.66-1.07 (mean 0.94) and beta 0.92-1.00 (mean 0.98); the clean-water temperature coefficient theta is 1.024.
+- [[Truths/Components and Design/OWQ_0017 Clean-water oxygen transfer efficiency is about 6-7.5 percent per|OWQ_0017]]: Clean-water oxygen transfer efficiency is about 6-7.5 percent per metre of submergence for fine-pore diffusers (also stated as 3-4 percent) and up to about 3 percent per metre for coarse bubbles, so diffusers 0.3-1.5 m deep dissolve only a few to about 10 percent of the oxygen in the air.
+- [[Truths/Components and Design/OWQ_0018 Recirculating tank design practice injects air no deeper than about|OWQ_0018]]: Recirculating tank design practice injects air no deeper than about 1.5 m to limit dissolved gas pressure, sizes aeration to replace all oxygen in 20-30 minutes at peak feeding with a 1.5 safety factor on the peak ration, and restores power or blowers within 20 minutes.
+- [[Truths/Components and Design/OWQ_0025 Solids capture differs widely by device the UVI clarifier removes|OWQ_0025]]: Solids capture differs widely by device: the UVI clarifier removes about 50 percent by design (netting tanks take the rest, keeping solids for mineralisation), a radial-flow settler removed 77.9 percent and a swirl separator 37.1 percent in a trout RAS, and a UVI-type raft trial found no TSS or yield difference between clarifier and swirl separator.
 
-## Also relevant here (3)
+## Also relevant here (4)
 
 Filed under another topic, but tagged with this one too.
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009]]: India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5 lakh and its pumps, filters, aerators, pipes and valves at Rs 4.5 lakh, with fingerlings at Rs 4 each and floating feed at Rs 30/kg.
 - [[Truths/Nitrogen Cycle/NITR_0013 FAO small-scale aquaponics guidance sizes a media-bed biofilter at 1|NITR_0013]]: FAO small-scale aquaponics guidance sizes a media-bed biofilter at 1 L of volcanic gravel (about 300 m2/m3) per g of daily feed, or 0.5 L of bioballs (about 600 m2/m3), as a minimum; limestone gravel has about 150 to 200 m2/m3, and larger gravel gives less surface.
 - [[Truths/Nitrogen Cycle/NITR_0014 SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg|NITR_0014]]: SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg feed per m3 of media per day for media generally below 330 m2/m3, with nitrification of about 90 g TAN/m3/day.
+- [[Truths/Oxygen and Water Quality/OWQ_0006 In an NFT lettuce trough fed at 7.0 mg per L dissolved oxygen, outlet|OWQ_0006]]: In an NFT lettuce trough fed at 7.0 mg/L dissolved oxygen, outlet DO fell to 4.10 mg/L at 1.0 L/min and to 5.08, 5.20 and 5.80 mg/L at 2.0, 2.5 and 3.0 L/min.
 
 ## Related Notes
 

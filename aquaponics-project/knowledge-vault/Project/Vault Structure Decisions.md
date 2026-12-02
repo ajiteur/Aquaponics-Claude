@@ -23,6 +23,29 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-02: Five water-quality concepts (oxygen and water quality research)
+
+**Asked by:** Ajit approved the oxygen and water quality research step (the Knowledge Coverage note showed Oxygen and Water Quality as the thinnest topic).
+
+**What was done**
+
+- Added 33 candidate truths (`OWQ_0001`-`OWQ_0033`, file `oxygen_water_quality_facts.json`, prefix `OWQ` mapped to the oxygen topic in `src/truth_tags.py`).
+- Added five concepts: Dissolved Oxygen Needs, Oxygen Demand and Saturation, Suspended Solids, Water Temperature Limits (oxygen topic) and Nitrite and Nitrate Limits (nitrogen topic). Aeration truths use the existing Pumps and Aeration concept; CO2 uses Dissolved CO2.
+- Knowledge Coverage: the oxygen topic, Dissolved CO2 and Pumps and Aeration are no longer thin, so their reasons were removed; Water Temperature Limits (2 truths) has a written reason.
+- Truths whose main topic is elsewhere (aeration in Components and Design, nitrite in Nitrogen Cycle, the Baltimore energy study in Energy and Climate) are filed there, as the main-topic rule says.
+
+**Alternatives rejected**
+
+- *One "Water Quality" concept for all 33 truths.* Rejected: too broad to answer a question; the concept layer is meant to group truths by the question they answer.
+- *A separate Aeration concept.* Rejected: Pumps and Aeration already exists and was thin.
+- *A CO2 or pH concept for OWQ_0022.* Not needed: Dissolved CO2 covers it, with a second topic tag for pH.
+
+**Mistakes made:** none found. One near miss: re-saving a run file with a JSON library reformatted the whole file; reverted and edited in place.
+
+**Future suggestions and triggers:** when lettuce or basil root-zone temperature evidence is found, it goes into Water Temperature Limits (thin until then). If a plant-root oxygen source turns up, add it to Dissolved Oxygen Needs and to the oxygen model.
+
+**Sources consulted:** Knowledge Coverage, this record, Decisions Log, `src/truth_tags.py`.
+
 ## 2026-12-02: Explain empty and thin nodes (Knowledge Coverage)
 
 **Asked by:** Ajit ("Why are operational guidance atomic truths empty? ... Are there other nodes that are empty or not traversed?").

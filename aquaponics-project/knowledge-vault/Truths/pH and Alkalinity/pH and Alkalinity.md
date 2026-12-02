@@ -29,8 +29,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/PHB_0005 Aquaponics guidance keeps alkalinity at or above about 100 mg per L|PHB_0005]]: Aquaponics guidance keeps alkalinity at or above about 100 mg/L as CaCO3 (SRAC 454, NMSU; Texas A&M gives 50 to 150, preferably above 100) and never uses sodium bicarbonate, to keep sodium below about 50 mg/L.
 - [[Truths/pH and Alkalinity/PHB_0009 Dutch tap water typically carries 116 to 190 mg per L bicarbonate|PHB_0009]]: Dutch tap water typically carries 116 to 190 mg/L bicarbonate (about 95 to 155 mg/L alkalinity as CaCO3; Waternet Leiduin 2022, Dunea Scheveningen 2025, Vitens 2025) at pH 7.8 to 8.7; the Drinking Water Decree requires at least 60 mg/L bicarbonate.
 
-## Candidate truths (18)
+## Candidate truths (19)
 
+- [[Truths/pH and Alkalinity/OWQ_0031 Extension guidance keeps alkalinity at 50-100 mg per L as CaCO3 or|OWQ_0031]]: Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.
 - [[Truths/pH and Alkalinity/PHB_0003 UVI's recorded base use works out to about 11 to 13 g of base per kg|PHB_0003]]: UVI's recorded base use works out to about 11 to 13 g of base per kg of feed (our arithmetic), roughly one-fifteenth of what nitrification stoichiometry alone (about 0.2 kg CaCO3 per kg of 32 percent protein feed) would need; denitrification in the filter tanks, plant nitrate uptake and how fish ammonia excretion is counted are the likely reasons.
 - [[Truths/pH and Alkalinity/PHB_0004 Under routine base dosing, UVI water alkalinity averaged 113.2 mg per|PHB_0004]]: Under routine base dosing, UVI water alkalinity averaged 113.2 mg/L as CaCO3 (range 65.6 to 206.7) in batch basil and 88.6 (65.6 to 115.6) in staggered basil, with pH 7.4 and 7.1.
 - [[Truths/pH and Alkalinity/PHB_0006 In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g|PHB_0006]]: In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g/m3/day at pH 6, 7 and 8, so nitrification ran about four times faster at pH 8 than at pH 6.
@@ -50,7 +51,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/PROV_PARAM_0005 At pH 6.2, nitrification begins to slow down|PROV_PARAM_0005]]: At pH 6.2, nitrification begins to slow down.
 - [[Truths/pH and Alkalinity/PROV_WARN_0001 The moderate pH range of 6.8 to 7.2 may be too restrictive for all|PROV_WARN_0001]]: The moderate pH range of 6.8 to 7.2 may be too restrictive for all situations and systems.
 
-## Also relevant here (10)
+## Also relevant here (11)
 
 Filed under another topic, but tagged with this one too.
 
@@ -59,6 +60,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Nitrogen Cycle/CORE_0017 The ratio of NH3 to NH4+ in water depends on pH|CORE_0017]]: The ratio of NH3 to NH4+ in water depends on pH.
 - [[Truths/Nitrogen Cycle/CORE_0021 Fish can tolerate higher TAN levels if the water pH is less than 7.0|CORE_0021]]: Fish can tolerate higher TAN levels if the water pH is less than 7.0.
 - [[Truths/Nitrogen Cycle/NITR_0004 Nitrification works best from pH 7.0 up (more efficient in the high|NITR_0004]]: Nitrification works best from pH 7.0 up (more efficient in the high 8s) and practically stops below pH 6.0.
+- [[Truths/Oxygen and Water Quality/OWQ_0022 At 100 mg per L alkalinity, equilibrium dissolved CO2 is about 70 mg|OWQ_0022]]: At 100 mg/L alkalinity, equilibrium dissolved CO2 is about 70 mg/L at pH 6.5, 20 mg/L at pH 7.0 and 3 mg/L at pH 8.0, and a packed-column stripper removes about 60 percent of CO2 with 1,000 ppm in the stripping air but about 20 percent with 5,000 ppm.
 - [[Truths/Nitrogen Cycle/PARAM_0001 At pH 7.0 or below, most ammonia is in the non-toxic form NH4+|PARAM_0001]]: At pH 7.0 or below, most ammonia is in the non-toxic form NH4+.
 - [[Truths/Nitrogen Cycle/PARAM_0002 At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH|PARAM_0002]]: At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5.
 - [[Truths/Nitrogen Cycle/PARAM_0003 At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH|PARAM_0003]]: At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH 8.5.

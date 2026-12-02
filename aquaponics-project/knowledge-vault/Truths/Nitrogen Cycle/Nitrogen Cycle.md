@@ -9,6 +9,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]]
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]
 - [[Concepts/Nitrate Removal|Nitrate Removal]]
+- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]]
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]]
 
 ## Explainers
@@ -42,7 +43,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
 - [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]: Warmer water has more toxic NH3 at a given pH than cooler water.
 
-## Candidate truths (10)
+## Candidate truths (17)
 
 - [[Truths/Nitrogen Cycle/NITR_0001 In UVI-style raft aquaponics, the raft can treat the waste of about|NITR_0001]]: In UVI-style raft aquaponics, the raft can treat the waste of about 180 g of fish feed per m2 of grow area per day, if solids are removed before the raft.
 - [[Truths/Nitrogen Cycle/NITR_0003 Biofilter nitrification rate rises roughly in step with TAN below|NITR_0003]]: Biofilter nitrification rate rises roughly in step with TAN below about 2 mg/L and stops rising above about 3 to 4 mg/L.
@@ -52,10 +53,17 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/NITR_0013 FAO small-scale aquaponics guidance sizes a media-bed biofilter at 1|NITR_0013]]: FAO small-scale aquaponics guidance sizes a media-bed biofilter at 1 L of volcanic gravel (about 300 m2/m3) per g of daily feed, or 0.5 L of bioballs (about 600 m2/m3), as a minimum; limestone gravel has about 150 to 200 m2/m3, and larger gravel gives less surface.
 - [[Truths/Nitrogen Cycle/NITR_0014 SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg|NITR_0014]]: SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg feed per m3 of media per day for media generally below 330 m2/m3, with nitrification of about 90 g TAN/m3/day.
 - [[Truths/Nitrogen Cycle/NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2|NITR_0016]]: In a lettuce raft study, surface nitrification was 0.83 g TAN/m2/day on inert surfaces and about 0.20 g/m2/day on root surfaces; direct plant uptake was under 2 percent of the TAN removed.
+- [[Truths/Nitrogen Cycle/OWQ_0008 Oxygen half-saturation constants for nitrification span 0.1-2 mg per|OWQ_0008]]: Oxygen half-saturation constants for nitrification span 0.1-2 mg/L in mixed cultures (under 0.1 in pure cultures), with about 0.45-0.56 mg/L fitted for ammonia oxidation in activated sludge at 22-25 C; the spread reflects oxygen diffusion into flocs or biofilm.
+- [[Truths/Nitrogen Cycle/OWQ_0010 Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as|OWQ_0010]]: Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as CaCO3 when bacterial cell growth is included (4.57 g O2 and 7.14 g CaCO3 without it) and releases 5.85 g CO2; TAN produced is feed x protein fraction x 0.092.
+- [[Truths/Nitrogen Cycle/OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L|OWQ_0026]]: The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg/L NO2-N (95 percent CI 35-127) in 4.4 g fish to 8 mg/L NO2-N (4-11) in 90.7 g fish; calcium or sodium chloride protected both sizes.
+- [[Truths/Nitrogen Cycle/OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to|OWQ_0027]]: Chloride protects tilapia against nitrite: raising chloride from 35 to 70 mg/L raised the nitrite 96-hour LC50 of 1.8 g fish from 28.18 to 44.67 mg/L; recommended chloride-to-nitrite ratios differ in basis (SRAC 452: 6-10 per NO2-N in text, 5-6 in its table; UF/IFAS: 6 per NO2- ion).
+- [[Truths/Nitrogen Cycle/OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish|OWQ_0028]]: Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish culture (tilapia show little stress below 5 ppm) and under 1 mg/L in aquaponics guides.
+- [[Truths/Nitrogen Cycle/OWQ_0029 Juvenile Nile tilapia held at 1000 mg per L NO3-N and 27.3 C showed|OWQ_0029]]: Juvenile Nile tilapia held at 1000 mg/L NO3-N and 27.3 C showed 62.5 percent survival and 29 percent lower growth rate, and the authors advise keeping nitrate below 500 mg/L NO3-N.
+- [[Truths/Nitrogen Cycle/OWQ_0030 Aquaponics guides keep nitrate at 5-150 mg per L as a plant-uptake|OWQ_0030]]: Aquaponics guides keep nitrate at 5-150 mg/L as a plant-uptake balance (above 150 means too few plants), separate from fish toxicity limits (SRAC 452 about 300 ppm; FAO under 400 mg/L for warm-water fish).
 - [[Truths/Nitrogen Cycle/PROV_CORE_0005 When nitrification slows down, ammonia increases and nitrate decreases|PROV_CORE_0005]]: When nitrification slows down, ammonia increases and nitrate decreases.
 - [[Truths/Nitrogen Cycle/PROV_PARAM_0003 TAN in aquaponics systems is recommended to be maintained at less|PROV_PARAM_0003]]: TAN in aquaponics systems is recommended to be maintained at less than 1 ppm.
 
-## Also relevant here (12)
+## Also relevant here (13)
 
 Filed under another topic, but tagged with this one too.
 
@@ -66,6 +74,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's|CROP_0006]]: At UVI, batch basil production was not sustainable with the system's fish output: nutrient deficiencies would make much of the harvest unmarketable.
 - [[Truths/Plants and Light/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007]]: Fresh basil shoots grown in a warm greenhouse were about 11 percent dry matter.
 - [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008]]: Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass; N-limited greenhouse basil measured 2.2 to 2.9 percent.
+- [[Truths/Oxygen and Water Quality/OWQ_0007 Recirculating-aquaculture design keeps biofilter effluent dissolved|OWQ_0007]]: Recirculating-aquaculture design keeps biofilter effluent dissolved oxygen at 2 mg/L or more; ammonia oxidisers are barely affected above 2 mg/L while Nitrobacter growth declines below 4 mg/L, so low biofilter oxygen is likely to show first as nitrite build-up.
 - [[Truths/pH and Alkalinity/PHB_0001 Nitrifying 1 g of TAN-N consumes about 7.05 g of alkalinity as CaCO3|PHB_0001]]: Nitrifying 1 g of TAN-N consumes about 7.05 g of alkalinity as CaCO3 when bacterial growth is included (7.14 g without it); the same reaction uses 4.18 g O2 and gives off 5.85 g CO2 per g N.
 - [[Truths/pH and Alkalinity/PHB_0006 In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g|PHB_0006]]: In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g/m3/day at pH 6, 7 and 8, so nitrification ran about four times faster at pH 8 than at pH 6.
 - [[Truths/pH and Alkalinity/PHB_0007 In media-based aquaponics, nitrogen use efficiency was 50.9, 47.3 and|PHB_0007]]: In media-based aquaponics, nitrogen use efficiency was 50.9, 47.3 and 44.7 percent at pH 6.0, 7.5 and 9.0, and the share of N lost as N2O fell from 2.0 to 0.6 percent as pH rose; the authors recommend pH 6.0.
