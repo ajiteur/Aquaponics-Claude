@@ -8,6 +8,8 @@ source_id: "uvi_aquaponic_system_design"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - system_design
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (land_area_may_include_space_beyond_the_system)
 - Confidence: low. Reason: One site; the land figure is rounded and its boundary is not described.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

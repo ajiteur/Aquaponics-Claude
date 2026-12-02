@@ -8,6 +8,8 @@ source_id: "asabe_ep406_4"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - environment
@@ -34,6 +36,12 @@ tags:
 - Source gate: trusted (ASABE engineering practice, with government and extension corroboration.)
 - Confidence: medium. Reason: Double PE agrees across three sources; single glass and film differ (6.2 vs 7 to 8.5), kept as ranges. Read through fetch summaries.
 - Corroboration: corroborated; `asabe_ep406_4`, `nsw_dpi_heating_greenhouses`, `vt_spes_821`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth HEAT_0004 (C1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

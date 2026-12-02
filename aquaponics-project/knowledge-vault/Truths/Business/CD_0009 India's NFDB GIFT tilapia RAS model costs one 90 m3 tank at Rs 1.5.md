@@ -8,6 +8,8 @@ source_id: "nfdb_ras_recent_trends"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (official_but_undated_with_arithmetic_errors)
 - Confidence: low. Reason: The model's own numbers disagree (6,000 vs 4,500 fingerlings; feed total vs cost); 2026 listings price feed at Rs 45-47/kg.
 - Corroboration: conflicting; `retail_in_indiamart`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

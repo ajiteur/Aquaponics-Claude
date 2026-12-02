@@ -8,6 +8,8 @@ source_id: "fao_589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - system_design
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (FAO Fisheries and Aquaculture Technical Paper 589, read via a third-party reproduction (FarmHub).)
 - Confidence: medium. Reason: Stated design minimum, not a measured capacity; read through a reproduction.
 - Corroboration: single_source; `fao_589_somerville_2014`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

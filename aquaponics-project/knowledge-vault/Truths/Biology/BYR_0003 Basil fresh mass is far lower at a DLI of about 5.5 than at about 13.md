@@ -8,6 +8,8 @@ source_id: "walters_tarr_lopez_2023"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/basil_yield_response_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (Peer-reviewed (PLoS ONE).)
 - Confidence: low. Reason: Values are our evaluation of a fitted regression (R2 0.63), not measured means.
 - Corroboration: single_source; `walters_tarr_lopez_2023`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

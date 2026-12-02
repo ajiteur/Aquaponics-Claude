@@ -8,6 +8,8 @@ source_id: "lei_1999_2_99_02"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (LEI/WUR report from 1999.)
 - Confidence: low. Reason: Single source, over 25 years old.
 - Corroboration: single_source; `lei_1999_2_99_02`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

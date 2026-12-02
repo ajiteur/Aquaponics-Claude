@@ -8,6 +8,8 @@ source_id: "rakocy_2004_tilapia_basil"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: trusted (UVI research report.)
 - Confidence: medium. Reason: Direct table values; conflicts with the same paper's staggered result (VR3_0001), so the context (batch vs staggered planting) matters and the cause is not stated.
 - Corroboration: conflicting; `rakocy_2004_tilapia_basil`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

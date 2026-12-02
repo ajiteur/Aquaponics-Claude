@@ -8,6 +8,8 @@ source_id: "corrado_2020_agronomy"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -36,6 +38,12 @@ tags:
 - Source gate: trusted (Peer-reviewed (MDPI Agronomy).)
 - Confidence: medium. Reason: Per-cut values are only in a figure; the -20 percent is the abstract's figure. Direction agrees with VR3_0002 and VR3_0003.
 - Corroboration: corroborated; `corrado_2020_agronomy`, `modarelli_2023_plants`, `rakocy_2004_tilapia_basil`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth VR3_0004 (C1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 005, approved as recommended (thread message 2026-11-26 16:21 Europe/Amsterdam)
 
 ## Related Notes
 

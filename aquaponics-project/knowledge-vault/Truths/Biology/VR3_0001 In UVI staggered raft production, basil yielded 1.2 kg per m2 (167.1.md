@@ -8,6 +8,8 @@ source_id: "rakocy_2004_tilapia_basil"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: trusted (UVI research report (published as Acta Horticulturae 648).)
 - Confidence: medium. Reason: Measured at the anchor site and density, but the same paper's batch system shows no first-cut penalty, and two raft trials elsewhere show none either.
 - Corroboration: conflicting; `rakocy_2004_tilapia_basil`, `modarelli_2023_plants`, `corrado_2020_agronomy`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

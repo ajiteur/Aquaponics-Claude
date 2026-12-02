@@ -10,12 +10,31 @@
       "source_metadata": {
         "source_id": "osu_nitrification_media_bed_hla_6729",
         "section_id": "section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension caveat; one source.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T215615Z",
       "provisional_reason": "medium_confidence_requires_confirmation"

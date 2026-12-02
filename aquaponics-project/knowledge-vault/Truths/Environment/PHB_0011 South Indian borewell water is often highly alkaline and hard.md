@@ -8,6 +8,8 @@ source_id: "gulgundi_shetty_2018_applied_water_science"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (Peer-reviewed, but each city is one study and well water varies widely.)
 - Confidence: low. Reason: Wide ranges, one study per place, and Bengaluru's basis (HCO3 or CaCO3) is unclear; test on site.
 - Corroboration: single_source; `gulgundi_shetty_2018_applied_water_science`, `krishnakumar_2015_applied_water_science`, `subba_rao_2018_applied_water_science`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

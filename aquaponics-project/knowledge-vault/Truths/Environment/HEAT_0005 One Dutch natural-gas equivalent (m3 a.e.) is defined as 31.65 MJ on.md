@@ -8,6 +8,8 @@ source_id: "iplo_aardgasequivalenten"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - environment
@@ -34,6 +36,12 @@ tags:
 - Source gate: trusted (Dutch government definition.)
 - Confidence: high. Reason: Definition; KEMA 2012 figures (381.5 MJ = 12.0 m3 a.e.) match.
 - Corroboration: corroborated; `iplo_aardgasequivalenten`, `kema_2012_edepot_289335`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth HEAT_0005 (C1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

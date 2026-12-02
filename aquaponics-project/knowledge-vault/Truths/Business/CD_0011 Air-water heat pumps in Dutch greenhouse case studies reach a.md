@@ -8,6 +8,8 @@ source_id: "fennis_2024_heat_pumps"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - business
@@ -37,6 +39,12 @@ tags:
 - Source gate: conditional (modelled_scop_hectare_scale)
 - Confidence: medium. Reason: Three Tier 2 sources agree within about 3.7-4.6; values are modelled for large greenhouses, not measured in a small one.
 - Corroboration: corroborated; `glastuinbouw_nl_bax_heat_pump`, `kema_2012_kas_energiebron_heat_pumps`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth CD_0011 (B2: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 
