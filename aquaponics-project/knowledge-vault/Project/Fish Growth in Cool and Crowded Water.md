@@ -1,6 +1,6 @@
 # Fish Growth in Cool and Crowded Water
 
-Hand-written summary of the 2026-12-02 research pass on tilapia growth when water is cool, low in oxygen or crowded (open questions UQ-021 and UQ-022). Evidence, not a validated result; values are candidates in [[Project/Approvals/Approval Batch 016|Approval Batch 016]]. Full report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`. Truths: FISH_0013 to FISH_0022 in [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]].
+Hand-written summary of the 2026-12-02 research pass on tilapia growth when water is cool, low in oxygen or crowded (open questions UQ-021 and UQ-022). Evidence, not a validated result; values are candidates in [[Project/Approvals/Approval Batch 017|Approval Batch 017]]. Full report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`. Truths: FISH_0013 to FISH_0022 in [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]].
 
 ## The answers
 
@@ -27,6 +27,6 @@ Hand-written summary of the 2026-12-02 research pass on tilapia growth when wate
 
 ## Related Notes
 
-- [[Project/Approvals/Approval Batch 016|Approval Batch 016]]
+- [[Project/Approvals/Approval Batch 017|Approval Batch 017]]
 - [[Project/Water Temperature Targets|Water Temperature Targets]]
 - [[Project/Status and Roadmap|Status and Roadmap]]

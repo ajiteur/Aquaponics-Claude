@@ -8,7 +8,7 @@ Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...
 
 Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #species/tilapia
 
-Research and model pass for UQ-021 and UQ-022 (summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]; report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`). New candidate: low dissolved oxygen lowers how much tilapia can eat (f_DO). No crowding term. Approvals in [[Project/Approvals/Approval Batch 016|Approval Batch 016]].
+Research and model pass for UQ-021 and UQ-022 (summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]; report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`). New candidate: low dissolved oxygen lowers how much tilapia can eat (f_DO). No crowding term. Approvals in [[Project/Approvals/Approval Batch 017|Approval Batch 017]].
 
 - **Low DO, one fish from 79 g, 28 °C, high table ration, 168 days:** end weight -11% at 5 mg/L, -32% at 4 mg/L, -50% at 3 mg/L against 6 mg/L. FCR on feed offered rises from 1.58 to 1.86 (4 mg/L) and 2.12 (3 mg/L) because the extra feed is not eaten. Big fish need more oxygen: f_DO at 4 mg/L is 1.0 for a 50 g fish and 0.85 for a 300 g fish.
 - **Shipped scenarios do not change:** they hold DO at 5.5 mg/L, at or above the threshold for every fish size.
