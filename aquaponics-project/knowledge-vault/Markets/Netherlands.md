@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/farm_viability_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (13)
+## Truths (14)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -28,6 +28,7 @@ Check each note's context before reusing a value.
 - [[Truths/Energy and Climate/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of]] (provisional)
 - [[Truths/Energy and Climate/CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a|CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a]] (accepted, approved)
 - [[Truths/Energy and Climate/CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers|CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers]] (accepted, approved)
+- [[Truths/Energy and Climate/GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg|GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0001 De Bilt (KNMI station 260) 1991-2020 normals mean temperature 10.5 C|HEAT_0001 De Bilt (KNMI station 260) 1991-2020 normals mean temperature 10.5 C]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on|HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on]] (accepted, approved)
 - [[Truths/Energy and Climate/HEAT_0006 A greenhouse gas boiler without a flue-gas condenser uses about 84|HEAT_0006 A greenhouse gas boiler without a flue-gas condenser uses about 84]] (provisional)

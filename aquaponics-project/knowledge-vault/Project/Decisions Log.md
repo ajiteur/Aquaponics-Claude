@@ -160,6 +160,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **A part role may be missing in one market only with a written reason.** Two are: heating in India (Indian polyhouses are not heated, HEAT_0009) and generators in India (the only listing looked like a placeholder). A test checks this. Proposed by Claude.
 - **Telangana's 2025-26 protected-cultivation table stays a gap.** The state site refuses connections from both the cloud and Ajit's PC. It needs a download from an Indian network or VPN. Recorded by Claude.
 
+## 2026-12-02: Growing methods compared to aquaponics
+
+- **Keep aquaponics as the project's direction.** No method found beats it on cost, energy, water and risk together. Vertical farms use the most purchased energy per kg (GM_0006) and most of the large ones failed in 2023-2025 (GM_0007); aeroponics has no consistent yield gain (GM_0008, GM_0009). Proposed by Claude; waiting on Ajit's review.
+- **Add a no-fish hydroponic baseline next to every aquaponics build.** Why: published yields are a little higher without fish unless the aquaponic water is supplemented (GM_0001), and the fish side usually loses money (GM_0002, GM_0003), so each market needs to show whether the fish loop pays for itself. Needs a fertiliser price per market first. Proposed by Claude; waiting on Ajit's review.
+- **Add decoupled aquaponics as a second configuration, and BSF larvae meal as a candidate feed swap.** Why: decoupling removes the one-pH compromise behind UQ-019 (GM_0004, GM_0005); BSF meal replaced 50-75% of feed without growth loss in small trials (GM_0010). Both wait for local prices. Proposed by Claude; waiting on Ajit's review.
+- **Add the concept "Growing Methods Compared".** Nine truths share the question "how does aquaponics compare with other ways of growing". Recorded in [[Project/Vault Structure Decisions|Vault Structure Decisions]]. Decided by Claude.
+
 ## 2026-11-26: Basil and gravel-bed validation fixes
 
 - **Treat established cut-and-regrow basil as a closed canopy.** Above the UVI density (8 plants/m²), yield per m² stays flat instead of following a baby-leaf density curve. Why: UVI plants are already about 250 g each, and two raft trials at 20 to 23 plants/m² show no per-m² gain. The baby-leaf exponent stays as a sensitivity case. Proposed by Claude; approved by Ajit in Batch 005.

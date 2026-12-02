@@ -32,7 +32,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (5 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (6 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (8 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (12 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (3 truths)
@@ -52,14 +52,14 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
 - [[Concepts/Heating Systems|Heating Systems]] (6 truths)
 - [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (5 truths)
-- [[Concepts/Energy Use|Energy Use]] (6 truths)
+- [[Concepts/Energy Use|Energy Use]] (7 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (5 truths)
 - [[Concepts/Market Prices|Market Prices]] (3 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (5 truths)
-- [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (2 truths)
+- [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (5 truths)
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -74,6 +74,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (6 truths)
+- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (9 truths)
 
 ## Related Notes
 

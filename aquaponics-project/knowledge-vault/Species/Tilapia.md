@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (40)
+## Truths (43)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -18,6 +18,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
+- [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002 SRAC 5006 states that, considering only profitability, hydroponic]] (provisional)
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics]] (provisional)
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
 
@@ -40,6 +41,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C]] (accepted, approved)
@@ -71,6 +73,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g]] (provisional)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (provisional)
 
 ## Related Notes
 

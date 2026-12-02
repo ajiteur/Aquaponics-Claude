@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (21)
+## Truths (24)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -21,6 +21,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
+- [[Truths/Energy and Climate/GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg|GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg]] (provisional)
 - [[Truths/Energy and Climate/OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly|OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
@@ -36,6 +37,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
+- [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (provisional)
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
 - [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air]] (provisional)
@@ -45,6 +47,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50|OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50]] (provisional)
 - [[Truths/Plants and Light/OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20|OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the]] (provisional)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
