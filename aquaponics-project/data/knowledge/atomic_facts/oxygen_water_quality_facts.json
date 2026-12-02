@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md OWQ_0034-0052 added 2026-12-02 from the water temperature ranges research. Batch 014 (2026-12-02): 4 accepted (B1), 15 remain candidates (B2). Report: data/sources/research_reports/markdown/Aquaponics water temperature ranges.md OWQ_0053-0056 added 2026-12-02 from the warm-water lettuce research (candidates, Batch 015). Report: data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md OWQ_0034-0052 added 2026-12-02 from the water temperature ranges research. Batch 014 (2026-12-02): 4 accepted (B1), 15 remain candidates (B2). Report: data/sources/research_reports/markdown/Aquaponics water temperature ranges.md OWQ_0053-0056 added 2026-12-02 from the warm-water lettuce research Batch 015 (2026-12-02): OWQ_0054 accepted (A1), 3 remain candidates (A2). Report: data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
   "facts": [
     {
       "fact_id": "OWQ_0001",
@@ -3714,7 +3714,13 @@
             "note": "two trials, few plants per cultivar"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Lactuca sativa",
@@ -3728,8 +3734,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "germination tests in the laboratory, cultivar Dark Green Boston"
       },
@@ -3752,7 +3757,13 @@
             "ufifas_propg_thermodormancy"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -3777,7 +3788,13 @@
             "note": "one heat-sensitive cultivar; others differ"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Lactuca sativa",
@@ -3844,7 +3861,13 @@
             "note": "research strain, temperature not reported"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Lactuca sativa",
@@ -3906,7 +3929,13 @@
             "note": "strawberry nutrient tank, not an aquaponics loop"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "hydroponic_reservoir",
