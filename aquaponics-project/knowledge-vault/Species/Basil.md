@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (28)
+## Truths (31)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -47,6 +47,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of|CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of]] (accepted, approved)
 - [[Truths/Plants and Light/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent]] (provisional)
 - [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;]] (provisional)
+- [[Truths/Plants and Light/OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root|OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root]] (provisional)
+- [[Truths/Plants and Light/OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C|OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C]] (provisional)
+- [[Truths/Plants and Light/OWQ_0046 Basil downy mildew sporulates at 10-25.6 C when humidity is above 85|OWQ_0046 Basil downy mildew sporulates at 10-25.6 C when humidity is above 85]] (provisional)
 - [[Truths/Plants and Light/SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese'|SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese']] (provisional, approved)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]

@@ -6,7 +6,7 @@ Status: candidate manual inputs, not canon. Prices are approved for scenario est
 approval column says so (cost-per-kg ranges, not quotes). Each market keeps its own currency; no exchange
 rate or VAT is applied here. Missing values show as "not recorded".
 
-- Catalog: `components_v0`, 50 parts
+- Catalog: `components_v0`, 53 parts
 - Running prices (feed, power, water, fingerlings): [[Components/Catalog/Running Inputs|Running Inputs]]
 - How to add a part: [[Project/How to Add Components|How to Add Components]]
 - Trade-offs between parts: [[Learnings/Swap Trade-offs|Swap Trade-offs]]
@@ -134,6 +134,14 @@ rate or VAT is applied here. Missing values show as "not recorded".
 | Naturally ventilated tubular polyhouse (`structure_polyhouse_nvph_in`) | india | INR 1,000 to 1,200 per unit (m2 covered) | basis not stated | 10 to 12 | tier_1 | low | corroborated | approved_for_scenario_use |
 | Shade net house (bamboo) (`structure_shade_net_in`) | india | INR 450 per unit (m2 covered) | basis not stated | 5 | tier_1 | low | corroborated | approved_for_scenario_use |
 | No new structure (existing building or open site) (`structure_none_existing_space`) | any | 0 per unit (m2) | definition: no structure is bought | 1 | tier_3 | high | single_source | approved_for_scenario_use |
+
+## Temperature logger
+
+| Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
+|---|---|---|---|---|---|---|---|---|
+| DIY water temperature logger, complete (DS18B20 probe, ESP32 board, 5 V USB power supply, IP65 box) (`monitor_temp_logger_diy_nl`) | netherlands | EUR 21.07 to 33.77 per unit (loggers) | excl. VAT/GST (21%) | not recorded | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-02) |
+| Sealed water temperature logger (HOBO Pendant MX2201) (`monitor_temp_logger_hobo_nl`) | netherlands | EUR 93.60 per unit (loggers) | excl. VAT/GST (21%) | not recorded | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-02) |
+| DIY water temperature logger, complete (DS18B20 probe, ESP32 board, 5 V power supply, IP65 box) (`monitor_temp_logger_diy_in`) | india | INR 946 to 2,146 per unit (loggers) | incl. VAT/GST (18%) | not recorded | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-02) |
 
 ## Test kit
 

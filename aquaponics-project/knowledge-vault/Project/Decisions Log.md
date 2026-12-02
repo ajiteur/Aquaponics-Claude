@@ -8,6 +8,29 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Add no new wiring to the configurator in this pass.** Why: every factor with a model and data (heat, cooling, light, lamps, pH base, oxygen, power, water, VAT) is already wired. The rest (water heating, humidity, backup power, land, subsidies, Bengaluru radiation) has no model or no data, so it is listed as next steps instead. Proposed by Claude.
 - **Next steps are ordered by how much they would move cost per kg.** First Bengaluru radiation, then the water heat balance, then whether to cost aeration from the oxygen balance (Batch 013 B4). Proposed by Claude, for Ajit to pick.
 
+## 2026-12-02: Approval Batch 015 (warm-water lettuce, temperature loggers)
+
+- **Approve Batch 015 as recommended.** OWQ_0054 accepted; OWQ_0053, 0055, 0056 stay candidates; certainty approved; temperature-logger prices approved for scenario use. Decided by Ajit.
+- **Firm the probe prices: price a complete DIY logger (probe, ESP32, power supply, IP65 box) from 2-3 sellers per part in each market, shown with and without VAT/GST.** Result: EUR 21.07-33.77 excl. BTW (25.50-40.86 incl.) and Rs 946-2,146 incl. GST (about 802-1,819 excl.). Asked by Ajit.
+
+## 2026-12-02: One location-agnostic model, test markets only
+
+- **India and the Netherlands are test markets for the models, not the base model. Build one robust, plug-and-play model that takes location inputs.** No country-specific crop calendar; any seasonal crop choice must be a generic rule driven by location inputs. Decided by Ajit.
+- **Make the system work for 2 crops (basil, lettuce) and one fish first, then populate many crops and fish species, so location, cost and returns decide which combination works where.** Decided by Ajit.
+
+## 2026-12-02: Approval Batch 014 and the base-unit focus
+
+- **Approve Batch 014 as recommended.** Accepted: OWQ_0034, 0036, 0037, 0040 (B1); the other 15 water temperature truths stay candidates (B2); GRADE certainty as recorded (B3). Decided by Ajit.
+- **Focus on a working base aquaponics unit first, and add factors slowly; it only counts if the base unit's economics break even or make a profit.** Land prices, power-cut frequency and state subsidy tables wait until a prototype of the whole system exists. Decided by Ajit.
+- **Record warm-water lettuce as problems, counter-measures and time frames ([[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]]), cheapest first, with 4 candidate truths and 3 temperature-logger catalog parts (Batch 015).** Why: Ajit's request; costs are listed only where sourced. Proposed by Claude.
+- **Add the concept Lettuce in Warm Water.** Why: seven truths now answer the same question. Proposed by Claude (tags need no approval).
+- **No lettuce warm-water yield penalty. Instead, list the problems warm water causes, the counter-measures for each, short-, medium- and long-term solutions with time frames, weighed by cost.** Asked by Ajit.
+
+## 2026-12-02: Water temperature ranges
+
+- **Record temperature bands per species as truths and a hand-written summary ([[Project/Water Temperature Targets|Water Temperature Targets]]), without changing the simulation.** Why: the fish model already has a sourced temperature response; a lettuce warm-water penalty and cooling energy need more evidence and Ajit's choice (Batch 014 C). Proposed by Claude.
+- **Add one concept, Water Temperature Control and Measurement.** Why: heating, cooling and sensor truths answer "how do I hold and check the range", a different question from the limits themselves. Proposed by Claude.
+
 ## 2026-12-02: Approval Batch 013 (oxygen and water quality)
 
 - **Approve Batch 013 as recommended.** Accepted: OWQ_0001, 0002, 0009, 0010, 0012, 0013, 0014, 0019, 0028, 0031, 0032 (C1); the other 22 OWQ truths stay candidates (C2); GRADE certainty as recorded (C3). Approved for scenario use: DO saturation and standard-atmosphere pressure (B1), the 0.50-1.12 kg O2/kg feed budget (B2), the field-transfer equation for reporting only (B3), the 0 m and 920 m site elevations and 27-29 °C water (B5). Not yet: oxygen balance as the cost basis for aeration electricity (B4). Decided by Ajit (16:53 Europe/Amsterdam).

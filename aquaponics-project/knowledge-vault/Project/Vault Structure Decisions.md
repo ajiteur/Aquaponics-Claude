@@ -35,6 +35,38 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 **Future suggestions:** if a third market is added, turn the per-location inputs into one site-profile file and generate the factor table from it (trigger: a third location, or the hub table going stale twice).
 
+---
+
+## 2026-12-02: Lettuce in Warm Water concept and a hand-written plan note
+
+**Asked by:** Ajit (problems and fixes for warm-water lettuce instead of a yield penalty).
+
+**What was done:** concept Lettuce in Warm Water (home topic Plants and Light) on OWQ_0039, 0040, 0042, 0043 and the new OWQ_0053-0055; hand-written [[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]] that groups the fixes by time frame and cost; three temperature-logger parts in the component catalog (role `temperature_logger`).
+
+**Why:** seven truths now answer one question ("what goes wrong with lettuce in warm water, and what fixes it"), which is the concept rule.
+
+**Alternatives rejected:** a lettuce growth penalty in the simulation (Ajit asked for problems and fixes instead); folding these truths into Water Temperature Limits (that concept is about limits per species, not one crop's problems and fixes).
+
+**Mistakes made:** none found.
+
+**Future suggestions:** if a crop calendar (lettuce or basil by month) is added to the simulation, link it from this concept. Trigger: Ajit says yes to the Batch 015 question.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
+
+---
+
+## 2026-12-02: Water temperature control concept and a hand-written targets note
+
+**Asked by:** Ajit (best growth and survival temperatures, how to reach and measure them).
+
+**What was done:** 19 truths OWQ_0034-0052 in the same OWQ file; new concept Water Temperature Control and Measurement; hand-written [[Project/Water Temperature Targets|Water Temperature Targets]] as a one-page answer; Water Temperature Limits, Greenhouse Cooling and Greenhouse Structures are no longer thin, so their coverage reasons were removed.
+
+**Alternatives rejected:** a new TEMP prefix and file (rejected: the OWQ file already holds the temperature limits, so one place is easier to find); putting the targets table in a generated note (rejected: it is a synthesis with judgement, which belongs in a hand-written note).
+
+**Mistakes made:** none found.
+
+**Future suggestions and triggers:** if a lettuce warm-water growth penalty is added to the simulation, link it from the targets note. If basil root-zone data turns up, fill the gap row.
+
 ## 2026-12-02: Five water-quality concepts (oxygen and water quality research)
 
 **Asked by:** Ajit approved the oxygen and water quality research step (the Knowledge Coverage note showed Oxygen and Water Quality as the thinnest topic).

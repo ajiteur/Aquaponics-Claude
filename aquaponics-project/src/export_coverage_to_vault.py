@@ -37,11 +37,6 @@ THIN_REASONS = {
         "(PROV_GUIDE_0001, PROV_GUIDE_0002, base dosing) sit in provisional_operational_guidance.json. Guidance "
         "found since April (dosing, sizing, feeding) was filed by topic, not in this April file."
     ),
-    "concept:water-temperature-limits": (
-        "Two guidance truths (OWQ_0032 tilapia limits, OWQ_0033 aquaponics ranges). No peer-reviewed root-zone "
-        "temperature optimum, Pythium or bolting threshold for lettuce or basil was found in the 2026-12-02 "
-        "oxygen and water quality research; that gap matters most for warm water in South India."
-    ),
     "concept:farm-economics-evidence": (
         "Two general findings (UE_0009 survey, UE_0010 SRAC review). Economics is handled as labelled scenario "
         "estimates (AGENTS.md 1C), and per-item costs sit in Labour, Market Prices and Capital Costs."
@@ -49,14 +44,6 @@ THIN_REASONS = {
     "concept:feed-to-plant-ratio": (
         "Only UVI figures so far (CROP_0006, CROP_0007). Other systems' feed-to-plant ratios have not been "
         "extracted into canon."
-    ),
-    "concept:greenhouse-cooling": (
-        "Two Indian polyhouse sources (HEAT_0009, HEAT_0010). Dutch greenhouse cooling has not been "
-        "researched yet."
-    ),
-    "concept:greenhouse-structures": (
-        "Two reference costs (CD_0007 Venlo, CD_0010 India norms). Structure prices per market are in the Component "
-        "Catalog, not truths."
     ),
     "concept:supplemental-lighting": (
         "Two trials (SLM_0004 basil response, SLM_0005 light loss). Lamp prices are in the Component Catalog."
