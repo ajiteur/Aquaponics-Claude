@@ -43,7 +43,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO|OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO]] (provisional)
 - [[Truths/Plants and Light/OWQ_0044 Lettuce air setpoints of about 24 per 19 C day per night at 50-70|OWQ_0044 Lettuce air setpoints of about 24 per 19 C day per night at 50-70]] (provisional)
 - [[Truths/Plants and Light/OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50|OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50]] (provisional)
-- [[Truths/Plants and Light/OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20|OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20]] (provisional)
+- [[Truths/Plants and Light/OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20|OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

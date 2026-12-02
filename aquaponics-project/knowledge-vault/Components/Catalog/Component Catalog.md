@@ -139,9 +139,9 @@ rate or VAT is applied here. Missing values show as "not recorded".
 
 | Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
 |---|---|---|---|---|---|---|---|---|
-| DIY water temperature logger (DS18B20 probe + ESP32 board) (`monitor_temp_logger_diy_nl`) | netherlands | EUR 11.93 per unit (loggers) | excl. VAT/GST (21%) | not recorded | tier_3 | medium | single_source | pending_batch_015 |
-| Sealed water temperature logger (HOBO Pendant MX2201) (`monitor_temp_logger_hobo_nl`) | netherlands | EUR 93.60 per unit (loggers) | excl. VAT/GST (21%) | not recorded | tier_3 | medium | corroborated | pending_batch_015 |
-| DIY water temperature logger (DS18B20 probe + ESP32 board) (`monitor_temp_logger_diy_in`) | india | INR 689 per unit (loggers) | incl. VAT/GST | not recorded | tier_3 | medium | single_source | pending_batch_015 |
+| DIY water temperature logger, complete (DS18B20 probe, ESP32 board, 5 V USB power supply, IP65 box) (`monitor_temp_logger_diy_nl`) | netherlands | EUR 21.07 to 33.77 per unit (loggers) | excl. VAT/GST (21%) | not recorded | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-02) |
+| Sealed water temperature logger (HOBO Pendant MX2201) (`monitor_temp_logger_hobo_nl`) | netherlands | EUR 93.60 per unit (loggers) | excl. VAT/GST (21%) | not recorded | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-02) |
+| DIY water temperature logger, complete (DS18B20 probe, ESP32 board, 5 V power supply, IP65 box) (`monitor_temp_logger_diy_in`) | india | INR 946 to 2,146 per unit (loggers) | incl. VAT/GST (18%) | not recorded | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-02) |
 
 ## Test kit
 

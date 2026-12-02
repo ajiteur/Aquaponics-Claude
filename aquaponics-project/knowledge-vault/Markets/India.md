@@ -7,7 +7,7 @@ Check each note's context before reusing a value.
 
 ## Prices and parts
 
-- 23 catalog parts (12 approved for scenario use) and 6 running prices:
+- 23 catalog parts (13 approved for scenario use) and 6 running prices:
   [[Components/Catalog/Component Catalog|Component Catalog]], [[Components/Catalog/Running Inputs|Running Inputs]]
 - Prices keep their VAT/GST tag and cost per kg is shown with and without VAT.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`

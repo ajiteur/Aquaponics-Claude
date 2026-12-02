@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Plants and Light"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "nascimento_2003_sci_agric_60_477"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/warm-water-lettuce
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # OWQ_0054
 
 > Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20 C but 40 percent at 25 C and 0 percent at 30 C and above in the dark; soaking 16 hours at 20 C before 35 C gave 97 percent, and seed primed 3 days at 15 C (PEG, -1.2 MPa) germinated 100 percent at 35 C against 4 percent unprimed.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 015 A1: accepted as a truth
+- Record: Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)
 
 ## Contributes to
 

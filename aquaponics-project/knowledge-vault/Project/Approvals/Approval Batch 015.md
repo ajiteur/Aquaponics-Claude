@@ -1,6 +1,6 @@
 # Approval Batch 015
 
-Status: open, waiting for Ajit. Opened 2026-12-02 in the same PR as Batch 014 (water temperature), for the follow-up Ajit asked for: warm-water lettuce problems and counter-measures, and which temperature probe to use and what it costs. Nothing here changes the simulation.
+Status: approved as recommended by Ajit on 2026-12-02 (23:14 Europe/Amsterdam, "approve batch 015 as recommended"). Applied: OWQ_0054 accepted (A1), 3 stay candidates (A2), certainty approved (A3), logger prices approved for scenario use (B1, B2). Ajit asked for the probe prices to be as accurate as possible, so the DIY logger prices were firmed the same day: more sellers, and the power supply and box added (see the Warm Water Lettuce Plan). Opened 2026-12-02 in the same PR as Batch 014 (water temperature), for the follow-up Ajit asked for: warm-water lettuce problems and counter-measures, and which temperature probe to use and what it costs. Nothing here changes the simulation.
 
 Evidence: `data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md`. Summary: [[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]].
 

@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Approval Batch 015 (warm-water lettuce, temperature loggers)
+
+- **Approve Batch 015 as recommended.** OWQ_0054 accepted; OWQ_0053, 0055, 0056 stay candidates; certainty approved; temperature-logger prices approved for scenario use. Decided by Ajit.
+- **Firm the probe prices: price a complete DIY logger (probe, ESP32, power supply, IP65 box) from 2-3 sellers per part in each market, shown with and without VAT/GST.** Result: EUR 21.07-33.77 excl. BTW (25.50-40.86 incl.) and Rs 946-2,146 incl. GST (about 802-1,819 excl.). Asked by Ajit.
+
 ## 2026-12-02: One location-agnostic model, test markets only
 
 - **India and the Netherlands are test markets for the models, not the base model. Build one robust, plug-and-play model that takes location inputs.** No country-specific crop calendar; any seasonal crop choice must be a generic rule driven by location inputs. Decided by Ajit.

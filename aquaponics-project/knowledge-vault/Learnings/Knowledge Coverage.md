@@ -21,7 +21,7 @@ Where the 194 truths sit, so you can see which areas are growing and which are t
 | [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 29 | 40 | 21 | 11 |
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 20 | 49 | 15 | 16 |
 | [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 17 | 29 | 17 | 5 |
-| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 30 | 45 | 16 | 24 |
+| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 30 | 45 | 17 | 24 |
 | [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 21 | 29 | 9 | 17 |
 | [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 11 | 15 | 5 | 7 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 14 | 22 | 4 | 13 |
@@ -60,7 +60,7 @@ Where the 194 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Heating Systems\|Heating Systems]] | Energy and Climate | 6 | 3 |
 | [[Concepts/Water Temperature Control and Measurement\|Water Temperature Control and Measurement]] | Oxygen and Water Quality | 6 | 0 |
 | [[Concepts/Alkalinity and Base Dosing\|Alkalinity and Base Dosing]] | pH and Alkalinity | 7 | 3 |
-| [[Concepts/Lettuce in Warm Water\|Lettuce in Warm Water]] | Plants and Light | 7 | 1 |
+| [[Concepts/Lettuce in Warm Water\|Lettuce in Warm Water]] | Plants and Light | 7 | 2 |
 | [[Concepts/Pumps and Aeration\|Pumps and Aeration]] | Components and Design | 7 | 3 |
 | [[Concepts/Acid from Nitrification\|Acid from Nitrification]] | pH and Alkalinity | 8 | 7 |
 | [[Concepts/Dissolved Oxygen Needs\|Dissolved Oxygen Needs]] | Oxygen and Water Quality | 8 | 3 |

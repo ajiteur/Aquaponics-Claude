@@ -7,7 +7,7 @@ Check each note's context before reusing a value.
 
 ## Prices and parts
 
-- 29 catalog parts (13 approved for scenario use) and 10 running prices:
+- 29 catalog parts (15 approved for scenario use) and 10 running prices:
   [[Components/Catalog/Component Catalog|Component Catalog]], [[Components/Catalog/Running Inputs|Running Inputs]]
 - Prices keep their VAT/GST tag and cost per kg is shown with and without VAT.
 - Scenario inputs: `data/scenarios/farm_viability_inputs_v0.json`
