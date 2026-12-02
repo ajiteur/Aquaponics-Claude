@@ -44,6 +44,10 @@
         "topics": [
           "components-design"
         ],
+        "concepts": [
+          "fish-production-density",
+          "system-sizing"
+        ],
         "species": [
           "tilapia"
         ],
@@ -95,6 +99,9 @@
         "topics": [
           "components-design"
         ],
+        "concepts": [
+          "system-sizing"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -144,6 +151,10 @@
           "components-design",
           "energy-climate"
         ],
+        "concepts": [
+          "pumps-aeration",
+          "energy-use"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -184,6 +195,9 @@
       "contributes_to": {
         "topics": [
           "components-design"
+        ],
+        "concepts": [
+          "system-sizing"
         ],
         "species": [],
         "markets": [],
@@ -227,6 +241,9 @@
           "components-design",
           "costs-economics"
         ],
+        "concepts": [
+          "capital-costs"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -267,6 +284,9 @@
         "topics": [
           "components-design",
           "costs-economics"
+        ],
+        "concepts": [
+          "capital-costs"
         ],
         "species": [],
         "markets": [],
@@ -310,6 +330,10 @@
           "components-design",
           "costs-economics"
         ],
+        "concepts": [
+          "greenhouse-structures",
+          "capital-costs"
+        ],
         "species": [],
         "markets": [
           "netherlands"
@@ -351,6 +375,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-heat-demand"
         ],
         "species": [],
         "markets": [
@@ -397,6 +424,10 @@
         "topics": [
           "costs-economics",
           "components-design"
+        ],
+        "concepts": [
+          "capital-costs",
+          "fish-production-density"
         ],
         "species": [
           "tilapia"
@@ -445,6 +476,10 @@
         "topics": [
           "components-design",
           "costs-economics"
+        ],
+        "concepts": [
+          "greenhouse-structures",
+          "capital-costs"
         ],
         "species": [],
         "markets": [
@@ -499,6 +534,9 @@
         "topics": [
           "energy-climate"
         ],
+        "concepts": [
+          "heating-systems"
+        ],
         "species": [],
         "markets": [
           "netherlands"
@@ -549,6 +587,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "heating-systems"
         ],
         "species": [],
         "markets": [

@@ -41,6 +41,10 @@
           "published-systems",
           "plants-light"
         ],
+        "concepts": [
+          "validation-datasets",
+          "basil-yield-harvest"
+        ],
         "species": [
           "basil"
         ],
@@ -86,6 +90,10 @@
         "topics": [
           "published-systems",
           "plants-light"
+        ],
+        "concepts": [
+          "validation-datasets",
+          "basil-yield-harvest"
         ],
         "species": [
           "basil"
@@ -141,6 +149,10 @@
           "published-systems",
           "plants-light"
         ],
+        "concepts": [
+          "validation-datasets",
+          "basil-yield-harvest"
+        ],
         "species": [
           "basil"
         ],
@@ -195,6 +207,10 @@
           "published-systems",
           "plants-light"
         ],
+        "concepts": [
+          "validation-datasets",
+          "basil-yield-harvest"
+        ],
         "species": [
           "basil"
         ],
@@ -240,6 +256,10 @@
         "topics": [
           "published-systems",
           "plants-light"
+        ],
+        "concepts": [
+          "validation-datasets",
+          "basil-yield-harvest"
         ],
         "species": [
           "basil"
@@ -296,6 +316,10 @@
           "published-systems",
           "fish-growth-feed"
         ],
+        "concepts": [
+          "validation-datasets",
+          "feed-conversion"
+        ],
         "species": [
           "tilapia"
         ],
@@ -345,6 +369,10 @@
           "published-systems",
           "fish-growth-feed"
         ],
+        "concepts": [
+          "validation-datasets",
+          "feed-conversion"
+        ],
         "species": [
           "tilapia"
         ],
@@ -392,6 +420,10 @@
       "contributes_to": {
         "topics": [
           "fish-growth-feed"
+        ],
+        "concepts": [
+          "feed-conversion",
+          "fish-temperature-response"
         ],
         "species": [
           "tilapia"

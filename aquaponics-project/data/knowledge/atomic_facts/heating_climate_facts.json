@@ -38,6 +38,9 @@
           "energy-climate",
           "plants-light"
         ],
+        "concepts": [
+          "site-climate"
+        ],
         "species": [],
         "markets": [
           "netherlands"
@@ -88,6 +91,9 @@
         "topics": [
           "energy-climate"
         ],
+        "concepts": [
+          "site-climate"
+        ],
         "species": [],
         "markets": [
           "india"
@@ -131,6 +137,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "site-climate"
         ],
         "species": [],
         "markets": [
@@ -182,6 +191,9 @@
         "topics": [
           "energy-climate"
         ],
+        "concepts": [
+          "greenhouse-heat-demand"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -229,6 +241,9 @@
         "topics": [
           "energy-climate"
         ],
+        "concepts": [
+          "heating-systems"
+        ],
         "species": [],
         "markets": [
           "netherlands"
@@ -272,6 +287,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "heating-systems"
         ],
         "species": [],
         "markets": [
@@ -320,6 +338,9 @@
         "topics": [
           "energy-climate"
         ],
+        "concepts": [
+          "greenhouse-heat-demand"
+        ],
         "species": [],
         "markets": [
           "netherlands"
@@ -363,6 +384,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-heat-demand"
         ],
         "species": [
           "basil"
@@ -416,6 +440,9 @@
         "topics": [
           "energy-climate"
         ],
+        "concepts": [
+          "greenhouse-cooling"
+        ],
         "species": [],
         "markets": [
           "india"
@@ -459,6 +486,9 @@
       "contributes_to": {
         "topics": [
           "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-cooling"
         ],
         "species": [],
         "markets": [

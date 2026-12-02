@@ -43,6 +43,10 @@
         "topics": [
           "plants-light"
         ],
+        "concepts": [
+          "planting-density",
+          "basil-yield-harvest"
+        ],
         "species": [
           "basil"
         ],
@@ -94,6 +98,9 @@
         "topics": [
           "plants-light"
         ],
+        "concepts": [
+          "daylight-dli"
+        ],
         "species": [
           "basil"
         ],
@@ -137,6 +144,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "daylight-dli"
         ],
         "species": [
           "basil"
@@ -183,6 +193,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "basil-yield-harvest"
         ],
         "species": [
           "basil"
@@ -235,6 +248,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "planting-density"
         ],
         "species": [
           "basil"

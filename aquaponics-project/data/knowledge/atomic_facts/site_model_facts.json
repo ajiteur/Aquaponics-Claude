@@ -44,6 +44,9 @@
         "topics": [
           "plants-light"
         ],
+        "concepts": [
+          "daylight-dli"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -86,6 +89,9 @@
         "topics": [
           "plants-light"
         ],
+        "concepts": [
+          "daylight-dli"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -127,6 +133,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "daylight-dli"
         ],
         "species": [],
         "markets": [
@@ -185,6 +194,9 @@
           "plants-light",
           "energy-climate"
         ],
+        "concepts": [
+          "supplemental-lighting"
+        ],
         "species": [
           "basil"
         ],
@@ -241,6 +253,9 @@
         "topics": [
           "plants-light",
           "energy-climate"
+        ],
+        "concepts": [
+          "supplemental-lighting"
         ],
         "species": [],
         "markets": [

@@ -46,6 +46,9 @@
           "ph-alkalinity",
           "plants-light"
         ],
+        "concepts": [
+          "ph-nutrient-availability"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -97,6 +100,10 @@
         "topics": [
           "ph-alkalinity",
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ph-operating-range",
+          "nitrification"
         ],
         "species": [],
         "markets": [],
@@ -150,6 +157,9 @@
           "ph-alkalinity",
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification-acidity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -202,6 +212,9 @@
           "nitrogen-cycle",
           "ph-alkalinity"
         ],
+        "concepts": [
+          "nitrification-acidity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -253,6 +266,9 @@
         "topics": [
           "ph-alkalinity"
         ],
+        "concepts": [
+          "nitrification-acidity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -302,6 +318,9 @@
       "contributes_to": {
         "topics": [
           "system-basics"
+        ],
+        "concepts": [
+          "aquaponics-principles"
         ],
         "species": [],
         "markets": [],
@@ -353,6 +372,9 @@
         "topics": [
           "system-basics"
         ],
+        "concepts": [
+          "aquaponics-principles"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -403,6 +425,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "aquaponics-principles"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -452,6 +477,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrification"
         ],
         "species": [],
         "markets": [],
@@ -504,6 +532,9 @@
           "nitrogen-cycle",
           "plants-light"
         ],
+        "concepts": [
+          "plant-nitrogen-uptake"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -553,6 +584,9 @@
       "contributes_to": {
         "topics": [
           "system-basics"
+        ],
+        "concepts": [
+          "aquaponics-principles"
         ],
         "species": [],
         "markets": [],
@@ -610,6 +644,9 @@
         "topics": [
           "system-basics"
         ],
+        "concepts": [
+          "aquaponics-principles"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -662,6 +699,9 @@
           "ph-alkalinity",
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification-acidity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -711,6 +751,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "nitrification"
         ],
         "species": [],
         "markets": [],
@@ -764,6 +807,9 @@
           "nitrogen-cycle",
           "ph-alkalinity"
         ],
+        "concepts": [
+          "nitrification-acidity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -816,6 +862,9 @@
           "ph-alkalinity",
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "nitrification-acidity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -867,6 +916,9 @@
           "nitrogen-cycle",
           "ph-alkalinity"
         ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -916,6 +968,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
         ],
         "species": [],
         "markets": [],
@@ -967,6 +1022,9 @@
         "topics": [
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -1016,6 +1074,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
         ],
         "species": [],
         "markets": [],
@@ -1067,6 +1128,9 @@
         "topics": [
           "nitrogen-cycle",
           "ph-alkalinity"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
         ],
         "species": [],
         "markets": [],

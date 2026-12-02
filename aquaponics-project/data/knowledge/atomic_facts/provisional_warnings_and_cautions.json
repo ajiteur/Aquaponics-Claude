@@ -42,6 +42,9 @@
         "topics": [
           "ph-alkalinity"
         ],
+        "concepts": [
+          "ph-operating-range"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
