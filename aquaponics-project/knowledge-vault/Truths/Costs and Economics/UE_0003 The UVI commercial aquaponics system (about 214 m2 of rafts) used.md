@@ -16,9 +16,7 @@ tags:
   - operations
   - candidate
   - topic/costs-economics
-  - topic/plants-light
-  - species/basil
-  - species/lettuce
+  - topic/energy-climate
 ---
 
 # UE_0003
@@ -54,6 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Species/Basil|Basil]]
-- [[Species/Lettuce|Lettuce]]
+- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]

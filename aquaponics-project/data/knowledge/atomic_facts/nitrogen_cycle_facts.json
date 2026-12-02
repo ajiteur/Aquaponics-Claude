@@ -32,12 +32,12 @@
       },
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle",
-          "oxygen-water-quality"
+          "nitrogen-cycle"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -81,7 +81,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -118,7 +119,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -163,7 +165,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -200,7 +203,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -240,12 +244,12 @@
       },
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle",
-          "oxygen-water-quality"
+          "nitrogen-cycle"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -280,15 +284,15 @@
       },
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle",
           "plants-light",
-          "energy-climate"
+          "nitrogen-cycle"
         ],
         "species": [
           "basil"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -322,15 +326,15 @@
       },
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle",
           "plants-light",
-          "energy-climate"
+          "nitrogen-cycle"
         ],
         "species": [
           "basil"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -377,7 +381,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -422,7 +427,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -460,7 +466,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -496,9 +503,7 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle",
-          "fish-growth-feed",
-          "plants-light"
+          "nitrogen-cycle"
         ],
         "species": [
           "tilapia",
@@ -506,7 +511,8 @@
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -544,11 +550,13 @@
       "added_date_local": "2026-11-26",
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "components-design"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -586,11 +594,13 @@
       "added_date_local": "2026-11-26",
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "components-design"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -636,11 +646,10 @@
         "topics": [
           "nitrogen-cycle"
         ],
-        "species": [
-          "tilapia"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -678,14 +687,14 @@
       "added_date_local": "2026-11-26",
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle",
-          "plants-light"
+          "nitrogen-cycle"
         ],
         "species": [
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     }
   ]

@@ -48,7 +48,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -93,15 +94,12 @@
       "approval_batch": "batch_006",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "plants-light"
+          "ph-alkalinity"
         ],
-        "species": [
-          "tilapia",
-          "basil"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -139,12 +137,12 @@
       "added_date_local": "2026-11-26",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "nitrogen-cycle"
+          "ph-alkalinity"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -182,14 +180,12 @@
       "added_date_local": "2026-11-26",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "plants-light"
+          "ph-alkalinity"
         ],
-        "species": [
-          "basil"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -239,7 +235,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -282,7 +279,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -325,7 +323,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -370,7 +369,8 @@
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -423,7 +423,8 @@
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -467,7 +468,8 @@
         "markets": [
           "india"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -514,7 +516,8 @@
         "markets": [
           "india"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -554,14 +557,15 @@
       "added_date_local": "2026-11-26",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
+          "oxygen-water-quality",
           "fish-growth-feed"
         ],
         "species": [
           "tilapia"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     }
   ]

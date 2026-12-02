@@ -16,6 +16,7 @@ tags:
   - operations
   - accepted
   - topic/plants-light
+  - topic/nitrogen-cycle
   - species/basil
 ---
 
@@ -52,4 +53,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Species/Basil|Basil]]

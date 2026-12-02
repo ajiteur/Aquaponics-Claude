@@ -16,7 +16,6 @@ tags:
   - biology
   - candidate
   - topic/fish-growth-feed
-  - topic/energy-climate
   - species/tilapia
 ---
 
@@ -51,5 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
-- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Species/Tilapia|Tilapia]]

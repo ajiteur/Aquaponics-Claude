@@ -16,10 +16,7 @@ tags:
   - system_design
   - accepted
   - topic/components-design
-  - topic/fish-growth-feed
   - species/tilapia
-  - species/basil
-  - species/lettuce
 ---
 
 # CD_0001
@@ -55,7 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Species/Tilapia|Tilapia]]
-- [[Species/Basil|Basil]]
-- [[Species/Lettuce|Lettuce]]

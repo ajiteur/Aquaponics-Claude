@@ -1,7 +1,7 @@
 ---
-fact_id: "CORE_0004"
+fact_id: "CORE_0015"
 domain: "water_chemistry"
-topic: "pH and Alkalinity"
+topic: "Nitrogen Cycle"
 type: "process"
 confidence: "high"
 status: "accepted"
@@ -15,13 +15,13 @@ tags:
   - truth
   - water_chemistry
   - accepted
-  - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - topic/ph-alkalinity
 ---
 
-# CORE_0004
+# CORE_0015
 
-> When microbes convert ammonia to nitrate, hydrogen ions are released.
+> During [[Reference/Explainers/Nitrification|nitrification]], hydrogen ions are released.
 
 ## Source
 
@@ -45,5 +45,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

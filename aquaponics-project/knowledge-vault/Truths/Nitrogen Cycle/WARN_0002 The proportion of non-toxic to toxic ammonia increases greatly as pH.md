@@ -1,27 +1,27 @@
 ---
-fact_id: "PARAM_0003"
+fact_id: "WARN_0002"
 domain: "water_chemistry"
-topic: "pH and Alkalinity"
-type: "parameter"
+topic: "Nitrogen Cycle"
+type: "dependency"
 confidence: "high"
 status: "accepted"
 source_id: "nmsu_cr680_water_quality_parameters"
 source_tier: "tier_1"
 source_gate: "trusted"
-source_file: "data/knowledge/atomic_facts/parameter_ranges.json"
+source_file: "data/knowledge/atomic_facts/warnings_and_cautions.json"
 approved_by: null
 approved_date: null
 tags:
   - truth
   - water_chemistry
   - accepted
-  - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - topic/ph-alkalinity
 ---
 
-# PARAM_0003
+# WARN_0002
 
-> At 82°F, the percentage of ammonia in the toxic [[Reference/Explainers/Unionized Ammonia NH3|NH3]] form is 18% at [[Reference/Explainers/pH|pH]] 8.5.
+> The proportion of non-toxic to toxic ammonia increases greatly as [[Reference/Explainers/pH|pH]] increases.
 
 ## Source
 
@@ -33,7 +33,7 @@ tags:
 
 - Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: Tier 1 extension; the FA031 table at 28 C gives 15.0 percent at pH 8.4 and 21.8 percent at pH 8.6, which brackets 18 percent at pH 8.5.
+- Confidence: high. Reason: Tier 1 extension statement of standard ammonia equilibrium chemistry; UF/IFAS FA031 states the same dependence and gives the table.
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).
@@ -45,5 +45,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

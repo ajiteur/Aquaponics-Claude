@@ -9,20 +9,15 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (29)
+## Truths (21)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Truths/Components and Design/CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a|CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a]] (accepted, approved)
-- [[Truths/Components and Design/CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of|CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of]] (accepted, approved)
-- [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW|CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW]] (accepted, approved)
-- [[Truths/Components and Design/CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for|CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for]] (provisional)
-- [[Truths/Components and Design/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce|UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce]] (provisional)
-- [[Truths/Costs and Economics/UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1|UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1]] (accepted, approved)
+- [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics]] (provisional)
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
 
@@ -40,23 +35,20 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
-- [[Truths/Nitrogen Cycle/NITR_0015 Trickling-filter media of 164 m2 per m3 removed 0.94 to 3.92 g TAN|NITR_0015 Trickling-filter media of 164 m2 per m3 removed 0.94 to 3.92 g TAN]] (accepted, approved)
+
+### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
+
+- [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 
-- [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a]] (provisional)
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g]] (provisional)
-- [[Truths/Published Systems/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
-
-### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
-
-- [[Truths/pH and Alkalinity/PHB_0002 At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater|PHB_0002 At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater]] (accepted, approved)
-- [[Truths/pH and Alkalinity/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about]] (provisional)
 
 ## Related Notes
 

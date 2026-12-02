@@ -16,7 +16,6 @@ tags:
   - water_chemistry
   - accepted
   - topic/nitrogen-cycle
-  - species/tilapia
 ---
 
 # NITR_0015
@@ -50,4 +49,3 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
-- [[Species/Tilapia|Tilapia]]

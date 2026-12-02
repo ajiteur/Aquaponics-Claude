@@ -1,27 +1,27 @@
 ---
-fact_id: "WARN_0003"
+fact_id: "CORE_0017"
 domain: "water_chemistry"
-topic: "pH and Alkalinity"
+topic: "Nitrogen Cycle"
 type: "dependency"
 confidence: "high"
 status: "accepted"
 source_id: "nmsu_cr680_water_quality_parameters"
 source_tier: "tier_1"
 source_gate: "trusted"
-source_file: "data/knowledge/atomic_facts/warnings_and_cautions.json"
+source_file: "data/knowledge/atomic_facts/atomic_facts_core.json"
 approved_by: null
 approved_date: null
 tags:
   - truth
   - water_chemistry
   - accepted
-  - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - topic/ph-alkalinity
 ---
 
-# WARN_0003
+# CORE_0017
 
-> Warmer water has more toxic [[Reference/Explainers/Unionized Ammonia NH3|NH3]] at a given [[Reference/Explainers/pH|pH]] than cooler water.
+> The ratio of [[Reference/Explainers/Unionized Ammonia NH3|NH3]] to NH4+ in water depends on [[Reference/Explainers/pH|pH]].
 
 ## Source
 
@@ -45,5 +45,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

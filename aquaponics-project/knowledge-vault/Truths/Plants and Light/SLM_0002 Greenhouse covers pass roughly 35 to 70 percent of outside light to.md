@@ -16,7 +16,6 @@ tags:
   - climate_light
   - candidate
   - topic/plants-light
-  - topic/energy-climate
 ---
 
 # SLM_0002
@@ -49,4 +48,3 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]

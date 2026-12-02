@@ -1,7 +1,7 @@
 ---
 fact_id: "CD_0008"
 domain: "operations"
-topic: "Components and Design"
+topic: "Energy and Climate"
 type: "parameter"
 confidence: "low"
 status: "provisional"
@@ -15,7 +15,6 @@ tags:
   - truth
   - operations
   - candidate
-  - topic/components-design
   - topic/energy-climate
   - market/netherlands
 ---
@@ -50,6 +49,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Markets/Netherlands|Netherlands]]

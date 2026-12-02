@@ -16,6 +16,7 @@ tags:
   - operations
   - accepted
   - topic/plants-light
+  - topic/fish-growth-feed
   - species/basil
 ---
 
@@ -54,4 +55,5 @@ Note: Which value belongs to which trial is not recorded here; check the source 
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Species/Basil|Basil]]

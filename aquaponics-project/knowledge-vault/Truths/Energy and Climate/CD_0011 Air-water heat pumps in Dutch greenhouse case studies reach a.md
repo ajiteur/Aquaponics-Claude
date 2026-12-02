@@ -1,7 +1,7 @@
 ---
 fact_id: "CD_0011"
 domain: "business"
-topic: "Components and Design"
+topic: "Energy and Climate"
 type: "parameter"
 confidence: "medium"
 status: "accepted"
@@ -15,7 +15,6 @@ tags:
   - truth
   - business
   - accepted
-  - topic/components-design
   - topic/energy-climate
   - market/netherlands
 ---
@@ -52,6 +51,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Markets/Netherlands|Netherlands]]

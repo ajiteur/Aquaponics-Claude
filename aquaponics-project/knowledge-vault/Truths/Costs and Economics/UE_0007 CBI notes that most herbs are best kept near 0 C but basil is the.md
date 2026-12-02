@@ -16,7 +16,6 @@ tags:
   - operations
   - accepted
   - topic/costs-economics
-  - topic/plants-light
   - species/basil
 ---
 
@@ -52,5 +51,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Species/Basil|Basil]]

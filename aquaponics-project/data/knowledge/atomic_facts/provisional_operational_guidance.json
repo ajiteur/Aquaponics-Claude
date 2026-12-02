@@ -48,7 +48,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -98,7 +99,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     }
   ]

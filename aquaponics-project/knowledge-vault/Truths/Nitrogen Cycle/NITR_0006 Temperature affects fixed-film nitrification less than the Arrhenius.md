@@ -16,7 +16,6 @@ tags:
   - water_chemistry
   - accepted
   - topic/nitrogen-cycle
-  - topic/oxygen-water-quality
 ---
 
 # NITR_0006
@@ -49,4 +48,3 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
-- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]

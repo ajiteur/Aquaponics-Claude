@@ -16,9 +16,6 @@ tags:
   - operations
   - accepted
   - topic/ph-alkalinity
-  - topic/plants-light
-  - species/tilapia
-  - species/basil
 ---
 
 # PHB_0002
@@ -52,6 +49,3 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Species/Tilapia|Tilapia]]
-- [[Species/Basil|Basil]]

@@ -36,15 +36,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
-          "tilapia",
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -91,15 +90,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
-          "tilapia",
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -137,14 +135,12 @@
       "contributes_to": {
         "topics": [
           "costs-economics",
-          "plants-light"
+          "energy-climate"
         ],
-        "species": [
-          "basil",
-          "lettuce"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -185,16 +181,15 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "fish-growth-feed",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
           "tilapia",
           "basil"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -239,17 +234,15 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "fish-growth-feed",
-          "plants-light",
-          "energy-climate"
+          "costs-economics"
         ],
         "species": [
           "tilapia",
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -286,8 +279,7 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
           "basil"
@@ -295,7 +287,8 @@
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -338,14 +331,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
           "basil"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -382,14 +375,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -436,7 +429,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -479,15 +473,15 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
-          "plants-light"
+          "costs-economics"
         ],
         "species": [
           "basil",
           "lettuce"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -523,14 +517,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "costs-economics",
           "energy-climate"
         ],
         "species": [],
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     }
   ]

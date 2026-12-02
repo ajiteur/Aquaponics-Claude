@@ -1,7 +1,7 @@
 ---
 fact_id: "CD_0009"
 domain: "business"
-topic: "Components and Design"
+topic: "Costs and Economics"
 type: "parameter"
 confidence: "low"
 status: "provisional"
@@ -15,10 +15,8 @@ tags:
   - truth
   - business
   - candidate
-  - topic/components-design
-  - topic/oxygen-water-quality
-  - topic/fish-growth-feed
   - topic/costs-economics
+  - topic/components-design
   - species/tilapia
   - market/india
 ---
@@ -54,9 +52,7 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Components and Design/Components and Design|Components and Design]]
-- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Species/Tilapia|Tilapia]]
 - [[Markets/India|India]]

@@ -16,11 +16,7 @@ tags:
   - system_design
   - accepted
   - topic/components-design
-  - topic/fish-growth-feed
-  - topic/plants-light
-  - species/tilapia
-  - species/basil
-  - species/lettuce
+  - topic/energy-climate
 ---
 
 # CD_0003
@@ -55,8 +51,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Species/Tilapia|Tilapia]]
-- [[Species/Basil|Basil]]
-- [[Species/Lettuce|Lettuce]]
+- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]

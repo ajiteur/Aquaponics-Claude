@@ -1,7 +1,7 @@
 ---
 fact_id: "WARN_0001"
 domain: "operations"
-topic: "Plants and Light"
+topic: "System Basics"
 type: "risk"
 confidence: "medium"
 status: "provisional"
@@ -15,7 +15,7 @@ tags:
   - truth
   - operations
   - candidate
-  - topic/plants-light
+  - topic/system-basics
 ---
 
 # WARN_0001
@@ -46,4 +46,4 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Truths/System Basics/System Basics|System Basics]]

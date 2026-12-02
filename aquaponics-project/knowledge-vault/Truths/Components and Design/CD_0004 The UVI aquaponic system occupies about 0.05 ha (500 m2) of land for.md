@@ -16,10 +16,6 @@ tags:
   - system_design
   - candidate
   - topic/components-design
-  - topic/plants-light
-  - species/tilapia
-  - species/basil
-  - species/lettuce
 ---
 
 # CD_0004
@@ -54,7 +50,3 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Species/Tilapia|Tilapia]]
-- [[Species/Basil|Basil]]
-- [[Species/Lettuce|Lettuce]]
