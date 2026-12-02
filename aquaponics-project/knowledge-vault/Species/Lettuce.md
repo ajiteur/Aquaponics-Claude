@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (11)
+## Truths (18)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -18,6 +18,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
 - [[Truths/Costs and Economics/UE_0008 Flemish VBT auction weekly realised producer prices for lettuce|UE_0008 Flemish VBT auction weekly realised producer prices for lettuce]] (provisional)
 - [[Truths/Costs and Economics/UE_0010 SRAC 5006 (Engle 2015) summarises that in published studies the fish|UE_0010 SRAC 5006 (Engle 2015) summarises that in published studies the fish]] (accepted, approved)
+
+### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+
+- [[Truths/Energy and Climate/OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly|OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
@@ -29,6 +33,15 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across|OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0006 In an NFT lettuce trough fed at 7.0 mg per L dissolved oxygen, outlet|OWQ_0006 In an NFT lettuce trough fed at 7.0 mg per L dissolved oxygen, outlet]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for|OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for]] (provisional)
+
+### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+
+- [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
+- [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (provisional)
+- [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air]] (provisional)
+- [[Truths/Plants and Light/OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root|OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root]] (provisional)
+- [[Truths/Plants and Light/OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO|OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO]] (provisional)
+- [[Truths/Plants and Light/OWQ_0044 Lettuce air setpoints of about 24 per 19 C day per night at 50-70|OWQ_0044 Lettuce air setpoints of about 24 per 19 C day per night at 50-70]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 

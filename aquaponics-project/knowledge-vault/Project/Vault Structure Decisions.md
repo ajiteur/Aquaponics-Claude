@@ -23,6 +23,18 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-02: Water temperature control concept and a hand-written targets note
+
+**Asked by:** Ajit (best growth and survival temperatures, how to reach and measure them).
+
+**What was done:** 19 truths OWQ_0034-0052 in the same OWQ file; new concept Water Temperature Control and Measurement; hand-written [[Project/Water Temperature Targets|Water Temperature Targets]] as a one-page answer; Water Temperature Limits, Greenhouse Cooling and Greenhouse Structures are no longer thin, so their coverage reasons were removed.
+
+**Alternatives rejected:** a new TEMP prefix and file (rejected: the OWQ file already holds the temperature limits, so one place is easier to find); putting the targets table in a generated note (rejected: it is a synthesis with judgement, which belongs in a hand-written note).
+
+**Mistakes made:** none found.
+
+**Future suggestions and triggers:** if a lettuce warm-water growth penalty is added to the simulation, link it from the targets note. If basil root-zone data turns up, fill the gap row.
+
 ## 2026-12-02: Five water-quality concepts (oxygen and water quality research)
 
 **Asked by:** Ajit approved the oxygen and water quality research step (the Knowledge Coverage note showed Oxygen and Water Quality as the thinnest topic).

@@ -1,0 +1,59 @@
+---
+fact_id: "OWQ_0040"
+domain: "water_quality"
+topic: "Plants and Light"
+type: "parameter"
+confidence: "medium"
+status: "provisional"
+source_id: "choong_2016_front_physiol_7_405"
+source_tier: "tier_1"
+source_gate: "trusted"
+source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
+approved_by: null
+approved_date: null
+tags:
+  - truth
+  - water_quality
+  - candidate
+  - topic/plants-light
+  - topic/oxygen-water-quality
+  - concept/water-temperature-limits
+  - species/lettuce
+---
+
+# OWQ_0040
+
+> In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C gave much better growth and fewer plant deaths than roots at ambient 23-40 C; roots at 15-25 C gave plants at least four times heavier than roots at 26-41 C.
+
+**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
+
+## Context
+
+- system: aeroponic or hydroponic, tropical greenhouse
+
+## Source
+
+- Source ID: `choong_2016_front_physiol_7_405`
+- Section: `unknown`
+- Source type: `peer_reviewed_journal`
+
+## Reliability
+
+- Source tier: tier_1
+- Source gate: trusted (Peer-reviewed (Tier 1).)
+- Confidence: medium. Reason: Several studies by the same Singapore group agree; no cooling energy reported. Relevant to warm South Indian water.
+- Corroboration: corroborated; `choong_2016_front_physiol_7_405`, `he_lee_dodd_2001`
+- Certainty (GRADE): moderate; downgraded for indirectness (other species, system, scale or water than coupled tilapia aquaponics)
+- Rank: not recorded
+- Qualifiers: species Lactuca sativa, location Singapore
+
+## Approval
+
+- Not yet approved.
+
+## Contributes to
+
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
+- [[Concepts/Water Temperature Limits|Water Temperature Limits]]
+- [[Species/Lettuce|Lettuce]]

@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Water temperature ranges
+
+- **Record temperature bands per species as truths and a hand-written summary ([[Project/Water Temperature Targets|Water Temperature Targets]]), without changing the simulation.** Why: the fish model already has a sourced temperature response; a lettuce warm-water penalty and cooling energy need more evidence and Ajit's choice (Batch 014 C). Proposed by Claude.
+- **Add one concept, Water Temperature Control and Measurement.** Why: heating, cooling and sensor truths answer "how do I hold and check the range", a different question from the limits themselves. Proposed by Claude.
+
 ## 2026-12-02: Approval Batch 013 (oxygen and water quality)
 
 - **Approve Batch 013 as recommended.** Accepted: OWQ_0001, 0002, 0009, 0010, 0012, 0013, 0014, 0019, 0028, 0031, 0032 (C1); the other 22 OWQ truths stay candidates (C2); GRADE certainty as recorded (C3). Approved for scenario use: DO saturation and standard-atmosphere pressure (B1), the 0.50-1.12 kg O2/kg feed budget (B2), the field-transfer equation for reporting only (B3), the 0 m and 920 m site elevations and 27-29 °C water (B5). Not yet: oxygen balance as the cost basis for aeration electricity (B4). Decided by Ajit (16:53 Europe/Amsterdam).

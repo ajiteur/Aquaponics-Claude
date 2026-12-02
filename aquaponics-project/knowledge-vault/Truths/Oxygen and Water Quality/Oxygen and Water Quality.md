@@ -11,6 +11,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]]
 - [[Concepts/Suspended Solids|Suspended Solids]]
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]]
+- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]]
 
 ## Accepted truths (5)
 
@@ -20,7 +21,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0012 Fresh-water dissolved oxygen saturation follows the Benson & Krause|OWQ_0012]]: Fresh-water dissolved oxygen saturation follows the Benson & Krause equations adopted by USGS: 9.09, 8.26 and 7.56 mg/L at 20, 25 and 30 C at 1 atm, falling in proportion to (station pressure - water vapour pressure).
 - [[Truths/Oxygen and Water Quality/OWQ_0013 Dissolved oxygen saturation at altitude is about 90 percent of the|OWQ_0013]]: Dissolved oxygen saturation at altitude is about 90 percent of the sea-level value at 684 mm Hg (about 880 m) and 89 percent at 676 mm Hg (about 972 m); the standard atmosphere gives 90.8 kPa at 914 m.
 
-## Candidate truths (12)
+## Candidate truths (15)
 
 - [[Truths/Oxygen and Water Quality/OWQ_0003 In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen|OWQ_0003]]: In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen from about 7 to 3.4 mg/L cut daily gain from 0.032-0.034 to 0.014 g/day, and at 1.1-1.3 mg/L to 0.004-0.006 g/day, with FCR rising from 1.45 to 6.75.
 - [[Truths/Oxygen and Water Quality/OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across|OWQ_0004]]: Lettuce in floating rafts at 24 C showed no growth difference across root-zone dissolved oxygen from 2.1 to 16.8 mg/L, so its critical DO is below 2.1 mg/L; lettuce root respiration stopped near 78 umol/L (about 2.5 mg/L) at 23 C.
@@ -33,9 +34,12 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0023 Fish culture produces about 25 percent of the feed fed as dry|OWQ_0023]]: Fish culture produces about 25 percent of the feed fed as dry suspended solids (SRAC 453 says about half of eaten feed is excreted as solids, on a different basis).
 - [[Truths/Oxygen and Water Quality/OWQ_0024 Fish-culture guidance keeps suspended solids at or below about 15-40|OWQ_0024]]: Fish-culture guidance keeps suspended solids at or below about 15-40 mg/L (Alabaster & Lloyd up to 25, FIFAC under 15, Muir 20-40); tilapia reportedly grow well above 100 mg/L, but only anecdotally, and no numeric limit exists for plant roots.
 - [[Truths/Oxygen and Water Quality/OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for|OWQ_0033]]: Aquaponics guides give water temperature ranges of 22-32 C for warm-water fish, 16-30 C for hydroponic plants and 14-34 C for nitrifying bacteria, with 18-30 C as the compromise (NMSU: vegetables 21-24 C); no peer-reviewed root-zone optimum for lettuce or basil was found.
+- [[Truths/Oxygen and Water Quality/OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,|OWQ_0034]]: Nile tilapia die in cold water at about 10-12 C: FAO gives 11-12 C, SRAC 282 about 10 C, and a cold-tolerance trial found mean temperature at death of 10.1 and 9.0 C (range 13.6 down to 7.5 C), with fish under 5 g dying first.
+- [[Truths/Oxygen and Water Quality/OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C|OWQ_0035]]: Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C for fish acclimated at 25-26 C); a 4 C warmer acclimation raised CTmax by only 1.3-1.7 C, and abrupt transfer into 38-40 C killed fry and fingerlings within minutes to hours.
+- [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012]]: Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L.
 
-## Also relevant here (15)
+## Also relevant here (26)
 
 Filed under another topic, but tagged with this one too.
 
@@ -54,6 +58,17 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Nitrogen Cycle/OWQ_0029 Juvenile Nile tilapia held at 1000 mg per L NO3-N and 27.3 C showed|OWQ_0029]]: Juvenile Nile tilapia held at 1000 mg/L NO3-N and 27.3 C showed 62.5 percent survival and 29 percent lower growth rate, and the authors advise keeping nitrate below 500 mg/L NO3-N.
 - [[Truths/pH and Alkalinity/OWQ_0031 Extension guidance keeps alkalinity at 50-100 mg per L as CaCO3 or|OWQ_0031]]: Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032]]: Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture.
+- [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036]]: Nile tilapia stop feeding below about 17.2 C and feed less with more disease at 10-16 C; the FAO bioenergetic model puts feeding at about 1 percent of maximum at 18.7 C, and tilapia do not spawn below 20 C.
+- [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037]]: Nile tilapia grow best at about 27-32 C: SRAC 283 gives 29.4-31.1 C with growth about three times that at 22 C, the FAO bioenergetic model has its feeding optimum at 32.4 C (lower limit 18.7, upper 39.7 C), and a 26/28/30 C trial grew fish best at 30 C.
+- [[Truths/Fish Growth and Feed/OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest|OWQ_0038]]: In Streptococcus agalactiae challenges, tilapia mortality was highest at 33 C, then 30 C, with most fish at 25 C surviving; another challenge found the highest mortality at both 24 and 32 C, and cold-water diseases (columnaris, lymphocystis, haemorrhagic septicaemia) occur mostly below 20 C.
+- [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039]]: Lettuce in floating rafts grew best with 24 C pond water and 24 C air among 17, 24 and 31 C water treatments, and 24 C water still gave market-quality heads at 31/26 C day/night air.
+- [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040]]: In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C gave much better growth and fewer plant deaths than roots at ambient 23-40 C; roots at 15-25 C gave plants at least four times heavier than roots at 26-41 C.
+- [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041]]: In an LED plant factory with NFT, warming the water 3 C above air raised leaf lettuce shoot dry weight by 14-31 percent, with the best result at 27 C air and about 30 C water.
+- [[Truths/Plants and Light/OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root|OWQ_0042]]: Pythium aphanidermatum rots roots severely in hydroponics at root temperatures of about 23-27 C and above, while Pythium dissotocum also attacks in cool water.
+- [[Truths/Plants and Light/OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO|OWQ_0043]]: Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO aquaponics manual); bolting resistance varies widely by lettuce variety, from 0 percent to more than 50 percent in one field trial.
+- [[Truths/Plants and Light/OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C|OWQ_0045]]: Basil growth rose steadily with air temperature from 11 to about 29 C and dipped slightly at 35 C, with minimal growth and some cold damage at 11 C; extension advice is not to expose basil below 12 C.
+- [[Truths/Energy and Climate/OWQ_0047 A fish system in a Dutch greenhouse held water at 28 C within 0.2 C|OWQ_0047]]: A fish system in a Dutch greenhouse held water at 28 C within 0.2 C through a heat exchanger on the greenhouse heating network (residual geothermal heat), but drifted to 26-27.5 C in winter when 10-15 C make-up water came in, until the hot side was raised from 35 to 45 C.
+- [[Truths/Energy and Climate/OWQ_0048 In open-air NFT pipes at 30-46 C air (Pakistan), uncovered solution|OWQ_0048]]: In open-air NFT pipes at 30-46 C air (Pakistan), uncovered solution ran at 32-37 C and near 40 C seedlings died within a week; wrapping in wet jute lowered it by up to 5 C, and jute with a non-electric cooler by 3-8 C to 26-28 C.
 
 ## Related Notes
 

@@ -27,13 +27,14 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (8 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (5 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (3 truths)
-- [[Concepts/Water Temperature Limits|Water Temperature Limits]] (2 truths)
+- [[Concepts/Water Temperature Limits|Water Temperature Limits]] (15 truths)
+- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (5 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
 - [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (5 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (8 truths)
-- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (9 truths)
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (12 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (3 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
@@ -47,10 +48,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
 - [[Concepts/Site Climate Data|Site Climate Data]] (3 truths)
-- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (4 truths)
-- [[Concepts/Heating Systems|Heating Systems]] (4 truths)
-- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (2 truths)
-- [[Concepts/Energy Use|Energy Use]] (5 truths)
+- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
+- [[Concepts/Heating Systems|Heating Systems]] (6 truths)
+- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (4 truths)
+- [[Concepts/Energy Use|Energy Use]] (6 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -63,7 +64,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (5 truths)
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]] (7 truths)
-- [[Concepts/Greenhouse Structures|Greenhouse Structures]] (2 truths)
+- [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
 
