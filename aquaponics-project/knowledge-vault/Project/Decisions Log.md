@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Location factors hub
+
+- **Gather every "why the location matters" factor in one hand-written hub, [[Learnings/Location Factors|Location Factors]], linking existing truths rather than adding new ones.** Why: Ajit asked whether these factors are stored anywhere, and what extra equipment each forces. They were spread across six models and four topics. Asked by Ajit; built by Claude.
+- **Add no new wiring to the configurator in this pass.** Why: every factor with a model and data (heat, cooling, light, lamps, pH base, oxygen, power, water, VAT) is already wired. The rest (water heating, humidity, backup power, land, subsidies, Bengaluru radiation) has no model or no data, so it is listed as next steps instead. Proposed by Claude.
+- **Next steps are ordered by how much they would move cost per kg.** First Bengaluru radiation, then the water heat balance, then whether to cost aeration from the oxygen balance (Batch 013 B4). Proposed by Claude, for Ajit to pick.
+
 ## 2026-12-02: Approval Batch 013 (oxygen and water quality)
 
 - **Approve Batch 013 as recommended.** Accepted: OWQ_0001, 0002, 0009, 0010, 0012, 0013, 0014, 0019, 0028, 0031, 0032 (C1); the other 22 OWQ truths stay candidates (C2); GRADE certainty as recorded (C3). Approved for scenario use: DO saturation and standard-atmosphere pressure (B1), the 0.50-1.12 kg O2/kg feed budget (B2), the field-transfer equation for reporting only (B3), the 0 m and 920 m site elevations and 27-29 °C water (B5). Not yet: oxygen balance as the cost basis for aeration electricity (B4). Decided by Ajit (16:53 Europe/Amsterdam).

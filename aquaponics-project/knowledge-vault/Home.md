@@ -7,6 +7,7 @@
 - [[Truths/Truths|Truths]]: evidence-backed facts, one note each, filed by topic
 - [[Species/Species|Species]]: tilapia, basil and lettuce hubs
 - [[Markets/Markets|Markets]]: Netherlands and India hubs
+- [[Learnings/Location Factors|Location Factors]]: why the site matters, the equipment each local condition forces, and its cost per kg
 - [[Learnings/Learnings|Learnings]]: what the model shows, trade-offs, open questions
 - [[Learnings/Knowledge Coverage|Knowledge Coverage]]: which areas are growing, which are thin, and why
 - [[Inbox/Inbox|Inbox]]: drop anything here

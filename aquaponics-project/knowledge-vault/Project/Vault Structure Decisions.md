@@ -23,6 +23,18 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-02: Location Factors hub (hand-written)
+
+**What was done:** added `Learnings/Location Factors.md`, a hand-written cross-cut note with one row per site factor: why it matters, the equipment it forces, how it reaches cost per kg, and its gaps. It links the truths and concepts and does not copy their values. Linked from Home and the Learnings hub.
+
+**Why:** Ajit asked whether the location factors are stored anywhere. The evidence existed but was spread across Energy and Climate, Plants and Light, pH and Alkalinity, Oxygen and Water Quality, and the location inputs, and no note joined it to equipment and cost.
+
+**Alternatives rejected:** a new generated "Locations" hub type, or a `location_factor` tag in `src/truth_tags.py`. The Markets hubs already group truths by market, and a factor-by-factor view needs reasoning (equipment, cost path) that an exporter can't write. Also rejected: a new concept per factor, because most factors already have one (Site Climate Data, Source Water Alkalinity, Greenhouse Heat Demand, Daylight and DLI).
+
+**Mistakes to avoid:** the note quotes run results, so it goes stale when the runs change. It says which run each number came from; rerun and update it after a site-model or price change.
+
+**Future suggestions:** if a third market is added, turn the per-location inputs into one site-profile file and generate the factor table from it (trigger: a third location, or the hub table going stale twice).
+
 ## 2026-12-02: Five water-quality concepts (oxygen and water quality research)
 
 **Asked by:** Ajit approved the oxygen and water quality research step (the Knowledge Coverage note showed Oxygen and Water Quality as the thinnest topic).
