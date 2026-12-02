@@ -1,0 +1,307 @@
+{
+  "description": "Cost-lever facts (2026-12-02, cost-reduction pass): tariff category, feed replacement, airlifts and grower-forum practices. All candidates pending Ajit's review (Approval Batch 016).",
+  "facts": [
+    {
+      "fact_id": "CUT_0001",
+      "statement": "Karnataka's 2026-27 electricity tariff schedule lists aquaculture, prawn culture, hatcheries and green houses under LT-5 (industrial), at Rs 4.40 per kWh plus Rs 150 per HP per month; the cheaper LT-4(c) rate (Rs 3.45 per kWh) covers horticultural nurseries and plantations, not aquaculture.",
+      "domain": "operations",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "scope": "Karnataka, all ESCOMs (state-wide KERC schedule)",
+        "year_basis": "FY 2026-27, effective 2026-04-01"
+      },
+      "source_metadata": {
+        "source_id": "kerc_tariff_order_2026_27",
+        "section_id": "LT-4 and LT-5 applicability and rates",
+        "source_type": "official_regulation",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://hrecs.co.in/app/documents/TariffRates2026-27-28.pdf",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official KERC schedule, read from a copy published by a rural electric co-operative; the LT-5 rate line was beyond the readable part and is taken from the corroborating site.",
+        "confidence_reason": "Applicability list read verbatim from the KERC schedule; LT-5 energy rate Rs 4.40 matches an independent tariff site and the rate already in the location inputs (Batch 008).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kerc_tariff_order_2026_27",
+            "thediscombill_karnataka_2026_27"
+          ]
+        },
+        "cross_check_note": "The LT-4 note lets agricultural pump water also supply fish farms kept alongside agriculture; a stand-alone aquaponics unit reads as LT-5."
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "energy-climate"
+        ],
+        "concepts": [
+          "market-prices",
+          "energy-use"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, cost-lever pass 2026-12-02"
+      }
+    },
+    {
+      "fact_id": "CUT_0002",
+      "statement": "In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of their commercial ration plus fresh duckweed (Lemna minor) at 30% ate 33% less commercial feed with no significant difference in final weight; the authors report 23% lower feed cost per kg of fish.",
+      "domain": "fish_nutrition",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile, 21 g start",
+        "system_type": "recirculating tanks",
+        "duration_days": 48
+      },
+      "source_metadata": {
+        "source_id": "oliveira_2025_fresh_duckweed_tilapia",
+        "section_id": "results summary",
+        "source_type": "peer_reviewed_via_secondary_summary",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://aquahoy.com/duckweed-the-key-to-reducing-costs-in-tilapia/",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed study (Ciencia Animal Brasileira 2025), but the numbers were read from a trade-news summary, not the paper.",
+        "confidence_reason": "Short trial on juveniles; not a full grow-out to 500 g. The direction agrees with Tavares et al. 2008 (CUT_0003).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "oliveira_2025_fresh_duckweed_tilapia",
+            "tavares_2008_dried_duckweed_tilapia"
+          ]
+        },
+        "cross_check_note": "Both trials find no growth loss at partial replacement; the replacement share differs (30% fresh vs 50% dry)."
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "costs-economics"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, cost-lever pass 2026-12-02"
+      }
+    },
+    {
+      "fact_id": "CUT_0003",
+      "statement": "Dried duckweed replaced 50% (1:1 dry weight) of a 40% crude-protein commercial feed for Nile tilapia fingerlings (about 3 g) over 50 days in cages with no significant difference in final weight or specific growth rate; duckweed alone gave the poorest growth.",
+      "domain": "fish_nutrition",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "species": "Nile tilapia",
+        "life_stage": "fingerling, 3.2 g start",
+        "system_type": "net cages, 1 m3",
+        "duration_days": 50
+      },
+      "source_metadata": {
+        "source_id": "tavares_2008_dried_duckweed_tilapia",
+        "section_id": "abstract",
+        "source_type": "peer_reviewed",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://agris.fao.org/search/en/records/64736812e17b74d22254b48c",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal article (Biotemas 2008), abstract read.",
+        "confidence_reason": "Small trial (triplicate groups of 20 fish) on fingerlings only; corroborated in direction by Oliveira et al. 2025.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tavares_2008_dried_duckweed_tilapia",
+            "oliveira_2025_fresh_duckweed_tilapia"
+          ]
+        },
+        "cross_check_note": "No feed cost figure in this study."
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "costs-economics"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, cost-lever pass 2026-12-02"
+      }
+    },
+    {
+      "fact_id": "CUT_0004",
+      "statement": "Airlift pumps are more energy-efficient than centrifugal pumps in low-head recirculating systems and aerate as they lift; USDA-ARS and LSU guidance keeps the static lift back into the tank at no more than 30.5 cm with a submergence-to-lift ratio above 80%.",
+      "domain": "engineering",
+      "type": "design_rule",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system_type": "low-head recirculating aquaculture",
+        "scale": "3 m tank, 227 L/min test unit"
+      },
+      "source_metadata": {
+        "source_id": "pfeiffer_malone_2008_airlift",
+        "section_id": "article text",
+        "source_type": "trade_magazine_by_researchers",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://www.globalseafood.org/advocate/airlifts-combine-pumping-water-treatment-recirculation-systems/",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Global Aquaculture Advocate article by USDA-ARS and LSU researchers; no kWh per m3 figure given.",
+        "confidence_reason": "No energy number to run; a 2019 Aquacultural Engineering paper (Shallouf et al.) also claims 'substantial' energy savings without a figure in the abstract.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "pfeiffer_malone_2008_airlift",
+            "shallouf_2019_engineered_airlift"
+          ]
+        },
+        "cross_check_note": "Forum claims of 1,200 L/h on 5 W are disputed in the same thread (permies LEAP 2012)."
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate"
+        ],
+        "concepts": [
+          "pumps-aeration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, cost-lever pass 2026-12-02"
+      }
+    },
+    {
+      "fact_id": "CUT_0005",
+      "statement": "Hobby aquaponics growers on forums report small, low-head systems run on single pumps or airlifts of 5-30 W, sometimes from solar panels with batteries; the claimed savings (a 5 W airlift moving 1,200 L/h, a 3-5 year solar payback) are anecdotal and disputed in the same threads.",
+      "domain": "operations",
+      "type": "anecdote",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "scale": "hobby and backyard, 1-4 m3 tanks",
+        "system_type": "low-head media bed and raft"
+      },
+      "source_metadata": {
+        "source_id": "forum_permies_leap_2012",
+        "section_id": "thread",
+        "source_type": "forum",
+        "source_tier": "tier_3"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://permies.com/t/12615/Energy-Aquaponics-LEAP",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Forum anecdotes (Tier 3), 2012-2024, no measurements.",
+        "confidence_reason": "Practitioner claims, disputed (one poster calculates about 3% airlift efficiency); useful as ideas to test, not as numbers.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "forum_permies_leap_2012",
+            "forum_reddit_mitigating_power_cost_2024",
+            "forum_osE_low_energy_aquaponics_2012"
+          ]
+        },
+        "cross_check_note": "The three threads describe the same practices but no independent measurement."
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "energy-use"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, cost-lever pass 2026-12-02"
+      }
+    },
+    {
+      "fact_id": "CUT_0006",
+      "statement": "Aquaponics growers on forums describe cutting bought fish feed with duckweed, worms, black soldier fly larvae and garden scraps they grow themselves; none of the threads give a measured share of feed replaced.",
+      "domain": "fish_nutrition",
+      "type": "anecdote",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "scale": "hobby and backyard"
+      },
+      "source_metadata": {
+        "source_id": "forum_permies_homemade_fish_food_2013",
+        "section_id": "thread",
+        "source_type": "forum",
+        "source_tier": "tier_3"
+      },
+      "review_metadata": {
+        "reviewed_from": "https://permies.com/t/48578/experience-homemade-fish-food",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Forum anecdotes (Tier 3), no measurements.",
+        "confidence_reason": "Practice is widely described; the peer-reviewed duckweed trials (CUT_0002, CUT_0003) give the only numbers.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "forum_permies_homemade_fish_food_2013",
+            "forum_waldeneffect_2013"
+          ]
+        },
+        "cross_check_note": "One commenter says nearly everyone still buys commercial feed in bulk."
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "costs-economics"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, cost-lever pass 2026-12-02"
+      }
+    }
+  ]
+}
