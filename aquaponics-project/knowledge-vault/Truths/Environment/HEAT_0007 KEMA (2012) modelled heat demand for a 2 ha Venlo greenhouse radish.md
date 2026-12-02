@@ -8,6 +8,8 @@ source_id: "kema_2012_edepot_289335"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (Modelled, not measured; consultancy report hosted by WUR.)
 - Confidence: medium. Reason: Stated setpoints and house; not herbs; conflicts with KEMA 2009 (contradiction ticket UQ-012).
 - Corroboration: conflicting; `kema_2012_edepot_289335`, `kema_2009_edepot_289333`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

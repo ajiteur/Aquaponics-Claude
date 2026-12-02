@@ -2,12 +2,14 @@
 fact_id: "PROV_CORE_0001"
 domain: "water_chemistry"
 type: "definition"
-confidence: "high"
+confidence: "medium"
 status: "provisional"
 source_id: "nelson_pade_ph_blog"
-source_tier: null
+source_tier: "tier_3"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/provisional_core_candidates.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -28,10 +30,16 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_3
 - Source gate: conditional (source_conditional)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: medium. Reason: Tier 3 source. The compromise idea is corroborated by OSU (Tier 1), which gives 6.5 to 7.5 and 6.8 to 7.2; the exact 6.5 to 7.0 bounds are Tier 3 only (context split). Confidence lowered from high to medium on 2026-12-01.
+- Corroboration: corroborated; `osu_nitrification_media_bed_hla_6729`
+- Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

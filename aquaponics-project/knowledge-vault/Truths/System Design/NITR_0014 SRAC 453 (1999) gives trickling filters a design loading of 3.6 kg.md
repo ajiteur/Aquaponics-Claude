@@ -8,6 +8,8 @@ source_id: "srac_453_1999"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - system_design
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (University extension fact sheet; the TAN rate rests on unpublished data (Losordo).)
 - Confidence: medium. Reason: Design criterion, not a measurement; one edition; the 2013 edition does not restate it.
 - Corroboration: single_source; `srac_453_1999`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

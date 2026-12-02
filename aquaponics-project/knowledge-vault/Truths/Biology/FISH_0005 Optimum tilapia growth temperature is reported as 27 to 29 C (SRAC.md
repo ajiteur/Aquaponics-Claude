@@ -8,6 +8,8 @@ source_id: "srac_282"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -36,6 +38,10 @@ tags:
 - Source gate: trusted (SRAC and FAO.)
 - Confidence: medium. Reason: Sources overlap at 27 to 30 but differ at the top; kept as a context split.
 - Corroboration: conflicting; `srac_282`, `fao_tp_589`, `srac_283`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

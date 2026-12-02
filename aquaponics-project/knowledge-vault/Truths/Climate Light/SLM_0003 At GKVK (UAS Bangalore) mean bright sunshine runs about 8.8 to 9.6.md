@@ -8,6 +8,8 @@ source_id: "uas_bangalore_gkvk_normals"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/site_model_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - climate_light
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (University agromet station table; no authors or units printed, filename period differs from the row label.)
 - Confidence: medium. Reason: Station record, plausible values; units inferred. Not yet turned into radiation (would need Angstrom coefficients, not sourced).
 - Corroboration: single_source; `uas_bangalore_gkvk_normals`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

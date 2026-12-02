@@ -8,6 +8,8 @@ source_id: "solis_toapanta_fisher_gomez_2020_hortscience"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -38,6 +40,10 @@ tags:
 - Source gate: trusted (source level E3; inferred (arithmetic on printed fresh and dry mass); context partial)
 - Confidence: medium. Reason: Printed values from a peer-reviewed two-run study; the percentage is our arithmetic. Indoor plants at 21 C were about 9 percent.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

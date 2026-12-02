@@ -8,6 +8,8 @@ source_id: "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - operations
@@ -35,6 +37,12 @@ tags:
 - Source gate: conditional (E4 report by the system's developers; read from a third-party copy (tag2grow.org), not UVI-hosted.)
 - Confidence: medium. Reason: Direct number. Undated, and the cause of the loss (evaporation, transpiration, solids discharge) is not stated.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth NITR_0009 (medium confidence, Tier 1 corroborated)
+- Record: Approval Batch 002, approved as recommended (thread message 2026-11-26 01:33 Europe/Amsterdam)
 
 ## Related Notes
 

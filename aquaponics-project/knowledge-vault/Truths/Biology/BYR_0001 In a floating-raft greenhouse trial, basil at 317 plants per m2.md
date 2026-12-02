@@ -8,6 +8,8 @@ source_id: "ciriello_2021"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/basil_yield_response_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Peer-reviewed.)
 - Confidence: medium. Reason: Direction corroborated by Walters and Currey 2015 (DFT spacing trial); magnitude single source at baby-leaf densities.
 - Corroboration: corroborated; `ciriello_2021`, `walters_currey_2015_ashs`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth BYR_0001 (F1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

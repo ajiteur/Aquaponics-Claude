@@ -10,12 +10,35 @@
       "source_metadata": {
         "source_id": "osu_nitrification_media_bed_hla_6729",
         "section_id": "section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension; UVI dosed base routinely (PHB_0002), and nitrification consumes alkalinity (PHB_0001).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "rakocy_ista6_uvi_update",
+            "ebeling_timmons_bisogni_2006_aquaculture_257_346"
+          ]
+        },
+        "source_tier_reason": "Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.",
+        "cross_check_note": "Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH); canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T215615Z",
       "provisional_reason": "guideline_or_recommendation_language"
@@ -30,12 +53,34 @@
       "source_metadata": {
         "source_id": "osu_nitrification_media_bed_hla_6729",
         "section_id": "section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension; UVI dosed both Ca(OH)2 and KOH (PHB_0002), and the pH buffer research report cites UF and NMSU for the same two bases.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "rakocy_ista6_uvi_update"
+          ]
+        },
+        "source_tier_reason": "Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.",
+        "cross_check_note": "Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T215615Z",
       "provisional_reason": "guideline_or_recommendation_language"

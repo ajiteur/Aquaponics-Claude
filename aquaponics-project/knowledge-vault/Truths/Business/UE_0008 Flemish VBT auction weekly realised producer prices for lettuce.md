@@ -8,6 +8,8 @@ source_id: "vbt_landbouwcijfers_vlaanderen_weekly_prices"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/unit_economics_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -38,6 +40,11 @@ tags:
 - Source gate: conditional (official_statistics_but_text_extraction_scrambled_and_unit_not_printed)
 - Confidence: low. Reason: Official realised prices, but the text extraction was column-scrambled and the unit per product is not printed.
 - Corroboration: single_source
+- Cross-check: Far below US farm-gate lettuce prices used in Tokunaga et al. and Zappernick et al., as expected for an auction channel.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

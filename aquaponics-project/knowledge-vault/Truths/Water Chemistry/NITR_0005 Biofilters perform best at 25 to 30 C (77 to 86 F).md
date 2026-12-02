@@ -8,6 +8,8 @@ source_id: "srac_454_rakocy_masser_losordo_aquaponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -36,6 +38,10 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: University extension, generic statement.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

@@ -5,9 +5,11 @@ type: "dependency"
 confidence: "high"
 status: "accepted"
 source_id: "osu_nitrification_media_bed_hla_6729"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/atomic_facts_core.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -26,10 +28,17 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: high. Reason: Tier 1 extension; e-GRO (Tier 1) says micronutrient availability falls as pH rises, and Nelson and Pade (Tier 3) and the Basil corroboration report (Fe uptake inhibited above pH 6.5) agree. General statement, no pH bounds.
+- Corroboration: corroborated; `uky_egro_managing_micronutrients_hydroponics`, `nelson_pade_ph_blog`
+- Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
+- Cross-check: Checked against: e-GRO Alert 'Managing micronutrients in hydroponic culture' (University of Kentucky extension), https://greenhousehort.ca.uky.edu/sites/greenhousehort.ca.uky.edu/files/2022-03/Managinf%20Micronutrients%20in%20Hydroponic%20Culture.pdf (read 2026-12-01).
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
+
+## Approval
+
+- Accepted before approvals were recorded per truth: who and when are not recorded.
 
 ## Related Notes
 

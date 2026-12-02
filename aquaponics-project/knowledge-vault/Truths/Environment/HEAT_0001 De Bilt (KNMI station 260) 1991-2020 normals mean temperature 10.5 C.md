@@ -8,6 +8,8 @@ source_id: "knmi_klimtab_9120_260"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (Official KNMI normals.)
 - Confidence: high. Reason: Direct read; radiation column matched by position because PDF headers were garbled, totals fit.
 - Corroboration: single_source; `knmi_klimtab_9120_260`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

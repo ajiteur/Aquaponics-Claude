@@ -8,6 +8,8 @@ source_id: "tokunaga_2015_hawaii_aquaponics_economics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/unit_economics_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - business
@@ -37,6 +39,13 @@ tags:
 - Source gate: trusted (university_regional_aquaculture_center_report)
 - Confidence: medium. Reason: Representative model farm with a documented sensitivity analysis; USD 2012 prices.
 - Corroboration: corroborated; `heidemann_bailey_2015_uvi_economics`, `quagrainie_purdue_indiana_aquaponics`, `engle_2015_srac_5006`
+- Cross-check: Labour as the largest cost agrees with UVI (Heidemann and Bailey 2015) and Purdue (Quagrainie et al.).
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: truth UE_0002 (medium confidence, Tier 1-2 corroborated)
+- Record: Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)
 
 ## Related Notes
 

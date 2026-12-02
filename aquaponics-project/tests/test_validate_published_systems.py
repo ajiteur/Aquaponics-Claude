@@ -21,9 +21,14 @@ class ObservationRecordTests(unittest.TestCase):
                 self.assertIn(key, rec["review_metadata"], rec["system_id"])
             self.assertIn(rec["validation_split"], ("tuned_against", "held_out"))
 
-    def test_at_least_one_held_out_system(self):
+    def test_system_that_drove_a_change_is_tuned_against(self):
+        # Rule (2026-12-01): a held-out farm that drives a model change moves to tuned_against.
+        # Subramanian 2025 prompted the intake-limited fish structure, so the held-out set is
+        # empty until new farms are added.
         data = json.loads(vps.OBS_PATH.read_text(encoding="utf-8"))
-        self.assertTrue(any(r["validation_split"] == "held_out" for r in data["records"]))
+        rec = next(r for r in data["records"] if r["system_id"] == "subramanian_2025_al_ain_tilapia_lettuce")
+        self.assertEqual(rec["validation_split"], "tuned_against")
+        self.assertIn("Moved to tuned_against", rec["validation_split_note"])
 
 
 class MetricTests(unittest.TestCase):
@@ -74,14 +79,15 @@ class CommittedResultTests(unittest.TestCase):
         self.assertEqual(set(splits), {"tuned_against", "held_out"})
         self.assertEqual(sum(v["scored_metric_count"] for v in splits.values()), results["scored_metric_count"])
         self.assertEqual(sum(len(v["failures"]) for v in splits.values()), len(results["failures"]))
-        self.assertGreater(splits["held_out"]["scored_metric_count"], 0)
+        self.assertGreater(splits["held_out"]["scored_metric_count"], 0)  # Hadjeb and Solanki (2026-12-01)
 
-    def test_held_out_gain_uses_printed_intake(self):
+    def test_subramanian_gain_uses_printed_intake(self):
         data = json.loads(vps.OBS_PATH.read_text(encoding="utf-8"))
         rec = next(r for r in data["records"] if r["system_id"] == "subramanian_2025_al_ain_tilapia_lettuce")
         case = vps.subramanian_case(rec)
-        self.assertEqual(case["validation_split"], "held_out")
+        self.assertEqual(case["validation_split"], "tuned_against")
         self.assertEqual(len(case["metrics"]), 6)
+        self.assertIn("legacy_fcr_over_temperature", case["sensitivity"])
         gain60 = next(m for m in case["metrics"] if m["metric"].endswith("_60g_m2") and m["metric"].startswith("fish_gain"))
         self.assertAlmostEqual(gain60["observed"], 682.93)
 
@@ -113,11 +119,16 @@ class HeldOutWarmClimateAndBasilTests(unittest.TestCase):
             self.assertEqual(rec["validation_split"], "held_out", key)
             self.assertIn(rec["review_metadata"]["corroboration"]["status"], ("corroborated", "single_source", "conflicting"))
 
-    def test_ration_grow_out_fcr_is_default_at_full_temperature_factor(self):
+    def test_ration_grow_out_legacy_fcr_is_default_at_full_temperature_factor(self):
         model = vps.fish_growth.load_model()
-        end, fcr = vps.ration_grow_out(20.0, 30, 3.0, 30.0, model)
+        end, fcr = vps.ration_grow_out(20.0, 30, 3.0, 30.0, model, legacy=True)
         self.assertGreater(end, 20.0)
         self.assertAlmostEqual(fcr, model["feed_conversion_ratio"]["simulation_default"], places=6)
+        self.assertGreater(vps.ration_grow_out(20.0, 30, 3.0, 30.0, model)[0], 20.0)
+
+    def test_fish_cases_report_the_batch_003_rule_as_sensitivity(self):
+        case = vps.fish_ration_case(self.obs["solanki_2023_rohtak_gift_tilapia_clear_water"])
+        self.assertIn("fish_end_mean_g", case["sensitivity"]["legacy_batch_003_fcr_over_temperature"]["all"])
 
     def test_hadjeb_scores_only_the_low_density_treatment(self):
         case = vps.fish_ration_case(self.obs["hadjeb_2026_biskra_tilapia_lettuce_nft"])

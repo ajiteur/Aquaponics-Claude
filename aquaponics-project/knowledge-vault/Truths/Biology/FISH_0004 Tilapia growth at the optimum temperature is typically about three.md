@@ -8,6 +8,8 @@ source_id: "srac_283"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -34,6 +36,12 @@ tags:
 - Source gate: trusted (SRAC 283.)
 - Confidence: medium. Reason: A 2022 review gives about 30 percent of maximum at 20 to 22 C (secondary citation).
 - Corroboration: corroborated; `srac_283`, `abd_el_hack_2022`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth FISH_0004 (D1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

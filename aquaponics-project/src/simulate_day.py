@@ -353,16 +353,24 @@ def main():
     daily_feed_kg = total_biomass_kg * (feed_rate_pct / 100.0)
 
     if growth_model:
-        # Candidate (Batch 003): gain = feed x f_T / FCR. Water-quality stress is not applied (gap).
+        # Candidate: default structure is intake-limited with upkeep (2026-12-01, UQ-017/UQ-020);
+        # the Batch 003 rule (gain = feed x f_T / FCR) stays available as "fcr_over_temperature".
+        # Water-quality stress is not applied (gap). Uneaten feed still counts in the N load below.
         fcr = growth_model["feed_conversion_ratio"]["simulation_default"]
         fish_temperature_factor = fish_growth.temperature_factor(water_temp_c, growth_model)
-        fish_biomass_gain_kg = fish_growth.daily_gain_kg(daily_feed_kg, water_temp_c, growth_model, fcr)
-        fish_growth_basis = "tilapia_feed_fcr_temperature_candidate"
+        batch = fish_growth.batch_gain_kg(daily_feed_kg, fish_batch["count"], fish_batch["average_weight_g"],
+                                          water_temp_c, growth_model)
+        fish_biomass_gain_kg = batch["gain_kg"]
+        fish_feed_uneaten_kg = batch["uneaten_kg"]
+        fish_growth_basis = f"tilapia_{batch['structure']}_candidate"
+        if batch["structure"] == "intake_limited_maintenance":
+            fcr = growth_model["ration_response"]["marginal_fcr"]["simulation_default"]  # marginal, after upkeep
     else:
         fcr = feeding.get("feed_conversion_ratio") or 1.5
         fish_growth_efficiency = 0.8
         fish_temperature_factor = None
         fish_biomass_gain_kg = (daily_feed_kg / fcr) * fish_score * fish_growth_efficiency
+        fish_feed_uneaten_kg = None
         fish_growth_basis = "placeholder_fcr_x_fish_score_x_0.8"
 
     fish_batch["total_biomass_kg"] = round(fish_batch["total_biomass_kg"] + fish_biomass_gain_kg, 3)
@@ -599,6 +607,7 @@ def main():
         "fish_feed_rate_percent_body_weight": round(feed_rate_pct, 3),
         "fish_temperature_factor": None if fish_temperature_factor is None else round(fish_temperature_factor, 3),
         "fish_fcr_used": fcr,
+        "fish_feed_uneaten_kg": None if fish_feed_uneaten_kg is None else round(fish_feed_uneaten_kg, 3),
         "daily_plant_biomass_gain_g_per_plant": round(plant_growth_g, 3),
         "plant_score_relative_to_anchor": round(relative_plant_score, 3),
         "harvestable_cut_mass_g_per_plant": plant_crop.get("harvestable_cut_mass_g_per_plant"),

@@ -8,6 +8,8 @@ source_id: "santos_mareco_silva_2013"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Peer-reviewed measured trial.)
 - Confidence: medium. Reason: Direct table values; consistent in direction with Likongwe 1996 and Workagegn 2014; Azaza 2008 numbers not obtained.
 - Corroboration: corroborated; `santos_mareco_silva_2013`, `likongwe_1996`, `workagegn_2014`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth FISH_0009 (F1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

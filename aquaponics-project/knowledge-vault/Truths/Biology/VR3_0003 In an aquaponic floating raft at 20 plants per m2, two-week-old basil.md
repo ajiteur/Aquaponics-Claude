@@ -8,6 +8,8 @@ source_id: "modarelli_2023_plants"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -36,6 +38,12 @@ tags:
 - Source gate: trusted (Peer-reviewed (MDPI Plants).)
 - Confidence: medium. Reason: Direct table values, n = 3; per day the first cut is close to the second (0.92 vs 1.01 g/d, our arithmetic), but light fell between the cuts.
 - Corroboration: corroborated; `modarelli_2023_plants`, `corrado_2020_agronomy`, `rakocy_2004_tilapia_basil`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth VR3_0003 (C1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 005, approved as recommended (thread message 2026-11-26 16:21 Europe/Amsterdam)
 
 ## Related Notes
 

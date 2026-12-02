@@ -8,6 +8,8 @@ source_id: "iima_2009_11_04_sharan"
 source_tier: "tier_3"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (Working paper, not peer reviewed; wrong region.)
 - Confidence: low. Reason: Single source; text near the figure appears garbled.
 - Corroboration: single_source; `iima_2009_11_04_sharan`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

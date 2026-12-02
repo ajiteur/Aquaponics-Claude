@@ -8,6 +8,8 @@ source_id: "uvi_ista6_rakocy_2004"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (UVI developers' measured data.)
 - Confidence: high. Reason: Mean of 20 harvests; reproduced in SRAC 454 Table 1. The 5 t/yr design target is a different figure.
 - Corroboration: corroborated; `uvi_ista6_rakocy_2004`, `srac_454`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth FISH_0006 (D1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

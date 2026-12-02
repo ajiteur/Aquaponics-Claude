@@ -8,6 +8,8 @@ source_id: "cbi_2024_fresh_culinary_herbs"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/unit_economics_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -38,6 +40,11 @@ tags:
 - Source gate: conditional (government_backed_study_but_price_list_examples_from_march_2020)
 - Confidence: low. Reason: Government-backed market study, but price-list examples (not transactions) and more than 5 years old.
 - Corroboration: single_source
+- Cross-check: Same figures as the repo research pack; no current Dutch basil wholesale series found yet.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

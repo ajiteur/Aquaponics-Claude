@@ -8,6 +8,8 @@ source_id: "faust_logan_2018_dli_maps"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/site_model_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - climate_light
@@ -36,6 +38,10 @@ tags:
 - Source gate: conditional (Peer-reviewed but generic; not specific to modern Dutch glass with screens.)
 - Confidence: low. Reason: Two sources from one group agree on the band; no Dutch Venlo measurement was read, and diffuse glass may sit higher.
 - Corroboration: corroborated; `faust_logan_2018_dli_maps`, `runkle_faust_2018_gpn_dli`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 
