@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md OWQ_0034-0052 added 2026-12-02 from the water temperature ranges research. Batch 014 (2026-12-02): 4 accepted (B1), 15 remain candidates (B2). Report: data/sources/research_reports/markdown/Aquaponics water temperature ranges.md OWQ_0053-0056 added 2026-12-02 from the warm-water lettuce research Batch 015 (2026-12-02): OWQ_0054 accepted (A1), 3 remain candidates (A2). Report: data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
   "facts": [
     {
       "fact_id": "OWQ_0001",
@@ -2299,6 +2299,1648 @@
           "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
           "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
         }
+      }
+    },
+    {
+      "fact_id": "OWQ_0034",
+      "statement": "Nile tilapia die in cold water at about 10-12 C: FAO gives 11-12 C, SRAC 282 about 10 C, and a cold-tolerance trial found mean temperature at death of 10.1 and 9.0 C (range 13.6 down to 7.5 C), with fish under 5 g dying first.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "species fact sheets and a cold-tolerance trial"
+      },
+      "source_metadata": {
+        "source_id": "fao_nile_tilapia_fact_sheet_rakocy",
+        "source_type": "official_species_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "FAO Cultured Aquatic Species fact sheet (Rakocy), https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm; SRAC 282; Charo-Karisa et al., ISTA6, https://cales.arizona.edu/azaqua/ista/ista6/ista6web/pdf/030.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO and extension (Tier 1) plus a conference trial.",
+        "confidence_reason": "Three independent sources agree on about 10-12 C; the limit depends on size and prior acclimation. A point where fish died, not an operating range or fish safety.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_nile_tilapia_fact_sheet_rakocy",
+            "srac_282",
+            "charo_karisa_ista6_cold_tolerance"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B1: accepted as a truth"
+        }
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus"
+      }
+    },
+    {
+      "fact_id": "OWQ_0035",
+      "statement": "Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C for fish acclimated at 25-26 C); a 4 C warmer acclimation raised CTmax by only 1.3-1.7 C, and abrupt transfer into 38-40 C killed fry and fingerlings within minutes to hours.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "lab thermal tolerance tests"
+      },
+      "source_metadata": {
+        "source_id": "blasco_2020_jeb_218602",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Blasco et al. 2020, J Exp Biol, doi:10.1242/jeb.218602; Lapointe et al. 2018, Conservation Physiology, doi:10.1093/conphys/coy056; Leonard & Skov 2022 via Chakrabarty et al. 2025, doi:10.1155/jai/5475569; Panda et al. 2022 preprint, doi:10.21203/rs.3.rs-1728135/v1"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1), with a preprint and a secondary citation.",
+        "confidence_reason": "Values spread with method, acclimation and life stage (context split); one value read second-hand and one from a preprint; FAO's 42 C upper lethal limit sits above these.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "blasco_2020_jeb_218602",
+            "lapointe_2018_conphys_coy056",
+            "chakrabarty_2025_jai_5475569",
+            "panda_2022_preprint"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "temperature_c": "acclimation 25-26"
+      }
+    },
+    {
+      "fact_id": "OWQ_0036",
+      "statement": "Nile tilapia stop feeding below about 17.2 C and feed less with more disease at 10-16 C; the FAO bioenergetic model puts feeding at about 1 percent of maximum at 18.7 C, and tilapia do not spawn below 20 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "extension and bioenergetic model"
+      },
+      "source_metadata": {
+        "source_id": "srac_283",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "SRAC 283 Tilapia: Life History and Biology, https://www.srac.msstate.edu/pdfs/Fact%20Sheets/283%20Tilapia-%20Life%20History%20and%20Biology.pdf; FAO W5268E Annex 3, https://www.fao.org/4/W5268E/W5268E09.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Extension and FAO (Tier 1).",
+        "confidence_reason": "Extension sheet and FAO model agree within about 1.5 C on where feeding stops.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_283",
+            "fao_w5268e_bioenergetic_model"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B1: accepted as a truth"
+        }
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "water-temperature-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus"
+      }
+    },
+    {
+      "fact_id": "OWQ_0037",
+      "statement": "Nile tilapia grow best at about 27-32 C: SRAC 283 gives 29.4-31.1 C with growth about three times that at 22 C, the FAO bioenergetic model has its feeding optimum at 32.4 C (lower limit 18.7, upper 39.7 C), and a 26/28/30 C trial grew fish best at 30 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "extension, pond model and tank trial"
+      },
+      "source_metadata": {
+        "source_id": "srac_283",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "SRAC 283; FAO W5268E Annex 3; Hamed et al. 2024, BMC Vet Res, doi:10.1186/s12917-024-04366-4; SRAC 282 (27-29 C)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Extension, FAO and peer-reviewed (Tier 1).",
+        "confidence_reason": "Four sources overlap at about 27-32 C; SRAC 282 tank guidance (27-29 C, OWQ_0032) sits at the low end: context split by source, not a conflict. The FAO model was calibrated on ponds.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_283",
+            "fao_w5268e_bioenergetic_model",
+            "hamed_2024_bmc_vet_res",
+            "srac_282"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B1: accepted as a truth"
+        }
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "water-temperature-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus"
+      }
+    },
+    {
+      "fact_id": "OWQ_0038",
+      "statement": "In Streptococcus agalactiae challenges, tilapia mortality was highest at 33 C, then 30 C, with most fish at 25 C surviving; another challenge found the highest mortality at both 24 and 32 C, and cold-water diseases (columnaris, lymphocystis, haemorrhagic septicaemia) occur mostly below 20 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "lab bacterial challenge"
+      },
+      "source_metadata": {
+        "source_id": "rodkhum_2011_thai_j_vet_med_41",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Rodkhum et al. 2011, Thai J Vet Med 41(3), doi:10.56808/2985-1130.2314; Marcusso et al. 2015, Braz J Vet Res Anim Sci, doi:10.11606/issn.1678-4456.v52i1p57-62; SRAC 283"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1), abstracts only.",
+        "confidence_reason": "Two challenge studies read as abstracts disagree at the cool end; disease risk exists in both warm and cool water. Not a fish-safety claim.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "rodkhum_2011_thai_j_vet_med_41",
+            "marcusso_2015_bjvras_52_57",
+            "srac_283"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus"
+      }
+    },
+    {
+      "fact_id": "OWQ_0039",
+      "statement": "Lettuce in floating rafts grew best with 24 C pond water and 24 C air among 17, 24 and 31 C water treatments, and 24 C water still gave market-quality heads at 31/26 C day/night air.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "floating raft, growth chambers"
+      },
+      "source_metadata": {
+        "source_id": "thompson_1998_jashs_123_361",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Thompson, Langhans, Both & Albright 1998, J. Amer. Soc. Hort. Sci. 123(3):361-364"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One controlled raft trial (abstract read); Cornell's practice note (24/19 C air) is consistent. Butterhead 'Ostinata' only.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "thompson_1998_jashs_123_361",
+            "mattson_2016_gpn_cornell_leafy_greens"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "dwc_raft",
+        "temperature_c": "water 17, 24, 31"
+      }
+    },
+    {
+      "fact_id": "OWQ_0040",
+      "statement": "In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C gave much better growth and fewer plant deaths than roots at ambient 23-40 C; roots at 15-25 C gave plants at least four times heavier than roots at 26-41 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "aeroponic or hydroponic, tropical greenhouse"
+      },
+      "source_metadata": {
+        "source_id": "choong_2016_front_physiol_7_405",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Choong et al. 2016, Frontiers in Physiology, doi:10.3389/fphys.2016.00405; He, Lee & Dodd 2001; He & Lee 1998 (cited in Choong)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "Several studies by the same Singapore group agree; no cooling energy reported. Relevant to warm South Indian water.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "choong_2016_front_physiol_7_405",
+            "he_lee_dodd_2001"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B1: accepted as a truth"
+        }
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "location": "Singapore"
+      }
+    },
+    {
+      "fact_id": "OWQ_0041",
+      "statement": "In an LED plant factory with NFT, warming the water 3 C above air raised leaf lettuce shoot dry weight by 14-31 percent, with the best result at 27 C air and about 30 C water.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "NFT, LED plant factory"
+      },
+      "source_metadata": {
+        "source_id": "hayashi_2024_front_plant_sci_1352331",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Hayashi et al. 2024, Frontiers in Plant Science, doi:10.3389/fpls.2024.1352331"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One indoor study with steady air and light; disagrees with the tropical root-cooling results (fluctuating hot air): context split.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "hayashi_2024_front_plant_sci_1352331",
+            "choong_2016_front_physiol_7_405"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "nft",
+        "temperature_c": "air 17-30"
+      }
+    },
+    {
+      "fact_id": "OWQ_0042",
+      "statement": "Pythium aphanidermatum rots roots severely in hydroponics at root temperatures of about 23-27 C and above, while Pythium dissotocum also attacks in cool water.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponics, several crops"
+      },
+      "source_metadata": {
+        "source_id": "sutton_2006_summa_phytopathol_32",
+        "source_type": "peer_reviewed_review",
+        "source_tier": "tier_1",
+        "citation": "Sutton et al. 2006, Summa Phytopathologica 32(4), doi:10.1590/S0100-54052006000400001"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed review (Tier 1).",
+        "confidence_reason": "Peer-reviewed review based on other crops (not lettuce or basil specifically); no lettuce-specific threshold found.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "sutton_2006_summa_phytopathol_32"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      }
+    },
+    {
+      "fact_id": "OWQ_0043",
+      "statement": "Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO aquaponics manual); bolting resistance varies widely by lettuce variety, from 0 percent to more than 50 percent in one field trial.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "aquaponics guide; field trial"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp_589",
+        "source_type": "technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville et al. 2014, FAO TP 589; Sandoya et al. 2024, HortScience, doi:10.21273/HORTSCI17368-23"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO manual and peer-reviewed trial (Tier 1).",
+        "confidence_reason": "Guide value without a cited trial; the field trial shows the threshold depends on variety; no day-length trigger found.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_tp_589",
+            "sandoya_2024_hortscience_17368"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide range or few data points"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa"
+      }
+    },
+    {
+      "fact_id": "OWQ_0044",
+      "statement": "Lettuce air setpoints of about 24/19 C day/night at 50-70 percent humidity are recommended for controlled environments, while a growth-chamber note found yield greatest at 28-30 C air, falling steeply above 31 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "CEA"
+      },
+      "source_metadata": {
+        "source_id": "mattson_2016_gpn_cornell_leafy_greens",
+        "source_type": "trade_article_by_extension",
+        "source_tier": "tier_2",
+        "citation": "Mattson 2016, GPN / Cornell, https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/8/8824/files/2019/06/GPNOctober2016_LeafyGreens.pdf; USDA-ARS 2004 Maximising Hydroponic Lettuce Yields"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Extension-authored trade article and agency note, Tier 2.",
+        "confidence_reason": "Practice setpoints and one chamber note differ (light and CO2 conditions differ); air, not water, temperature.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "mattson_2016_gpn_cornell_leafy_greens",
+            "usda_ars_2004_hydroponic_lettuce_yields"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "energy-climate"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          },
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa"
+      }
+    },
+    {
+      "fact_id": "OWQ_0045",
+      "statement": "Basil growth rose steadily with air temperature from 11 to about 29 C and dipped slightly at 35 C, with minimal growth and some cold damage at 11 C; extension advice is not to expose basil below 12 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "growth chambers, air temperature"
+      },
+      "source_metadata": {
+        "source_id": "walters_2016_greenhouse_grower_basil",
+        "source_type": "trade_article_by_researcher",
+        "source_tier": "tier_2",
+        "citation": "Walters 2016, Greenhouse Grower (Iowa State growth-chamber work), https://www.greenhousegrower.com/?p=127051; CAFRE hydroponic leafy salads and herbs, https://www.cafre.ac.uk/wp-content/uploads/2020/12/Hydroponic-production-of-leafy-salads-and-herbs.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade article by the researcher and extension, Tier 2.",
+        "confidence_reason": "Trade summary of chamber work plus extension advice agree on the cold side; air temperature only, no basil root-zone data found.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "walters_2016_greenhouse_grower_basil",
+            "cafre_hydroponic_leafy_salads_herbs"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Ocimum basilicum",
+        "temperature_c": "air 11-35"
+      }
+    },
+    {
+      "fact_id": "OWQ_0046",
+      "statement": "Basil downy mildew sporulates at 10-25.6 C when humidity is above 85 percent with at least 7 hours of darkness, and its spores infect wet leaves within 4 hours at 5-28 C, so humidity and leaf wetness drive it more than temperature.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse"
+      },
+      "source_metadata": {
+        "source_id": "umass_basil_downy_mildew",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Wick & Dicklow, UMass Extension, Downy mildew of basil, https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/downy-mildew-of-basil"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension (Tier 1).",
+        "confidence_reason": "One extension fact sheet; values come from cited research not read here.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "umass_basil_downy_mildew"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "energy-climate"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Ocimum basilicum"
+      }
+    },
+    {
+      "fact_id": "OWQ_0047",
+      "statement": "A fish system in a Dutch greenhouse held water at 28 C within 0.2 C through a heat exchanger on the greenhouse heating network (residual geothermal heat), but drifted to 26-27.5 C in winter when 10-15 C make-up water came in, until the hot side was raised from 35 to 45 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS in a Dutch greenhouse"
+      },
+      "source_metadata": {
+        "source_id": "wur_wpr_1054_geofood",
+        "source_type": "research_institute_report",
+        "source_tier": "tier_2",
+        "citation": "Boedijn et al., Wageningen University & Research report WPR-1054 (GEOFOOD), https://edepot.wur.nl/546501"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Wageningen research report, Tier 2.",
+        "confidence_reason": "One measured Dutch case; no heat-pump COP or energy per kg fish given. Shows make-up water temperature drives heat demand.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "wur_wpr_1054_geofood"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "heating-systems",
+          "water-temperature-control"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "location": "Netherlands",
+        "temperature_c": "target 28"
+      }
+    },
+    {
+      "fact_id": "OWQ_0048",
+      "statement": "In open-air NFT pipes at 30-46 C air (Pakistan), uncovered solution ran at 32-37 C and near 40 C seedlings died within a week; wrapping in wet jute lowered it by up to 5 C, and jute with a non-electric cooler by 3-8 C to 26-28 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "open-air NFT"
+      },
+      "source_metadata": {
+        "source_id": "nisar_2024_front_plant_sci_1340641",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nisar et al. 2024, Frontiers in Plant Science, doi:10.3389/fpls.2024.1340641"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One study with an internal inconsistency (182 vs about 20 percent improvement from double jute); open-air, not a greenhouse.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nisar_2024_front_plant_sci_1340641"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "greenhouse-cooling",
+          "water-temperature-control"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "sources disagree or use different bases"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "system_type": "nft",
+        "location": "Pakistan"
+      }
+    },
+    {
+      "fact_id": "OWQ_0049",
+      "statement": "In a Georgia summer greenhouse, deep-water raft beds ran slightly warmer than NFT (28.8 vs 28.0 C) and used more pump and aeration energy per lettuce plant (0.974 vs 0.504 kWh).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "DWC vs NFT, greenhouse"
+      },
+      "source_metadata": {
+        "source_id": "hutchinson_2025_hortscience_18391",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Hutchinson et al. 2025, HortScience 60(4):601, doi:10.21273/HORTSCI18391-24"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One measured comparison; goes against the common belief that more water buffers heat better.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hutchinson_2025_hortscience_18391"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "components-design"
+        ],
+        "concepts": [
+          "energy-use",
+          "water-temperature-control"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "location": "Georgia, USA"
+      }
+    },
+    {
+      "fact_id": "OWQ_0050",
+      "statement": "Aquaculture water chillers should reach a coefficient of performance of about 3.5-4.5 (below 2 needs an engineer's check), and heat pumps heating water above 4; one badly matched chiller ran at COP 1.6 until half its compressor capacity was removed, after which it reached 3.5.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "aquaculture refrigeration"
+      },
+      "source_metadata": {
+        "source_id": "nickerson_2010_2011_gsa_chillers",
+        "source_type": "trade_article",
+        "source_tier": "tier_3",
+        "citation": "Nickerson 2010 and 2011, Global Aquaculture Advocate, https://www.globalseafood.org/advocate/avoid-water-chiller-errors/"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade magazine, Tier 3.",
+        "confidence_reason": "One engineer's trade experience, not a study.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nickerson_2010_2011_gsa_chillers"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "components-design"
+        ],
+        "concepts": [
+          "heating-systems",
+          "greenhouse-cooling",
+          "water-temperature-control"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract, summary or secondary citation, full methods not checked"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      }
+    },
+    {
+      "fact_id": "OWQ_0051",
+      "statement": "A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "sensors"
+      },
+      "source_metadata": {
+        "source_id": "ds18b20_datasheet",
+        "source_type": "manufacturer_datasheet_and_standard",
+        "source_tier": "tier_2",
+        "citation": "Maxim/ADI DS18B20 datasheet; JUMO Pt100 accuracy classes (IEC 60751), https://www.jumo.group/us/en/about-us/blog/pt100-accuracy-class"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Manufacturer datasheet and standard, Tier 2.",
+        "confidence_reason": "Manufacturer specs and a standard read via a manufacturer page; field drift is not included (a faulty sensor overshot the GEOFOOD target by about 0.8 C).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "ds18b20_datasheet",
+            "jumo_pt100_iec_60751"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "components-design"
+        ],
+        "concepts": [
+          "water-temperature-control"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      }
+    },
+    {
+      "fact_id": "OWQ_0052",
+      "statement": "A double plastic greenhouse cover keeps more than 30 percent more heat than a single layer, and air leaks can be up to 20 percent of total heat loss in older greenhouses.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse covers"
+      },
+      "source_metadata": {
+        "source_id": "srac_5008",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "SRAC 5008, https://www.srac.msstate.edu/pdfs/Fact%20Sheets/5008.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "water temperature ranges research notes (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension (Tier 1).",
+        "confidence_reason": "One extension sheet; air heat, not water heat.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "srac_5008"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "components-design"
+        ],
+        "concepts": [
+          "greenhouse-heat-demand",
+          "greenhouse-structures"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source, consistency not checkable"
+          },
+          {
+            "reason": "indirectness",
+            "note": "other species, system, scale or water than coupled tilapia aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 014)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
+          "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
+        }
+      }
+    },
+    {
+      "fact_id": "OWQ_0053",
+      "statement": "In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50 percent shade, solution chilled to about 22 C at night and up to 29 C briefly), lettuce cultivars differed widely: Starfighter bolted severely and gave 0 percent marketable heads in August, while Rex, Flandria, Frank, Green Butter, Muir and Red Oakleaf resisted bolting and gave 80-100 percent marketable heads.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "summer greenhouse NFT, two 4-5 week trials"
+      },
+      "source_metadata": {
+        "source_id": "hochmuth_2017_proc_fshs_130_94",
+        "source_type": "peer_reviewed_proceedings",
+        "source_tier": "tier_2",
+        "citation": "Hochmuth R, Simonne A, Laughlin W, Martin E, Parkell N, Guo J, Naccour R 2017. Yield, market quality, and bitterness of lettuce cultivars grown hydroponically in a North Florida greenhouse during the summer. Proc. Fla. State Hort. Soc. 130:94-99, https://svaec.ifas.ufl.edu/media/svaecifasufledu/docs/pdf/svreports/crops/leafygreens/FSHS-Summer-Lettuce-Production-and-Bitterness.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension research in a reviewed society proceedings (Tier 2).",
+        "confidence_reason": "One site, two trials, no unchilled or unshaded control, harvest dates conflict between text and table; FAO bolting at 26 C and above (OWQ_0043) agrees in direction. Cultivar availability in India not checked.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hochmuth_2017_proc_fshs_130_94"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Florida greenhouse with chilled solution, not an aquaponics loop"
+          },
+          {
+            "reason": "imprecision",
+            "note": "two trials, few plants per cultivar"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "nft",
+        "location": "Florida, USA"
+      }
+    },
+    {
+      "fact_id": "OWQ_0054",
+      "statement": "Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20 C but 40 percent at 25 C and 0 percent at 30 C and above in the dark; soaking 16 hours at 20 C before 35 C gave 97 percent, and seed primed 3 days at 15 C (PEG, -1.2 MPa) germinated 100 percent at 35 C against 4 percent unprimed.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "germination tests in the laboratory, cultivar Dark Green Boston"
+      },
+      "source_metadata": {
+        "source_id": "nascimento_2003_sci_agric_60_477",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nascimento WM 2003. Preventing thermoinhibition in a thermosensitive lettuce genotype by seed imbibition at low temperature. Scientia Agricola 60(3):477-480, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/774280/1/Preventing-thermoinhibition.pdf; UF/IFAS PROPG, Seed dormancy: thermodormancy, https://propg.ifas.ufl.edu/04-seeds/04-dormancy/13-seedsdormancy-thermodormancy.html"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1), with a university extension page (Tier 1) agreeing.",
+        "confidence_reason": "UF/IFAS extension independently says lettuce goes thermodormant above 25 C and that priming prevents it, but gives no numbers; one cultivar only, and some table values were hard to read in the PDF.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nascimento_2003_sci_agric_60_477",
+            "ufifas_propg_thermodormancy"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A1: accepted as a truth"
+        }
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one heat-sensitive cultivar; others differ"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "temperature_c": "20-35",
+        "life_stage": "seed"
+      }
+    },
+    {
+      "fact_id": "OWQ_0055",
+      "statement": "In deep-water-culture lettuce inoculated with Pythium ultimum, the root bacterium Pseudomonas strain IALR1619 raised shoot fresh weight by 29-42 percent (by cultivar) and in plates inhibited P. ultimum by 59 percent and P. dissotocum by 64 percent.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse DWC trials, cultivars Red Rosie and Cristabel"
+      },
+      "source_metadata": {
+        "source_id": "amaradasa_2024_plos_one_e0298514",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Amaradasa BS, Mei C, He Y, Chretien RL, Doss M, Durham T, Lowman S 2024. Biocontrol potential of endophytic Pseudomonas strain IALR1619 against two Pythium species in cucumber and hydroponic lettuce. PLoS ONE 19(2):e0298514, doi:10.1371/journal.pone.0298514"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One lab and a research strain that is not sold; solution temperature not reported; a later repeat gave only +18 percent. Shows biological control can work, not that a product will.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "amaradasa_2024_plos_one_e0298514"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one study, gains vary 18-45 percent between runs"
+          },
+          {
+            "reason": "indirectness",
+            "note": "research strain, temperature not reported"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "dwc_raft"
+      }
+    },
+    {
+      "fact_id": "OWQ_0056",
+      "statement": "A 1 HP split air conditioner converted to a chiller (evaporator coil in the tank) cooled 25 L of nutrient solution from 27.6 to 17 C in 18 minutes at about 32 C air in lowland Indonesia, with a measured COP of 4.02 (design 4.46); daily energy use was not reported.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tropical lowland hydroponic strawberry, 25 L reservoir, on-off control 17-19 C"
+      },
+      "source_metadata": {
+        "source_id": "fatwasauri_2026_jtep_14_162",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Fatwasauri I, Suhanto RN, Afadillah F 2026. Performance evaluation of a chiller system for nutrient solution temperature control in lowland tropical hydroponic strawberry cultivation. Jurnal Keteknikan Pertanian 14(1):162-177, doi:10.19028/jtep.014.1.162-177"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed national engineering journal (Tier 2).",
+        "confidence_reason": "The measured COP sits inside the 3.5-4.5 aquaculture chiller guide (OWQ_0050); one unit and a small tank, no kWh per day and only qualitative plant effects.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fatwasauri_2026_jtep_14_162",
+            "nickerson_2010_2011_gsa_chillers"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-control",
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "strawberry nutrient tank, not an aquaponics loop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 015)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 015, approved as recommended (project chat 2026-12-02 23:14 Europe/Amsterdam)",
+          "scope": "Approval Batch 015 A3: GRADE certainty as recorded"
+        }
+      },
+      "qualifiers": {
+        "system_type": "hydroponic_reservoir",
+        "location": "Indonesia",
+        "temperature_c": "17-32"
       }
     }
   ]

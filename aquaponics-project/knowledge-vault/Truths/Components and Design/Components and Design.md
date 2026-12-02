@@ -30,7 +30,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Components and Design/OWQ_0018 Recirculating tank design practice injects air no deeper than about|OWQ_0018]]: Recirculating tank design practice injects air no deeper than about 1.5 m to limit dissolved gas pressure, sizes aeration to replace all oxygen in 20-30 minutes at peak feeding with a 1.5 safety factor on the peak ration, and restores power or blowers within 20 minutes.
 - [[Truths/Components and Design/OWQ_0025 Solids capture differs widely by device the UVI clarifier removes|OWQ_0025]]: Solids capture differs widely by device: the UVI clarifier removes about 50 percent by design (netting tanks take the rest, keeping solids for mineralisation), a radial-flow settler removed 77.9 percent and a swirl separator 37.1 percent in a trout RAS, and a UVI-type raft trial found no TSS or yield difference between clarifier and swirl separator.
 
-## Also relevant here (4)
+## Also relevant here (8)
 
 Filed under another topic, but tagged with this one too.
 
@@ -38,6 +38,10 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Nitrogen Cycle/NITR_0013 FAO small-scale aquaponics guidance sizes a media-bed biofilter at 1|NITR_0013]]: FAO small-scale aquaponics guidance sizes a media-bed biofilter at 1 L of volcanic gravel (about 300 m2/m3) per g of daily feed, or 0.5 L of bioballs (about 600 m2/m3), as a minimum; limestone gravel has about 150 to 200 m2/m3, and larger gravel gives less surface.
 - [[Truths/Nitrogen Cycle/NITR_0014 SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg|NITR_0014]]: SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg feed per m3 of media per day for media generally below 330 m2/m3, with nitrification of about 90 g TAN/m3/day.
 - [[Truths/Oxygen and Water Quality/OWQ_0006 In an NFT lettuce trough fed at 7.0 mg per L dissolved oxygen, outlet|OWQ_0006]]: In an NFT lettuce trough fed at 7.0 mg/L dissolved oxygen, outlet DO fell to 4.10 mg/L at 1.0 L/min and to 5.08, 5.20 and 5.80 mg/L at 2.0, 2.5 and 3.0 L/min.
+- [[Truths/Energy and Climate/OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly|OWQ_0049]]: In a Georgia summer greenhouse, deep-water raft beds ran slightly warmer than NFT (28.8 vs 28.0 C) and used more pump and aeration energy per lettuce plant (0.974 vs 0.504 kWh).
+- [[Truths/Energy and Climate/OWQ_0050 Aquaculture water chillers should reach a coefficient of performance|OWQ_0050]]: Aquaculture water chillers should reach a coefficient of performance of about 3.5-4.5 (below 2 needs an engineer's check), and heat pumps heating water above 4; one badly matched chiller ran at COP 1.6 until half its compressor capacity was removed, after which it reached 3.5.
+- [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
+- [[Truths/Energy and Climate/OWQ_0052 A double plastic greenhouse cover keeps more than 30 percent more|OWQ_0052]]: A double plastic greenhouse cover keeps more than 30 percent more heat than a single layer, and air leaks can be up to 20 percent of total heat loss in older greenhouses.
 
 ## Related Notes
 
