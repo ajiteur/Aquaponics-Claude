@@ -6,6 +6,8 @@ Newest first. Each entry gives the decision, why, and who made it.
 
 - **Approve Batch 014 as recommended.** Accepted: OWQ_0034, 0036, 0037, 0040 (B1); the other 15 water temperature truths stay candidates (B2); GRADE certainty as recorded (B3). Decided by Ajit.
 - **Focus on a working base aquaponics unit first, and add factors slowly; it only counts if the base unit's economics break even or make a profit.** Land prices, power-cut frequency and state subsidy tables wait until a prototype of the whole system exists. Decided by Ajit.
+- **Record warm-water lettuce as problems, counter-measures and time frames ([[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]]), cheapest first, with 4 candidate truths and 3 temperature-logger catalog parts (Batch 015).** Why: Ajit's request; costs are listed only where sourced. Proposed by Claude.
+- **Add the concept Lettuce in Warm Water.** Why: seven truths now answer the same question. Proposed by Claude (tags need no approval).
 - **No lettuce warm-water yield penalty. Instead, list the problems warm water causes, the counter-measures for each, short-, medium- and long-term solutions with time frames, weighed by cost.** Asked by Ajit.
 
 ## 2026-12-02: Water temperature ranges

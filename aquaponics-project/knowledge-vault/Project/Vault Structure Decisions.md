@@ -23,6 +23,24 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-02: Lettuce in Warm Water concept and a hand-written plan note
+
+**Asked by:** Ajit (problems and fixes for warm-water lettuce instead of a yield penalty).
+
+**What was done:** concept Lettuce in Warm Water (home topic Plants and Light) on OWQ_0039, 0040, 0042, 0043 and the new OWQ_0053-0055; hand-written [[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]] that groups the fixes by time frame and cost; three temperature-logger parts in the component catalog (role `temperature_logger`).
+
+**Why:** seven truths now answer one question ("what goes wrong with lettuce in warm water, and what fixes it"), which is the concept rule.
+
+**Alternatives rejected:** a lettuce growth penalty in the simulation (Ajit asked for problems and fixes instead); folding these truths into Water Temperature Limits (that concept is about limits per species, not one crop's problems and fixes).
+
+**Mistakes made:** none found.
+
+**Future suggestions:** if a crop calendar (lettuce or basil by month) is added to the simulation, link it from this concept. Trigger: Ajit says yes to the Batch 015 question.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
+
+---
+
 ## 2026-12-02: Water temperature control concept and a hand-written targets note
 
 **Asked by:** Ajit (best growth and survival temperatures, how to reach and measure them).

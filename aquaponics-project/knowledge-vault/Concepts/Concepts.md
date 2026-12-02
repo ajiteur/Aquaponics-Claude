@@ -28,7 +28,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (5 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (3 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (15 truths)
-- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (5 truths)
+- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (6 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
@@ -39,6 +39,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
+- [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (7 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (10 truths)
 - [[Concepts/Planting Density|Planting Density]] (4 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (5 truths)
@@ -50,7 +51,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Site Climate Data|Site Climate Data]] (3 truths)
 - [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
 - [[Concepts/Heating Systems|Heating Systems]] (6 truths)
-- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (4 truths)
+- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (5 truths)
 - [[Concepts/Energy Use|Energy Use]] (6 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]

@@ -39,7 +39,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012]]: Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L.
 
-## Also relevant here (26)
+## Also relevant here (29)
 
 Filed under another topic, but tagged with this one too.
 
@@ -69,6 +69,9 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Plants and Light/OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C|OWQ_0045]]: Basil growth rose steadily with air temperature from 11 to about 29 C and dipped slightly at 35 C, with minimal growth and some cold damage at 11 C; extension advice is not to expose basil below 12 C.
 - [[Truths/Energy and Climate/OWQ_0047 A fish system in a Dutch greenhouse held water at 28 C within 0.2 C|OWQ_0047]]: A fish system in a Dutch greenhouse held water at 28 C within 0.2 C through a heat exchanger on the greenhouse heating network (residual geothermal heat), but drifted to 26-27.5 C in winter when 10-15 C make-up water came in, until the hot side was raised from 35 to 45 C.
 - [[Truths/Energy and Climate/OWQ_0048 In open-air NFT pipes at 30-46 C air (Pakistan), uncovered solution|OWQ_0048]]: In open-air NFT pipes at 30-46 C air (Pakistan), uncovered solution ran at 32-37 C and near 40 C seedlings died within a week; wrapping in wet jute lowered it by up to 5 C, and jute with a non-electric cooler by 3-8 C to 26-28 C.
+- [[Truths/Plants and Light/OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50|OWQ_0053]]: In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50 percent shade, solution chilled to about 22 C at night and up to 29 C briefly), lettuce cultivars differed widely: Starfighter bolted severely and gave 0 percent marketable heads in August, while Rex, Flandria, Frank, Green Butter, Muir and Red Oakleaf resisted bolting and gave 80-100 percent marketable heads.
+- [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055]]: In deep-water-culture lettuce inoculated with Pythium ultimum, the root bacterium Pseudomonas strain IALR1619 raised shoot fresh weight by 29-42 percent (by cultivar) and in plates inhibited P. ultimum by 59 percent and P. dissotocum by 64 percent.
+- [[Truths/Energy and Climate/OWQ_0056 A 1 HP split air conditioner converted to a chiller (evaporator coil|OWQ_0056]]: A 1 HP split air conditioner converted to a chiller (evaporator coil in the tank) cooled 25 L of nutrient solution from 27.6 to 17 C in 18 minutes at about 32 C air in lowland Indonesia, with a measured COP of 4.02 (design 4.46); daily energy use was not reported.
 
 ## Related Notes
 

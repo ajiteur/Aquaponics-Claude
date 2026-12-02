@@ -15,7 +15,7 @@ Basil root-zone temperature: no data found (gap).
 ## What it means per site (scenario reading, not validated)
 
 - **Netherlands:** the water must be heated for tilapia; 24 °C water suits lettuce but gives tilapia about half of full feeding (FAO model, derived), 26 °C about 80%. Make-up water at 10-15 °C in winter is what pulls a heated system down (GEOFOOD, Wageningen).
-- **Karnataka:** water at about 25-32 °C suits tilapia and basil; lettuce sits in its bolting and root-rot range there, so lettuce would need root-zone cooling (shading, wet jute wraps, insulation or a chiller). Warm water and the 920 m altitude also cut dissolved oxygen headroom (see the oxygen model).
+- **Karnataka:** water at about 25-32 °C suits tilapia and basil; lettuce sits in its bolting and root-rot range there, so lettuce would need root-zone cooling (shading, wet jute wraps, insulation or a chiller). Problems and fixes by time frame: [[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]]. Warm water and the 920 m altitude also cut dissolved oxygen headroom (see the oxygen model).
 
 ## How to reach the range
 

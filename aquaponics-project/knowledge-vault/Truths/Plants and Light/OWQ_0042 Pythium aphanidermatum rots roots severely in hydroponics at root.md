@@ -18,6 +18,7 @@ tags:
   - topic/plants-light
   - topic/oxygen-water-quality
   - concept/water-temperature-limits
+  - concept/warm-water-lettuce
   - species/lettuce
   - species/basil
 ---
@@ -57,5 +58,6 @@ tags:
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]]
+- [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]]
 - [[Species/Lettuce|Lettuce]]
 - [[Species/Basil|Basil]]

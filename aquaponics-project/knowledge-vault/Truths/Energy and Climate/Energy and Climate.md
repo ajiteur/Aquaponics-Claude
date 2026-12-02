@@ -21,7 +21,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Energy and Climate/HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on|HEAT_0005]]: One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on a lower heating value basis.
 - [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or|HEAT_0009]]: Naturally ventilated polyhouses in India typically have no heating or cooling devices; cooling is by opening side film, sprinkling and shade nets (ICAR, Bundelkhand). Fan-pad cooling is an optional item in NABARD's model project.
 
-## Candidate truths (14)
+## Candidate truths (15)
 
 - [[Truths/Energy and Climate/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008]]: An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of natural gas per m2 per year for heating (2015 Energiemonitor data and 2018 modern-greenhouse estimates).
 - [[Truths/Energy and Climate/HEAT_0001 De Bilt (KNMI station 260) 1991-2020 normals mean temperature 10.5 C|HEAT_0001]]: De Bilt (KNMI station 260) 1991-2020 normals: mean temperature 10.5 C for the year, 3.6 C in January and 18.3 C in July; global radiation about 3,648 MJ/m2 per year (364.8 kJ/cm2), from 54 MJ/m2 in December to 553 in July.
@@ -36,6 +36,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Energy and Climate/OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly|OWQ_0049]]: In a Georgia summer greenhouse, deep-water raft beds ran slightly warmer than NFT (28.8 vs 28.0 C) and used more pump and aeration energy per lettuce plant (0.974 vs 0.504 kWh).
 - [[Truths/Energy and Climate/OWQ_0050 Aquaculture water chillers should reach a coefficient of performance|OWQ_0050]]: Aquaculture water chillers should reach a coefficient of performance of about 3.5-4.5 (below 2 needs an engineer's check), and heat pumps heating water above 4; one badly matched chiller ran at COP 1.6 until half its compressor capacity was removed, after which it reached 3.5.
 - [[Truths/Energy and Climate/OWQ_0052 A double plastic greenhouse cover keeps more than 30 percent more|OWQ_0052]]: A double plastic greenhouse cover keeps more than 30 percent more heat than a single layer, and air leaks can be up to 20 percent of total heat loss in older greenhouses.
+- [[Truths/Energy and Climate/OWQ_0056 A 1 HP split air conditioner converted to a chiller (evaporator coil|OWQ_0056]]: A 1 HP split air conditioner converted to a chiller (evaporator coil in the tank) cooled 25 L of nutrient solution from 27.6 to 17 C in 18 minutes at about 32 C air in lowland Indonesia, with a measured COP of 4.02 (design 4.46); daily energy use was not reported.
 - [[Truths/Energy and Climate/UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per|UE_0011]]: Average energy use of Dutch greenhouse horticulture was 0.99 GJ per m2 in 2024 (temperature-corrected, provisional), across about 10,000 ha and all crop types.
 
 ## Also relevant here (8)

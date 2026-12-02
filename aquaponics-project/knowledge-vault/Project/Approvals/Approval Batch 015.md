@@ -1,0 +1,29 @@
+# Approval Batch 015
+
+Status: open, waiting for Ajit. Opened 2026-12-02 in the same PR as Batch 014 (water temperature), for the follow-up Ajit asked for: warm-water lettuce problems and counter-measures, and which temperature probe to use and what it costs. Nothing here changes the simulation.
+
+Evidence: `data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md`. Summary: [[Project/Warm Water Lettuce Plan|Warm Water Lettuce Plan]].
+
+## A. Truths (4 candidates)
+
+| # | Item | Recommendation |
+|---|---|---|
+| A1 | Accept OWQ_0054 (lettuce seed fails above about 25 °C; cool soaking or priming fixes it) | **Accept.** Peer-reviewed study plus UF/IFAS extension agree. |
+| A2 | Keep OWQ_0053 (heat-tolerant cultivars), OWQ_0055 (Pseudomonas against Pythium) and OWQ_0056 (chiller COP 4.02) as candidates | **Keep.** Single studies or indirect; usable as labelled ranges. |
+| A3 | GRADE certainty for the 4 as recorded | **Approve.** |
+
+## B. Catalog prices (scenario use)
+
+| # | Item | Recommendation |
+|---|---|---|
+| B1 | DIY water temperature logger (DS18B20 + ESP32): EUR 11.93 excl. BTW (NL), Rs 689 incl. GST (India) | **Approve for scenario use.** Retail listings (Tier 3), one seller per part; power supply and enclosure not priced. |
+| B2 | HOBO MX2201 sealed logger: EUR 93.60 excl. BTW (NL) | **Approve for scenario use.** EU retailer agrees with the maker's list price. |
+
+## C. Questions for Ajit (not blocking)
+
+- For a lettuce base unit in Karnataka, the cheapest route is lettuce in the cool months and basil in the hot months, with heat-tolerant seed and a logger. Should the simulation get a crop calendar (lettuce or basil by month) next?
+
+## Related Notes
+
+- [[Project/Approvals/Approvals|Approvals]]
+- [[Project/Decisions Log|Decisions Log]]
