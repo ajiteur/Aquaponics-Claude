@@ -350,7 +350,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_009",
+      "approval_batch": "pending_batch_010",
       "context": {
         "species": "Nile tilapia",
         "system": "fertilised and fed earthen ponds (Honduras), model calibration"
@@ -387,7 +387,7 @@
       "confidence": "low",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_009",
+      "approval_batch": "pending_batch_010",
       "context": {
         "species": "Nile tilapia, male GMT",
         "system": "200 L aquaria on one recirculation system, purified fat or starch diets"
@@ -420,7 +420,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_009",
+      "approval_batch": "pending_batch_010",
       "context": {
         "species": "Nile tilapia",
         "system": "lab tanks on recirculation, restricted feeding"

@@ -154,7 +154,7 @@
         "fcr_over_temperature"
       ],
       "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_009",
+      "approval_batch": "pending_batch_010",
       "added_utc": "2026-12-01",
       "reason": "Held-out validation (Subramanian 2025) and UQ-017/UQ-020: the legacy rule made cool water worsen conversion (FCR = 1.7 / f_T) and converted every gram of feed at one FCR. Sources on the mechanism put temperature on appetite and upkeep, not on how well eaten feed is converted (FAO W5268E bioenergetic model: temperature acts on consumption and fasting catabolism; Mirea 2013: FCR not worse at 20 and 24 C; Hamed 2024: no temperature effect on FCR at 26 to 30 C), and a fixed upkeep makes small rations convert worse (FAO W5268E; Schrama 2012; Konnert 2022).",
       "conflicting_evidence": "Workagegn 2014 (Tier 3 summary: poorest feed use at 24 C) and Azaza 2008 (via review: FCR better at 26 and 30 C than at 22 C) point the other way; kept in UQ-017.",
@@ -162,7 +162,7 @@
     },
     "ration_response": {
       "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_009",
+      "approval_batch": "pending_batch_010",
       "added_utc": "2026-12-01",
       "marginal_fcr": {
         "simulation_default": 1.5,
