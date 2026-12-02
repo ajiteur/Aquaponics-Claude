@@ -1,8 +1,8 @@
 # Growing methods compared to aquaponics
 
-Research report, 2026-12-02. Asked by Ajit: "Is there a newer and more efficient way of growing than aquaponics?"
+Research report, 2026-12-02. Asked by Ajit: "Is there a newer and more efficient way of growing than aquaponics?" Section 3.9 (the "pH swing" setup) was added the same day at Ajit's request.
 
-Status: evidence review. Numbers here come from the sources named next to them. Where a source gives no number, the cell says so; nothing is filled in by the reviewer. Cost comparisons are **not** given as cost per kg, because no source found prices the methods side by side on one basis. Candidate truths from this report are `GM_0001` to `GM_0010` in `data/knowledge/atomic_facts/growing_methods_facts.json`, all pending Ajit's review.
+Status: evidence review. Numbers here come from the sources named next to them. Where a source gives no number, the cell says so; nothing is filled in by the reviewer. Cost comparisons are **not** given as cost per kg, because no source found prices the methods side by side on one basis. Candidate truths from this report are `GM_0001` to `GM_0014` in `data/knowledge/atomic_facts/growing_methods_facts.json`, all pending Ajit's review.
 
 ## 1. Short answer
 
@@ -13,6 +13,7 @@ No method found is clearly "newer and more efficient" than aquaponics on every c
 - **Vertical farms / plant factories** use the most purchased energy per kg of lettuce of any option studied (Graamans et al. 2018), and most of the large, well-funded ones failed or went bankrupt in 2023-2025. Not a fit for a cost-first project.
 - **Aeroponics** has no consistent yield advantage: it won for arugula and lost for lettuce and strawberry in recent controlled comparisons.
 - **Substrate (soilless media with drip)** beat every water-culture system for strawberry by a wide margin. It matters later, when fruiting crops are added.
+- **A pH swing inside one loop** (CO2 lowers pH for the plants, a stripper raises it again before the fish) is chemically sound and borrows no net acid, but no aquaponics trial of it was found. It needs about 90% CO2 removal before the fish, which is more than one standard stripper pass, and it slows nitrification in the plant zone. A research candidate, not a design yet (section 3.9).
 - **Insect feed (black soldier fly larvae)** is not a growing method but a cost lever on the fish side: small trials replaced 50-75% of feed or fishmeal without measurable growth loss.
 
 **Verdict:** keep aquaponics as the project's direction, but stop treating it as the only configuration. Add two alternative configurations to the model: (1) the same unit with no fish (hydroponic baseline), and (2) decoupled aquaponics. Add BSF feed as a candidate feed swap. Do not model vertical farms or aeroponics now. Details and reasons in section 5.
@@ -108,6 +109,43 @@ No method found is clearly "newer and more efficient" than aquaponics on every c
 
 Not assessed with numbers in this pass. Searches found trials (bokashi and digestate-fed hydroponics), but none was read in full. Gap.
 
+### 3.9 pH swing inside one loop (Ajit's idea, added 2026-12-02)
+
+**The idea.** One water loop, three zones: water leaves the fish at about pH 7.5; CO2 is dissolved into it (or it passes an acid-releasing bed) to bring it to about 6.5 for the plants; on the way back it passes a CO2 stripper (degasser) and a shell or limestone bed to return to about 7.5 before the fish. Ajit asked whether a growth bed could change the pH; this is the version that could give each organism its own pH without splitting the loop.
+
+**Has it been tried?** No aquaponics trial or design of a full swing was found in this pass. Each piece is established on its own:
+
+- **CO2 sets pH at a given alkalinity, and stripping reverses it without using up alkalinity.** RAS course material: "no alkalinity is lost or gained across a device that only removes CO2"; at 100 mg/L alkalinity, equilibrium CO2 is about 70 mg/L at pH 6.5, 20 at pH 7.0 and 3 at pH 8.0 (Watten, Timmons, Vinci, Summerfelt & Piedrahita, ISTA7 RAS short course; Tier 2; already canon as OWQ_0022). So the acid in the swing is borrowed, not consumed: the same CO2 that lowers the pH leaves again in the stripper.
+- **Strippers remove only part of the CO2 per pass.** Degassers "are designed/operated in the range of 40% - 78% efficiency", and gas-to-liquid ratios above 5 add little removal; each gram of CO2 removed at GLR 5 costs about 26.0 kJ of heat, 91% of it as evaporation (Karimi, Eding, Aarnink, Groot Koerkamp & Verreth 2020, Aquacultural Engineering 88:102042, DOI 10.1016/j.aquaeng.2019.102042; Tier 1). The course example removes 66% in a 1 m packed tower at G:L 10. Removal falls from about 60% to about 20% when the stripping air holds 5,000 rather than 1,000 ppm CO2 (OWQ_0022).
+- **The pH compromise is real.** Texas A&M extension (Masabni & Sink, EHT-147, 2020; Tier 1): plants "prefer a pH less than 6.5", tilapia grow best at 7-8, nitrifiers have their optimum at about 7.0-8.0 and are inhibited at 6.0, so "a system pH of 7 is a compromise". The same guide keeps dissolved CO2 below 20 ppm for fish and says limestone or crushed coral buffers pH against acidification. It does not mention running different pH in different parts of a system.
+- **Root-zone carbon can help plants a little.** Dissolved bicarbonate at 1-5 mM raised hydroponic lettuce biomass by about 10% at pH 6.4, and root-zone CO2 at 1,500 ppm raised aeroponic lettuce shoot dry weight by about 20% (Leibar-Porcel, McAinsh & Dodd 2020, Acta Horticulturae 1273:93-100, DOI 10.17660/ActaHortic.2020.1273.13; Tier 2). pH there was held with HCl and NaOH, not with CO2.
+- **Hydroponics does not use CO2 for pH control in the sources read.** NASA's recirculating soybean system used nitric acid (Mackowiak et al. 1990), and the Lancaster study used HCl. No source on CO2 as a pH-control method for nutrient solutions was found.
+
+**What the numbers say (derived with the project's own carbonate model, `src/ph_buffer.py`, 26 °C, 100 mg/L alkalinity; arithmetic, not evidence):**
+
+| Step | Dissolved CO2 | pH |
+|---|---|---|
+| Fish water | 6.2 mg/L | 7.5 |
+| After CO2 dosing for the plants | 61.8 mg/L (add about 56 g CO2 per m³ passed) | 6.5 |
+| After one stripper pass at 66% | 21 mg/L | about 7.0 |
+| After two passes at 66% | 7.1 mg/L | about 7.4 |
+
+So getting back to 7.5 needs about 90% CO2 removal, which is above the 40-78% that one degasser delivers. One pass leaves about 21 mg/L at the fish, above the 20 ppm extension limit and in the range where a peer-reviewed study saw tilapia metabolism fall (PHB_0012). At Karimi's 26 kJ per g, stripping 56 g per m³ releases about 1.5 MJ (about 0.4 kWh) of heat per m³ of water passed, mostly as evaporation.
+
+**Feasibility, costs and risks:**
+
+- *Chemistry:* sound. The pH change is reversible and uses no net acid or base, unlike dosing acid then base.
+- *It does not remove the base demand.* Nitrification still consumes about 7 g alkalinity per g N (PHB_0001), so base or a shell bed is still needed; the swing only lets the plant zone sit lower than the fish zone.
+- *Nitrification moves.* The model counts the raft surface as nitrification capacity. At pH 6-6.5 nitrification runs several times slower (NITR_0004, PHB_0006), so a swing system needs its biofilter on the fish side, at high pH. That is a design change, not a tweak.
+- *Fish exposure if the stripper fails.* A blower stop would send CO2-rich water to the fish within one pass. It needs a CO2 or pH interlock that cuts the CO2 feed. (Described as a design need, not a safety claim.)
+- *Costs not priced:* CO2 gas (bottled, or from a greenhouse burner in the Netherlands), a second packed column or a taller one, blower power, and extra heat loss in a heated greenhouse. In a Dutch greenhouse the stripped CO2 could feed the crop's air enrichment, but enriched air strips worse (60% to 20%), so the stripper would need outside air.
+- *Shell or limestone bed:* confirmed as a buffer (TAMU). A bed placed in the CO2-rich low-pH leg should dissolve faster than one at fish pH, which would turn the swing into a passive alkalinity source; no dissolution rate was found in this pass, so this is untested reasoning.
+- *Acid-releasing bed instead of CO2:* no source found.
+
+**Against decoupled aquaponics:** decoupling gets the same pH split with a one-way valve and no stripping, but it has to buy fertiliser for the plant loop and discharge or treat that loop's water. The swing keeps one closed loop and no fertiliser, at the price of CO2 handling and an extra stripper.
+
+**Verdict for the swing:** a candidate configuration for research, behind the hydroponic baseline and decoupling. It can be screened cheaply in the model because the carbonate pH model already exists; the first step would be a report-only calculation (CO2 dose, stripper passes and heat per m³ for a site), with the nitrification capacity moved to the fish side.
+
 ## 4. Comparison table
 
 Ratings are the reviewer's reading of the sources above, not measurements. "—" means no source found in this pass.
@@ -121,6 +159,7 @@ Ratings are the reviewer's reading of the sources above, not measurements. "—"
 | Vertical farm | High per m² of floor | Highest (247 kWhe/kg DW lettuce) | Best (28-95% better than greenhouses) | Very high | Very high | No | Sector failures 2023-25 | Graamans 2018; AgFunder 2025 |
 | Substrate (drip) | +144% vs water culture for strawberry | Lowest pump hours | Higher ET per plant | — | Medium | No | Mature | Hutchinson 2025 |
 | Soil polyhouse (India) | — | Very low (no heating) | Highest of these | ₹1,572/m² (300 m² incl. drip) | Low | No | Mature | Meena 2022 |
+| pH swing (one loop, CO2 down, strip up) | Plant zone at its own pH; small root-zone carbon gain possible | CO2 supply + stripper blower; about 0.4 kWh heat per m³ stripped (derived) | Closed loop, but more evaporation in the stripper | Second stripper, CO2 dosing, interlock | High | Yes | Untested as a whole | Watten (OWQ_0022); Karimi 2020; TAMU EHT-147 |
 | BSF feed swap | n/a (fish side) | — | — | Larvae unit if grown on site | Medium | Lowers feed cost | Trials | Munguti 2024; Safrana 2025 |
 
 ## 5. Verdict and what it means for the project
@@ -128,9 +167,10 @@ Ratings are the reviewer's reading of the sources above, not measurements. "—"
 1. **No change of direction.** Nothing in the evidence shows a method that beats aquaponics on cost, energy, water and risk together. The best-funded "newer" method, the vertical farm, failed commercially at scale, mainly on energy and capital cost.
 2. **Add a hydroponic baseline configuration.** The same unit, same crop, no fish, mineral fertiliser bought instead of fish feed. Every aquaponics result should be shown beside it. This is the single most useful addition: it tells Ajit whether the fish loop pays for itself in a given market, which the published economics say it often does not. It reuses the existing raft/NFT, climate, lighting and labour parts; it needs a fertiliser price per market (missing today).
 3. **Add decoupled aquaponics as a second configuration.** It removes the pH compromise (UQ-019) and lets warm-water fish run beside cooler plant water. It needs prices for the extra sump, pump and nutrient dosing (missing today).
-4. **Add BSF meal as a candidate feed swap** in the catalog once a local price per market is found.
-5. **Do not model vertical farms or aeroponics now.** Revisit vertical farming only if a market has very cheap or own power. Both stay available as later configurator parts for the game path, where showing why they fail is itself useful.
-6. **For the game path:** the alternatives make good player choices because each has a clear trade-off (energy vs water vs capex vs risk), which suits a parts-and-trade-offs configurator.
+4. **Keep the pH swing as a research candidate** behind decoupling: screen it report-only with the existing carbonate model before any design work.
+5. **Add BSF meal as a candidate feed swap** in the catalog once a local price per market is found.
+6. **Do not model vertical farms or aeroponics now.** Revisit vertical farming only if a market has very cheap or own power. Both stay available as later configurator parts for the game path, where showing why they fail is itself useful.
+7. **For the game path:** the alternatives make good player choices because each has a clear trade-off (energy vs water vs capex vs risk), which suits a parts-and-trade-offs configurator.
 
 None of this is a claim of profitability, viability or safety. It is an evidence review for model design.
 
@@ -143,6 +183,7 @@ None of this is a claim of profitability, viability or safety. It is an evidence
 - Bioponics / organic hydroponics yields: not assessed.
 - BSF meal price in India or the Netherlands: not recorded.
 - Basil-specific aquaponics vs hydroponics effect size: not found.
+- pH swing: no aquaponics trial; no CO2 price; no dissolution rate for shells at pH 6.5; no source on CO2 as a pH-control method for nutrient solutions.
 
 ## 7. Sources
 
@@ -163,4 +204,9 @@ None of this is a claim of profitability, viability or safety. It is an evidence
 | Meena et al. 2022, J. Applied Horticulture, https://krishi.icar.gov.in/jspui/bitstream/123456789/80940/1/RL%20Meena%20et%20al%202022.pdf | 2 | Full |
 | Khan et al. 2023, Indian Horticulture, https://epubs.icar.org.in/index.php/IndHort/article/download/135859/49864/472768 | 3 (illustrative) | Full |
 | Munguti et al. 2024, Sustainable Agriculture Research, https://ageconsearch.umn.edu/record/348329/files/655eb3e85fbc3.pdf | 2 | Full |
+| Watten et al., CO2 stripping, ISTA7 RAS short course, https://ag.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/Workshop%20PP%20%20&%20Misc%20Papers%20Adobe%202006/8%20Gas%20Transfer/Degassing/CO2%20Control.pdf | 2 | Full |
+| Karimi et al. 2020, Aquacultural Engineering 88:102042, https://edepot.wur.nl/512961 | 1 | First ~55% verbatim |
+| Masabni & Sink 2020, Texas A&M EHT-147, https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2020/10/Water-Quality-In-Aquaponics-Sink-Masabni.pdf | 1 | Full |
+| Leibar-Porcel et al. 2020, Acta Horticulturae 1273, https://eprints.lancs.ac.uk/154187/1/Leibar_Porcel_et_al.2020._Acta_Horticulturae.pdf | 2 | Full |
+| Mackowiak et al. 1990, NASA CELSS '89, https://ntrs.nasa.gov/citations/19910022467 | 2 | Full |
 | Safrana et al. 2025, EJABF, https://ejabf.journals.ekb.eg/article_464615_6090176fc437a8eeb6d79690307d202c.pdf | 2/3 | Full |
