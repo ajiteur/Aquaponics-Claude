@@ -2,6 +2,27 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Reference game study and game design direction
+
+- **Use the shared game only as inspiration, and benchmark against its loop shape, not its numbers.** Why: it was never released (put on hold by its developer in 2019), has no player reviews, and its public description names only five water readings, fewer than our engine already models. See [[Project/Reference Game Study|Reference Game Study]]. Asked by Ajit; study by Claude.
+- **Propose an original design: real site, real parts, day-by-day running, problems with countermeasures, and a trust mark on every number.** The engine is never tuned for fun; difficulty comes from site, budget, goals and events. See [[Project/Game Design Proposal|Game Design Proposal]]. Proposed by Claude; waiting on Ajit's review.
+- **Write no game code yet. The suggested first step is a one-snapshot-per-day state contract for the engine.** Why: it serves both the game and the farm path. Proposed by Claude, for Ajit to pick.
+
+## 2026-12-02: Cost levers toward break-even
+
+- **Credit the fish as an opt-in sales offset, never inside counted cost.** The configurator reports net cost per kg of basil after fish sales on its own line. Why: the unit's 1,770 kg of tilapia a year was invisible to the break-even question; keeping counted cost unchanged keeps old results comparable. Proposed by Claude; approval in Batch 016 (B2).
+- **Rank levers in two groups, ready and conditional, and stack them.** Ready levers rest on approved models or prices; conditional ones need a test, a choice or an unpriced part. Why: a single "cheapest set" would hide which savings are still assumptions. Proposed by Claude.
+- **Keep aeration costed from the blower rating by default.** Why: Batch 013 B4 asked for shallow-airstone SAE or a measured aeration kWh first, and none was found; the oxygen balance also adds ₹74/kg in the Karnataka high case. Run as a conditional lever instead. Proposed by Claude, for Ajit to confirm (Batch 016 B4).
+- **Name transport, owner labour, land and packaging as "not counted yet" wherever break-even is shown; don't model transport now.** Why: Ajit pointed out that all costs so far exclude transportation; it belongs to the later logistics layer. Asked by Ajit.
+- **Show break-even as a function of fish price, not one number.** Why: Ajit has no live Bangalore tilapia price, and the online listings span ₹100-250. The farm-gate price is logged as UQ-024 to source from fisheries reports or buyer quotes. Asked by the coordinator after Ajit's answer.
+- **Treat grower-forum claims as Tier 3 anecdote and use a number only where a study agrees** (duckweed). Asked by Ajit; done by Claude.
+
+## 2026-12-02: Fish growth in cool and crowded water (UQ-021, UQ-022)
+
+- **Keep the cool-water appetite cap and f_T unchanged; record the evidence range (0.53 to 0.67 at 22 °C, full appetite by 25 to 27 °C) as sensitivity cases.** Why: measured satiation at the optimum is at or below the cap, and the one conflicting farm (Subramanian) fits once its feed is spread over the trial length the paper describes. Proposed by Claude, for Ajit in Approval Batch 017.
+- **Add a low-oxygen appetite factor (candidate, default on): full intake above 3 mg/L for fish up to 100 g and 5.5 mg/L from 200 g, falling below.** Why: three controlled trials agree that low DO cuts intake and that bigger fish need more oxygen. DO is a scenario input, so the rule is the same for every location. Proposed by Claude, for Ajit in Approval Batch 017.
+- **Add no crowding (stocking density) term.** Why: tank trials show crowding only at tens of kg/m3 (UVI grows well at about 60 kg/m3); the aquaponic trials that lose growth at 1.5 to 4.5 kg/m3 are a water-quality question, now UQ-023. Proposed by Claude.
+
 ## 2026-12-02: Location factors hub
 
 - **Gather every "why the location matters" factor in one hand-written hub, [[Learnings/Location Factors|Location Factors]], linking existing truths rather than adding new ones.** Why: Ajit asked whether these factors are stored anywhere, and what extra equipment each forces. They were spread across six models and four topics. Asked by Ajit; built by Claude.
@@ -159,6 +180,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Size backup power on the chosen pumps and aeration, trough walls on the liner geometry, and one meter or kit per system.** Lights use the maker's stated coverage; hours per day are a user setting because no source gives them. Any count or hours a user sets goes in `component_overrides` and is their own assumption. Proposed by Claude.
 - **A part role may be missing in one market only with a written reason.** Two are: heating in India (Indian polyhouses are not heated, HEAT_0009) and generators in India (the only listing looked like a placeholder). A test checks this. Proposed by Claude.
 - **Telangana's 2025-26 protected-cultivation table stays a gap.** The state site refuses connections from both the cloud and Ajit's PC. It needs a download from an Indian network or VPN. Recorded by Claude.
+
+## 2026-12-02: Growing methods compared to aquaponics
+
+- **Keep aquaponics as the project's direction.** No method found beats it on cost, energy, water and risk together. Vertical farms use the most purchased energy per kg (GM_0006) and most of the large ones failed in 2023-2025 (GM_0007); aeroponics has no consistent yield gain (GM_0008, GM_0009). Proposed by Claude; waiting on Ajit's review.
+- **Add a no-fish hydroponic baseline next to every aquaponics build.** Why: published yields are a little higher without fish unless the aquaponic water is supplemented (GM_0001), and the fish side usually loses money (GM_0002, GM_0003), so each market needs to show whether the fish loop pays for itself. Needs a fertiliser price per market first. Proposed by Claude; waiting on Ajit's review.
+- **Add decoupled aquaponics as a second configuration, and BSF larvae meal as a candidate feed swap.** Why: decoupling removes the one-pH compromise behind UQ-019 (GM_0004, GM_0005); BSF meal replaced 50-75% of feed without growth loss in small trials (GM_0010). Both wait for local prices. Proposed by Claude; waiting on Ajit's review.
+- **Add the concept "Growing Methods Compared".** Nine truths share the question "how does aquaponics compare with other ways of growing". Recorded in [[Project/Vault Structure Decisions|Vault Structure Decisions]]. Decided by Claude.
 
 ## 2026-11-26: Basil and gravel-bed validation fixes
 

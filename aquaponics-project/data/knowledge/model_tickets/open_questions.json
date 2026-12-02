@@ -223,8 +223,9 @@
       "evidence_still_needed": "A satiation-fed Nile tilapia trial at 20 to 26 C with printed feed intake (for example Azaza 2008 Tables, Mirea 2013 full text, Workagegn 2014 full report); the Subramanian PDF Tables 5 and 8 checked by hand.",
       "source_section": "Fish growth pass, 2026-12-01",
       "priority": "high",
-      "status": "open",
-      "decision": "Keep the appetite cap on by default (cautious). Decided by Ajit, 2026-12-02 (decision card). The ticket stays open for evidence on cool-water appetite; the no-cap case stays in the validation sensitivity block."
+      "status": "resolved_pending_user_review",
+      "decision": "Keep the appetite cap on by default (cautious). Decided by Ajit, 2026-12-02 (decision card). The ticket stays open for evidence on cool-water appetite; the no-cap case stays in the validation sensitivity block.",
+      "resolution_note": "2026-12-02 (UQ-021/UQ-022 pass, Approval Batch 017): keep the appetite cap and f_T as they are. Measured satiation at the optimum is at or below the cap (Tran-Duy satiation 16.0 g/kg^0.8/d at 28 C, 2.5 percent body weight at 100 g; Lei and Li 2000: 2.59 percent at 28 C, less at 22 C). Cool-water evidence brackets f_T at 22 C: Qiang 2014 SGR ratio 0.53 (lower), Santos 2013 0.67 (current), Xie 2011 intake flat from 25 to 34 C and Azaza 2008 26 = 30 C (higher near 25 C); both ends are now sensitivity cases in temperature_response.appetite_review_2026_12_02. Subramanian 2025, the only source above the cap, prints no trial length: over the derived 139 to 142 days its fish would have eaten satiation-at-28-C rations at 22 C; over the three 3-month phases the paper describes (about 274 days) the default model is within 25 percent on all three rations (+17, +6, -11 percent). The conflict is the trial length, not the cap. Still open in UQ-017: Likongwe 1996 (fixed ration, conversion worse at 24 C) and Mirea 2013 (no growth loss at 20 and 24 C)."
     },
     {
       "ticket_id": "UQ-022",
@@ -234,6 +235,27 @@
       "evidence_still_needed": "A Tier 1 or 2 tilapia growth response to DO (for example mg/L thresholds from a controlled trial or a bioenergetic model) and, separately, to stocking density at adequate DO.",
       "source_section": "Held-out validation, warm-climate and India farms, 2026-12-01",
       "priority": "medium",
+      "status": "resolved_pending_user_review",
+      "resolution_note": "2026-12-02 (Approval Batch 017): low DO now lowers intake capacity (growth_feed_model.oxygen_response, candidate): f_DO = 1 above the incipient DO (3 mg/L up to 100 g, 5.5 mg/L from 200 g; Tran-Duy 2012, corroborated by Tran-Duy 2008), 0.6 at 1.5 mg/L (Tsadik and Kutty 1987), 0 at 0.8 mg/L (assumed surface-breathing point, Obirikorang 2020). No crowding term: UVI grows well at about 60 kg/m3, and El-Cafsi 2013 shows only about 14 percent lower SGR between about 3 and 12 kg/m3 stocking (23.5 to 69 kg/m3 at the end). Hadjeb 2026 is still not explained: its DO (4.7 and 3.95 mg/L) is above the incipient DO for its 20 to 57 g fish, and 3 to 4.5 kg/m3 is far below tank crowding levels. Ani 2022 (aquaponics, 150 to 450 fish/m3) shows the same pattern with water quality falling. Moved to UQ-023."
+    },
+    {
+      "ticket_id": "UQ-023",
+      "topic": "tilapia_growth_loss_in_small_aquaponic_units_at_low_density",
+      "issue": "Two aquaponic trials lose a third to half of fish growth when stocking rises within a few kg/m3 (Hadjeb 2026: 57.2, 36.1 and 29.0 g at 1.5, 3.0 and 4.5 kg/m3, FCR 1.54 to 5.20; Ani 2022: 42.6, 32.0 and 25.2 g at 150, 300 and 450 fish/m3), with water quality falling. The model's DO factor does not explain it (DO above the incipient DO for fish under 100 g) and tank trials put crowding effects at tens of kg/m3.",
+      "why_unresolved": "The trials do not print un-ionised ammonia, nitrite or solids per treatment, and no sourced growth or appetite response to un-ionised ammonia or nitrite for Nile tilapia has been put into canon. FCR 5.2 also suggests feed offered was not eaten, which the printed ration ('up to 3 percent') cannot check.",
+      "evidence_still_needed": "A Tier 1 or 2 Nile tilapia growth or intake response to un-ionised ammonia and to nitrite (concentration thresholds from controlled trials); the Hadjeb and Ani full texts for per-treatment water quality and feed actually given.",
+      "source_section": "UQ-021/UQ-022 pass, 2026-12-02",
+      "priority": "medium",
+      "status": "open"
+    },
+    {
+      "ticket_id": "UQ-024",
+      "topic": "tilapia_farm_gate_sale_price_unknown",
+      "issue": "Break-even of the base unit hinges on the price the grower is paid for whole tilapia (about 1,770 kg a year from the 100 m2 unit). Karnataka: only online listings, Rs 100-250/kg (Satara wholesale, Bengaluru live bulk; Rs 320 retail kept out), candidate in Batch 016. Netherlands: no farm-gate price at all; only 2018 retail fillet prices and a 2025 export unit value. With basil at Rs 100/kg the Karnataka unit needs about Rs 79/kg for fish (mid case); the Dutch unit with lights and a heat pump needs about EUR 10/kg with basil at EUR 7.",
+      "why_unresolved": "Ajit has no live Bangalore price (2026-12-02). No official farm-gate series was found for Karnataka tilapia or for Dutch tilapia.",
+      "evidence_still_needed": "Karnataka: a state fisheries department or NFDB market price report, an FFDA or KVAFSU rate list, or two buyer quotes for 0.5 kg live tilapia. Netherlands: a buyer quote or a Dutch market report for whole fresh tilapia.",
+      "source_section": "Cost levers toward break-even, 2026-12-02 (runs/levers_basil_karnataka.json, levers_basil_nl.json)",
+      "priority": "high",
       "status": "open"
     }
   ]

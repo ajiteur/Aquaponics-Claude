@@ -13,6 +13,7 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Project/Feasibility Register|Feasibility Register]]: what the evidence supports building now (kept by the Gatekeeper)
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]: which model pieces are built
 - [[Project/Save Points|Save Points]]: tagged, known-good states of `main`
+- [[Project/Game Design Proposal|Game Design Proposal]]: the direction for our own original game, with the [[Project/Reference Game Study|Reference Game Study]] behind it
 
 ## Approvals
 

@@ -131,6 +131,15 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 **Lesson:** never track a file the app rewrites. Ship a template plus a copy step instead. A new shared setting goes in `obsidian-defaults/`, and people who already have the file run the script with `--force` to pick it up.
 
+## 2026-12-02: Concept "Growing Methods Compared"
+
+- **What was done:** added the concept `growing-methods` ("Growing Methods Compared", home topic System Basics) to `src/truth_tags.py`, and the fact-id prefix `GM` with main topic System Basics. Ten candidate truths (GM_0001 to GM_0010) were added; nine carry the concept. A hand-written summary is in [[Learnings/Growing Methods Compared|Growing Methods Compared]], linked from the Learnings hub.
+- **Why:** the comparison truths (aquaponics vs hydroponics, decoupled, vertical farms, aeroponics, substrate, insect feed) share one question no existing concept covers, which meets the "Add a concept" trigger (three or more truths) in the table below.
+- **Alternatives rejected:** a new topic (too broad for nine truths; the topic list is the vault's top level); spreading the truths over existing concepts only (Farm Economics Evidence, Energy Use) would hide the comparison.
+- **Mistakes made:** none found.
+- **Future suggestion:** split the concept into "hydroponic and decoupled options" and "other methods" if it passes about 25 truths.
+- **Sources consulted:** this record and the Decisions Log.
+
 ## 2026-12-02: Concept layer, hidden truths, evidence fields (this PR, after #57)
 
 **Asked by:** Ajit, after seeing the graph still too busy to navigate, and asking for a record of structural reasoning.

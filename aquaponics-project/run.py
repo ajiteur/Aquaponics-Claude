@@ -40,6 +40,7 @@ CONFIGURATOR_SCRIPT = PROJECT_ROOT / "scripts" / "configure_system.py"
 SWAPS_SCRIPT = PROJECT_ROOT / "scripts" / "compare_swaps.py"
 SENSITIVITY_SCRIPT = PROJECT_ROOT / "scripts" / "cost_sensitivity.py"
 LIGHTING_SCRIPT = PROJECT_ROOT / "scripts" / "lighting_sweep.py"
+LEVERS_SCRIPT = PROJECT_ROOT / "scripts" / "cost_levers.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -371,6 +372,27 @@ def run_lighting(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, sweep.summary_lines(result)
 
 
+def run_levers(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Rank cost-cutting levers and stack them (scripts/cost_levers.py)."""
+    levers = load_module(LEVERS_SCRIPT, "cost_levers")
+    try:
+        result = levers.run_levers(spec)
+    except levers.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "levers_result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    fields = ["rank", "lever_id", "group", "label", "change_low_cost", "change_mid", "change_high_cost",
+              "confidence", "source_tier", "new_gaps"]
+    with open(out_dir / "levers_ranking.csv", "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["estimate_status", "currency"] + fields, extrasaction="ignore")
+        writer.writeheader()
+        for row in result["levers"]:
+            a = row.get("alone") or {}
+            writer.writerow({"estimate_status": "scenario_estimate", "currency": result["currency_code"], **row,
+                             "change_low_cost": a.get("change_low_cost"), "change_mid": a.get("change_mid"),
+                             "change_high_cost": a.get("change_high_cost"), "new_gaps": ";".join(a.get("new_gaps", []))})
+    return result, levers.summary_lines(result)
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -403,9 +425,13 @@ def run(run_file: Path) -> int:
     if spec.get("lighting_sweep") is not None:
         _, li_lines = run_lighting(spec["lighting_sweep"], out_dir)
         lines += li_lines + [""]
-    if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity", "lighting_sweep")):
-        raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity' "
-                       "or 'lighting_sweep' block.")
+    if spec.get("levers_run") is not None:
+        _, lv_lines = run_levers(spec["levers_run"], out_dir)
+        lines += lv_lines + [""]
+    if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
+                                         "lighting_sweep", "levers_run")):
+        raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
+                       "'lighting_sweep' or 'levers_run' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

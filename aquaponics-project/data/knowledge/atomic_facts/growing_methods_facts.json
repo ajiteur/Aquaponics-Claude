@@ -1,0 +1,617 @@
+{
+  "description": "Atomic facts from the growing methods comparison (2026-12-02): aquaponics vs hydroponics, decoupled aquaponics, vertical farms, aeroponics, substrate and BSF feed. All candidates pending Ajit's review. Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Growing methods compared to aquaponics.md GM_0002 and GM_0003 add to the accepted UE_0010 and UE_0009 from the same sources rather than repeating them.",
+  "facts": [
+    {
+      "fact_id": "GM_0001",
+      "statement": "A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop yields lower on average than conventional hydroponics (log response ratio -0.19, 95% CI -0.43 to -0.067; about 17% lower when back-transformed by the reviewer), with nutrient supplementation of the aquaponic water raising relative yield and lettuce doing relatively better than other crops.",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "aquaponics vs conventional hydroponics, mostly coupled systems"
+      },
+      "source_metadata": {
+        "source_id": "ayipio_2019_sustainability_11_6511",
+        "source_type": "peer_reviewed_meta_analysis",
+        "source_tier": "tier_1",
+        "citation": "Ayipio, Wells, McQuilling & Wilson 2019, Sustainability 11(22):6511, DOI 10.3390/su11226511, https://www.mdpi.com/2071-1050/11/22/6511"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed meta-analysis, Tier 1.",
+        "confidence_reason": "Unweighted meta-analysis with I2 = 100% heterogeneity; the paper calls the difference not significant although the CI excludes zero. Direction agrees with SRAC 5006 (hydroponics may be more profitable) and Kloas 2015 (decoupled reaches hydroponic efficiency).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ayipio_2019_sustainability_11_6511",
+            "engle_2015_srac_5006",
+            "kloas_2015_aei_7_179"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "plants-light"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "I2 = 100% between studies"
+          },
+          {
+            "reason": "imprecision",
+            "note": "wide confidence interval; percentage back-transformed by the reviewer"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0002",
+      "statement": "SRAC 5006 states that, considering only profitability, hydroponic production of vegetables may be more profitable than aquaponics, and that labour was 46% of total operating costs (40% of total annual costs) in the one study based on commercial operations (Tokunaga et al. 2015); it complements UE_0010, which records that the fish portion was often not profitable.",
+      "domain": "economics",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "US aquaponics economic studies"
+      },
+      "source_metadata": {
+        "source_id": "engle_2015_srac_5006",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Engle, Economics of Aquaponics, SRAC Publication 5006 (2015), https://pods.okstate.edu/fact-sheets/SRAC-5006pod.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official extension fact sheet (SRAC), Tier 1.",
+        "confidence_reason": "Review of a handful of US budgets, mostly hypothetical; agrees with Love et al. 2015 (31% profitable) and Greenfeld et al. 2019 (contradictory profitability evidence).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "engle_2015_srac_5006",
+            "love_2015_commercial_aquaponics_survey",
+            "greenfeld_2019_raq_11_848"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "system-basics"
+        ],
+        "concepts": [
+          "farm-economics-evidence",
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "US budgets, mostly hypothetical; one commercial study"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0003",
+      "statement": "In the Love et al. 2015 international survey of aquaponics respondents who sold products or services, 31% reported that their operation was profitable in the previous 12 months and 55% expected to be profitable in the next 12 months; it adds the headline share to UE_0009, which records the factors linked to profit.",
+      "domain": "economics",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "self-selected survey, 81% US respondents"
+      },
+      "source_metadata": {
+        "source_id": "love_2015_commercial_aquaponics_survey",
+        "source_type": "peer_reviewed_survey",
+        "source_tier": "tier_2",
+        "citation": "Love et al. 2015, Commercial aquaponics production and profitability: findings from an international survey, Aquaculture; read via https://clf.jhsph.edu/publications/commercial-aquaponics-production-and-profitability-findings-international-survey and https://thefishsite.com/articles/commercial-aquaponics-production-and-profitability"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed paper, but the 31% was read through a secondary summary (The Fish Site), so graded Tier 2.",
+        "confidence_reason": "Self-selected respondents, mostly hobby-scale; percentage from a secondary summary. Direction agrees with SRAC 5006.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "love_2015_commercial_aquaponics_survey",
+            "engle_2015_srac_5006"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "farm-economics-evidence"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "self-selected, mostly small US operations"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "figure read from a secondary summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0004",
+      "statement": "Decoupled (double-recirculation) aquaponics runs a fish RAS and a hydroponic loop connected by a one-way valve, so each loop holds its own water quality; a tilapia-tomato prototype gave tilapia productivity similar to a single RAS and tomato production with the potential for efficiency similar to conventional hydroponics, and water use was cut by condensing plant transpiration back into the RAS.",
+      "domain": "system_design",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "decoupled aquaponics prototype, tilapia + tomato"
+      },
+      "source_metadata": {
+        "source_id": "kloas_2015_aei_7_179",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Kloas et al. 2015, A new concept for aquaponic systems..., Aquaculture Environment Interactions 7:179-192, DOI 10.3354/aei00146, https://int-res.com/abstracts/aei/v7/n2/p179-192"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal, Tier 1 (abstract read).",
+        "confidence_reason": "Abstract gives no numbers; NMSU H-173 restates the design and cites a 36% higher fruit yield than coupled, which was not found in the abstract.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kloas_2015_aei_7_179",
+            "nmsu_h173_2019"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "components-design"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "no numbers in the part read"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0005",
+      "statement": "Extension guidance on decoupled aquaponics states that holding optimal water quality for fish, bacteria and plants in one loop is not possible, that decoupling allows separate pH and nutrients, independent shutdown and disinfection of the plant loop, and pairing cold-water fish with warm-water crops, but that decoupled systems need greater capital investment, space, technical expertise and management, and that single-loop systems are probably more appropriate at small scale.",
+      "domain": "system_design",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "single-loop vs decoupled aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "nmsu_h173_2019",
+        "source_type": "extension_guide",
+        "source_tier": "tier_1",
+        "citation": "Sallenave & Shultz 2019, Decoupled Aquaponics: A Comparison to Single-loop Aquaponics, NMSU Guide H-173, https://pubs.nmsu.edu/_h/H173/"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension guide, Tier 1.",
+        "confidence_reason": "Qualitative only (no cost figures); consistent with Kloas 2015 and Ayipio 2019 (supplementation raises yield).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nmsu_h173_2019",
+            "kloas_2015_aei_7_179"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "components-design"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "qualitative, no cost or yield numbers"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0006",
+      "statement": "A climate-model comparison estimated purchased energy to produce 1 kg dry weight of lettuce at 247 kWhe in a plant factory (vertical farm) against 70 kWhe in a Netherlands greenhouse, 111 in the UAE and 182 and 211 in Sweden (with and without supplementary lighting), while the plant factory used water, CO2 and land more efficiently.",
+      "domain": "energy",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "modelled plant factory vs greenhouses, lettuce"
+      },
+      "source_metadata": {
+        "source_id": "graamans_2018_agsy_160_31",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Graamans et al. 2018, Plant factories versus greenhouses: comparison of resource use efficiency, Agricultural Systems 160:31-43, DOI 10.1016/j.agsy.2017.11.003, https://repository.tudelft.nl/record/uuid:52d3a62e-2bd6-440e-ac96-fb81645670d1"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal, Tier 1 (abstract read).",
+        "confidence_reason": "Modelled, not measured; dry weight basis. The TU Delft project page confirms vertical farms need more energy for lettuce than greenhouses with natural light. Water, CO2 and land figures not read.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "graamans_2018_agsy_160_31"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "system-basics"
+        ],
+        "concepts": [
+          "energy-use",
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "modelled climate scenarios, not measured farms"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0007",
+      "statement": "Several large, venture-funded vertical farming companies failed or restructured in 2023-2025: Infarm went insolvent in its main European markets in 2023, AeroFarms filed for Chapter 11 in June 2023 (emerging in September 2023), Bowery Farming ceased operations in November 2024 after raising over $700 million, and Plenty filed for bankruptcy on 24 March 2025 after raising nearly $1 billion; reported causes include rising energy prices and interest rates, unsustainable expenses, slow ramp-up and plant disease.",
+      "domain": "economics",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "indoor vertical farms (US and Europe)"
+      },
+      "source_metadata": {
+        "source_id": "agfundernews_2025_vertical_farming_progress",
+        "source_type": "news_article",
+        "source_tier": "tier_3",
+        "citation": "AgFunderNews 13 Feb 2025, https://agfundernews.com/progress-report-where-are-vertical-farmings-biggest-leafy-green-growers-now; TechCrunch 24 Mar 2025, https://techcrunch.com/2025/03/24/vertical-farming-company-plenty-files-for-bankruptcy-after-raising-nearly-1b/; Ambrook/Offrange 12 Nov 2023, https://ambrook.com/research/supply-chain/vertical-farms-venture-capital-chapter-11"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade and tech news, Tier 3, but three independent outlets agree on the events.",
+        "confidence_reason": "Events corroborated across three outlets; funding totals differ between outlets and causes are reported, not audited.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "agfundernews_2025_vertical_farming_progress",
+            "techcrunch_2025_plenty_bankruptcy",
+            "ambrook_2023_indoor_ag_reckoning"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "system-basics"
+        ],
+        "concepts": [
+          "farm-economics-evidence",
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "news reporting, not audited accounts"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "funding totals differ between outlets"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0008",
+      "statement": "In a 28-day greenhouse comparison of DWC, NFT, vertical tower and aeroponic systems, lettuce grew best in DWC or NFT (fresh biomass 30% higher in DWC than the vertical tower), while arugula grew best in aeroponics (fresh biomass 48% higher in the recirculating systems than DWC); the DWC system's 200 W continuous air pump drove its energy penalty against 36-48 W pumps for the others.",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse hydroponic systems, Georgia USA, Jun-Jul 2023"
+      },
+      "source_metadata": {
+        "source_id": "hortsci_2025_60_601_arugula_lettuce",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Arugula and Lettuce Responses to Greenhouse Hydroponic Systems: An Analysis of Yield and Resource Use Efficiencies, HortScience 60(4):601 (2025), https://journals.ashs.org/view/journals/hortsci/60/4/article-p601.xml (authors and DOI not recorded)"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (ASHS), Tier 1.",
+        "confidence_reason": "One 28-day trial; agrees with Hutchinson 2025 that aeroponics has no consistent yield advantage.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "hortsci_2025_60_601_arugula_lettuce",
+            "hutchinson_2025_fpls_16_1469430"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "components-design"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "single short trial, one cultivar per crop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0009",
+      "statement": "In a 129-day strawberry trial, a substrate (perlite/peat, drip) system gave 144% higher yield than three water-culture systems (NFT, vertical tower, aeroponics), and aeroponic yield was not significantly different from the vertical or NFT systems.",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse hydroponic systems, strawberry"
+      },
+      "source_metadata": {
+        "source_id": "hutchinson_2025_fpls_16_1469430",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Hutchinson, Nguyen, Rubio Ames, Nemali & Ferrarezi 2025, Substrate system outperforms water-culture systems for hydroponic strawberry production, Frontiers in Plant Science 16:1469430, DOI 10.3389/fpls.2025.1469430"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal, Tier 1.",
+        "confidence_reason": "Single trial, fruiting crop only; consistent with HortScience 2025 on aeroponics showing no general yield advantage.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hutchinson_2025_fpls_16_1469430"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "components-design"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "strawberry, not the project's crops"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "single source"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0010",
+      "statement": "In tilapia feeding trials, replacing 25-75% of fishmeal protein with black soldier fly larvae meal (26 weeks, cages, Kenya) and replacing up to 75% of a commercial feed with BSF larvae meal (42 days, tanks, Sri Lanka) gave no significant difference in growth from the control, while 100% replacement of the commercial feed reduced growth; the Sri Lanka study calculated a feed cost saving of LKR 150 per kg at 75% substitution (commercial feed LKR 600/kg, BSF meal LKR 400/kg).",
+      "domain": "fish_feed",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "cage and tank culture"
+      },
+      "source_metadata": {
+        "source_id": "munguti_2024_sar_13_40",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_2",
+        "citation": "Munguti et al. 2024, Sustainable Agriculture Research 13(1):40, DOI 10.5539/sar.v13n1p40; Safrana, Fouzi, Musthafa & Marikar 2025, Egyptian Journal of Aquatic Biology & Fisheries 29(5):191-206, https://ejabf.journals.ekb.eg/article_464615_6090176fc437a8eeb6d79690307d202c.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "growing methods comparison (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed but lower-tier journals; small trials.",
+        "confidence_reason": "Two independent trials agree on 50-75% replacement without growth loss; the Sri Lanka trial is very small (8 tanks) and its cost saving is calculated, not measured. Prices are Sri Lankan and do not transfer to other markets.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "munguti_2024_sar_13_40",
+            "safrana_2025_ejabf_29_191"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "costs-economics"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "small trials"
+          },
+          {
+            "reason": "indirectness",
+            "note": "not in aquaponics; local prices"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "system_type": "cage_and_tank"
+      }
+    }
+  ]
+}
