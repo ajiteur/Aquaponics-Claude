@@ -7,13 +7,13 @@ Check each note's context before reusing a value.
 
 ## Prices and parts
 
-- 23 catalog parts (13 approved for scenario use) and 6 running prices:
+- 23 catalog parts (13 approved for scenario use) and 7 running prices:
   [[Components/Catalog/Component Catalog|Component Catalog]], [[Components/Catalog/Running Inputs|Running Inputs]]
 - Prices keep their VAT/GST tag and cost per kg is shown with and without VAT.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (9)
+## Truths (10)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -22,6 +22,7 @@ Check each note's context before reusing a value.
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
+- [[Truths/Costs and Economics/CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,|CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,]] (provisional)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 

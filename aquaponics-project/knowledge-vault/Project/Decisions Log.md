@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Cost levers toward break-even
+
+- **Credit the fish as an opt-in sales offset, never inside counted cost.** The configurator reports net cost per kg of basil after fish sales on its own line. Why: the unit's 1,770 kg of tilapia a year was invisible to the break-even question; keeping counted cost unchanged keeps old results comparable. Proposed by Claude; approval in Batch 016 (B2).
+- **Rank levers in two groups, ready and conditional, and stack them.** Ready levers rest on approved models or prices; conditional ones need a test, a choice or an unpriced part. Why: a single "cheapest set" would hide which savings are still assumptions. Proposed by Claude.
+- **Keep aeration costed from the blower rating by default.** Why: Batch 013 B4 asked for shallow-airstone SAE or a measured aeration kWh first, and none was found; the oxygen balance also adds ₹74/kg in the Karnataka high case. Run as a conditional lever instead. Proposed by Claude, for Ajit to confirm (Batch 016 B4).
+- **Treat grower-forum claims as Tier 3 anecdote and use a number only where a study agrees** (duckweed). Asked by Ajit; done by Claude.
+
 ## 2026-12-02: Location factors hub
 
 - **Gather every "why the location matters" factor in one hand-written hub, [[Learnings/Location Factors|Location Factors]], linking existing truths rather than adding new ones.** Why: Ajit asked whether these factors are stored anywhere, and what extra equipment each forces. They were spread across six models and four topics. Asked by Ajit; built by Claude.

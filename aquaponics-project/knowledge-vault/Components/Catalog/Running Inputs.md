@@ -22,6 +22,7 @@ estimates only where the approval column says so. Missing values show as "not re
 | `fish_feed_price_per_kg` | india | 45 to 47 INR/kg | basis not stated | tier_3 | low | conflicting | not recorded |
 | `ph_base_koh_price_per_kg` | india | 70 to 99 INR/kg KOH flakes | basis not stated | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-11-26) |
 | `propagation_cell_price_each` | india | 0.05 to 0.34 INR per tray cell | basis not stated | tier_3 | low | corroborated | pending_batch_004 |
+| `tilapia_sale_price_per_kg` | india | 100 to 250 INR/kg | basis not stated | tier_3 | low | conflicting | candidate_pending_user_review |
 | `water_price_per_m3` | india | 99 to 163 INR/m3 | basis not stated | tier_1 | medium | single_source | pending_batch_002 |
 
 ## Related Notes
