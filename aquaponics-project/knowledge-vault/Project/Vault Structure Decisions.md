@@ -23,6 +23,25 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-02: Obsidian settings no longer tracked by git (after #58)
+
+**What happened (mistake):** PR #58 changed the tracked `.obsidian/graph.json`. Obsidian had already rewritten that file on Ajit's PC, so `git pull` refused to run ("Your local changes ... would be overwritten"). PR #56 had untracked only `workspace.json`, but Obsidian rewrites every settings file in `.obsidian/` while it is open.
+
+**What was done**
+
+- `knowledge-vault/.obsidian/` is now ignored as a whole folder.
+- The shared settings (`app.json`, `appearance.json`, `core-plugins.json`, `graph.json`) moved to `obsidian-defaults/` in the project folder.
+- `python scripts/setup_obsidian.py` copies each one into the vault only when it is missing (`--force` overwrites). `run.bat` runs it, so a normal run sets the vault up.
+- How to Run Locally and How to Read the Graph explain this.
+
+**Alternatives rejected**
+
+- *Keep tracking `graph.json` and tell Ajit to close Obsidian before pulling.* Rejected: it relies on remembering every time, and it still fails after any local graph tweak.
+- *`git update-index --skip-worktree`.* Rejected: it has to be set on each PC, it is invisible, and it breaks quietly when the file changes upstream.
+- *Put the defaults inside the vault (`knowledge-vault/.obsidian-defaults/`).* Rejected: a project folder is easier to find than a hidden one inside the vault.
+
+**Lesson:** never track a file the app rewrites. Ship a template plus a copy step instead. A new shared setting goes in `obsidian-defaults/`, and people who already have the file run the script with `--force` to pick it up.
+
 ## 2026-12-02: Concept layer, hidden truths, evidence fields (this PR, after #57)
 
 **Asked by:** Ajit, after seeing the graph still too busy to navigate, and asking for a record of structural reasoning.
@@ -30,7 +49,7 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 **What was done**
 
 - Added a **concept layer** between topics and truths: 33 concepts (for example "pH Operating Range", "Fish Growth and Temperature"), listed in `CONCEPTS` in `src/truth_tags.py`. Every truth now has at least one concept in `contributes_to.concepts`, picked by reading the truth, not by keyword. Each concept note shows its truths as a table: statement, conditions, tier, confidence, GRADE certainty and status.
-- **Truths are hidden in the global graph** by default (`graph.json` filter `-tag:#truth`). The global graph shows topics, concepts, species, markets and project notes; the local graph of a concept or topic shows its truths. Concepts got their own colour (gold).
+- **Truths are hidden in the global graph** by default (`graph.json` filter `-tag:#truth`, now shipped in `obsidian-defaults/`). The global graph shows topics, concepts, species, markets and project notes; the local graph of a concept or topic shows its truths. Concepts got their own colour (gold).
 - **Merged the duplicate pH hub.** The pH explainer is now linked from the pH and Alkalinity topic hub instead of from every truth mentioning pH, so there is one pH centre in the graph.
 - **Added optional evidence fields to the canon schema** (checked by `evidence_field_problems` in `src/truth_tags.py`; no truth uses them yet):
   - `qualifiers`: the conditions a value holds under (temperature, pH, species, life stage, system type, location, scale), after the Wikidata claim model.
@@ -74,7 +93,7 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 - Truths moved from source-file folders into 10 topic folders; graph colours by topic path.
 - The Source Register lists truth ids as plain text, not links.
 - Every Findings Log entry starts with a `Tags:` line.
-- `.obsidian/workspace.json` is no longer tracked.
+- `.obsidian/workspace.json` is no longer tracked. (Not enough: see the later entry on Obsidian settings.)
 
 **Why:** Ajit's graph screenshot showed one hairball. Two causes: generic links (every truth linked the Source Register and explainers such as pH), which pulled everything to the centre; and folders by source file, which say nothing about meaning.
 

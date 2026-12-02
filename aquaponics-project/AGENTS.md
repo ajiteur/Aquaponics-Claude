@@ -307,6 +307,10 @@ the change, add a dated entry to that record: what was done, why, alternatives
 rejected, mistakes made, future suggestions with their triggers, and sources
 consulted.
 
+`knowledge-vault/.obsidian/` is not tracked, because Obsidian rewrites it. Shared
+Obsidian settings (graph colours and filters) are edited in `obsidian-defaults/`
+and copied in by `python scripts/setup_obsidian.py`.
+
 Hand-written vault notes: `Home.md`, `Project/**`, `Inbox/**`, `Learnings/Simulation
 Findings Log.md`. Generated vault notes: `Truths/**`, `Atomic Truths/**`,
 `Components/**`, `Concepts/**`, `Species/**`, `Markets/**`, `Sources/Source Register.md`,
