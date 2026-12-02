@@ -509,6 +509,42 @@
       "url": "https://edepot.wur.nl/520969",
       "read_date": "2026-11-30",
       "source_tier": "tier_1"
+    },
+    "retail_nl_kiwi_ds18b20": {
+      "citation": "Kiwi Electronics, Waterproof DS18B20 digital temperature sensor + resistor, 1 m (KW-2131), EUR 4.49 excl. VAT",
+      "url": "https://www.kiwi-electronics.com/en/sensors-116/temperature-sensors-371/waterproof-ds18b20-digital-temperature-sensor-plus-resistor-1-meter-553",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "retail_nl_tinytronics_esp32": {
+      "citation": "TinyTronics, ESP32 Wi-Fi and Bluetooth board CP2102, EUR 9.00 incl. VAT (7.44 excl.)",
+      "url": "https://www.tinytronics.nl/shop/en/development-boards/microcontroller-boards/with-wi-fi/esp32-wifi-and-bluetooth-board-cp2102",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "retail_in_robocraze_ds18b20": {
+      "citation": "Robocraze, DS18B20 waterproof temperature sensor probe 1 m (7Semi), Rs 261 incl. GST (was Rs 303)",
+      "url": "https://robocraze.com/products/ds18b20-waterproof-temperature-sensor-probe-1m-range-7semi",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "retail_in_robu_esp32": {
+      "citation": "Robu.in, ESP32 38-pin development board, Rs 428 incl. GST",
+      "url": "https://robu.in/product/esp32-38pin-development-board-wifibluetooth-ultra-low-power-consumption-dual-core",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "retail_nl_veldshop_hobo_mx2201": {
+      "citation": "Veldshop.nl, HOBO Pendant MX water temperature data logger MX2201, EUR 93.60 excl. VAT (113.26 incl. 21 percent)",
+      "url": "https://veldshop.nl/de/go/product/100026471",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "onset_hobo_mx2201": {
+      "citation": "Onset (HOBO), Pendant MX water temperature data logger MX2201, USD 95.00 excl. tax, with specifications",
+      "url": "https://www.hobodataloggers.com/products/data-loggers/mx2201",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
     }
   },
   "design_rules": {
@@ -4487,6 +4523,200 @@
         }
       },
       "role": "test_kit"
+    },
+    {
+      "component_id": "monitor_temp_logger_diy_nl",
+      "name": "DIY water temperature logger (DS18B20 probe + ESP32 board)",
+      "category": "monitoring",
+      "function": "Logs water temperature (fish tank or plant water) so warm or cold spells are seen.",
+      "region": "netherlands",
+      "currency_code": "EUR",
+      "status": "candidate",
+      "approval_status": "pending_batch_015",
+      "sizing": {
+        "driver": "system_count",
+        "mode": "discrete",
+        "capacity_per_unit": 1.0,
+        "unit_label": "loggers"
+      },
+      "capex_per_unit": {
+        "low": 11.93,
+        "high": 11.93,
+        "price_basis": "per logger, excl. BTW: DS18B20 1 m probe EUR 4.49 (Kiwi Electronics, out of stock on read date) + ESP32 board EUR 7.44 (TinyTronics, EUR 9.00 incl.); power supply and enclosure not included",
+        "source_ids": [
+          "retail_nl_kiwi_ds18b20",
+          "retail_nl_tinytronics_esp32"
+        ],
+        "market": {
+          "region": "netherlands",
+          "currency_code": "EUR",
+          "price_year": {
+            "low": 2026,
+            "high": 2026
+          },
+          "price_year_basis": "retail_listing_read_date",
+          "note": "listing prices on 2026-12-02"
+        },
+        "tax": {
+          "vat_included": false,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands"
+        }
+      },
+      "lifetime_years": null,
+      "energy": null,
+      "labour_effect": "Set up once; read or download the log weekly.",
+      "trade_offs": [
+        "About an eighth of the price of a sealed logger, but needs wiring, a USB power supply, an enclosure and software set-up (not priced).",
+        "Probe accuracy plus or minus 0.5 C (OWQ_0051)."
+      ],
+      "occupies_floor": false,
+      "footprint_m2_per_unit": null,
+      "price_reliability": {
+        "source_tier": "tier_3",
+        "source_gate": "conditional",
+        "source_gate_reason": "Retail listing (Tier 3): asking prices, read once.",
+        "confidence": "medium",
+        "confidence_reason": "Two NL retailers, one per part; clear prices excl. BTW.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "retail_nl_kiwi_ds18b20",
+            "retail_nl_tinytronics_esp32"
+          ]
+        }
+      },
+      "role": "temperature_logger"
+    },
+    {
+      "component_id": "monitor_temp_logger_diy_in",
+      "name": "DIY water temperature logger (DS18B20 probe + ESP32 board)",
+      "category": "monitoring",
+      "function": "Logs water temperature (fish tank or plant water) so warm or cold spells are seen.",
+      "region": "india",
+      "currency_code": "INR",
+      "status": "candidate",
+      "approval_status": "pending_batch_015",
+      "sizing": {
+        "driver": "system_count",
+        "mode": "discrete",
+        "capacity_per_unit": 1.0,
+        "unit_label": "loggers"
+      },
+      "capex_per_unit": {
+        "low": 689.0,
+        "high": 689.0,
+        "price_basis": "per logger, incl. GST: DS18B20 1 m probe Rs 261 (Robocraze, discounted from Rs 303) + ESP32 38-pin board Rs 428 (Robu.in); power supply and enclosure not included",
+        "source_ids": [
+          "retail_in_robocraze_ds18b20",
+          "retail_in_robu_esp32"
+        ],
+        "market": {
+          "region": "india",
+          "currency_code": "INR",
+          "price_year": {
+            "low": 2026,
+            "high": 2026
+          },
+          "price_year_basis": "retail_listing_read_date",
+          "note": "listing prices on 2026-12-02"
+        },
+        "tax": {
+          "vat_included": true,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "Both listings say incl. GST; the GST rate is not stated."
+        }
+      },
+      "lifetime_years": null,
+      "energy": null,
+      "labour_effect": "Set up once; read or download the log weekly.",
+      "trade_offs": [
+        "Same parts as the NL DIY logger at about half the price.",
+        "Needs wiring, power and an enclosure (not priced)."
+      ],
+      "occupies_floor": false,
+      "footprint_m2_per_unit": null,
+      "price_reliability": {
+        "source_tier": "tier_3",
+        "source_gate": "conditional",
+        "source_gate_reason": "Retail listing (Tier 3): asking prices, read once.",
+        "confidence": "medium",
+        "confidence_reason": "Two Indian retailers, one per part; the probe price is a discount and may change.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "retail_in_robocraze_ds18b20",
+            "retail_in_robu_esp32"
+          ]
+        }
+      },
+      "role": "temperature_logger"
+    },
+    {
+      "component_id": "monitor_temp_logger_hobo_nl",
+      "name": "Sealed water temperature logger (HOBO Pendant MX2201)",
+      "category": "monitoring",
+      "function": "Logs water temperature (fish tank or plant water) so warm or cold spells are seen.",
+      "region": "netherlands",
+      "currency_code": "EUR",
+      "status": "candidate",
+      "approval_status": "pending_batch_015",
+      "sizing": {
+        "driver": "system_count",
+        "mode": "discrete",
+        "capacity_per_unit": 1.0,
+        "unit_label": "loggers"
+      },
+      "capex_per_unit": {
+        "low": 93.6,
+        "high": 93.6,
+        "price_basis": "per logger, excl. BTW (EUR 113.26 incl.), Veldshop; Onset lists USD 95 excl. tax",
+        "source_ids": [
+          "retail_nl_veldshop_hobo_mx2201",
+          "onset_hobo_mx2201"
+        ],
+        "market": {
+          "region": "netherlands",
+          "currency_code": "EUR",
+          "price_year": {
+            "low": 2026,
+            "high": 2026
+          },
+          "price_year_basis": "retail_listing_read_date",
+          "note": "listing prices on 2026-12-02"
+        },
+        "tax": {
+          "vat_included": false,
+          "vat_rate": 0.21,
+          "vat_rate_basis": "tax_rules.netherlands",
+          "note": "Seller also shows the price incl. BTW."
+        }
+      },
+      "lifetime_years": null,
+      "energy": null,
+      "labour_effect": "Set up once; read or download the log weekly.",
+      "trade_offs": [
+        "Works out of the box: waterproof to 30 m, 96,000 readings, 1-2 year coin-cell battery, Bluetooth download.",
+        "No live alarm; the DIY logger can send readings over Wi-Fi."
+      ],
+      "occupies_floor": false,
+      "footprint_m2_per_unit": null,
+      "price_reliability": {
+        "source_tier": "tier_3",
+        "source_gate": "conditional",
+        "source_gate_reason": "Retail listing (Tier 3): asking prices, read once.",
+        "confidence": "medium",
+        "confidence_reason": "EU retailer price agrees with the maker's list price (USD 95).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "retail_nl_veldshop_hobo_mx2201",
+            "onset_hobo_mx2201"
+          ]
+        }
+      },
+      "role": "temperature_logger"
     },
     {
       "component_id": "uv_steriliser_75w_nl",
