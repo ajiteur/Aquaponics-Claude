@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Approval Batch 010
+
+- **Approve Batch 010 as recommended.** Approved for scenario use: the intake-limited fish growth structure with upkeep as the default (B1, still a candidate model; the Batch 003 rule stays as a sensitivity case) and marginal FCR 1.5 (B2). Truth FISH_0012 accepted (C1). The upkeep value (B3), the appetite cap (B4), FISH_0010 and FISH_0011 stay candidates. Decided by Ajit (03:25 Europe/Amsterdam).
+
 ## 2026-12-01: Fish growth structure (cool water and small rations)
 
 - **Make cool water cut appetite, not feed conversion, and add an upkeep ration.** Why: four sources (FAO bioenergetic model, Schrama 2012, Konnert 2022, Mirea 2013) support it, and the old rule missed both directions of the UAE ration trial. Candidate, pending Batch 010. Proposed by Claude.

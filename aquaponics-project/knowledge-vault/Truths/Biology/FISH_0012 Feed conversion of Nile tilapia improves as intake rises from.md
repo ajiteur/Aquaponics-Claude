@@ -3,7 +3,7 @@ fact_id: "FISH_0012"
 domain: "biology"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "konnert_2022_animal"
 source_tier: "tier_2"
 source_gate: "trusted"
@@ -11,14 +11,12 @@ source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
 ---
 
 # FISH_0012
 
 > Feed conversion of Nile tilapia improves as intake rises from restricted rations: in Konnert 2022 (63 g start, 27.6 C) FCR fell linearly with digestible protein intake, and in Schrama 2012 the 80 percent of satiation ration converted better than the 30 percent ration (FGR 0.83 vs 0.99 and 0.91 vs 1.16).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
