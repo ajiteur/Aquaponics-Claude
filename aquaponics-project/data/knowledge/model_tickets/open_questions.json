@@ -223,7 +223,7 @@
       "source_section": "Fish growth pass, 2026-12-01",
       "priority": "high",
       "status": "open",
-      "decision_pending": "Ajit: keep the appetite cap (cautious) or drop it above 17 C. The cap stays on by default until he decides; the no-cap case is in the validation sensitivity block."
+      "decision": "Keep the appetite cap on by default (cautious). Decided by Ajit, 2026-12-02 (decision card). The ticket stays open for evidence on cool-water appetite; the no-cap case stays in the validation sensitivity block."
     }
   ]
 }
