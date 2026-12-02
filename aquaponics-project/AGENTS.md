@@ -264,6 +264,17 @@ capture. Keep the four kinds of knowledge separate:
 4. **Inbox**: sort items in `knowledge-vault/Inbox/` into the three above, answer
    questions, and remove sorted items.
 
+**Tag every learning with what it contributes to.** Every truth carries
+`contributes_to` in its JSON: `topics` (one or more from the list in
+`src/truth_tags.py`; the first is its main topic and picks its vault folder),
+`species` and `markets` (empty when not specific), and `tag_basis`
+(`keyword_rule` or `reviewed`). Run `python src/truth_tags.py --fill` to tag new
+truths by rule, then correct the tags and set `tag_basis: "reviewed"` where the
+rule is wrong. Every dated Simulation Findings Log entry starts with a
+`Tags:` line in the same vocabulary (`#topic/...`, `#species/...`,
+`#market/...`). `tests/test_truth_tags.py` fails on an untagged truth or entry.
+Tags say where a learning is used; they are not evidence and never change a value.
+
 **Reliability check for every new learning.** Before a truth or a manual input
 (price, rate, cost) is saved, check the source and look for corroboration, then
 record the result next to the value:
@@ -285,7 +296,7 @@ Hand-written vault notes: `Home.md`, `Project/**`, `Inbox/**`, `Learnings/Simula
 Findings Log.md`. Generated vault notes: `Truths/**`, `Atomic Truths/**`,
 `Components/**`, `Species/**`, `Markets/**`, `Sources/Source Register.md`,
 `Learnings/contradictions_log.md`, `Learnings/Swap Trade-offs.md`. After a canon or
-catalog change, re-run `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`,
+catalog change, run `src/truth_tags.py --fill`, then re-run `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`,
 `src/export_catalog_to_vault.py` and `src/export_hubs_to_vault.py`. Approval batches
 live in `Project/Approvals/`.
 Knowledge-capture commits stay separate from code and canon commits.
