@@ -25,7 +25,7 @@ Tilapia grow best at about 27-32 °C and lettuce roots at about 20-24 °C. In a 
 | Short | Harvest a few days early in hot spells | Bolting | Smaller heads (no figure) |
 | Short | Shade net, wet jute on NFT pipes | Solution heat (up to 5 °C cooler) | Not priced |
 | Short | Log water temperature | Knowing when you're in the danger band | About Rs 690 or EUR 12 (DIY) |
-| Medium (a season) | Lettuce in the cool months, basil in the hot months | All of the above | Nothing extra; needs a site temperature record |
+| Medium (a season) | Pick the crop by the site's water temperature (lettuce when it is cool, basil when it is warm), as a generic rule from location inputs | All of the above | Nothing extra; needs the site's water temperature by month |
 | Medium | Biological root protection | Pythium (+29-42% shoot weight in one study, research strain only) | Products not checked |
 | Medium | Passive evaporative coolers | Solution heat (held 26-28 °C in dry heat) | Not priced; untested in humid months |
 | Long (capex) | Chiller on the plant water | Root rot, slow growth (COP about 4 measured) | kWh per day not measured anywhere read |
@@ -35,11 +35,13 @@ Tilapia grow best at about 27-32 °C and lettuce roots at about 20-24 °C. In a 
 
 DS18B20 waterproof probe (±0.5 °C) on an ESP32 Wi-Fi board, logging hourly: about Rs 689 incl. GST in India (Robocraze + Robu) and EUR 11.93 excl. BTW in the Netherlands (Kiwi + TinyTronics), plus a USB power supply and enclosure (not priced). Ready-made sealed option: HOBO MX2201, EUR 93.60 excl. BTW (Veldshop); not found in India. Catalog parts: `monitor_temp_logger_diy_nl`, `monitor_temp_logger_diy_in`, `monitor_temp_logger_hobo_nl` (candidates, Batch 015).
 
+Ajit (2026-12-02): India and the Netherlands are test markets, not the base model. These fixes are generic and apply wherever the water runs warm; the model stays one location-agnostic system.
+
 ## Gaps
 
 - Lettuce yield loss per degree above 24 °C, and how fast Pythium spreads once in a system.
 - Chiller kWh per day for a real plant loop (can be estimated later from the heat model).
-- Karnataka water temperature by month (a logger on site would answer it).
+- Water temperature by month for any site (a location input; a logger on site would measure it).
 - Indian availability and price of heat-tolerant lettuce seed and of biological root treatments.
 
 ## Related Notes

@@ -19,9 +19,9 @@ Evidence: `data/sources/research_reports/markdown/Aquaponics warm water lettuce 
 | B1 | DIY water temperature logger (DS18B20 + ESP32): EUR 11.93 excl. BTW (NL), Rs 689 incl. GST (India) | **Approve for scenario use.** Retail listings (Tier 3), one seller per part; power supply and enclosure not priced. |
 | B2 | HOBO MX2201 sealed logger: EUR 93.60 excl. BTW (NL) | **Approve for scenario use.** EU retailer agrees with the maker's list price. |
 
-## C. Questions for Ajit (not blocking)
+## C. Questions for Ajit (answered 2026-12-02)
 
-- For a lettuce base unit in Karnataka, the cheapest route is lettuce in the cool months and basil in the hot months, with heat-tolerant seed and a logger. Should the simulation get a crop calendar (lettuce or basil by month) next?
+- Asked: should the simulation get a crop calendar (lettuce or basil by month) next? Ajit: no country-specific calendar. India and the Netherlands are test markets, not the base model. Build one location-agnostic, plug-and-play model for 2 crops first, then add more crops and fish, so that location, cost and returns later decide which combination works where. Any seasonal crop choice must be a generic rule driven by location inputs.
 
 ## Related Notes
 

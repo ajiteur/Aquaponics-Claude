@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: One location-agnostic model, test markets only
+
+- **India and the Netherlands are test markets for the models, not the base model. Build one robust, plug-and-play model that takes location inputs.** No country-specific crop calendar; any seasonal crop choice must be a generic rule driven by location inputs. Decided by Ajit.
+- **Make the system work for 2 crops (basil, lettuce) and one fish first, then populate many crops and fish species, so location, cost and returns decide which combination works where.** Decided by Ajit.
+
 ## 2026-12-02: Approval Batch 014 and the base-unit focus
 
 - **Approve Batch 014 as recommended.** Accepted: OWQ_0034, 0036, 0037, 0040 (B1); the other 15 water temperature truths stay candidates (B2); GRADE certainty as recorded (B3). Decided by Ajit.
