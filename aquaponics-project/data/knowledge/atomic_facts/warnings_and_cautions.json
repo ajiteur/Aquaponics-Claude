@@ -5,8 +5,8 @@
       "statement": "Using earthen ponds can lower the water and nutrient use efficiency of the system.",
       "domain": "operations",
       "type": "risk",
-      "confidence": "high",
-      "status": "accepted",
+      "confidence": "medium",
+      "status": "provisional",
       "source_metadata": {
         "source_id": "wur_aquaponics_basics",
         "section_id": "section_001",
@@ -17,7 +17,7 @@
         "reviewed_from_file": "review_wur_aquaponics_basics_20260404T214315Z.json",
         "source_gate": "trusted",
         "source_gate_reason": "trusted_source",
-        "confidence_reason": "Tier 1 book chapter, but only one source states it and no second source was found. Accepted earlier; candidate for Ajit's re-review.",
+        "confidence_reason": "Tier 1 book chapter, but only one source states it and no second source was found. Moved back to candidate by Ajit on 2026-12-01; confidence lowered from high to medium.",
         "corroboration": {
           "status": "single_source",
           "source_ids": []
@@ -26,11 +26,26 @@
         "reliability_backfill": {
           "date_local": "2026-12-01",
           "by": "Claude (vault audit thread)",
-          "status": "candidate_pending_user_review",
-          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        },
+        "status_change": {
+          "changed_by": "Ajit",
+          "date_local": "2026-12-01",
+          "from_status": "accepted",
+          "to_status": "provisional",
+          "scope": "moved from accepted back to candidate: single source (AGENTS.md 6A)",
+          "record": "Approval Batch 009 B1, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
         }
       },
-      "merged_at_utc": "20260404T214315Z"
+      "merged_at_utc": "20260404T214315Z",
+      "provisional_reason": "candidate_pending_user_review"
     },
     {
       "fact_id": "WARN_0002",
@@ -61,8 +76,14 @@
         "reliability_backfill": {
           "date_local": "2026-12-01",
           "by": "Claude (vault audit thread)",
-          "status": "candidate_pending_user_review",
-          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
         }
       },
       "merged_at_utc": "20260404T222043Z"
@@ -96,8 +117,14 @@
         "reliability_backfill": {
           "date_local": "2026-12-01",
           "by": "Claude (vault audit thread)",
-          "status": "candidate_pending_user_review",
-          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
         }
       },
       "merged_at_utc": "20260404T222043Z"

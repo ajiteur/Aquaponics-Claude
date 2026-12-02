@@ -26,8 +26,14 @@
         "reliability_backfill": {
           "date_local": "2026-12-01",
           "by": "Claude (vault audit thread)",
-          "status": "candidate_pending_user_review",
-          "note": "Tier, confidence reason and corroboration added to a legacy truth; the truth's status is unchanged."
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
         }
       },
       "merged_at_utc": "20260404T215615Z",
