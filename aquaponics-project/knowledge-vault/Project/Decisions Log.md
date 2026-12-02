@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-01: Which new held-out farms count in the score
+
+- **Score Hadjeb 2026 (low density only) and Solanki 2023 as held out; report Hundley 2018, Espinosa-Moya 2018 and the three basil papers without scoring them.** Why: Hundley and Espinosa-Moya print numbers that contradict each other or every Tier 1 FCR source; the basil papers don't measure light, which the basil model needs. Solanki is a fish-only tank trial, labelled as such, because no Indian tilapia aquaponics trial with printed growth was found. Proposed by Claude, pending Ajit's review.
+- **Do not change the model for these misses.** The cool-water FCR miss goes to the fish-growth thread as evidence on UQ-017; crowding and low DO are logged as UQ-021. Proposed by Claude.
+
 ## 2026-12-01: Score validation in two parts, tuned and held out
 
 - **Report the validation score separately for farms the model was adjusted after ("tuned against") and farms added after it was frozen ("held out").** Why: all three earlier farms were used to fix the model, so their pass rate cannot show whether the sim predicts new farms. Held-out farms are never used to tune; once a held-out farm leads to a model change, it moves to "tuned against" and a new farm takes its place. Proposed by Claude, pending Ajit's review.
