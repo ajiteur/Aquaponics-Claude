@@ -41,7 +41,15 @@
         }
       },
       "merged_at_utc": "20260404T215615Z",
-      "provisional_reason": "guideline_or_recommendation_language"
+      "provisional_reason": "guideline_or_recommendation_language",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PROV_GUIDE_0002",
@@ -83,7 +91,15 @@
         }
       },
       "merged_at_utc": "20260404T215615Z",
-      "provisional_reason": "guideline_or_recommendation_language"
+      "provisional_reason": "guideline_or_recommendation_language",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

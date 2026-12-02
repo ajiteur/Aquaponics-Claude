@@ -32,7 +32,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/models/greenhouse_heat_models.json)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0002",
@@ -71,7 +81,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0003",
@@ -104,7 +124,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/models/greenhouse_heat_models.json)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0004",
@@ -143,7 +173,15 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0005",
@@ -181,7 +219,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0006",
@@ -214,7 +262,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/models/greenhouse_heat_models.json)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0007",
@@ -250,7 +308,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/models/greenhouse_heat_models.json)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0008",
@@ -283,7 +351,20 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/models/greenhouse_heat_models.json)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0009",
@@ -322,7 +403,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "HEAT_0010",
@@ -355,7 +446,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/models/greenhouse_heat_models.json)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

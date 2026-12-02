@@ -10,18 +10,25 @@ wait for review. Simulation results and decisions are not truths: see
 [[Learnings/Simulation Findings Log|Simulation Findings Log]] and
 [[Project/Decisions Log|Decisions Log]].
 
-## By domain
+## By topic
 
-- [[Truths/Biology/Biology|Biology]]: 42 (24 accepted)
-- [[Truths/Business/Business|Business]]: 14 (6 accepted)
-- [[Truths/Climate Light/Climate Light|Climate Light]]: 5 (1 accepted)
-- [[Truths/Environment/Environment|Environment]]: 13 (5 accepted)
-- [[Truths/Operations/Operations|Operations]]: 17 (8 accepted)
-- [[Truths/Risk/Risk|Risk]]: 1 (1 accepted)
-- [[Truths/System Design/System Design|System Design]]: 12 (6 accepted)
-- [[Truths/Water Chemistry/Water Chemistry|Water Chemistry]]: 34 (20 accepted)
+- [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]: 25 filed here (13 accepted)
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]: 38 filed here (19 accepted)
+- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]: 0 filed here (0 accepted)
+- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]: 15 filed here (10 accepted)
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]: 18 filed here (11 accepted)
+- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]: 10 filed here (4 accepted)
+- [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]: 11 filed here (5 accepted)
+- [[Truths/Components and Design/Components and Design|Components and Design]]: 12 filed here (5 accepted)
+- [[Truths/Published Systems/Published Systems|Published Systems]]: 8 filed here (3 accepted)
+- [[Truths/System Basics/System Basics|System Basics]]: 1 filed here (1 accepted)
+
+Every truth is tagged with what it contributes to (`contributes_to` in the JSON): one or more
+topics (the first one picks its folder), and the species and markets it is about. The tags show
+as `#topic/...`, `#species/...` and `#market/...` and as links to the topic,
+[[Species/Species|Species]] and [[Markets/Markets|Markets]] hubs. Source, domain, tier and
+status are in each note's properties.
 
 ## Related Notes
 
 - [[Home|Home]]
-- [[Sources/Source Register|Source Register]]

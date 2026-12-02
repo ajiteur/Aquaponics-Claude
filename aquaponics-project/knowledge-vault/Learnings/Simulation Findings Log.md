@@ -2,7 +2,11 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
+
 ## 2026-12-02: New held-out farms: warm climate, India and basil (scenario estimate, not validated)
+
+Tags: #topic/published-systems #topic/fish-growth-feed #topic/plants-light #species/tilapia #species/basil #species/lettuce #market/india
 
 Searched for farms the model was never tuned to, in warm climates, in India and with basil. Scored on the Batch 010 fish model (appetite cap and upkeep); nothing was changed for these farms. The old Batch 003 rule is shown in brackets for comparison.
 
@@ -19,6 +23,8 @@ Searched for farms the model was never tuned to, in warm climates, in India and 
 
 ## 2026-12-01: Fish growth now limited by appetite and upkeep (scenario estimate, not validated)
 
+Tags: #topic/fish-growth-feed #species/tilapia
+
 The fish model changed (candidate, pending Batch 010). Before, cool water made fish convert feed worse (FCR = 1.7 / temperature factor), and every gram of feed converted at the same rate. Now **cool water lowers how much a fish can eat** (appetite = the SRAC 282 feeding table's upper end × the temperature factor), **a fixed upkeep is paid first** (1.4 g feed per kg^0.8 per day at 28 °C, lower in cool water), and the rest converts at 1.5 g feed per g gain. Sources: FAO bioenergetic model for Nile tilapia, Schrama 2012, Konnert 2022, Mirea 2013, Hamed 2024 (truths FISH_0010 to FISH_0012). The old rule is kept as a sensitivity case.
 
 - **Tuned farms still pass:** Knaus fish -7% (FCR +18%), Savidov 576 g (inside 500 to 640 g), Khater both feed levels inside the published range. UVI grow-out at the mid feeding rate: 793 g vs 814 g (-3%).
@@ -27,6 +33,8 @@ The fish model changed (candidate, pending Batch 010). Before, cool water made f
 - **What it means:** at fixed feeding in warm water the change is small (the shipped basil scenarios move by about 2% in fish weight). The cap matters for unheated Dutch water and any scenario that feeds more than fish can eat: the model now reports that feed as uneaten (it still adds nitrogen to the water).
 
 ## 2026-12-01: First held-out check, tilapia growth on a farm the model never saw (scenario estimate, not validated)
+
+Tags: #topic/published-systems #topic/fish-growth-feed #species/tilapia
 
 Until now every validation farm (Knaus, Savidov, Khater) was also used to adjust the model, so "0 of 10 off by more than 25%" is an in-sample score: it shows the model can be fitted, not that it predicts. The report now splits the score into **tuned against** and **held out**. The first held-out farm is Subramanian et al. 2025 (UAE greenhouse, Nile tilapia + lettuce rafts, three feed rations, 22.2 to 22.6 °C; Tier 2, low confidence, tables read through a fetch summary). Nothing in the model was changed for it.
 
@@ -38,6 +46,8 @@ Until now every validation farm (Knaus, Savidov, Khater) was also used to adjust
 
 ## 2026-12-01: Cost per kg with and without VAT (scenario estimate, not validated)
 
+Tags: #topic/costs-economics #species/basil #market/netherlands #market/india
+
 Every price in the catalog now carries a tax tag: whether VAT/GST is in the listed price, at what rate, and where the rate comes from. The configurator reports cost per kg both ways: with VAT (a buyer who can't reclaim it) and without VAT (a VAT-registered farm that reclaims it). Prices whose VAT basis isn't recorded are used as listed and named in the output, never guessed.
 
 - **Netherlands, 100 m² unlit:** €22.84 / 36.09 / 59.84 per kg with VAT, **€20.16 / 31.91 / 52.90 without VAT** (about 12% lower). Six prices still have an unknown basis and are used as listed: fingerlings, fish feed, the glasshouse, the air pump, the XPS rafts and the trough walls. Fingerlings and feed are the big ones, so the true without-VAT figure is a little lower still.
@@ -45,6 +55,8 @@ Every price in the catalog now carries a tax tag: whether VAT/GST is in the list
 - The tags make room for comparing tax treatment, and later subsidies, across markets: a subsidy would be a separate tag, not folded into the VAT rate.
 
 ## 2026-12-01: Which prices are worth firming up (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/basil #market/netherlands #market/india
 
 Reran `scripts/cost_sensitivity.py` on the 100 m² tilapia + basil DWC builds: Netherlands unlit (mid €36.09/kg), Netherlands lit to DLI 13.2 (mid €23.18/kg) and Karnataka (mid ₹169.19/kg). Owner labour not costed.
 
@@ -58,6 +70,8 @@ Reran `scripts/cost_sensitivity.py` on the 100 m² tilapia + basil DWC builds: N
 
 ## 2026-11-30: Light lost between the lamps and the crop (scenario estimate, not validated)
 
+Tags: #topic/plants-light #topic/energy-climate #species/basil #market/netherlands
+
 The grow-light model now counts only the share of lamp photons that lands on the growing area: candidate design rule `lamp_photon_utilisation_fraction` 0.86 to 0.91 (truth SLM_0005, low confidence; 0.86 in the high-cost case, 0.91 in the low-cost case). Fixtures and lamp electricity are sized on canopy light ÷ utilisation; yield is unchanged. Rerun of `run.bat lighting_basil_nl` (100 m² NL basil, Lumatek 600 W), mid case:
 
 - **Full top-up (DLI 16.5):** 16 fixtures instead of 14, lamp power 29,500 kWh/yr instead of 26,100 (+13%), cost per kg €22.08 instead of €21.69 (+1.8%; range €17.03 to €27.91, was €16.84 to €27.22). With the lamp heat credit, €19.87 instead of €19.73.
@@ -66,6 +80,8 @@ The grow-light model now counts only the share of lamp photons that lands on the
 - **The conclusions hold:** lights still lower cost per kg in every lit case, and the switch-on point (natural DLI below about 13) does not move. Lamp ageing and dirt (up to 10 to 15% each, Runkle 2018, HPS) are still not counted.
 
 ## 2026-11-30: When grow lights pay, and how much (scenario estimate, not validated)
+
+Tags: #topic/plants-light #topic/energy-climate #topic/costs-economics #species/basil #market/netherlands
 
 New: grow lights as a site model (`site_models.supplemental_lighting` in `scripts/configure_system.py`) with a switch-on rule (lights run in months whose natural inside DLI is below a threshold) and a supplement level (fill a share of the shortfall to a target DLI). `scripts/lighting_sweep.py` (`run.bat lighting_basil_nl`) sweeps it on the 100 m² NL basil build, Lumatek 600 W LED (2.9 µmol/J), at most 18 lamp hours a day, owner labour not costed. Mid case unless stated. Lamp photons are counted like sunlight on the basil DLI curve; a basil trial (SLM_0004) found some lit treatments yielded less than unlit, so real gains may be smaller.
 
@@ -86,6 +102,8 @@ New: grow lights as a site model (`site_models.supplemental_lighting` in `script
 
 ## 2026-11-30: Site models wired into the cost tool (scenario estimate, not validated)
 
+Tags: #topic/energy-climate #topic/costs-economics #topic/ph-alkalinity #species/basil #market/netherlands #market/india
+
 `scripts/configure_system.py` now takes a `site_models` block. The 100 m² tilapia + basil DWC runs (`run.bat configure_basil_dwc_nl` and `configure_basil_dwc_karnataka`) turn them on. Owner labour is not costed in either.
 
 - **Dutch light matters more than Dutch heat.** Without grow lights, inside DLI falls to about 1 to 3 mol/m²/d from November to January (De Bilt radiation × 1.96 to 2.02 mol/MJ × 35 to 70% cover transmission), so the year-average light factor on the UVI yield is 0.38 to 0.65. Mid-case basil output falls from 2,420 to about 1,250 kg/yr.
@@ -105,6 +123,8 @@ New: grow lights as a site model (`site_models.supplemental_lighting` in `script
 | Karnataka all site models | ₹126.04 | ₹169.19 | ₹220.53 |
 
 ## 2026-11-30: Which inputs move basil cost per kg (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/basil #market/netherlands #market/india
 
 New tool: `scripts/cost_sensitivity.py` (`run.bat sensitivity_basil_nl` / `sensitivity_basil_karnataka`). It holds every input at the middle of its range, moves one input at a time to its own low and high, and re-runs the configurator. Swing = change in mid-case cost per kg, as a share of the mid case. Builds: 100 m² tilapia + basil DWC, owner-operated (labour not costed). One-at-a-time swings ignore interactions and are not a probability range.
 
@@ -145,6 +165,8 @@ New tool: `scripts/cost_sensitivity.py` (`run.bat sensitivity_basil_nl` / `sensi
 
 ## 2026-11-26: pH buffer added, validation re-run with pH free (scenario estimate, not validated)
 
+Tags: #topic/ph-alkalinity #topic/published-systems
+
 New candidate model: pH now comes from an alkalinity balance and a carbonate solve (ticket UQ-018). Rerun of `python scripts/validate_published_systems.py`; the scored runs still hold pH at the published mean (approved in Batch 005), and the pH-free runs are **reported, not scored**, because none of the papers gives start alkalinity, source-water alkalinity or base use. Research: `data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md`.
 
 - **Nitrification alone drains the buffer in weeks.** At 7.05 g CaCO3 used per g N nitrified, the Knaus system runs out of alkalinity and pH falls from 8.0 to about 5.2 to 5.5 by day 70, with soft, tap or hard source water alike.
@@ -167,6 +189,8 @@ New candidate model: pH now comes from an alkalinity balance and a carbonate sol
 
 ## 2026-11-26: Validation round 3, pH drift found, scoring tightened (scenario estimate, not validated)
 
+Tags: #topic/published-systems #topic/ph-alkalinity
+
 Rerun of `python scripts/validate_published_systems.py`. The previous run is the entry further down ("Basil overprediction and gravel-bed nitrogen fixed"), left as it was.
 
 - **The Knaus basil miss was a pH bug, not young plants.** The paper reports pH 8.0 as a trial mean, and the authors say growth suffered from the alkaline water. The model let pH drift down to about 7.5 by day 25 (nitrification acid with no buffer), which doubled the basil score halfway through. Validation runs now hold pH at the published mean. Ticket UQ-018. The shipped NL and India scenarios all run with pH control on, so their results do not change.
@@ -187,6 +211,8 @@ Rerun of `python scripts/validate_published_systems.py`. The previous run is the
 
 ## 2026-11-26: Component checkpoints, new prices in the base builds (scenario estimate, not validated)
 
+Tags: #topic/components-design #topic/costs-economics #market/netherlands #market/india
+
 Rerun of the two configurator builds (`run.bat configure_basil_dwc_nl`, `run.bat configure_basil_dwc_karnataka`, 100 m² tilapia + basil raft, owner labour) after the component-price pass. All new values are candidates pending Batch 004.
 
 | Build | Before (low / mid / high per kg basil) | After |
@@ -201,6 +227,8 @@ Rerun of the two configurator builds (`run.bat configure_basil_dwc_nl`, `run.bat
 - Lights are in the catalog for both markets, but no sourced hours per day exist for basil in a Dutch greenhouse, so their running cost needs your own assumption (`component_overrides`).
 
 ## 2026-11-26: Basil overprediction and gravel-bed nitrogen fixed (scenario estimate, not validated)
+
+Tags: #topic/plants-light #topic/nitrogen-cycle #topic/published-systems #species/basil
 
 Rerun of `python scripts/validate_published_systems.py` after three candidate changes (pending review). The entry below is the previous run, left as it was.
 
@@ -222,6 +250,8 @@ Rerun of `python scripts/validate_published_systems.py` after three candidate ch
 - **No change at UVI:** the crop-cycle scenarios run at 8 plants/m², raft surfaces and no DLI set, so their results are unchanged.
 
 ## 2026-11-26: Validation fixes, basil density and light, tilapia temperature curve (scenario estimate, not validated)
+
+Tags: #topic/published-systems #topic/plants-light #topic/fish-growth-feed #species/basil #species/tilapia
 
 Rerun of `python scripts/validate_published_systems.py` after two candidate fixes (pending Batch 003). The previous run is the entry below and is left as it was, so you can compare the two.
 
@@ -249,6 +279,8 @@ Rerun of `python scripts/validate_published_systems.py` after two candidate fixe
 
 ## 2026-11-26: Validation against three published systems beyond UVI (scenario estimate, not validated)
 
+Tags: #topic/published-systems #species/tilapia #species/basil
+
 Run: `python scripts/validate_published_systems.py` (results in `data/simulation/results/published_system_validation.json`; observations in `data/knowledge/validation/published_system_observations.json`). A metric fails when the model is more than 25 percent off.
 
 | System | Metric | Model | Published | Error |
@@ -273,6 +305,8 @@ Where it fails:
 
 ## 2026-11-26: Fish growth and feed, tilapia (scenario estimate, not validated)
 
+Tags: #topic/fish-growth-feed #species/tilapia
+
 Run: `python src/fish_growth.py` (UVI check) and `src/simulate_crop_cycle.py`, 28 days, on both basil raft scenarios. Fish gain is now feed x temperature factor / FCR 1.7, replacing the placeholder feed / FCR x fish score x 0.8. All new values are candidates pending Batch 003.
 
 - **Feeding at the SRAC 282 table brackets UVI's measured growth.** Starting from UVI's 79 g fish at UVI's 24 to 29 °C, the mid table rate gives 537 g after 24 weeks, the low rate 283 g and the high rate 1,021 g. UVI measured 814 g. At a steady 28 °C, the mid rate gives 721 g (11 percent low). UVI fed to satiation, which seems to sit in the upper half of the table.
@@ -281,6 +315,8 @@ Run: `python src/fish_growth.py` (UVI check) and `src/simulate_crop_cycle.py`, 2
 - **Feeding the UVI feed-ratio fish at the table rate (about 2.25 percent) would overload the raft.** TAN climbs to about 94 mg/L in 28 days. So at table feeding the same raft carries only about 45 percent of that stock. This is a sensitivity run only; the committed scenarios keep 1 percent.
 
 ## 2026-11-26: Heating and climate, NL glasshouse and Karnataka polyhouse (scenario estimate, not validated)
+
+Tags: #topic/energy-climate #market/netherlands #market/india
 
 Run: `python src/heat_demand.py` (results in `data/simulation/results/greenhouse_heat_demand.json`). An hourly heat balance on a mean day per month from KNMI De Bilt and IMD Bengaluru 1991-2020 normals. The loss coefficient is calibrated to KEMA 2012's Venlo radish figure. All values are candidates pending Batch 003.
 
@@ -300,12 +336,16 @@ Run: `python src/heat_demand.py` (results in `data/simulation/results/greenhouse
 
 ## 2026-11-26: Swaps checkpoint, NFT yield and Dutch NFT and media prices (scenario estimate, not validated)
 
+Tags: #topic/components-design #topic/costs-economics #species/basil #market/netherlands
+
 Run: `run.bat swaps_basil_nl` and `run.bat swaps_basil_karnataka` again, after adding a sourced NFT-to-raft basil yield ratio of 0.83 to 0.95 (Blunk 2023, Pasch 2021) and Dutch prices for NFT channels (€16.75 to €18.61 per m) and expanded clay (€188 to €440 per m³). All are candidates pending Batch 003.
 
 - **NFT now has a cost per kg: NL €4.42 / 5.89 / 7.73, Karnataka ₹50.81 / 72.37 / 99.00** (low / mid / high), against €10.04 and ₹133.49 mid for the raft. That is still not like-for-like (*). Channel metres per m² aren't sourced, so the channels are unpriced, and in NL the separate biofilter NFT needs has no price. Most of the drop comes from fish feed at 25% of the raft rate (SRAC 454, low confidence) and no raft aeration, so this is the least reliable swap in the table.
 - **Media bed still has no cost per kg.** Knaus 2020 found no significant weight difference between gravel, raft and grow pipes, but its numbers sit in a table image that couldn't be read. A non-significant difference isn't turned into a ratio. With clay media the NL media bed costs €130 per m² per year mid, against €243 for the raft, before the clay's lifetime and the bed container, which are both gaps.
 
 ## 2026-11-26: Swaps checkpoint, side-by-side part swaps (scenario estimate, not validated)
+
+Tags: #topic/components-design #topic/costs-economics #market/netherlands #market/india
 
 Run: `run.bat swaps_basil_nl` and `run.bat swaps_basil_karnataka` (`scripts/compare_swaps.py`). Base: 100 m² tilapia + basil DWC raft, owner labour, mid case. Each row is the change against the base. A (*) means the swap opens cost gaps, so some of its costs are left out and the change is not like-for-like. New values are candidates pending Batch 003.
 
@@ -329,11 +369,15 @@ Run: `run.bat swaps_basil_nl` and `run.bat swaps_basil_karnataka` (`scripts/comp
 
 ## 2026-11-26: Equipment P1 research, Batch 002 candidates (scenario estimate, not validated)
 
+Tags: #topic/components-design #topic/costs-economics #market/netherlands #market/india
+
 - Karnataka basil DWC configurator, mid case: INR 110.25 to 130.78 per kg of plant output (low to high case moves from 91.65-130.41 to 106.95-156.78). Why: polyhouse life (10-12 yr) and an India water price are now counted instead of left out as gaps. The water price is Chennai's commercial tariff (Rs 99-163/m3) used as a proxy, because no current Bengaluru tariff was found.
 - Netherlands basil DWC: unchanged at EUR 8.27 / 10.04 / 12.21 per kg. The basil seed price added (EUR 0.0005-0.002 per seed) is too small to move it.
 - All new values are candidates pending Batch 002 approval.
 
 ## 2026-11-25: Nitrate removal added (water exchange and filter-tank losses)
+
+Tags: #topic/nitrogen-cycle #species/basil
 
 Run: `src/simulate_crop_cycle.py`, 28 days, both basil raft scenarios, with UVI-style solids handling assumed. Scenario estimate, not validated. New values are candidates pending Batch 002.
 
@@ -348,6 +392,8 @@ Run: `src/simulate_crop_cycle.py`, 28 days, both basil raft scenarios, with UVI-
 - **The starter fixture is now nitrate-limited again** (1.44 kg/m²). With only about a tenth of UVI's feed per m², the same loss fraction leaves too little nitrate for 90 plants. This again says to size fish feed to about 80 g per m² per day.
 
 ## 2026-11-25: Cost of production per kg from the component configurator
+
+Tags: #topic/costs-economics #topic/components-design #species/basil #market/netherlands #market/india
 
 Run: `scripts/configure_system.py` (or `run.bat configure_basil_dwc_nl` / `configure_basil_dwc_karnataka`) on the candidate catalog in `data/catalog/`. Scenario estimate, not validated. Tilapia + basil DWC raft, 100 m² grow area, sized from UVI rules (80 g feed per m² per day, 160 kg fish per m³ tank per year). Counts build cost spread over each part's life, electricity, feed, fingerlings, seeds, water, heating and labour. Logistics, packaging, land and financing are not included. Fish are a co-product and are not credited.
 
@@ -369,6 +415,8 @@ Run: `scripts/configure_system.py` (or `run.bat configure_basil_dwc_nl` / `confi
 
 ## 2026-11-25: Unit design comparison rerun after PR #11
 
+Tags: #topic/costs-economics #species/basil #market/netherlands #market/india
+
 Rerun of `scripts/compare_unit_configurations.py` after the nitrate-uptake fix (PR #11). Scenario estimate, not validated. The simulated UVI-ratio basil yield is now 2.00 kg/m² per harvest, so the top of the basil yield range is 26.0 kg/m² per year (was 25.9). The starter fixture now simulates 1.91 kg/m² per harvest (was 0.77).
 
 - **Only the high and mid cases move, by under 1%.** Netherlands owner-run: €111 to €207 per m² per year (was €111 to €206). Karnataka owner-run at Ajit's price: ₹1,097 to ₹5,766.
@@ -377,6 +425,8 @@ Rerun of `scripts/compare_unit_configurations.py` after the nitrate-uptake fix (
 
 ## 2026-11-25: Karnataka rerun at Ajit's Bangalore price
 
+Tags: #topic/costs-economics #species/basil #market/india
+
 Run: `scripts/compare_unit_configurations.py`, Karnataka basil price set to ₹100-250/kg (Ajit's local read, depends on processed, fresh or organic; agrees with the ₹65-180 listings). Scenario estimate, not validated. Headroom = revenue minus labour and electricity.
 
 - **Owner-run basil: ₹1,100 to ₹5,740 per m² per year** (about €10 to €52), up about 50% from the listing price, but still well below the Dutch owner-run case (€111 to €206).
@@ -384,6 +434,8 @@ Run: `scripts/compare_unit_configurations.py`, Karnataka basil price set to ₹1
 - Where a unit lands in the band depends on grade (fresh, processed, organic). A defined grade and buyer would settle it.
 
 ## 2026-11-25: Which unit design clears labour and electricity (Netherlands vs India)
+
+Tags: #topic/costs-economics #species/basil #market/netherlands #market/india
 
 Run: `scripts/compare_unit_configurations.py` on `data/scenarios/unit_configuration_candidates_v0.json`. Scenario estimate, not validated. **Headroom** = revenue minus labour and electricity per m² per year; it still has to pay heating, CAPEX, consumables and any uncosted owner time. Review: `docs/unit_configuration_economics_review.md`.
 
@@ -406,9 +458,11 @@ Basil yield: 23.4 to 25.9 kg/m² per year (UVI canon to simulated UVI feed ratio
 - The India table above uses the demoted band; see `docs/unit_configuration_economics_review.md` for base-price numbers.
 - Biggest gaps: basil harvest and pack hours per kg, Dutch heating demand, build cost per m².
 
-Related truths: [[Truths/Business/Business|Business]] and [[Truths/Operations/Operations|Operations]] (UE_0001 to UE_0011, candidates).
+Related truths: [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]] (UE_0001 to UE_0011, candidates).
 
 ## 2026-11-25: New nitrification and nitrate uptake models (PR #6 and PR #11)
+
+Tags: #topic/nitrogen-cycle #topic/plants-light #species/basil
 
 Run: `src/simulate_crop_cycle.py`, 28 days, both basil raft scenarios, with the raft (11.25 m²) as the only nitrifying surface. All new model values are candidates. This **supersedes the revenue rerun entry below** for current numbers. Details and source reliability: [[Learnings/Nitrification Model Findings|Nitrification Model Findings]].
 
@@ -424,6 +478,8 @@ Run: `src/simulate_crop_cycle.py`, 28 days, both basil raft scenarios, with the 
 
 ## 2026-11-25: Basil revenue range rerun after the nitrification and pH fix
 
+Tags: #topic/costs-economics #species/basil
+
 The 28-day basil runs were regenerated after PR #6 (nitrification model and basil pH scoring fix), and the revenue range was rebuilt from them. This **supersedes the two entries below** for current numbers. Same price and saleability inputs as before, still pending your approval.
 
 | Scenario | Harvest kg/m² | Water state over the run | € per m² per year (cons. / base / opt.) |
@@ -438,6 +494,8 @@ The 28-day basil runs were regenerated after PR #6 (nitrification model and basi
 
 ## 2026-11-25: Basil gross revenue range
 
+Tags: #topic/costs-economics #species/basil
+
 Run: `scripts/build_basil_revenue_range.py` on the two 28-day basil results (PR #3). Gross revenue only, with no costs, margin or profit. 13 crops per year (UVI staggered trial). Prices are €7, €8 and €9/kg (provisional Dutch wholesale examples). Saleability is 85%, 90% and 95% (provisional assumptions).
 
 | Scenario | Harvest kg/m² | € per m² per year (cons. / base / opt.) |
@@ -451,6 +509,8 @@ Run: `scripts/build_basil_revenue_range.py` on the two 28-day basil results (PR 
 
 ## 2026-11-25: Basil grown to a full 28-day harvest
 
+Tags: #topic/plants-light #species/basil
+
 Run: `src/simulate_crop_cycle.py` on the `basil_raft_crop_cycle` scenarios (PR #1). Basil cut-mass growth is calibrated to the UVI anchor: 8 plants/m², 28 days, 2.0 kg/m² per harvest.
 
 - **Starter fixture (8 kg tilapia, 90 basil plants, 11.25 m²): about 1.2 kg/m² per harvest.** The basil runs short of nitrate, which falls from 42 to about 15 mg/L by day 27. Feed per m² is about a tenth of what UVI used.
@@ -458,7 +518,7 @@ Run: `src/simulate_crop_cycle.py` on the `basil_raft_crop_cycle` scenarios (PR #
 - **Bug found:** before this run, basil was never nitrate-limited because of a mismatched field name. Earlier basil runs were too optimistic.
 - **Model gap:** the basil pH score is 0 at any pH from 6.9 to 7.6, the normal aquaponic range, because it uses hydroponic ranges. UVI grew basil well at pH 7.4.
 
-Related truths: [[Truths/Biology/Biology|Biology]] (CROP_0002 to CROP_0004), [[Truths/Operations/Operations|Operations]] (CROP_0006, CROP_0007).
+Related truths: [[Truths/Plants and Light/Plants and Light|Plants and Light]] (CROP_0002 to CROP_0004, CROP_0006, CROP_0007).
 
 ## Related Notes
 

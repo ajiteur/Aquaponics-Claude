@@ -45,6 +45,12 @@ RESEARCH_FOLDERS = [
 TIER_ORDER = {"tier_1": 0, "tier_2": 1, "tier_3": 2}
 
 
+def truth_id(fact: dict) -> str:
+    """Plain fact id. The register lists ids as text, not links, so it does not pull
+    every truth into one cluster in Obsidian's graph; search the id to open a truth."""
+    return f"`{fact['fact_id']}`"
+
+
 def truth_link(fact: dict, table: bool = False) -> str:
     """Wikilink to a truth note; inside a table the alias pipe must be escaped."""
     folder = domain_folder(fact)
@@ -109,6 +115,9 @@ def render_source_register(facts: list[tuple[dict, Path]]) -> str:
         "official and university sources, Tier 2 reputable publishers and peer-reviewed journals,",
         "Tier 3 commercial or grey literature.",
         "",
+        "Truth ids are plain text, not links, so this register does not become one giant hub in the",
+        "graph. Search an id (for example with Ctrl+O) to open the truth.",
+        "",
         "## Sources behind the truths",
         "",
         "| Source | Tier | Type | Truths | Also corroborates |",
@@ -117,14 +126,14 @@ def render_source_register(facts: list[tuple[dict, Path]]) -> str:
     for source_id, data in sorted(cited.items(), key=sort_key):
         tiers = ", ".join(sorted(data["tiers"])) or "not recorded"
         types = ", ".join(sorted(data["types"])) or "not recorded"
-        primary = ", ".join(truth_link(f, table=True) for f in data["primary"])
-        also = ", ".join(truth_link(f, table=True) for f in data["corroborating"])
+        primary = ", ".join(truth_id(f) for f in data["primary"])
+        also = ", ".join(truth_id(f) for f in data["corroborating"])
         lines.append(f"| `{source_id}` | {tiers} | {types} | {primary} | {also} |")
     lines += ["", "## Sources cited only as corroboration", ""]
     if corroborating_only:
         lines += ["| Source | Corroborates |", "|---|---|"]
         for source_id, data in sorted(corroborating_only.items()):
-            lines.append(f"| `{source_id}` | {', '.join(truth_link(f, table=True) for f in data['corroborating'])} |")
+            lines.append(f"| `{source_id}` | {', '.join(truth_id(f) for f in data['corroborating'])} |")
     else:
         lines.append("- None.")
     lines += [

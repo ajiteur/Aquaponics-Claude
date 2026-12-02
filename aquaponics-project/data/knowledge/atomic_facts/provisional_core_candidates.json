@@ -39,7 +39,15 @@
         }
       },
       "merged_at_utc": "20260404T232541Z",
-      "provisional_reason": "source_conditional"
+      "provisional_reason": "source_conditional",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PROV_CORE_0002",
@@ -80,7 +88,15 @@
         }
       },
       "merged_at_utc": "20260404T232541Z",
-      "provisional_reason": "source_conditional"
+      "provisional_reason": "source_conditional",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PROV_CORE_0003",
@@ -122,7 +138,15 @@
         }
       },
       "merged_at_utc": "20260404T232541Z",
-      "provisional_reason": "source_conditional"
+      "provisional_reason": "source_conditional",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PROV_CORE_0004",
@@ -165,7 +189,16 @@
         }
       },
       "merged_at_utc": "20260404T232541Z",
-      "provisional_reason": "source_conditional"
+      "provisional_reason": "source_conditional",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PROV_CORE_0005",
@@ -204,7 +237,15 @@
         }
       },
       "merged_at_utc": "20260404T232541Z",
-      "provisional_reason": "source_conditional"
+      "provisional_reason": "source_conditional",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

@@ -15,3 +15,6 @@ tmp_*/
 
 # Local runs from run.py (python run.py <name>)
 data/simulation/results/local_runs/
+
+# Obsidian rewrites its window layout constantly; keep it local so pulls do not clash.
+knowledge-vault/.obsidian/workspace.json

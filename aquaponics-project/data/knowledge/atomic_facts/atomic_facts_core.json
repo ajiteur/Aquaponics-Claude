@@ -40,7 +40,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T213739Z"
+      "merged_at_utc": "20260404T213739Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0002",
@@ -82,7 +90,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T213739Z"
+      "merged_at_utc": "20260404T213739Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0003",
@@ -124,7 +141,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T213739Z"
+      "merged_at_utc": "20260404T213739Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0004",
@@ -166,7 +192,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T213739Z"
+      "merged_at_utc": "20260404T213739Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0005",
@@ -208,7 +243,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T213739Z"
+      "merged_at_utc": "20260404T213739Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0006",
@@ -249,7 +292,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T214308Z"
+      "merged_at_utc": "20260404T214308Z",
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0007",
@@ -290,7 +341,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T214308Z"
+      "merged_at_utc": "20260404T214308Z",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0008",
@@ -331,7 +390,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T214308Z"
+      "merged_at_utc": "20260404T214308Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0009",
@@ -372,7 +439,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T214308Z"
+      "merged_at_utc": "20260404T214308Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0010",
@@ -413,7 +488,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T214308Z"
+      "merged_at_utc": "20260404T214308Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0011",
@@ -454,7 +537,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T214308Z"
+      "merged_at_utc": "20260404T214308Z",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0012",
@@ -501,7 +592,15 @@
         }
       },
       "merged_at_utc": "20260404T214315Z",
-      "provisional_reason": "candidate_pending_user_review"
+      "provisional_reason": "candidate_pending_user_review",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0013",
@@ -543,7 +642,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T215615Z"
+      "merged_at_utc": "20260404T215615Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0014",
@@ -584,7 +692,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T215615Z"
+      "merged_at_utc": "20260404T215615Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0015",
@@ -626,7 +742,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T215615Z"
+      "merged_at_utc": "20260404T215615Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0016",
@@ -668,7 +793,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T215615Z"
+      "merged_at_utc": "20260404T215615Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0017",
@@ -709,7 +843,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0018",
@@ -750,7 +893,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0019",
@@ -791,7 +942,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0020",
@@ -832,7 +991,15 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CORE_0021",
@@ -873,7 +1040,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

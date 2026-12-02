@@ -37,7 +37,15 @@
         }
       },
       "merged_at_utc": "20260404T215615Z",
-      "provisional_reason": "medium_confidence_requires_confirmation"
+      "provisional_reason": "medium_confidence_requires_confirmation",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

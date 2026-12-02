@@ -39,7 +39,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PARAM_0002",
@@ -80,7 +89,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PARAM_0003",
@@ -121,7 +139,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

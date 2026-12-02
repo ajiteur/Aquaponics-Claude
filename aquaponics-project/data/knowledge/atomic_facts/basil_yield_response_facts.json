@@ -38,7 +38,18 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "energy-climate"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "BYR_0002",
@@ -78,7 +89,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "BYR_0003",
@@ -111,7 +132,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/species/*/ model blocks)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "BYR_0004",
@@ -146,7 +177,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (gravel-bed N and basil density fixes)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "BYR_0005",
@@ -187,7 +228,17 @@
           "record": "Approval Batch 004, approved as recommended (thread message 2026-11-26 15:57 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }
