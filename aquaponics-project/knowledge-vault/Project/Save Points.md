@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-011 (2026-12-02)
+
+- **Commit:** `198ec23` on `main` (merge of PR #61), after PRs #55 to #61.
+- **What it holds:** the Obsidian restructure (approval batches in `Project/Approvals/`, generated Component Catalog, Species and Markets pages, glossary, topic folders, reviewed tags on all 138 truths, 33 concepts, truths hidden in the global graph, Vault Structure Decisions record, Knowledge Coverage note), `.obsidian/` untracked with shared defaults in `obsidian-defaults/`, and Approval Batch 012: a GRADE certainty on every truth (40 high, 74 moderate, 24 low; 25 downgrade reasons still unclassified) and ranks on three duplicate pairs. No simulation values changed.
+- **Checks:** on `198ec23`: tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** re-calibrate the GRADE downgrades (25 unclassified), UQ-017, UQ-019 to UQ-022, basil unchecked out of sample, the phreeqc.dat check, India GST rates, NL fingerling and feed quotes, Karnataka fixed electricity charge, every model still a candidate, and the Telangana rates gap.
+
 ### save-point-010 (2026-12-02)
 
 - **Commit:** the merge of PR #54 on `main`, after PRs #50 to #54.
