@@ -7,7 +7,8 @@ Run the simulation and the unit-economics comparison on your own PC, without Cla
 1. Open PowerShell in `Documents\Aquaponics-Claude` and get the latest code: `git pull`.
 2. Go into the project folder: `cd aquaponics-project`.
 3. Check Python works: `python --version` (3.9 or newer). If that opens the Microsoft Store or fails, use the real install instead: `C:\Users\ajith\AppData\Local\Python\bin\python.exe --version`, and use that full path wherever these notes say `python`.
-4. Optional, for the research and LLM scripts only (`run.py` needs nothing extra):
+4. Set up the Obsidian settings (graph colours and filters): `python scripts/setup_obsidian.py`. It copies the shared settings from `obsidian-defaults/` into `knowledge-vault/.obsidian/` only where a file is missing, so your own changes are kept. `run.bat` does this for you. To go back to the shared settings, close Obsidian and run it with `--force`.
+5. Optional, for the research and LLM scripts only (`run.py` needs nothing extra):
    - `python -m venv .venv`
    - `.\.venv\Scripts\Activate.ps1` (if PowerShell blocks it, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once)
    - `pip install -r requirements.txt`

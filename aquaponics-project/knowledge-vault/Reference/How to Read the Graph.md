@@ -4,7 +4,7 @@ Open the graph with **Ctrl+G** (or the graph icon on the left).
 
 ## What the colours mean
 
-These colours come with the vault (`.obsidian/graph.json`). You can change them under the graph's settings, **Groups**.
+These colours come from the shared settings in `obsidian-defaults/graph.json`, copied into the vault by `python scripts/setup_obsidian.py` (or `run.bat`). You can change them under the graph's settings, **Groups**; your changes stay on your PC and never block a `git pull`.
 
 Truths are coloured by topic:
 
