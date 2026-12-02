@@ -605,6 +605,91 @@
       "url": "https://probots.co.in/protecht-ip65-waterproof-plastic-enclosure-wpe16.html",
       "read_date": "2026-12-02",
       "source_tier": "tier_3"
+    },
+    "oneindia_tilapia_bangalore_2026": {
+      "citation": "Oneindia, 'Tilapia Rate in Bangalore' daily price page (Rs 320/kg, same value every day 22-29 Nov 2026; data source not named)",
+      "url": "https://www.oneindia.com/tilapia-price-in-bangalore.html",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "indiamart_red_tilapia_bengaluru": {
+      "citation": "IndiaMART listing, Red Tilapia Fish, live, bulk for restaurants, Rs 250/kg excluding taxes, Integrated Marketing Producer Association, Bengaluru (undated)",
+      "url": "https://www.indiamart.com/proddetail/red-tilapia-fish-26288340697.html",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "tradeindia_tilapia_satara": {
+      "citation": "TradeIndia listing, Tilapia fish Rs 100/kg, MOQ 300 kg, Nature Grown Farmer Producer Company, Satara, Maharashtra (undated)",
+      "url": "https://www.tradeindia.com/bengaluru/tilapia-fish-city-183339.html",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "oliveira_2025_fresh_duckweed_tilapia": {
+      "citation": "Oliveira M.C. de et al. 2025, Productive performance, body measurements and meat composition in Nile tilapia juveniles supplemented with fresh duckweed, Ciencia Animal Brasileira 26, e-80495E (read via the AquaHoy summary; primary not read)",
+      "url": "https://aquahoy.com/duckweed-the-key-to-reducing-costs-in-tilapia/",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_2",
+      "note": "Peer-reviewed study, but the numbers were read from a secondary summary; treat as tier_2 until the primary is read."
+    },
+    "tavares_2008_dried_duckweed_tilapia": {
+      "citation": "Tavares, Rodrigues, Fracalossi, Esquivel, Roubach 2008, Dried duckweed and commercial feed promote adequate growth performance of tilapia fingerlings, Biotemas 21(3):91-97",
+      "url": "https://agris.fao.org/search/en/records/64736812e17b74d22254b48c",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_1"
+    },
+    "kerc_tariff_order_2026_27": {
+      "citation": "KERC tariff schedule FY 2026-27 (effective 2026-04-01), as published by Hukeri Rural Electric Co-operative; LT-4 and LT-5 applicability and rates",
+      "url": "https://hrecs.co.in/app/documents/TariffRates2026-27-28.pdf",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_1"
+    },
+    "thediscombill_karnataka_2026_27": {
+      "citation": "thediscombill.com, Karnataka Electricity Tariff 2026-27 (third-party summary of the KERC order)",
+      "url": "https://thediscombill.com/tariffs/karnataka/",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "pfeiffer_malone_2008_airlift": {
+      "citation": "Pfeiffer and Malone 2008, Airlifts combine pumping, water treatment in recirculation systems, Global Aquaculture Advocate (USDA-ARS, LSU)",
+      "url": "https://www.globalseafood.org/advocate/airlifts-combine-pumping-water-treatment-recirculation-systems/",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_2"
+    },
+    "shallouf_2019_engineered_airlift": {
+      "citation": "Shallouf, Ahmed and Abdou 2019, Engineered-airlift pumps for aquaculture applications using multiphase flow analysis, Aquacultural Engineering (abstract)",
+      "url": "https://agris.fao.org/search/en/records/65e014330f3e94b9e5df0df7",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_1"
+    },
+    "forum_permies_leap_2012": {
+      "citation": "permies.com forum thread 'Low Energy Aquaponics (LEAP)', 2012",
+      "url": "https://permies.com/t/12615/Energy-Aquaponics-LEAP",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "forum_osE_low_energy_aquaponics_2012": {
+      "citation": "Open Source Ecology forum, 'Low Energy Aquaponics', 2012",
+      "url": "https://forum.opensourceecology.org/discussion/comment/3369.html",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "forum_reddit_mitigating_power_cost_2024": {
+      "citation": "Reddit r/aquaponics, 'Mitigating power cost?', July 2024 (read via a mirror)",
+      "url": "https://www.reddit.com/r/aquaponics/comments/1dsmj6q/mitigating_power_cost/",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "forum_permies_homemade_fish_food_2013": {
+      "citation": "permies.com forum thread 'experience with homemade fish food?', 2013",
+      "url": "https://permies.com/t/48578/experience-homemade-fish-food",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
+    },
+    "forum_waldeneffect_2013": {
+      "citation": "Walden Effect blog, 'Disadvantages of aquaponics', 2013, with reader comments",
+      "url": "https://waldeneffect.org/blog/Disadvantages_of_aquaponics",
+      "read_date": "2026-12-02",
+      "source_tier": "tier_3"
     }
   },
   "design_rules": {
@@ -6067,6 +6152,55 @@
         "vat_rate_basis": null,
         "note": "GST not stated."
       }
+    },
+    {
+      "input_id": "tilapia_sale_price_per_kg",
+      "region": "india",
+      "unit": "INR/kg",
+      "value": {
+        "low": 100.0,
+        "high": 250.0
+      },
+      "favourable": "high",
+      "price_basis": "Whole tilapia sold by the grower: Rs 100/kg wholesale from a Satara farmer company (MOQ 300 kg) to Rs 250/kg live bulk for restaurants in Bengaluru. A consumer-facing Bengaluru rate of Rs 320/kg is kept out of the range (retail, source not named).",
+      "source_ids": [
+        "tradeindia_tilapia_satara",
+        "indiamart_red_tilapia_bengaluru",
+        "oneindia_tilapia_bangalore_2026"
+      ],
+      "source_tier": "tier_3",
+      "source_gate": "conditional",
+      "source_gate_reason": "Online listings (Tier 3), undated, one seller each; no official farm-gate series found.",
+      "confidence": "low",
+      "confidence_reason": "Three listings span Rs 100-320/kg and differ in channel (wholesale, live restaurant bulk, retail) and state. A farm-gate price for a 0.5 kg fish in Karnataka is not recorded; the low end comes from Maharashtra.",
+      "corroboration": {
+        "status": "conflicting",
+        "source_ids": [
+          "tradeindia_tilapia_satara",
+          "indiamart_red_tilapia_bengaluru",
+          "oneindia_tilapia_bangalore_2026"
+        ]
+      },
+      "currency_code": "INR",
+      "market": {
+        "region": "india",
+        "currency_code": "INR",
+        "price_year": {
+          "low": 2026,
+          "high": 2026
+        },
+        "price_year_basis": "retail_listing_read_date",
+        "note": "Rs 250 is Bengaluru (Karnataka); Rs 100 is Satara (Maharashtra)."
+      },
+      "tax": {
+        "vat_included": null,
+        "vat_rate": null,
+        "vat_rate_basis": null,
+        "note": "A sale price, not a cost. GST basis of the listings not recorded; Rs 250 says 'excluding all taxes'."
+      },
+      "status": "candidate_pending_user_review",
+      "approval_batch": "Approval Batch 016",
+      "use": "Fish sales offset only (build.fish_credit). Never part of counted cost."
     }
   ],
   "tax_rules": {

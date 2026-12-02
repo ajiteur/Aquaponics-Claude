@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (40)
+## Truths (43)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -28,6 +28,9 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
+- [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
+- [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
+- [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's|FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20|FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0003 Tilapia stop feeding below about 17 C (63 F)|FISH_0003 Tilapia stop feeding below about 17 C (63 F)]] (accepted, approved)

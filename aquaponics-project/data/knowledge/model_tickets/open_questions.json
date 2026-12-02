@@ -235,6 +235,16 @@
       "source_section": "Held-out validation, warm-climate and India farms, 2026-12-01",
       "priority": "medium",
       "status": "open"
+    },
+    {
+      "ticket_id": "UQ-024",
+      "topic": "tilapia_farm_gate_sale_price_unknown",
+      "issue": "Break-even of the base unit hinges on the price the grower is paid for whole tilapia (about 1,770 kg a year from the 100 m2 unit). Karnataka: only online listings, Rs 100-250/kg (Satara wholesale, Bengaluru live bulk; Rs 320 retail kept out), candidate in Batch 016. Netherlands: no farm-gate price at all; only 2018 retail fillet prices and a 2025 export unit value. With basil at Rs 100/kg the Karnataka unit needs about Rs 79/kg for fish (mid case); the Dutch unit with lights and a heat pump needs about EUR 10/kg with basil at EUR 7.",
+      "why_unresolved": "Ajit has no live Bangalore price (2026-12-02). No official farm-gate series was found for Karnataka tilapia or for Dutch tilapia.",
+      "evidence_still_needed": "Karnataka: a state fisheries department or NFDB market price report, an FFDA or KVAFSU rate list, or two buyer quotes for 0.5 kg live tilapia. Netherlands: a buyer quote or a Dutch market report for whole fresh tilapia.",
+      "source_section": "Cost levers toward break-even, 2026-12-02 (runs/levers_basil_karnataka.json, levers_basil_nl.json)",
+      "priority": "high",
+      "status": "open"
     }
   ]
 }

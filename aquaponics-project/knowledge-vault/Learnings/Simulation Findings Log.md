@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-02: Cost levers toward break-even (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/fish-growth-feed #topic/energy-climate #species/basil #species/tilapia #market/netherlands #market/india
+
+New tool `scripts/cost_levers.py` (`run.bat levers_basil_karnataka`, `levers_basil_nl`) runs each lever alone, then stacks them. Details in [[Learnings/Cost Levers|Cost Levers]]. Not counted yet: transport, owner labour, land, packaging (farm-gate production cost only; transport comes with the logistics layer).
+
+- **The fish were never credited.** The 100 m² unit makes about 1,770 kg of tilapia a year. Sold at ₹100-250/kg (candidate), it lowers Karnataka net cost per kg of basil from ₹158 to ₹30 mid (₹−61 to ₹118). With basil at ₹100, the unit covers its counted cost in the mid case once tilapia sells for ₹79/kg or more (₹126 in the high-cost case).
+- **Karnataka, next biggest:** dropping fan-pad cooling −₹23, duckweed for 30% of the ration −₹16, aeration from oxygen demand −₹9 (but +₹74 in the high case), rainwater −₹8, hard-water pH −₹8, own fingerlings −₹6.5. All conditional. Feeding at 60 instead of 80 g/m²/day saves ₹19 alone but raises net cost once fish are sold, so the stack skips it.
+- **Netherlands:** lights to the plateau DLI (−€16.2) and a heat pump (−€5.5 after lights) take mid from €36.09 to €14.38/kg; all levers €10.51. Still above €7-9; break-even would need tilapia at about €10/kg with basil at €7 (no Dutch farm-gate price found).
+- **Tariff check:** KERC lists aquaculture under LT-5, so the cheaper LT-4(c) tariff is not a lever.
+
 ## 2026-12-02: What each location factor adds to cost per kg (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #topic/energy-climate #topic/oxygen-water-quality #species/basil #species/tilapia #market/netherlands #market/india

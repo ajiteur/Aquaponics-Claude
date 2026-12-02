@@ -32,7 +32,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (5 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (8 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (8 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (12 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (3 truths)
@@ -52,19 +52,19 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
 - [[Concepts/Heating Systems|Heating Systems]] (6 truths)
 - [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (5 truths)
-- [[Concepts/Energy Use|Energy Use]] (6 truths)
+- [[Concepts/Energy Use|Energy Use]] (8 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (5 truths)
-- [[Concepts/Market Prices|Market Prices]] (3 truths)
+- [[Concepts/Market Prices|Market Prices]] (4 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (5 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (2 truths)
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (5 truths)
-- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (7 truths)
+- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (9 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]

@@ -5,6 +5,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 ## Logs (written by hand)
 
 - [[Learnings/Simulation Findings Log|Simulation Findings Log]]: dated model findings, newest work first
+- [[Learnings/Cost Levers|Cost Levers]]: what would bring the base unit to break-even, ranked and stacked, with grower-forum ideas
 - [[Learnings/Location Factors|Location Factors]]: each site factor (altitude, climate, light, water, power, land, labour, subsidies), the equipment it forces and its cost path, with gaps
 - [[Learnings/Nitrification Model Findings|Nitrification Model Findings]]: the nitrification and nitrate fixes in detail
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
