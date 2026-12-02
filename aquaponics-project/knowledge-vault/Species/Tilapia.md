@@ -9,7 +9,7 @@ check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (26)
+## Truths (29)
 
 ### Biology
 
@@ -22,6 +22,9 @@ check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Biology/FISH_0007 UVI fed its tilapia a complete floating pellet with 32 percent|FISH_0007 UVI fed its tilapia a complete floating pellet with 32 percent]] (accepted, approved)
 - [[Truths/Biology/FISH_0008 No thermal growth coefficient or specific growth rate for Nile|FISH_0008 No thermal growth coefficient or specific growth rate for Nile]] (provisional)
 - [[Truths/Biology/FISH_0009 Nile tilapia (three strains, 1.4 to 1.9 g start, 120 days) grew with|FISH_0009 Nile tilapia (three strains, 1.4 to 1.9 g start, 120 days) grew with]] (accepted, approved)
+- [[Truths/Biology/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food]] (provisional)
+- [[Truths/Biology/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
+- [[Truths/Biology/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
 - [[Truths/Biology/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Biology/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about]] (provisional)
 - [[Truths/Biology/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a]] (provisional)

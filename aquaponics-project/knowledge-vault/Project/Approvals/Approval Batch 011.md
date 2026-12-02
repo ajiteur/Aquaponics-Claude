@@ -29,6 +29,6 @@ Opened: 2026-12-02, against `main` after PR #51 (Batch 010 growth model). Covers
 
 ## Related Notes
 
-- [[Project/Approval Batch 010|Approval Batch 010]]
+- [[Project/Approvals/Approval Batch 010|Approval Batch 010]]
 - [[Project/Feasibility Register|Feasibility Register]]
 - [[Project/Save Points|Save Points]]
