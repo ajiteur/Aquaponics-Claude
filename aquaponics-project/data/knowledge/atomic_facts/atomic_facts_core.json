@@ -43,11 +43,13 @@
       "merged_at_utc": "20260404T213739Z",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity"
+          "ph-alkalinity",
+          "plants-light"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -98,7 +100,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -149,7 +152,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -195,12 +199,13 @@
       "merged_at_utc": "20260404T213739Z",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "ph-alkalinity"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -250,7 +255,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -299,7 +305,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -344,11 +351,12 @@
       "merged_at_utc": "20260404T214308Z",
       "contributes_to": {
         "topics": [
-          "fish-growth-feed"
+          "system-basics"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -397,7 +405,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -446,7 +455,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -491,11 +501,13 @@
       "merged_at_utc": "20260404T214308Z",
       "contributes_to": {
         "topics": [
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "plants-light"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -540,11 +552,12 @@
       "merged_at_utc": "20260404T214308Z",
       "contributes_to": {
         "topics": [
-          "fish-growth-feed"
+          "system-basics"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -595,11 +608,12 @@
       "provisional_reason": "candidate_pending_user_review",
       "contributes_to": {
         "topics": [
-          "fish-growth-feed"
+          "system-basics"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -650,7 +664,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -699,7 +714,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -745,12 +761,13 @@
       "merged_at_utc": "20260404T215615Z",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "ph-alkalinity"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -801,7 +818,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -846,12 +864,13 @@
       "merged_at_utc": "20260404T222043Z",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "ph-alkalinity"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -900,7 +919,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -949,7 +969,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -998,7 +1019,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -1043,12 +1065,13 @@
       "merged_at_utc": "20260404T222043Z",
       "contributes_to": {
         "topics": [
-          "ph-alkalinity",
-          "nitrogen-cycle"
+          "nitrogen-cycle",
+          "ph-alkalinity"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     }
   ]

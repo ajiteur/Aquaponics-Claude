@@ -42,16 +42,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "components-design",
-          "fish-growth-feed"
+          "components-design"
         ],
         "species": [
-          "tilapia",
-          "basil",
-          "lettuce"
+          "tilapia"
         ],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -97,13 +95,10 @@
         "topics": [
           "components-design"
         ],
-        "species": [
-          "tilapia",
-          "basil",
-          "lettuce"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -147,16 +142,12 @@
       "contributes_to": {
         "topics": [
           "components-design",
-          "fish-growth-feed",
-          "plants-light"
+          "energy-climate"
         ],
-        "species": [
-          "tilapia",
-          "basil",
-          "lettuce"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -192,16 +183,12 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "components-design",
-          "plants-light"
+          "components-design"
         ],
-        "species": [
-          "tilapia",
-          "basil",
-          "lettuce"
-        ],
+        "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -242,7 +229,8 @@
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -277,11 +265,13 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "components-design"
+          "components-design",
+          "costs-economics"
         ],
         "species": [],
         "markets": [],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -318,14 +308,14 @@
       "contributes_to": {
         "topics": [
           "components-design",
-          "energy-climate",
           "costs-economics"
         ],
         "species": [],
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -360,14 +350,14 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "components-design",
           "energy-climate"
         ],
         "species": [],
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -405,10 +395,8 @@
       "added_date_local": "2026-11-25",
       "contributes_to": {
         "topics": [
-          "components-design",
-          "oxygen-water-quality",
-          "fish-growth-feed",
-          "costs-economics"
+          "costs-economics",
+          "components-design"
         ],
         "species": [
           "tilapia"
@@ -416,7 +404,8 @@
         "markets": [
           "india"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -455,14 +444,14 @@
       "contributes_to": {
         "topics": [
           "components-design",
-          "energy-climate",
           "costs-economics"
         ],
         "species": [],
         "markets": [
           "india"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -508,14 +497,14 @@
       "approval_batch": "batch_003",
       "contributes_to": {
         "topics": [
-          "components-design",
           "energy-climate"
         ],
         "species": [],
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     },
     {
@@ -559,14 +548,14 @@
       "approval_batch": "batch_003",
       "contributes_to": {
         "topics": [
-          "components-design",
           "energy-climate"
         ],
         "species": [],
         "markets": [
           "netherlands"
         ],
-        "tag_basis": "keyword_rule"
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, read-through of every truth, 2026-12-02 (Gatekeeper sample found 4 of 12 rule tags off)"
       }
     }
   ]
