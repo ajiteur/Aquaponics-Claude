@@ -314,9 +314,10 @@ and copied in by `python scripts/setup_obsidian.py`.
 Hand-written vault notes: `Home.md`, `Project/**`, `Inbox/**`, `Learnings/Simulation
 Findings Log.md`. Generated vault notes: `Truths/**`, `Atomic Truths/**`,
 `Components/**`, `Concepts/**`, `Species/**`, `Markets/**`, `Sources/Source Register.md`,
-`Learnings/contradictions_log.md`, `Learnings/Swap Trade-offs.md`. After a canon or
+`Learnings/contradictions_log.md`, `Learnings/Swap Trade-offs.md`, `Learnings/Knowledge Coverage.md`. After a canon or
 catalog change, run `src/truth_tags.py --fill`, then re-run `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`,
-`src/export_catalog_to_vault.py` and `src/export_hubs_to_vault.py`. Approval batches
+`src/export_catalog_to_vault.py`, `src/export_hubs_to_vault.py` and
+`src/export_coverage_to_vault.py` (a thin node, under 3 truths, needs a written reason there). Approval batches
 live in `Project/Approvals/`.
 Knowledge-capture commits stay separate from code and canon commits.
 

@@ -11,6 +11,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 
 ## Generated
 
+- [[Learnings/Knowledge Coverage|Knowledge Coverage]]: truths per topic, concept, species and market; thin and empty nodes with the reason (`src/export_coverage_to_vault.py`)
 - [[Learnings/Swap Trade-offs|Swap Trade-offs]]: what changes when you swap a part (`scripts/compare_swaps.py --vault`)
 - [[Learnings/contradictions_log|Open Questions and Contradictions]]: open UQ tickets and conflicting truths (`src/export_registers_to_vault.py`)
 

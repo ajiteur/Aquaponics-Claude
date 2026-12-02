@@ -1,0 +1,2 @@
+# Windows batch files keep CRLF in the repo exactly as written (cmd.exe can misparse LF-only files).
+*.bat -text

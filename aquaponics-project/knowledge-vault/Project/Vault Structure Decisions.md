@@ -23,6 +23,28 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-02: Explain empty and thin nodes (Knowledge Coverage)
+
+**Asked by:** Ajit ("Why are operational guidance atomic truths empty? ... Are there other nodes that are empty or not traversed?").
+
+**What was found**
+
+- *Operational Guidance Atomic Truths* was empty because `operational_guidance.json` holds accepted guidance only and none is accepted yet. Its two candidates are in `provisional_operational_guidance.json`. The note said only "No facts found", and it had no links out, so it was a dead end in the graph.
+- No note is orphaned (every note has a link in). The thin nodes are Oxygen and Water Quality (1 truth) and seven concepts with 1 or 2 truths. Oxygen is thin because the dissolved oxygen thresholds live in the species evidence profiles, not in truths, and there is no aeration model (UQ-006).
+
+**What was done**
+
+- An empty April file now explains why it is empty and links its candidates (`src/export_obsidian_vault.py`). The Atomic Truths index says that it covers only the four April files and that Truths is the main view.
+- New generated note [[Learnings/Knowledge Coverage|Knowledge Coverage]] (`src/export_coverage_to_vault.py`): truths per topic, concept, species and market, accepted and single-source counts, and every thin or empty node with its reason. A test fails when a node falls under 3 truths without a written reason, or when a reason is left on a node that has grown.
+
+**Alternatives rejected**
+
+- *Delete the empty file or the Atomic Truths view.* Rejected: the view is kept for history, and an empty file with a reason is more useful than a missing one.
+- *Write the reasons into each concept note now.* Deferred: PR #59 was editing every concept note at the time, so the reasons sit in one note instead. Linking each thin concept note to its reason can follow once #59 merges.
+- *Re-map GRADE certainty in this PR.* Dropped: the Gatekeeper had already mapped certainty and rank for every truth in PR #59.
+
+**Future suggestion:** turn the oxygen gap into research (DO, CO2 and solids thresholds as truths, and an aeration model for UQ-006) when water-quality work is next on the roadmap.
+
 ## 2026-12-02: Obsidian settings no longer tracked by git (after #58)
 
 **What happened (mistake):** PR #58 changed the tracked `.obsidian/graph.json`. Obsidian had already rewritten that file on Ajit's PC, so `git pull` refused to run ("Your local changes ... would be overwritten"). PR #56 had untracked only `workspace.json`, but Obsidian rewrites every settings file in `.obsidian/` while it is open.
