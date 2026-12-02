@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-012 (2026-12-02)
+
+- **Commit:** `38a76b0` on `main` (merge of PR #65), after PRs #62 to #65.
+- **What it holds:** oxygen and water quality research with an aeration energy model (Batch 013: 11 OWQ truths accepted, the oxygen model approved for scenario use, still a candidate); water temperature bands for tilapia, lettuce and basil, heating, cooling and measurement (Batch 014); warm-water lettuce counter-measures and temperature-logger prices for NL and India (Batch 015, prices approved for scenario use); and the Location Factors hub (Bengaluru's 920 m altitude adds about 4% to mid basil cost per kg, scenario estimate, not validated).
+- **Checks:** on `38a76b0`: tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** basil root-zone temperature (no data found), re-calibrating the 25 unclassified GRADE downgrades, UQ-017 and UQ-019 to UQ-022, basil unchecked out of sample, the phreeqc.dat check, India GST rates, NL fingerling and feed quotes, Karnataka fixed electricity charge, every model still a candidate, and the Telangana rates gap.
+
 ### save-point-011 (2026-12-02)
 
 - **Commit:** `198ec23` on `main` (merge of PR #61), after PRs #55 to #61.
