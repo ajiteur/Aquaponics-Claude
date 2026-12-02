@@ -8,7 +8,7 @@ Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...
 
 Tags: #topic/costs-economics #topic/fish-growth-feed #topic/energy-climate #species/basil #species/tilapia #market/netherlands #market/india
 
-New tool `scripts/cost_levers.py` (`run.bat levers_basil_karnataka`, `levers_basil_nl`) runs each lever alone, then stacks them. Details in [[Learnings/Cost Levers|Cost Levers]]. Owner labour, land, packaging and logistics are left out.
+New tool `scripts/cost_levers.py` (`run.bat levers_basil_karnataka`, `levers_basil_nl`) runs each lever alone, then stacks them. Details in [[Learnings/Cost Levers|Cost Levers]]. Not counted yet: transport, owner labour, land, packaging (farm-gate production cost only; transport comes with the logistics layer).
 
 - **The fish were never credited.** The 100 m² unit makes about 1,770 kg of tilapia a year. Sold at ₹100-250/kg (candidate), it lowers Karnataka net cost per kg of basil from ₹158 to ₹30 mid (₹−61 to ₹118). With basil at ₹100, the unit covers its counted cost in the mid case once tilapia sells for ₹79/kg or more (₹126 in the high-cost case).
 - **Karnataka, next biggest:** dropping fan-pad cooling −₹23, duckweed for 30% of the ration −₹16, aeration from oxygen demand −₹9 (but +₹74 in the high case), rainwater −₹8, hard-water pH −₹8, own fingerlings −₹6.5. All conditional. Feeding at 60 instead of 80 g/m²/day saves ₹19 alone but raises net cost once fish are sold, so the stack skips it.

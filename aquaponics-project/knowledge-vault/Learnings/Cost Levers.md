@@ -1,6 +1,14 @@
 # Cost Levers
 
-What would bring the base unit (100 m² tilapia + basil raft) to break-even, ranked by how much each change lowers cost per kg of basil. Written by hand on 2026-12-02 from `run.bat levers_basil_karnataka` and `levers_basil_nl` (`scripts/cost_levers.py`). Every number here is a **scenario estimate, not validated**. Counted cost leaves out owner labour (about 831 h a year), land, packaging, logistics and the gaps each run lists.
+What would bring the base unit (100 m² tilapia + basil raft) to break-even, ranked by how much each change lowers cost per kg of basil. Written by hand on 2026-12-02 from `run.bat levers_basil_karnataka` and `levers_basil_nl` (`scripts/cost_levers.py`). Every number here is a **scenario estimate, not validated**. Counted cost leaves out the gaps each run lists and these costs, which are **not counted yet**:
+
+- **Transport** (to the buyer or market, and fish to a buyer; comes later in the logistics layer)
+- **Owner labour** (about 831 h a year)
+- **Land** (rent or purchase)
+- **Packaging**
+- Marketing, permits, insurance and financing
+
+So "break-even" here means the farm covers its counted production cost at the farm gate, before any of these.
 
 How to read it: each lever is run alone against the base build, then the levers are stacked in rank order. **Ready** levers rest on approved models or prices and are stacked first. **Conditional** levers need a site test, a choice of yours, or a part the catalog cannot price yet; they are stacked on top. A lever that raises cost once the earlier ones are in is skipped. Where the fish are sold, the figure is the **net cost per kg of basil after the fish sales**, which is the basil price at which the unit covers its counted cost.
 
@@ -11,7 +19,7 @@ How to read it: each lever is run alone against the base build, then the levers 
 
 ## Break-even by fish price
 
-Ajit has no live Bangalore tilapia price (2026-12-02), so break-even is shown for a spread of fish prices instead of one number. Each cell is the basil price at which the unit covers its counted cost (low-cost / mid / high-cost case). A negative figure means the fish alone pay for it. The farm-gate fish price is open question UQ-024.
+Ajit has no live Bangalore tilapia price (2026-12-02), so break-even is shown for a spread of fish prices instead of one number. Both prices are farm-gate: transport, owner labour, land and packaging are not counted yet, so the real break-even prices are higher than these tables. Each cell is the basil price at which the unit covers its counted cost (low-cost / mid / high-cost case). A negative figure means the fish alone pay for it. The farm-gate fish price is open question UQ-024.
 
 Karnataka, ₹ per kg (basil band ₹100-250):
 
