@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: University extension, generic statement.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

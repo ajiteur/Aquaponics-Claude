@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (SRAC extension sheets; FAO TP 589.)
 - Confidence: high. Reason: Three Tier 1 sources agree; no size breakdown.
 - Corroboration: corroborated; `srac_454`, `srac_282`, `fao_tp_589`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

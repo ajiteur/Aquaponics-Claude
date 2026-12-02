@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; UVI dosed both Ca(OH)2 and KOH (PHB_0002), and the pH buffer research report cites UF and NMSU for the same two bases.
 - Corroboration: corroborated; `rakocy_ista6_uvi_update`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

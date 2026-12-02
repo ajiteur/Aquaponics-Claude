@@ -39,7 +39,7 @@ tags:
 - Source gate: trusted (E4 university extension; direct quotes.)
 - Confidence: medium. Reason: Two UVI-authored sources agree on mechanism and direction. No denitrification rate is given by either.
 - Corroboration: corroborated; `uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

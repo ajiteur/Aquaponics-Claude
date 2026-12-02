@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: medium. Reason: Tier 1 extension caveat; one source.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

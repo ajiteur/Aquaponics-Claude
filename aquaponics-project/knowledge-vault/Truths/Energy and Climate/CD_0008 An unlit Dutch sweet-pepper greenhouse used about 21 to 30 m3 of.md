@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (modelled_values_for_another_crop)
 - Confidence: low. Reason: Not basil: used in the configurator only as a transferred heating range.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

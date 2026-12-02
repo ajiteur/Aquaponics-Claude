@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (Derived arithmetic, not a printed value; the explanation is an inference.)
 - Confidence: low. Reason: Our arithmetic; the cause of the gap is not measured.
 - Corroboration: single_source; `rakocy_ista6_uvi_update`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

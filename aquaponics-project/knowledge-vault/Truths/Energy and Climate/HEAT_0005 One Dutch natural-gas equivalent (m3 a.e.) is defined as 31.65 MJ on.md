@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (Dutch government definition.)
 - Confidence: high. Reason: Definition; KEMA 2012 figures (381.5 MJ = 12.0 m3 a.e.) match.
 - Corroboration: corroborated; `iplo_aardgasequivalenten`, `kema_2012_edepot_289335`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

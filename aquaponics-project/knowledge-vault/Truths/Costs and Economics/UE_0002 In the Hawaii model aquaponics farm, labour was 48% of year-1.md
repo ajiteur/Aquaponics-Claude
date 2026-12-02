@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (university_regional_aquaculture_center_report)
 - Confidence: medium. Reason: Representative model farm with a documented sensitivity analysis; USD 2012 prices.
 - Corroboration: corroborated; `heidemann_bailey_2015_uvi_economics`, `quagrainie_purdue_indiana_aquaponics`, `engle_2015_srac_5006`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Labour as the largest cost agrees with UVI (Heidemann and Bailey 2015) and Purdue (Quagrainie et al.).

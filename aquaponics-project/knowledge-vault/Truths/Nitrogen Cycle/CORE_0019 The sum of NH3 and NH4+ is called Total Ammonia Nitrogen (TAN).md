@@ -35,7 +35,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension definition; UF/IFAS FA031 uses the same definition of TAN.
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.

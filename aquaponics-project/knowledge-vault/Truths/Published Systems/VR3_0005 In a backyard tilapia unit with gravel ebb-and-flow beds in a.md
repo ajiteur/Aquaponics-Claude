@@ -46,7 +46,7 @@ tags:
 - Source gate: conditional (Open-access peer-reviewed, low-impact journal.)
 - Confidence: low. Reason: Large spread (SD 86 percent of the mean); the pH attribution is the authors' view, not a controlled test.
 - Corroboration: single_source; `knaus_appelbaum_palm_2018_aacl`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

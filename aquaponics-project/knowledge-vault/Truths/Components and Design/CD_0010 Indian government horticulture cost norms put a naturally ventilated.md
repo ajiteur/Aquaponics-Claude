@@ -46,7 +46,7 @@ tags:
 - Source gate: conditional (official_norms_but_old_and_regional)
 - Confidence: low. Reason: Norms are subsidy ceilings, not quotes; the plains norm for 2026 was not read.
 - Corroboration: corroborated; `nhb_cost_norms_2008`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (Peer-reviewed review used for national DLI maps.)
 - Confidence: high. Reason: Physical conversion; the old and new published factors differ by 3 percent. The paper prints 'mmol/J', which must be umol/J to match its own 0.0072664 mol/Wh.
 - Corroboration: corroborated; `faust_logan_2018_dli_maps`, `runkle_faust_2018_gpn_dli`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (National standard.)
 - Confidence: high. Reason: Official text, Tables 1 and 2.
 - Corroboration: single_source; `bis_is_10500_2012`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (single source, consistency not checkable)
 - Rank: not recorded
 - Qualifiers: not recorded
 

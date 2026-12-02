@@ -38,7 +38,7 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source; e-GRO (Tier 1) says micronutrient availability falls as pH rises, and the Basil corroboration report says Fe uptake is inhibited above pH 6.5. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: corroborated; `uky_egro_managing_micronutrients_hydroponics`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.

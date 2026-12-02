@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (Open-access peer-reviewed.)
 - Confidence: medium. Reason: Controlled comparison, but koi not tilapia and one trial.
 - Corroboration: single_source; `anderson_2017_horticulturae_3_43`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -41,7 +41,7 @@ tags:
 - Source gate: trusted (SRAC 282.)
 - Confidence: high. Reason: NCRAC 114 (NRC 1993, 28 C) and FAO AFFRIS Table 26b agree above 100 g.
 - Corroboration: corroborated; `srac_282`, `ncrac_114`, `fao_affris_table_26`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 

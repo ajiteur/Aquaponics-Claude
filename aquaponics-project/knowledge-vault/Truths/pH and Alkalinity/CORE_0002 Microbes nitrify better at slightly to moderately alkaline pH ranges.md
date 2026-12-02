@@ -37,7 +37,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; SRAC 454 (NITR_0004: nitrification best from pH 7.0 up) and Tyson 2008 (PHB_0006) agree.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`, `tyson_2008_hortscience_43_719`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

@@ -45,7 +45,7 @@ tags:
 - Source gate: conditional (draft_case_study_whole_system_figures_only)
 - Confidence: medium. Reason: Operating records of a long-running research system, but a draft case study with whole-system figures only.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Grow area matches Rakocy et al. 2004 (canon CROP_0004).

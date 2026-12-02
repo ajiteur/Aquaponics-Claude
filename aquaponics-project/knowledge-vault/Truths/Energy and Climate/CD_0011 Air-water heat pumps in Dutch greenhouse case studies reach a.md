@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (modelled_scop_hectare_scale)
 - Confidence: medium. Reason: Three Tier 2 sources agree within about 3.7-4.6; values are modelled for large greenhouses, not measured in a small one.
 - Corroboration: corroborated; `glastuinbouw_nl_bax_heat_pump`, `kema_2012_kas_energiebron_heat_pumps`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

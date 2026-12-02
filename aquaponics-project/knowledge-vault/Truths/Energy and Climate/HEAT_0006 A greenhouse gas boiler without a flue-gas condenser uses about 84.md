@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (LEI/WUR report from 1999.)
 - Confidence: low. Reason: Single source, over 25 years old.
 - Corroboration: single_source; `lei_1999_2_99_02`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

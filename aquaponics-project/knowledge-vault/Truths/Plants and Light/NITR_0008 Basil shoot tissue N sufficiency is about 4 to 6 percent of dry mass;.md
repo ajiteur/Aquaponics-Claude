@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (source level E3; direct_number; context partial)
 - Confidence: medium. Reason: Peer-reviewed; the 4 to 6 percent range is a survey the paper cites, which was not checked itself.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

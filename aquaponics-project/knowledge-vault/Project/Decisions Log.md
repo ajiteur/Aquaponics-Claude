@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Approval Batch 012 (GRADE certainty and rank)
+
+- **Give every truth a GRADE certainty now, mapped from its confidence (high to high, medium to moderate, low to low), with single-source high truths at moderate.** Why: so the evidence can be re-calibrated before priorities are set, rather than leaving the fields empty. Decided by Ajit (Batch 012, approved as recommended).
+- **Classify downgrade reasons by keyword from each confidence reason, and label the 25 that don't match as unclassified.** Why: a quick, visible first pass; reviewing them truth by truth is the re-calibration step. Proposed by Claude.
+- **Mark three duplicate pairs from OSU HLA-6729: CORE_0013, CORE_0004, CORE_0016 preferred; CORE_0003, CORE_0015 deprecated.** Nothing is deleted and no status changes. Decided by Ajit (Batch 012).
+
 ## 2026-12-02: Vault concept layer and a record of structural changes
 
 - **Add a concept layer (topic, concept, truth), hide truths in the global graph, and keep canon as the master copy.** Why: the graph was still too busy to navigate, and people look things up by question. A database (SQLite and Datasette) waits until about 5,000 to 10,000 truths. Decided by Ajit.

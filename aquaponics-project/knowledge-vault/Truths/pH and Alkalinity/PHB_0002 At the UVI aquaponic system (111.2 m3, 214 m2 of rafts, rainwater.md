@@ -40,7 +40,7 @@ tags:
 - Source gate: trusted (Operator's own measured records in symposium proceedings.)
 - Confidence: medium. Reason: Measured dose totals, but the annual figure is a projection and the trial length is not restated.
 - Corroboration: corroborated; `rakocy_ista6_uvi_update`, `srac_454`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

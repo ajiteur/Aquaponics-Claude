@@ -44,7 +44,7 @@ tags:
 - Source gate: conditional (Trial report; a climate-cell condition, not a commercial setpoint.)
 - Confidence: medium. Reason: Absence of evidence from a targeted search, not proof none exists.
 - Corroboration: single_source; `delphy_wur_2020_edepot_565382`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

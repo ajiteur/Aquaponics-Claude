@@ -9,7 +9,7 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about\|PHB_0012]] | Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L. | species: Nile tilapia; system: lab respirometry, 26 C; note: no growth endpoint; context_split with the SRAC 452 guideline | tier_1 | medium | not recorded | provisional |
+| [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about\|PHB_0012]] | Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L. | species: Nile tilapia; system: lab respirometry, 26 C; note: no growth endpoint; context_split with the SRAC 452 guideline | tier_1 | medium | moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived)) | provisional |
 
 ## Related Notes
 

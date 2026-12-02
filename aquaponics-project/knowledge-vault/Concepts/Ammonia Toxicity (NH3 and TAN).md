@@ -9,17 +9,17 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/Nitrogen Cycle/CORE_0017 The ratio of NH3 to NH4+ in water depends on pH\|CORE_0017]] | The ratio of NH3 to NH4+ in water depends on pH. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/CORE_0018 The ratio of NH3 to NH4+ in water depends on temperature\|CORE_0018]] | The ratio of NH3 to NH4+ in water depends on temperature. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/CORE_0019 The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN)\|CORE_0019]] | The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN). | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/CORE_0020 Most commercial ammonia test kits measure TAN\|CORE_0020]] | Most commercial ammonia test kits measure TAN. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/CORE_0021 Fish can tolerate higher TAN levels if the water pH is less than 7.0\|CORE_0021]] | Fish can tolerate higher TAN levels if the water pH is less than 7.0. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/PARAM_0001 At pH 7.0 or below, most ammonia is in the non-toxic form NH4+\|PARAM_0001]] | At pH 7.0 or below, most ammonia is in the non-toxic form NH4+. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/PARAM_0002 At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH\|PARAM_0002]] | At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/PARAM_0003 At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH\|PARAM_0003]] | At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH 8.5. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/PROV_PARAM_0003 TAN in aquaponics systems is recommended to be maintained at less\|PROV_PARAM_0003]] | TAN in aquaponics systems is recommended to be maintained at less than 1 ppm. | not recorded | tier_1 | medium | not recorded | provisional |
-| [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH\|WARN_0002]] | The proportion of non-toxic to toxic ammonia increases greatly as pH increases. | not recorded | tier_1 | high | not recorded | accepted |
-| [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water\|WARN_0003]] | Warmer water has more toxic NH3 at a given pH than cooler water. | not recorded | tier_1 | high | not recorded | accepted |
+| [[Truths/Nitrogen Cycle/CORE_0017 The ratio of NH3 to NH4+ in water depends on pH\|CORE_0017]] | The ratio of NH3 to NH4+ in water depends on pH. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/CORE_0018 The ratio of NH3 to NH4+ in water depends on temperature\|CORE_0018]] | The ratio of NH3 to NH4+ in water depends on temperature. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/CORE_0019 The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN)\|CORE_0019]] | The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN). | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/CORE_0020 Most commercial ammonia test kits measure TAN\|CORE_0020]] | Most commercial ammonia test kits measure TAN. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/CORE_0021 Fish can tolerate higher TAN levels if the water pH is less than 7.0\|CORE_0021]] | Fish can tolerate higher TAN levels if the water pH is less than 7.0. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/PARAM_0001 At pH 7.0 or below, most ammonia is in the non-toxic form NH4+\|PARAM_0001]] | At pH 7.0 or below, most ammonia is in the non-toxic form NH4+. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/PARAM_0002 At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH\|PARAM_0002]] | At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/PARAM_0003 At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH\|PARAM_0003]] | At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH 8.5. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/PROV_PARAM_0003 TAN in aquaponics systems is recommended to be maintained at less\|PROV_PARAM_0003]] | TAN in aquaponics systems is recommended to be maintained at less than 1 ppm. | not recorded | tier_1 | medium | moderate; downgraded for imprecision (few data points or wide range) | provisional |
+| [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH\|WARN_0002]] | The proportion of non-toxic to toxic ammonia increases greatly as pH increases. | not recorded | tier_1 | high | high | accepted |
+| [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water\|WARN_0003]] | Warmer water has more toxic NH3 at a given pH than cooler water. | not recorded | tier_1 | high | high | accepted |
 
 ## Related Notes
 

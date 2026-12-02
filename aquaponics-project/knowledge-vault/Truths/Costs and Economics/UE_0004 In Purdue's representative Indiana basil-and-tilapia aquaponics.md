@@ -46,7 +46,7 @@ tags:
 - Source gate: conditional (university_report_with_internal_inconsistencies_and_hypothetical_farms)
 - Confidence: low. Reason: Hypothetical farms, no grow area, no price year, and several internal inconsistencies in the paper.
 - Corroboration: corroborated; `tokunaga_2015_hawaii_aquaponics_economics`, `engle_2015_srac_5006`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Direction (labour dominates; mild scale economies) agrees with Tokunaga et al. and SRAC 5006.

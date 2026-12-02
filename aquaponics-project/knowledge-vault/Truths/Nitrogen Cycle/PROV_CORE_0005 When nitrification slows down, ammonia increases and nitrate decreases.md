@@ -37,7 +37,7 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source. It follows logically from slower nitrification, but no Tier 1-2 source stating it was read. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for risk_of_bias (weaker source (Tier 3 or unclear method))
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.

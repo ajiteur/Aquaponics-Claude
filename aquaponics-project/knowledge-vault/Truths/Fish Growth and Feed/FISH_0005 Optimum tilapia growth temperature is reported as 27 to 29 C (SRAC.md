@@ -42,7 +42,7 @@ tags:
 - Source gate: trusted (SRAC and FAO.)
 - Confidence: medium. Reason: Sources overlap at 27 to 30 but differ at the top; kept as a context split.
 - Corroboration: conflicting; `srac_282`, `fao_tp_589`, `srac_283`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 

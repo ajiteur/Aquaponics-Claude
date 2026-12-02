@@ -35,7 +35,7 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension statement; nitrification stoichiometry (PHB_0001) shows acid production, and UVI had to dose base routinely to hold pH (PHB_0002).
 - Corroboration: corroborated; `ebeling_timmons_bisogni_2006_aquaculture_257_346`, `rakocy_ista6_uvi_update`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): high
 - Rank: not recorded
 - Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.

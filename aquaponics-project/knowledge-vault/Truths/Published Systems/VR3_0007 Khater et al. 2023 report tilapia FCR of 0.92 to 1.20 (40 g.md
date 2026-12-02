@@ -46,7 +46,7 @@ tags:
 - Source gate: conditional (Peer-reviewed, but the fish results table was read through a fetch summary and feed intake is missing.)
 - Confidence: low. Reason: Below the Tier 1 range (1.4 to 1.8) and UVI's 1.71 to 1.92 with no stated reason.
 - Corroboration: conflicting; `khater_2023_sci_rep`, `srac_282`, `fao_tp_589`, `rakocy_2004_tilapia_basil`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

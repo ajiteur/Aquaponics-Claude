@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (Absence from a targeted search.)
 - Confidence: medium. Reason: Candidate papers (Azaza et al. 2008) were behind bot checks.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

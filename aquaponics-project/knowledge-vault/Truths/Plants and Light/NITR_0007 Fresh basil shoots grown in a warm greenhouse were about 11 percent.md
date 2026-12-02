@@ -45,7 +45,7 @@ tags:
 - Source gate: trusted (source level E3; inferred (arithmetic on printed fresh and dry mass); context partial)
 - Confidence: medium. Reason: Printed values from a peer-reviewed two-run study; the percentage is our arithmetic. Indoor plants at 21 C were about 9 percent.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

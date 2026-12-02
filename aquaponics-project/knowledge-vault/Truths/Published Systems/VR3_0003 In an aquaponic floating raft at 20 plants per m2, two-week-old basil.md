@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (Peer-reviewed (MDPI Plants).)
 - Confidence: medium. Reason: Direct table values, n = 3; per day the first cut is close to the second (0.92 vs 1.01 g/d, our arithmetic), but light fell between the cuts.
 - Corroboration: corroborated; `modarelli_2023_plants`, `corrado_2020_agronomy`, `rakocy_2004_tilapia_basil`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

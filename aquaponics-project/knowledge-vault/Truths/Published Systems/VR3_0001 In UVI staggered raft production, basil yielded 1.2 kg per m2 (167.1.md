@@ -46,7 +46,7 @@ tags:
 - Source gate: trusted (UVI research report (published as Acta Horticulturae 648).)
 - Confidence: medium. Reason: Measured at the anchor site and density, but the same paper's batch system shows no first-cut penalty, and two raft trials elsewhere show none either.
 - Corroboration: conflicting; `rakocy_2004_tilapia_basil`, `modarelli_2023_plants`, `corrado_2020_agronomy`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

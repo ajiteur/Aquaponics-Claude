@@ -1,6 +1,6 @@
 # Approval Batch 012
 
-Open. When it's ready, reply "approve batch 012 as recommended", or list the item numbers you want changed. Approvals are then recorded next to each truth (who, date, scope).
+Status: approved as recommended by Ajit on 2026-12-02 (04:57 Europe/Amsterdam, "i would like to approve batch 012 as recommended"). Applied: every truth now has a `certainty` (40 high, 74 moderate, 24 low; the 7 single-source high truths are moderate). Downgrade reasons were classified by keyword from each `confidence_reason`; 25 could not be classified and say so, so the mapping is a starting point to re-calibrate (Ajit: "our assumptions would then be re-calibrated before we can decide what our priorities would be"). Ranks set: CORE_0013, CORE_0004, CORE_0016 preferred; CORE_0003, CORE_0015 deprecated as duplicates.
 
 Opened: 2026-12-02, against `main` after PR #57. Covers PR #58 (concept layer, hidden truths in the global graph, optional `qualifiers`, `rank` and `certainty` fields, Vault Structure Decisions record). Nothing here changes a value, a status or the simulation. The 33 concept picks are tags, so they need no approval.
 

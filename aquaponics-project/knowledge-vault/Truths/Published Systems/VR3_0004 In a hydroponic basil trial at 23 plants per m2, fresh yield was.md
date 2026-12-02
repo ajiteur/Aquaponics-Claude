@@ -44,7 +44,7 @@ tags:
 - Source gate: trusted (Peer-reviewed (MDPI Agronomy).)
 - Confidence: medium. Reason: Per-cut values are only in a figure; the -20 percent is the abstract's figure. Direction agrees with VR3_0002 and VR3_0003.
 - Corroboration: corroborated; `corrado_2020_agronomy`, `modarelli_2023_plants`, `rakocy_2004_tilapia_basil`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

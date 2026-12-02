@@ -45,7 +45,7 @@ tags:
 - Source gate: conditional (Read through a peer-reviewed review and a Tier 3 trade summary; primary tables not read.)
 - Confidence: low. Reason: No numbers read from the primary papers; the directions conflict.
 - Corroboration: conflicting; `abd_el_hack_2022_ijb`, `azaza_2008`, `mirea_2013`, `workagegn_2014`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 

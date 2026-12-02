@@ -44,7 +44,7 @@ tags:
 - Source gate: conditional (Peer-reviewed, but each city is one study and well water varies widely.)
 - Confidence: low. Reason: Wide ranges, one study per place, and Bengaluru's basis (HCO3 or CaCO3) is unclear; test on site.
 - Corroboration: single_source; `gulgundi_shetty_2018_applied_water_science`, `krishnakumar_2015_applied_water_science`, `subba_rao_2018_applied_water_science`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for risk_of_bias (weaker source (Tier 3 or unclear method)), imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

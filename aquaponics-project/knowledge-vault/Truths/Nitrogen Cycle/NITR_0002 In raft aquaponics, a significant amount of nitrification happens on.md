@@ -39,7 +39,7 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: University extension; consistent with UVI's own system page via the Biofilters corroboration report.
 - Corroboration: corroborated; `uvi_aquaponic_systems_page`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 

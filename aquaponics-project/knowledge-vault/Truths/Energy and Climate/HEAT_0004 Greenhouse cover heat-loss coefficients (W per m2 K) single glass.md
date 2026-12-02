@@ -39,7 +39,7 @@ tags:
 - Source gate: trusted (ASABE engineering practice, with government and extension corroboration.)
 - Confidence: medium. Reason: Double PE agrees across three sources; single glass and film differ (6.2 vs 7 to 8.5), kept as ranges. Read through fetch summaries.
 - Corroboration: corroborated; `asabe_ep406_4`, `nsw_dpi_heating_greenhouses`, `vt_spes_821`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for inconsistency (sources disagree)
 - Rank: not recorded
 - Qualifiers: not recorded
 

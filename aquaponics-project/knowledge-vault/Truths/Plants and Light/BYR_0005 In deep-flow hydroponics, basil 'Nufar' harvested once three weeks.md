@@ -42,7 +42,7 @@ tags:
 - Source gate: conditional (Conference abstract plus the author's trade-press summary; not a full paper.)
 - Confidence: medium. Reason: Two write-ups of one trial agree; applies to young, open canopies only (context split with established cut-and-regrow crops).
 - Corroboration: corroborated; `walters_currey_2015_ashs`, `ciriello_2021`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (derived_share_from_one_system)
 - Confidence: low. Reason: Derived share; 'other parts' is not itemised.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 

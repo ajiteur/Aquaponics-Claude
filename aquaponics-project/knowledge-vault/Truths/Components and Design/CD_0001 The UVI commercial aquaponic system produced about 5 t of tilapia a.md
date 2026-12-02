@@ -43,7 +43,7 @@ tags:
 - Source gate: trusted (university_research_station_design_summary)
 - Confidence: medium. Reason: Direct figures, arithmetic checks (5,000 / 31.2 = 160); one site, tropical water.
 - Corroboration: corroborated; `ista9_rakocy_commercial_scale_aquaponic_system`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): moderate; downgraded for indirectness (indirect evidence (other system, species, scale or derived))
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Both UVI design documents give the same numbers.

@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (Working paper, not peer reviewed; wrong region.)
 - Confidence: low. Reason: Single source; text near the figure appears garbled.
 - Corroboration: single_source; `iima_2009_11_04_sharan`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 

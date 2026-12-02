@@ -44,7 +44,7 @@ tags:
 - Source gate: conditional (official_statistics_but_text_extraction_scrambled_and_unit_not_printed)
 - Confidence: low. Reason: Official realised prices, but the text extraction was column-scrambled and the unit per product is not printed.
 - Corroboration: single_source
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (reason not classified; see confidence reason)
 - Rank: not recorded
 - Qualifiers: not recorded
 - Cross-check: Far below US farm-gate lettuce prices used in Tokunaga et al. and Zappernick et al., as expected for an auction channel.

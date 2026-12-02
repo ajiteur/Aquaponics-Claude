@@ -43,7 +43,7 @@ tags:
 - Source gate: conditional (Tertiary mirror citing IMD; not checked against an IMD extremes document.)
 - Confidence: low. Reason: Single tertiary source.
 - Corroboration: single_source; `wikipedia_bengaluru_weather_box_mirror`
-- Certainty (GRADE): not recorded
+- Certainty (GRADE): low; downgraded for imprecision (few data points or wide range)
 - Rank: not recorded
 - Qualifiers: not recorded
 
