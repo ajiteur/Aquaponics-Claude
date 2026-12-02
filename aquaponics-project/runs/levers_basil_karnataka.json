@@ -1,0 +1,221 @@
+{
+  "label": "Cost levers: tilapia + basil DWC, 100 m2, Karnataka polyhouse. Which changes lower cost per kg most, and where the cheapest set lands",
+  "_how_to_edit": "build_file is the base (edit that build, not this file). Each lever is a patch on it (same rules as swaps). group: ready (evidence-backed, stacked first), conditional (needs a site test, a user choice or an unpriced part; stacked on top), not_run (named for the record). Every value here is labelled with its origin.",
+  "levers_run": {
+    "build_file": "runs/configure_basil_dwc_karnataka.json",
+    "plant_price_band": {
+      "low": 100,
+      "high": 250,
+      "origin": "Ajit's Bangalore basil price, approved Batch 001"
+    },
+    "levers": [
+      {
+        "lever_id": "sell_the_fish",
+        "label": "Sell the tilapia (1,770 kg a year) and set it against the cost",
+        "kind": "revenue_offset",
+        "group": "ready",
+        "patch": {
+          "fish_credit": {
+            "enabled": true
+          }
+        },
+        "evidence": "Fish output from the configurator (feed / FCR). Price tilapia_sale_price_per_kg Rs 100-250/kg (candidate, Batch 016).",
+        "source_ids": [
+          "tradeindia_tilapia_satara",
+          "indiamart_red_tilapia_bengaluru",
+          "oneindia_tilapia_bangalore_2026"
+        ],
+        "source_tier": "tier_3",
+        "confidence": "low",
+        "confidence_reason": "Three online listings, different channels and states; no Karnataka farm-gate series. SRAC 5006 notes the fish side of studied systems was often not profitable.",
+        "origin": "candidate price pending Ajit's approval",
+        "caveat": "Fish sold at the listed price with no loss, grading or transport cost. Selling 1.8 t of live fish a year needs a buyer."
+      },
+      {
+        "lever_id": "aeration_from_oxygen_demand",
+        "label": "Size aeration electricity to the oxygen the fish and bacteria use, not the blower's rating x 24 h",
+        "kind": "model_wiring",
+        "group": "conditional",
+        "patch": {
+          "site_models": {
+            "oxygen_balance": {
+              "apply_to_aeration_energy": true
+            }
+          }
+        },
+        "evidence": "src/oxygen_aeration.py, approved for scenario use (Batch 013); Bengaluru 920 m elevation (Batch 013).",
+        "source_tier": "tier_1",
+        "confidence": "medium",
+        "confidence_reason": "Oxygen demand per kg feed and aerator efficiency come from extension and peer-reviewed sources; the field factor is wide and raft root-zone air is not in the budget.",
+        "origin": "approved model (Batch 013), but Batch 013 B4 keeps it report-only for cost until shallow-airstone SAE or a measured aeration kWh is found; run here as a conditional lever",
+        "caveat": "Needs a blower you can turn down (variable speed, or an on/off DO controller). In the high-cost case the oxygen balance needs more power than the rated blower."
+      },
+      {
+        "lever_id": "duckweed_feed_share",
+        "label": "Grow duckweed and replace part of the bought feed (fresh duckweed at 30% of the ration)",
+        "kind": "running_input",
+        "group": "conditional",
+        "patch": {
+          "running_multipliers": {
+            "fish_feed_price_per_kg": {
+              "low": 0.67,
+              "high": 0.77
+            }
+          }
+        },
+        "evidence": "Oliveira et al. 2025: juveniles fed 70% ration + 30% fresh duckweed ate 33% less commercial feed with no difference in growth; the study reports 23% lower feed cost per kg fish. Tavares et al. 2008: dried duckweed replaced 50% of a 40% protein fingerling feed with no difference in growth. Forums (permies 2013) describe growers feeding duckweed, worms and BSF larvae.",
+        "source_ids": [
+          "oliveira_2025_fresh_duckweed_tilapia",
+          "tavares_2008_dried_duckweed_tilapia",
+          "forum_permies_homemade_fish_food_2013"
+        ],
+        "source_tier": "tier_2",
+        "confidence": "low",
+        "confidence_reason": "Two small short trials (48-50 days, juveniles and fingerlings), not a whole grow-out; the 2025 numbers were read through a secondary summary.",
+        "origin": "multiplier 0.67 = 33% less commercial feed (Oliveira 2025); 0.77 = the same study's 23% lower feed cost per kg fish",
+        "caveat": "Duckweed tank area, harvesting labour and the nitrogen it takes from the plants are not costed. Growth beyond juveniles is not tested."
+      },
+      {
+        "lever_id": "no_fan_pad_cooling",
+        "label": "Run the naturally ventilated polyhouse without fan-pad cooling",
+        "kind": "site_model",
+        "group": "conditional",
+        "patch": {
+          "site_models": {
+            "cooling": null
+          }
+        },
+        "evidence": "The base structure is a naturally ventilated polyhouse; Indian NVPHs typically run without heating or active cooling (HEAT_0009). The fan-pad line runs every day, an upper bound.",
+        "source_tier": "tier_1",
+        "confidence": "low",
+        "confidence_reason": "No sourced basil yield loss for a hot Bengaluru summer without cooling, so the yield is held at the anchor.",
+        "origin": "build choice",
+        "caveat": "Yield held fixed; heat stress in March-May is not modelled. Fan-pad days per year are not sourced, so a part-year fan-pad sits between the two."
+      },
+      {
+        "lever_id": "low_feeding_rate_ratio",
+        "label": "Feed at the low end of the design ratio (60 g feed per m2 of basil per day instead of 80)",
+        "kind": "design",
+        "group": "conditional",
+        "patch": {
+          "species_overrides": {
+            "plant": {
+              "feeding_rate_ratio_g_per_m2_day": 60
+            }
+          }
+        },
+        "evidence": "Basil feeding rate ratio 60-100 g/m2/day is the approved design range (species sizing); 60 is its low end.",
+        "source_tier": "tier_1",
+        "confidence": "low",
+        "confidence_reason": "Yield is held fixed across the ratio, so lower feed may cost basil yield (nitrate supply); not modelled.",
+        "origin": "low end of the catalog range",
+        "caveat": "Fewer fish too (less fish to sell). Check nitrate and the simulator before using it."
+      },
+      {
+        "lever_id": "ph_base_low_end",
+        "label": "Use hard borewell or tap water whose alkalinity covers most of the acid (pH base at the low end)",
+        "kind": "site_test",
+        "group": "conditional",
+        "patch": {
+          "design_overrides": {
+            "ph_base_g_per_kg_feed": 11
+          }
+        },
+        "evidence": "UQ-019 range 11-168 g base per kg feed. Bengaluru borewells carry 88-530 mg/L alkalinity (PHB_0011).",
+        "source_tier": "tier_1",
+        "confidence": "low",
+        "confidence_reason": "Depends on Ajit's own water test; very hard water may need acid instead, which is not priced.",
+        "origin": "low end of the UQ-019 scenario range",
+        "caveat": "Conditional on a tap or borewell alkalinity test."
+      },
+      {
+        "lever_id": "rainwater_or_borewell",
+        "label": "Top up from a rainwater tank or own borewell instead of BWSSB water",
+        "kind": "running_input",
+        "group": "conditional",
+        "patch": {
+          "running_overrides": {
+            "water_price_per_m3": 0
+          }
+        },
+        "evidence": "Forum growers and the equipment inventory list rainwater and borewells as the usual alternatives.",
+        "source_tier": "tier_3",
+        "confidence": "low",
+        "confidence_reason": "Only the tariff is removed; the tank, borewell, pump and treatment are not priced, so this is an upper bound on the saving.",
+        "origin": "upper bound (water at no tariff)",
+        "caveat": "Upper bound: the tank or borewell build cost is a gap."
+      },
+      {
+        "lever_id": "shade_net_house",
+        "label": "Shade net house instead of the polyhouse",
+        "kind": "component",
+        "group": "conditional",
+        "patch": {
+          "components": {
+            "structure": "structure_shade_net_in"
+          }
+        },
+        "evidence": "Catalog alternative (MIDH/NHB norms).",
+        "source_tier": "tier_1",
+        "confidence": "low",
+        "confidence_reason": "No rain cover: monsoon downy mildew risk for basil is not costed.",
+        "origin": "catalog part",
+        "caveat": "Disease loss not modelled."
+      },
+      {
+        "lever_id": "breed_own_fingerlings",
+        "label": "Breed your own tilapia fingerlings",
+        "kind": "running_input",
+        "group": "conditional",
+        "patch": {
+          "running_overrides": {
+            "fingerling_price_each": 0
+          }
+        },
+        "evidence": "Common forum practice; the catalog fingerling is Rs 4 each (NFDB, KVAFSU).",
+        "source_tier": "tier_3",
+        "confidence": "low",
+        "confidence_reason": "Broodstock, hatching tanks and labour are not priced, so this is an upper bound on the saving.",
+        "origin": "upper bound (fingerlings at no cost)",
+        "caveat": "Upper bound only."
+      },
+      {
+        "lever_id": "lt4_horticulture_tariff",
+        "label": "Move to the cheaper LT-4(c) horticulture tariff (Rs 3.45/kWh)",
+        "kind": "tariff",
+        "group": "not_run",
+        "reason_not_run": "KERC's 2026-27 schedule names aquaculture and green houses under LT-5 (Rs 4.40/kWh), so LT-4(c) does not apply. The base already uses LT-5.",
+        "source_ids": [
+          "kerc_tariff_order_2026_27"
+        ],
+        "source_tier": "tier_1",
+        "confidence": "medium"
+      },
+      {
+        "lever_id": "airlift_instead_of_water_pump",
+        "label": "Lift water with air (airlift) and drop the separate water pump",
+        "kind": "component",
+        "group": "not_run",
+        "reason_not_run": "Pfeiffer and Malone (2008) say airlifts beat centrifugal pumps on energy for low-head systems (lift under about 30 cm), but give no kWh figure; forum claims (1,200 L/h on 5 W) are disputed in the same thread. No number to run yet. The water pump is Rs 13 per kg mid, the ceiling of this lever.",
+        "source_ids": [
+          "pfeiffer_malone_2008_airlift",
+          "forum_permies_leap_2012"
+        ],
+        "source_tier": "tier_2",
+        "confidence": "low"
+      },
+      {
+        "lever_id": "solar_pv",
+        "label": "Run pumps and air from solar panels",
+        "kind": "component",
+        "group": "not_run",
+        "reason_not_run": "No priced PV system in the catalog. Forum payback claims (3-5 years, 2024) are unsourced. Electricity is Rs 62 of Rs 158 per kg, so this is worth pricing next.",
+        "source_ids": [
+          "forum_reddit_mitigating_power_cost_2024"
+        ],
+        "source_tier": "tier_3",
+        "confidence": "low"
+      }
+    ]
+  }
+}

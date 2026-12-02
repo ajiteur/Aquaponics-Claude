@@ -1,0 +1,145 @@
+{
+  "label": "Cost levers: tilapia + basil DWC, 100 m2, Netherlands glasshouse. Which changes lower cost per kg most, and where the cheapest set lands",
+  "_how_to_edit": "build_file is the base (edit that build, not this file). Each lever is a patch on it (same rules as swaps). group: ready (evidence-backed, stacked first), conditional (needs a site test, a user choice or an unpriced part; stacked on top), not_run (named for the record).",
+  "levers_run": {
+    "build_file": "runs/configure_basil_dwc_nl.json",
+    "plant_price_band": {
+      "low": 7,
+      "high": 9,
+      "origin": "CBI 2020 basil wholesale band, approved"
+    },
+    "levers": [
+      {
+        "lever_id": "heat_pump",
+        "label": "Heat with an air-water heat pump instead of a gas boiler",
+        "kind": "heating",
+        "group": "ready",
+        "patch": {
+          "heating": {
+            "enabled": true,
+            "source": "heat_pump"
+          }
+        },
+        "evidence": "Heat pump seasonal COP 3.7-4.6 in Dutch greenhouse case studies (CD_0011, Batch 003).",
+        "source_tier": "tier_2",
+        "confidence": "medium",
+        "confidence_reason": "COP from case studies; heat pump hardware is not priced, so its build cost is a gap.",
+        "origin": "approved catalog input (Batch 003)",
+        "caveat": "Heat pump build cost not counted."
+      },
+      {
+        "lever_id": "grow_lights_full_plateau",
+        "label": "LED grow lights topping basil up to its plateau DLI (16.5), lamp heat credited against heating",
+        "kind": "site_model",
+        "group": "ready",
+        "patch": {
+          "site_models": {
+            "supplemental_lighting": {
+              "fixture": "light_led_lumatek_zeus600_nl",
+              "max_lamp_hours_per_day": 18,
+              "target_dli_mol_m2_day": 16.5,
+              "fill_fraction": 1.0,
+              "switch_on_below_dli": 16.5,
+              "lamp_heat_credit": "capped_monthly"
+            }
+          }
+        },
+        "evidence": "Lighting model and 18 h lamp day approved (PR #43, Ajit 2026-11-30); switch-on test in runs/lighting_basil_nl.json says top up to 16.5 when lamp heat is credited.",
+        "source_tier": "tier_2",
+        "confidence": "medium",
+        "confidence_reason": "Yield response to light from greenhouse trials; lamp photons treated like sunlight.",
+        "origin": "approved model and design choice",
+        "caveat": "Lamp heat credit assumes all LED electricity ends up as useful heat in heating months."
+      },
+      {
+        "lever_id": "aeration_from_oxygen_demand",
+        "label": "Size aeration electricity to oxygen demand, not the air pump's rating x 24 h",
+        "kind": "model_wiring",
+        "group": "conditional",
+        "patch": {
+          "site_models": {
+            "oxygen_balance": {
+              "apply_to_aeration_energy": true
+            }
+          }
+        },
+        "evidence": "src/oxygen_aeration.py, approved for scenario use (Batch 013).",
+        "source_tier": "tier_1",
+        "confidence": "medium",
+        "confidence_reason": "Oxygen demand per kg feed and aerator efficiency are sourced; the field factor is wide and raft root-zone air is not in the budget.",
+        "origin": "approved model (Batch 013), but Batch 013 B4 keeps it report-only for cost until shallow-airstone SAE or a measured aeration kWh is found; run here as a conditional lever",
+        "caveat": "Needs an air pump that can be turned down."
+      },
+      {
+        "lever_id": "duckweed_feed_share",
+        "label": "Grow duckweed and replace part of the bought feed (fresh duckweed at 30% of the ration)",
+        "kind": "running_input",
+        "group": "conditional",
+        "patch": {
+          "running_multipliers": {
+            "fish_feed_price_per_kg": {
+              "low": 0.67,
+              "high": 0.77
+            }
+          }
+        },
+        "evidence": "Oliveira et al. 2025 (33% less commercial feed, no growth difference, juveniles); Tavares et al. 2008 (50% dry-weight replacement, fingerlings).",
+        "source_ids": [
+          "oliveira_2025_fresh_duckweed_tilapia",
+          "tavares_2008_dried_duckweed_tilapia"
+        ],
+        "source_tier": "tier_2",
+        "confidence": "low",
+        "confidence_reason": "Two short trials on small fish; the 2025 numbers read through a secondary summary.",
+        "origin": "multiplier 0.67-0.77 from Oliveira 2025",
+        "caveat": "Duckweed area, labour and its nitrogen draw are not costed."
+      },
+      {
+        "lever_id": "breed_own_fingerlings",
+        "label": "Breed your own tilapia fingerlings",
+        "kind": "running_input",
+        "group": "conditional",
+        "patch": {
+          "running_overrides": {
+            "fingerling_price_each": 0
+          }
+        },
+        "evidence": "Common forum practice; NL fingerlings are priced from a Vienna seller.",
+        "source_tier": "tier_3",
+        "confidence": "low",
+        "confidence_reason": "Broodstock, hatching tanks, heating and labour not priced: upper bound on the saving.",
+        "origin": "upper bound (fingerlings at no cost)",
+        "caveat": "Upper bound only."
+      },
+      {
+        "lever_id": "existing_building",
+        "label": "Use an existing building or greenhouse instead of building a Venlo glasshouse",
+        "kind": "component",
+        "group": "not_run",
+        "evidence": "Catalog placeholder part (zero build cost).",
+        "source_tier": "tier_3",
+        "confidence": "low",
+        "confidence_reason": "Rent or the value of the space is not counted; the heat and light models still assume a glasshouse.",
+        "origin": "catalog placeholder",
+        "caveat": "Rent not counted; heat and light models still describe a glasshouse.",
+        "reason_not_run": "The catalog's 'no structure' placeholder has no light transmission, so the light model drops out and yield jumps back to the tropical anchor; the heat model still describes a glasshouse. Running it would overstate the saving. An existing building needs its own light (fully lit indoor farm) and heat model, plus rent."
+      },
+      {
+        "lever_id": "sell_the_fish",
+        "label": "Sell the tilapia and set it against the cost",
+        "kind": "revenue_offset",
+        "group": "not_run",
+        "reason_not_run": "No Dutch farm-gate tilapia price. The only numbers found are 2018 retail fillet prices (EUR 15-22/kg, CBI) and a 2025 export unit value (EUR 11.90/kg, UN Comtrade via a price aggregator); neither is what a grower is paid for a whole 0.5 kg fish. A quote from a Dutch buyer would let this run.",
+        "source_tier": "tier_3",
+        "confidence": "low"
+      },
+      {
+        "lever_id": "summer_only_season",
+        "label": "Grow only in the warm half of the year (no winter heating)",
+        "kind": "operation",
+        "group": "not_run",
+        "reason_not_run": "The configurator has no part-year season yet (fish need warm water all year, or a restock each spring). Worth building: heating is over half the Dutch cost."
+      }
+    ]
+  }
+}

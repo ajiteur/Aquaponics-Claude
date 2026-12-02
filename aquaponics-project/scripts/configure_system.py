@@ -833,20 +833,27 @@ def running_value(catalog: Catalog, input_id: str, region: str, case: str, build
     item = location_running(catalog, build).get(input_id) or catalog.running.get((input_id, region))
     # Only prices carry VAT: a catalog input with a currency, or an override for one.
     is_price = (item is not None and item.get("currency_code") is not None) or "price" in input_id
+    # A running multiplier scales an input (a cost-cutting lever such as part of the feed replaced
+    # by duckweed): build["running_multipliers"][input_id] = {low, high}. The cheap end goes with
+    # the low-cost case. The input itself is unchanged, so its evidence stays with it.
+    mult_spec = (build.get("running_multipliers") or {}).get(input_id)
+    mult = pick(as_range(mult_spec), case, "low") if mult_spec is not None else 1.0
     if input_id in overrides:
         ov = overrides[input_id]
         rng = as_range(ov)
         if is_price:
             rng = apply_tax(rng, ov.get("tax") if isinstance(ov, dict) else None, build,
                             f"{input_id} (build override)", gaps)
-        return pick(rng, case, None), {"origin": "user_supplied_in_build_file"}
+        v = pick(rng, case, None)
+        return (None if v is None else v * mult), {"origin": "user_supplied_in_build_file"}
     if item is None:
         return None, None
     favourable = item.get("favourable", "low")
     rng = as_range(item.get("value"))
     if is_price:
         rng = apply_tax(rng, item.get("tax"), build, f"{input_id} ({region})", gaps)
-    return pick(rng, case, favourable), item
+    v = pick(rng, case, favourable)
+    return (None if v is None else v * mult), item
 
 
 def location_value(catalog: Catalog, build: dict, key: str, case: str, gaps: set | None = None) -> float | None:
@@ -1100,6 +1107,25 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     total = sum(v for _, v in cost_rows)
     plant_kg = drivers["plant_kg_yr"]
     fish_kg = drivers["fish_kg_yr"] or 0
+
+    # Fish sales offset (opt-in, build["fish_credit"]["enabled"]): the fish sold at a candidate
+    # price, set against the counted cost. Reported on its own line; the counted cost is unchanged.
+    # Net cost per kg of plant = (counted cost - fish kg x fish price) / plant kg, the plant price
+    # at which the unit covers its counted cost (scenario estimate, not validated).
+    fish_credit = None
+    if (build.get("fish_credit") or {}).get("enabled"):
+        input_id = f"{build['fish']}_sale_price_per_kg"
+        price, item = running_value(catalog, input_id, region, case, build, gaps)
+        if price is None:
+            gaps.add(f"fish sales offset: price ({input_id} for {build.get('location')} / {region})")
+        elif plant_kg:
+            credit = fish_kg * price
+            fish_credit = {
+                "input_id": input_id, "unit_price": r(price, 4), "fish_kg_yr": r(fish_kg, 1),
+                "credit_per_year": r(credit),
+                "net_cost_per_kg_plant": r((total - credit) / plant_kg, 3),
+                "basis": (item or {}).get("price_basis") or (item or {}).get("origin"),
+            }
     breakdown = [
         {"line": name, "cost_per_year": r(v), "per_kg_plant": r(v / plant_kg, 3) if plant_kg else None,
          "share": r(v / total, 4) if total else None}
@@ -1119,6 +1145,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         "cost_per_kg_plant": r(total / plant_kg, 3) if plant_kg else None,
         "cost_per_kg_all_output": r(total / (plant_kg + fish_kg), 3) if plant_kg else None,
         "cost_per_m2_grow_yr": r(total / drivers["grow_area_m2"], 3) if drivers["grow_area_m2"] else None,
+        "fish_credit": fish_credit,
         "heating_source": heating_source if heating.get("enabled") else None,
         "site_models": site.get("enabled", []),
         "breakdown": breakdown,
@@ -1375,6 +1402,12 @@ def summary_lines(result: dict) -> list[str]:
         f"  Cost per kg of all output, fish included:                 {cur} {three('cost_per_kg_all_output')}",
         f"  Annual cost counted:  {cur} {three('annual_cost_counted', 0)}     Build cost (total): {cur} {three('capex_total', 0)}",
     ]
+    if any(c[k].get("fish_credit") for k in CASES):
+        vals = " / ".join("n/a" if not c[k].get("fish_credit") else f"{c[k]['fish_credit']['net_cost_per_kg_plant']:,.2f}"
+                          for k in CASES)
+        prices = " / ".join("n/a" if not c[k].get("fish_credit") else f"{c[k]['fish_credit']['unit_price']:,.0f}"
+                            for k in CASES)
+        lines.append(f"  After selling the fish (price {cur} {prices} per kg):     {cur} {vals}  per kg plant [fish sales offset]")
     tv = result.get("tax_views") or {}
     if tv:
         lines.append(f"  Prices used: {TAX_VIEW_NOTES[result.get('tax_view', 'as_listed')]}.")
