@@ -418,9 +418,8 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_010",
+      "status": "accepted",
+      "approval_batch": "batch_010",
       "context": {
         "species": "Nile tilapia",
         "system": "lab tanks on recirculation, restricted feeding"
@@ -443,7 +442,13 @@
             "subramanian_2025_front_sustain_food_syst"
           ]
         },
-        "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+        "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "scope": "truth FISH_0012 (C1: Tier 2, medium, corroborated; holds below full appetite only)",
+          "record": "Approval Batch 010 C1, approved as recommended (project chat 03:25 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-01"
     }
