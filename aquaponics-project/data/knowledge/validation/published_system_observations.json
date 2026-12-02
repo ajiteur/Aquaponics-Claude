@@ -398,7 +398,7 @@
       "scored_treatments": [
         "d1_5"
       ],
-      "unscored_treatment_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+      "unscored_treatment_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
       "quality_notes": [
         "Fish count 1,350 vs 1,080 implied by the densities.",
         "SGR in the text (1.88 +/- 0.20) differs slightly from Table 2 (1.88 +/- 0.18)."

@@ -420,6 +420,21 @@
             "error_fraction": -0.3
           }
         },
+        "trial_length_274_days": {
+          "20g_m2": {
+            "gain_g_per_fish": 198.6,
+            "error_fraction": 0.169
+          },
+          "40g_m2": {
+            "gain_g_per_fish": 409.2,
+            "error_fraction": 0.061
+          },
+          "60g_m2": {
+            "gain_g_per_fish": 605.8,
+            "error_fraction": -0.113
+          }
+        },
+        "trial_length_note": "UQ-021 review 2026-12-02: the paper prints total intake but no trial length. Spread over about 274 days (three 3-month phases, as the paper describes them) instead of the derived 139 to 142, the same intake is within the cap on most days and the default model lands within 25 percent on all three rations. The scored run keeps the derived length.",
         "observed_marginal_fcr_20_to_60_g_m2": 1.48,
         "observed_feed_not_converted_g_per_fish": 131.2,
         "note": "The printed 60 g ration is about 9 percent of body weight per day at stocking and about 3 percent on average at 22 C, above the model's intake capacity (SRAC 282 high band x f_T); see UQ-021. With no cap the fish eat it all and gain is close to observed."
@@ -517,7 +532,7 @@
           "error_fraction": -0.038,
           "within_25_percent": true,
           "scored": true,
-          "note": "3.0 percent body weight a day offered for 56 days at 28.1 C; f_T 1.000; default model (intake_limited_maintenance)"
+          "note": "3.0 percent body weight a day offered for 56 days at 28.1 C; f_T 1.000; DO 5.6 mg/L, f_DO at start 1.00; default model (intake_limited_maintenance)"
         },
         {
           "metric": "fcr_d1_5",
@@ -535,8 +550,8 @@
           "error_fraction": 0.532,
           "within_25_percent": false,
           "scored": false,
-          "note": "3.0 percent body weight a day offered for 56 days at 28.85 C; f_T 1.000; default model (intake_limited_maintenance)",
-          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+          "note": "3.0 percent body weight a day offered for 56 days at 28.85 C; f_T 1.000; DO 4.7 mg/L, f_DO at start 1.00; default model (intake_limited_maintenance)",
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
         },
         {
           "metric": "fcr_d3_0",
@@ -546,7 +561,7 @@
           "within_25_percent": false,
           "scored": false,
           "note": "FCR on feed offered (default model)",
-          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
         },
         {
           "metric": "fish_end_mean_g_d4_5",
@@ -555,8 +570,8 @@
           "error_fraction": 0.906,
           "within_25_percent": false,
           "scored": false,
-          "note": "3.0 percent body weight a day offered for 56 days at 29.95 C; f_T 1.000; default model (intake_limited_maintenance)",
-          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+          "note": "3.0 percent body weight a day offered for 56 days at 29.95 C; f_T 1.000; DO 3.95 mg/L, f_DO at start 1.00; default model (intake_limited_maintenance)",
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
         },
         {
           "metric": "fcr_d4_5",
@@ -566,7 +581,7 @@
           "within_25_percent": false,
           "scored": false,
           "note": "FCR on feed offered (default model)",
-          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
         }
       ]
     },
@@ -843,10 +858,10 @@
     "knaus_2018_rostock_tilapia: basil_fresh_g_per_plant_dli_low (-48%): DLI bound (sensitivity band); the scored basil case is the midpoint DLI",
     "knaus_2018_rostock_tilapia: basil_fresh_g_per_plant_dli_high (+30%): DLI bound (sensitivity band); the scored basil case is the midpoint DLI",
     "khater_2023_benha_tilapia_lettuce: fcr (+37%): published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d3_0 (+53%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d3_0 (-31%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d4_5 (+91%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d4_5 (-68%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d3_0 (+53%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d3_0 (-31%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d4_5 (+91%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d4_5 (-68%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
     "hundley_2018_brasilia_tilapia_basil_gravel: fish_end_mean_g (-59%): Implied FCR of about 1 or below at 20.4 C conflicts with every Tier 1 source; reported to show the size of the gap, not scored.",
     "espinosa_moya_2018_irapuato_tilapia_herbs: fcr (+57%): Ration, production and FCR as printed do not agree; reported, not scored.",
     "howell_askarian_2026_texas_koi_basil: basil_fresh_g_per_plant (-99%): Reported per-plant growth exceeds what the measured light can supply; reported, not scored."

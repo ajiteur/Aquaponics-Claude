@@ -789,6 +789,653 @@
           "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
         }
       }
+    },
+    {
+      "fact_id": "FISH_0013",
+      "statement": "Nile tilapia fed to satiation eat less when dissolved oxygen is low, and bigger fish need more oxygen before intake stops rising: intake of fish under 100 g levelled off at about 3 mg/L, while fish over 200 g kept eating more from 2.6 to 6.0 mg/L (incipient DO about 5.5 mg/L).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia, male",
+        "system": "aquaria, two successive experiments, four DO levels each, 16 and 20 days"
+      },
+      "source_metadata": {
+        "source_id": "tran_duy_2012_aquac_res",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture Research, controlled satiation trial (Wageningen).",
+        "confidence_reason": "Abstract read only (full text blocked by a bot check), so the curve shape and temperature are not known; direction corroborated by Tran-Duy 2008 and Tsadik and Kutty 1987.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tran_duy_2012_aquac_res",
+            "tran_duy_2008_aquaculture",
+            "tsadik_kutty_1987_fao"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only; two weight classes"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile and grow-out (under 100 g and over 200 g)"
+      }
+    },
+    {
+      "fact_id": "FISH_0014",
+      "statement": "Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg/L dissolved oxygen ate and grew significantly less than at 5.6 mg/L, and the bigger fish ate and grew less relative to their weight, which the authors link to gill area growing more slowly than body weight.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "tanks, two weight classes x two DO levels, satiation twice daily, commercial diet"
+      },
+      "source_metadata": {
+        "source_id": "tran_duy_2008_aquaculture",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture, controlled trial.",
+        "confidence_reason": "Abstract read only (no effect sizes); agrees in direction with Tran-Duy 2012 and Tsadik and Kutty 1987.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tran_duy_2008_aquaculture",
+            "tran_duy_2012_aquac_res",
+            "tsadik_kutty_1987_fao"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only; no effect sizes"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      }
+    },
+    {
+      "fact_id": "FISH_0015",
+      "statement": "Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60 percent less food when dissolved oxygen fell from about 7 mg/L to about 1.5 mg/L, and FCR rose from 1.45 to 6.75; relative growth was 0.032 to 0.034 g/g/day at high DO, 0.014 at 3.4 mg/L and 0.004 to 0.006 at 1.1 to 1.3 mg/L.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "static aquaria, 8 fish per treatment, 35 days"
+      },
+      "source_metadata": {
+        "source_id": "tsadik_kutty_1987_fao",
+        "section_id": "Abstract and Table I",
+        "source_type": "fao_working_paper",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO ARAC working paper reporting a controlled experiment; full text read.",
+        "confidence_reason": "Full text read; old, small static-aquarium trial. Its 3.4 mg/L growth loss is larger than Tran-Duy 2012 implies for small fish (context split recorded in oxygen_response).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tsadik_kutty_1987_fao",
+            "tran_duy_2008_aquaculture"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "feed-conversion"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "small fish, static aquaria, 1987"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "temperature_c": 28,
+        "species": "Nile tilapia",
+        "life_stage": "fingerling"
+      }
+    },
+    {
+      "fact_id": "FISH_0016",
+      "statement": "Nile tilapia held at normal oxygen by day and severe hypoxia for 6 hours each night for 9 weeks grew best of three groups, because they ate more later in the day, while constant moderate hypoxia (8.1 kPa pO2) lowered intake and worsened FCR; the fish switch to surface breathing near 2.1 kPa pO2.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "tanks, constant normoxia vs constant hypoxia vs nightly hypoxia, 9 weeks"
+      },
+      "source_metadata": {
+        "source_id": "obirikorang_2020_cbpa",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Comparative Biochemistry and Physiology A, controlled trial.",
+        "confidence_reason": "Abstract only, no fish size or temperature; one study.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "obirikorang_2020_cbpa"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          },
+          {
+            "reason": "indirectness",
+            "note": "single study"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      }
+    },
+    {
+      "fact_id": "FISH_0017",
+      "statement": "In flow-through tanks, male Nile tilapia (14.9 g start, 60 days) stocked at 200 to 800 fish/m3 (about 3 to 12 kg/m3, ending at 23.5 to 69 kg/m3) grew less and converted worse as density rose: final weight 119.3 g vs 88.9 g and FCR 1.38, 1.54, 1.62 and 1.91 from lowest to highest density, with no density-related deaths.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia, monosex male",
+        "system": "flow-through tanks, triplicate, 60 days"
+      },
+      "source_metadata": {
+        "source_id": "el_cafsi_2013_animal",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Animal (Cambridge), replicated density trial.",
+        "confidence_reason": "Abstract only (no DO or temperature printed there); direction agrees with Abdel Fattah 2020 and Khattab (ISTA 6), and UVI shows good growth at about 60 kg/m3 with heavy aeration.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "el_cafsi_2013_animal",
+            "abdel_fattah_2020_ejabf",
+            "khattab_ista6"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-production-density",
+          "feed-conversion"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "system_type": "flow-through tanks"
+      }
+    },
+    {
+      "fact_id": "FISH_0018",
+      "statement": "In a tilapia and lettuce aquaponic system (56 days), monosex Nile tilapia stocked at 150, 300 and 450 fish/m3 reached 42.6, 32.0 and 25.2 g, and water quality (DO 3.83 to 5.35 mg/L over the trial) fell as density rose.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia, monosex",
+        "system": "aquaponics with lettuce at 16 plants/m2, five replicates"
+      },
+      "source_metadata": {
+        "source_id": "ani_2022_aquac_fish",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture and Fisheries, replicated aquaponic trial.",
+        "confidence_reason": "Abstract only; per-density DO, start size and feeding not printed there. Same pattern as Hadjeb 2026 (aquaponics, 1.5 to 4.5 kg/m3), so growth loss at low densities in small aquaponic units is corroborated, but its cause is not separated from water quality.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ani_2022_aquac_fish",
+            "hadjeb_2026_annals_arid_zone"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "published-systems"
+        ],
+        "concepts": [
+          "fish-production-density",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          },
+          {
+            "reason": "indirectness",
+            "note": "density and water quality confounded"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "system_type": "aquaponics"
+      }
+    },
+    {
+      "fact_id": "FISH_0019",
+      "statement": "Juvenile Nile tilapia (about 12 g, 21 days) ate at the same rate and grew at the same specific rate at 25, 28, 31 and 34 C; only 37 C was worse, and the fitted optimum for growth was 30.1 C.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "tanks, five temperatures x four replicates, 21 days"
+      },
+      "source_metadata": {
+        "source_id": "xie_2011_aquac_nutr",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture Nutrition, energy-budget trial.",
+        "confidence_reason": "Abstract only; short trial with small fish. Agrees with Azaza 2008 (26 C equal to 30 C) and Hamed 2024 (no intake effect 26 to 30 C).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "xie_2011_aquac_nutr",
+            "azaza_2008",
+            "hamed_2024_bmc_vet_res"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only; 21 days"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "temperature_c": "25 to 37",
+        "species": "Nile tilapia",
+        "life_stage": "juvenile"
+      }
+    },
+    {
+      "fact_id": "FISH_0020",
+      "statement": "GIFT Nile tilapia (11.28 g start, 45 days) reached 27.13 g at 22 C, 59.12 g at 28 C and 43.17 g at 34 C, and ate more at 28 C than at 22 C; the specific growth rate at 22 C was about 0.53 of that at 28 C (our arithmetic).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "GIFT Nile tilapia",
+        "system": "tanks, triplicate, 28 percent protein high-starch diet, 45 days"
+      },
+      "source_metadata": {
+        "source_id": "qiang_2014_jtherbio",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Journal of Thermal Biology, replicated trial.",
+        "confidence_reason": "Abstract only; high-starch diet. Direction agrees with Santos 2013 (0.67 at 22 C, FISH_0009) and Azaza 2008; the size of the drop is larger.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "qiang_2014_jtherbio",
+            "santos_mareco_silva_2013",
+            "azaza_2008"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-temperature-response"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "temperature_c": "22, 28, 34",
+        "species": "GIFT Nile tilapia",
+        "life_stage": "juvenile"
+      }
+    },
+    {
+      "fact_id": "FISH_0021",
+      "statement": "Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59 percent of body weight a day at 28 C, and less at 22 C and 34 C.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Red tilapia hybrid (O. niloticus x O. mossambicus)",
+        "system": "energy-budget trial, brackish water (14 ppt)"
+      },
+      "source_metadata": {
+        "source_id": "lei_li_2000",
+        "section_id": "Abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Chinese journal of applied ecology; hybrid in brackish water.",
+        "confidence_reason": "Abstract only; hybrid and salinity 14 make it indirect for Nile tilapia in fresh water; values at 22 and 34 C not printed in the abstract.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "lei_li_2000"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "hybrid, brackish water"
+          },
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "temperature_c": 28,
+        "species": "red tilapia hybrid"
+      }
+    },
+    {
+      "fact_id": "FISH_0022",
+      "statement": "Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of body weight a day grew at 2.03, 2.60 and 2.62 percent a day at 24, 28 and 32 C, and converted feed better as temperature rose (feed conversion efficiency 14.2, 18.8 and 25.0 percent, wet gain on dry feed).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_016",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "75 L glass tanks, static with partial exchange, salinity 0 to 16 g/L averaged"
+      },
+      "source_metadata": {
+        "source_id": "likongwe_1996",
+        "section_id": "Table 5",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture, factorial trial; full text read (OCR).",
+        "confidence_reason": "Full text read but the PDF is OCR and some numbers are garbled; values averaged over salinities. Conflicts with the model's rule that cool water lowers appetite but not conversion (UQ-017).",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "likongwe_1996",
+            "mirea_2013",
+            "hamed_2024_bmc_vet_res"
+          ],
+          "note": "Mirea 2013 and Hamed 2024 found no conversion penalty in cooler water; kept in UQ-017."
+        },
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "feed-conversion"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-02 (UQ-021/UQ-022 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "salinity factorial averaged; OCR"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "temperature_c": "24, 28, 32",
+        "species": "Nile tilapia",
+        "life_stage": "juvenile"
+      }
     }
   ]
 }

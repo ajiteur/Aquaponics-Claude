@@ -14,6 +14,13 @@ data/knowledge/species/fish/tilapia.json. Two structures are kept:
 In the default, cool water lowers how much the fish can eat, not how well they convert
 what they eat; a fixed upkeep makes small rations convert worse.
 
+Low dissolved oxygen also lowers how much the fish can eat (candidate from 2026-12-02,
+UQ-022): intake capacity is multiplied by f_DO(DO, fish weight), which is 1 above the
+incipient DO (3 mg/L for fish up to 100 g, 5.5 mg/L from 200 g; Tran-Duy et al. 2012) and
+falls below it through the Tsadik and Kutty 1987 point (0.6 of intake at 1.5 mg/L) to zero
+where fish switch to surface breathing. No stocking-density (crowding) term: see the
+growth_feed_model.oxygen_response.crowding_note.
+
 f_T is piecewise linear through sourced points (feeding stops near 17 C, one third of
 optimum growth at 22 C, full rate 27 to 32 C, zero at the bioenergetic-model Tmax).
 Feed offered is the scenario's direct input (Mode A) unless the scenario asks for the
@@ -80,24 +87,55 @@ def maintenance_feed_g(average_weight_g: float, water_temp_c: float, model: dict
         t["s_per_c"] * (water_temp_c - t["reference_temp_c"]))
 
 
-def intake_capacity_g(average_weight_g: float, water_temp_c: float, model: dict) -> float:
-    """Most a fish eats per day: SRAC 282 high band at optimum, times f_T."""
+def incipient_do_mg_l(average_weight_g: float, model: dict) -> float:
+    """DO above which intake no longer rises; straight line between the two sourced weight classes."""
+    inc = model["oxygen_response"]["incipient_do_mg_L_by_weight"]
+    (w0, d0), (w1, d1) = inc["points_g_mg_L"]
+    if average_weight_g <= w0:
+        return d0
+    if average_weight_g >= w1:
+        return d1
+    return d0 + (d1 - d0) * (average_weight_g - w0) / (w1 - w0)
+
+
+def oxygen_factor(do_mg_l: float | None, average_weight_g: float, model: dict) -> float:
+    """Share of intake capacity left at this dissolved oxygen (1.0 when DO is not given or the model has no oxygen block)."""
+    block = model.get("oxygen_response")
+    if do_mg_l is None or not block or not block.get("apply", True):
+        return 1.0
+    d_inc = incipient_do_mg_l(average_weight_g, model)
+    if do_mg_l >= d_inc:
+        return 1.0
+    d_mid, f_mid = block["low_do_point_mg_L_factor"]
+    d_zero = block["zero_intake_do_mg_L"]
+    if do_mg_l <= d_zero:
+        return 0.0
+    if do_mg_l >= d_mid:
+        return f_mid + (1.0 - f_mid) * (do_mg_l - d_mid) / (d_inc - d_mid)
+    return f_mid * (do_mg_l - d_zero) / (d_mid - d_zero)
+
+
+def intake_capacity_g(average_weight_g: float, water_temp_c: float, model: dict, do_mg_l: float | None = None) -> float:
+    """Most a fish eats per day: SRAC 282 high band at optimum, times f_T, times f_DO when DO is given."""
     pct = feeding_rate_pct(average_weight_g, model, model["ration_response"]["intake_capacity"]["size_table_pick"])
-    return average_weight_g * pct / 100.0 * temperature_factor(water_temp_c, model)
+    return (average_weight_g * pct / 100.0 * temperature_factor(water_temp_c, model)
+            * oxygen_factor(do_mg_l, average_weight_g, model))
 
 
 def fish_day(feed_offered_g: float, average_weight_g: float, water_temp_c: float, model: dict,
-             m_ref: float | None = None, marginal_fcr: float | None = None, cap: bool = True) -> dict:
+             m_ref: float | None = None, marginal_fcr: float | None = None, cap: bool = True,
+             do_mg_l: float | None = None) -> dict:
     """One fish, one day, intake-limited structure. Grams in, grams out."""
     rr = model["ration_response"]
     fcr_m = marginal_fcr or rr["marginal_fcr"]["simulation_default"]
-    capacity = intake_capacity_g(average_weight_g, water_temp_c, model)
+    capacity = intake_capacity_g(average_weight_g, water_temp_c, model, do_mg_l)
     eaten = min(feed_offered_g, capacity) if cap else feed_offered_g
     upkeep = maintenance_feed_g(average_weight_g, water_temp_c, model, m_ref)
     return {
         "eaten_g": eaten,
         "uneaten_g": feed_offered_g - eaten,
         "intake_capacity_g": capacity,
+        "oxygen_factor": oxygen_factor(do_mg_l, average_weight_g, model),
         "maintenance_feed_g": upkeep,
         "gain_g": (eaten - upkeep) / fcr_m,
     }
@@ -113,7 +151,7 @@ def batch_gain_kg(feed_kg: float, fish_count: int, average_weight_g: float, wate
     d = fish_day(feed_kg * 1000.0 / n, average_weight_g, water_temp_c, model, **kwargs)
     return {"gain_kg": d["gain_g"] * n / 1000.0, "eaten_kg": d["eaten_g"] * n / 1000.0,
             "uneaten_kg": d["uneaten_g"] * n / 1000.0, "maintenance_feed_kg": d["maintenance_feed_g"] * n / 1000.0,
-            "structure": "intake_limited_maintenance"}
+            "oxygen_factor": d["oxygen_factor"], "structure": "intake_limited_maintenance"}
 
 
 def gain_g(feed_offered_g: float, average_weight_g: float, water_temp_c: float, model: dict,
@@ -133,7 +171,7 @@ def seasonal_temp_c(day: int, winter_c: float, summer_c: float, start_day_of_yea
 
 
 def grow_out(start_g: float, days: int, model: dict, temp_for_day, pick: str = "mid", fcr: float | None = None,
-             legacy: bool = False, feed_totals: dict | None = None) -> float:
+             legacy: bool = False, feed_totals: dict | None = None, do_mg_l: float | None = None) -> float:
     """Single-fish grow-out with feed offered from the size table. Returns final weight in g.
 
     Pass a dict as feed_totals to get offered and eaten feed (g) back.
@@ -148,7 +186,7 @@ def grow_out(start_g: float, days: int, model: dict, temp_for_day, pick: str = "
             eaten += feed_g
             w += daily_gain_kg(feed_g, t, model, fcr)
         else:
-            d = fish_day(feed_g, w, t, model)
+            d = fish_day(feed_g, w, t, model, do_mg_l=do_mg_l)
             eaten += d["eaten_g"]
             w += d["gain_g"]
     if feed_totals is not None:
