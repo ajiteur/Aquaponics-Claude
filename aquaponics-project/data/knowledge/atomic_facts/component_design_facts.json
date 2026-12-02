@@ -39,7 +39,20 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia",
+          "basil",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0002",
@@ -79,7 +92,19 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design"
+        ],
+        "species": [
+          "tilapia",
+          "basil",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0003",
@@ -118,7 +143,21 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "fish-growth-feed",
+          "plants-light"
+        ],
+        "species": [
+          "tilapia",
+          "basil",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0004",
@@ -150,7 +189,20 @@
           "source_ids": []
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "plants-light"
+        ],
+        "species": [
+          "tilapia",
+          "basil",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0005",
@@ -182,7 +234,16 @@
           "source_ids": []
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "costs-economics"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0006",
@@ -213,7 +274,15 @@
           "source_ids": []
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0007",
@@ -245,7 +314,19 @@
           "source_ids": []
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate",
+          "costs-economics"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0008",
@@ -276,7 +357,18 @@
           "source_ids": []
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0009",
@@ -310,7 +402,22 @@
           ]
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality",
+          "fish-growth-feed",
+          "costs-economics"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CD_0010",
@@ -344,7 +451,19 @@
           ]
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate",
+          "costs-economics"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "domain": "business",
@@ -386,7 +505,18 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "approval_batch": "batch_003"
+      "approval_batch": "batch_003",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "domain": "business",
@@ -426,7 +556,18 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "approval_batch": "batch_003"
+      "approval_batch": "batch_003",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

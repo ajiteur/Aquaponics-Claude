@@ -33,7 +33,19 @@
         },
         "cross_check_note": "Labour cost line reproduces from hours x wage x 1.40 fringe; labour share agrees with SRAC 5006."
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0002",
@@ -76,7 +88,19 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0003",
@@ -109,7 +133,19 @@
         },
         "cross_check_note": "Grow area matches Rakocy et al. 2004 (canon CROP_0004)."
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "basil",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0004",
@@ -146,7 +182,20 @@
         },
         "cross_check_note": "Direction (labour dominates; mild scale economies) agrees with Tokunaga et al. and SRAC 5006."
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed",
+          "plants-light"
+        ],
+        "species": [
+          "tilapia",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0005",
@@ -187,7 +236,21 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed",
+          "plants-light",
+          "energy-climate"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0006",
@@ -220,7 +283,20 @@
         },
         "cross_check_note": "Same figures as the repo research pack; no current Dutch basil wholesale series found yet."
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0007",
@@ -259,7 +335,18 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0008",
@@ -292,7 +379,18 @@
         },
         "cross_check_note": "Far below US farm-gate lettuce prices used in Tokunaga et al. and Zappernick et al., as expected for an auction channel."
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0009",
@@ -331,7 +429,15 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0010",
@@ -370,7 +476,19 @@
           "record": "Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "plants-light"
+        ],
+        "species": [
+          "basil",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "UE_0011",
@@ -402,7 +520,18 @@
         },
         "cross_check_note": "Order of magnitude matches about 95 PJ over about 10,000 ha."
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "energy-climate"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

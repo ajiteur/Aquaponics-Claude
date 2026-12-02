@@ -47,7 +47,17 @@
           }
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CROP_0002",
@@ -95,7 +105,17 @@
           }
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CROP_0003",
@@ -144,7 +164,17 @@
         }
       },
       "added_date_local": "2026-11-25",
-      "note": "Yield is harvested cut mass; fresh weight is implied but not stated. Culled mass is not quantified."
+      "note": "Yield is harvested cut mass; fresh weight is implied but not stated. Culled mass is not quantified.",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CROP_0004",
@@ -195,7 +225,17 @@
           }
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CROP_0005",
@@ -243,7 +283,17 @@
           }
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CROP_0006",
@@ -291,7 +341,17 @@
           }
         }
       },
-      "added_date_local": "2026-11-25"
+      "added_date_local": "2026-11-25",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "CROP_0007",
@@ -340,7 +400,17 @@
         }
       },
       "added_date_local": "2026-11-25",
-      "note": "Which value belongs to which trial is not recorded here; check the source before using either as a trial-specific value."
+      "note": "Which value belongs to which trial is not recorded here; check the source before using either as a trial-specific value.",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

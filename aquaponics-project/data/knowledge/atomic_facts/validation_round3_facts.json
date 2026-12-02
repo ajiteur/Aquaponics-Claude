@@ -35,7 +35,18 @@
           ]
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0002",
@@ -69,7 +80,18 @@
           ]
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0003",
@@ -111,7 +133,18 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_005"
+      "approval_batch": "batch_005",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0004",
@@ -153,7 +186,18 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_005"
+      "approval_batch": "batch_005",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0005",
@@ -187,7 +231,22 @@
           ]
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "ph-alkalinity",
+          "fish-growth-feed",
+          "plants-light",
+          "energy-climate"
+        ],
+        "species": [
+          "tilapia",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0006",
@@ -230,7 +289,18 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_005"
+      "approval_batch": "batch_005",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0007",
@@ -267,7 +337,19 @@
           ]
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "VR3_0008",
@@ -304,7 +386,18 @@
           ]
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

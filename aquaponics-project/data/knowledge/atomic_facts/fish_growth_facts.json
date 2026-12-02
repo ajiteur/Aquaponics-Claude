@@ -39,7 +39,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0002",
@@ -79,7 +89,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0003",
@@ -118,7 +138,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0004",
@@ -156,7 +186,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0005",
@@ -191,7 +231,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0006",
@@ -230,7 +280,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0007",
@@ -270,7 +330,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0008",
@@ -300,7 +370,17 @@
         },
         "reviewed_from_file": "web reads 2026-11-26 (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model)"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0009",
@@ -340,7 +420,17 @@
           "record": "Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0010",
@@ -377,7 +467,17 @@
         },
         "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
       },
-      "added_date_local": "2026-12-01"
+      "added_date_local": "2026-12-01",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0011",
@@ -410,7 +510,18 @@
         },
         "reviewed_from_file": "web reads 2026-12-01 via fetch summaries (URLs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
       },
-      "added_date_local": "2026-12-01"
+      "added_date_local": "2026-12-01",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "energy-climate"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "FISH_0012",
@@ -450,7 +561,17 @@
           "record": "Approval Batch 010 C1, approved as recommended (project chat 03:25 Europe/Amsterdam)"
         }
       },
-      "added_date_local": "2026-12-01"
+      "added_date_local": "2026-12-01",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

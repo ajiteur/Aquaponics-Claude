@@ -40,7 +40,16 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_006"
+      "approval_batch": "batch_006",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0002",
@@ -81,7 +90,19 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_006"
+      "approval_batch": "batch_006",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "plants-light"
+        ],
+        "species": [
+          "tilapia",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0003",
@@ -115,7 +136,16 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0004",
@@ -149,7 +179,18 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "plants-light"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0005",
@@ -191,7 +232,15 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_006"
+      "approval_batch": "batch_006",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0006",
@@ -225,7 +274,16 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0007",
@@ -259,7 +317,16 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0008",
@@ -293,7 +360,18 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "plants-light"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0009",
@@ -336,7 +414,17 @@
         }
       },
       "added_date_local": "2026-11-26",
-      "approval_batch": "batch_006"
+      "approval_batch": "batch_006",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0010",
@@ -370,7 +458,17 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0011",
@@ -407,7 +505,17 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "PHB_0012",
@@ -443,7 +551,18 @@
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md"
       },
-      "added_date_local": "2026-11-26"
+      "added_date_local": "2026-11-26",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "fish-growth-feed"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }

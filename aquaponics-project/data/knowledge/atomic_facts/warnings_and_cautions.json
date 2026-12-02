@@ -45,7 +45,15 @@
         }
       },
       "merged_at_utc": "20260404T214315Z",
-      "provisional_reason": "candidate_pending_user_review"
+      "provisional_reason": "candidate_pending_user_review",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "WARN_0002",
@@ -86,7 +94,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     },
     {
       "fact_id": "WARN_0003",
@@ -127,7 +144,16 @@
           }
         }
       },
-      "merged_at_utc": "20260404T222043Z"
+      "merged_at_utc": "20260404T222043Z",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "nitrogen-cycle"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "keyword_rule"
+      }
     }
   ]
 }
