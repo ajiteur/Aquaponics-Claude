@@ -32,6 +32,18 @@ FAIL_THRESHOLD = 0.25
 GRAVEL_VARIANT = "media_bed_gravel_ebb_flow"
 GRAVEL_LOADING_PRIMARY = 3.6  # SRAC 453 trickling-filter design criterion, kg feed/m3/day
 OPEN_CANOPY_B = 0.394  # Ciriello 2021 exponent, open-canopy sensitivity
+# Held-out systems added 2026-12-01 (warm-climate fish, India, basil). See the records.
+FISH_RATION_CASES = (
+    "hadjeb_2026_biskra_tilapia_lettuce_nft",
+    "solanki_2023_rohtak_gift_tilapia_clear_water",
+    "hundley_2018_brasilia_tilapia_basil_gravel",
+    "espinosa_moya_2018_irapuato_tilapia_herbs",
+)
+BASIL_LIGHT_CASES = (
+    "harika_2023_mumbai_pangasius_basil_nft",
+    "fernandez_cabanas_2020_davis_basil_decoupled",
+    "howell_askarian_2026_texas_koi_basil",
+)
 
 
 def hold_published_ph(scenario: dict) -> None:
@@ -294,7 +306,7 @@ def knaus_case(rec: dict, base: dict) -> dict:
         },
         "metrics": [
             metric("fish_end_biomass_kg", fish["total_biomass_kg"], o["fish_end_biomass_kg"]),
-            metric("fcr", model_fcr, o["fcr"], "model FCR is the sourced 1.7 divided by the temperature factor"),
+            metric("fcr", model_fcr, o["fcr"], "model FCR = feed offered / gain (intake-limited structure with upkeep)"),
             metric("tan_mg_L_mean", sum(tan) / len(tan), o["tan_mg_L_mean"]),
             metric("no3_n_mg_L_mean", sum(nitrate) / len(nitrate), o["no3_n_mg_L_mean"],
                    f"published SD {o['no3_n_mg_L_sd']}; model end value {round(nitrate[-1], 2)}"),
@@ -336,9 +348,15 @@ def savidov_case(rec: dict, base: dict) -> dict:
         return feed["at_100_g"] + (feed["at_400_g"] - feed["at_100_g"]) * (w - 100) / 300
 
     model = fish_growth.load_model()
-    w = i["fish_start_mean_g"]
-    for _ in range(i["fish_days"]):
-        w += fish_growth.daily_gain_kg(w * savidov_rate(w, model) / 100.0, i["water_temperature_c"], model)
+
+    def savidov_growout(legacy: bool = False) -> float:
+        w = i["fish_start_mean_g"]
+        for _ in range(i["fish_days"]):
+            w += fish_growth.gain_g(w * savidov_rate(w, model) / 100.0, w, i["water_temperature_c"], model, legacy=legacy)
+        return w
+
+    w = savidov_growout()
+    w_legacy = savidov_growout(legacy=True)
     return {
         "system_id": rec["system_id"],
         "assumptions": [
@@ -359,6 +377,7 @@ def savidov_case(rec: dict, base: dict) -> dict:
         ],
         "ph_free": ph_free,
         "sensitivity": {
+            "fish_harvest_mean_g_legacy_fcr_over_temperature": round(w_legacy, 1),
             "basil_kg_m2_trough_per_year_open_canopy_b_0_394": round(per_m2_year_open, 2),
             "error_fraction": round(per_m2_year_open / o["basil_kg_m2_trough_area_per_year_derived"] - 1, 3),
         },
@@ -368,10 +387,16 @@ def savidov_case(rec: dict, base: dict) -> dict:
 def khater_case(rec: dict) -> dict:
     i, o = rec["inputs"], rec["observed"]
     model = fish_growth.load_model()
-    out = {}
+    out, legacy, fcr_offered = {}, {}, {}
     for pick in ("mid", "high"):
-        end = fish_growth.grow_out(i["fish_start_mean_g"], i["days"], model, lambda d: i["water_temperature_c"], pick)
+        totals = {}
+        end = fish_growth.grow_out(i["fish_start_mean_g"], i["days"], model, lambda d: i["water_temperature_c"], pick,
+                                   feed_totals=totals)
         out[pick] = (end - i["fish_start_mean_g"]) / i["days"]
+        fcr_offered[pick] = totals["offered_g"] / (end - i["fish_start_mean_g"])
+        end_l = fish_growth.grow_out(i["fish_start_mean_g"], i["days"], model, lambda d: i["water_temperature_c"], pick,
+                                     legacy=True)
+        legacy[pick] = round((end_l - i["fish_start_mean_g"]) / i["days"], 3)
     return {
         "system_id": rec["system_id"],
         "assumptions": [
@@ -379,42 +404,57 @@ def khater_case(rec: dict) -> dict:
             "FCR is reported but not scored: the published 0.92 to 1.20 is below the Tier 1 range of 1.4 to 1.8, feed intake is not printed so it cannot be checked, and Eq. 5 mixes per-fish gain with the final fish count (UQ-017).",
         ],
         "sensitivity": {
-            "fcr_if_temperature_lowers_intake_not_conversion": model["feed_conversion_ratio"]["simulation_default"],
-            "error_fraction_vs_published_max": round(model["feed_conversion_ratio"]["simulation_default"] / o["fcr"]["max"] - 1, 3),
-            "note": "Even with no temperature penalty on conversion, the sourced FCR of 1.7 is 42 percent above the published maximum.",
+            "gain_g_per_day_legacy_fcr_over_temperature": legacy,
+            "error_fraction_vs_published_max": round(fcr_offered["mid"] / o["fcr"]["max"] - 1, 3),
+            "note": "Even with no temperature penalty on conversion, the model FCR (feed offered / gain) stays well above the published maximum.",
         },
         "metrics": [
             metric_range("fish_gain_g_per_day_mid_table_feed", out["mid"], o["fish_gain_g_per_day"]["min"], o["fish_gain_g_per_day"]["max"]),
             metric_range("fish_gain_g_per_day_high_table_feed", out["high"], o["fish_gain_g_per_day"]["min"], o["fish_gain_g_per_day"]["max"]),
-            unscored(metric_range("fcr", model["feed_conversion_ratio"]["simulation_default"] / fish_growth.temperature_factor(i["water_temperature_c"], model),
-                                  o["fcr"]["min"], o["fcr"]["max"], "model FCR at 23.5 C = 1.7 / temperature factor"),
+            unscored(metric_range("fcr", fcr_offered["mid"], o["fcr"]["min"], o["fcr"]["max"],
+                                  "model FCR = feed offered / gain at the SRAC mid ration, 23.5 C"),
                      "published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017"),
         ],
     }
 
 
 def subramanian_case(rec: dict) -> dict:
-    """Held-out check: fish gain and FCR from the printed feed intake at three rations.
+    """Fish gain and FCR from the printed feed intake at three rations.
 
-    Model gain = feed eaten x f_T / FCR, so with near-constant water temperature the
-    result does not depend on the trial length, which the paper does not print.
+    Feed per fish per day = printed intake / derived feeding days; with the intake-limited
+    structure the trial length now matters, so the derived length is used.
     """
     i, o = rec["inputs"], rec["observed"]
     model = fish_growth.load_model()
     fcr_default = model["feed_conversion_ratio"]["simulation_default"]
-    metrics, flat_fcr = [], {}
+    metrics, legacy, nocap, eaten_share = [], {}, {}, {}
+
+    def growout(key: str, **kw) -> tuple[float, float]:
+        w = i["fish_start_mean_g"][key]
+        days = i["feeding_days_derived"][key]
+        per_day = i["feed_intake_g_per_fish"][key] / days
+        eaten = 0.0
+        for _ in range(int(round(days))):
+            d = fish_growth.fish_day(per_day, w, i["water_temperature_c_by_treatment_derived"][key], model, **kw)
+            eaten += d["eaten_g"]
+            w += d["gain_g"]
+        return w - i["fish_start_mean_g"][key], eaten
+
     for key in ("g20", "g40", "g60"):
         temp = i["water_temperature_c_by_treatment_derived"][key]
-        f_t = fish_growth.temperature_factor(temp, model)
         intake = i["feed_intake_g_per_fish"][key]
-        gain = fish_growth.daily_gain_kg(intake, temp, model)  # g in, g out (linear)
+        gain, eaten = growout(key)
         ration = key[1:]
         metrics.append(metric(f"fish_gain_g_per_fish_from_printed_intake_{ration}g_m2", gain, o["fish_gain_g_per_fish"][key],
-                              f"intake {intake} g/fish at {temp} C; f_T {f_t:.3f}; FCR {fcr_default} / f_T"))
-        metrics.append(metric(f"fcr_{ration}g_m2", fcr_default / f_t, o["fcr"][key], f"model FCR = {fcr_default} / f_T({temp} C)"))
-        flat = intake / fcr_default
-        flat_fcr[f"{ration}g_m2"] = {"gain_g_per_fish": round(flat, 1),
-                                     "error_fraction": round(flat / o["fish_gain_g_per_fish"][key] - 1, 3)}
+                              f"intake {intake} g/fish over {i['feeding_days_derived'][key]} d at {temp} C; model ate {eaten / intake:.0%} of it"))
+        metrics.append(metric(f"fcr_{ration}g_m2", intake / gain, o["fcr"][key], "model FCR = printed intake / model gain"))
+        eaten_share[f"{ration}g_m2"] = round(eaten / intake, 3)
+        g_nc, _ = growout(key, cap=False)
+        nocap[f"{ration}g_m2"] = {"gain_g_per_fish": round(g_nc, 1), "fcr": round(intake / g_nc, 2),
+                                  "error_fraction": round(g_nc / o["fish_gain_g_per_fish"][key] - 1, 3)}
+        g_l = fish_growth.daily_gain_kg(intake, temp, model)
+        legacy[f"{ration}g_m2"] = {"gain_g_per_fish": round(g_l, 1), "fcr": round(fcr_default / fish_growth.temperature_factor(temp, model), 2),
+                                   "error_fraction": round(g_l / o["fish_gain_g_per_fish"][key] - 1, 3)}
     g = o["fish_gain_g_per_fish"]
     fi = i["feed_intake_g_per_fish"]
     slope = (g["g60"] - g["g20"]) / (fi["g60"] - fi["g20"])
@@ -422,19 +462,158 @@ def subramanian_case(rec: dict) -> dict:
         "system_id": rec["system_id"],
         "validation_split": rec.get("validation_split", "held_out"),
         "assumptions": [
-            "Feed intake per fish (Table 5) is taken as eaten; the paper reports it as intake.",
+            "Feed intake per fish (Table 5) is taken as offered; the model decides how much is eaten (intake capacity).",
+            "Feed is spread evenly over the derived feeding days (Table 8 total feed / daily feed), which the paper does not print.",
             "Water temperature is the mean of the three period means in Table 3 (22.2 to 22.6 C); the model is run at that constant temperature.",
-            "Tables read through a fetch summary (low confidence); the trial length is not printed, and the scored metrics do not need it.",
-            "Nothing in the model was changed for this system (held out).",
+            "Tables read through a fetch summary (low confidence).",
+            "Moved to tuned_against on 2026-12-01: this system's ration result (UQ-020) prompted the intake-limited structure, and its ration slope is one of the two marginal FCR values.",
         ],
         "sensitivity": {
-            "gain_if_cool_water_lowers_intake_not_conversion_fcr_1_7": flat_fcr,
+            "model_share_of_printed_intake_eaten": eaten_share,
+            "no_intake_cap": nocap,
+            "legacy_fcr_over_temperature": legacy,
             "observed_marginal_fcr_20_to_60_g_m2": round(1 / slope, 2),
             "observed_feed_not_converted_g_per_fish": round(fi["g20"] - g["g20"] / slope, 1),
-            "note": "Arithmetic on the printed rations only (not fitted into the model): extra feed between the 20 and 60 g rations converted at about FCR 1.5, and about 130 g of feed per fish went to upkeep over the trial. A fixed FCR (current model) misses this ration effect. See UQ-017 and UQ-020.",
+            "note": "The printed 60 g ration is about 9 percent of body weight per day at stocking and about 3 percent on average at 22 C, above the model's intake capacity (SRAC 282 high band x f_T); see UQ-021. With no cap the fish eat it all and gain is close to observed.",
         },
         "metrics": metrics,
     }
+
+
+def ration_grow_out(start_g: float, days: int, pct_bw: float, temp_c: float, model: dict, legacy: bool = False) -> tuple[float, float]:
+    """Single fish offered a fixed percent of body weight a day under the model's default
+    growth rule (legacy=True: the Batch 003 rule, gain = feed x f_T / FCR).
+    Returns (end weight g, FCR on feed offered, as papers print it)."""
+    w, feed = start_g, 0.0
+    for _ in range(days):
+        f = w * pct_bw / 100.0
+        feed += f
+        w += fish_growth.gain_g(f, w, temp_c, model, legacy=legacy)
+    return w, (feed / (w - start_g) if w > start_g else float("inf"))
+
+
+def fish_ration_case(rec: dict) -> dict:
+    """Held-out fish check for a trial fed a fixed percent of body weight a day.
+
+    Scores end weight and FCR for the treatments listed in scored_treatments (all, if
+    the record has no treatments); a record with score false is reported only.
+    """
+    i, o = rec["inputs"], rec["observed"]
+    model = fish_growth.load_model()
+    treatments = i.get("treatments") or {"all": {"fish_start_mean_g": i["fish_start_mean_g"], "water_temperature_c": i["water_temperature_c"]}}
+    scored_keys = set(rec.get("scored_treatments", treatments))
+    metrics, legacy = [], {}
+
+    def pick(v, key):
+        return v[key] if isinstance(v, dict) and key in v else v
+
+    for key, t in treatments.items():
+        start, temp = t["fish_start_mean_g"], t["water_temperature_c"]
+        end, fcr = ration_grow_out(start, i["days"], i["feed_pct_body_weight_per_day"], temp, model)
+        f_t = fish_growth.temperature_factor(temp, model)
+        suffix = "" if key == "all" else f"_{key}"
+        note = (f"{i['feed_pct_body_weight_per_day']} percent body weight a day offered for {i['days']} days at {temp} C; "
+                f"f_T {f_t:.3f}; default model ({fish_growth.structure(model)})")
+        obs_end = pick(o.get("fish_end_mean_g"), key)
+        ms = [] if obs_end is None else [metric_range(f"fish_end_mean_g{suffix}", end, obs_end["min"], obs_end["max"], note) if isinstance(obs_end, dict) and "min" in obs_end
+              else metric(f"fish_end_mean_g{suffix}", end, obs_end, note)]
+        if "fcr" in o:
+            ms.append(metric(f"fcr{suffix}", fcr, pick(o["fcr"], key), "FCR on feed offered (default model)"))
+        for m in ms:
+            if rec.get("score") is False:
+                unscored(m, rec["excluded_reason"])
+            elif key not in scored_keys:
+                unscored(m, rec["unscored_treatment_reason"])
+        metrics.extend(ms)
+        end_l, fcr_l = ration_grow_out(start, i["days"], i["feed_pct_body_weight_per_day"], temp, model, legacy=True)
+        legacy[key] = {"fish_end_mean_g": round(end_l, 1), "fcr": round(fcr_l, 2)}
+        if obs_end is not None and not isinstance(obs_end, dict):
+            legacy[key]["error_fraction_end_g"] = round(end_l / obs_end - 1, 3)
+    return {
+        "system_id": rec["system_id"],
+        "validation_split": rec.get("validation_split", "held_out"),
+        "assumptions": [
+            "Each fish is offered the printed percent of body weight every day, recomputed daily (papers adjust it every one to two weeks); the default model caps what it eats.",
+            "Water temperature held at the printed trial mean.",
+            "Nothing in the model was changed for this system (held out).",
+        ],
+        "sensitivity": {
+            "legacy_batch_003_fcr_over_temperature": legacy,
+            "note": "Same ration under the old Batch 003 rule (gain = feed x f_T / 1.7), for comparison; not scored.",
+        },
+        "metrics": metrics,
+    }
+
+
+def scaled_basil_scenario(base: dict, rec: dict) -> dict:
+    """Base scenario resized to a small published unit; pH held at the published mean."""
+    i = rec["inputs"]
+    s = copy.deepcopy(base)
+    s["scenario_id"] = f"validation_{rec['system_id']}"
+    if "pH" in i:
+        s["water_state"]["pH"] = i["pH"]
+    if "water_temperature_c" in i:
+        s["water_state"].update({"water_temperature_c": i["water_temperature_c"], "air_temperature_c": i["water_temperature_c"]})
+    hold_published_ph(s)
+    s["plant_crop"]["plant_count"] = i["plant_count"]
+    s["plant_crop"]["planting_density_plants_m2"] = i["planting_density_plants_m2"]
+    s["plant_crop"]["harvest_policy"]["growing_period_days"] = i["days"]
+    if "water_volume_l" in i:
+        s["system"]["water_volume_l"] = float(i["water_volume_l"])
+        s["system"]["fish_tank_volume_l"] = float(i.get("fish_tank_volume_l", i["water_volume_l"] / 2))
+        s["system"]["nitrification_surfaces"] = {"raft_grow_area_m2": i["plant_count"] / i["planting_density_plants_m2"],
+                                                 "dedicated_biofilter": None, "basis": "published plant area as the nitrifying surface"}
+        s["water_state"]["nitrate_mg_L"] = i["nitrate_n_mg_L"]
+    if "fixed_feed_kg_per_day_derived" in i:
+        s["feeding"]["fixed_feed_kg_per_day"] = i["fixed_feed_kg_per_day_derived"]
+    return s
+
+
+def basil_harvest(r: dict, plant_count: int, area_m2: float) -> dict:
+    kg = sum(e["harvested_mass_kg"] for e in r["harvest_events"])
+    kg += r["final_state"]["plant_crop"].get("harvestable_cut_mass_g_per_plant", 0.0) * plant_count / 1000.0
+    return {"g_per_plant": kg * 1000 / plant_count, "kg_m2": kg / area_m2}
+
+
+def basil_light_case(rec: dict, base: dict) -> dict:
+    """Held-out basil diagnostic: model yield across a DLI sweep (light not measured) or at
+    the measured DLI. Reported, not scored, with the DLI band where the model matches."""
+    i, o = rec["inputs"], rec["observed"]
+    s = scaled_basil_scenario(base, rec)
+    area = i["plant_count"] / i["planting_density_plants_m2"]
+    out = {"system_id": rec["system_id"], "validation_split": rec.get("validation_split", "held_out"), "metrics": []}
+    if "dli_sweep_mol_m2_day" in i:
+        if "kg_m2_if_per_unit" in o:
+            lo, hi = o["kg_m2_if_per_unit"]["min"], o["kg_m2_if_per_unit"]["max"]
+        else:
+            lo = hi = o["basil_kg_m2_per_cycle_horizontal"]
+        sweep = {}
+        for dli in i["dli_sweep_mol_m2_day"]:
+            s["light"] = {"dli_mol_m2_day": dli, "basis": "sweep: light not measured in the paper"}
+            sweep[str(dli)] = round(basil_harvest(run_scenario(s, i["days"]), i["plant_count"], area)["kg_m2"], 3)
+        matching = [float(d) for d, v in sweep.items() if lo * (1 - FAIL_THRESHOLD) <= v <= hi * (1 + FAIL_THRESHOLD)]
+        out["light_band"] = {
+            "status": "reported, not scored",
+            "reason": rec["excluded_reason"],
+            "observed_kg_m2": {"min": lo, "max": hi},
+            "model_kg_m2_by_dli": sweep,
+            "dli_where_model_within_25_percent": matching or None,
+        }
+    else:
+        s["light"] = {"dli_mol_m2_day": i["dli_mol_m2_day_derived"], "basis": i["dli_basis"]}
+        h = basil_harvest(run_scenario(s, i["days"]), i["plant_count"], area)
+        obs = o["basil_fresh_g_per_plant_cycle_2_source_estimate"]
+        out["metrics"].append(unscored(metric_range("basil_fresh_g_per_plant", h["g_per_plant"], obs["min"], obs["max"],
+                                                    f"DLI {i['dli_mol_m2_day_derived']} mol/m2/d; {i['planting_density_plants_m2']} plants/m2; {i['days']} days"),
+                                       rec["excluded_reason"]))
+    out["assumptions"] = [
+        "UVI crop-cycle scenario with the published plant count, density, cycle length and (where printed) water volume, start nitrate-N, water temperature and pH; pH held. Where the volume is printed the plant area is the only nitrifying surface.",
+        "One harvest at the end of the cycle; Harika's three leaf picks at day 30, 60 and 90 are compared as one 90-day total.",
+        "Model yield is harvested shoot fresh mass; Harika weighed leaves only, so the model is an upper reading there.",
+        "Feed and nitrogen: " + i.get("feed_basis", i.get("nitrogen_basis", "base scenario")) + ".",
+        "Nothing in the model was changed for this system (held out).",
+    ]
+    return out
 
 
 def build() -> dict:
@@ -445,6 +624,8 @@ def build() -> dict:
         savidov_case(obs["savidov_2005_alberta_basil"], base),
         khater_case(obs["khater_2023_benha_tilapia_lettuce"]),
         subramanian_case(obs["subramanian_2025_al_ain_tilapia_lettuce"]),
+        *[fish_ration_case(obs[k]) for k in FISH_RATION_CASES],
+        *[basil_light_case(obs[k], base) for k in BASIL_LIGHT_CASES],
     ]
     for c in cases:
         c.setdefault("validation_split", obs[c["system_id"]].get("validation_split", "tuned_against"))
@@ -473,7 +654,8 @@ def build() -> dict:
         "cases": cases,
         "scored_metric_count": len(scored),
         "score_by_split": by_split,
-        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning; this is the out-of-sample score.",
+        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater, and Subramanian from 2026-12-01), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning (Hadjeb, Solanki and the reported-only fish and basil cases added 2026-12-01); this is the out-of-sample score.",
+        "basil_light_bands": {c["system_id"]: c["light_band"] for c in cases if "light_band" in c},
         "failures": failures,
         "excluded_from_score": excluded,
         "ph_buffer_checks": {"uvi_base_use": uvi_base_check(base)},

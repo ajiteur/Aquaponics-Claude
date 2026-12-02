@@ -207,8 +207,8 @@
       "source": "Integrated nutrient and feeding optimization strategies in aquaponics for sustainable urban food production and water conservation. Frontiers in Sustainable Food Systems 9:1681782",
       "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1681782/full",
       "added_utc": "2026-12-01",
-      "validation_split": "held_out",
-      "validation_split_note": "Added after the model was frozen at save-point-008; nothing in the model was tuned to this system. Scored as an out-of-sample check.",
+      "validation_split": "tuned_against",
+      "validation_split_note": "Added after the model was frozen at save-point-008; nothing in the model was tuned to this system. Scored as an out-of-sample check. Moved to tuned_against on 2026-12-01: its ration result (UQ-020) prompted the intake-limited fish growth structure and its ration slope is one of the two marginal FCR values, so it is no longer out-of-sample. The held-out set is empty until new farms are added.",
       "source_metadata": {
         "source_tier": "tier_2",
         "source_type": "peer_reviewed_journal"
@@ -314,8 +314,427 @@
         "Table 8 fish production differs from Table 5 final biomass.",
         "80 fish/m3 (abstract) vs 47 fish/m3 from the Methods numbers.",
         "Table 6 lettuce, 60 g month 1 (529.84 kg) is identical to 20 g month 3.",
-        "Read through fetch summaries: check every number against the PDF before promotion."
+        "Read through fetch summaries: check every number against the PDF before promotion.",
+        "The 60 g ration is 6.12 kg/day for 800 fish (7.65 g/fish/day), about 9 percent of body weight at the 85 g stocking weight, yet the printed intake equals the feed offered and FCR is 1.67 at 22 C. No sourced appetite level allows that intake at 22 C (UQ-021)."
       ]
+    },
+    {
+      "system_id": "hadjeb_2026_biskra_tilapia_lettuce_nft",
+      "name": "Hadjeb et al. 2026, University of Biskra, Algeria, Nile tilapia + lettuce NFT, three stocking densities",
+      "source": "Hadjeb A., Benaissa S., Zaghouani A., Berbache M.R. 2026. Optimizing stocking density for enhanced Tilapia and Lettuce production in NFT Aquaponics. Annals of Arid Zone 65(3):285-296. doi:10.56093/aaz.v65i3.173406",
+      "url": "https://epubs.icar.org.in/index.php/AAZ/article/download/173406/68065/555091",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed regional journal (Annals of Arid Zone, ICAR); small replicated greenhouse trial.",
+        "confidence": "medium",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Table 2 values read verbatim. Feed is printed only as 'up to 3 percent of body weight', so the ration is uncertain; the stocked fish count (1,350) does not match 60/120/180 fish in 9 tanks of 800 L (1,080, our arithmetic).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "hadjeb_2026_annals_arid_zone",
+            "srac_282",
+            "fao_589"
+          ],
+          "note": "The 1.5 kg/m3 FCR of 1.54 sits inside the Tier 1 range 1.4 to 1.8 (SRAC 282, FAO 589)."
+        }
+      },
+      "context": {
+        "system": "coupled NFT (10 PVC tubes 4 m x 11 cm per system), 1000 L fish tank with 800 L water, 300 L mechanical and 300 L moving-ring biofilter",
+        "location": "greenhouse, Biskra, Algeria (arid, warm); 22 Nov 2024 to 17 Jan 2025; air and water temperature not regulated",
+        "fish": "Nile tilapia, 20 g fingerlings, 1.5 / 3.0 / 4.5 kg/m3 (3 replicates each)",
+        "feed": "floating pellets, 47.47 percent protein, up to 3 percent of body weight a day, twice daily; total feed not printed"
+      },
+      "inputs": {
+        "days": 56,
+        "feed_pct_body_weight_per_day": 3.0,
+        "feed_pct_basis": "printed as 'up to 3 percent'; the model is run at 3 percent (upper bound of the ration)",
+        "feed_protein_fraction": 0.4747,
+        "treatments": {
+          "d1_5": {
+            "stocking_kg_m3": 1.5,
+            "fish_start_mean_g": 20.1,
+            "water_temperature_c": 28.1,
+            "do_mg_L": 5.6
+          },
+          "d3_0": {
+            "stocking_kg_m3": 3.0,
+            "fish_start_mean_g": 20.25,
+            "water_temperature_c": 28.85,
+            "do_mg_L": 4.7
+          },
+          "d4_5": {
+            "stocking_kg_m3": 4.5,
+            "fish_start_mean_g": 20.3,
+            "water_temperature_c": 29.95,
+            "do_mg_L": 3.95
+          }
+        }
+      },
+      "observed": {
+        "fish_end_mean_g": {
+          "d1_5": 57.2,
+          "d3_0": 36.1,
+          "d4_5": 29.0
+        },
+        "fcr": {
+          "d1_5": 1.54,
+          "d3_0": 2.4,
+          "d4_5": 5.2
+        },
+        "survival_pct": {
+          "d1_5": 97.79,
+          "d3_0": 94.85,
+          "d4_5": 93.0
+        },
+        "basis": "Table 2 (decimal commas in the original)"
+      },
+      "scored_treatments": [
+        "d1_5"
+      ],
+      "unscored_treatment_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+      "quality_notes": [
+        "Fish count 1,350 vs 1,080 implied by the densities.",
+        "SGR in the text (1.88 +/- 0.20) differs slightly from Table 2 (1.88 +/- 0.18)."
+      ]
+    },
+    {
+      "system_id": "solanki_2023_rohtak_gift_tilapia_clear_water",
+      "name": "Solanki et al. 2023, ICAR-CIFE Rohtak, Haryana, India, GIFT tilapia clear-water control (fish module only)",
+      "source": "Solanki S., Chadha N.K., Sawant P.B., Vungurala H., Sudhagar A. 2023. Effect of Pulsed Feeding of GIFT Strain of Tilapia in Biofloc System Using Inland Saline Water. Aquaculture Research 2023:6079177. doi:10.1155/2023/6079177",
+      "url": "https://nahep.icar.gov.in/KMS/UploadKC1/da21ec36-8d3a-4e7a-8d1b-bc694dc5b98d/Paper%2025.pdf",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed journal (Aquaculture Research, Hindawi/Wiley), ICAR-CIFE authors; replicated tank trial.",
+        "confidence": "medium",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Tables 1 to 3 read verbatim. This is the clear-water control of a biofloc trial, not an aquaponics system: it checks the fish module only.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "solanki_2023_aquaculture_research"
+          ],
+          "note": "FCR 1.28 at 24.4 C is below the Tier 1 range 1.4 to 1.8 but close to Subramanian 2025 at 22 C (1.67 to 2.25) only at the high ration; treated as single-source."
+        }
+      },
+      "context": {
+        "system": "500 L FRP tanks, 300 L working volume, clear water with daily feeding (treatment C); inland saline water",
+        "location": "ICAR-CIFE Rohtak Centre, Haryana, India; October to November",
+        "fish": "GIFT tilapia, 40 per tank, 3 replicates",
+        "feed": "32 percent protein floating feed at 4 percent of body weight a day, twice daily",
+        "scope_note": "Not aquaponics: no plants. Used only because no Indian tilapia aquaponics trial with printed growth data was found."
+      },
+      "inputs": {
+        "days": 60,
+        "fish_start_mean_g": 6.15,
+        "feed_pct_body_weight_per_day": 4.0,
+        "feed_protein_fraction": 0.32,
+        "water_temperature_c": 24.4
+      },
+      "observed": {
+        "fish_end_mean_g": 31.37,
+        "fish_gain_g": 25.24,
+        "fcr": 1.28,
+        "survival_pct": 100.0,
+        "basis": "Tables 1 to 3, treatment C"
+      }
+    },
+    {
+      "system_id": "hundley_2018_brasilia_tilapia_basil_gravel",
+      "name": "Hundley et al. 2018, Brasilia, Brazil, Nile tilapia + marjoram and basil in gravel gutters",
+      "source": "Hundley G.C., Navarro F.K.S.P., Ribeiro Filho O.P., Navarro R.D. 2018. Integration of Nile tilapia production, Origanum majorana and Ocimum basilicum using aquaponics technology. Acta Scientiarum Technology 40:e35460. doi:10.4025/actascitechnol.v40i1.35460",
+      "url": "https://periodicos.uem.br/actascitechnol/index.php/ActaSciTechnol/article/download/35460/pdf/751375143952",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed Brazilian journal (Acta Scientiarum Technology); single tank per density, no FCR printed.",
+        "confidence": "low",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Final weights 52 to 61 g from 6.96 g in 45 days at 20.4 C water on a 5 percent ration updated every 15 days imply an FCR near 1 or below (our arithmetic), which is outside the Tier 1 range at any temperature.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "hundley_2018_acta_sci_technol",
+            "srac_282"
+          ],
+          "note": "Implied conversion conflicts with Tier 1 FCR 1.4 to 1.8."
+        }
+      },
+      "context": {
+        "system": "3000 L fish tank, decanter, planted biofilter, 12 gravel-filled PVC gutters of 6 m",
+        "location": "greenhouse, Brasilia DF, Brazil (1,023 m altitude); Nov 2012 to Apr 2013",
+        "fish": "Nile tilapia 6.96 g at 150, 250, 500 fish/m3",
+        "feed": "42 percent protein, 5 percent of body weight a day, adjusted every 15 days"
+      },
+      "inputs": {
+        "days": 45,
+        "fish_start_mean_g": 6.96,
+        "feed_pct_body_weight_per_day": 5.0,
+        "feed_protein_fraction": 0.42,
+        "water_temperature_c": 20.4
+      },
+      "observed": {
+        "fish_end_mean_g": {
+          "min": 52.0,
+          "max": 61.0
+        },
+        "basis": "Table 2 (T2 to T4); basil yield only in a figure, not readable"
+      },
+      "score": false,
+      "excluded_reason": "Implied FCR of about 1 or below at 20.4 C conflicts with every Tier 1 source; reported to show the size of the gap, not scored."
+    },
+    {
+      "system_id": "espinosa_moya_2018_irapuato_tilapia_herbs",
+      "name": "Espinosa-Moya et al. 2018, Irapuato, Mexico, tilapia + basil and mints in river-stone media beds",
+      "source": "Espinosa-Moya A., Alvarez-Gonzalez A., Albertos-Alpuche P., Guzman-Mendoza R., Martinez-Yanez R. 2018. Growth and development of herbaceous plants in aquaponic systems. Acta Universitaria 28(2):1-8. doi:10.15174/au.2018.1387",
+      "url": "https://www.redalyc.org/journal/416/41655593001/41655593001.pdf",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed Mexican journal (Acta Universitaria); three units, no replicate per treatment.",
+        "confidence": "low",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Printed FCR 1.41 and '2.5 kg fresh fish production per pond' do not agree with 80 fish of 126 g fed 3 percent of body weight for 50 days (about 15 kg feed, our arithmetic); final weight not printed.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "espinosa_moya_2018_acta_univ"
+          ],
+          "note": "Internal inconsistency between ration, production and FCR."
+        }
+      },
+      "context": {
+        "system": "1.5 m3 pond, clarifier, tower biofilters, 0.9 m2 river-stone bed per unit",
+        "location": "macro-tunnel, Irapuato, Guanajuato, Mexico (1,745 m); season not printed",
+        "fish": "Nile tilapia (Stirling), 80 fish of 126.19 g per pond",
+        "feed": "32 percent protein, 3 percent of body weight a day"
+      },
+      "inputs": {
+        "days": 50,
+        "fish_start_mean_g": 126.19,
+        "feed_pct_body_weight_per_day": 3.0,
+        "feed_protein_fraction": 0.32,
+        "water_temperature_c": 22.9,
+        "water_temperature_basis": "midpoint of the printed pond range 20.4 to 25.6 C, our arithmetic"
+      },
+      "observed": {
+        "fcr": 1.41,
+        "survival_pct": 98.6,
+        "basil_dry_g_per_plant": 13.32,
+        "basis": "text; Table 3 not read"
+      },
+      "score": false,
+      "excluded_reason": "Ration, production and FCR as printed do not agree; reported, not scored."
+    },
+    {
+      "system_id": "harika_2023_mumbai_pangasius_basil_nft",
+      "name": "Harika et al. 2023, ICAR-CIFE Mumbai, India, pangasius + basil NFT, four stocking densities",
+      "source": "Harika N., Verma A.K., Krishnani K.K., Hittinahalli C.M., Varghese T., Bharti V.S., Singh A.L., Farooq A. 2023. Stocking density optimisation of pangasius fingerlings with basil in NFT based aquaponics. Indian Journal of Fisheries 70(3):63-72. doi:10.21077/ijf.2023.70.3.136073-09",
+      "url": "https://epubs.icar.org.in/index.php/IJF/article/download/136073/52161/467331",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed ICAR journal (Indian Journal of Fisheries); replicated trial at ICAR-CIFE Mumbai.",
+        "confidence": "low",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Table 3 'Yield (g)' does not say whether it is per plant or per 12-plant unit; light is 'natural light 11 to 12 h' with no PAR, and indoor or outdoor is not stated.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "harika_2023_indian_j_fish"
+          ],
+          "note": "Only Indian basil aquaponics yield found; the fish is pangasius, not tilapia."
+        }
+      },
+      "context": {
+        "system": "NFT (4 inch PVC) over a gravel filter, 100 L fish tank, 121.51 L total",
+        "location": "ICAR-CIFE Mumbai, India; Nov 2021 to Feb 2022; natural light 11 to 12 h",
+        "fish": "pangasius 6.4 g at 2.50 to 3.25 kg/m3, 30 percent protein feed at 3 percent of body weight (not modelled: the fish module is tilapia)"
+      },
+      "inputs": {
+        "days": 90,
+        "harvest_days": [
+          30,
+          60,
+          90
+        ],
+        "plant_count": 12,
+        "planting_density_plants_m2": 24,
+        "plant_area_m2_derived": 0.5,
+        "water_temperature_c": 24.1,
+        "pH": 7.3,
+        "fixed_feed_kg_per_day_derived": 0.017,
+        "feed_basis": "3 percent of the mean T4 biomass (3.25 to 10.06 kg/m3 in 0.1 m3, midpoint about 0.57 kg), our arithmetic; the paper does not print feed mass",
+        "dli_sweep_mol_m2_day": [
+          3,
+          5,
+          7,
+          10,
+          15,
+          20
+        ],
+        "water_volume_l": 121.51,
+        "fish_tank_volume_l": 100.0,
+        "nitrate_n_mg_L": 3.3,
+        "nitrate_basis": "Table 1, T4 mean nitrate-N"
+      },
+      "observed": {
+        "basil_leaf_fresh_g_total_3_harvests": {
+          "t1": 366.3,
+          "t2": 446.42,
+          "t3": 503.53,
+          "t4": 510.9
+        },
+        "basis": "Table 3 'Yield (g)', fresh leaves, sum of harvests at day 30, 60, 90",
+        "kg_m2_if_per_unit": {
+          "min": 0.73,
+          "max": 1.02
+        },
+        "kg_m2_if_per_plant": {
+          "min": 8.79,
+          "max": 12.26
+        },
+        "unit_note": "If per 12-plant unit (0.5 m2): 0.73 to 1.02 kg/m2 over 90 days. If per plant: 8.8 to 12.3 kg/m2 over 90 days, about 36 to 50 kg/m2/yr, double UVI's 25, so the per-unit reading is the plausible one (our arithmetic)."
+      },
+      "score": false,
+      "excluded_reason": "No measured light and an ambiguous yield unit; reported as the DLI the model would need, not scored."
+    },
+    {
+      "system_id": "fernandez_cabanas_2020_davis_basil_decoupled",
+      "name": "Fernandez-Cabanas et al. 2020, UC Davis greenhouse, sturgeon decoupled aquaponics, basil 'Nufar' horizontal trays",
+      "source": "Fernandez-Cabanas V.M., Perez-Urrestarazu L., Juarez A., Kaufman N.T., Gross J.A. 2020. Comparative Analysis of Horizontal and Vertical Decoupled Aquaponic Systems for Basil Production and Effect of Light Supplementation by LED. Agronomy 10(9):1414. doi:10.3390/agronomy10091414",
+      "url": "https://www.mdpi.com/2073-4395/10/9/1414",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed open-access journal (Agronomy, MDPI), UC Davis greenhouse.",
+        "confidence": "low",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Half the article came through a fetch summary; per-m2 and per-plant values do not reconcile exactly; light was not measured as DLI.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fernandez_cabanas_2020_agronomy"
+          ],
+          "note": "Decoupled system (nutrients managed), so nitrogen is not limiting."
+        }
+      },
+      "context": {
+        "system": "decoupled flood-and-drain trays 1.22 x 2.44 m, 200 plants per tray",
+        "location": "polycarbonate greenhouse, Davis, California; 19 Aug to 8 Oct 2019; sunlight only for the horizontal trays",
+        "fish": "sturgeon, 200 g feed a day (not modelled)"
+      },
+      "inputs": {
+        "days": 35,
+        "planting_density_plants_m2": 67,
+        "plant_count": 200,
+        "dli_sweep_mol_m2_day": [
+          5,
+          7,
+          10,
+          15,
+          20,
+          25
+        ],
+        "nitrogen_basis": "decoupled with nutrient targets, so the UVI feed-ratio scenario supplies nitrogen (as in the Savidov case)",
+        "water_temperature_basis": "not printed; the base scenario value is kept"
+      },
+      "observed": {
+        "basil_kg_m2_per_cycle_horizontal": 0.94,
+        "basis": "abstract and text, horizontal system, one harvest 35 days after transplant"
+      },
+      "score": false,
+      "excluded_reason": "Greenhouse light not measured; reported as the DLI the model would need, not scored."
+    },
+    {
+      "system_id": "howell_askarian_2026_texas_koi_basil",
+      "name": "Howell and Askarian 2026, West Texas A&M, indoor koi + basil, three source waters",
+      "source": "Howell N., Askarian B. 2026. Nutrient mass balance of koi-basil aquaponics production systems. Frontiers in Aquaculture 5:1914289. doi:10.3389/faquc.2026.1914289",
+      "url": "https://www.frontiersin.org/journals/aquaculture/articles/10.3389/faquc.2026.1914289/full",
+      "added_utc": "2026-12-01",
+      "validation_split": "held_out",
+      "validation_split_note": "Added 2026-12-01 after the model was frozen (save-point-008 plus PR 48); nothing in the model was tuned to this system.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed open-access journal (Frontiers in Aquaculture), bench-scale indoor systems.",
+        "confidence": "low",
+        "confidence_reason": "Read through web-fetch extracts of the open-access PDF, not checked line by line against the PDF. Per-plant dry mass 14.0 to 16.2 g in 32 days under about 4 mol/m2/day at 55.8 plants/m2 needs over 6 g dry matter per mol of light per plant footprint (our arithmetic), several times the 1 to 1.5 g/mol light-use ceiling for C3 crops, so the per-plant numbers are not physically consistent with the reported light.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "howell_askarian_2026_front_aquac"
+          ],
+          "note": "Reported growth exceeds the light it received; the paper's area productivity basis is not stated."
+        }
+      },
+      "context": {
+        "system": "coupled bench-scale 250 L systems, basil bed 0.43 m2 with 24 plants",
+        "location": "indoor lab, Canyon, Texas; 23 Jun to 16 Oct 2023; T5 fluorescent, outside light excluded",
+        "fish": "koi (not modelled); feed 2 percent of body weight, 14 to 20 g per m2 of bed a day in cycle 2"
+      },
+      "inputs": {
+        "days": 32,
+        "plant_count": 24,
+        "planting_density_plants_m2": 55.8,
+        "water_temperature_c": 24.0,
+        "pH": 7.36,
+        "dli_mol_m2_day_derived": 3.96,
+        "dli_basis": "mean measured PPFD about 91.6 umol/m2/s x 12 h (our arithmetic)",
+        "fixed_feed_kg_per_day_derived": 0.0074,
+        "feed_basis": "17 g/m2/day (middle of 14 to 20) x 0.4335 m2, our arithmetic",
+        "water_volume_l": 250.0,
+        "nitrate_n_mg_L": 11.19,
+        "nitrate_basis": "mean of the three Table 6 means (7.07, 14.04, 12.46), our arithmetic"
+      },
+      "observed": {
+        "basil_dry_g_per_plant_cycle_2": {
+          "min": 14.0,
+          "max": 16.2
+        },
+        "basil_fresh_g_per_plant_cycle_2_source_estimate": {
+          "min": 140,
+          "max": 162
+        },
+        "basis": "cycle 2 (32.2 days); fresh is the source's own 90 percent moisture estimate"
+      },
+      "score": false,
+      "excluded_reason": "Reported per-plant growth exceeds what the measured light can supply; reported, not scored."
     }
   ],
   "scoring_choices_approval": {
@@ -323,5 +742,53 @@
     "approved_date_local": "2026-11-26",
     "scope": "B1-B4: validation-run setup and scoring choices (pH held at the published mean; Knaus basil scored at mid DLI; Savidov fish scored against the report's 0.50-0.64 kg range; Khater FCR reported but not scored). Condition: summaries say '0 of 10 scored, 3 reported unscored', never 'passes' or 'validated'; UQ-017 and UQ-018 stay open. The observations themselves stay candidates.",
     "record": "Approval Batch 005, approved as recommended (thread message 2026-11-26 16:21 Europe/Amsterdam)"
-  }
+  },
+  "scoring_choices_approval_batch_011": {
+    "approved_by": "Ajit",
+    "approved_date_local": "2026-12-02",
+    "scope": "B1-B4: score Hadjeb 2026 at low density only (3.0 and 4.5 kg/m3 tanks reported unscored, UQ-022); score Solanki 2023 labelled fish-only clear-water tank, not aquaponics; report Hundley 2018, Espinosa-Moya 2018, Harika 2023, Fernandez-Cabanas 2020 and Howell & Askarian 2026 unscored; keep Hadjeb and Solanki held_out (they move to tuned_against if a later model change uses them). Summaries never say 'validated'. The observations themselves stay candidates.",
+    "record": "Approval Batch 011, approved as recommended (project chat 2026-12-02 03:42 Europe/Amsterdam)"
+  },
+  "screened_not_usable_2026_12_01": [
+    {
+      "source": "Yang and Kim 2020, Water 12(5):1259 (Purdue, tilapia + basil raft)",
+      "reason": "Absolute basil yield and fish data are in table images the fetch could not read; text gives only a 44 or 56 percent reduction vs hydroponics (the paper conflicts with itself). Worth a manual read of the PDF."
+    },
+    {
+      "source": "Salama et al. 2020, Arab Univ J Agric Sci 28(2):563-573 (Egypt, tilapia + basil and mint)",
+      "reason": "Only the abstract was readable; no yield numbers."
+    },
+    {
+      "source": "Albadwawi et al. 2022, Agronomy 12:3007 (UAE, koi + basil)",
+      "reason": "No yield per plant or per m2 and no plant density."
+    },
+    {
+      "source": "Patil et al. 2019, Indian J Fish 66(1):112-118 (ICAR-CIFE Mumbai, goldfish + basil media bed)",
+      "reason": "Basil height and leaf count only, no fresh mass; goldfish not modelled."
+    },
+    {
+      "source": "McGinley 2006, Univ. Arizona research report (tilapia + basil, 2 to 3 kg/m2 per 40-day cycle)",
+      "reason": "Magazine report (tier 3), no light, no fish data."
+    },
+    {
+      "source": "Martinez-Meinguer et al. 2026, Aquaculture International 34:41 (Mexico, biofloc tilapia + basil)",
+      "reason": "Restricted-feeding trial; basil yield table and plant area not readable."
+    },
+    {
+      "source": "Sharma et al. 2025, Indian J Anim Sci 95(4):344-347 (Himachal Pradesh, carp polyculture)",
+      "reason": "Carps at 17.7 C, no feed amount, no plant yield per area."
+    },
+    {
+      "source": "ICAR GIFT tilapia biofloc-aquaponics with bell pepper (Aquaculture, 2020, news report)",
+      "reason": "Only a news summary was reachable; no numbers."
+    },
+    {
+      "source": "Abbey et al. 2022, J World Aquac Soc (basil yield, northern latitude)",
+      "reason": "Wiley and ResearchGate blocked from the cloud environment."
+    },
+    {
+      "source": "Rakocy et al. ISTA6 (UVI tilapia + basil)",
+      "reason": "UVI is the base scenario, so it is not held out."
+    }
+  ]
 }

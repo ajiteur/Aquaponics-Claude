@@ -2,6 +2,21 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Which new held-out farms count in the score
+
+- **Score Hadjeb 2026 (low density only) and Solanki 2023 as held out; report Hundley 2018, Espinosa-Moya 2018 and three basil papers without scoring them.** Why: Hundley and Espinosa-Moya print numbers that contradict each other or every Tier 1 FCR source; the basil papers don't measure light, which the basil model needs. Solanki is a fish-only tank trial, labelled as such, because no Indian tilapia aquaponics trial with printed growth was found. Neither shaped the Batch 010 fish model, so both stay held out. Proposed by Claude; approved by Ajit in Approval Batch 011 (2026-12-02, 03:42 Europe/Amsterdam).
+- **Do not change the model for these misses.** Crowding and low oxygen are logged as UQ-022. Proposed by Claude.
+
+## 2026-12-02: Approval Batch 010
+
+- **Approve Batch 010 as recommended.** Approved for scenario use: the intake-limited fish growth structure with upkeep as the default (B1, still a candidate model; the Batch 003 rule stays as a sensitivity case) and marginal FCR 1.5 (B2). Truth FISH_0012 accepted (C1). The upkeep value (B3), the appetite cap (B4), FISH_0010 and FISH_0011 stay candidates. Decided by Ajit (03:25 Europe/Amsterdam).
+
+## 2026-12-01: Fish growth structure (cool water and small rations)
+
+- **Make cool water cut appetite, not feed conversion, and add an upkeep ration.** Why: four sources (FAO bioenergetic model, Schrama 2012, Konnert 2022, Mirea 2013) support it, and the old rule missed both directions of the UAE ration trial. Candidate, pending Batch 010. Proposed by Claude.
+- **Keep the appetite cap on by default (UQ-021).** Why: only one low-confidence paper shows tilapia eating about 3% of body weight a day at 22 °C; dropping the cap would make cool, unheated sites look better on that evidence alone. Proposed by Claude, decided by Ajit (2026-12-02, decision card).
+- **Move Subramanian 2025 to "tuned against".** Why: by the held-out rule, a farm that leads to a model change stops being out-of-sample. Proposed by Claude.
+
 ## 2026-12-01: Approval Batch 009
 
 - **Approve Batch 009 as recommended.** B1: CORE_0012 and WARN_0001 (earthen ponds, one WUR source each) move from accepted back to candidate, at medium confidence; the change is recorded next to each truth. B2: the source tier, confidence reason and cross-check recorded for the 47 oldest truths are accepted as recorded. No simulation input uses these truths, so no results change. Decided by Ajit (23:39 Europe/Amsterdam).

@@ -117,21 +117,21 @@
       "metrics": [
         {
           "metric": "fish_end_biomass_kg",
-          "model": 18.17,
+          "model": 18.031,
           "observed": 19.45,
-          "error_fraction": -0.066,
+          "error_fraction": -0.073,
           "within_25_percent": true,
           "scored": true,
           "note": null
         },
         {
           "metric": "fcr",
-          "model": 1.786,
+          "model": 1.818,
           "observed": 1.54,
-          "error_fraction": 0.16,
+          "error_fraction": 0.18,
           "within_25_percent": true,
           "scored": true,
-          "note": "model FCR is the sourced 1.7 divided by the temperature factor"
+          "note": "model FCR = feed offered / gain (intake-limited structure with upkeep)"
         },
         {
           "metric": "tan_mg_L_mean",
@@ -214,16 +214,16 @@
         },
         {
           "metric": "fish_harvest_mean_g",
-          "model": 471.387,
+          "model": 576.427,
           "observed": {
             "min": 500.0,
             "max": 640.0
           },
-          "error_fraction": -0.057,
+          "error_fraction": 0.0,
           "error_basis": "distance to the nearest end of the published range",
           "within_25_percent": true,
           "scored": true,
-          "note": "derived point 630.0 g (378.0 kg average harvest per tank / 600 fish stocked (no mortality assumed); text also says 0.50 to 0.64 kg per fish); model vs that point -25.2%"
+          "note": "derived point 630.0 g (378.0 kg average harvest per tank / 600 fish stocked (no mortality assumed); text also says 0.50 to 0.64 kg per fish); model vs that point -8.5%"
         }
       ],
       "ph_free": {
@@ -306,6 +306,7 @@
         }
       },
       "sensitivity": {
+        "fish_harvest_mean_g_legacy_fcr_over_temperature": 471.4,
         "basil_kg_m2_trough_per_year_open_canopy_b_0_394": 43.2,
         "error_fraction": 0.681
       },
@@ -318,19 +319,22 @@
         "FCR is reported but not scored: the published 0.92 to 1.20 is below the Tier 1 range of 1.4 to 1.8, feed intake is not printed so it cannot be checked, and Eq. 5 mixes per-fish gain with the final fish count (UQ-017)."
       ],
       "sensitivity": {
-        "fcr_if_temperature_lowers_intake_not_conversion": 1.7,
-        "error_fraction_vs_published_max": 0.417,
-        "note": "Even with no temperature penalty on conversion, the sourced FCR of 1.7 is 42 percent above the published maximum."
+        "gain_g_per_day_legacy_fcr_over_temperature": {
+          "mid": 0.947,
+          "high": 1.278
+        },
+        "error_fraction_vs_published_max": 0.371,
+        "note": "Even with no temperature penalty on conversion, the model FCR (feed offered / gain) stays well above the published maximum."
       },
       "metrics": [
         {
           "metric": "fish_gain_g_per_day_mid_table_feed",
-          "model": 0.947,
+          "model": 1.328,
           "observed": {
             "min": 1.05,
             "max": 1.36
           },
-          "error_fraction": -0.098,
+          "error_fraction": 0.0,
           "error_basis": "distance to the nearest end of the published range",
           "within_25_percent": true,
           "scored": true,
@@ -338,7 +342,7 @@
         },
         {
           "metric": "fish_gain_g_per_day_high_table_feed",
-          "model": 1.278,
+          "model": 1.356,
           "observed": {
             "min": 1.05,
             "max": 1.36
@@ -351,16 +355,16 @@
         },
         {
           "metric": "fcr",
-          "model": 2.203,
+          "model": 1.646,
           "observed": {
             "min": 0.92,
             "max": 1.2
           },
-          "error_fraction": 0.836,
+          "error_fraction": 0.371,
           "error_basis": "distance to the nearest end of the published range",
           "within_25_percent": false,
           "scored": false,
-          "note": "model FCR at 23.5 C = 1.7 / temperature factor",
+          "note": "model FCR = feed offered / gain at the SRAC mid ration, 23.5 C",
           "excluded_reason": "published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017"
         }
       ],
@@ -368,125 +372,484 @@
     },
     {
       "system_id": "subramanian_2025_al_ain_tilapia_lettuce",
-      "validation_split": "held_out",
+      "validation_split": "tuned_against",
       "assumptions": [
-        "Feed intake per fish (Table 5) is taken as eaten; the paper reports it as intake.",
+        "Feed intake per fish (Table 5) is taken as offered; the model decides how much is eaten (intake capacity).",
+        "Feed is spread evenly over the derived feeding days (Table 8 total feed / daily feed), which the paper does not print.",
         "Water temperature is the mean of the three period means in Table 3 (22.2 to 22.6 C); the model is run at that constant temperature.",
-        "Tables read through a fetch summary (low confidence); the trial length is not printed, and the scored metrics do not need it.",
-        "Nothing in the model was changed for this system (held out)."
+        "Tables read through a fetch summary (low confidence).",
+        "Moved to tuned_against on 2026-12-01: this system's ration result (UQ-020) prompted the intake-limited structure, and its ration slope is one of the two marginal FCR values."
       ],
       "sensitivity": {
-        "gain_if_cool_water_lowers_intake_not_conversion_fcr_1_7": {
+        "model_share_of_printed_intake_eaten": {
+          "20g_m2": 0.949,
+          "40g_m2": 0.746,
+          "60g_m2": 0.613
+        },
+        "no_intake_cap": {
           "20g_m2": {
-            "gain_g_per_fish": 225.0,
-            "error_fraction": 0.324
+            "gain_g_per_fish": 225.4,
+            "fcr": 1.7,
+            "error_fraction": 0.327
           },
           "40g_m2": {
-            "gain_g_per_fish": 442.5,
-            "error_fraction": 0.147
+            "gain_g_per_fish": 459.7,
+            "fcr": 1.64,
+            "error_fraction": 0.192
           },
           "60g_m2": {
-            "gain_g_per_fish": 671.3,
-            "error_fraction": -0.017
+            "gain_g_per_fish": 703.0,
+            "fcr": 1.62,
+            "error_fraction": 0.029
+          }
+        },
+        "legacy_fcr_over_temperature": {
+          "20g_m2": {
+            "gain_g_per_fish": 154.6,
+            "fcr": 2.47,
+            "error_fraction": -0.09
+          },
+          "40g_m2": {
+            "gain_g_per_fish": 304.0,
+            "fcr": 2.47,
+            "error_fraction": -0.212
+          },
+          "60g_m2": {
+            "gain_g_per_fish": 478.2,
+            "fcr": 2.39,
+            "error_fraction": -0.3
           }
         },
         "observed_marginal_fcr_20_to_60_g_m2": 1.48,
         "observed_feed_not_converted_g_per_fish": 131.2,
-        "note": "Arithmetic on the printed rations only (not fitted into the model): extra feed between the 20 and 60 g rations converted at about FCR 1.5, and about 130 g of feed per fish went to upkeep over the trial. A fixed FCR (current model) misses this ration effect. See UQ-017 and UQ-020."
+        "note": "The printed 60 g ration is about 9 percent of body weight per day at stocking and about 3 percent on average at 22 C, above the model's intake capacity (SRAC 282 high band x f_T); see UQ-021. With no cap the fish eat it all and gain is close to observed."
       },
       "metrics": [
         {
           "metric": "fish_gain_g_per_fish_from_printed_intake_20g_m2",
-          "model": 154.584,
+          "model": 213.367,
           "observed": 169.93,
-          "error_fraction": -0.09,
-          "within_25_percent": true,
+          "error_fraction": 0.256,
+          "within_25_percent": false,
           "scored": true,
-          "note": "intake 382.5 g/fish at 22.2 C; f_T 0.687; FCR 1.7 / f_T"
+          "note": "intake 382.5 g/fish over 138.8 d at 22.2 C; model ate 95% of it"
         },
         {
           "metric": "fcr_20g_m2",
-          "model": 2.474,
+          "model": 1.793,
           "observed": 2.25,
-          "error_fraction": 0.1,
+          "error_fraction": -0.203,
           "within_25_percent": true,
           "scored": true,
-          "note": "model FCR = 1.7 / f_T(22.2 C)"
+          "note": "model FCR = printed intake / model gain"
         },
         {
           "metric": "fish_gain_g_per_fish_from_printed_intake_40g_m2",
-          "model": 304.015,
+          "model": 341.382,
           "observed": 385.8,
-          "error_fraction": -0.212,
+          "error_fraction": -0.115,
           "within_25_percent": true,
           "scored": true,
-          "note": "intake 752.25 g/fish at 22.2 C; f_T 0.687; FCR 1.7 / f_T"
+          "note": "intake 752.25 g/fish over 139.5 d at 22.2 C; model ate 75% of it"
         },
         {
           "metric": "fcr_40g_m2",
-          "model": 2.474,
+          "model": 2.204,
           "observed": 1.95,
-          "error_fraction": 0.269,
-          "within_25_percent": false,
+          "error_fraction": 0.13,
+          "within_25_percent": true,
           "scored": true,
-          "note": "model FCR = 1.7 / f_T(22.2 C)"
+          "note": "model FCR = printed intake / model gain"
         },
         {
           "metric": "fish_gain_g_per_fish_from_printed_intake_60g_m2",
-          "model": 478.246,
+          "model": 430.097,
           "observed": 682.93,
-          "error_fraction": -0.3,
+          "error_fraction": -0.37,
           "within_25_percent": false,
           "scored": true,
-          "note": "intake 1141.13 g/fish at 22.59 C; f_T 0.712; FCR 1.7 / f_T"
+          "note": "intake 1141.13 g/fish over 142.0 d at 22.59 C; model ate 61% of it"
         },
         {
           "metric": "fcr_60g_m2",
-          "model": 2.386,
+          "model": 2.653,
           "observed": 1.67,
-          "error_fraction": 0.429,
+          "error_fraction": 0.589,
           "within_25_percent": false,
           "scored": true,
-          "note": "model FCR = 1.7 / f_T(22.59 C)"
+          "note": "model FCR = printed intake / model gain"
         }
+      ]
+    },
+    {
+      "system_id": "hadjeb_2026_biskra_tilapia_lettuce_nft",
+      "validation_split": "held_out",
+      "assumptions": [
+        "Each fish is offered the printed percent of body weight every day, recomputed daily (papers adjust it every one to two weeks); the default model caps what it eats.",
+        "Water temperature held at the printed trial mean.",
+        "Nothing in the model was changed for this system (held out)."
+      ],
+      "sensitivity": {
+        "legacy_batch_003_fcr_over_temperature": {
+          "d1_5": {
+            "fish_end_mean_g": 53.5,
+            "fcr": 1.7,
+            "error_fraction_end_g": -0.064
+          },
+          "d3_0": {
+            "fish_end_mean_g": 53.9,
+            "fcr": 1.7,
+            "error_fraction_end_g": 0.494
+          },
+          "d4_5": {
+            "fish_end_mean_g": 54.1,
+            "fcr": 1.7,
+            "error_fraction_end_g": 0.864
+          }
+        },
+        "note": "Same ration under the old Batch 003 rule (gain = feed x f_T / 1.7), for comparison; not scored."
+      },
+      "metrics": [
+        {
+          "metric": "fish_end_mean_g_d1_5",
+          "model": 55.019,
+          "observed": 57.2,
+          "error_fraction": -0.038,
+          "within_25_percent": true,
+          "scored": true,
+          "note": "3.0 percent body weight a day offered for 56 days at 28.1 C; f_T 1.000; default model (intake_limited_maintenance)"
+        },
+        {
+          "metric": "fcr_d1_5",
+          "model": 1.651,
+          "observed": 1.54,
+          "error_fraction": 0.072,
+          "within_25_percent": true,
+          "scored": true,
+          "note": "FCR on feed offered (default model)"
+        },
+        {
+          "metric": "fish_end_mean_g_d3_0",
+          "model": 55.313,
+          "observed": 36.1,
+          "error_fraction": 0.532,
+          "within_25_percent": false,
+          "scored": false,
+          "note": "3.0 percent body weight a day offered for 56 days at 28.85 C; f_T 1.000; default model (intake_limited_maintenance)",
+          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+        },
+        {
+          "metric": "fcr_d3_0",
+          "model": 1.654,
+          "observed": 2.4,
+          "error_fraction": -0.311,
+          "within_25_percent": false,
+          "scored": false,
+          "note": "FCR on feed offered (default model)",
+          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+        },
+        {
+          "metric": "fish_end_mean_g_d4_5",
+          "model": 55.265,
+          "observed": 29.0,
+          "error_fraction": 0.906,
+          "within_25_percent": false,
+          "scored": false,
+          "note": "3.0 percent body weight a day offered for 56 days at 29.95 C; f_T 1.000; default model (intake_limited_maintenance)",
+          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+        },
+        {
+          "metric": "fcr_d4_5",
+          "model": 1.66,
+          "observed": 5.2,
+          "error_fraction": -0.681,
+          "within_25_percent": false,
+          "scored": false,
+          "note": "FCR on feed offered (default model)",
+          "excluded_reason": "The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored."
+        }
+      ]
+    },
+    {
+      "system_id": "solanki_2023_rohtak_gift_tilapia_clear_water",
+      "validation_split": "held_out",
+      "assumptions": [
+        "Each fish is offered the printed percent of body weight every day, recomputed daily (papers adjust it every one to two weeks); the default model caps what it eats.",
+        "Water temperature held at the printed trial mean.",
+        "Nothing in the model was changed for this system (held out)."
+      ],
+      "sensitivity": {
+        "legacy_batch_003_fcr_over_temperature": {
+          "all": {
+            "fish_end_mean_g": 19.6,
+            "fcr": 2.05,
+            "error_fraction_end_g": -0.374
+          }
+        },
+        "note": "Same ration under the old Batch 003 rule (gain = feed x f_T / 1.7), for comparison; not scored."
+      },
+      "metrics": [
+        {
+          "metric": "fish_end_mean_g",
+          "model": 26.495,
+          "observed": 31.37,
+          "error_fraction": -0.155,
+          "within_25_percent": true,
+          "scored": true,
+          "note": "4.0 percent body weight a day offered for 60 days at 24.4 C; f_T 0.830; default model (intake_limited_maintenance)"
+        },
+        {
+          "metric": "fcr",
+          "model": 1.619,
+          "observed": 1.28,
+          "error_fraction": 0.265,
+          "within_25_percent": false,
+          "scored": true,
+          "note": "FCR on feed offered (default model)"
+        }
+      ]
+    },
+    {
+      "system_id": "hundley_2018_brasilia_tilapia_basil_gravel",
+      "validation_split": "held_out",
+      "assumptions": [
+        "Each fish is offered the printed percent of body weight every day, recomputed daily (papers adjust it every one to two weeks); the default model caps what it eats.",
+        "Water temperature held at the printed trial mean.",
+        "Nothing in the model was changed for this system (held out)."
+      ],
+      "sensitivity": {
+        "legacy_batch_003_fcr_over_temperature": {
+          "all": {
+            "fish_end_mean_g": 12.7,
+            "fcr": 3.71
+          }
+        },
+        "note": "Same ration under the old Batch 003 rule (gain = feed x f_T / 1.7), for comparison; not scored."
+      },
+      "metrics": [
+        {
+          "metric": "fish_end_mean_g",
+          "model": 21.144,
+          "observed": {
+            "min": 52.0,
+            "max": 61.0
+          },
+          "error_fraction": -0.593,
+          "error_basis": "distance to the nearest end of the published range",
+          "within_25_percent": false,
+          "scored": false,
+          "note": "5.0 percent body weight a day offered for 45 days at 20.4 C; f_T 0.458; default model (intake_limited_maintenance)",
+          "excluded_reason": "Implied FCR of about 1 or below at 20.4 C conflicts with every Tier 1 source; reported to show the size of the gap, not scored."
+        }
+      ]
+    },
+    {
+      "system_id": "espinosa_moya_2018_irapuato_tilapia_herbs",
+      "validation_split": "held_out",
+      "assumptions": [
+        "Each fish is offered the printed percent of body weight every day, recomputed daily (papers adjust it every one to two weeks); the default model caps what it eats.",
+        "Water temperature held at the printed trial mean.",
+        "Nothing in the model was changed for this system (held out)."
+      ],
+      "sensitivity": {
+        "legacy_batch_003_fcr_over_temperature": {
+          "all": {
+            "fish_end_mean_g": 239.9,
+            "fcr": 2.32
+          }
+        },
+        "note": "Same ration under the old Batch 003 rule (gain = feed x f_T / 1.7), for comparison; not scored."
+      },
+      "metrics": [
+        {
+          "metric": "fcr",
+          "model": 2.219,
+          "observed": 1.41,
+          "error_fraction": 0.574,
+          "within_25_percent": false,
+          "scored": false,
+          "note": "FCR on feed offered (default model)",
+          "excluded_reason": "Ration, production and FCR as printed do not agree; reported, not scored."
+        }
+      ]
+    },
+    {
+      "system_id": "harika_2023_mumbai_pangasius_basil_nft",
+      "validation_split": "held_out",
+      "metrics": [],
+      "light_band": {
+        "status": "reported, not scored",
+        "reason": "No measured light and an ambiguous yield unit; reported as the DLI the model would need, not scored.",
+        "observed_kg_m2": {
+          "min": 0.73,
+          "max": 1.02
+        },
+        "model_kg_m2_by_dli": {
+          "3": 0.404,
+          "5": 0.664,
+          "7": 1.298,
+          "10": 2.106,
+          "15": 2.722,
+          "20": 2.81
+        },
+        "dli_where_model_within_25_percent": [
+          5.0
+        ]
+      },
+      "assumptions": [
+        "UVI crop-cycle scenario with the published plant count, density, cycle length and (where printed) water volume, start nitrate-N, water temperature and pH; pH held. Where the volume is printed the plant area is the only nitrifying surface.",
+        "One harvest at the end of the cycle; Harika's three leaf picks at day 30, 60 and 90 are compared as one 90-day total.",
+        "Model yield is harvested shoot fresh mass; Harika weighed leaves only, so the model is an upper reading there.",
+        "Feed and nitrogen: 3 percent of the mean T4 biomass (3.25 to 10.06 kg/m3 in 0.1 m3, midpoint about 0.57 kg), our arithmetic; the paper does not print feed mass.",
+        "Nothing in the model was changed for this system (held out)."
+      ]
+    },
+    {
+      "system_id": "fernandez_cabanas_2020_davis_basil_decoupled",
+      "validation_split": "held_out",
+      "metrics": [],
+      "light_band": {
+        "status": "reported, not scored",
+        "reason": "Greenhouse light not measured; reported as the DLI the model would need, not scored.",
+        "observed_kg_m2": {
+          "min": 0.94,
+          "max": 0.94
+        },
+        "model_kg_m2_by_dli": {
+          "5": 0.378,
+          "7": 0.804,
+          "10": 1.548,
+          "15": 2.357,
+          "20": 2.5,
+          "25": 2.5
+        },
+        "dli_where_model_within_25_percent": [
+          7.0
+        ]
+      },
+      "assumptions": [
+        "UVI crop-cycle scenario with the published plant count, density, cycle length and (where printed) water volume, start nitrate-N, water temperature and pH; pH held. Where the volume is printed the plant area is the only nitrifying surface.",
+        "One harvest at the end of the cycle; Harika's three leaf picks at day 30, 60 and 90 are compared as one 90-day total.",
+        "Model yield is harvested shoot fresh mass; Harika weighed leaves only, so the model is an upper reading there.",
+        "Feed and nitrogen: decoupled with nutrient targets, so the UVI feed-ratio scenario supplies nitrogen (as in the Savidov case).",
+        "Nothing in the model was changed for this system (held out)."
+      ]
+    },
+    {
+      "system_id": "howell_askarian_2026_texas_koi_basil",
+      "validation_split": "held_out",
+      "metrics": [
+        {
+          "metric": "basil_fresh_g_per_plant",
+          "model": 1.292,
+          "observed": {
+            "min": 140,
+            "max": 162
+          },
+          "error_fraction": -0.991,
+          "error_basis": "distance to the nearest end of the published range",
+          "within_25_percent": false,
+          "scored": false,
+          "note": "DLI 3.96 mol/m2/d; 55.8 plants/m2; 32 days",
+          "excluded_reason": "Reported per-plant growth exceeds what the measured light can supply; reported, not scored."
+        }
+      ],
+      "assumptions": [
+        "UVI crop-cycle scenario with the published plant count, density, cycle length and (where printed) water volume, start nitrate-N, water temperature and pH; pH held. Where the volume is printed the plant area is the only nitrifying surface.",
+        "One harvest at the end of the cycle; Harika's three leaf picks at day 30, 60 and 90 are compared as one 90-day total.",
+        "Model yield is harvested shoot fresh mass; Harika weighed leaves only, so the model is an upper reading there.",
+        "Feed and nitrogen: 17 g/m2/day (middle of 14 to 20) x 0.4335 m2, our arithmetic.",
+        "Nothing in the model was changed for this system (held out)."
       ]
     }
   ],
-  "scored_metric_count": 16,
+  "scored_metric_count": 20,
   "score_by_split": {
     "tuned_against": {
       "systems": [
         "khater_2023_benha_tilapia_lettuce",
         "knaus_2018_rostock_tilapia",
-        "savidov_2005_alberta_basil"
+        "savidov_2005_alberta_basil",
+        "subramanian_2025_al_ain_tilapia_lettuce"
       ],
-      "scored_metric_count": 10,
-      "within_25_percent": 10,
-      "failures": []
+      "scored_metric_count": 16,
+      "within_25_percent": 13,
+      "failures": [
+        "subramanian_2025_al_ain_tilapia_lettuce: fish_gain_g_per_fish_from_printed_intake_20g_m2 (+26%)",
+        "subramanian_2025_al_ain_tilapia_lettuce: fish_gain_g_per_fish_from_printed_intake_60g_m2 (-37%)",
+        "subramanian_2025_al_ain_tilapia_lettuce: fcr_60g_m2 (+59%)"
+      ]
     },
     "held_out": {
       "systems": [
-        "subramanian_2025_al_ain_tilapia_lettuce"
+        "hadjeb_2026_biskra_tilapia_lettuce_nft",
+        "solanki_2023_rohtak_gift_tilapia_clear_water"
       ],
-      "scored_metric_count": 6,
+      "scored_metric_count": 4,
       "within_25_percent": 3,
       "failures": [
-        "subramanian_2025_al_ain_tilapia_lettuce: fcr_40g_m2 (+27%)",
-        "subramanian_2025_al_ain_tilapia_lettuce: fish_gain_g_per_fish_from_printed_intake_60g_m2 (-30%)",
-        "subramanian_2025_al_ain_tilapia_lettuce: fcr_60g_m2 (+43%)"
+        "solanki_2023_rohtak_gift_tilapia_clear_water: fcr (+26%)"
       ]
     }
   },
-  "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning; this is the out-of-sample score.",
+  "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater, and Subramanian from 2026-12-01), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning (Hadjeb, Solanki and the reported-only fish and basil cases added 2026-12-01); this is the out-of-sample score.",
+  "basil_light_bands": {
+    "harika_2023_mumbai_pangasius_basil_nft": {
+      "status": "reported, not scored",
+      "reason": "No measured light and an ambiguous yield unit; reported as the DLI the model would need, not scored.",
+      "observed_kg_m2": {
+        "min": 0.73,
+        "max": 1.02
+      },
+      "model_kg_m2_by_dli": {
+        "3": 0.404,
+        "5": 0.664,
+        "7": 1.298,
+        "10": 2.106,
+        "15": 2.722,
+        "20": 2.81
+      },
+      "dli_where_model_within_25_percent": [
+        5.0
+      ]
+    },
+    "fernandez_cabanas_2020_davis_basil_decoupled": {
+      "status": "reported, not scored",
+      "reason": "Greenhouse light not measured; reported as the DLI the model would need, not scored.",
+      "observed_kg_m2": {
+        "min": 0.94,
+        "max": 0.94
+      },
+      "model_kg_m2_by_dli": {
+        "5": 0.378,
+        "7": 0.804,
+        "10": 1.548,
+        "15": 2.357,
+        "20": 2.5,
+        "25": 2.5
+      },
+      "dli_where_model_within_25_percent": [
+        7.0
+      ]
+    }
+  },
   "failures": [
-    "subramanian_2025_al_ain_tilapia_lettuce: fcr_40g_m2 (+27%)",
-    "subramanian_2025_al_ain_tilapia_lettuce: fish_gain_g_per_fish_from_printed_intake_60g_m2 (-30%)",
-    "subramanian_2025_al_ain_tilapia_lettuce: fcr_60g_m2 (+43%)"
+    "subramanian_2025_al_ain_tilapia_lettuce: fish_gain_g_per_fish_from_printed_intake_20g_m2 (+26%)",
+    "subramanian_2025_al_ain_tilapia_lettuce: fish_gain_g_per_fish_from_printed_intake_60g_m2 (-37%)",
+    "subramanian_2025_al_ain_tilapia_lettuce: fcr_60g_m2 (+59%)",
+    "solanki_2023_rohtak_gift_tilapia_clear_water: fcr (+26%)"
   ],
   "excluded_from_score": [
     "knaus_2018_rostock_tilapia: basil_fresh_g_per_plant_dli_low (-48%): DLI bound (sensitivity band); the scored basil case is the midpoint DLI",
     "knaus_2018_rostock_tilapia: basil_fresh_g_per_plant_dli_high (+30%): DLI bound (sensitivity band); the scored basil case is the midpoint DLI",
-    "khater_2023_benha_tilapia_lettuce: fcr (+84%): published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017"
+    "khater_2023_benha_tilapia_lettuce: fcr (+37%): published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d3_0 (+53%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d3_0 (-31%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d4_5 (+91%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d4_5 (-68%): The model has no crowding or low-DO growth penalty (DO fell to 4.7 and 3.95 mg/L), so the 3.0 and 4.5 kg/m3 treatments are reported to show the gap, not scored.",
+    "hundley_2018_brasilia_tilapia_basil_gravel: fish_end_mean_g (-59%): Implied FCR of about 1 or below at 20.4 C conflicts with every Tier 1 source; reported to show the size of the gap, not scored.",
+    "espinosa_moya_2018_irapuato_tilapia_herbs: fcr (+57%): Ration, production and FCR as printed do not agree; reported, not scored.",
+    "howell_askarian_2026_texas_koi_basil: basil_fresh_g_per_plant (-99%): Reported per-plant growth exceeds what the measured light can supply; reported, not scored."
   ],
   "ph_buffer_checks": {
     "uvi_base_use": {
@@ -504,12 +867,12 @@
       ],
       "runs": {
         "nitrification_only__start_alk_88.6": {
-          "base_g_per_kg_feed": 168.1,
+          "base_g_per_kg_feed": 169.8,
           "pH_end": 6.78,
           "alkalinity_end_mg_L_as_CaCO3": 30.0
         },
         "nitrification_only__start_alk_113.2": {
-          "base_g_per_kg_feed": 168.2,
+          "base_g_per_kg_feed": 170.0,
           "pH_end": 6.674,
           "alkalinity_end_mg_L_as_CaCO3": 30.0
         },
