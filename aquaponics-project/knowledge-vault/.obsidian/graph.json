@@ -3,20 +3,126 @@
   "search": "",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Atomic Truths\"",
+      "color": {
+        "a": 1,
+        "rgb": 12434877
+      }
+    },
+    {
+      "query": "path:\"Truths/Nitrogen Cycle\"",
+      "color": {
+        "a": 1,
+        "rgb": 1402304
+      }
+    },
+    {
+      "query": "path:\"Truths/pH and Alkalinity\"",
+      "color": {
+        "a": 1,
+        "rgb": 12986408
+      }
+    },
+    {
+      "query": "path:\"Truths/Oxygen and Water Quality\"",
+      "color": {
+        "a": 1,
+        "rgb": 5227511
+      }
+    },
+    {
+      "query": "path:\"Truths/Fish Growth and Feed\"",
+      "color": {
+        "a": 1,
+        "rgb": 15690752
+      }
+    },
+    {
+      "query": "path:\"Truths/Plants and Light\"",
+      "color": {
+        "a": 1,
+        "rgb": 3046706
+      }
+    },
+    {
+      "query": "path:\"Truths/Energy and Climate\"",
+      "color": {
+        "a": 1,
+        "rgb": 16361509
+      }
+    },
+    {
+      "query": "path:\"Truths/Costs and Economics\"",
+      "color": {
+        "a": 1,
+        "rgb": 6953882
+      }
+    },
+    {
+      "query": "path:\"Truths/Components and Design\"",
+      "color": {
+        "a": 1,
+        "rgb": 7951688
+      }
+    },
+    {
+      "query": "path:\"Truths/Published Systems\"",
+      "color": {
+        "a": 1,
+        "rgb": 11342935
+      }
+    },
+    {
+      "query": "path:\"Truths/System Basics\"",
+      "color": {
+        "a": 1,
+        "rgb": 7697781
+      }
+    },
+    {
+      "query": "path:Species OR path:Markets",
+      "color": {
+        "a": 1,
+        "rgb": 35195
+      }
+    },
+    {
+      "query": "path:Components",
+      "color": {
+        "a": 1,
+        "rgb": 10586239
+      }
+    },
+    {
+      "query": "path:Learnings",
+      "color": {
+        "a": 1,
+        "rgb": 9795021
+      }
+    },
+    {
+      "query": "path:Project OR path:Reference OR path:Sources OR path:Truths",
+      "color": {
+        "a": 1,
+        "rgb": 9479342
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "centerStrength": 0.45,
+  "repelStrength": 15,
   "linkStrength": 1,
-  "linkDistance": 250,
+  "linkDistance": 180,
   "scale": 0.7373580051804606,
   "close": true
 }
