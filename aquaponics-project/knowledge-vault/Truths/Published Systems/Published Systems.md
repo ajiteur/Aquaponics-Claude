@@ -22,10 +22,11 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005]]: In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at pH 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007]]: Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g fingerlings, 60 days, 23.4 to 23.6 C) but do not print feed intake, and their FCR equation divides feed intake by per-fish gain times the final fish count, so the values cannot be recomputed.
 
-## Also relevant here (1)
+## Also relevant here (2)
 
 Filed under another topic, but tagged with this one too.
 
+- [[Truths/Fish Growth and Feed/FISH_0018 In a tilapia and lettuce aquaponic system (56 days), monosex Nile|FISH_0018]]: In a tilapia and lettuce aquaponic system (56 days), monosex Nile tilapia stocked at 150, 300 and 450 fish/m3 reached 42.6, 32.0 and 25.2 g, and water quality (DO 3.83 to 5.35 mg/L over the trial) fell as density rose.
 - [[Truths/Energy and Climate/OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of|OWQ_0020]]: A small raft aquaponics system in Baltimore used 19,526 kWh of electricity a year, 56 kWh per kg of crops and 159 kWh per kg of tilapia gain, with in-tank water heaters the largest use; aeration was not reported separately.
 
 ## Related Notes

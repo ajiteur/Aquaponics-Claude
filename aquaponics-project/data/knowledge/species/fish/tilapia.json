@@ -145,7 +145,7 @@
     "approval_batch": "pending_batch_003",
     "added_utc": "2026-11-26",
     "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
-    "equation_text": "Default (intake_limited_maintenance): eaten = min(feed offered, W x SRAC 282 high-band % / 100 x f_T(T)); upkeep = m x (W/1000)^0.8 x exp(s x (T - 28)); gain = (eaten - upkeep) / marginal FCR. Legacy (fcr_over_temperature, sensitivity only): daily_gain_kg = feed_offered_kg * f_T(water_temp) / FCR. Optional feed_offered = biomass * feeding_rate_pct(size) / 100.",
+    "equation_text": "Default (intake_limited_maintenance): eaten = min(feed offered, W x SRAC 282 high-band % / 100 x f_T(T) x f_DO(DO, W)); upkeep = m x (W/1000)^0.8 x exp(s x (T - 28)); gain = (eaten - upkeep) / marginal FCR. Legacy (fcr_over_temperature, sensitivity only): daily_gain_kg = feed_offered_kg * f_T(water_temp) / FCR. Optional feed_offered = biomass * feeding_rate_pct(size) / 100.",
     "replaces": "simulate_day placeholder gain = feed / FCR * overall_fish_score * 0.8 (opt-in per scenario via feeding.growth_model)",
     "structure": {
       "simulation_default": "intake_limited_maintenance",
@@ -287,7 +287,8 @@
               "subramanian_2025_front_sustain_food_syst"
             ]
           }
-        }
+        },
+        "cross_check_2026_12_02": "Lei and Li 2000 maximum consumption 2.59 percent body weight a day at 28 C (25 g red tilapia hybrid); Xie 2011 feeding rate flat from 25 to 34 C. See temperature_response.appetite_review_2026_12_02."
       },
       "sources": {
         "fao_w5268e_annex3": "https://www.fao.org/4/w5268e/W5268E09.htm",
@@ -295,7 +296,18 @@
         "konnert_2022_animal": "Konnert et al. 2022, Animal 16:100494 (edepot.wur.nl/568030): FCR fell linearly with digestible protein intake (Table 4), no optimum inside the tested range",
         "subramanian_2025_front_sustain_food_syst": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1681782/full",
         "mirea_2013": "https://www.uaiasi.ro/firaa/en/journal/vol-60/Catalina_Mirea2.html (abstract only)",
-        "hamed_2024_bmc_vet_res": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11571909 (Table 3; FCR column does not equal TFI/TWG, check the PDF)"
+        "hamed_2024_bmc_vet_res": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11571909 (Table 3; FCR column does not equal TFI/TWG, check the PDF)",
+        "tran_duy_2012_aquac_res": "Tran-Duy, van Dam and Schrama 2012, Aquaculture Research 43(5):730-744, doi 10.1111/j.1365-2109.2011.02882.x (abstract via Europe PMC; Wiley full text blocked by a bot check)",
+        "tran_duy_2008_aquaculture": "Tran-Duy, Schrama, van Dam and Verreth 2008, Aquaculture 275:152-162, doi 10.1016/j.aquaculture.2007.12.024 (abstract via Europe PMC)",
+        "tsadik_kutty_1987_fao": "https://www.fao.org/4/AC168E/AC168E00.htm",
+        "obirikorang_2020_cbpa": "https://orbit.dtu.dk/en/publications/growth-metabolism-and-respiration-in-nile-tilapia-oreochromis-nil/ (abstract)",
+        "boyd_hanson_2010_gaa": "https://www.globalseafood.org/advocate/dissolved-oxygen-concentrations-pond-aquaculture/",
+        "el_cafsi_2013_animal": "doi 10.1017/S1751731113001493 (abstract)",
+        "ani_2022_aquac_fish": "Ani, Manyala, Masese and Fitzsimmons 2022, Aquaculture and Fisheries 7(3):328-335, doi 10.1016/j.aaf.2021.03.002 (abstract via https://experts.arizona.edu/en/publications/effect-of-stocking-density-on-growth-performance-of-monosex-nile-/)",
+        "xie_2011_aquac_nutr": "Xie et al. 2011, Aquaculture Nutrition 17, doi 10.1111/j.1365-2095.2010.00827.x (abstract via Europe PMC)",
+        "qiang_2014_jtherbio": "Qiang et al. 2014, J Thermal Biology 40:25-31, doi 10.1016/j.jtherbio.2013.12.003 (abstract via Europe PMC)",
+        "lei_li_2000": "Lei and Li 2000, Ying Yong Sheng Tai Xue Bao 11:618-620 (abstract via Europe PMC)",
+        "likongwe_1996": "https://ecowin.org/pdf/documents/Likongwe%201996%20effect%20of%20water%20temperature%20and%20salinity%20of%20tilapia%20growth.pdf"
       }
     },
     "feed_conversion_ratio": {
@@ -503,6 +515,74 @@
           "source": "Baras, Jacobs and Melard 2001, Aquaculture (AGRIS record): at about 37 C growth was 74.5 percent of the value at 27 to 33 C (fry, 28 days)",
           "note": "Fry, abstract only; 33 to 37 C straight line assumed."
         }
+      },
+      "appetite_review_2026_12_02": {
+        "status": "candidate_pending_user_review",
+        "approval_batch": "pending_batch_017",
+        "decision_recommended": "Keep f_T points and the intake cap unchanged; record the evidence range as sensitivity cases.",
+        "sensitivity_cases": {
+          "low_qiang_2014": {
+            "points_c_factor": [
+              [
+                17.0,
+                0.0
+              ],
+              [
+                22.0,
+                0.53
+              ],
+              [
+                27.0,
+                1.0
+              ],
+              [
+                33.0,
+                1.0
+              ],
+              [
+                37.0,
+                0.745
+              ],
+              [
+                39.7,
+                0.0
+              ]
+            ],
+            "basis": "Qiang et al. 2014, J Thermal Biology 40:25-31 (abstract): GIFT 11.28 g, 45 days at 22 / 28 / 34 C: final 27.13 / 59.12 / 43.17 g; feed intake better at 28 C. SGR ratio 22:28 = 0.53 (our arithmetic)."
+          },
+          "high_xie_2011": {
+            "points_c_factor": [
+              [
+                17.0,
+                0.0
+              ],
+              [
+                22.0,
+                0.674
+              ],
+              [
+                25.0,
+                1.0
+              ],
+              [
+                33.0,
+                1.0
+              ],
+              [
+                37.0,
+                0.745
+              ],
+              [
+                39.7,
+                0.0
+              ]
+            ],
+            "basis": "Xie et al. 2011, Aquaculture Nutrition 17 (abstract): juvenile Nile tilapia about 12 g, 21 days at 25 to 37 C: feeding rate not significantly affected by temperature; SGR not different between 25 and 34 C. Azaza 2008 (abstract): weight at 26 C equal to 30 C."
+          }
+        },
+        "evidence_for_cap_level": "Measured satiation intake at the optimum is at or below the cap: Tran-Duy et al. satiation 16.0 g/kg^0.8/d at 28 C (2.5 percent body weight at 100 g); Lei and Li 2000 (red tilapia hybrid 25 g, 28 C, abstract): maximum food consumption 2.59 percent body weight a day, lower at 22 and 34 C; SRAC 282 high band 3 to 5 percent.",
+        "subramanian_resolution": "The only source above the cap, Subramanian 2025 at 22 C, prints total intake per fish but no trial length; the derived 139 to 142 days (total feed / daily feed) puts intake at satiation-at-28-C levels. The paper also describes three 3-month phases: run over about 274 days the default model is within 25 percent on all three rations (+17, +6, -11 percent; validation sensitivity block). The conflict is the trial length, not the cap.",
+        "still_conflicting": "Mirea 2013 (abstract: growth not significantly lower at 20 and 24 C, 33.5 g fish) and Likongwe 1996 (fixed 3 percent ration: SGR 2.03 at 24 C vs 2.60 at 28 C, FCE 14.2 vs 18.8 percent, so conversion, not appetite, fell) are not explained; conversion vs temperature stays in UQ-017."
       }
     },
     "validation": {
@@ -543,11 +623,65 @@
       "No thermal growth coefficient or SGR for Nile tilapia found.",
       "FCR by fish size not found.",
       "No upper temperature where growth stops.",
-      "Water-quality stress (DO, NH3) on growth not modelled in this candidate; the old fish score is reported but not applied.",
-      "No sex, strain or density effect.",
+      "Low DO now lowers intake (oxygen_response, candidate Batch 017); un-ionised ammonia and nitrite stress on growth are not modelled (UQ-023).",
+      "No sex or strain effect. No density (crowding) term by decision: tank evidence shows crowding only at tens of kg/m3 (see oxygen_response.crowding_note).",
       "No measured satiation intake by temperature for Nile tilapia above 30 g in tanks (intake capacity uses the SRAC 282 high band x f_T as a proxy).",
       "Maintenance feed for commercial pellets in aquaponics not measured; lab value used with a high sensitivity case.",
       "Overfeeding above appetite: feed waste is reported as uneaten, but Chowdhury 2011 (MSc thesis) shows FCR worsening at rations near and above the target, which the cap only approximates."
-    ]
+    ],
+    "oxygen_response": {
+      "status": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_017",
+      "added_utc": "2026-12-02",
+      "apply": true,
+      "rule": "intake capacity x f_DO(DO, fish weight). f_DO = 1 at or above the incipient DO; straight line from (incipient DO, 1.0) down to (1.5 mg/L, 0.6), then to 0 at 0.8 mg/L. DO is the scenario's water_state.dissolved_oxygen_mg_L (a site or design input, so the rule is location-agnostic). When DO is not given, f_DO = 1.",
+      "incipient_do_mg_L_by_weight": {
+        "points_g_mg_L": [
+          [
+            100.0,
+            3.0
+          ],
+          [
+            200.0,
+            5.5
+          ]
+        ],
+        "interpolation": "3.0 mg/L up to 100 g, 5.5 mg/L from 200 g, straight line between (assumption: the paper gives two weight classes, not a curve)",
+        "source": "Tran-Duy, van Dam and Schrama 2012, Aquaculture Research 43(5):730-744, doi 10.1111/j.1365-2109.2011.02882.x, abstract (read via Europe PMC record): male Nile tilapia fed to apparent satiation, four DO levels per experiment; the DO-feed intake curve of fish under 100 g levelled off at about 3 mg/L; for fish over 200 g intake kept rising from 2.6 to 6.0 mg/L and the incipient DO is about 5.5 mg/L.",
+        "corroborating": [
+          "Tran-Duy, Schrama, van Dam and Verreth 2008, Aquaculture 275:152-162, doi 10.1016/j.aquaculture.2007.12.024 (abstract): 21 g and 147 g fish fed to satiation at about 3.0 and 5.6 mg/L; feed intake and growth significantly higher at 5.6 mg/L; relative intake lower in bigger fish (gill area scales allometrically).",
+          "Boyd and Hanson 2010, Global Aquaculture Advocate (Tier 3 trade article citing EPA review and catfish trials): growth declines below about 50 percent of saturation (about 4 mg/L at 26 C); fish ate and grew less at 36 and 60 percent saturation.",
+          "SRAC 282 / DeLong 2009 via Abd El-Hack 2022 review: DO below 3.5 mg/L reduces growth and feed conversion."
+        ]
+      },
+      "low_do_point_mg_L_factor": [
+        1.5,
+        0.6
+      ],
+      "low_do_point_source": "Tsadik and Kutty 1987, FAO ARAC/87/WP/10 (https://www.fao.org/4/AC168E/AC168E00.htm): 8.1 g Nile tilapia, 28 C, 35 days, static aquaria; food consumed fell 40 percent and assimilated 60 percent when DO fell from about 7 mg/L (90 percent saturation) to about 1.5 mg/L (20 percent); FCR rose from 1.45 to 6.75. Relative growth 0.032-0.034 g/g/d at high DO, 0.014 at 3.4 mg/L, 0.004-0.006 at 1.1-1.3 mg/L.",
+      "zero_intake_do_mg_L": 0.8,
+      "zero_intake_basis": "Assumption, low confidence: feeding taken to stop where Nile tilapia switch to aquatic surface respiration, about 2.1 kPa pO2 (Obirikorang et al. 2020, Comp Biochem Physiol A 248:110768, abstract), which is about 0.8 mg/L at 28 C in fresh water (our conversion: 2.1 / 21.2 kPa x 7.8 mg/L).",
+      "context_split": "Tsadik and Kutty's small fish lost 58 percent of growth at 3.4 mg/L, while Tran-Duy 2012 found intake of fish under 100 g levelled off at about 3 mg/L. Different eras, static vs flow-through aquaria and growth vs intake endpoints; the model follows the newer satiation-intake trials and keeps Tsadik and Kutty only below 3 mg/L. Tsadik and Kutty also show conversion worsening at very low DO (FCR 6.75 at 1.5 mg/L); the model only lowers intake, so below about 2 mg/L it is optimistic on FCR (gap). Obirikorang 2020: nightly hypoxia with normoxic days gave the best growth (compensatory appetite), so a daily-mean DO is the right input, not the dawn minimum.",
+      "crowding_note": "No stocking-density (crowding) term, decided on the evidence: (1) UVI aquaponics reaches about 60 kg/m3 at harvest with FCR 1.7 and 4.4 g/day; (2) El-Cafsi et al. 2013 (Animal 7:1865-1874, flow-through tanks, abstract) found final weight 119.3 g at 3 kg/m3 stocking vs 88.9 g at 12 kg/m3 stocking (end 23.5 vs 69 kg/m3) and FCR 1.38 vs 1.91, so crowding costs about 14 percent of SGR only at tens of kg/m3 (our arithmetic); (3) the aquaponic trials that lose growth at 1.5 to 4.5 kg/m3 (Hadjeb 2026) or 150 to 450 fish/m3 (Ani et al. 2022) show falling water quality at the same time, at densities far below where tank trials show a crowding effect. Their losses are not explained by DO either (DO 3.8 to 5.6 mg/L, above the incipient DO for fish under 100 g), so they stay open as a water-quality-per-fish question (UQ-023).",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed controlled satiation trials (Tran-Duy 2008, 2012) and an FAO working paper (Tsadik and Kutty 1987); Tran-Duy values read from abstracts only (full texts blocked), so the curve shape between the points is ours.",
+        "confidence": "medium",
+        "confidence_reason": "Three independent controlled trials agree that low DO lowers intake and growth and that bigger fish need more DO; the two incipient DO values are from one paper's abstract; the shape below the incipient DO is a straight line through one old point, and the zero point is an assumption.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tran_duy_2012_aquac_res",
+            "tran_duy_2008_aquaculture",
+            "tsadik_kutty_1987_fao",
+            "boyd_hanson_2010_gaa"
+          ]
+        }
+      }
+    }
   }
 }

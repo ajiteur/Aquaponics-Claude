@@ -355,20 +355,24 @@ def main():
     if growth_model:
         # Candidate: default structure is intake-limited with upkeep (2026-12-01, UQ-017/UQ-020);
         # the Batch 003 rule (gain = feed x f_T / FCR) stays available as "fcr_over_temperature".
-        # Water-quality stress is not applied (gap). Uneaten feed still counts in the N load below.
+        # Low DO lowers intake capacity when the profile has an oxygen_response block (candidate,
+        # 2026-12-02, UQ-022); ammonia and nitrite stress are not applied (gap, UQ-023).
+        # Uneaten feed still counts in the N load below.
         fcr = growth_model["feed_conversion_ratio"]["simulation_default"]
         fish_temperature_factor = fish_growth.temperature_factor(water_temp_c, growth_model)
         batch = fish_growth.batch_gain_kg(daily_feed_kg, fish_batch["count"], fish_batch["average_weight_g"],
-                                          water_temp_c, growth_model)
+                                          water_temp_c, growth_model, do_mg_l=water.get("dissolved_oxygen_mg_L"))
         fish_biomass_gain_kg = batch["gain_kg"]
         fish_feed_uneaten_kg = batch["uneaten_kg"]
         fish_growth_basis = f"tilapia_{batch['structure']}_candidate"
+        fish_oxygen_factor = batch.get("oxygen_factor")
         if batch["structure"] == "intake_limited_maintenance":
             fcr = growth_model["ration_response"]["marginal_fcr"]["simulation_default"]  # marginal, after upkeep
     else:
         fcr = feeding.get("feed_conversion_ratio") or 1.5
         fish_growth_efficiency = 0.8
         fish_temperature_factor = None
+        fish_oxygen_factor = None
         fish_biomass_gain_kg = (daily_feed_kg / fcr) * fish_score * fish_growth_efficiency
         fish_feed_uneaten_kg = None
         fish_growth_basis = "placeholder_fcr_x_fish_score_x_0.8"
@@ -606,6 +610,7 @@ def main():
         "fish_feed_rate_basis": feed_rate_basis,
         "fish_feed_rate_percent_body_weight": round(feed_rate_pct, 3),
         "fish_temperature_factor": None if fish_temperature_factor is None else round(fish_temperature_factor, 3),
+        "fish_oxygen_factor": None if fish_oxygen_factor is None else round(fish_oxygen_factor, 3),
         "fish_fcr_used": fcr,
         "fish_feed_uneaten_kg": None if fish_feed_uneaten_kg is None else round(fish_feed_uneaten_kg, 3),
         "daily_plant_biomass_gain_g_per_plant": round(plant_growth_g, 3),

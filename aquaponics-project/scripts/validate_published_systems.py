@@ -440,6 +440,20 @@ def subramanian_case(rec: dict) -> dict:
             w += d["gain_g"]
         return w - i["fish_start_mean_g"][key], eaten
 
+    def growout_days(key: str, days: int) -> float:
+        w = i["fish_start_mean_g"][key]
+        per_day = i["feed_intake_g_per_fish"][key] / days
+        for _ in range(days):
+            w += fish_growth.fish_day(per_day, w, i["water_temperature_c_by_treatment_derived"][key], model)["gain_g"]
+        return w - i["fish_start_mean_g"][key]
+
+    phases_days = 274  # three 3-month phases as the paper describes them (our reading; length not printed)
+    trial_length = {}
+    for key in ("g20", "g40", "g60"):
+        g_p = growout_days(key, phases_days)
+        trial_length[f"{key[1:]}g_m2"] = {"gain_g_per_fish": round(g_p, 1),
+                                          "error_fraction": round(g_p / o["fish_gain_g_per_fish"][key] - 1, 3)}
+
     for key in ("g20", "g40", "g60"):
         temp = i["water_temperature_c_by_treatment_derived"][key]
         intake = i["feed_intake_g_per_fish"][key]
@@ -472,6 +486,8 @@ def subramanian_case(rec: dict) -> dict:
             "model_share_of_printed_intake_eaten": eaten_share,
             "no_intake_cap": nocap,
             "legacy_fcr_over_temperature": legacy,
+            "trial_length_274_days": trial_length,
+            "trial_length_note": "UQ-021 review 2026-12-02: the paper prints total intake but no trial length. Spread over about 274 days (three 3-month phases, as the paper describes them) instead of the derived 139 to 142, the same intake is within the cap on most days and the default model lands within 25 percent on all three rations. The scored run keeps the derived length.",
             "observed_marginal_fcr_20_to_60_g_m2": round(1 / slope, 2),
             "observed_feed_not_converted_g_per_fish": round(fi["g20"] - g["g20"] / slope, 1),
             "note": "The printed 60 g ration is about 9 percent of body weight per day at stocking and about 3 percent on average at 22 C, above the model's intake capacity (SRAC 282 high band x f_T); see UQ-021. With no cap the fish eat it all and gain is close to observed.",
@@ -480,15 +496,18 @@ def subramanian_case(rec: dict) -> dict:
     }
 
 
-def ration_grow_out(start_g: float, days: int, pct_bw: float, temp_c: float, model: dict, legacy: bool = False) -> tuple[float, float]:
+def ration_grow_out(start_g: float, days: int, pct_bw: float, temp_c: float, model: dict, legacy: bool = False,
+                    do_mg_l: float | None = None) -> tuple[float, float]:
     """Single fish offered a fixed percent of body weight a day under the model's default
     growth rule (legacy=True: the Batch 003 rule, gain = feed x f_T / FCR).
+    do_mg_l: printed mean DO, used by the candidate low-DO intake factor (None: not applied).
     Returns (end weight g, FCR on feed offered, as papers print it)."""
     w, feed = start_g, 0.0
     for _ in range(days):
         f = w * pct_bw / 100.0
         feed += f
-        w += fish_growth.gain_g(f, w, temp_c, model, legacy=legacy)
+        kw = {} if legacy or do_mg_l is None else {"do_mg_l": do_mg_l}
+        w += fish_growth.gain_g(f, w, temp_c, model, legacy=legacy, **kw)
     return w, (feed / (w - start_g) if w > start_g else float("inf"))
 
 
@@ -509,11 +528,13 @@ def fish_ration_case(rec: dict) -> dict:
 
     for key, t in treatments.items():
         start, temp = t["fish_start_mean_g"], t["water_temperature_c"]
-        end, fcr = ration_grow_out(start, i["days"], i["feed_pct_body_weight_per_day"], temp, model)
+        do = t.get("do_mg_L", i.get("do_mg_L"))
+        end, fcr = ration_grow_out(start, i["days"], i["feed_pct_body_weight_per_day"], temp, model, do_mg_l=do)
         f_t = fish_growth.temperature_factor(temp, model)
         suffix = "" if key == "all" else f"_{key}"
+        do_note = "" if do is None else f"; DO {do} mg/L, f_DO at start {fish_growth.oxygen_factor(do, start, model):.2f}"
         note = (f"{i['feed_pct_body_weight_per_day']} percent body weight a day offered for {i['days']} days at {temp} C; "
-                f"f_T {f_t:.3f}; default model ({fish_growth.structure(model)})")
+                f"f_T {f_t:.3f}{do_note}; default model ({fish_growth.structure(model)})")
         obs_end = pick(o.get("fish_end_mean_g"), key)
         ms = [] if obs_end is None else [metric_range(f"fish_end_mean_g{suffix}", end, obs_end["min"], obs_end["max"], note) if isinstance(obs_end, dict) and "min" in obs_end
               else metric(f"fish_end_mean_g{suffix}", end, obs_end, note)]

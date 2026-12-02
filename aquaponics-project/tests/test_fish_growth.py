@@ -93,6 +93,44 @@ class IntakeLimitedTests(unittest.TestCase):
         self.assertEqual(b["structure"], "intake_limited_maintenance")
 
 
+class OxygenTests(unittest.TestCase):
+    def setUp(self):
+        self.model = fg.load_model()
+
+    def test_oxygen_block_is_candidate_with_reliability_fields(self):
+        ox = self.model["oxygen_response"]
+        self.assertEqual(ox["status"], "candidate_pending_user_review")
+        for field in ("source_gate", "confidence", "confidence_reason", "corroboration"):
+            self.assertIn(field, ox["review_metadata"])
+
+    def test_incipient_do_rises_with_weight(self):
+        self.assertEqual(fg.incipient_do_mg_l(50.0, self.model), 3.0)
+        self.assertEqual(fg.incipient_do_mg_l(400.0, self.model), 5.5)
+        self.assertAlmostEqual(fg.incipient_do_mg_l(150.0, self.model), 4.25)
+
+    def test_factor_shape(self):
+        m = self.model
+        self.assertEqual(fg.oxygen_factor(None, 300.0, m), 1.0)
+        self.assertEqual(fg.oxygen_factor(6.0, 300.0, m), 1.0)
+        self.assertEqual(fg.oxygen_factor(3.5, 50.0, m), 1.0)
+        self.assertAlmostEqual(fg.oxygen_factor(1.5, 50.0, m), 0.6)
+        self.assertEqual(fg.oxygen_factor(0.5, 50.0, m), 0.0)
+        self.assertLess(fg.oxygen_factor(3.5, 300.0, m), 1.0)
+        self.assertLess(fg.oxygen_factor(3.5, 300.0, m), fg.oxygen_factor(4.5, 300.0, m))
+
+    def test_low_do_cuts_appetite_not_upkeep(self):
+        hi = fg.fish_day(20.0, 300.0, 28.0, self.model, do_mg_l=6.0)
+        lo = fg.fish_day(20.0, 300.0, 28.0, self.model, do_mg_l=3.0)
+        self.assertLess(lo["eaten_g"], hi["eaten_g"])
+        self.assertEqual(lo["maintenance_feed_g"], hi["maintenance_feed_g"])
+        self.assertLess(lo["gain_g"], hi["gain_g"])
+
+    def test_no_do_given_matches_previous_behaviour(self):
+        a = fg.fish_day(5.0, 100.0, 26.0, self.model)
+        b = fg.fish_day(5.0, 100.0, 26.0, self.model, do_mg_l=None)
+        self.assertEqual(a["gain_g"], b["gain_g"])
+
+
 class UviCheckTests(unittest.TestCase):
     def test_table_range_brackets_uvi_at_uvi_temperatures(self):
         check = fg.uvi_check()
