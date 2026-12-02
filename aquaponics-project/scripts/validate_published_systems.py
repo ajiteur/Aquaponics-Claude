@@ -32,6 +32,18 @@ FAIL_THRESHOLD = 0.25
 GRAVEL_VARIANT = "media_bed_gravel_ebb_flow"
 GRAVEL_LOADING_PRIMARY = 3.6  # SRAC 453 trickling-filter design criterion, kg feed/m3/day
 OPEN_CANOPY_B = 0.394  # Ciriello 2021 exponent, open-canopy sensitivity
+# Held-out systems added 2026-12-01 (warm-climate fish, India, basil). See the records.
+FISH_RATION_CASES = (
+    "hadjeb_2026_biskra_tilapia_lettuce_nft",
+    "solanki_2023_rohtak_gift_tilapia_clear_water",
+    "hundley_2018_brasilia_tilapia_basil_gravel",
+    "espinosa_moya_2018_irapuato_tilapia_herbs",
+)
+BASIL_LIGHT_CASES = (
+    "harika_2023_mumbai_pangasius_basil_nft",
+    "fernandez_cabanas_2020_davis_basil_decoupled",
+    "howell_askarian_2026_texas_koi_basil",
+)
 
 
 def hold_published_ph(scenario: dict) -> None:
@@ -437,6 +449,138 @@ def subramanian_case(rec: dict) -> dict:
     }
 
 
+def ration_grow_out(start_g: float, days: int, pct_bw: float, temp_c: float, model: dict, fcr: float | None = None) -> tuple[float, float]:
+    """Single fish fed a fixed percent of body weight a day. Returns (end weight g, FCR)."""
+    w, feed = start_g, 0.0
+    for _ in range(days):
+        f = w * pct_bw / 100.0
+        feed += f
+        w += fish_growth.daily_gain_kg(f, temp_c, model, fcr)  # g in, g out (linear)
+    return w, (feed / (w - start_g) if w > start_g else float("inf"))
+
+
+def fish_ration_case(rec: dict) -> dict:
+    """Held-out fish check for a trial fed a fixed percent of body weight a day.
+
+    Scores end weight and FCR for the treatments listed in scored_treatments (all, if
+    the record has no treatments); a record with score false is reported only.
+    """
+    i, o = rec["inputs"], rec["observed"]
+    model = fish_growth.load_model()
+    fcr_default = model["feed_conversion_ratio"]["simulation_default"]
+    treatments = i.get("treatments") or {"all": {"fish_start_mean_g": i["fish_start_mean_g"], "water_temperature_c": i["water_temperature_c"]}}
+    scored_keys = set(rec.get("scored_treatments", treatments))
+    metrics, flat = [], {}
+
+    def pick(v, key):
+        return v[key] if isinstance(v, dict) and key in v else v
+
+    for key, t in treatments.items():
+        start, temp = t["fish_start_mean_g"], t["water_temperature_c"]
+        end, fcr = ration_grow_out(start, i["days"], i["feed_pct_body_weight_per_day"], temp, model)
+        f_t = fish_growth.temperature_factor(temp, model)
+        suffix = "" if key == "all" else f"_{key}"
+        note = f"{i['feed_pct_body_weight_per_day']} percent body weight a day for {i['days']} days at {temp} C; f_T {f_t:.3f}"
+        obs_end = pick(o.get("fish_end_mean_g"), key)
+        ms = [] if obs_end is None else [metric_range(f"fish_end_mean_g{suffix}", end, obs_end["min"], obs_end["max"], note) if isinstance(obs_end, dict) and "min" in obs_end
+              else metric(f"fish_end_mean_g{suffix}", end, obs_end, note)]
+        if "fcr" in o:
+            ms.append(metric(f"fcr{suffix}", fcr, pick(o["fcr"], key), f"model FCR = {fcr_default} / f_T({temp} C)"))
+        for m in ms:
+            if rec.get("score") is False:
+                unscored(m, rec["excluded_reason"])
+            elif key not in scored_keys:
+                unscored(m, rec["unscored_treatment_reason"])
+        metrics.extend(ms)
+        flat_end, _ = ration_grow_out(start, i["days"], i["feed_pct_body_weight_per_day"], 30.0, model)
+        flat[key] = round(flat_end, 1)
+    return {
+        "system_id": rec["system_id"],
+        "validation_split": rec.get("validation_split", "held_out"),
+        "assumptions": [
+            "Each fish eats the printed percent of body weight every day, recomputed daily (papers adjust it every one to two weeks).",
+            "Water temperature held at the printed trial mean.",
+            "Nothing in the model was changed for this system (held out).",
+        ],
+        "sensitivity": {
+            "end_mean_g_if_temperature_does_not_lower_conversion": flat,
+            "note": "Same ration with f_T = 1 (conversion not penalised by temperature), for comparison with UQ-017 and UQ-020; not scored.",
+        },
+        "metrics": metrics,
+    }
+
+
+def scaled_basil_scenario(base: dict, rec: dict) -> dict:
+    """Base scenario resized to a small published unit; pH held at the published mean."""
+    i = rec["inputs"]
+    s = copy.deepcopy(base)
+    s["scenario_id"] = f"validation_{rec['system_id']}"
+    if "pH" in i:
+        s["water_state"]["pH"] = i["pH"]
+    if "water_temperature_c" in i:
+        s["water_state"].update({"water_temperature_c": i["water_temperature_c"], "air_temperature_c": i["water_temperature_c"]})
+    hold_published_ph(s)
+    s["plant_crop"]["plant_count"] = i["plant_count"]
+    s["plant_crop"]["planting_density_plants_m2"] = i["planting_density_plants_m2"]
+    s["plant_crop"]["harvest_policy"]["growing_period_days"] = i["days"]
+    if "water_volume_l" in i:
+        s["system"]["water_volume_l"] = float(i["water_volume_l"])
+        s["system"]["fish_tank_volume_l"] = float(i.get("fish_tank_volume_l", i["water_volume_l"] / 2))
+        s["system"]["nitrification_surfaces"] = {"raft_grow_area_m2": i["plant_count"] / i["planting_density_plants_m2"],
+                                                 "dedicated_biofilter": None, "basis": "published plant area as the nitrifying surface"}
+        s["water_state"]["nitrate_mg_L"] = i["nitrate_n_mg_L"]
+    if "fixed_feed_kg_per_day_derived" in i:
+        s["feeding"]["fixed_feed_kg_per_day"] = i["fixed_feed_kg_per_day_derived"]
+    return s
+
+
+def basil_harvest(r: dict, plant_count: int, area_m2: float) -> dict:
+    kg = sum(e["harvested_mass_kg"] for e in r["harvest_events"])
+    kg += r["final_state"]["plant_crop"].get("harvestable_cut_mass_g_per_plant", 0.0) * plant_count / 1000.0
+    return {"g_per_plant": kg * 1000 / plant_count, "kg_m2": kg / area_m2}
+
+
+def basil_light_case(rec: dict, base: dict) -> dict:
+    """Held-out basil diagnostic: model yield across a DLI sweep (light not measured) or at
+    the measured DLI. Reported, not scored, with the DLI band where the model matches."""
+    i, o = rec["inputs"], rec["observed"]
+    s = scaled_basil_scenario(base, rec)
+    area = i["plant_count"] / i["planting_density_plants_m2"]
+    out = {"system_id": rec["system_id"], "validation_split": rec.get("validation_split", "held_out"), "metrics": []}
+    if "dli_sweep_mol_m2_day" in i:
+        if "kg_m2_if_per_unit" in o:
+            lo, hi = o["kg_m2_if_per_unit"]["min"], o["kg_m2_if_per_unit"]["max"]
+        else:
+            lo = hi = o["basil_kg_m2_per_cycle_horizontal"]
+        sweep = {}
+        for dli in i["dli_sweep_mol_m2_day"]:
+            s["light"] = {"dli_mol_m2_day": dli, "basis": "sweep: light not measured in the paper"}
+            sweep[str(dli)] = round(basil_harvest(run_scenario(s, i["days"]), i["plant_count"], area)["kg_m2"], 3)
+        matching = [float(d) for d, v in sweep.items() if lo * (1 - FAIL_THRESHOLD) <= v <= hi * (1 + FAIL_THRESHOLD)]
+        out["light_band"] = {
+            "status": "reported, not scored",
+            "reason": rec["excluded_reason"],
+            "observed_kg_m2": {"min": lo, "max": hi},
+            "model_kg_m2_by_dli": sweep,
+            "dli_where_model_within_25_percent": matching or None,
+        }
+    else:
+        s["light"] = {"dli_mol_m2_day": i["dli_mol_m2_day_derived"], "basis": i["dli_basis"]}
+        h = basil_harvest(run_scenario(s, i["days"]), i["plant_count"], area)
+        obs = o["basil_fresh_g_per_plant_cycle_2_source_estimate"]
+        out["metrics"].append(unscored(metric_range("basil_fresh_g_per_plant", h["g_per_plant"], obs["min"], obs["max"],
+                                                    f"DLI {i['dli_mol_m2_day_derived']} mol/m2/d; {i['planting_density_plants_m2']} plants/m2; {i['days']} days"),
+                                       rec["excluded_reason"]))
+    out["assumptions"] = [
+        "UVI crop-cycle scenario with the published plant count, density, cycle length and (where printed) water volume, start nitrate-N, water temperature and pH; pH held. Where the volume is printed the plant area is the only nitrifying surface.",
+        "One harvest at the end of the cycle; Harika's three leaf picks at day 30, 60 and 90 are compared as one 90-day total.",
+        "Model yield is harvested shoot fresh mass; Harika weighed leaves only, so the model is an upper reading there.",
+        "Feed and nitrogen: " + i.get("feed_basis", i.get("nitrogen_basis", "base scenario")) + ".",
+        "Nothing in the model was changed for this system (held out).",
+    ]
+    return out
+
+
 def build() -> dict:
     obs = {r["system_id"]: r for r in json.loads(OBS_PATH.read_text(encoding="utf-8"))["records"]}
     base = json.loads(BASE_SCENARIO.read_text(encoding="utf-8"))
@@ -445,6 +589,8 @@ def build() -> dict:
         savidov_case(obs["savidov_2005_alberta_basil"], base),
         khater_case(obs["khater_2023_benha_tilapia_lettuce"]),
         subramanian_case(obs["subramanian_2025_al_ain_tilapia_lettuce"]),
+        *[fish_ration_case(obs[k]) for k in FISH_RATION_CASES],
+        *[basil_light_case(obs[k], base) for k in BASIL_LIGHT_CASES],
     ]
     for c in cases:
         c.setdefault("validation_split", obs[c["system_id"]].get("validation_split", "tuned_against"))
@@ -473,7 +619,8 @@ def build() -> dict:
         "cases": cases,
         "scored_metric_count": len(scored),
         "score_by_split": by_split,
-        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning; this is the out-of-sample score.",
+        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning (Subramanian; Hadjeb, Solanki and the reported-only fish and basil cases added 2026-12-01); this is the out-of-sample score.",
+        "basil_light_bands": {c["system_id"]: c["light_band"] for c in cases if "light_band" in c},
         "failures": failures,
         "excluded_from_score": excluded,
         "ph_buffer_checks": {"uvi_base_use": uvi_base_check(base)},

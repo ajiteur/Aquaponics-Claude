@@ -211,6 +211,16 @@
       "source_section": "Held-out validation, 2026-12-01",
       "priority": "medium",
       "status": "open"
+    },
+    {
+      "ticket_id": "UQ-021",
+      "topic": "tilapia_growth_ignores_stocking_density_and_low_do",
+      "issue": "The fish model has no crowding or low-dissolved-oxygen growth penalty, so fish at 3.0 and 4.5 kg/m3 grow as fast as at 1.5 kg/m3. Hadjeb et al. 2026 (Algeria, NFT, 28 to 30 C) printed end weights of 57.2, 36.1 and 29.0 g and FCR 1.54, 2.40 and 5.20 at 1.5, 3.0 and 4.5 kg/m3 with DO 5.6, 4.7 and 3.95 mg/L; the model gives about 54 g and FCR 1.7 for all three (+49 and +86 percent on weight at the higher densities).",
+      "why_unresolved": "One held-out source (Tier 2, read through a fetch extract). The trial cannot separate crowding from low DO, and a penalty needs a sourced DO or density growth response for Nile tilapia, not a fit to this trial.",
+      "evidence_still_needed": "A Tier 1 or 2 tilapia growth response to DO (for example mg/L thresholds from a controlled trial or a bioenergetic model) and, separately, to stocking density at adequate DO.",
+      "source_section": "Held-out validation, warm-climate and India farms, 2026-12-01",
+      "priority": "medium",
+      "status": "open"
     }
   ]
 }
