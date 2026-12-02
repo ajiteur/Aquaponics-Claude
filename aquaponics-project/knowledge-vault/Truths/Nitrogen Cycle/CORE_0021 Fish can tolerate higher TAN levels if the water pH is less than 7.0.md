@@ -1,27 +1,27 @@
 ---
-fact_id: "PARAM_0001"
-domain: "water_chemistry"
-topic: "pH and Alkalinity"
-type: "parameter"
+fact_id: "CORE_0021"
+domain: "risk"
+topic: "Nitrogen Cycle"
+type: "dependency"
 confidence: "high"
 status: "accepted"
 source_id: "nmsu_cr680_water_quality_parameters"
 source_tier: "tier_1"
 source_gate: "trusted"
-source_file: "data/knowledge/atomic_facts/parameter_ranges.json"
+source_file: "data/knowledge/atomic_facts/atomic_facts_core.json"
 approved_by: null
 approved_date: null
 tags:
   - truth
-  - water_chemistry
+  - risk
   - accepted
-  - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - topic/ph-alkalinity
 ---
 
-# PARAM_0001
+# CORE_0021
 
-> At [[Reference/Explainers/pH|pH]] 7.0 or below, most ammonia is in the non-toxic form NH4+.
+> Fish can tolerate higher [[Reference/Explainers/TAN|TAN]] levels if the water [[Reference/Explainers/pH|pH]] is less than 7.0.
 
 ## Source
 
@@ -33,7 +33,7 @@ tags:
 
 - Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: Tier 1 extension; the FA031 table gives about 0.7 percent NH3 at pH 7.0 and 28 C, so over 99 percent is NH4+.
+- Confidence: high. Reason: Tier 1 extension; follows from the FA031 table (about 0.7 percent of TAN is NH3 at pH 7.0 and 28 C), so the same TAN is far less toxic below pH 7.
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).
@@ -45,5 +45,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

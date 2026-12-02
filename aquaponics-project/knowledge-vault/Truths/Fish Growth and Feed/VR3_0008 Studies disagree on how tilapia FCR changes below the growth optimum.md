@@ -1,7 +1,7 @@
 ---
 fact_id: "VR3_0008"
 domain: "biology"
-topic: "Published Systems"
+topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "low"
 status: "provisional"
@@ -15,7 +15,6 @@ tags:
   - truth
   - biology
   - candidate
-  - topic/published-systems
   - topic/fish-growth-feed
   - species/tilapia
 ---
@@ -51,6 +50,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Species/Tilapia|Tilapia]]

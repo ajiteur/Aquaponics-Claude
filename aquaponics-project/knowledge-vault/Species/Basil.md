@@ -9,18 +9,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (33)
-
-### [[Truths/Components and Design/Components and Design|Components and Design]]
-
-- [[Truths/Components and Design/CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a|CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a]] (accepted, approved)
-- [[Truths/Components and Design/CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of|CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of]] (accepted, approved)
-- [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW|CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW]] (accepted, approved)
-- [[Truths/Components and Design/CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for|CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for]] (provisional)
+## Truths (26)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/UE_0003 The UVI commercial aquaponics system (about 214 m2 of rafts) used|UE_0003 The UVI commercial aquaponics system (about 214 m2 of rafts) used]] (provisional)
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics]] (provisional)
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices]] (provisional)
 - [[Truths/Costs and Economics/UE_0007 CBI notes that most herbs are best kept near 0 C but basil is the|UE_0007 CBI notes that most herbs are best kept near 0 C but basil is the]] (accepted, approved)
@@ -32,8 +24,6 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
-- [[Truths/Nitrogen Cycle/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent]] (provisional)
-- [[Truths/Nitrogen Cycle/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
@@ -50,6 +40,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CROP_0005 UVI authors observed that a higher basil planting density than 8|CROP_0005 UVI authors observed that a higher basil planting density than 8]] (accepted, approved)
 - [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's|CROP_0006 At UVI, batch basil production was not sustainable with the system's]] (accepted, approved)
 - [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of|CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of]] (accepted, approved)
+- [[Truths/Plants and Light/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent]] (provisional)
+- [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;]] (provisional)
 - [[Truths/Plants and Light/SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese'|SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese']] (provisional, approved)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
@@ -59,11 +51,6 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Published Systems/VR3_0003 In an aquaponic floating raft at 20 plants per m2, two-week-old basil|VR3_0003 In an aquaponic floating raft at 20 plants per m2, two-week-old basil]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was|VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a]] (provisional)
-
-### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
-
-- [[Truths/pH and Alkalinity/PHB_0002 At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater|PHB_0002 At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater]] (accepted, approved)
-- [[Truths/pH and Alkalinity/PHB_0004 Under routine base dosing, UVI water alkalinity averaged 113.2 mg per|PHB_0004 Under routine base dosing, UVI water alkalinity averaged 113.2 mg per]] (provisional)
 
 ## Related Notes
 

@@ -16,8 +16,6 @@ tags:
   - biology
   - candidate
   - topic/nitrogen-cycle
-  - topic/fish-growth-feed
-  - topic/plants-light
   - species/tilapia
   - species/basil
   - species/lettuce
@@ -54,8 +52,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Species/Tilapia|Tilapia]]
 - [[Species/Basil|Basil]]
 - [[Species/Lettuce|Lettuce]]

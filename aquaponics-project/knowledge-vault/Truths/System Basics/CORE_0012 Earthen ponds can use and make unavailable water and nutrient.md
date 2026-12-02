@@ -1,7 +1,7 @@
 ---
 fact_id: "CORE_0012"
 domain: "water_chemistry"
-topic: "Fish Growth and Feed"
+topic: "System Basics"
 type: "process"
 confidence: "medium"
 status: "provisional"
@@ -15,7 +15,7 @@ tags:
   - truth
   - water_chemistry
   - candidate
-  - topic/fish-growth-feed
+  - topic/system-basics
 ---
 
 # CORE_0012
@@ -46,4 +46,4 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Truths/System Basics/System Basics|System Basics]]

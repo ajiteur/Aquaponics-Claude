@@ -1,7 +1,7 @@
 ---
 fact_id: "PHB_0012"
 domain: "biology"
-topic: "pH and Alkalinity"
+topic: "Oxygen and Water Quality"
 type: "parameter"
 confidence: "medium"
 status: "provisional"
@@ -15,7 +15,7 @@ tags:
   - truth
   - biology
   - candidate
-  - topic/ph-alkalinity
+  - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - species/tilapia
 ---
@@ -51,6 +51,6 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Species/Tilapia|Tilapia]]

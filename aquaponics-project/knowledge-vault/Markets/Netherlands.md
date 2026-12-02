@@ -18,22 +18,22 @@ Check each note's context before reusing a value.
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Truths/Components and Design/CD_0007 Dutch Venlo glasshouse investment for structure, glass, screens and|CD_0007 Dutch Venlo glasshouse investment for structure, glass, screens and]] (provisional)
-- [[Truths/Components and Design/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of]] (provisional)
-- [[Truths/Components and Design/CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a|CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a]] (accepted, approved)
-- [[Truths/Components and Design/CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers|CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers]] (accepted, approved)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices]] (provisional)
-- [[Truths/Costs and Economics/UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per|UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per]] (provisional)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
+- [[Truths/Energy and Climate/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of]] (provisional)
+- [[Truths/Energy and Climate/CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a|CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a]] (accepted, approved)
+- [[Truths/Energy and Climate/CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers|CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers]] (accepted, approved)
 - [[Truths/Energy and Climate/HEAT_0001 De Bilt (KNMI station 260) 1991-2020 normals mean temperature 10.5 C|HEAT_0001 De Bilt (KNMI station 260) 1991-2020 normals mean temperature 10.5 C]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on|HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on]] (accepted, approved)
 - [[Truths/Energy and Climate/HEAT_0006 A greenhouse gas boiler without a flue-gas condenser uses about 84|HEAT_0006 A greenhouse gas boiler without a flue-gas condenser uses about 84]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0007 KEMA (2012) modelled heat demand for a 2 ha Venlo greenhouse radish|HEAT_0007 KEMA (2012) modelled heat demand for a 2 ha Venlo greenhouse radish]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0008 No published Dutch heat demand for basil or herbs was found (KWIN,|HEAT_0008 No published Dutch heat demand for basil or herbs was found (KWIN,]] (provisional)
+- [[Truths/Energy and Climate/UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per|UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 

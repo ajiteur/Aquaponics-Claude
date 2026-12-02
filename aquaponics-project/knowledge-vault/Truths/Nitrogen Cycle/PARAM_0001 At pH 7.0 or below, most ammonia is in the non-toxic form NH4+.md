@@ -1,27 +1,27 @@
 ---
-fact_id: "CORE_0017"
+fact_id: "PARAM_0001"
 domain: "water_chemistry"
-topic: "pH and Alkalinity"
-type: "dependency"
+topic: "Nitrogen Cycle"
+type: "parameter"
 confidence: "high"
 status: "accepted"
 source_id: "nmsu_cr680_water_quality_parameters"
 source_tier: "tier_1"
 source_gate: "trusted"
-source_file: "data/knowledge/atomic_facts/atomic_facts_core.json"
+source_file: "data/knowledge/atomic_facts/parameter_ranges.json"
 approved_by: null
 approved_date: null
 tags:
   - truth
   - water_chemistry
   - accepted
-  - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - topic/ph-alkalinity
 ---
 
-# CORE_0017
+# PARAM_0001
 
-> The ratio of [[Reference/Explainers/Unionized Ammonia NH3|NH3]] to NH4+ in water depends on [[Reference/Explainers/pH|pH]].
+> At [[Reference/Explainers/pH|pH]] 7.0 or below, most ammonia is in the non-toxic form NH4+.
 
 ## Source
 
@@ -33,7 +33,7 @@ tags:
 
 - Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: Tier 1 extension statement of standard ammonia equilibrium chemistry; UF/IFAS FA031 states the same dependence and gives the table.
+- Confidence: high. Reason: Tier 1 extension; the FA031 table gives about 0.7 percent NH3 at pH 7.0 and 28 C, so over 99 percent is NH4+.
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).
@@ -45,5 +45,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

@@ -1,7 +1,7 @@
 ---
 fact_id: "NITR_0007"
 domain: "biology"
-topic: "Nitrogen Cycle"
+topic: "Plants and Light"
 type: "parameter"
 confidence: "medium"
 status: "provisional"
@@ -15,9 +15,8 @@ tags:
   - truth
   - biology
   - candidate
-  - topic/nitrogen-cycle
   - topic/plants-light
-  - topic/energy-climate
+  - topic/nitrogen-cycle
   - species/basil
 ---
 
@@ -52,7 +51,6 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Species/Basil|Basil]]

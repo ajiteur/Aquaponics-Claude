@@ -1,7 +1,7 @@
 ---
 fact_id: "UE_0011"
 domain: "operations"
-topic: "Costs and Economics"
+topic: "Energy and Climate"
 type: "parameter"
 confidence: "medium"
 status: "provisional"
@@ -15,7 +15,6 @@ tags:
   - truth
   - operations
   - candidate
-  - topic/costs-economics
   - topic/energy-climate
   - market/netherlands
 ---
@@ -51,6 +50,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Markets/Netherlands|Netherlands]]

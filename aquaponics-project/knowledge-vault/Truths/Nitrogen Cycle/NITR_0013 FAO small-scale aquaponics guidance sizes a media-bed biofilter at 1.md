@@ -16,6 +16,7 @@ tags:
   - system_design
   - candidate
   - topic/nitrogen-cycle
+  - topic/components-design
 ---
 
 # NITR_0013
@@ -49,3 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/Components and Design/Components and Design|Components and Design]]

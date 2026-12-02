@@ -9,20 +9,12 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (13)
-
-### [[Truths/Components and Design/Components and Design|Components and Design]]
-
-- [[Truths/Components and Design/CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a|CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a]] (accepted, approved)
-- [[Truths/Components and Design/CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of|CD_0002 The UVI aquaponic system adds make-up water daily at about 1.5% of]] (accepted, approved)
-- [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW|CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW]] (accepted, approved)
-- [[Truths/Components and Design/CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for|CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for]] (provisional)
+## Truths (8)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce|UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce]] (provisional)
 - [[Truths/Costs and Economics/UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1|UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1]] (accepted, approved)
-- [[Truths/Costs and Economics/UE_0003 The UVI commercial aquaponics system (about 214 m2 of rafts) used|UE_0003 The UVI commercial aquaponics system (about 214 m2 of rafts) used]] (provisional)
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
 - [[Truths/Costs and Economics/UE_0008 Flemish VBT auction weekly realised producer prices for lettuce|UE_0008 Flemish VBT auction weekly realised producer prices for lettuce]] (provisional)
 - [[Truths/Costs and Economics/UE_0010 SRAC 5006 (Engle 2015) summarises that in published studies the fish|UE_0010 SRAC 5006 (Engle 2015) summarises that in published studies the fish]] (accepted, approved)

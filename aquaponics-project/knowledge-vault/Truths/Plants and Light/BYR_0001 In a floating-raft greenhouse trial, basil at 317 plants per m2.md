@@ -16,7 +16,6 @@ tags:
   - biology
   - accepted
   - topic/plants-light
-  - topic/energy-climate
   - species/basil
 ---
 
@@ -51,5 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Species/Basil|Basil]]

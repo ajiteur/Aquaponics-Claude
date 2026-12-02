@@ -17,8 +17,11 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
-- [[Truths/Components and Design/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Components and Design/CD_0010 Indian government horticulture cost norms put a naturally ventilated|CD_0010 Indian government horticulture cost norms put a naturally ventilated]] (provisional)
+
+### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+
+- [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 

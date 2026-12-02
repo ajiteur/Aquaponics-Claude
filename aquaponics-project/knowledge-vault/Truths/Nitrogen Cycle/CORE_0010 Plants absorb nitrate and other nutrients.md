@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/nitrogen-cycle
+  - topic/plants-light
 ---
 
 # CORE_0010
@@ -45,3 +46,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]

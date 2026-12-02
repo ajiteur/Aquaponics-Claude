@@ -16,6 +16,7 @@ tags:
   - business
   - candidate
   - topic/components-design
+  - topic/costs-economics
 ---
 
 # CD_0006
@@ -49,3 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]

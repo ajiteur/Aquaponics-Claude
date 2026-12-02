@@ -16,8 +16,6 @@ tags:
   - operations
   - candidate
   - topic/costs-economics
-  - topic/plants-light
-  - species/tilapia
   - species/lettuce
 ---
 
@@ -55,6 +53,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Species/Tilapia|Tilapia]]
 - [[Species/Lettuce|Lettuce]]

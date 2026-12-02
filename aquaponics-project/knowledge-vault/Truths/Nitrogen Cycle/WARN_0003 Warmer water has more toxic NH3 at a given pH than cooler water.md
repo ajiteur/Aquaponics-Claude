@@ -1,7 +1,7 @@
 ---
-fact_id: "WARN_0002"
+fact_id: "WARN_0003"
 domain: "water_chemistry"
-topic: "pH and Alkalinity"
+topic: "Nitrogen Cycle"
 type: "dependency"
 confidence: "high"
 status: "accepted"
@@ -15,13 +15,13 @@ tags:
   - truth
   - water_chemistry
   - accepted
-  - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - topic/ph-alkalinity
 ---
 
-# WARN_0002
+# WARN_0003
 
-> The proportion of non-toxic to toxic ammonia increases greatly as [[Reference/Explainers/pH|pH]] increases.
+> Warmer water has more toxic [[Reference/Explainers/Unionized Ammonia NH3|NH3]] at a given [[Reference/Explainers/pH|pH]] than cooler water.
 
 ## Source
 
@@ -45,5 +45,5 @@ tags:
 
 ## Contributes to
 
-- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

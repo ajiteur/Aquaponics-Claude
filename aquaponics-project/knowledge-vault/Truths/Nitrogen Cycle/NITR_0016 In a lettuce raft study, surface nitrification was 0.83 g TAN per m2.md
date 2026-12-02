@@ -16,7 +16,6 @@ tags:
   - water_chemistry
   - candidate
   - topic/nitrogen-cycle
-  - topic/plants-light
   - species/lettuce
 ---
 
@@ -51,5 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Species/Lettuce|Lettuce]]

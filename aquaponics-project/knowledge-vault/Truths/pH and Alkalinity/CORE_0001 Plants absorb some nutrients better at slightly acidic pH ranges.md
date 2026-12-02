@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/ph-alkalinity
+  - topic/plants-light
 ---
 
 # CORE_0001
@@ -45,3 +46,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]

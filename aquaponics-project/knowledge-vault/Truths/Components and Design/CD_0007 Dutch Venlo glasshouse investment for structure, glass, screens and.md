@@ -16,7 +16,6 @@ tags:
   - business
   - candidate
   - topic/components-design
-  - topic/energy-climate
   - topic/costs-economics
   - market/netherlands
 ---
@@ -53,6 +52,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
-- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 - [[Markets/Netherlands|Netherlands]]

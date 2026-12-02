@@ -16,9 +16,6 @@ tags:
   - business
   - accepted
   - topic/costs-economics
-  - topic/fish-growth-feed
-  - topic/plants-light
-  - topic/energy-climate
   - species/tilapia
   - species/lettuce
 ---
@@ -57,8 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
-- [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Species/Tilapia|Tilapia]]
 - [[Species/Lettuce|Lettuce]]

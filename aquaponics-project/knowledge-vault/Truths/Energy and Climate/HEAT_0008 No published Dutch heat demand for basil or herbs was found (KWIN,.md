@@ -16,7 +16,6 @@ tags:
   - environment
   - candidate
   - topic/energy-climate
-  - topic/plants-light
   - species/basil
   - market/netherlands
 ---
@@ -52,6 +51,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Species/Basil|Basil]]
 - [[Markets/Netherlands|Netherlands]]

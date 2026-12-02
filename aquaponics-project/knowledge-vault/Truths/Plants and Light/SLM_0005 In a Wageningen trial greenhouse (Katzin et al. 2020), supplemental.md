@@ -17,7 +17,6 @@ tags:
   - candidate
   - topic/plants-light
   - topic/energy-climate
-  - topic/costs-economics
   - market/netherlands
 ---
 
@@ -57,5 +56,4 @@ tags:
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
-- [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 - [[Markets/Netherlands|Netherlands]]

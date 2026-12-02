@@ -16,9 +16,6 @@ tags:
   - operations
   - accepted
   - topic/components-design
-  - species/tilapia
-  - species/basil
-  - species/lettuce
 ---
 
 # CD_0002
@@ -54,6 +51,3 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
-- [[Species/Tilapia|Tilapia]]
-- [[Species/Basil|Basil]]
-- [[Species/Lettuce|Lettuce]]

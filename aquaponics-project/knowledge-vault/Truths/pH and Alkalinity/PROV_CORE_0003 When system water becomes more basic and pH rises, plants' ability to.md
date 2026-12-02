@@ -16,6 +16,7 @@ tags:
   - biology
   - candidate
   - topic/ph-alkalinity
+  - topic/plants-light
 ---
 
 # PROV_CORE_0003
@@ -47,3 +48,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]

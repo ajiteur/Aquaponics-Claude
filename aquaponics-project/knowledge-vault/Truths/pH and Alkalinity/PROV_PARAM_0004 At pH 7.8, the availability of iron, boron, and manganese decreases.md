@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - candidate
   - topic/ph-alkalinity
+  - topic/plants-light
 ---
 
 # PROV_PARAM_0004
@@ -46,3 +47,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]

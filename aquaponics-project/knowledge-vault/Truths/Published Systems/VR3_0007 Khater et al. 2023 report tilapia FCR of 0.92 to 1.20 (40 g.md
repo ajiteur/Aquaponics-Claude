@@ -16,7 +16,6 @@ tags:
   - biology
   - candidate
   - topic/published-systems
-  - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - species/tilapia
 ---
@@ -53,6 +52,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
-- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Species/Tilapia|Tilapia]]

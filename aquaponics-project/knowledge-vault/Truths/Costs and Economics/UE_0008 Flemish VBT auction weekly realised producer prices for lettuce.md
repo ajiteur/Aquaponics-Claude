@@ -16,7 +16,6 @@ tags:
   - business
   - candidate
   - topic/costs-economics
-  - topic/plants-light
   - species/lettuce
 ---
 
@@ -53,5 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Species/Lettuce|Lettuce]]

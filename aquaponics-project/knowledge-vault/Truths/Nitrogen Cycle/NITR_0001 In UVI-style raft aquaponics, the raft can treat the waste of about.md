@@ -16,7 +16,6 @@ tags:
   - system_design
   - candidate
   - topic/nitrogen-cycle
-  - topic/oxygen-water-quality
 ---
 
 # NITR_0001
@@ -50,4 +49,3 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
-- [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]

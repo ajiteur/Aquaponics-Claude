@@ -16,8 +16,6 @@ tags:
   - business
   - candidate
   - topic/costs-economics
-  - topic/fish-growth-feed
-  - topic/plants-light
   - species/tilapia
   - species/basil
 ---
@@ -56,7 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
-- [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
-- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Species/Tilapia|Tilapia]]
 - [[Species/Basil|Basil]]

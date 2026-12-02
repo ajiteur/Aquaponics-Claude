@@ -16,6 +16,7 @@ tags:
   - environment
   - candidate
   - topic/energy-climate
+  - topic/plants-light
   - market/netherlands
 ---
 
@@ -50,4 +51,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Markets/Netherlands|Netherlands]]
