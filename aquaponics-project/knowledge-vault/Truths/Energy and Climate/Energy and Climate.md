@@ -21,9 +21,10 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Energy and Climate/HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on|HEAT_0005]]: One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on a lower heating value basis.
 - [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or|HEAT_0009]]: Naturally ventilated polyhouses in India typically have no heating or cooling devices; cooling is by opening side film, sprinkling and shade nets (ICAR, Bundelkhand). Fan-pad cooling is an optional item in NABARD's model project.
 
-## Candidate truths (15)
+## Candidate truths (16)
 
 - [[Truths/Energy and Climate/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008]]: An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of natural gas per m2 per year for heating (2015 Energiemonitor data and 2018 modern-greenhouse estimates).
+- [[Truths/Energy and Climate/GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg|GM_0006]]: A climate-model comparison estimated purchased energy to produce 1 kg dry weight of lettuce at 247 kWhe in a plant factory (vertical farm) against 70 kWhe in a Netherlands greenhouse, 111 in the UAE and 182 and 211 in Sweden (with and without supplementary lighting), while the plant factory used water, CO2 and land more efficiently.
 - [[Truths/Energy and Climate/HEAT_0001 De Bilt (KNMI station 260) 1991-2020 normals mean temperature 10.5 C|HEAT_0001]]: De Bilt (KNMI station 260) 1991-2020 normals: mean temperature 10.5 C for the year, 3.6 C in January and 18.3 C in July; global radiation about 3,648 MJ/m2 per year (364.8 kJ/cm2), from 54 MJ/m2 in December to 553 in July.
 - [[Truths/Energy and Climate/HEAT_0003 Bengaluru record lows since 1901 fall below 10 C in January (7.8),|HEAT_0003]]: Bengaluru record lows since 1901 fall below 10 C in January (7.8), February (9.4), November (9.6) and December (8.9).
 - [[Truths/Energy and Climate/HEAT_0006 A greenhouse gas boiler without a flue-gas condenser uses about 84|HEAT_0006]]: A greenhouse gas boiler without a flue-gas condenser uses about 84 percent of the gas heat; with a condenser 89 to 92 percent.

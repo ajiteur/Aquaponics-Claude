@@ -88,6 +88,7 @@ CONCEPTS = {
     "greenhouse-structures": ("Greenhouse Structures", "components-design"),
     "validation-datasets": ("Validation Datasets", "published-systems"),
     "aquaponics-principles": ("Aquaponics Principles", "system-basics"),
+    "growing-methods": ("Growing Methods Compared", "system-basics"),
 }
 SPECIES = {"tilapia": "Tilapia", "basil": "Basil", "lettuce": "Lettuce"}
 MARKETS = {"netherlands": "Netherlands", "india": "India"}
@@ -106,6 +107,7 @@ TOPIC_BY_PREFIX = {
     "PHB": "ph-alkalinity",
     "OWQ": "oxygen-water-quality",
     "VR3": "published-systems",
+    "GM": "system-basics",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),

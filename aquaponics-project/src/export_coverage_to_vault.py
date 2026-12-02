@@ -37,10 +37,6 @@ THIN_REASONS = {
         "(PROV_GUIDE_0001, PROV_GUIDE_0002, base dosing) sit in provisional_operational_guidance.json. Guidance "
         "found since April (dosing, sizing, feeding) was filed by topic, not in this April file."
     ),
-    "concept:farm-economics-evidence": (
-        "Two general findings (UE_0009 survey, UE_0010 SRAC review). Economics is handled as labelled scenario "
-        "estimates (AGENTS.md 1C), and per-item costs sit in Labour, Market Prices and Capital Costs."
-    ),
     "concept:feed-to-plant-ratio": (
         "Only UVI figures so far (CROP_0006, CROP_0007). Other systems' feed-to-plant ratios have not been "
         "extracted into canon."
