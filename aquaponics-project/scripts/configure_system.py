@@ -508,7 +508,7 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         if oxy is not None:
             site["oxygen"] = oxy
             site["notes"].append(
-                "Oxygen balance (candidate, Batch 013): demand = feed x (fish + nitrifier + heterotroph kg O2 per kg feed); aeration kWh = demand / "
+                "Oxygen balance (approved for scenario use, Batch 013): demand = feed x (fish + nitrifier + heterotroph kg O2 per kg feed); aeration kWh = demand / "
                 "(SAE x field factor at the water temperature, elevation and DO target). "
                 + ("Used for the aeration parts' electricity." if oxy["apply_to_aeration_energy"]
                    else "Reported only; aeration parts keep their rated power x 24 h."))
@@ -816,7 +816,7 @@ def apply_oxygen_balance(oxy: dict, drivers: dict, lines: list[dict], case: str,
         l["electricity_kwh_yr_rated"] = l["electricity_kwh_yr"]
         l["electricity_kwh_yr"] = r(kwh_yr * share, 1)
         l["electricity_cost_per_year"] = r(kwh_yr * share * power_price) if power_price is not None else None
-        l["electricity_basis"] = "oxygen balance (site_models.oxygen_balance), candidate Batch 013"
+        l["electricity_basis"] = "oxygen balance (site_models.oxygen_balance), Batch 013"
     gaps.add("oxygen balance: raft root-zone aeration is not in the oxygen budget (no sourced plant-root O2 demand)")
 
 

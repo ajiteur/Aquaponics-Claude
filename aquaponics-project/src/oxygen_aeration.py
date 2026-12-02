@@ -1,4 +1,4 @@
-"""Oxygen balance and aeration energy (candidate model, pending Ajit's approval, Batch 013).
+"""Oxygen balance and aeration energy (candidate model, approved for scenario use in Batch 013; report-only for cost).
 
 Canon: data/knowledge/models/oxygen_aeration_models.json. Evidence:
 data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md.

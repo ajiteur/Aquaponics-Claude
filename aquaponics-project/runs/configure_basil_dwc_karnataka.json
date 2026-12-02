@@ -41,7 +41,7 @@
         "light_limited_yield": true,
         "ph_base_dosing": true,
         "oxygen_balance": {
-          "_oxygen_balance": "Oxygen demand and aeration kWh (candidate model, Batch 013, scenario estimate). Water temperature is the tilapia growth optimum 27-29 C (SRAC 282), i.e. the water is assumed held there. Bengaluru average elevation 920 m (Wikipedia 'Bangalore geography and environment', Tier 3, uncited; North Bangalore 839-962 m on the same page); candidate site input pending Ajit, Batch 013. DO target 5.0 mg/L (SRAC 282 operating floor). Reported only: set apply_to_aeration_energy true to cost aeration electricity from it.",
+          "_oxygen_balance": "Oxygen demand and aeration kWh (candidate model approved for scenario use, Batch 013; scenario estimate). Water temperature is the tilapia growth optimum 27-29 C (SRAC 282), i.e. the water is assumed held there. Bengaluru average elevation 920 m (Wikipedia 'Bangalore geography and environment', Tier 3, uncited; North Bangalore 839-962 m on the same page); site input approved for scenario use by Ajit (Batch 013, 2026-12-02); an official station elevation would replace it. DO target 5.0 mg/L (SRAC 282 operating floor). Reported only: set apply_to_aeration_energy true to cost aeration electricity from it.",
           "water_temp_c": {
             "low": 27,
             "high": 29
