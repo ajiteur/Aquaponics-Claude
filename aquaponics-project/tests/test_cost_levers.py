@@ -96,6 +96,16 @@ class LeverTests(unittest.TestCase):
         self.assertLess(res["all_stack_end"]["metric"]["mid"], res["base"]["metric"]["mid"])
         self.assertIn("reading", res["price_band_reading"]["all_stack"]["mid"])
 
+    def test_break_even_curve_by_fish_price(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            c, s, l = fixture_with_fish_price(Path(tmp))
+            spec = {"base": json.loads(json.dumps(tc.BUILD)), "levers": self.LEVERS, "fish_price_grid": [0, 3]}
+            res = lv.run_levers(spec, c, s, l)
+        curve = res["break_even_by_fish_price"]["base"]
+        # fish at 0: plant price = counted cost per kg; each unit of fish price lowers it by fish kg / plant kg
+        self.assertAlmostEqual(curve[0]["mid"], res["base"]["metric"]["mid"], places=2)
+        self.assertAlmostEqual(curve[0]["mid"] - curve[1]["mid"], 3 * 182.5 / 150.0, places=2)
+
     def test_bad_lever_is_refused(self):
         with self.assertRaises(lv.ConfigError):
             self.run_levers([{"lever_id": "x", "group": "ready"}])

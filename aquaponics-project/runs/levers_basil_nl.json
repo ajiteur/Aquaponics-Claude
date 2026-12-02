@@ -8,6 +8,16 @@
       "high": 9,
       "origin": "CBI 2020 basil wholesale band, approved"
     },
+    "fish_price_grid": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "fish_price_grid_origin": "Points to read off, not evidence. No Dutch farm-gate tilapia price (UQ-024).",
     "levers": [
       {
         "lever_id": "heat_pump",

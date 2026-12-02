@@ -8,6 +8,16 @@
       "high": 250,
       "origin": "Ajit's Bangalore basil price, approved Batch 001"
     },
+    "fish_price_grid": [
+      0,
+      50,
+      79,
+      100,
+      150,
+      200,
+      250
+    ],
+    "fish_price_grid_origin": "Points to read off, not evidence. Candidate listings Rs 100-250/kg (Batch 016 B1); Ajit has no live Bangalore price (2026-12-02); farm-gate price is UQ-024.",
     "levers": [
       {
         "lever_id": "sell_the_fish",

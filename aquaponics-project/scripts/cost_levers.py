@@ -205,6 +205,26 @@ def run_levers(spec: dict, components_path: Path = cs.DEFAULT_COMPONENTS,
             "ready_stack": read(ready_end["_res"]) if ready_end else None,
             "all_stack": read(all_end["_res"]) if all_end else None,
         }
+    # Break-even curve: the plant price that covers counted cost at each fish sale price
+    # (plant price = (counted cost - fish kg x fish price) / plant kg), for the base build and the
+    # all-levers stack. Counted cost does not depend on the fish price, so this needs no reruns.
+    curve = None
+    grid = spec.get("fish_price_grid")
+    if grid:
+        def curve_for(res: dict) -> list[dict]:
+            rows_ = []
+            for p_ in grid:
+                row_ = {"fish_price": float(p_)}
+                for k in CASES:
+                    cost, plant_kg, fish_kg = res["annual_cost"][k], res["plant_kg"][k], res["fish_kg"][k] or 0.0
+                    row_[k] = (None if cost is None or not plant_kg
+                               else round((cost - fish_kg * float(p_)) / plant_kg, 2))
+                rows_.append(row_)
+            return rows_
+        curve = {"origin": spec.get("fish_price_grid_origin", "price points to read off, not evidence"),
+                 "base": curve_for(base),
+                 "ready_stack": curve_for(ready_end["_res"]) if ready_end else None,
+                 "all_stack": curve_for(all_end["_res"]) if all_end else None}
     for s_ in stacks:
         s_.pop("_res", None)
 
@@ -227,6 +247,7 @@ def run_levers(spec: dict, components_path: Path = cs.DEFAULT_COMPONENTS,
         "ready_stack_end": ready_end,
         "all_stack_end": all_end,
         "price_band_reading": reading,
+        "break_even_by_fish_price": curve,
         "method": ("Each lever is a patch on the base build, run alone (one at a time), then stacked in rank order: "
                    "ready levers first, conditional levers on top. Only levers that lower mid cost are stacked. "
                    "Interactions are captured in the stack, not in the 'alone' column. Ranges are the "
@@ -291,6 +312,17 @@ def summary_lines(result: dict) -> list[str]:
                 e = rd[key][k]
                 lines.append(f"      {k:<9} {e['reading']}; fish price needed with plant at {fmt(band['low'], 0)}: "
                              f"{cur} {fmt(e['fish_price_needed_at_band_low'])} per kg")
+    bc = result.get("break_even_by_fish_price")
+    if bc:
+        lines += ["", f"  BREAK-EVEN PLANT PRICE BY FISH SALE PRICE ({cur} per kg; low / mid / high; "
+                      "below zero means the fish alone cover the counted cost)"]
+        for key, label in (("base", "base build"), ("ready_stack", "ready stack"), ("all_stack", "all levers stacked")):
+            if not bc.get(key):
+                continue
+            lines.append(f"    {label}:")
+            for row in bc[key]:
+                lines.append(f"      fish at {fmt(row['fish_price'], 0):>6}: plant must fetch "
+                             + " / ".join(fmt(row[k]) for k in CASES))
     lines += ["", "  (*) the lever opens cost gaps, so part of its cost is left out.",
               f"  Method: {result['method']}",
               f"  Not included: {cs.SCOPE_NOTE}"]
