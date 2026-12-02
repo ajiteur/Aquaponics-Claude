@@ -2,6 +2,21 @@
 
 What the simulation shows, newest first. These are **scenario estimates, not validated**: they describe the model, not the real world, and they are never truths.
 
+## 2026-12-02: New held-out farms: warm climate, India and basil (scenario estimate, not validated)
+
+Searched for farms the model was never tuned to, in warm climates, in India and with basil. Scored on the Batch 010 fish model (appetite cap and upkeep); nothing was changed for these farms. The old Batch 003 rule is shown in brackets for comparison.
+
+- **Held-out score: 3 of 4 within 25%.** Two new scored farms:
+  - **Hadjeb et al. 2026, Algeria** (greenhouse NFT, Nile tilapia + lettuce, 28 °C; Tier 2, medium confidence). Low stocking density: end weight 55.0 vs 57.2 g (-4%; old rule -6%), FCR 1.65 vs 1.54 (+7%; old +10%). The model works in warm water at a normal ration.
+  - **Solanki et al. 2023, ICAR-CIFE Rohtak, India** (GIFT tilapia in clear-water tanks, 24.4 °C; Tier 2, medium; **fish module only, not aquaponics**). End weight 26.5 vs 31.4 g (-15%; old rule -37%), FCR 1.62 vs 1.28 (+26%, just outside; old +60%). The Batch 010 change roughly halves the miss on this independent Indian farm, which supports it out of sample.
+- **Crowding and low oxygen are not in the model.** Hadjeb's fish at 3.0 and 4.5 kg/m³ (DO 4.7 and 3.95 mg/L) ended at 36 and 29 g with FCR 2.4 and 5.2; the model gives about 55 g and 1.65 for all three. Reported, not scored. New ticket UQ-022.
+- **Reported, not scored (data problems):** Hundley 2018 (Brazil, 20.4 °C) printed growth that implies FCR near 1 in cool water, which no Tier 1 source supports (model -59%; old -76%). Espinosa-Moya 2018 (Mexico) printed FCR 1.41 with a ration and production that don't agree with it (model FCR +57%).
+- **Basil: no farm could be scored.** None of the three usable basil papers measured light, and light drives the basil model. Reported as "the light level the model would need":
+  - **Harika et al. 2023, ICAR-CIFE Mumbai, India** (the only Indian basil aquaponics yield found; pangasius, NFT, natural light, Nov to Feb): 0.73 to 1.02 kg/m² of leaves over 90 days, if the printed yield is per 12-plant unit (the paper doesn't say). The model matches at a DLI of about 5 mol/m²/day.
+  - **Fernández-Cabanás et al. 2020, UC Davis greenhouse** (decoupled, sunlight only, 67 plants/m², 35 days): 0.94 kg/m². The model matches at a DLI of about 7. If that greenhouse got much more light (not measured), the model overpredicts young basil, as it did for Knaus.
+  - **Howell and Askarian 2026, Texas indoor** printed per-plant growth that the measured light (about 4 mol/m²/day) cannot supply, so it is not usable.
+- **What it means for the sim:** warm-water fish growth holds up on the two clean held-out farms, including one in India; crowding, low oxygen and every basil yield remain unchecked out of sample. A basil farm with measured light (DLI) is still the most valuable missing check. Ten more sources were screened and rejected (list in the observations file).
+
 ## 2026-12-01: Fish growth now limited by appetite and upkeep (scenario estimate, not validated)
 
 The fish model changed (candidate, pending Batch 010). Before, cool water made fish convert feed worse (FCR = 1.7 / temperature factor), and every gram of feed converted at the same rate. Now **cool water lowers how much a fish can eat** (appetite = the SRAC 282 feeding table's upper end × the temperature factor), **a fixed upkeep is paid first** (1.4 g feed per kg^0.8 per day at 28 °C, lower in cool water), and the rest converts at 1.5 g feed per g gain. Sources: FAO bioenergetic model for Nile tilapia, Schrama 2012, Konnert 2022, Mirea 2013, Hamed 2024 (truths FISH_0010 to FISH_0012). The old rule is kept as a sensitivity case.

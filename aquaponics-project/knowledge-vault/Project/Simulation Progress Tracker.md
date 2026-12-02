@@ -16,7 +16,7 @@ Last updated: 2026-11-26, after Approval Batch 004. PR #33 carries PRs #31 and #
 | 4. Multi-market | `████████████████████` 100% | 3 of 3 |
 | **All** | `████████████████████` **100%** | **16 of 16** |
 
-Done does not mean validated: on the three farms the model was tuned against, 0 of 10 scored metrics are more than 25% off (in-sample). The first held-out farm (UAE tilapia, 3 of 6 within 25%) led to the 2026-12-01 fish growth change, so it now counts as tuned against (13 of 16 in-sample); there is no held-out farm until new ones are added.
+Done does not mean validated: on the three farms the model was tuned against, 0 of 10 scored metrics are more than 25% off (in-sample). The first held-out farm (UAE tilapia, 3 of 6 within 25%) led to the 2026-12-01 fish growth change, so it now counts as tuned against (13 of 16 in-sample); new held-out farms (Algeria tilapia, India GIFT tilapia tank, 2026-12-02) score 3 of 4 within 25%; no held-out basil farm could be scored.
 
 ## 1. Accurate biology
 
