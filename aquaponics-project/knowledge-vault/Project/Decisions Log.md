@@ -5,7 +5,7 @@ Newest first. Each entry gives the decision, why, and who made it.
 ## 2026-12-01: Fish growth structure (cool water and small rations)
 
 - **Make cool water cut appetite, not feed conversion, and add an upkeep ration.** Why: four sources (FAO bioenergetic model, Schrama 2012, Konnert 2022, Mirea 2013) support it, and the old rule missed both directions of the UAE ration trial. Candidate, pending Batch 010. Proposed by Claude.
-- **Keep the appetite cap on by default until Ajit decides (UQ-021).** Why: only one low-confidence paper shows tilapia eating about 3% of body weight a day at 22 °C; dropping the cap would make cool, unheated sites look better on that evidence alone. Proposed by Claude, decision card with Ajit.
+- **Keep the appetite cap on by default (UQ-021).** Why: only one low-confidence paper shows tilapia eating about 3% of body weight a day at 22 °C; dropping the cap would make cool, unheated sites look better on that evidence alone. Proposed by Claude, decided by Ajit (2026-12-02, decision card).
 - **Move Subramanian 2025 to "tuned against".** Why: by the held-out rule, a farm that leads to a model change stops being out-of-sample. Proposed by Claude.
 
 ## 2026-12-01: Score validation in two parts, tuned and held out
