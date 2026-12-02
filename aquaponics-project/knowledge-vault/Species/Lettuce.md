@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (24)
+## Truths (25)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -38,6 +38,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (provisional)
+- [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
 - [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air]] (provisional)

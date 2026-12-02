@@ -2,7 +2,7 @@
 
 Open. Ajit asked to merge everything at once (2026-12-02), so the three open batches are answered together. Reply "approve batches 016 to 018 as recommended", or name the items you want changed (for example "017 A2: no"). The full tables, with sources and reasons, stay in each batch note. Rule used throughout: accept or approve only corroborated Tier 1 or 2 items with medium or high confidence; low-confidence values may be used when labelled and run as ranges (Ajit, 2026-12-01).
 
-Everything below arrives in one combined PR (PRs #67, #69, #70 and #68). Cost and break-even figures are scenario estimates, not validated.
+Everything below arrives in one combined PR (PRs #67, #69, #70 and #68); the pH swing rows of Batch 018 (GM_0011-0014) came in the follow-up PR. Cost and break-even figures are scenario estimates, not validated.
 
 ## [[Project/Approvals/Approval Batch 016|Batch 016]]: cost levers toward break-even
 
@@ -31,9 +31,9 @@ Everything below arrives in one combined PR (PRs #67, #69, #70 and #68). Cost an
 
 | # | Item | Recommendation |
 |---|---|---|
-| A1-A5, A8 | GM_0001 to GM_0005 and GM_0008 | Accept. |
-| A6, A7, A9, A10 | GM_0006, GM_0007, GM_0009, GM_0010 | Keep as candidates. |
-| A11 | GRADE certainty for all 10 as recorded | Approve. |
+| A1-A5, A8, A11-A13 | GM_0001 to GM_0005, GM_0008, and GM_0011 to GM_0013 (pH swing: CO2 stripping, TAMU pH compromise) | Accept. |
+| A6, A7, A9, A10, A14 | GM_0006, GM_0007, GM_0009, GM_0010, GM_0014 | Keep as candidates. |
+| A15 | GRADE certainty for all 14 as recorded | Approve. |
 | B | Next model step: a no-fish hydroponic baseline beside every aquaponics build, then decoupled aquaponics | Your call; recommended. |
 
 ## Related Notes
