@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/published-systems
   - topic/plants-light
+  - concept/validation-datasets
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
@@ -44,6 +46,9 @@ tags:
 - Source gate: trusted (UVI research report (published as Acta Horticulturae 648).)
 - Confidence: medium. Reason: Measured at the anchor site and density, but the same paper's batch system shows no first-cut penalty, and two raft trials elsewhere show none either.
 - Corroboration: conflicting; `rakocy_2004_tilapia_basil`, `modarelli_2023_plants`, `corrado_2020_agronomy`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Validation Datasets|Validation Datasets]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

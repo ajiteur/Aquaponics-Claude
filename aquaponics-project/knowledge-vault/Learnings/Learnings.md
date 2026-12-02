@@ -21,4 +21,5 @@ What the model shows and what is still open. Simulation output here is a scenari
 ## Related Notes
 
 - [[Home|Home]]
+- [[Project/Vault Structure Decisions|Vault Structure Decisions]]
 - [[Project/Status and Roadmap|Status and Roadmap]]

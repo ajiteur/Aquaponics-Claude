@@ -16,6 +16,7 @@ tags:
   - biology
   - candidate
   - topic/fish-growth-feed
+  - concept/fish-feeding-ration
   - species/tilapia
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: trusted (British Journal of Nutrition, measured balance trial.)
 - Confidence: low. Reason: Table 2 and the maintenance energy read verbatim, but the g feed upkeep is our two-point arithmetic, the feed basis is probably dry matter, and aquaponic and pond sources imply higher apparent upkeep.
 - Corroboration: single_source; `schrama_2012_bjn`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]]
 - [[Species/Tilapia|Tilapia]]

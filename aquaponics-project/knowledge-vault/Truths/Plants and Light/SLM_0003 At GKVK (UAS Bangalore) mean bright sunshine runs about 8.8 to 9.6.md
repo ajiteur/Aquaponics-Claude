@@ -16,6 +16,7 @@ tags:
   - climate_light
   - candidate
   - topic/plants-light
+  - concept/daylight-dli
   - market/india
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (University agromet station table; no authors or units printed, filename period differs from the row label.)
 - Confidence: medium. Reason: Station record, plausible values; units inferred. Not yet turned into radiation (would need Angstrom coefficients, not sourced).
 - Corroboration: single_source; `uas_bangalore_gkvk_normals`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Daylight and DLI|Daylight and DLI]]
 - [[Markets/India|India]]

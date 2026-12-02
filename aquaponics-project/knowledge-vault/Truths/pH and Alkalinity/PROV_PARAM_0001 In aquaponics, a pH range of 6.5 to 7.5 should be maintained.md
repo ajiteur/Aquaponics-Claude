@@ -16,11 +16,12 @@ tags:
   - water_chemistry
   - candidate
   - topic/ph-alkalinity
+  - concept/ph-operating-range
 ---
 
 # PROV_PARAM_0001
 
-> In aquaponics, a [[Reference/Explainers/pH|pH]] range of 6.5 to 7.5 should be maintained.
+> In aquaponics, a pH range of 6.5 to 7.5 should be maintained.
 
 **Candidate truth.** Not yet approved (`guideline_or_recommendation_language`).
 
@@ -36,6 +37,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; overlaps Nelson and Pade's 6.5 to 7.0 and UVI's operating 7.0 to 7.5 (PHB_0002). Ranges differ by context, so treat as guidance, not a limit.
 - Corroboration: corroborated; `nelson_pade_ph_blog`, `rakocy_ista6_uvi_update`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
@@ -47,3 +51,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/pH Operating Range|pH Operating Range]]

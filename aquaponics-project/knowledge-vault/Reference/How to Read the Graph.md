@@ -25,6 +25,7 @@ The other notes:
 
 | Colour | Notes |
 |---|---|
+| Gold | Concepts: one note per question (for example pH Operating Range), with its truths in a table |
 | Teal | Species (Tilapia, Basil, Lettuce) and Markets (Netherlands, India) hubs |
 | Light brown | Components: the parts catalog and running prices |
 | Lilac | Learnings: model findings, trade-offs, open questions |
@@ -33,6 +34,9 @@ The other notes:
 
 ## How it is laid out
 
+- **Three layers: topic, concept, truth.** A topic (for example pH and Alkalinity) links to its concepts, and each concept note lists its truths in a table with the conditions, tier, confidence, certainty and status. Start at [[Concepts/Concepts|Concepts]].
+- **Truths are hidden in the global graph.** The graph opens with the filter `-tag:#truth`, so it shows topics, concepts, species, markets and project notes, not 140+ dots. Clear the filter box to see every truth again.
+- **Use the local graph to go down to the truths.** Open a concept or topic note and choose **Open local graph** (the note's menu, top-right). It shows that note's own truths and what they link to.
 - **Every truth is tagged** with what it contributes to: one or more topics, and the species and markets it is about. The tags live in the source data (`contributes_to`), show as `#topic/...`, `#species/...` and `#market/...`, and become links to the matching hubs.
 - **Topic clusters.** A truth sits in the folder of its main topic and links to every topic hub it is tagged with, so each topic forms a coloured cluster around its hub, and truths tagged with two topics sit between them.
 - **Species and markets cut across topics.** A truth about tilapia in India links to the Tilapia and India hubs too, so those teal hubs pull together everything about one fish, plant or country.
@@ -41,10 +45,12 @@ The other notes:
 
 ## Useful views
 
+- **Everything, truths included:** clear the filter box (it starts as `-tag:#truth`).
 - **One topic:** type `path:"Truths/Nitrogen Cycle"` in the graph's filter box.
+- **One concept with its truths:** open the concept note (for example [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]) and use **Open local graph**.
 - **One species or market with its truths:** open the Tilapia or India note and use **Open local graph** (the note's menu, top-right).
 - **Only accepted truths:** filter with `tag:#accepted`. Candidates carry `tag:#candidate`.
-- **By tag:** `tag:#species/tilapia`, `tag:#market/india` or `tag:#topic/ph-alkalinity`. The tag pane (right sidebar) shows how many notes carry each tag, so you can see which areas are growing.
+- **By tag:** `tag:#species/tilapia`, `tag:#market/india` `tag:#topic/ph-alkalinity` or `tag:#concept/ph-operating-range`. The tag pane (right sidebar) shows how many notes carry each tag, so you can see which areas are growing.
 - **Hide the old view:** filter with `-path:"Atomic Truths"`.
 
 ## Keeping it tidy
@@ -56,3 +62,5 @@ The other notes:
 
 - [[Home|Home]]
 - [[Truths/Truths|Truths]]
+- [[Concepts/Concepts|Concepts]]
+- [[Project/Vault Structure Decisions|Vault Structure Decisions]]

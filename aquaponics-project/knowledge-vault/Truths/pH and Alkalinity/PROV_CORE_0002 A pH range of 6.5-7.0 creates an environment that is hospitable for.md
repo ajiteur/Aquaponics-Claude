@@ -16,11 +16,12 @@ tags:
   - system_design
   - candidate
   - topic/ph-alkalinity
+  - concept/ph-operating-range
 ---
 
 # PROV_CORE_0002
 
-> A [[Reference/Explainers/pH|pH]] range of 6.5-7.0 creates an environment that is hospitable for fish, beneficial bacteria, and plants.
+> A pH range of 6.5-7.0 creates an environment that is hospitable for fish, beneficial bacteria, and plants.
 
 **Candidate truth.** Not yet approved (`source_conditional`).
 
@@ -36,6 +37,9 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source. OSU (Tier 1) gives a similar compromise range (6.5 to 7.5, or 6.8 to 7.2); the exact bounds differ. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: corroborated; `osu_nitrification_media_bed_hla_6729`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -46,3 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/pH Operating Range|pH Operating Range]]

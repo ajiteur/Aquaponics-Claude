@@ -16,6 +16,7 @@ tags:
   - operations
   - candidate
   - topic/energy-climate
+  - concept/energy-use
   - market/netherlands
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: trusted (government_funded_wur_statistics_series)
 - Confidence: medium. Reason: Government-funded WUR time series; a sector average, not specific to basil or unheated production.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Order of magnitude matches about 95 PJ over about 10,000 ha.
 
 ## Approval
@@ -51,4 +55,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Energy Use|Energy Use]]
 - [[Markets/Netherlands|Netherlands]]

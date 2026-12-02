@@ -16,11 +16,12 @@ tags:
   - water_chemistry
   - candidate
   - topic/ph-alkalinity
+  - concept/ph-operating-range
 ---
 
 # PROV_PARAM_0002
 
-> A moderate [[Reference/Explainers/pH|pH]] range of 6.8 to 7.2 is often recommended for aquaponics.
+> A moderate pH range of 6.8 to 7.2 is often recommended for aquaponics.
 
 **Candidate truth.** Not yet approved (`guideline_or_recommendation_language`).
 
@@ -36,6 +37,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: medium. Reason: Tier 1 extension, and the same source says it may be too restrictive (PROV_WARN_0001); sits inside Nelson and Pade's broader compromise range. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: corroborated; `nelson_pade_ph_blog`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -46,3 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/pH Operating Range|pH Operating Range]]

@@ -16,6 +16,7 @@ tags:
   - business
   - accepted
   - topic/costs-economics
+  - concept/labour
   - species/tilapia
   - species/lettuce
 ---
@@ -43,6 +44,9 @@ tags:
 - Source gate: trusted (peer_reviewed_journal)
 - Confidence: medium. Reason: Peer-reviewed; the abstract and methods were read verbatim, later results only through a summary.
 - Corroboration: corroborated; `tokunaga_2015_hawaii_aquaponics_economics`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Labour as a top driver agrees with Tokunaga et al.; the harvest rate is much slower than the Hawaii task table implies.
 
 ## Approval
@@ -54,5 +58,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Labour|Labour]]
 - [[Species/Tilapia|Tilapia]]
 - [[Species/Lettuce|Lettuce]]

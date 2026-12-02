@@ -17,6 +17,8 @@ tags:
   - accepted
   - topic/components-design
   - topic/energy-climate
+  - concept/pumps-aeration
+  - concept/energy-use
 ---
 
 # CD_0003
@@ -41,6 +43,9 @@ tags:
 - Source gate: trusted (university_research_station_design_summary)
 - Confidence: medium. Reason: Rated power, not metered use; metered use (Heidemann and Bailey) was 23,360 kWh/yr, about 2.7 kW average.
 - Corroboration: corroborated; `heidemann_bailey_2015_uvi_economics`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -52,3 +57,5 @@ tags:
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Pumps and Aeration|Pumps and Aeration]]
+- [[Concepts/Energy Use|Energy Use]]

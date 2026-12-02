@@ -52,6 +52,9 @@
         "topics": [
           "plants-light"
         ],
+        "concepts": [
+          "planting-density"
+        ],
         "species": [
           "basil"
         ],
@@ -110,6 +113,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "basil-yield-harvest"
         ],
         "species": [
           "basil"
@@ -170,6 +176,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "basil-yield-harvest"
         ],
         "species": [
           "basil"
@@ -233,6 +242,9 @@
         "topics": [
           "plants-light"
         ],
+        "concepts": [
+          "basil-yield-harvest"
+        ],
         "species": [
           "basil"
         ],
@@ -291,6 +303,9 @@
       "contributes_to": {
         "topics": [
           "plants-light"
+        ],
+        "concepts": [
+          "planting-density"
         ],
         "species": [
           "basil"
@@ -352,6 +367,9 @@
           "plants-light",
           "nitrogen-cycle"
         ],
+        "concepts": [
+          "feed-to-plant-ratio"
+        ],
         "species": [
           "basil"
         ],
@@ -412,6 +430,9 @@
         "topics": [
           "plants-light",
           "fish-growth-feed"
+        ],
+        "concepts": [
+          "feed-to-plant-ratio"
         ],
         "species": [
           "basil"

@@ -6,6 +6,11 @@ catalog parts and running prices. Writes:
 
     knowledge-vault/Species/Species.md, Tilapia.md, Basil.md, Lettuce.md
     knowledge-vault/Markets/Markets.md, Netherlands.md, India.md
+    knowledge-vault/Concepts/Concepts.md and one note per concept in truth_tags.CONCEPTS
+
+A concept note sits between a topic and its truths (topic -> concept -> truth) and
+shows its truths as a static table: statement, conditions, tier, confidence,
+GRADE certainty and status.
 
 Canon stays in data/knowledge/**; this script only
 rewrites these hub notes.
@@ -20,8 +25,8 @@ import argparse
 import json
 from pathlib import Path
 
-from export_truths_to_vault import domain_folder, load_facts, note_title
-from truth_tags import tags_of
+from export_truths_to_vault import domain_folder, format_certainty, load_facts, note_title
+from truth_tags import CONCEPTS, TOPICS, tags_of
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 VAULT_ROOT = PROJECT_ROOT / "knowledge-vault"
@@ -142,6 +147,78 @@ def render_index(title: str, intro: str, names: list[str], folder: str, other: s
     return "\n".join(lines)
 
 
+def table_cell(value) -> str:
+    if value is None or value == "" or value == {}:
+        return "not recorded"
+    return str(value).replace("|", "/").replace("\n", " ").strip()
+
+
+def conditions_text(fact: dict) -> str:
+    """Qualifiers if recorded, else the fact's context fields."""
+    source = fact.get("qualifiers") or fact.get("context") or {}
+    if not isinstance(source, dict) or not source:
+        return "not recorded"
+    return "; ".join(f"{k.replace('_', ' ')}: {v}" for k, v in source.items() if v not in (None, ""))
+
+
+def concept_facts(facts: list[dict], slug: str) -> list[dict]:
+    hits = [f for f in facts if slug in (tags_of(f).get("concepts") or [])]
+    return sorted(hits, key=lambda f: f.get("fact_id", ""))
+
+
+def render_concept_note(slug: str, name: str, topic: str, facts: list[dict]) -> str:
+    hits = concept_facts(facts, slug)
+    topic_name = TOPICS[topic]
+    lines = header(name)
+    lines += [
+        f"Concept in [[Truths/{topic_name}/{topic_name}|{topic_name}]]. Lists every truth tagged "
+        f"`#concept/{slug}` (canon field `contributes_to.concepts`).",
+        "Values hold only under their conditions; check them before reusing a value.",
+        "",
+        f"## Truths ({len(hits)})",
+        "",
+        "| Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for fact in hits:
+        title = note_title(fact)
+        src = fact.get("source_metadata") or {}
+        lines.append("| " + " | ".join([
+            f"[[Truths/{domain_folder(fact)}/{title}\\|{fact.get('fact_id', '?')}]]",
+            table_cell(fact.get("statement")),
+            table_cell(conditions_text(fact)),
+            table_cell(src.get("source_tier")),
+            table_cell(fact.get("confidence")),
+            format_certainty(fact.get("certainty")),
+            table_cell(status_label(fact)),
+        ]) + " |")
+    other_topics = sorted({main for f in hits for main in [domain_folder(f)] if main != topic_name})
+    lines += ["", "## Related Notes", "", f"- [[Truths/{topic_name}/{topic_name}|{topic_name}]]"]
+    lines += [f"- [[Truths/{t}/{t}|{t}]]" for t in other_topics]
+    lines += ["- [[Concepts/Concepts|Concepts]]", ""]
+    return "\n".join(lines)
+
+
+def render_concept_index(facts: list[dict]) -> str:
+    lines = header("Concepts")
+    lines += [
+        "The middle layer of the vault: topic -> concept -> truth. Each concept gathers the truths that",
+        "answer one question, in a table. Concepts are picked by hand (see [[Project/Vault Structure Decisions|Vault Structure Decisions]]).",
+        "",
+    ]
+    for topic, topic_name in TOPICS.items():
+        names = [(s, n) for s, (n, t) in CONCEPTS.items() if t == topic]
+        if not names:
+            continue
+        lines += [f"## [[Truths/{topic_name}/{topic_name}|{topic_name}]]", ""]
+        for s, n in names:
+            count = len(concept_facts(facts, s))
+            lines.append(f"- [[Concepts/{n}|{n}]] ({count} truth{'' if count == 1 else 's'})")
+        lines.append("")
+    lines += ["## Related Notes", "", "- [[Home|Home]]", "- [[Truths/Truths|Truths]]", ""]
+    return "\n".join(lines)
+
+
 def build_outputs() -> dict[Path, str]:
     facts = [f for f, _ in load_facts()]
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
@@ -160,6 +237,9 @@ def build_outputs() -> dict[Path, str]:
         "Markets",
         "Species/Species|Species",
     )
+    for slug, (name, topic) in CONCEPTS.items():
+        outputs[VAULT_ROOT / "Concepts" / f"{name}.md"] = render_concept_note(slug, name, topic, facts)
+    outputs[VAULT_ROOT / "Concepts" / "Concepts.md"] = render_concept_index(facts)
     return outputs
 
 

@@ -17,12 +17,14 @@ tags:
   - candidate
   - topic/published-systems
   - topic/plants-light
+  - concept/validation-datasets
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
 # VR3_0005
 
-> In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at [[Reference/Explainers/pH|pH]] 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.
+> In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at pH 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.
 
 **Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
@@ -44,6 +46,9 @@ tags:
 - Source gate: conditional (Open-access peer-reviewed, low-impact journal.)
 - Confidence: low. Reason: Large spread (SD 86 percent of the mean); the pH attribution is the authors' view, not a controlled test.
 - Corroboration: single_source; `knaus_appelbaum_palm_2018_aacl`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Validation Datasets|Validation Datasets]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

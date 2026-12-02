@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/plants-light
+  - concept/daylight-dli
   - species/basil
 ---
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (Peer-reviewed (HortScience).)
 - Confidence: medium. Reason: Read from the abstract only; direction corroborated by Walters 2023, Litvin and Currey 2017, Walters and Currey 2015.
 - Corroboration: corroborated; `dou_2018`, `walters_tarr_lopez_2023`, `litvin_currey_2017_ashs`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Daylight and DLI|Daylight and DLI]]
 - [[Species/Basil|Basil]]

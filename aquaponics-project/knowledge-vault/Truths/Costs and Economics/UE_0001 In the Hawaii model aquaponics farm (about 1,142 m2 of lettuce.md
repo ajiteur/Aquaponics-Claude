@@ -16,6 +16,7 @@ tags:
   - operations
   - candidate
   - topic/costs-economics
+  - concept/labour
   - species/lettuce
 ---
 
@@ -44,6 +45,9 @@ tags:
 - Source gate: trusted (university_regional_aquaculture_center_report)
 - Confidence: medium. Reason: Itemised task table for a representative farm built from a survey of operating farms; a model, not one farm's records.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Labour cost line reproduces from hours x wage x 1.40 fringe; labour share agrees with SRAC 5006.
 
 ## Approval
@@ -53,4 +57,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Labour|Labour]]
 - [[Species/Lettuce|Lettuce]]

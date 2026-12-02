@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/components-design
   - topic/costs-economics
+  - concept/greenhouse-structures
+  - concept/capital-costs
   - market/netherlands
 ---
 
@@ -44,6 +46,9 @@ tags:
 - Source gate: conditional (research_note_using_builder_quotes)
 - Confidence: low. Reason: 2017 prices for large greenhouses; a small farm greenhouse costs more per m2. KWIN 2026 (paid) has current figures.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Greenhouse Structures|Greenhouse Structures]]
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]]
 - [[Markets/Netherlands|Netherlands]]

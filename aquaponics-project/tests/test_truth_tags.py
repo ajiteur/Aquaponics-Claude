@@ -20,6 +20,35 @@ class TruthTagsTests(unittest.TestCase):
         self.assertIn("X: unknown topic 'moon'", problems)
         self.assertIn("X: unknown species 'koi'", problems)
 
+    def test_concept_is_required_and_known(self):
+        base = {"topics": ["ph-alkalinity"], "species": [], "markets": [], "tag_basis": "reviewed"}
+        self.assertIn("X: no concept", truth_tags.tag_problems({"fact_id": "X", "contributes_to": dict(base)}))
+        problems = truth_tags.tag_problems({"fact_id": "X", "contributes_to": dict(base, concepts=["moon-ph"])})
+        self.assertEqual(problems, ["X: unknown concept 'moon-ph'"])
+        self.assertEqual(truth_tags.tag_problems({"fact_id": "X", "contributes_to": dict(base, concepts=["ph-operating-range"])}), [])
+
+    def test_every_concept_has_a_known_topic_and_is_used(self):
+        used = set()
+        for path in truth_tags.fact_files():
+            import json
+            for fact in json.loads(path.read_text(encoding="utf-8")).get("facts", []):
+                used |= set(truth_tags.tags_of(fact).get("concepts") or [])
+        for slug, (_, topic) in truth_tags.CONCEPTS.items():
+            self.assertIn(topic, truth_tags.TOPICS, slug)
+            self.assertIn(slug, used, f"concept {slug} has no truths")
+
+    def test_evidence_fields_are_checked_when_present(self):
+        self.assertEqual(truth_tags.evidence_field_problems({"fact_id": "X"}), [])
+        good = {"fact_id": "X", "rank": "preferred", "qualifiers": {"temperature_c": "26-30"},
+                "certainty": {"level": "moderate", "downgrades": [{"reason": "imprecision", "note": "one trial"}]}}
+        self.assertEqual(truth_tags.evidence_field_problems(good), [])
+        bad = {"fact_id": "X", "rank": "best", "qualifiers": {"colour": "red"},
+               "certainty": {"level": "medium", "downgrades": ["bad_luck"]}}
+        self.assertEqual(len(truth_tags.evidence_field_problems(bad)), 4)
+
+    def test_suggestion_never_guesses_concepts(self):
+        self.assertEqual(truth_tags.suggest_tags({"fact_id": "PHB_0099", "statement": "pH fell."})["concepts"], [])
+
     def test_suggestion_uses_prefix_then_keywords(self):
         tags = truth_tags.suggest_tags({"fact_id": "FISH_0099", "statement": "Tilapia in Karnataka need pH above 6."})
         self.assertEqual(tags["topics"][0], "fish-growth-feed")

@@ -16,6 +16,7 @@ tags:
   - operations
   - accepted
   - topic/components-design
+  - concept/system-sizing
 ---
 
 # CD_0002
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (university_research_station_design_summary)
 - Confidence: medium. Reason: Direct figure; tropical evaporation, so a greenhouse elsewhere may differ.
 - Corroboration: corroborated; `srac_454`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: SRAC 454 says closed aquaponic systems replace under 2% of volume a day.
 
 ## Approval
@@ -51,3 +55,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/System Sizing Ratios|System Sizing Ratios]]

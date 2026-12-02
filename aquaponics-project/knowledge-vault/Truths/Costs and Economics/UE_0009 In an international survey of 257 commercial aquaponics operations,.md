@@ -16,6 +16,7 @@ tags:
   - business
   - accepted
   - topic/costs-economics
+  - concept/farm-economics-evidence
 ---
 
 # UE_0009
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (peer_reviewed_journal_abstract_only_read)
 - Confidence: medium. Reason: Peer-reviewed, but only the abstract was read; associations from a self-selected sample, not causal.
 - Corroboration: corroborated; `engle_2015_srac_5006`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Climate and market-premium findings agree with SRAC 5006 (Engle 2015).
 
 ## Approval
@@ -50,3 +54,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Farm Economics Evidence|Farm Economics Evidence]]

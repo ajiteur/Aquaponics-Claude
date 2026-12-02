@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/fish-growth-feed
+  - concept/feed-conversion
   - species/tilapia
 ---
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (SRAC extension sheets; FAO TP 589.)
 - Confidence: high. Reason: Three Tier 1 sources agree; no size breakdown.
 - Corroboration: corroborated; `srac_454`, `srac_282`, `fao_tp_589`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]]
 - [[Species/Tilapia|Tilapia]]

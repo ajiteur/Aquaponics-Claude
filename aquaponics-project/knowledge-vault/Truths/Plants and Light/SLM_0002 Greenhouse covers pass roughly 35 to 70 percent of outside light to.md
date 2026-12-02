@@ -16,6 +16,7 @@ tags:
   - climate_light
   - candidate
   - topic/plants-light
+  - concept/daylight-dli
 ---
 
 # SLM_0002
@@ -40,6 +41,9 @@ tags:
 - Source gate: conditional (Peer-reviewed but generic; not specific to modern Dutch glass with screens.)
 - Confidence: low. Reason: Two sources from one group agree on the band; no Dutch Venlo measurement was read, and diffuse glass may sit higher.
 - Corroboration: corroborated; `faust_logan_2018_dli_maps`, `runkle_faust_2018_gpn_dli`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Daylight and DLI|Daylight and DLI]]

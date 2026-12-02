@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/published-systems
   - topic/fish-growth-feed
+  - concept/validation-datasets
+  - concept/feed-conversion
   - species/tilapia
 ---
 
@@ -44,6 +46,9 @@ tags:
 - Source gate: conditional (Peer-reviewed, but the fish results table was read through a fetch summary and feed intake is missing.)
 - Confidence: low. Reason: Below the Tier 1 range (1.4 to 1.8) and UVI's 1.71 to 1.92 with no stated reason.
 - Corroboration: conflicting; `khater_2023_sci_rep`, `srac_282`, `fao_tp_589`, `rakocy_2004_tilapia_basil`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Validation Datasets|Validation Datasets]]
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]]
 - [[Species/Tilapia|Tilapia]]

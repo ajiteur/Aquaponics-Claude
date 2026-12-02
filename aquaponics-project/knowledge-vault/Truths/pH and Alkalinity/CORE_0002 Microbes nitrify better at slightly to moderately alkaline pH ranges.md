@@ -17,11 +17,13 @@ tags:
   - accepted
   - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - concept/ph-operating-range
+  - concept/nitrification
 ---
 
 # CORE_0002
 
-> Microbes nitrify better at slightly to moderately alkaline [[Reference/Explainers/pH|pH]] ranges.
+> Microbes nitrify better at slightly to moderately alkaline pH ranges.
 
 ## Source
 
@@ -35,6 +37,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; SRAC 454 (NITR_0004: nitrification best from pH 7.0 up) and Tyson 2008 (PHB_0006) agree.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`, `tyson_2008_hortscience_43_719`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim); canon truth PHB_0006 (Tyson 2008: nitrification about four times faster at pH 8 than pH 6).
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
@@ -47,3 +52,5 @@ tags:
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/pH Operating Range|pH Operating Range]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

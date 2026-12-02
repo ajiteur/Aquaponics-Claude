@@ -16,6 +16,7 @@ tags:
   - environment
   - candidate
   - topic/ph-alkalinity
+  - concept/source-water-alkalinity
   - market/india
 ---
 
@@ -43,6 +44,9 @@ tags:
 - Source gate: conditional (Peer-reviewed, but each city is one study and well water varies widely.)
 - Confidence: low. Reason: Wide ranges, one study per place, and Bengaluru's basis (HCO3 or CaCO3) is unclear; test on site.
 - Corroboration: single_source; `gulgundi_shetty_2018_applied_water_science`, `krishnakumar_2015_applied_water_science`, `subba_rao_2018_applied_water_science`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,4 +55,5 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Source Water Alkalinity|Source Water Alkalinity]]
 - [[Markets/India|India]]

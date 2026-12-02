@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/plants-light
   - topic/nitrogen-cycle
+  - concept/plant-nitrogen-uptake
   - species/basil
 ---
 
@@ -44,6 +45,9 @@ tags:
 - Source gate: trusted (source level E3; inferred (arithmetic on printed fresh and dry mass); context partial)
 - Confidence: medium. Reason: Printed values from a peer-reviewed two-run study; the percentage is our arithmetic. Indoor plants at 21 C were about 9 percent.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +57,5 @@ tags:
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]]
 - [[Species/Basil|Basil]]

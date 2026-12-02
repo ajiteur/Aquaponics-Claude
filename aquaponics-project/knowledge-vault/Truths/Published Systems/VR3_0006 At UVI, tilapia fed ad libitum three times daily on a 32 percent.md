@@ -17,6 +17,8 @@ tags:
   - accepted
   - topic/published-systems
   - topic/fish-growth-feed
+  - concept/validation-datasets
+  - concept/feed-conversion
   - species/tilapia
 ---
 
@@ -42,6 +44,9 @@ tags:
 - Source gate: trusted (UVI research report.)
 - Confidence: high. Reason: Measured over six harvests; matches SRAC 454's 'usual' 1.7 and the SRAC 282 and FAO 589 range of 1.4 to 1.8.
 - Corroboration: corroborated; `rakocy_2004_tilapia_basil`, `srac_454`, `srac_282`, `fao_tp_589`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +58,6 @@ tags:
 
 - [[Truths/Published Systems/Published Systems|Published Systems]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Validation Datasets|Validation Datasets]]
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]]
 - [[Species/Tilapia|Tilapia]]

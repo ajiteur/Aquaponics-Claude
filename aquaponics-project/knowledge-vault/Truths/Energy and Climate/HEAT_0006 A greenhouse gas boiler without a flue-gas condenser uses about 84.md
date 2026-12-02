@@ -16,6 +16,7 @@ tags:
   - environment
   - candidate
   - topic/energy-climate
+  - concept/heating-systems
   - market/netherlands
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (LEI/WUR report from 1999.)
 - Confidence: low. Reason: Single source, over 25 years old.
 - Corroboration: single_source; `lei_1999_2_99_02`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Heating Systems|Heating Systems]]
 - [[Markets/Netherlands|Netherlands]]

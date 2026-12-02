@@ -16,6 +16,7 @@ tags:
   - biology
   - candidate
   - topic/plants-light
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
@@ -43,6 +44,9 @@ tags:
 - Source gate: trusted (Peer-reviewed (Plants 12:1355).)
 - Confidence: low. Reason: Per-plant values read from Table 1; the 20 plants/m2 density came from a page summary, not verbatim; table means and abstract disagree slightly (41.7 vs 38.4 g); heavy shade, so light-limited.
 - Corroboration: single_source; `modarelli_2023_plants`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,4 +55,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

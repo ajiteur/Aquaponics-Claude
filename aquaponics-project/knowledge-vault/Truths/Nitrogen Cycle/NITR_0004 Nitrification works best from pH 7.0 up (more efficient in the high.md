@@ -17,11 +17,12 @@ tags:
   - accepted
   - topic/nitrogen-cycle
   - topic/ph-alkalinity
+  - concept/nitrification
 ---
 
 # NITR_0004
 
-> Nitrification works best from [[Reference/Explainers/pH|pH]] 7.0 up (more efficient in the high 8s) and practically stops below pH 6.0.
+> Nitrification works best from pH 7.0 up (more efficient in the high 8s) and practically stops below pH 6.0.
 
 ## Context
 
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (source level E4; direct_quote and paraphrase; context partial)
 - Confidence: medium. Reason: SRAC 454 and the UVI system page agree on the endpoints; matches existing canon (inhibited at or below pH 6.0).
 - Corroboration: corroborated; `uvi_aquaponic_systems_page`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,3 +54,4 @@ tags:
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

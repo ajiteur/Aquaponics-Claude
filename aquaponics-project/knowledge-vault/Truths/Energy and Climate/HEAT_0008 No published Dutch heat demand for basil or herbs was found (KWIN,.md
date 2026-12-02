@@ -16,6 +16,7 @@ tags:
   - environment
   - candidate
   - topic/energy-climate
+  - concept/greenhouse-heat-demand
   - species/basil
   - market/netherlands
 ---
@@ -43,6 +44,9 @@ tags:
 - Source gate: conditional (Trial report; a climate-cell condition, not a commercial setpoint.)
 - Confidence: medium. Reason: Absence of evidence from a targeted search, not proof none exists.
 - Corroboration: single_source; `delphy_wur_2020_edepot_565382`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,5 +55,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]]
 - [[Species/Basil|Basil]]
 - [[Markets/Netherlands|Netherlands]]

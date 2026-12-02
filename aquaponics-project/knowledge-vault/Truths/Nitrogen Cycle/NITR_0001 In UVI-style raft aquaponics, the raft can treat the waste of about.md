@@ -16,6 +16,7 @@ tags:
   - system_design
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # NITR_0001
@@ -41,6 +42,9 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: Extension fact sheet by UVI's lead researcher. It does not say at what TAN level this applies, or whether plant ammonium uptake is included. Cross-check: Consistent with UVI's statement that the raft gives adequate biofiltration at the design feed ratio; about 10x higher per m2 than trickling-filter and RBC biofilm rates, which are not directly comparable.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,3 +53,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

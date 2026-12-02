@@ -90,6 +90,10 @@ output or explicit reviewed manual input exists.
 
 The older ChatGPT / Codex / Pro split is historical.
 
+## Vault structure
+
+Before changing how the vault is organised (folders, tags, concepts, exporters, graph settings), read [[Project/Vault Structure Decisions|Vault Structure Decisions]] and the [[Project/Decisions Log|Decisions Log]], then add an entry to the record afterwards.
+
 ## Reminder
 
 This Obsidian note is not the source of truth.

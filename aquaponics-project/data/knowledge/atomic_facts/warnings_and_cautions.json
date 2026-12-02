@@ -50,6 +50,9 @@
         "topics": [
           "system-basics"
         ],
+        "concepts": [
+          "aquaponics-principles"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -101,6 +104,9 @@
           "nitrogen-cycle",
           "ph-alkalinity"
         ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -151,6 +157,9 @@
         "topics": [
           "nitrogen-cycle",
           "ph-alkalinity"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
         ],
         "species": [],
         "markets": [],

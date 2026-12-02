@@ -46,6 +46,9 @@
         "topics": [
           "ph-alkalinity"
         ],
+        "concepts": [
+          "base-dosing"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -96,6 +99,9 @@
       "contributes_to": {
         "topics": [
           "ph-alkalinity"
+        ],
+        "concepts": [
+          "base-dosing"
         ],
         "species": [],
         "markets": [],

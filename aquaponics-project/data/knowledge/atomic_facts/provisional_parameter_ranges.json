@@ -46,6 +46,9 @@
         "topics": [
           "ph-alkalinity"
         ],
+        "concepts": [
+          "ph-operating-range"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -96,6 +99,9 @@
         "topics": [
           "ph-alkalinity"
         ],
+        "concepts": [
+          "ph-operating-range"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -143,6 +149,9 @@
       "contributes_to": {
         "topics": [
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
         ],
         "species": [],
         "markets": [],
@@ -193,6 +202,9 @@
           "ph-alkalinity",
           "plants-light"
         ],
+        "concepts": [
+          "ph-nutrient-availability"
+        ],
         "species": [],
         "markets": [],
         "tag_basis": "reviewed",
@@ -241,6 +253,9 @@
         "topics": [
           "ph-alkalinity",
           "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ph-operating-range"
         ],
         "species": [],
         "markets": [],

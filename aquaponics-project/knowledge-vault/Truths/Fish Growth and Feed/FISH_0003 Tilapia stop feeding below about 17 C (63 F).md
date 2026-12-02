@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/fish-growth-feed
+  - concept/fish-temperature-response
   - species/tilapia
 ---
 
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (SRAC 283 and FAO TP 589.)
 - Confidence: high. Reason: Two Tier 1 sources agree (17.2 and 17 C); a pond bioenergetic model uses 18.7 C.
 - Corroboration: corroborated; `srac_283`, `fao_tp_589`, `fao_w5268e`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,4 +53,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Species/Tilapia|Tilapia]]
