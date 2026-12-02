@@ -41,8 +41,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
-- [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (provisional)
-- [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C]] (provisional)
+- [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest|OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest]] (provisional)
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
 
@@ -62,7 +62,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/OWQ_0011 Nile tilapia oxygen consumption measured at 20, 25 and 30 C fell with|OWQ_0011 Nile tilapia oxygen consumption measured at 20, 25 and 30 C fell with]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0021 Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60|OWQ_0021 Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0024 Fish-culture guidance keeps suspended solids at or below about 15-40|OWQ_0024 Fish-culture guidance keeps suspended solids at or below about 15-40]] (provisional)
-- [[Truths/Oxygen and Water Quality/OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,|OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,]] (provisional)
+- [[Truths/Oxygen and Water Quality/OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,|OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C|OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C]] (provisional)
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about]] (provisional)
 

@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_283"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/fish-temperature-response
@@ -25,8 +25,6 @@ tags:
 # OWQ_0037
 
 > Nile tilapia grow best at about 27-32 C: SRAC 283 gives 29.4-31.1 C with growth about three times that at 22 C, the FAO bioenergetic model has its feeding optimum at 32.4 C (lower limit 18.7, upper 39.7 C), and a 26/28/30 C trial grew fish best at 30 C.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 014 B1: accepted as a truth
+- Record: Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)
 
 ## Contributes to
 

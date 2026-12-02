@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Approval Batch 014 and the base-unit focus
+
+- **Approve Batch 014 as recommended.** Accepted: OWQ_0034, 0036, 0037, 0040 (B1); the other 15 water temperature truths stay candidates (B2); GRADE certainty as recorded (B3). Decided by Ajit.
+- **Focus on a working base aquaponics unit first, and add factors slowly; it only counts if the base unit's economics break even or make a profit.** Land prices, power-cut frequency and state subsidy tables wait until a prototype of the whole system exists. Decided by Ajit.
+- **No lettuce warm-water yield penalty. Instead, list the problems warm water causes, the counter-measures for each, short-, medium- and long-term solutions with time frames, weighed by cost.** Asked by Ajit.
+
 ## 2026-12-02: Water temperature ranges
 
 - **Record temperature bands per species as truths and a hand-written summary ([[Project/Water Temperature Targets|Water Temperature Targets]]), without changing the simulation.** Why: the fish model already has a sourced temperature response; a lettuce warm-water penalty and cooling energy need more evidence and Ajit's choice (Batch 014 C). Proposed by Claude.

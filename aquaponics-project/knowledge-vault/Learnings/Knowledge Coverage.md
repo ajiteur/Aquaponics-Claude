@@ -19,9 +19,9 @@ Where the 190 truths sit, so you can see which areas are growing and which are t
 |---|---|---|---|---|
 | [[Truths/Nitrogen Cycle/Nitrogen Cycle\|Nitrogen Cycle]] | 39 | 52 | 30 | 17 |
 | [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 29 | 40 | 21 | 11 |
-| [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 20 | 46 | 11 | 14 |
-| [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 17 | 29 | 14 | 5 |
-| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 27 | 42 | 15 | 22 |
+| [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 20 | 46 | 15 | 14 |
+| [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 17 | 29 | 17 | 5 |
+| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 27 | 42 | 16 | 22 |
 | [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 20 | 28 | 9 | 17 |
 | [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 11 | 15 | 5 | 7 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 14 | 22 | 4 | 13 |
@@ -68,8 +68,8 @@ Where the 190 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Basil Yield and Harvest\|Basil Yield and Harvest]] | Plants and Light | 10 | 6 |
 | [[Concepts/pH Operating Range\|pH Operating Range]] | pH and Alkalinity | 10 | 1 |
 | [[Concepts/Ammonia Toxicity (NH3 and TAN)\|Ammonia Toxicity (NH3 and TAN)]] | Nitrogen Cycle | 11 | 10 |
-| [[Concepts/Fish Growth and Temperature\|Fish Growth and Temperature]] | Fish Growth and Feed | 12 | 4 |
-| [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 15 | 1 |
+| [[Concepts/Fish Growth and Temperature\|Fish Growth and Temperature]] | Fish Growth and Feed | 12 | 7 |
+| [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 15 | 5 |
 | [[Concepts/Nitrification Rate and Biofilter Sizing\|Nitrification Rate and Biofilter Sizing]] | Nitrogen Cycle | 18 | 8 |
 
 ## Species and markets

@@ -12,7 +12,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]]
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]]
 
-## Accepted truths (11)
+## Accepted truths (12)
 
 - [[Truths/Plants and Light/BYR_0001 In a floating-raft greenhouse trial, basil at 317 plants per m2|BYR_0001]]: In a floating-raft greenhouse trial, basil at 317 plants/m2 yielded 4.81 kg/m2 against 3.66 kg/m2 at 159 plants/m2 (about 15 vs 23 g per plant).
 - [[Truths/Plants and Light/BYR_0002 Basil shoot fresh weight rose 54, 79 and 78 percent at daily light|BYR_0002]]: Basil shoot fresh weight rose 54, 79 and 78 percent at daily light integrals of 12.9, 16.5 and 17.8 mol/m2/d compared with 9.3, levelling off near 16.5; the authors suggest 12.9 for commercial production.
@@ -24,16 +24,16 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Plants and Light/CROP_0005 UVI authors observed that a higher basil planting density than 8|CROP_0005]]: UVI authors observed that a higher basil planting density than 8 plants/m2 could be used in raft culture, but did not test one.
 - [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's|CROP_0006]]: At UVI, batch basil production was not sustainable with the system's fish output: nutrient deficiencies would make much of the harvest unmarketable.
 - [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of|CROP_0007]]: UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of plant growing area in the two basil trials.
+- [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040]]: In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C gave much better growth and fewer plant deaths than roots at ambient 23-40 C; roots at 15-25 C gave plants at least four times heavier than roots at 26-41 C.
 - [[Truths/Plants and Light/SLM_0001 Daily global solar radiation converts to a PAR daily light integral|SLM_0001]]: Daily global solar radiation converts to a PAR daily light integral at about 2.02 mol per MJ (45 percent of the solar spectrum in 400 to 700 nm at 4.484 umol/J, used for the 2018 US DLI maps); the older factor it replaced (42.9 percent at 4.57 umol/J) gives about 1.96 mol per MJ.
 
-## Candidate truths (16)
+## Candidate truths (15)
 
 - [[Truths/Plants and Light/BYR_0003 Basil fresh mass is far lower at a DLI of about 5.5 than at about 13|BYR_0003]]: Basil fresh mass is far lower at a DLI of about 5.5 than at about 13 mol/m2/d (fitted model about 6 g vs 31 g per plant at 23 C), and higher temperature helps more at higher light.
 - [[Truths/Plants and Light/BYR_0004 In a floating-raft trial at 20 plants per m2, basil cut twice (35 and|BYR_0004]]: In a floating-raft trial at 20 plants/m2, basil cut twice (35 and 79 days after planting) gave about 32 to 44 g fresh mass per plant per cut in aquaponics and about 38 g in hydroponics, i.e. roughly 0.65 to 0.89 kg/m2 per cut (our arithmetic).
 - [[Truths/Plants and Light/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007]]: Fresh basil shoots grown in a warm greenhouse were about 11 percent dry matter.
 - [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008]]: Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass; N-limited greenhouse basil measured 2.2 to 2.9 percent.
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039]]: Lettuce in floating rafts grew best with 24 C pond water and 24 C air among 17, 24 and 31 C water treatments, and 24 C water still gave market-quality heads at 31/26 C day/night air.
-- [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040]]: In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C gave much better growth and fewer plant deaths than roots at ambient 23-40 C; roots at 15-25 C gave plants at least four times heavier than roots at 26-41 C.
 - [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041]]: In an LED plant factory with NFT, warming the water 3 C above air raised leaf lettuce shoot dry weight by 14-31 percent, with the best result at 27 C air and about 30 C water.
 - [[Truths/Plants and Light/OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root|OWQ_0042]]: Pythium aphanidermatum rots roots severely in hydroponics at root temperatures of about 23-27 C and above, while Pythium dissotocum also attacks in cool water.
 - [[Truths/Plants and Light/OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO|OWQ_0043]]: Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO aquaponics manual); bolting resistance varies widely by lettuce variety, from 0 percent to more than 50 percent in one field trial.

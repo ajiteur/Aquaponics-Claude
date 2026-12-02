@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_283"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/fish-temperature-response
@@ -25,8 +25,6 @@ tags:
 # OWQ_0036
 
 > Nile tilapia stop feeding below about 17.2 C and feed less with more disease at 10-16 C; the FAO bioenergetic model puts feeding at about 1 percent of maximum at 18.7 C, and tilapia do not spawn below 20 C.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 014 B1: accepted as a truth
+- Record: Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)
 
 ## Contributes to
 

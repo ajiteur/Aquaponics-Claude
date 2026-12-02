@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Oxygen and Water Quality"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_nile_tilapia_fact_sheet_rakocy"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - concept/water-temperature-limits
@@ -25,8 +25,6 @@ tags:
 # OWQ_0034
 
 > Nile tilapia die in cold water at about 10-12 C: FAO gives 11-12 C, SRAC 282 about 10 C, and a cold-tolerance trial found mean temperature at death of 10.1 and 9.0 C (range 13.6 down to 7.5 C), with fish under 5 g dying first.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 014 B1: accepted as a truth
+- Record: Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)
 
 ## Contributes to
 

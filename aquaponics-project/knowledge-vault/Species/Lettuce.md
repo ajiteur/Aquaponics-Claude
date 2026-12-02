@@ -37,7 +37,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
-- [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (provisional)
+- [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air]] (provisional)
 - [[Truths/Plants and Light/OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root|OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root]] (provisional)
 - [[Truths/Plants and Light/OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO|OWQ_0043 Leafy greens bolt at 26 C and above and grow best at 14-20 C (FAO]] (provisional)

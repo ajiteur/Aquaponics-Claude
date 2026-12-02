@@ -11,7 +11,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]]
 
-## Accepted truths (9)
+## Accepted truths (11)
 
 - [[Truths/Fish Growth and Feed/FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's|FISH_0001]]: Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's aquaponic Nile tilapia averaged 1.7.
 - [[Truths/Fish Growth and Feed/FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20|FISH_0002]]: Suggested tank-culture feeding rates for tilapia fall from 15-20 percent of body weight a day for fry under 0.5 g to 3-5 percent at 18-75 g and 1.5-3 percent from 75 g to market size.
@@ -22,15 +22,15 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Fish Growth and Feed/FISH_0009 Nile tilapia (three strains, 1.4 to 1.9 g start, 120 days) grew with|FISH_0009]]: Nile tilapia (three strains, 1.4 to 1.9 g start, 120 days) grew with an exponential rate constant of 0.0259 to 0.0285 per day at 22 C, against 0.0390 to 0.0419 at 28 C and 0.0374 to 0.0431 at 30 C.
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012]]: Feed conversion of Nile tilapia improves as intake rises from restricted rations: in Konnert 2022 (63 g start, 27.6 C) FCR fell linearly with digestible protein intake, and in Schrama 2012 the 80 percent of satiation ration converted better than the 30 percent ration (FGR 0.83 vs 0.99 and 0.91 vs 1.16).
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032]]: Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture.
+- [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036]]: Nile tilapia stop feeding below about 17.2 C and feed less with more disease at 10-16 C; the FAO bioenergetic model puts feeding at about 1 percent of maximum at 18.7 C, and tilapia do not spawn below 20 C.
+- [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037]]: Nile tilapia grow best at about 27-32 C: SRAC 283 gives 29.4-31.1 C with growth about three times that at 22 C, the FAO bioenergetic model has its feeding optimum at 32.4 C (lower limit 18.7, upper 39.7 C), and a 26/28/30 C trial grew fish best at 30 C.
 
-## Candidate truths (8)
+## Candidate truths (6)
 
 - [[Truths/Fish Growth and Feed/FISH_0005 Optimum tilapia growth temperature is reported as 27 to 29 C (SRAC|FISH_0005]]: Optimum tilapia growth temperature is reported as 27 to 29 C (SRAC 282), 27 to 30 C (FAO TP 589) and 29 to 31 C (SRAC 283); acceptable growth 25 to 32 C.
 - [[Truths/Fish Growth and Feed/FISH_0008 No thermal growth coefficient or specific growth rate for Nile|FISH_0008]]: No thermal growth coefficient or specific growth rate for Nile tilapia, and no FCR by fish size, was found in Tier 1 or 2 sources that could be opened.
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010]]: In the FAO bioenergetic growth model for Nile tilapia, growth is food assimilated for growth (b(1 - a) = 0.7108 x 0.9441) minus fasting catabolism; temperature scales food consumption and catabolism (catabolism rises by exp(0.0288 per C)), not the conversion terms b and a.
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011]]: Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80 percent of satiation needed about 1.1 to 1.7 g feed per kg^0.8 body weight per day just for upkeep (our arithmetic on Table 2); maintenance energy was 56 to 62 kJ ME per kg^0.8 per day at 28 C.
-- [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036]]: Nile tilapia stop feeding below about 17.2 C and feed less with more disease at 10-16 C; the FAO bioenergetic model puts feeding at about 1 percent of maximum at 18.7 C, and tilapia do not spawn below 20 C.
-- [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037]]: Nile tilapia grow best at about 27-32 C: SRAC 283 gives 29.4-31.1 C with growth about three times that at 22 C, the FAO bioenergetic model has its feeding optimum at 32.4 C (lower limit 18.7, upper 39.7 C), and a 26/28/30 C trial grew fish best at 30 C.
 - [[Truths/Fish Growth and Feed/OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest|OWQ_0038]]: In Streptococcus agalactiae challenges, tilapia mortality was highest at 33 C, then 30 C, with most fish at 25 C surviving; another challenge found the highest mortality at both 24 and 32 C, and cold-water diseases (columnaris, lymphocystis, haemorrhagic septicaemia) occur mostly below 20 C.
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008]]: Studies disagree on how tilapia FCR changes below the growth optimum: Azaza et al. 2008 found FCR best at 26 and 30 C (vs 22 and 34 C), Mirea 2013 found FCR rising with temperature from 20 to 30 C, and Workagegn 2014 found feed use worst at 24 C (of 24 to 34 C).
 

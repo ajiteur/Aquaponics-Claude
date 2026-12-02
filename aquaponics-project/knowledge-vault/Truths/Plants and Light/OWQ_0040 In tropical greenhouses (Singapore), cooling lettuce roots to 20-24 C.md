@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Plants and Light"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "choong_2016_front_physiol_7_405"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/plants-light
   - topic/oxygen-water-quality
   - concept/water-temperature-limits
@@ -24,8 +24,6 @@ tags:
 # OWQ_0040
 
 > In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C gave much better growth and fewer plant deaths than roots at ambient 23-40 C; roots at 15-25 C gave plants at least four times heavier than roots at 26-41 C.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 014 B1: accepted as a truth
+- Record: Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)
 
 ## Contributes to
 

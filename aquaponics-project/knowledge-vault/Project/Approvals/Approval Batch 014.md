@@ -1,6 +1,6 @@
 # Approval Batch 014
 
-Status: open, waiting for Ajit. Opened 2026-12-02 against `main` after PR #63, for the water temperature research Ajit asked for after Batch 013 (best growth and survival ranges for tilapia, lettuce and basil, how to reach them, how to measure them). Nothing here is applied until Ajit answers, and nothing changes the simulation.
+Status: approved as recommended by Ajit on 2026-12-02 (17:28 Europe/Amsterdam, "approve batch 014 as recommended"). Applied: 4 truths accepted (B1), 15 stay candidates (B2), GRADE certainty approved for all 19 (B3). Opened 2026-12-02 against `main` after PR #63, for the water temperature research Ajit asked for after Batch 013 (best growth and survival ranges for tilapia, lettuce and basil, how to reach them, how to measure them). Nothing here changes the simulation.
 
 Evidence: `data/sources/research_reports/markdown/Aquaponics water temperature ranges.md` and 3 research notes. Summary: [[Project/Water Temperature Targets|Water Temperature Targets]].
 
@@ -18,7 +18,10 @@ Evidence: `data/sources/research_reports/markdown/Aquaponics water temperature r
 | B2 | Keep the other 15 as candidates (heat limits, disease bands, lettuce and basil single studies, heating and cooling cases, sensor specs) | **Keep.** Single source, abstracts, trade articles or conflicting results; usable as labelled ranges. |
 | B3 | GRADE certainty for the 19 as recorded | **Approve.** |
 
-## C. Questions for Ajit (not blocking)
+## C. Questions for Ajit (answered 2026-12-02)
+
+Ajit does not want a lettuce yield penalty. He asked instead for the issues warm water will cause, what counters each one, short-, medium- and long-term solutions with time frames, weighed by cost, since the base unit has to break even or make a profit first. He also asked which temperature probe to use and what it costs (follow-up research in the same PR).
+
 
 - Lettuce in Karnataka would need root-zone cooling. Should the simulation get a lettuce growth penalty for warm water (from OWQ_0039 and OWQ_0040) next, or stay with basil as the Indian crop for now?
 
