@@ -16,6 +16,8 @@ tags:
   - biology
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrate-removal
+  - concept/plant-nitrogen-uptake
   - species/tilapia
   - species/basil
   - species/lettuce
@@ -44,6 +46,9 @@ tags:
 - Source gate: trusted (E3 peer-reviewed journal with DOI; abstract only, read via FAO AGRIS.)
 - Confidence: medium. Reason: Peer-reviewed mass balance, but only the abstract was read and ranges span three crops. Scale and feed rate not known.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -52,6 +57,8 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrate Removal|Nitrate Removal]]
+- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]]
 - [[Species/Tilapia|Tilapia]]
 - [[Species/Basil|Basil]]
 - [[Species/Lettuce|Lettuce]]

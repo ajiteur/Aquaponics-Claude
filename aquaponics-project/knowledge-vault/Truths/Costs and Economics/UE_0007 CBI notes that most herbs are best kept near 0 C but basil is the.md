@@ -16,6 +16,7 @@ tags:
   - operations
   - accepted
   - topic/costs-economics
+  - concept/market-prices
   - species/basil
 ---
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: trusted (government_backed_market_study_qualitative_guidance)
 - Confidence: medium. Reason: Qualitative market guidance from a government-backed study.
 - Corroboration: corroborated; `research_pack_first_slice_basil_wholesale_economics (UC Davis, Rutgers)`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Storage temperature agrees with UC Davis and Rutgers guidance cited in the research pack.
 
 ## Approval
@@ -51,4 +55,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Market Prices|Market Prices]]
 - [[Species/Basil|Basil]]

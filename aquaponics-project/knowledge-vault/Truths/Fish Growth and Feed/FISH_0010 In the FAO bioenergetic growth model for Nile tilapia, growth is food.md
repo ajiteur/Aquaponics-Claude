@@ -16,6 +16,8 @@ tags:
   - biology
   - candidate
   - topic/fish-growth-feed
+  - concept/fish-feeding-ration
+  - concept/fish-temperature-response
   - species/tilapia
 ---
 
@@ -42,6 +44,9 @@ tags:
 - Source gate: trusted (FAO technical paper; model by Bolte, Nath and Ernst 1995.)
 - Confidence: medium. Reason: Published model parameters read from the FAO page (equation images unreadable, terms quoted in text). Pond-calibrated; the structure (temperature on intake and upkeep) agrees with Mirea 2013 and Hamed 2024 on conversion, but Workagegn 2014 and Azaza 2008 disagree.
 - Corroboration: conflicting; `fao_w5268e_annex3`, `mirea_2013`, `hamed_2024_bmc_vet_res`, `workagegn_2014`, `azaza_2008`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +55,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Species/Tilapia|Tilapia]]

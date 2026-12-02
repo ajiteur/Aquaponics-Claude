@@ -16,6 +16,7 @@ tags:
   - environment
   - candidate
   - topic/energy-climate
+  - concept/greenhouse-heat-demand
   - market/netherlands
 ---
 
@@ -43,6 +44,9 @@ tags:
 - Source gate: conditional (Modelled, not measured; consultancy report hosted by WUR.)
 - Confidence: medium. Reason: Stated setpoints and house; not herbs; conflicts with KEMA 2009 (contradiction ticket UQ-012).
 - Corroboration: conflicting; `kema_2012_edepot_289335`, `kema_2009_edepot_289333`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,4 +55,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]]
 - [[Markets/Netherlands|Netherlands]]

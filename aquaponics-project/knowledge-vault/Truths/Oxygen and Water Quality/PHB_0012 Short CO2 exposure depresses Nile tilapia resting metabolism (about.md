@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/oxygen-water-quality
   - topic/fish-growth-feed
+  - concept/dissolved-co2
   - species/tilapia
 ---
 
@@ -44,6 +45,9 @@ tags:
 - Source gate: trusted (Peer-reviewed physiology study.)
 - Confidence: medium. Reason: Lab respirometry only; growth effects not measured.
 - Corroboration: single_source; `hamad_2024_aquaculture_590_741038`, `srac_452`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -53,4 +57,5 @@ tags:
 
 - [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Dissolved CO2|Dissolved CO2]]
 - [[Species/Tilapia|Tilapia]]

@@ -3,6 +3,7 @@
 ## Start here
 
 - [[Project/Project|Project]]: rules, status, decisions
+- [[Concepts/Concepts|Concepts]]: one note per question (topic, then concept, then truths), each with a table of its truths
 - [[Truths/Truths|Truths]]: evidence-backed facts, one note each, filed by topic
 - [[Species/Species|Species]]: tilapia, basil and lettuce hubs
 - [[Markets/Markets|Markets]]: Netherlands and India hubs
@@ -20,14 +21,15 @@
 - [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - [[Reference/Glossary and Naming Conventions|Glossary and Naming Conventions]]
 - [[Reference/How to Read the Graph|How to Read the Graph]]: colours, clusters and useful filters
+- [[Project/Vault Structure Decisions|Vault Structure Decisions]]: why the vault is built this way, what was tried, and what to change when. Read it before changing the structure.
 - [[Atomic Truths/Atomic Truths|Atomic Truths]]: truths grouped by older source file (the Truths folder is the main view)
 
 ## Notes
 
 - This vault is the reading layer. The JSON files in `data/knowledge/` are the [[Reference/Glossary and Naming Conventions#Canonical|canonical]] source of truth.
-- Truths, Components, Species, Markets, Atomic Truths, Source Register and Open Questions are [[Reference/Glossary and Naming Conventions#Derived|derived]] exports. Don't edit them by hand.
+- Truths, Concepts, Components, Species, Markets, Atomic Truths, Source Register and Open Questions are [[Reference/Glossary and Naming Conventions#Derived|derived]] exports. Don't edit them by hand.
 - Project, Learnings logs and Inbox notes are written by hand.
-- Every truth and findings entry is tagged with the topics, species and markets it contributes to (`src/truth_tags.py`).
+- Every truth and findings entry is tagged with the topics, concepts, species and markets it contributes to (`src/truth_tags.py`).
 - Exports: `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`, `src/export_catalog_to_vault.py`, `src/export_hubs_to_vault.py` and `src/export_obsidian_vault.py` (Atomic Truths). Re-run them after a canon or catalog change.
 
 ## Related Notes

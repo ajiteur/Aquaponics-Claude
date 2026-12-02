@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/costs-economics
   - topic/components-design
+  - concept/capital-costs
+  - concept/fish-production-density
   - species/tilapia
   - market/india
 ---
@@ -45,6 +47,9 @@ tags:
 - Source gate: conditional (official_but_undated_with_arithmetic_errors)
 - Confidence: low. Reason: The model's own numbers disagree (6,000 vs 4,500 fingerlings; feed total vs cost); 2026 listings price feed at Rs 45-47/kg.
 - Corroboration: conflicting; `retail_in_indiamart`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -54,5 +59,7 @@ tags:
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]]
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]]
 - [[Species/Tilapia|Tilapia]]
 - [[Markets/India|India]]

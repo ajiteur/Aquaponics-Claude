@@ -16,6 +16,7 @@ tags:
   - system_design
   - accepted
   - topic/plants-light
+  - concept/planting-density
   - species/basil
 ---
 
@@ -41,6 +42,9 @@ tags:
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
 - Confidence: high. Reason: Primary measurement from the UVI system (Tier 1). The Basil corroboration report and VR3 truths restate the same UVI study, so they are not independent.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -52,4 +56,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Planting Density|Planting Density]]
 - [[Species/Basil|Basil]]

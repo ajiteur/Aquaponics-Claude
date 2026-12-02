@@ -16,6 +16,8 @@ tags:
   - system_design
   - accepted
   - topic/components-design
+  - concept/fish-production-density
+  - concept/system-sizing
   - species/tilapia
 ---
 
@@ -41,6 +43,9 @@ tags:
 - Source gate: trusted (university_research_station_design_summary)
 - Confidence: medium. Reason: Direct figures, arithmetic checks (5,000 / 31.2 = 160); one site, tropical water.
 - Corroboration: corroborated; `ista9_rakocy_commercial_scale_aquaponic_system`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Both UVI design documents give the same numbers.
 
 ## Approval
@@ -52,4 +57,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]]
+- [[Concepts/System Sizing Ratios|System Sizing Ratios]]
 - [[Species/Tilapia|Tilapia]]

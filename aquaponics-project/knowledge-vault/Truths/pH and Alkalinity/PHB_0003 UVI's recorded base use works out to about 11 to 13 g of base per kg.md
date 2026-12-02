@@ -16,6 +16,8 @@ tags:
   - water_chemistry
   - candidate
   - topic/ph-alkalinity
+  - concept/base-dosing
+  - concept/nitrification-acidity
 ---
 
 # PHB_0003
@@ -41,6 +43,9 @@ tags:
 - Source gate: conditional (Derived arithmetic, not a printed value; the explanation is an inference.)
 - Confidence: low. Reason: Our arithmetic; the cause of the gap is not measured.
 - Corroboration: single_source; `rakocy_ista6_uvi_update`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,3 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]]
+- [[Concepts/Acid from Nitrification|Acid from Nitrification]]

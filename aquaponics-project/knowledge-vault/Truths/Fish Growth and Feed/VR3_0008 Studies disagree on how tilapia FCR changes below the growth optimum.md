@@ -16,6 +16,8 @@ tags:
   - biology
   - candidate
   - topic/fish-growth-feed
+  - concept/feed-conversion
+  - concept/fish-temperature-response
   - species/tilapia
 ---
 
@@ -43,6 +45,9 @@ tags:
 - Source gate: conditional (Read through a peer-reviewed review and a Tier 3 trade summary; primary tables not read.)
 - Confidence: low. Reason: No numbers read from the primary papers; the directions conflict.
 - Corroboration: conflicting; `abd_el_hack_2022_ijb`, `azaza_2008`, `mirea_2013`, `workagegn_2014`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,4 +56,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Species/Tilapia|Tilapia]]

@@ -16,6 +16,7 @@ tags:
   - operations
   - accepted
   - topic/nitrogen-cycle
+  - concept/nitrate-removal
 ---
 
 # NITR_0009
@@ -39,6 +40,9 @@ tags:
 - Source gate: conditional (E4 report by the system's developers; read from a third-party copy (tag2grow.org), not UVI-hosted.)
 - Confidence: medium. Reason: Direct number. Undated, and the cause of the loss (evaporation, transpiration, solids discharge) is not stated.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,3 +53,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrate Removal|Nitrate Removal]]

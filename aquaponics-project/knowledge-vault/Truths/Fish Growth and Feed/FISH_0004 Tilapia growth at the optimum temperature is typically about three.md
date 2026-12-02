@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/fish-growth-feed
+  - concept/fish-temperature-response
   - species/tilapia
 ---
 
@@ -39,6 +40,9 @@ tags:
 - Source gate: trusted (SRAC 283.)
 - Confidence: medium. Reason: A 2022 review gives about 30 percent of maximum at 20 to 22 C (secondary citation).
 - Corroboration: corroborated; `srac_283`, `abd_el_hack_2022`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,4 +53,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Species/Tilapia|Tilapia]]

@@ -17,6 +17,8 @@ tags:
   - candidate
   - topic/costs-economics
   - topic/energy-climate
+  - concept/labour
+  - concept/energy-use
 ---
 
 # UE_0003
@@ -43,6 +45,9 @@ tags:
 - Source gate: conditional (draft_case_study_whole_system_figures_only)
 - Confidence: medium. Reason: Operating records of a long-running research system, but a draft case study with whole-system figures only.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Grow area matches Rakocy et al. 2004 (canon CROP_0004).
 
 ## Approval
@@ -53,3 +58,5 @@ tags:
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Labour|Labour]]
+- [[Concepts/Energy Use|Energy Use]]

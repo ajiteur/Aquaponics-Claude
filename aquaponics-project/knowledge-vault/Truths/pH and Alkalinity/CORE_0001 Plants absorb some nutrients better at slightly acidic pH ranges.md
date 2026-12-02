@@ -17,11 +17,12 @@ tags:
   - accepted
   - topic/ph-alkalinity
   - topic/plants-light
+  - concept/ph-nutrient-availability
 ---
 
 # CORE_0001
 
-> Plants absorb some nutrients better at slightly acidic [[Reference/Explainers/pH|pH]] ranges.
+> Plants absorb some nutrients better at slightly acidic pH ranges.
 
 ## Source
 
@@ -35,6 +36,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; e-GRO (Tier 1) says micronutrient availability falls as pH rises, and Nelson and Pade (Tier 3) and the Basil corroboration report (Fe uptake inhibited above pH 6.5) agree. General statement, no pH bounds.
 - Corroboration: corroborated; `uky_egro_managing_micronutrients_hydroponics`, `nelson_pade_ph_blog`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: e-GRO Alert 'Managing micronutrients in hydroponic culture' (University of Kentucky extension), https://greenhousehort.ca.uky.edu/sites/greenhousehort.ca.uky.edu/files/2022-03/Managinf%20Micronutrients%20in%20Hydroponic%20Culture.pdf (read 2026-12-01).
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
@@ -47,3 +51,4 @@ tags:
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]]

@@ -16,6 +16,7 @@ tags:
   - operations
   - candidate
   - topic/ph-alkalinity
+  - concept/base-dosing
 ---
 
 # PROV_GUIDE_0001
@@ -36,6 +37,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; UVI dosed base routinely (PHB_0002), and nitrification consumes alkalinity (PHB_0001).
 - Corroboration: corroborated; `rakocy_ista6_uvi_update`, `ebeling_timmons_bisogni_2006_aquaculture_257_346`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH); canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity).
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
@@ -47,3 +51,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]]

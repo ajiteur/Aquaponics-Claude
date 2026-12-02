@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - accepted
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # NITR_0006
@@ -38,6 +39,9 @@ tags:
 - Source gate: trusted (source level E3; direct_number (abstract only); context partial)
 - Confidence: medium. Reason: Peer-reviewed; only the abstract was read. Losordo et al. 2015 make the same qualitative point.
 - Corroboration: corroborated; `losordo_delong_guerdat_2015_gaa_advocate`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

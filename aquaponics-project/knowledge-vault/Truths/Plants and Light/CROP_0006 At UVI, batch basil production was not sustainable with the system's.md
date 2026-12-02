@@ -17,6 +17,7 @@ tags:
   - accepted
   - topic/plants-light
   - topic/nitrogen-cycle
+  - concept/feed-to-plant-ratio
   - species/basil
 ---
 
@@ -42,6 +43,9 @@ tags:
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
 - Confidence: high. Reason: Author conclusion in one Tier 1 paper; no second source.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -54,4 +58,5 @@ tags:
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]]
 - [[Species/Basil|Basil]]

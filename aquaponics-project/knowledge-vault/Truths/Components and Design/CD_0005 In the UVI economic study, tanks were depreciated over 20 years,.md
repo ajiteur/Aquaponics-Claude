@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/components-design
   - topic/costs-economics
+  - concept/capital-costs
 ---
 
 # CD_0005
@@ -43,6 +44,9 @@ tags:
 - Source gate: trusted (university_extension_case_study)
 - Confidence: medium. Reason: Itemised table, but a draft and depreciation lives are accounting choices, not durability tests.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -52,3 +56,4 @@ tags:
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]]

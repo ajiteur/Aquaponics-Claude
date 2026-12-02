@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/components-design
   - topic/costs-economics
+  - concept/capital-costs
 ---
 
 # CD_0006
@@ -42,6 +43,9 @@ tags:
 - Source gate: conditional (derived_share_from_one_system)
 - Confidence: low. Reason: Derived share; 'other parts' is not itemised.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,3 +55,4 @@ tags:
 
 - [[Truths/Components and Design/Components and Design|Components and Design]]
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]]

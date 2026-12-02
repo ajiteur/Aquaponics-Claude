@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # NITR_0002
@@ -38,6 +39,9 @@ tags:
 - Source gate: trusted (source level E4; direct_quote; context partial)
 - Confidence: medium. Reason: University extension; consistent with UVI's own system page via the Biofilters corroboration report.
 - Corroboration: corroborated; `uvi_aquaponic_systems_page`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -48,3 +52,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

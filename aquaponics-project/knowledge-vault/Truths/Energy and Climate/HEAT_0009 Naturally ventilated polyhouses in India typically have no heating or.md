@@ -16,6 +16,7 @@ tags:
   - environment
   - accepted
   - topic/energy-climate
+  - concept/greenhouse-cooling
   - market/india
 ---
 
@@ -40,6 +41,9 @@ tags:
 - Source gate: conditional (ICAR magazine article; not Karnataka.)
 - Confidence: medium. Reason: Two Indian institutional sources agree; neither is Karnataka.
 - Corroboration: corroborated; `icar_indian_horticulture_singh_2022`, `nabard_kerala_hitech_2015`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +54,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
+- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]]
 - [[Markets/India|India]]

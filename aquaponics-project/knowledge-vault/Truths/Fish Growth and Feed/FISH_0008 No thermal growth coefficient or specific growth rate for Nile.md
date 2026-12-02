@@ -16,6 +16,8 @@ tags:
   - biology
   - candidate
   - topic/fish-growth-feed
+  - concept/fish-temperature-response
+  - concept/feed-conversion
   - species/tilapia
 ---
 
@@ -41,6 +43,9 @@ tags:
 - Source gate: conditional (Absence from a targeted search.)
 - Confidence: medium. Reason: Candidate papers (Azaza et al. 2008) were behind bot checks.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,4 +54,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]]
 - [[Species/Tilapia|Tilapia]]

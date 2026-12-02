@@ -16,6 +16,8 @@ tags:
   - biology
   - accepted
   - topic/fish-growth-feed
+  - concept/fish-production-density
+  - concept/feed-conversion
   - species/tilapia
 ---
 
@@ -40,6 +42,9 @@ tags:
 - Source gate: trusted (UVI developers' measured data.)
 - Confidence: high. Reason: Mean of 20 harvests; reproduced in SRAC 454 Table 1. The 5 t/yr design target is a different figure.
 - Corroboration: corroborated; `uvi_ista6_rakocy_2004`, `srac_454`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -50,4 +55,6 @@ tags:
 ## Contributes to
 
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]]
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]]
 - [[Species/Tilapia|Tilapia]]

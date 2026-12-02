@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Vault concept layer and a record of structural changes
+
+- **Add a concept layer (topic, concept, truth), hide truths in the global graph, and keep canon as the master copy.** Why: the graph was still too busy to navigate, and people look things up by question. A database (SQLite and Datasette) waits until about 5,000 to 10,000 truths. Decided by Ajit.
+- **Keep every structural change and its reasons in [[Project/Vault Structure Decisions|Vault Structure Decisions]], and read it before the next one.** Why: so old mistakes and rejected options are not repeated. Asked by Ajit.
+- **Add qualifiers, rank and GRADE certainty to the canon schema, but fill them only after Ajit approves the mapping in a batch.** Proposed by Claude.
+
 ## 2026-12-02: Which new held-out farms count in the score
 
 - **Score Hadjeb 2026 (low density only) and Solanki 2023 as held out; report Hundley 2018, Espinosa-Moya 2018 and three basil papers without scoring them.** Why: Hundley and Espinosa-Moya print numbers that contradict each other or every Tier 1 FCR source; the basil papers don't measure light, which the basil model needs. Solanki is a fish-only tank trial, labelled as such, because no Indian tilapia aquaponics trial with printed growth was found. Neither shaped the Batch 010 fish model, so both stay held out. Proposed by Claude; approved by Ajit in Approval Batch 011 (2026-12-02, 03:42 Europe/Amsterdam).

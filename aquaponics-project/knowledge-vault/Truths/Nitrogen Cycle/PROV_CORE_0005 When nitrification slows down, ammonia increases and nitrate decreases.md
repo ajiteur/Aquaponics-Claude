@@ -16,6 +16,7 @@ tags:
   - water_chemistry
   - candidate
   - topic/nitrogen-cycle
+  - concept/nitrification
 ---
 
 # PROV_CORE_0005
@@ -36,6 +37,9 @@ tags:
 - Source gate: conditional (source_conditional)
 - Confidence: medium. Reason: Tier 3 source. It follows logically from slower nitrification, but no Tier 1-2 source stating it was read. Confidence lowered from high to medium on 2026-12-01.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
 
@@ -46,3 +50,4 @@ tags:
 ## Contributes to
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]

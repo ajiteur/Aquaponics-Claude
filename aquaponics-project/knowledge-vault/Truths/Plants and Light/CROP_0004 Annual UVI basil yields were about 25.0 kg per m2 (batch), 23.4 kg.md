@@ -16,6 +16,7 @@ tags:
   - biology
   - accepted
   - topic/plants-light
+  - concept/basil-yield-harvest
   - species/basil
 ---
 
@@ -41,6 +42,9 @@ tags:
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
 - Confidence: high. Reason: Primary UVI measurement (Tier 1). SRAC 454 (same research group, separate publication) gives about 11,000 lb basil a year; over UVI's 214 m2 of rafts that is about 23 kg/m2 (our arithmetic), matching the staggered figure.
 - Corroboration: corroborated; `srac_454_rakocy_masser_losordo_aquaponics`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
 - Cross-check: Checked against: SRAC 454, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf (read 2026-12-01; first 40% verbatim).
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
@@ -53,4 +57,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]]
 - [[Species/Basil|Basil]]

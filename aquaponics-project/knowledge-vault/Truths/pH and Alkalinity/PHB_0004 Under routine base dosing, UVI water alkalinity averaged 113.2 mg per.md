@@ -16,11 +16,12 @@ tags:
   - water_chemistry
   - candidate
   - topic/ph-alkalinity
+  - concept/base-dosing
 ---
 
 # PHB_0004
 
-> Under routine base dosing, UVI water alkalinity averaged 113.2 mg/L as CaCO3 (range 65.6 to 206.7) in batch basil and 88.6 (65.6 to 115.6) in staggered basil, with [[Reference/Explainers/pH|pH]] 7.4 and 7.1.
+> Under routine base dosing, UVI water alkalinity averaged 113.2 mg/L as CaCO3 (range 65.6 to 206.7) in batch basil and 88.6 (65.6 to 115.6) in staggered basil, with pH 7.4 and 7.1.
 
 **Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
@@ -41,6 +42,9 @@ tags:
 - Source gate: trusted (Measured means and ranges from the operator.)
 - Confidence: medium. Reason: Measured, but from one system.
 - Corroboration: single_source; `rakocy_ista6_uvi_update`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -49,3 +53,4 @@ tags:
 ## Contributes to
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]]

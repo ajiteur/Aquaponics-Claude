@@ -16,6 +16,7 @@ tags:
   - business
   - candidate
   - topic/costs-economics
+  - concept/market-prices
   - species/lettuce
 ---
 
@@ -43,6 +44,9 @@ tags:
 - Source gate: conditional (official_statistics_but_text_extraction_scrambled_and_unit_not_printed)
 - Confidence: low. Reason: Official realised prices, but the text extraction was column-scrambled and the unit per product is not printed.
 - Corroboration: single_source
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Cross-check: Far below US farm-gate lettuce prices used in Tokunaga et al. and Zappernick et al., as expected for an auction channel.
 
 ## Approval
@@ -52,4 +56,5 @@ tags:
 ## Contributes to
 
 - [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
+- [[Concepts/Market Prices|Market Prices]]
 - [[Species/Lettuce|Lettuce]]

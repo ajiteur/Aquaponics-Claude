@@ -17,11 +17,12 @@ tags:
   - accepted
   - topic/nitrogen-cycle
   - topic/ph-alkalinity
+  - concept/ammonia-toxicity
 ---
 
 # PARAM_0001
 
-> At [[Reference/Explainers/pH|pH]] 7.0 or below, most ammonia is in the non-toxic form NH4+.
+> At pH 7.0 or below, most ammonia is in the non-toxic form NH4+.
 
 ## Source
 
@@ -35,6 +36,9 @@ tags:
 - Source gate: trusted (trusted_source)
 - Confidence: high. Reason: Tier 1 extension; the FA031 table gives about 0.7 percent NH3 at pH 7.0 and 28 C, so over 99 percent is NH4+.
 - Corroboration: corroborated; `uf_ifas_fa031_ammonia_in_aquatic_systems`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 - Why this tier: New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.
 - Cross-check: Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).
 - Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
@@ -47,3 +51,4 @@ tags:
 
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]]

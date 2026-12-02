@@ -17,11 +17,13 @@ tags:
   - candidate
   - topic/ph-alkalinity
   - topic/nitrogen-cycle
+  - concept/ph-operating-range
+  - concept/nitrification
 ---
 
 # PHB_0006
 
-> In perlite biofilters with cucumber, [[Reference/Explainers/TAN|TAN]] removal was 19, 31 and 80 g/m3/day at [[Reference/Explainers/pH|pH]] 6, 7 and 8, so [[Reference/Explainers/Nitrification|nitrification]] ran about four times faster at pH 8 than at pH 6.
+> In perlite biofilters with cucumber, [[Reference/Explainers/TAN|TAN]] removal was 19, 31 and 80 g/m3/day at pH 6, 7 and 8, so [[Reference/Explainers/Nitrification|nitrification]] ran about four times faster at pH 8 than at pH 6.
 
 **Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
@@ -42,6 +44,9 @@ tags:
 - Source gate: conditional (Peer-reviewed, read via abstract record.)
 - Confidence: medium. Reason: Abstract-level read; one system.
 - Corroboration: single_source; `tyson_2008_hortscience_43_719`
+- Certainty (GRADE): not recorded
+- Rank: not recorded
+- Qualifiers: not recorded
 
 ## Approval
 
@@ -51,3 +56,5 @@ tags:
 
 - [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 - [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+- [[Concepts/pH Operating Range|pH Operating Range]]
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]]
