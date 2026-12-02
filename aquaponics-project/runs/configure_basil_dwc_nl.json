@@ -29,7 +29,14 @@
         "climate": "climate_normals_de_bilt_1991_2020",
         "heat_demand": {"setpoint_cases": ["basil_trial_24_night_screen", "basil_preferred_26_night_screen"]},
         "light_limited_yield": true,
-        "ph_base_dosing": true
+        "ph_base_dosing": true,
+        "oxygen_balance": {
+          "_oxygen_balance": "Oxygen demand and aeration kWh (candidate model, Batch 013, scenario estimate). Water temperature is the tilapia growth optimum 27-29 C (SRAC 282), i.e. the water is assumed held there. Netherlands sites lie near sea level (0 m used); candidate site input, Batch 013. DO target 5.0 mg/L (SRAC 282 operating floor). Reported only: set apply_to_aeration_energy true to cost aeration electricity from it.",
+          "water_temp_c": {"low": 27, "high": 29},
+          "elevation_m": 0,
+          "do_target_mg_l": 5.0,
+          "apply_to_aeration_energy": false
+        }
       },
       "labour_regime": "owner_operated_uncosted",
       "_labour_regime": "uvi_whole_system_hired | hawaii_lean_hired | purdue_per_kg_hired | owner_operated_uncosted",

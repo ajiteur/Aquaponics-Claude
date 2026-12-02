@@ -41,6 +41,7 @@ DEFAULT_SPECIES = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
 DEFAULT_LOCATIONS = PROJECT_ROOT / "data" / "scenarios" / "unit_configuration_candidates_v0.json"
 CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
 HEAT_DEMAND_SCRIPT = PROJECT_ROOT / "src" / "heat_demand.py"
+OXYGEN_SCRIPT = PROJECT_ROOT / "src" / "oxygen_aeration.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -199,6 +200,9 @@ class Catalog:
 #   cooling              fan-pad electricity per m2 of structure (heat model's Karnataka record)
 #   light_limited_yield  plant yield x the crop's light factor, from monthly DLI inside the cover
 #   ph_base_dosing       base bought per kg of feed (UQ-019 scenario range) at the base price
+#   oxygen_balance       oxygen demand from feed and aeration kWh from src/oxygen_aeration.py;
+#                        reported beside the aeration parts, or used for their electricity
+#                        when apply_to_aeration_energy is true
 
 def load_module(path: Path, name: str):
     spec = importlib.util.spec_from_file_location(name, path)
@@ -497,7 +501,42 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         else:
             site["ph"] = {"rule": "ph_base_g_per_kg_feed", "open_question": rule.get("open_question")}
             site["notes"].append("pH base: scenario range for UQ-019 (open), from UVI's recorded use to nitrification only.")
+
+    oxy_spec = spec.get("oxygen_balance")
+    if oxy_spec:
+        oxy = oxygen_balance_spec(oxy_spec, site)
+        if oxy is not None:
+            site["oxygen"] = oxy
+            site["notes"].append(
+                "Oxygen balance (candidate, Batch 013): demand = feed x (fish + nitrifier + heterotroph kg O2 per kg feed); aeration kWh = demand / "
+                "(SAE x field factor at the water temperature, elevation and DO target). "
+                + ("Used for the aeration parts' electricity." if oxy["apply_to_aeration_energy"]
+                   else "Reported only; aeration parts keep their rated power x 24 h."))
     return site
+
+
+def oxygen_balance_spec(spec: dict, site: dict) -> dict | None:
+    """Read site_models.oxygen_balance. Water temperature is required; elevation or pressure should be set."""
+    if not isinstance(spec, dict):
+        spec = {}
+    temps = as_range(spec.get("water_temp_c"))
+    if temps is None:
+        site["gaps"].append("oxygen balance not run: set site_models.oxygen_balance.water_temp_c ({low, high})")
+        return None
+    elevation, pressure = spec.get("elevation_m"), spec.get("pressure_atm")
+    if elevation is None and pressure is None:
+        site["gaps"].append("oxygen balance: site elevation not set, so saturation is at sea level "
+                            "(overstates DO headroom at altitude); set site_models.oxygen_balance.elevation_m")
+        elevation = 0.0
+    return {
+        "water_temp_c": {"low": float(temps["low"]), "high": float(temps["high"])},
+        "elevation_m": None if elevation is None else float(elevation),
+        "pressure_atm": None if pressure is None else float(pressure),
+        "do_target_mg_l": float(spec.get("do_target_mg_l", 5.0)),
+        "protein_fraction": spec.get("feed_protein_fraction"),
+        "apply_to_aeration_energy": bool(spec.get("apply_to_aeration_energy", False)),
+        "origin": spec.get("_origin", "build file"),
+    }
 
 
 # --- sizing -----------------------------------------------------------------
@@ -743,6 +782,44 @@ def cost_component(comp: dict, drivers: dict, case: str, power_price: float | No
     return line
 
 
+def apply_oxygen_balance(oxy: dict, drivers: dict, lines: list[dict], case: str, power_price: float | None,
+                         gaps: set) -> None:
+    """Oxygen demand and aeration kWh for this case; optionally replaces the aeration parts' electricity."""
+    if drivers.get("feed_kg_day") is None:
+        gaps.add("oxygen balance: needs feed per day")
+        return
+    om = load_module(OXYGEN_SCRIPT, "oxygen_aeration")
+    res = om.aeration_energy(drivers["feed_kg_day"], oxy["water_temp_c"], oxy["do_target_mg_l"],
+                             elevation_m=oxy["elevation_m"], pressure_atm=oxy["pressure_atm"],
+                             protein_fraction=oxy["protein_fraction"])
+    c = res["cases"][case]
+    drivers["oxygen_demand_kg_day"] = c["o2_demand_kg_day"]
+    drivers["do_saturation_mg_l"] = c["do_saturation_mg_l"]
+    drivers["aeration_field_factor"] = c["field_factor"]
+    kwh_yr = c["kwh_day"] * 365 if c["kwh_day"] is not None else None
+    drivers["aeration_kwh_yr_oxygen_balance"] = kwh_yr
+    if kwh_yr is None:
+        gaps.add("oxygen balance: DO target at or above saturation, so no aerator can hold it (kWh not defined)")
+        return
+    if not oxy["apply_to_aeration_energy"]:
+        return
+    air = [l for l in lines if l["category"] == "aeration"]
+    if not air:
+        gaps.add("oxygen balance: apply_to_aeration_energy is on, but no aeration part is chosen")
+        return
+    # Spread the oxygen-balance kWh over the aeration parts in proportion to their rated kWh
+    # (equal shares when ratings are missing). Raft root-zone air is not in the oxygen budget.
+    rated = [l["electricity_kwh_yr"] or 0.0 for l in air]
+    total_rated = sum(rated)
+    for l, rk in zip(air, rated):
+        share = rk / total_rated if total_rated else 1.0 / len(air)
+        l["electricity_kwh_yr_rated"] = l["electricity_kwh_yr"]
+        l["electricity_kwh_yr"] = r(kwh_yr * share, 1)
+        l["electricity_cost_per_year"] = r(kwh_yr * share * power_price) if power_price is not None else None
+        l["electricity_basis"] = "oxygen balance (site_models.oxygen_balance), candidate Batch 013"
+    gaps.add("oxygen balance: raft root-zone aeration is not in the oxygen budget (no sourced plant-root O2 demand)")
+
+
 def location_running(catalog: Catalog, build: dict) -> dict:
     """Running inputs priced for the build's location (state or city), keyed by input_id."""
     return (catalog.locations.get(build.get("location")) or {}).get("running_inputs") or {}
@@ -834,6 +911,9 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     drivers["critical_load_w"] = critical_w
 
     lines = [cost_component(c, drivers, case, power_price, gaps, build) for c in components]
+    oxy = site.get("oxygen")
+    if oxy is not None:
+        apply_oxygen_balance(oxy, drivers, lines, case, power_price, gaps)
     lamp_kwh_by_month = None
     lit = site.get("lighting")
     if lit is not None:
@@ -1370,6 +1450,15 @@ def summary_lines(result: dict) -> list[str]:
                          f"light factor with lights {fl['low']:.2f}-{fl['high']:.2f}, lit months {g['lit_months']['low']}, "
                          f"lamp heat credit: {g['lamp_heat_credit']}")
             lines.append(f"    caveat: {g['caveat']}")
+        if site.get("oxygen"):
+            o = site["oxygen"]
+            ms = mid["sizing"]
+            lines.append(f"    oxygen balance: water {o['water_temp_c']['low']:g}-{o['water_temp_c']['high']:g} C, DO target "
+                         f"{o['do_target_mg_l']:g} mg/L, elevation {fmt(o['elevation_m'], 0) if o['elevation_m'] is not None else 'n/a'} m; "
+                         f"mid: demand {fmt(ms.get('oxygen_demand_kg_day'), 2)} kg O2/day, saturation "
+                         f"{fmt(ms.get('do_saturation_mg_l'), 2)} mg/L, field factor {fmt(ms.get('aeration_field_factor'), 2)}, "
+                         f"aeration {fmt(ms.get('aeration_kwh_yr_oxygen_balance'), 0)} kWh/yr"
+                         + (" (used)" if o["apply_to_aeration_energy"] else " (reported only)"))
         lines += [f"    note: {n}" for n in site.get("notes", [])]
     flags = result.get("market", {}).get("flags", [])
     if flags:

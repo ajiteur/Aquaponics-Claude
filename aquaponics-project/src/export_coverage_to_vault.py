@@ -37,19 +37,10 @@ THIN_REASONS = {
         "(PROV_GUIDE_0001, PROV_GUIDE_0002, base dosing) sit in provisional_operational_guidance.json. Guidance "
         "found since April (dosing, sizing, feeding) was filed by topic, not in this April file."
     ),
-    "topic:oxygen-water-quality": (
-        "Oxygen knowledge has not been written as truths yet. The tilapia minimum dissolved oxygen (5.0 mg/L, "
-        "SRAC 282, Tier 1) lives in the species evidence profile (data/knowledge/species_evidence/fish/), which "
-        "the vault does not show as truths. There is no aeration or oxygen-transfer model (open question UQ-006), "
-        "and the MVP only reports measured DO as context. The one truth here (PHB_0012, CO2) came from the pH "
-        "research. Worth a research pass: DO, CO2 and solids are core water-quality inputs."
-    ),
-    "concept:dissolved-co2": (
-        "One lab study (PHB_0012), found while researching pH. No CO2 build-up or degassing model exists yet."
-    ),
-    "concept:pumps-aeration": (
-        "Only the UVI pump and blower sizes (CD_0003). Pump and blower prices are in the Component Catalog, not "
-        "truths; aeration energy is open question UQ-006."
+    "concept:water-temperature-limits": (
+        "Two guidance truths (OWQ_0032 tilapia limits, OWQ_0033 aquaponics ranges). No peer-reviewed root-zone "
+        "temperature optimum, Pythium or bolting threshold for lettuce or basil was found in the 2026-12-02 "
+        "oxygen and water quality research; that gap matters most for warm water in South India."
     ),
     "concept:farm-economics-evidence": (
         "Two general findings (UE_0009 survey, UE_0010 SRAC review). Economics is handled as labelled scenario "
