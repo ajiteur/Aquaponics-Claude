@@ -17,6 +17,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 013|Approval Batch 013]]: approved as recommended by Ajit on 2026-12-02
 - [[Project/Approvals/Approval Batch 014|Approval Batch 014]]: approved as recommended by Ajit on 2026-12-02
 - [[Project/Approvals/Approval Batch 015|Approval Batch 015]]: approved as recommended by Ajit on 2026-12-02
+- [[Project/Approvals/Approval Batch 018|Approval Batch 018]]: open, growing methods compared (GM_0001-0010), PR #68
 
 ## Related Notes
 
