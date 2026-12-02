@@ -66,7 +66,7 @@ class CommittedResultTests(unittest.TestCase):
     def test_results_file_is_labelled_and_lists_failures(self):
         results = json.loads(vps.RESULTS_PATH.read_text(encoding="utf-8"))
         self.assertEqual(results["estimate_status"], "scenario_estimate")
-        self.assertEqual(len(results["cases"]), 4)
+        self.assertEqual(len(results["cases"]), 4 + len(vps.FISH_RATION_CASES) + len(vps.BASIL_LIGHT_CASES))
         flagged = [
             f"{c['system_id']}: {m['metric']}"
             for c in results["cases"] for m in c["metrics"] if m["scored"] and m["within_25_percent"] is False
@@ -79,7 +79,7 @@ class CommittedResultTests(unittest.TestCase):
         self.assertEqual(set(splits), {"tuned_against", "held_out"})
         self.assertEqual(sum(v["scored_metric_count"] for v in splits.values()), results["scored_metric_count"])
         self.assertEqual(sum(len(v["failures"]) for v in splits.values()), len(results["failures"]))
-        self.assertEqual(splits["held_out"]["scored_metric_count"], 0)  # until new held-out farms are added
+        self.assertGreater(splits["held_out"]["scored_metric_count"], 0)  # Hadjeb and Solanki (2026-12-01)
 
     def test_subramanian_gain_uses_printed_intake(self):
         data = json.loads(vps.OBS_PATH.read_text(encoding="utf-8"))
@@ -106,6 +106,49 @@ class CommittedResultTests(unittest.TestCase):
             self.assertTrue(m["excluded_reason"])
         self.assertEqual(results["scored_metric_count"],
                          sum(1 for c in results["cases"] for m in c["metrics"] if m["scored"]))
+
+
+class HeldOutWarmClimateAndBasilTests(unittest.TestCase):
+    def setUp(self):
+        data = json.loads(vps.OBS_PATH.read_text(encoding="utf-8"))
+        self.obs = {r["system_id"]: r for r in data["records"]}
+
+    def test_new_cases_are_held_out_with_reliability(self):
+        for key in (*vps.FISH_RATION_CASES, *vps.BASIL_LIGHT_CASES):
+            rec = self.obs[key]
+            self.assertEqual(rec["validation_split"], "held_out", key)
+            self.assertIn(rec["review_metadata"]["corroboration"]["status"], ("corroborated", "single_source", "conflicting"))
+
+    def test_ration_grow_out_legacy_fcr_is_default_at_full_temperature_factor(self):
+        model = vps.fish_growth.load_model()
+        end, fcr = vps.ration_grow_out(20.0, 30, 3.0, 30.0, model, legacy=True)
+        self.assertGreater(end, 20.0)
+        self.assertAlmostEqual(fcr, model["feed_conversion_ratio"]["simulation_default"], places=6)
+        self.assertGreater(vps.ration_grow_out(20.0, 30, 3.0, 30.0, model)[0], 20.0)
+
+    def test_fish_cases_report_the_batch_003_rule_as_sensitivity(self):
+        case = vps.fish_ration_case(self.obs["solanki_2023_rohtak_gift_tilapia_clear_water"])
+        self.assertIn("fish_end_mean_g", case["sensitivity"]["legacy_batch_003_fcr_over_temperature"]["all"])
+
+    def test_hadjeb_scores_only_the_low_density_treatment(self):
+        case = vps.fish_ration_case(self.obs["hadjeb_2026_biskra_tilapia_lettuce_nft"])
+        scored = [m["metric"] for m in case["metrics"] if m["scored"]]
+        self.assertEqual(sorted(scored), ["fcr_d1_5", "fish_end_mean_g_d1_5"])
+
+    def test_unscorable_fish_records_are_reported_only(self):
+        for key in ("hundley_2018_brasilia_tilapia_basil_gravel", "espinosa_moya_2018_irapuato_tilapia_herbs"):
+            case = vps.fish_ration_case(self.obs[key])
+            self.assertTrue(case["metrics"])
+            self.assertFalse(any(m["scored"] for m in case["metrics"]), key)
+
+    def test_basil_light_bands_are_reported_not_scored(self):
+        results = json.loads(vps.RESULTS_PATH.read_text(encoding="utf-8"))
+        bands = results["basil_light_bands"]
+        self.assertEqual(set(bands), {"harika_2023_mumbai_pangasius_basil_nft", "fernandez_cabanas_2020_davis_basil_decoupled"})
+        for band in bands.values():
+            self.assertEqual(band["status"], "reported, not scored")
+        basil_cases = [c for c in results["cases"] if c["system_id"] in vps.BASIL_LIGHT_CASES]
+        self.assertFalse(any(m["scored"] for c in basil_cases for m in c["metrics"]))
 
 
 if __name__ == "__main__":
