@@ -1,6 +1,6 @@
 # Approval Batch 011
 
-Open. When it's ready, reply "approve batch 011 as recommended", or list the item numbers you want changed. Approvals are then recorded next to each value (who, date, scope).
+Status: approved as recommended by Ajit on 2026-12-02 ("Merged and approve batch 011 as recommended", 03:42 Europe/Amsterdam). B1 to B4 are recorded as `scoring_choices_approval_batch_011` in `data/knowledge/validation/published_system_observations.json`; the observations stay candidates.
 
 Opened: 2026-12-02, against `main` after PR #51 (Batch 010 growth model). Covers PR #53 (more held-out farms). Rule used: scoring choices are approved like the Batch 005 ones; observations from papers stay candidates, because they are comparison targets, not inputs.
 

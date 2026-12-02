@@ -4,7 +4,7 @@ Newest first. Each entry gives the decision, why, and who made it.
 
 ## 2026-12-02: Which new held-out farms count in the score
 
-- **Score Hadjeb 2026 (low density only) and Solanki 2023 as held out; report Hundley 2018, Espinosa-Moya 2018 and three basil papers without scoring them.** Why: Hundley and Espinosa-Moya print numbers that contradict each other or every Tier 1 FCR source; the basil papers don't measure light, which the basil model needs. Solanki is a fish-only tank trial, labelled as such, because no Indian tilapia aquaponics trial with printed growth was found. Neither shaped the Batch 010 fish model, so both stay held out. Proposed by Claude, pending Ajit's review (Batch 011).
+- **Score Hadjeb 2026 (low density only) and Solanki 2023 as held out; report Hundley 2018, Espinosa-Moya 2018 and three basil papers without scoring them.** Why: Hundley and Espinosa-Moya print numbers that contradict each other or every Tier 1 FCR source; the basil papers don't measure light, which the basil model needs. Solanki is a fish-only tank trial, labelled as such, because no Indian tilapia aquaponics trial with printed growth was found. Neither shaped the Batch 010 fish model, so both stay held out. Proposed by Claude; approved by Ajit in Approval Batch 011 (2026-12-02, 03:42 Europe/Amsterdam).
 - **Do not change the model for these misses.** Crowding and low oxygen are logged as UQ-022. Proposed by Claude.
 
 ## 2026-12-02: Approval Batch 010

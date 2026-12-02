@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-010 (2026-12-02)
+
+- **Commit:** the merge of PR #54 on `main`, after PRs #50 to #54.
+- **What it holds:** reliability fields on the 47 oldest truths, generated Source Register and open-questions log (Batch 009; CORE_0012 and WARN_0001 back to candidate); the Batch 010 tilapia growth model (cool water lowers appetite, upkeep first, marginal FCR 1.5, approved for scenario use, still a candidate model; FISH_0012 accepted); held-out farms with Batch 011 scoring choices (held out 3 of 4 within 25%, tuned against 13 of 16, scenario estimate, not validated).
+- **Checks:** tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, both vault exports nothing to write, no conflict markers.
+- **Open at this point:** UQ-017, UQ-019, UQ-020, UQ-021 (appetite in cool water), UQ-022 (crowding and low oxygen), basil unchecked out of sample, the phreeqc.dat check, India GST rates, NL fingerling and feed quotes, Karnataka fixed electricity charge, every model still a candidate, and the Telangana rates gap.
+
 ### save-point-009 (2026-12-01)
 
 - **Commit:** `29f6742` on `main` (merge of PR #48), after PRs #46, #47 and #48.
