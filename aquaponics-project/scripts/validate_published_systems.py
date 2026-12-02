@@ -294,7 +294,7 @@ def knaus_case(rec: dict, base: dict) -> dict:
         },
         "metrics": [
             metric("fish_end_biomass_kg", fish["total_biomass_kg"], o["fish_end_biomass_kg"]),
-            metric("fcr", model_fcr, o["fcr"], "model FCR is the sourced 1.7 divided by the temperature factor"),
+            metric("fcr", model_fcr, o["fcr"], "model FCR = feed offered / gain (intake-limited structure with upkeep)"),
             metric("tan_mg_L_mean", sum(tan) / len(tan), o["tan_mg_L_mean"]),
             metric("no3_n_mg_L_mean", sum(nitrate) / len(nitrate), o["no3_n_mg_L_mean"],
                    f"published SD {o['no3_n_mg_L_sd']}; model end value {round(nitrate[-1], 2)}"),
@@ -336,9 +336,15 @@ def savidov_case(rec: dict, base: dict) -> dict:
         return feed["at_100_g"] + (feed["at_400_g"] - feed["at_100_g"]) * (w - 100) / 300
 
     model = fish_growth.load_model()
-    w = i["fish_start_mean_g"]
-    for _ in range(i["fish_days"]):
-        w += fish_growth.daily_gain_kg(w * savidov_rate(w, model) / 100.0, i["water_temperature_c"], model)
+
+    def savidov_growout(legacy: bool = False) -> float:
+        w = i["fish_start_mean_g"]
+        for _ in range(i["fish_days"]):
+            w += fish_growth.gain_g(w * savidov_rate(w, model) / 100.0, w, i["water_temperature_c"], model, legacy=legacy)
+        return w
+
+    w = savidov_growout()
+    w_legacy = savidov_growout(legacy=True)
     return {
         "system_id": rec["system_id"],
         "assumptions": [
@@ -359,6 +365,7 @@ def savidov_case(rec: dict, base: dict) -> dict:
         ],
         "ph_free": ph_free,
         "sensitivity": {
+            "fish_harvest_mean_g_legacy_fcr_over_temperature": round(w_legacy, 1),
             "basil_kg_m2_trough_per_year_open_canopy_b_0_394": round(per_m2_year_open, 2),
             "error_fraction": round(per_m2_year_open / o["basil_kg_m2_trough_area_per_year_derived"] - 1, 3),
         },
@@ -368,10 +375,16 @@ def savidov_case(rec: dict, base: dict) -> dict:
 def khater_case(rec: dict) -> dict:
     i, o = rec["inputs"], rec["observed"]
     model = fish_growth.load_model()
-    out = {}
+    out, legacy, fcr_offered = {}, {}, {}
     for pick in ("mid", "high"):
-        end = fish_growth.grow_out(i["fish_start_mean_g"], i["days"], model, lambda d: i["water_temperature_c"], pick)
+        totals = {}
+        end = fish_growth.grow_out(i["fish_start_mean_g"], i["days"], model, lambda d: i["water_temperature_c"], pick,
+                                   feed_totals=totals)
         out[pick] = (end - i["fish_start_mean_g"]) / i["days"]
+        fcr_offered[pick] = totals["offered_g"] / (end - i["fish_start_mean_g"])
+        end_l = fish_growth.grow_out(i["fish_start_mean_g"], i["days"], model, lambda d: i["water_temperature_c"], pick,
+                                     legacy=True)
+        legacy[pick] = round((end_l - i["fish_start_mean_g"]) / i["days"], 3)
     return {
         "system_id": rec["system_id"],
         "assumptions": [
@@ -379,42 +392,57 @@ def khater_case(rec: dict) -> dict:
             "FCR is reported but not scored: the published 0.92 to 1.20 is below the Tier 1 range of 1.4 to 1.8, feed intake is not printed so it cannot be checked, and Eq. 5 mixes per-fish gain with the final fish count (UQ-017).",
         ],
         "sensitivity": {
-            "fcr_if_temperature_lowers_intake_not_conversion": model["feed_conversion_ratio"]["simulation_default"],
-            "error_fraction_vs_published_max": round(model["feed_conversion_ratio"]["simulation_default"] / o["fcr"]["max"] - 1, 3),
-            "note": "Even with no temperature penalty on conversion, the sourced FCR of 1.7 is 42 percent above the published maximum.",
+            "gain_g_per_day_legacy_fcr_over_temperature": legacy,
+            "error_fraction_vs_published_max": round(fcr_offered["mid"] / o["fcr"]["max"] - 1, 3),
+            "note": "Even with no temperature penalty on conversion, the model FCR (feed offered / gain) stays well above the published maximum.",
         },
         "metrics": [
             metric_range("fish_gain_g_per_day_mid_table_feed", out["mid"], o["fish_gain_g_per_day"]["min"], o["fish_gain_g_per_day"]["max"]),
             metric_range("fish_gain_g_per_day_high_table_feed", out["high"], o["fish_gain_g_per_day"]["min"], o["fish_gain_g_per_day"]["max"]),
-            unscored(metric_range("fcr", model["feed_conversion_ratio"]["simulation_default"] / fish_growth.temperature_factor(i["water_temperature_c"], model),
-                                  o["fcr"]["min"], o["fcr"]["max"], "model FCR at 23.5 C = 1.7 / temperature factor"),
+            unscored(metric_range("fcr", fcr_offered["mid"], o["fcr"]["min"], o["fcr"]["max"],
+                                  "model FCR = feed offered / gain at the SRAC mid ration, 23.5 C"),
                      "published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017"),
         ],
     }
 
 
 def subramanian_case(rec: dict) -> dict:
-    """Held-out check: fish gain and FCR from the printed feed intake at three rations.
+    """Fish gain and FCR from the printed feed intake at three rations.
 
-    Model gain = feed eaten x f_T / FCR, so with near-constant water temperature the
-    result does not depend on the trial length, which the paper does not print.
+    Feed per fish per day = printed intake / derived feeding days; with the intake-limited
+    structure the trial length now matters, so the derived length is used.
     """
     i, o = rec["inputs"], rec["observed"]
     model = fish_growth.load_model()
     fcr_default = model["feed_conversion_ratio"]["simulation_default"]
-    metrics, flat_fcr = [], {}
+    metrics, legacy, nocap, eaten_share = [], {}, {}, {}
+
+    def growout(key: str, **kw) -> tuple[float, float]:
+        w = i["fish_start_mean_g"][key]
+        days = i["feeding_days_derived"][key]
+        per_day = i["feed_intake_g_per_fish"][key] / days
+        eaten = 0.0
+        for _ in range(int(round(days))):
+            d = fish_growth.fish_day(per_day, w, i["water_temperature_c_by_treatment_derived"][key], model, **kw)
+            eaten += d["eaten_g"]
+            w += d["gain_g"]
+        return w - i["fish_start_mean_g"][key], eaten
+
     for key in ("g20", "g40", "g60"):
         temp = i["water_temperature_c_by_treatment_derived"][key]
-        f_t = fish_growth.temperature_factor(temp, model)
         intake = i["feed_intake_g_per_fish"][key]
-        gain = fish_growth.daily_gain_kg(intake, temp, model)  # g in, g out (linear)
+        gain, eaten = growout(key)
         ration = key[1:]
         metrics.append(metric(f"fish_gain_g_per_fish_from_printed_intake_{ration}g_m2", gain, o["fish_gain_g_per_fish"][key],
-                              f"intake {intake} g/fish at {temp} C; f_T {f_t:.3f}; FCR {fcr_default} / f_T"))
-        metrics.append(metric(f"fcr_{ration}g_m2", fcr_default / f_t, o["fcr"][key], f"model FCR = {fcr_default} / f_T({temp} C)"))
-        flat = intake / fcr_default
-        flat_fcr[f"{ration}g_m2"] = {"gain_g_per_fish": round(flat, 1),
-                                     "error_fraction": round(flat / o["fish_gain_g_per_fish"][key] - 1, 3)}
+                              f"intake {intake} g/fish over {i['feeding_days_derived'][key]} d at {temp} C; model ate {eaten / intake:.0%} of it"))
+        metrics.append(metric(f"fcr_{ration}g_m2", intake / gain, o["fcr"][key], "model FCR = printed intake / model gain"))
+        eaten_share[f"{ration}g_m2"] = round(eaten / intake, 3)
+        g_nc, _ = growout(key, cap=False)
+        nocap[f"{ration}g_m2"] = {"gain_g_per_fish": round(g_nc, 1), "fcr": round(intake / g_nc, 2),
+                                  "error_fraction": round(g_nc / o["fish_gain_g_per_fish"][key] - 1, 3)}
+        g_l = fish_growth.daily_gain_kg(intake, temp, model)
+        legacy[f"{ration}g_m2"] = {"gain_g_per_fish": round(g_l, 1), "fcr": round(fcr_default / fish_growth.temperature_factor(temp, model), 2),
+                                   "error_fraction": round(g_l / o["fish_gain_g_per_fish"][key] - 1, 3)}
     g = o["fish_gain_g_per_fish"]
     fi = i["feed_intake_g_per_fish"]
     slope = (g["g60"] - g["g20"]) / (fi["g60"] - fi["g20"])
@@ -422,16 +450,19 @@ def subramanian_case(rec: dict) -> dict:
         "system_id": rec["system_id"],
         "validation_split": rec.get("validation_split", "held_out"),
         "assumptions": [
-            "Feed intake per fish (Table 5) is taken as eaten; the paper reports it as intake.",
+            "Feed intake per fish (Table 5) is taken as offered; the model decides how much is eaten (intake capacity).",
+            "Feed is spread evenly over the derived feeding days (Table 8 total feed / daily feed), which the paper does not print.",
             "Water temperature is the mean of the three period means in Table 3 (22.2 to 22.6 C); the model is run at that constant temperature.",
-            "Tables read through a fetch summary (low confidence); the trial length is not printed, and the scored metrics do not need it.",
-            "Nothing in the model was changed for this system (held out).",
+            "Tables read through a fetch summary (low confidence).",
+            "Moved to tuned_against on 2026-12-01: this system's ration result (UQ-020) prompted the intake-limited structure, and its ration slope is one of the two marginal FCR values.",
         ],
         "sensitivity": {
-            "gain_if_cool_water_lowers_intake_not_conversion_fcr_1_7": flat_fcr,
+            "model_share_of_printed_intake_eaten": eaten_share,
+            "no_intake_cap": nocap,
+            "legacy_fcr_over_temperature": legacy,
             "observed_marginal_fcr_20_to_60_g_m2": round(1 / slope, 2),
             "observed_feed_not_converted_g_per_fish": round(fi["g20"] - g["g20"] / slope, 1),
-            "note": "Arithmetic on the printed rations only (not fitted into the model): extra feed between the 20 and 60 g rations converted at about FCR 1.5, and about 130 g of feed per fish went to upkeep over the trial. A fixed FCR (current model) misses this ration effect. See UQ-017 and UQ-020.",
+            "note": "The printed 60 g ration is about 9 percent of body weight per day at stocking and about 3 percent on average at 22 C, above the model's intake capacity (SRAC 282 high band x f_T); see UQ-021. With no cap the fish eat it all and gain is close to observed.",
         },
         "metrics": metrics,
     }
@@ -473,7 +504,7 @@ def build() -> dict:
         "cases": cases,
         "scored_metric_count": len(scored),
         "score_by_split": by_split,
-        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning; this is the out-of-sample score.",
+        "split_note": "tuned_against: systems the model was adjusted after (Knaus, Savidov, Khater, and Subramanian from 2026-12-01), so their pass rate is in-sample. held_out: systems added after the model was frozen, with no tuning; this is the out-of-sample score.",
         "failures": failures,
         "excluded_from_score": excluded,
         "ph_buffer_checks": {"uvi_base_use": uvi_base_check(base)},

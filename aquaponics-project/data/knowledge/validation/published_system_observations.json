@@ -207,8 +207,8 @@
       "source": "Integrated nutrient and feeding optimization strategies in aquaponics for sustainable urban food production and water conservation. Frontiers in Sustainable Food Systems 9:1681782",
       "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1681782/full",
       "added_utc": "2026-12-01",
-      "validation_split": "held_out",
-      "validation_split_note": "Added after the model was frozen at save-point-008; nothing in the model was tuned to this system. Scored as an out-of-sample check.",
+      "validation_split": "tuned_against",
+      "validation_split_note": "Added after the model was frozen at save-point-008; nothing in the model was tuned to this system. Scored as an out-of-sample check. Moved to tuned_against on 2026-12-01: its ration result (UQ-020) prompted the intake-limited fish growth structure and its ration slope is one of the two marginal FCR values, so it is no longer out-of-sample. The held-out set is empty until new farms are added.",
       "source_metadata": {
         "source_tier": "tier_2",
         "source_type": "peer_reviewed_journal"
@@ -314,7 +314,8 @@
         "Table 8 fish production differs from Table 5 final biomass.",
         "80 fish/m3 (abstract) vs 47 fish/m3 from the Methods numbers.",
         "Table 6 lettuce, 60 g month 1 (529.84 kg) is identical to 20 g month 3.",
-        "Read through fetch summaries: check every number against the PDF before promotion."
+        "Read through fetch summaries: check every number against the PDF before promotion.",
+        "The 60 g ration is 6.12 kg/day for 800 fish (7.65 g/fish/day), about 9 percent of body weight at the 85 g stocking weight, yet the printed intake equals the feed offered and FCR is 1.67 at 22 C. No sourced appetite level allows that intake at 22 C (UQ-021)."
       ]
     }
   ],

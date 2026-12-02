@@ -47,6 +47,52 @@ class FactorTests(unittest.TestCase):
         self.assertEqual(fg.daily_gain_kg(1.7, 15.0, self.model), 0.0)
 
 
+class IntakeLimitedTests(unittest.TestCase):
+    def setUp(self):
+        self.model = fg.load_model()
+
+    def test_default_structure_and_candidate_metadata(self):
+        self.assertEqual(fg.structure(self.model), "intake_limited_maintenance")
+        rr = self.model["ration_response"]
+        self.assertEqual(rr["status"], "candidate_pending_user_review")
+        for key in ("marginal_fcr", "maintenance_feed", "maintenance_temperature_scaling", "intake_capacity"):
+            meta = rr[key]["review_metadata"]
+            for field in ("source_gate", "confidence", "confidence_reason", "corroboration"):
+                self.assertIn(field, meta, key)
+
+    def test_upkeep_scales_with_weight_and_temperature(self):
+        m28 = fg.maintenance_feed_g(1000.0, 28.0, self.model)
+        self.assertAlmostEqual(m28, 1.4)
+        self.assertGreater(m28, fg.maintenance_feed_g(1000.0, 22.0, self.model))
+        self.assertAlmostEqual(fg.maintenance_feed_g(100.0, 28.0, self.model), 1.4 * 0.1 ** 0.8)
+
+    def test_small_ration_converts_worse_than_large(self):
+        small = fg.fish_day(1.0, 200.0, 28.0, self.model)
+        large = fg.fish_day(4.0, 200.0, 28.0, self.model)
+        self.assertGreater(1.0 / small["gain_g"], 4.0 / large["gain_g"])
+
+    def test_cool_water_cuts_appetite_not_conversion(self):
+        warm = fg.fish_day(1.0, 200.0, 28.0, self.model)
+        cool = fg.fish_day(1.0, 200.0, 22.0, self.model)
+        # a ration below appetite is eaten in full at both temperatures and converts a little better in cool water
+        self.assertEqual(cool["uneaten_g"], 0.0)
+        self.assertGreaterEqual(cool["gain_g"], warm["gain_g"])
+        big = fg.fish_day(10.0, 200.0, 22.0, self.model)
+        self.assertAlmostEqual(big["eaten_g"], 200.0 * 3.0 / 100.0 * fg.temperature_factor(22.0, self.model))
+        self.assertGreater(big["uneaten_g"], 0.0)
+
+    def test_no_feeding_below_17_c(self):
+        d = fg.fish_day(2.0, 200.0, 16.0, self.model)
+        self.assertEqual(d["eaten_g"], 0.0)
+        self.assertLess(d["gain_g"], 0.0)
+
+    def test_batch_gain_matches_per_fish(self):
+        b = fg.batch_gain_kg(0.4, 200, 100.0, 26.0, self.model)
+        d = fg.fish_day(2.0, 100.0, 26.0, self.model)
+        self.assertAlmostEqual(b["gain_kg"], d["gain_g"] * 200 / 1000.0)
+        self.assertEqual(b["structure"], "intake_limited_maintenance")
+
+
 class UviCheckTests(unittest.TestCase):
     def test_table_range_brackets_uvi_at_uvi_temperatures(self):
         check = fg.uvi_check()
