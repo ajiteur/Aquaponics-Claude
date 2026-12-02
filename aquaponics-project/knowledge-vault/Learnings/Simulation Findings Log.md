@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-02: What each location factor adds to cost per kg (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/energy-climate #topic/oxygen-water-quality #species/basil #species/tilapia #market/netherlands #market/india
+
+New hub: [[Learnings/Location Factors|Location Factors]]. It reads the two 100 m² tilapia + basil raft runs (`run.bat configure_basil_dwc_nl`, `configure_basil_dwc_karnataka`) by location factor. Owner labour is not costed, and land, packaging and logistics are left out.
+
+- **Altitude (Karnataka, aeration costed from the oxygen balance):** 920 m instead of sea level raises aeration from ₹11.7 to ₹17.0 per kg of basil. Mid cost per kg goes from ₹143.3 to ₹148.6 (+3.7%), low from ₹113.9 to ₹115.3, and high from ₹223 to ₹261 (+17%). In the Netherlands, moving the same build to 920 m would take mid from €33.90 to €34.44. The shipped runs still cost aeration from rated power, so altitude does not change their totals (Batch 013 B4 not approved).
+- **What each site pays for (mid):** Netherlands unlit €36.09/kg, of which heating gas is €20.16 (56%), and the light limit halves output. Karnataka ₹157.7/kg, of which electricity is ₹62.3 (40%: aeration ₹26.1, fan-pad ₹23.3, water pump ₹13.0), pH base ₹9.1, water ₹8.2 and the polyhouse ₹9.7.
+- **Subsidies move cost per kg little:** all Karnataka build costs are ₹15.9/kg, so a 75% grant on every part would cut at most about ₹11.9 (8%). Their value is in the cash needed up front.
+- **Against the approved price bands:** Karnataka counted cost ₹134 / 158 / 187 against ₹100-250. It clears only in the upper part of the band, and only before labour, land and packaging. Netherlands counted cost (€22.84-59.84 unlit, €17.36-29.50 lit to 80% of plateau) is above the €7-9 band in every case.
+
 ## 2026-12-02: Oxygen balance and aeration energy (scenario estimate, not validated)
 
 Tags: #topic/oxygen-water-quality #topic/components-design #topic/energy-climate #species/tilapia #market/netherlands #market/india

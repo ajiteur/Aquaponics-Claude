@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Location factors hub
+
+- **Gather every "why the location matters" factor in one hand-written hub, [[Learnings/Location Factors|Location Factors]], linking existing truths rather than adding new ones.** Why: Ajit asked whether these factors are stored anywhere, and what extra equipment each forces. They were spread across six models and four topics. Asked by Ajit; built by Claude.
+- **Add no new wiring to the configurator in this pass.** Why: every factor with a model and data (heat, cooling, light, lamps, pH base, oxygen, power, water, VAT) is already wired. The rest (water heating, humidity, backup power, land, subsidies, Bengaluru radiation) has no model or no data, so it is listed as next steps instead. Proposed by Claude.
+- **Next steps are ordered by how much they would move cost per kg.** First Bengaluru radiation, then the water heat balance, then whether to cost aeration from the oxygen balance (Batch 013 B4). Proposed by Claude, for Ajit to pick.
+
 ## 2026-12-02: Approval Batch 015 (warm-water lettuce, temperature loggers)
 
 - **Approve Batch 015 as recommended.** OWQ_0054 accepted; OWQ_0053, 0055, 0056 stay candidates; certainty approved; temperature-logger prices approved for scenario use. Decided by Ajit.
