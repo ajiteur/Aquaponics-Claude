@@ -34,6 +34,7 @@ class ExportCatalogTests(unittest.TestCase):
         rendered = {
             exporter.CATALOG_NOTE_PATH: exporter.render_catalog_note(self.catalog),
             exporter.RUNNING_NOTE_PATH: exporter.render_running_note(self.catalog),
+            exporter.COMPONENTS_HUB_PATH: exporter.render_components_hub(self.catalog),
         }
         for path, text in rendered.items():
             self.assertEqual(path.read_text(encoding="utf-8"), text,
