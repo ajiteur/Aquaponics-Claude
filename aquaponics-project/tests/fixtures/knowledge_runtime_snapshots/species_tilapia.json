@@ -518,7 +518,7 @@
       },
       "appetite_review_2026_12_02": {
         "status": "candidate_pending_user_review",
-        "approval_batch": "pending_batch_016",
+        "approval_batch": "pending_batch_017",
         "decision_recommended": "Keep f_T points and the intake cap unchanged; record the evidence range as sensitivity cases.",
         "sensitivity_cases": {
           "low_qiang_2014": {
@@ -623,7 +623,7 @@
       "No thermal growth coefficient or SGR for Nile tilapia found.",
       "FCR by fish size not found.",
       "No upper temperature where growth stops.",
-      "Low DO now lowers intake (oxygen_response, candidate Batch 016); un-ionised ammonia and nitrite stress on growth are not modelled (UQ-023).",
+      "Low DO now lowers intake (oxygen_response, candidate Batch 017); un-ionised ammonia and nitrite stress on growth are not modelled (UQ-023).",
       "No sex or strain effect. No density (crowding) term by decision: tank evidence shows crowding only at tens of kg/m3 (see oxygen_response.crowding_note).",
       "No measured satiation intake by temperature for Nile tilapia above 30 g in tanks (intake capacity uses the SRAC 282 high band x f_T as a proxy).",
       "Maintenance feed for commercial pellets in aquaponics not measured; lab value used with a high sensitivity case.",
@@ -631,7 +631,7 @@
     ],
     "oxygen_response": {
       "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_016",
+      "approval_batch": "pending_batch_017",
       "added_utc": "2026-12-02",
       "apply": true,
       "rule": "intake capacity x f_DO(DO, fish weight). f_DO = 1 at or above the incipient DO; straight line from (incipient DO, 1.0) down to (1.5 mg/L, 0.6), then to 0 at 0.8 mg/L. DO is the scenario's water_state.dissolved_oxygen_mg_L (a site or design input, so the rule is location-agnostic). When DO is not given, f_DO = 1.",

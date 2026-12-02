@@ -1,6 +1,6 @@
 # Tilapia growth in cool, low-oxygen and crowded water
 
-Research pass of 2026-12-02 for open questions UQ-021 (how far tilapia appetite falls in cool water, 20-26 °C) and UQ-022 (growth under crowding and low dissolved oxygen). Written by Claude for Ajit. Evidence review, not a validated result. Every value below is a candidate until Ajit approves it (Approval Batch 016).
+Research pass of 2026-12-02 for open questions UQ-021 (how far tilapia appetite falls in cool water, 20-26 °C) and UQ-022 (growth under crowding and low dissolved oxygen). Written by Claude for Ajit. Evidence review, not a validated result. Every value below is a candidate until Ajit approves it (Approval Batch 017).
 
 ## How the sources were read
 
