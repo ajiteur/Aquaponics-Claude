@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Nitrogen Cycle"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_452"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - topic/oxygen-water-quality
   - concept/nitrite-nitrate-limits
@@ -24,8 +24,6 @@ tags:
 # OWQ_0028
 
 > Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish culture (tilapia show little stress below 5 ppm) and under 1 mg/L in aquaponics guides.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 

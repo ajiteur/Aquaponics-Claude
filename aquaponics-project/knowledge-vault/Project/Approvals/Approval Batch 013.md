@@ -1,6 +1,6 @@
 # Approval Batch 013
 
-Status: open, waiting for Ajit. Opened 2026-12-02 against `main` after PR #61, for the oxygen and water quality research step. Nothing here is applied until Ajit answers. Everything stays a scenario estimate, not validated: it is not fish safety, aeration adequacy, oxygen-transfer capacity or total oxygen demand.
+Status: approved as recommended by Ajit on 2026-12-02 (16:53 Europe/Amsterdam, "Approve batch 013 as recommended"). Applied: 11 truths accepted (C1), 22 stay candidates (C2), GRADE certainty approved for all 33 (C3); the oxygen model is approved for scenario use (B1-B3, B5) and stays report-only for cost (B4). Opened 2026-12-02 against `main` after PR #61, for the oxygen and water quality research step (PR #63). Everything stays a scenario estimate, not validated: it is not fish safety, aeration adequacy, oxygen-transfer capacity or total oxygen demand.
 
 Evidence: [[Sources/Source Register|Source Register]] and the research report `data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md` (6 research notes beside it). Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]], entry 2026-12-02 "Oxygen balance and aeration energy".
 
@@ -28,7 +28,10 @@ Evidence: [[Sources/Source Register|Source Register]] and the research report `d
 | C2 | Keep the other 22 as candidates | **Keep.** Single source, read from abstracts or summaries, grey literature, or sources that disagree (lettuce DO, CO2 limits, solids, nitrate toxicity, chloride ratios, SOTE per metre). They are still usable as labelled ranges. |
 | C3 | GRADE certainty for the 33 (set per truth with named downgrades, not by the Batch 012 keyword rule) | **Approve as recorded.** |
 
-## D. Questions for Ajit (not blocking)
+## D. Questions for Ajit (answered 2026-12-02)
+
+Ajit has no site elevation or local water-temperature limit yet; he asked instead for the best growth and survival temperature ranges for fish and plants, how to reach them and how to measure them (follow-up research in the same PR).
+
 
 - Do you know the elevation or air pressure at the planned Indian site? It changes oxygen headroom more than anything else in the model.
 - Do you have a lettuce or basil water-temperature limit from local growers in Karnataka? No peer-reviewed root-zone optimum was found, and that is the biggest gap for South India.

@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "pH and Alkalinity"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_452"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/ph-alkalinity
   - topic/oxygen-water-quality
   - concept/base-dosing
@@ -23,8 +23,6 @@ tags:
 # OWQ_0031
 
 > Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 

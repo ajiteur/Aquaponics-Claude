@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Components and Design"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_3700_tucker_2005"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/components-design
   - topic/oxygen-water-quality
   - topic/energy-climate
@@ -25,8 +25,6 @@ tags:
 # OWQ_0014
 
 > Diffused-air aerators deliver about 1-3 lb O2 per hp-h (about 0.6-1.8 kg O2/kWh) with diffusers 3-4 ft (0.9-1.2 m) deep under standard test conditions; pond tests (Boyd 1998) average 1.5 lb O2/hp-h for diffused air against 3.6 for paddlewheels.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 

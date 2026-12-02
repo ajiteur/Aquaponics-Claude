@@ -9,7 +9,7 @@ Values hold only under their conditions; check them before reusing a value.
 
 | Truth | Statement | Conditions | Tier | Confidence | Certainty (GRADE) | Status |
 |---|---|---|---|---|---|---|
-| [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42\|OWQ_0032]] | Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture. | species: Oreochromis niloticus | tier_1 | medium | moderate; downgraded for imprecision (wide range or few data points) | provisional |
+| [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42\|OWQ_0032]] | Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture. | species: Oreochromis niloticus | tier_1 | medium | moderate; downgraded for imprecision (wide range or few data points) | accepted, approved |
 | [[Truths/Oxygen and Water Quality/OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for\|OWQ_0033]] | Aquaponics guides give water temperature ranges of 22-32 C for warm-water fish, 16-30 C for hydroponic plants and 14-34 C for nitrifying bacteria, with 18-30 C as the compromise (NMSU: vegetables 21-24 C); no peer-reviewed root-zone optimum for lettuce or basil was found. | system: aquaponics guidance | tier_1 | low | low; downgraded for indirectness (other species, system, scale or water than coupled tilapia aquaponics), imprecision (wide range or few data points) | provisional |
 
 ## Related Notes

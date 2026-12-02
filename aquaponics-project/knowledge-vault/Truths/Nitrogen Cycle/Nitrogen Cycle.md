@@ -18,7 +18,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Reference/Explainers/TAN|TAN]]
 - [[Reference/Explainers/Unionized Ammonia NH3|Unionized Ammonia NH3]]
 
-## Accepted truths (22)
+## Accepted truths (24)
 
 - [[Truths/Nitrogen Cycle/CORE_0004 When microbes convert ammonia to nitrate, hydrogen ions are released|CORE_0004]]: When microbes convert ammonia to nitrate, hydrogen ions are released.
 - [[Truths/Nitrogen Cycle/CORE_0008 Fish waste and uneaten feed release ammonia into the water|CORE_0008]]: Fish waste and uneaten feed release ammonia into the water.
@@ -37,13 +37,15 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/NITR_0009 The UVI commercial aquaponic system replaced about 1.5 percent of its|NITR_0009]]: The UVI commercial aquaponic system replaced about 1.5 percent of its water volume per day on average.
 - [[Truths/Nitrogen Cycle/NITR_0010 In UVI-style aquaponics, denitrification happens in anaerobic sludge|NITR_0010]]: In UVI-style aquaponics, denitrification happens in anaerobic sludge on the filter-tank netting; cleaning the netting less often increases denitrification and lowers nitrate.
 - [[Truths/Nitrogen Cycle/NITR_0015 Trickling-filter media of 164 m2 per m3 removed 0.94 to 3.92 g TAN|NITR_0015]]: Trickling-filter media of 164 m2/m3 removed 0.94 to 3.92 g TAN per m2 per day at 0.81 to 4.63 mg TAN/L, with removal linear in TAN up to about 2.5 mg/L.
+- [[Truths/Nitrogen Cycle/OWQ_0010 Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as|OWQ_0010]]: Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as CaCO3 when bacterial cell growth is included (4.57 g O2 and 7.14 g CaCO3 without it) and releases 5.85 g CO2; TAN produced is feed x protein fraction x 0.092.
+- [[Truths/Nitrogen Cycle/OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish|OWQ_0028]]: Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish culture (tilapia show little stress below 5 ppm) and under 1 mg/L in aquaponics guides.
 - [[Truths/Nitrogen Cycle/PARAM_0001 At pH 7.0 or below, most ammonia is in the non-toxic form NH4+|PARAM_0001]]: At pH 7.0 or below, most ammonia is in the non-toxic form NH4+.
 - [[Truths/Nitrogen Cycle/PARAM_0002 At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH|PARAM_0002]]: At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5.
 - [[Truths/Nitrogen Cycle/PARAM_0003 At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH|PARAM_0003]]: At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH 8.5.
 - [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
 - [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]: Warmer water has more toxic NH3 at a given pH than cooler water.
 
-## Candidate truths (17)
+## Candidate truths (15)
 
 - [[Truths/Nitrogen Cycle/NITR_0001 In UVI-style raft aquaponics, the raft can treat the waste of about|NITR_0001]]: In UVI-style raft aquaponics, the raft can treat the waste of about 180 g of fish feed per m2 of grow area per day, if solids are removed before the raft.
 - [[Truths/Nitrogen Cycle/NITR_0003 Biofilter nitrification rate rises roughly in step with TAN below|NITR_0003]]: Biofilter nitrification rate rises roughly in step with TAN below about 2 mg/L and stops rising above about 3 to 4 mg/L.
@@ -54,10 +56,8 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/NITR_0014 SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg|NITR_0014]]: SRAC 453 (1999) gives trickling filters a design loading of 3.6 kg feed per m3 of media per day for media generally below 330 m2/m3, with nitrification of about 90 g TAN/m3/day.
 - [[Truths/Nitrogen Cycle/NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2|NITR_0016]]: In a lettuce raft study, surface nitrification was 0.83 g TAN/m2/day on inert surfaces and about 0.20 g/m2/day on root surfaces; direct plant uptake was under 2 percent of the TAN removed.
 - [[Truths/Nitrogen Cycle/OWQ_0008 Oxygen half-saturation constants for nitrification span 0.1-2 mg per|OWQ_0008]]: Oxygen half-saturation constants for nitrification span 0.1-2 mg/L in mixed cultures (under 0.1 in pure cultures), with about 0.45-0.56 mg/L fitted for ammonia oxidation in activated sludge at 22-25 C; the spread reflects oxygen diffusion into flocs or biofilm.
-- [[Truths/Nitrogen Cycle/OWQ_0010 Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as|OWQ_0010]]: Nitrifying one gram of TAN-N uses 4.18 g O2 and 7.05 g alkalinity as CaCO3 when bacterial cell growth is included (4.57 g O2 and 7.14 g CaCO3 without it) and releases 5.85 g CO2; TAN produced is feed x protein fraction x 0.092.
 - [[Truths/Nitrogen Cycle/OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L|OWQ_0026]]: The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg/L NO2-N (95 percent CI 35-127) in 4.4 g fish to 8 mg/L NO2-N (4-11) in 90.7 g fish; calcium or sodium chloride protected both sizes.
 - [[Truths/Nitrogen Cycle/OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to|OWQ_0027]]: Chloride protects tilapia against nitrite: raising chloride from 35 to 70 mg/L raised the nitrite 96-hour LC50 of 1.8 g fish from 28.18 to 44.67 mg/L; recommended chloride-to-nitrite ratios differ in basis (SRAC 452: 6-10 per NO2-N in text, 5-6 in its table; UF/IFAS: 6 per NO2- ion).
-- [[Truths/Nitrogen Cycle/OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish|OWQ_0028]]: Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish culture (tilapia show little stress below 5 ppm) and under 1 mg/L in aquaponics guides.
 - [[Truths/Nitrogen Cycle/OWQ_0029 Juvenile Nile tilapia held at 1000 mg per L NO3-N and 27.3 C showed|OWQ_0029]]: Juvenile Nile tilapia held at 1000 mg/L NO3-N and 27.3 C showed 62.5 percent survival and 29 percent lower growth rate, and the authors advise keeping nitrate below 500 mg/L NO3-N.
 - [[Truths/Nitrogen Cycle/OWQ_0030 Aquaponics guides keep nitrate at 5-150 mg per L as a plant-uptake|OWQ_0030]]: Aquaponics guides keep nitrate at 5-150 mg/L as a plant-uptake balance (above 150 means too few plants), separate from fish toxicity limits (SRAC 452 about 300 ppm; FAO under 400 mg/L for warm-water fish).
 - [[Truths/Nitrogen Cycle/PROV_CORE_0005 When nitrification slows down, ammonia increases and nitrate decreases|PROV_CORE_0005]]: When nitrification slows down, ammonia increases and nitrate decreases.

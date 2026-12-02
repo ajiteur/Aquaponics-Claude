@@ -39,7 +39,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
-- [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (provisional)
+- [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
@@ -47,13 +47,13 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L|OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to|OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to]] (provisional)
-- [[Truths/Nitrogen Cycle/OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish|OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish]] (provisional)
+- [[Truths/Nitrogen Cycle/OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish|OWQ_0028 Working nitrite limits are under 0.5 ppm NO2-N for recirculating fish]] (accepted, approved)
 - [[Truths/Nitrogen Cycle/OWQ_0029 Juvenile Nile tilapia held at 1000 mg per L NO3-N and 27.3 C showed|OWQ_0029 Juvenile Nile tilapia held at 1000 mg per L NO3-N and 27.3 C showed]] (provisional)
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
-- [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating]] (provisional)
-- [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an]] (provisional)
+- [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating]] (accepted, approved)
+- [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0003 In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen|OWQ_0003 In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0011 Nile tilapia oxygen consumption measured at 20, 25 and 30 C fell with|OWQ_0011 Nile tilapia oxygen consumption measured at 20, 25 and 30 C fell with]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0021 Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60|OWQ_0021 Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60]] (provisional)
@@ -62,7 +62,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 
-- [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L]] (provisional)
+- [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g]] (provisional)
 

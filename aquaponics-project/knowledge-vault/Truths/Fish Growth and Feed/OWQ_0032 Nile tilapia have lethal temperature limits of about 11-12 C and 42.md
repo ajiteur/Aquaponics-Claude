@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_nile_tilapia_fact_sheet_rakocy"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/fish-temperature-response
@@ -25,8 +25,6 @@ tags:
 # OWQ_0032
 
 > Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 

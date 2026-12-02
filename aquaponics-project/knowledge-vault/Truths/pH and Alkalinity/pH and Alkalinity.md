@@ -16,7 +16,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 
 - [[Reference/Explainers/pH|pH]]
 
-## Accepted truths (10)
+## Accepted truths (11)
 
 - [[Truths/pH and Alkalinity/CORE_0001 Plants absorb some nutrients better at slightly acidic pH ranges|CORE_0001]]: Plants absorb some nutrients better at slightly acidic pH ranges.
 - [[Truths/pH and Alkalinity/CORE_0002 Microbes nitrify better at slightly to moderately alkaline pH ranges|CORE_0002]]: Microbes nitrify better at slightly to moderately alkaline pH ranges.
@@ -24,14 +24,14 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/CORE_0005 Release of hydrogen ions lowers pH|CORE_0005]]: Release of hydrogen ions lowers pH.
 - [[Truths/pH and Alkalinity/CORE_0013 Nitrification is one process in the system that affects pH|CORE_0013]]: Nitrification is one process in the system that affects pH.
 - [[Truths/pH and Alkalinity/CORE_0016 The release of hydrogen ions during nitrification lowers pH|CORE_0016]]: The release of hydrogen ions during nitrification lowers pH.
+- [[Truths/pH and Alkalinity/OWQ_0031 Extension guidance keeps alkalinity at 50-100 mg per L as CaCO3 or|OWQ_0031]]: Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.
 - [[Truths/pH and Alkalinity/PHB_0001 Nitrifying 1 g of TAN-N consumes about 7.05 g of alkalinity as CaCO3|PHB_0001]]: Nitrifying 1 g of TAN-N consumes about 7.05 g of alkalinity as CaCO3 when bacterial growth is included (7.14 g without it); the same reaction uses 4.18 g O2 and gives off 5.85 g CO2 per g N.
 - [[Truths/pH and Alkalinity/PHB_0002 At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater|PHB_0002]]: At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater make-up about 2.61 m3/day), pH was held at 7.0 to 7.5 by adding 22.5 kg Ca(OH)2 in 23 doses and 21.5 kg KOH in 22 doses during the basil trials, projected to 40.65 and 38.85 kg a year.
 - [[Truths/pH and Alkalinity/PHB_0005 Aquaponics guidance keeps alkalinity at or above about 100 mg per L|PHB_0005]]: Aquaponics guidance keeps alkalinity at or above about 100 mg/L as CaCO3 (SRAC 454, NMSU; Texas A&M gives 50 to 150, preferably above 100) and never uses sodium bicarbonate, to keep sodium below about 50 mg/L.
 - [[Truths/pH and Alkalinity/PHB_0009 Dutch tap water typically carries 116 to 190 mg per L bicarbonate|PHB_0009]]: Dutch tap water typically carries 116 to 190 mg/L bicarbonate (about 95 to 155 mg/L alkalinity as CaCO3; Waternet Leiduin 2022, Dunea Scheveningen 2025, Vitens 2025) at pH 7.8 to 8.7; the Drinking Water Decree requires at least 60 mg/L bicarbonate.
 
-## Candidate truths (19)
+## Candidate truths (18)
 
-- [[Truths/pH and Alkalinity/OWQ_0031 Extension guidance keeps alkalinity at 50-100 mg per L as CaCO3 or|OWQ_0031]]: Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.
 - [[Truths/pH and Alkalinity/PHB_0003 UVI's recorded base use works out to about 11 to 13 g of base per kg|PHB_0003]]: UVI's recorded base use works out to about 11 to 13 g of base per kg of feed (our arithmetic), roughly one-fifteenth of what nitrification stoichiometry alone (about 0.2 kg CaCO3 per kg of 32 percent protein feed) would need; denitrification in the filter tanks, plant nitrate uptake and how fish ammonia excretion is counted are the likely reasons.
 - [[Truths/pH and Alkalinity/PHB_0004 Under routine base dosing, UVI water alkalinity averaged 113.2 mg per|PHB_0004]]: Under routine base dosing, UVI water alkalinity averaged 113.2 mg/L as CaCO3 (range 65.6 to 206.7) in batch basil and 88.6 (65.6 to 115.6) in staggered basil, with pH 7.4 and 7.1.
 - [[Truths/pH and Alkalinity/PHB_0006 In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g|PHB_0006]]: In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g/m3/day at pH 6, 7 and 8, so nitrification ran about four times faster at pH 8 than at pH 6.

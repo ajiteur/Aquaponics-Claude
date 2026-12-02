@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Oxygen and Water Quality"
 type: "parameter"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "usgs_tm_2011_03_do_saturation"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - concept/oxygen-demand
 ---
@@ -22,8 +22,6 @@ tags:
 # OWQ_0012
 
 > Fresh-water dissolved oxygen saturation follows the Benson & Krause equations adopted by USGS: 9.09, 8.26 and 7.56 mg/L at 20, 25 and 30 C at 1 atm, falling in proportion to (station pressure - water vapour pressure).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -8,15 +8,15 @@ Start here: each concept note gathers the truths that answer one question, in a 
 
 - [[Concepts/Validation Datasets|Validation Datasets]]
 
-## Accepted truths (3)
+## Accepted truths (4)
 
+- [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019]]: The UVI aquaponic system held raft-tank DO at about 6-7 mg/L (about 80 percent of saturation) with one air diffuser every 4 ft along the hydroponic tanks, using a 1.5 hp blower for the fish and 1 hp for the plants.
 - [[Truths/Published Systems/VR3_0003 In an aquaponic floating raft at 20 plants per m2, two-week-old basil|VR3_0003]]: In an aquaponic floating raft at 20 plants/m2, two-week-old basil seedlings gave 32.4 g fresh weight per plant at the first cut (35 days after planting) and 44.4 g at the second cut (79 days); the cut had no significant effect on fresh yield.
 - [[Truths/Published Systems/VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was|VR3_0004]]: In a hydroponic basil trial at 23 plants/m2, fresh yield was higher at the first cut (47 days after transplant) than at the second (75 days); the abstract gives a yield reduction of about 20 percent.
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006]]: At UVI, tilapia fed ad libitum three times daily on a 32 percent protein diet over six harvests had feed conversion ratios of 1.71 to 1.92 (mean 1.79), with water about 24 C in winter and spring and 29 C in summer.
 
-## Candidate truths (5)
+## Candidate truths (4)
 
-- [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019]]: The UVI aquaponic system held raft-tank DO at about 6-7 mg/L (about 80 percent of saturation) with one air diffuser every 4 ft along the hydroponic tanks, using a 1.5 hp blower for the fish and 1 hp for the plants.
 - [[Truths/Published Systems/VR3_0001 In UVI staggered raft production, basil yielded 1.2 kg per m2 (167.1|VR3_0001]]: In UVI staggered raft production, basil yielded 1.2 kg/m2 (167.1 g per plant) at the first harvest 28 days after transplant and 2.4 kg/m2 (327.1 g per plant) at the regrowth harvest; the authors note slow growth after transplanting while plants became established.
 - [[Truths/Published Systems/VR3_0002 In UVI batch raft production, basil yields per harvest were 2.1, 2.0,|VR3_0002]]: In UVI batch raft production, basil yields per harvest were 2.1, 2.0, 1.7 and 2.0 kg/m2 (first harvest after transplant, then three regrowth harvests; production period about 28.3 days), so the first harvest was not lower than later ones.
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005]]: In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at pH 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.

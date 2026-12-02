@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Oxygen and Water Quality"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "ysi_xa00055_o2_solubility_table"
 source_tier: "tier_3"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/energy-climate
   - concept/oxygen-demand
@@ -23,8 +23,6 @@ tags:
 # OWQ_0013
 
 > Dissolved oxygen saturation at altitude is about 90 percent of the sea-level value at 684 mm Hg (about 880 m) and 89 percent at 676 mm Hg (about 972 m); the standard atmosphere gives 90.8 kPa at 914 m.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 

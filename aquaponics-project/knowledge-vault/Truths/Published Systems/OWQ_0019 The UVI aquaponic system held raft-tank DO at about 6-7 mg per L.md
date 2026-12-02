@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Published Systems"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/oxygen_water_quality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/published-systems
   - topic/oxygen-water-quality
   - concept/pumps-aeration
@@ -25,8 +25,6 @@ tags:
 # OWQ_0019
 
 > The UVI aquaponic system held raft-tank DO at about 6-7 mg/L (about 80 percent of saturation) with one air diffuser every 4 ft along the hydroponic tanks, using a 1.5 hp blower for the fish and 1 hp for the plants.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: Approval Batch 013 C1: accepted as a truth
+- Record: Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)
 
 ## Contributes to
 
