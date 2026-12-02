@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md OWQ_0034-0052 added 2026-12-02 from the water temperature ranges research. Batch 014 (2026-12-02): 4 accepted (B1), 15 remain candidates (B2). Report: data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
+  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md OWQ_0034-0052 added 2026-12-02 from the water temperature ranges research. Batch 014 (2026-12-02): 4 accepted (B1), 15 remain candidates (B2). Report: data/sources/research_reports/markdown/Aquaponics water temperature ranges.md OWQ_0053-0056 added 2026-12-02 from the warm-water lettuce research (candidates, Batch 015). Report: data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
   "facts": [
     {
       "fact_id": "OWQ_0001",
@@ -2708,7 +2708,8 @@
           "oxygen-water-quality"
         ],
         "concepts": [
-          "water-temperature-limits"
+          "water-temperature-limits",
+          "warm-water-lettuce"
         ],
         "species": [
           "lettuce"
@@ -2787,7 +2788,8 @@
           "oxygen-water-quality"
         ],
         "concepts": [
-          "water-temperature-limits"
+          "water-temperature-limits",
+          "warm-water-lettuce"
         ],
         "species": [
           "lettuce"
@@ -2929,7 +2931,8 @@
           "oxygen-water-quality"
         ],
         "concepts": [
-          "water-temperature-limits"
+          "water-temperature-limits",
+          "warm-water-lettuce"
         ],
         "species": [
           "lettuce",
@@ -2999,7 +3002,8 @@
           "oxygen-water-quality"
         ],
         "concepts": [
-          "water-temperature-limits"
+          "water-temperature-limits",
+          "warm-water-lettuce"
         ],
         "species": [
           "lettuce"
@@ -3649,6 +3653,265 @@
           "record": "Approval Batch 014, approved as recommended (project chat 2026-12-02 17:28 Europe/Amsterdam)",
           "scope": "Approval Batch 014 B3: GRADE certainty as recorded"
         }
+      }
+    },
+    {
+      "fact_id": "OWQ_0053",
+      "statement": "In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50 percent shade, solution chilled to about 22 C at night and up to 29 C briefly), lettuce cultivars differed widely: Starfighter bolted severely and gave 0 percent marketable heads in August, while Rex, Flandria, Frank, Green Butter, Muir and Red Oakleaf resisted bolting and gave 80-100 percent marketable heads.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "summer greenhouse NFT, two 4-5 week trials"
+      },
+      "source_metadata": {
+        "source_id": "hochmuth_2017_proc_fshs_130_94",
+        "source_type": "peer_reviewed_proceedings",
+        "source_tier": "tier_2",
+        "citation": "Hochmuth R, Simonne A, Laughlin W, Martin E, Parkell N, Guo J, Naccour R 2017. Yield, market quality, and bitterness of lettuce cultivars grown hydroponically in a North Florida greenhouse during the summer. Proc. Fla. State Hort. Soc. 130:94-99, https://svaec.ifas.ufl.edu/media/svaecifasufledu/docs/pdf/svreports/crops/leafygreens/FSHS-Summer-Lettuce-Production-and-Bitterness.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension research in a reviewed society proceedings (Tier 2).",
+        "confidence_reason": "One site, two trials, no unchilled or unshaded control, harvest dates conflict between text and table; FAO bolting at 26 C and above (OWQ_0043) agrees in direction. Cultivar availability in India not checked.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hochmuth_2017_proc_fshs_130_94"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Florida greenhouse with chilled solution, not an aquaponics loop"
+          },
+          {
+            "reason": "imprecision",
+            "note": "two trials, few plants per cultivar"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "nft",
+        "location": "Florida, USA"
+      }
+    },
+    {
+      "fact_id": "OWQ_0054",
+      "statement": "Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20 C but 40 percent at 25 C and 0 percent at 30 C and above in the dark; soaking 16 hours at 20 C before 35 C gave 97 percent, and seed primed 3 days at 15 C (PEG, -1.2 MPa) germinated 100 percent at 35 C against 4 percent unprimed.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "germination tests in the laboratory, cultivar Dark Green Boston"
+      },
+      "source_metadata": {
+        "source_id": "nascimento_2003_sci_agric_60_477",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nascimento WM 2003. Preventing thermoinhibition in a thermosensitive lettuce genotype by seed imbibition at low temperature. Scientia Agricola 60(3):477-480, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/774280/1/Preventing-thermoinhibition.pdf; UF/IFAS PROPG, Seed dormancy: thermodormancy, https://propg.ifas.ufl.edu/04-seeds/04-dormancy/13-seedsdormancy-thermodormancy.html"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1), with a university extension page (Tier 1) agreeing.",
+        "confidence_reason": "UF/IFAS extension independently says lettuce goes thermodormant above 25 C and that priming prevents it, but gives no numbers; one cultivar only, and some table values were hard to read in the PDF.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nascimento_2003_sci_agric_60_477",
+            "ufifas_propg_thermodormancy"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one heat-sensitive cultivar; others differ"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "temperature_c": "20-35",
+        "life_stage": "seed"
+      }
+    },
+    {
+      "fact_id": "OWQ_0055",
+      "statement": "In deep-water-culture lettuce inoculated with Pythium ultimum, the root bacterium Pseudomonas strain IALR1619 raised shoot fresh weight by 29-42 percent (by cultivar) and in plates inhibited P. ultimum by 59 percent and P. dissotocum by 64 percent.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse DWC trials, cultivars Red Rosie and Cristabel"
+      },
+      "source_metadata": {
+        "source_id": "amaradasa_2024_plos_one_e0298514",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Amaradasa BS, Mei C, He Y, Chretien RL, Doss M, Durham T, Lowman S 2024. Biocontrol potential of endophytic Pseudomonas strain IALR1619 against two Pythium species in cucumber and hydroponic lettuce. PLoS ONE 19(2):e0298514, doi:10.1371/journal.pone.0298514"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (Tier 1).",
+        "confidence_reason": "One lab and a research strain that is not sold; solution temperature not reported; a later repeat gave only +18 percent. Shows biological control can work, not that a product will.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "amaradasa_2024_plos_one_e0298514"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one study, gains vary 18-45 percent between runs"
+          },
+          {
+            "reason": "indirectness",
+            "note": "research strain, temperature not reported"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa",
+        "system_type": "dwc_raft"
+      }
+    },
+    {
+      "fact_id": "OWQ_0056",
+      "statement": "A 1 HP split air conditioner converted to a chiller (evaporator coil in the tank) cooled 25 L of nutrient solution from 27.6 to 17 C in 18 minutes at about 32 C air in lowland Indonesia, with a measured COP of 4.02 (design 4.46); daily energy use was not reported.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tropical lowland hydroponic strawberry, 25 L reservoir, on-off control 17-19 C"
+      },
+      "source_metadata": {
+        "source_id": "fatwasauri_2026_jtep_14_162",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Fatwasauri I, Suhanto RN, Afadillah F 2026. Performance evaluation of a chiller system for nutrient solution temperature control in lowland tropical hydroponic strawberry cultivation. Jurnal Keteknikan Pertanian 14(1):162-177, doi:10.19028/jtep.014.1.162-177"
+      },
+      "review_metadata": {
+        "reviewed_from": "warm-water lettuce research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed national engineering journal (Tier 2).",
+        "confidence_reason": "The measured COP sits inside the 3.5-4.5 aquaculture chiller guide (OWQ_0050); one unit and a small tank, no kWh per day and only qualitative plant effects.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fatwasauri_2026_jtep_14_162",
+            "nickerson_2010_2011_gsa_chillers"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-control",
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (oxygen and water quality thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "strawberry nutrient tank, not an aquaponics loop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 015)"
+      },
+      "qualifiers": {
+        "system_type": "hydroponic_reservoir",
+        "location": "Indonesia",
+        "temperature_c": "17-32"
       }
     }
   ]
