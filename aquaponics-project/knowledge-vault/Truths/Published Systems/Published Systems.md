@@ -8,8 +8,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 
 - [[Concepts/Validation Datasets|Validation Datasets]]
 
-## Accepted truths (3)
+## Accepted truths (4)
 
+- [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019]]: The UVI aquaponic system held raft-tank DO at about 6-7 mg/L (about 80 percent of saturation) with one air diffuser every 4 ft along the hydroponic tanks, using a 1.5 hp blower for the fish and 1 hp for the plants.
 - [[Truths/Published Systems/VR3_0003 In an aquaponic floating raft at 20 plants per m2, two-week-old basil|VR3_0003]]: In an aquaponic floating raft at 20 plants/m2, two-week-old basil seedlings gave 32.4 g fresh weight per plant at the first cut (35 days after planting) and 44.4 g at the second cut (79 days); the cut had no significant effect on fresh yield.
 - [[Truths/Published Systems/VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was|VR3_0004]]: In a hydroponic basil trial at 23 plants/m2, fresh yield was higher at the first cut (47 days after transplant) than at the second (75 days); the abstract gives a yield reduction of about 20 percent.
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006]]: At UVI, tilapia fed ad libitum three times daily on a 32 percent protein diet over six harvests had feed conversion ratios of 1.71 to 1.92 (mean 1.79), with water about 24 C in winter and spring and 29 C in summer.
@@ -20,6 +21,12 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Published Systems/VR3_0002 In UVI batch raft production, basil yields per harvest were 2.1, 2.0,|VR3_0002]]: In UVI batch raft production, basil yields per harvest were 2.1, 2.0, 1.7 and 2.0 kg/m2 (first harvest after transplant, then three regrowth harvests; production period about 28.3 days), so the first harvest was not lower than later ones.
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005]]: In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at pH 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007]]: Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g fingerlings, 60 days, 23.4 to 23.6 C) but do not print feed intake, and their FCR equation divides feed intake by per-fish gain times the final fish count, so the values cannot be recomputed.
+
+## Also relevant here (1)
+
+Filed under another topic, but tagged with this one too.
+
+- [[Truths/Energy and Climate/OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of|OWQ_0020]]: A small raft aquaponics system in Baltimore used 19,526 kWh of electricity a year, 56 kWh per kg of crops and 159 kWh per kg of tilapia gain, with in-tank water heaters the largest use; aeration was not reported separately.
 
 ## Related Notes
 

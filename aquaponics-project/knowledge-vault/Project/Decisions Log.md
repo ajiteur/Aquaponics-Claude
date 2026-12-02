@@ -2,6 +2,19 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-02: Approval Batch 013 (oxygen and water quality)
+
+- **Approve Batch 013 as recommended.** Accepted: OWQ_0001, 0002, 0009, 0010, 0012, 0013, 0014, 0019, 0028, 0031, 0032 (C1); the other 22 OWQ truths stay candidates (C2); GRADE certainty as recorded (C3). Approved for scenario use: DO saturation and standard-atmosphere pressure (B1), the 0.50-1.12 kg O2/kg feed budget (B2), the field-transfer equation for reporting only (B3), the 0 m and 920 m site elevations and 27-29 °C water (B5). Not yet: oxygen balance as the cost basis for aeration electricity (B4). Decided by Ajit (16:53 Europe/Amsterdam).
+- **Research the best growth and survival water temperatures for tilapia, lettuce and basil, how to reach them and how to measure them.** Why: Ajit has no local temperature limit and prefers to design to the evidence. Asked by Ajit.
+
+## 2026-12-02: Oxygen and water quality research and aeration model
+
+- **Run oxygen and water quality as deep research, in two separate parts (oxygen; CO2, solids, nitrite, nitrate, hardness, temperature).** Asked by Ajit; scope set by the coordinator.
+- **Add an oxygen-balance aeration model as an opt-in, report-only site model; keep the aeration parts' rated power as the cost basis until Batch 013 is approved.** Why: the oxygen budget and saturation are well supported, but aerator efficiency in shallow tanks is not (SAE comes from ponds and 0.9-1.2 m diffusers). Proposed by Claude, pending Ajit (Batch 013).
+- **Keep the feed-based and per-kg-fish oxygen paths separate, not averaged.** Why: Kim & Jo 1999 respirometry implies 0.38-0.57 kg O2/kg feed for large fish at 30 °C, above the 0.25 budget term, and their bases differ. Proposed by Claude.
+- **Do not count plant-root oxygen demand or plant ammonium uptake.** Why: no source quantifies them; they stay gaps (UQ-006 note). Proposed by Claude.
+- **Add five concepts (Dissolved Oxygen Needs, Oxygen Demand and Saturation, Suspended Solids, Water Temperature Limits, Nitrite and Nitrate Limits).** Why: 33 new truths share these questions. Proposed by Claude (tags need no approval).
+
 ## 2026-12-02: Approval Batch 012 (GRADE certainty and rank)
 
 - **Give every truth a GRADE certainty now, mapped from its confidence (high to high, medium to moderate, low to low), with single-source high truths at moderate.** Why: so the evidence can be re-calibrated before priorities are set, rather than leaving the fields empty. Decided by Ajit (Batch 012, approved as recommended).

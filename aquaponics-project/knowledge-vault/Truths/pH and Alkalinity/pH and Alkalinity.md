@@ -16,7 +16,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 
 - [[Reference/Explainers/pH|pH]]
 
-## Accepted truths (10)
+## Accepted truths (11)
 
 - [[Truths/pH and Alkalinity/CORE_0001 Plants absorb some nutrients better at slightly acidic pH ranges|CORE_0001]]: Plants absorb some nutrients better at slightly acidic pH ranges.
 - [[Truths/pH and Alkalinity/CORE_0002 Microbes nitrify better at slightly to moderately alkaline pH ranges|CORE_0002]]: Microbes nitrify better at slightly to moderately alkaline pH ranges.
@@ -24,6 +24,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/CORE_0005 Release of hydrogen ions lowers pH|CORE_0005]]: Release of hydrogen ions lowers pH.
 - [[Truths/pH and Alkalinity/CORE_0013 Nitrification is one process in the system that affects pH|CORE_0013]]: Nitrification is one process in the system that affects pH.
 - [[Truths/pH and Alkalinity/CORE_0016 The release of hydrogen ions during nitrification lowers pH|CORE_0016]]: The release of hydrogen ions during nitrification lowers pH.
+- [[Truths/pH and Alkalinity/OWQ_0031 Extension guidance keeps alkalinity at 50-100 mg per L as CaCO3 or|OWQ_0031]]: Extension guidance keeps alkalinity at 50-100 mg/L as CaCO3 or more in recirculating fish culture and at least 100 mg/L in aquaponics, with total hardness of 50-100 mg/L.
 - [[Truths/pH and Alkalinity/PHB_0001 Nitrifying 1 g of TAN-N consumes about 7.05 g of alkalinity as CaCO3|PHB_0001]]: Nitrifying 1 g of TAN-N consumes about 7.05 g of alkalinity as CaCO3 when bacterial growth is included (7.14 g without it); the same reaction uses 4.18 g O2 and gives off 5.85 g CO2 per g N.
 - [[Truths/pH and Alkalinity/PHB_0002 At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater|PHB_0002]]: At the UVI aquaponic system (111.2 m3, 214 m2 of rafts, rainwater make-up about 2.61 m3/day), pH was held at 7.0 to 7.5 by adding 22.5 kg Ca(OH)2 in 23 doses and 21.5 kg KOH in 22 doses during the basil trials, projected to 40.65 and 38.85 kg a year.
 - [[Truths/pH and Alkalinity/PHB_0005 Aquaponics guidance keeps alkalinity at or above about 100 mg per L|PHB_0005]]: Aquaponics guidance keeps alkalinity at or above about 100 mg/L as CaCO3 (SRAC 454, NMSU; Texas A&M gives 50 to 150, preferably above 100) and never uses sodium bicarbonate, to keep sodium below about 50 mg/L.
@@ -50,7 +51,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/PROV_PARAM_0005 At pH 6.2, nitrification begins to slow down|PROV_PARAM_0005]]: At pH 6.2, nitrification begins to slow down.
 - [[Truths/pH and Alkalinity/PROV_WARN_0001 The moderate pH range of 6.8 to 7.2 may be too restrictive for all|PROV_WARN_0001]]: The moderate pH range of 6.8 to 7.2 may be too restrictive for all situations and systems.
 
-## Also relevant here (10)
+## Also relevant here (11)
 
 Filed under another topic, but tagged with this one too.
 
@@ -59,6 +60,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Nitrogen Cycle/CORE_0017 The ratio of NH3 to NH4+ in water depends on pH|CORE_0017]]: The ratio of NH3 to NH4+ in water depends on pH.
 - [[Truths/Nitrogen Cycle/CORE_0021 Fish can tolerate higher TAN levels if the water pH is less than 7.0|CORE_0021]]: Fish can tolerate higher TAN levels if the water pH is less than 7.0.
 - [[Truths/Nitrogen Cycle/NITR_0004 Nitrification works best from pH 7.0 up (more efficient in the high|NITR_0004]]: Nitrification works best from pH 7.0 up (more efficient in the high 8s) and practically stops below pH 6.0.
+- [[Truths/Oxygen and Water Quality/OWQ_0022 At 100 mg per L alkalinity, equilibrium dissolved CO2 is about 70 mg|OWQ_0022]]: At 100 mg/L alkalinity, equilibrium dissolved CO2 is about 70 mg/L at pH 6.5, 20 mg/L at pH 7.0 and 3 mg/L at pH 8.0, and a packed-column stripper removes about 60 percent of CO2 with 1,000 ppm in the stripping air but about 20 percent with 5,000 ppm.
 - [[Truths/Nitrogen Cycle/PARAM_0001 At pH 7.0 or below, most ammonia is in the non-toxic form NH4+|PARAM_0001]]: At pH 7.0 or below, most ammonia is in the non-toxic form NH4+.
 - [[Truths/Nitrogen Cycle/PARAM_0002 At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH|PARAM_0002]]: At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5.
 - [[Truths/Nitrogen Cycle/PARAM_0003 At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH|PARAM_0003]]: At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH 8.5.

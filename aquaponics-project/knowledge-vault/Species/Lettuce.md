@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (8)
+## Truths (11)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -23,6 +23,12 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2|NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2]] (provisional)
+
+### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
+
+- [[Truths/Oxygen and Water Quality/OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across|OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across]] (provisional)
+- [[Truths/Oxygen and Water Quality/OWQ_0006 In an NFT lettuce trough fed at 7.0 mg per L dissolved oxygen, outlet|OWQ_0006 In an NFT lettuce trough fed at 7.0 mg per L dissolved oxygen, outlet]] (provisional)
+- [[Truths/Oxygen and Water Quality/OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for|OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 

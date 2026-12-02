@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (26)
+## Truths (28)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -25,6 +25,11 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
+
+### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
+
+- [[Truths/Oxygen and Water Quality/OWQ_0005 No root-zone dissolved oxygen threshold has been established for|OWQ_0005 No root-zone dissolved oxygen threshold has been established for]] (provisional)
+- [[Truths/Oxygen and Water Quality/OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for|OWQ_0033 Aquaponics guides give water temperature ranges of 22-32 C for]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 

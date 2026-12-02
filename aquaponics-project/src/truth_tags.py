@@ -51,6 +51,7 @@ CONCEPTS = {
     "ammonia-toxicity": ("Ammonia Toxicity (NH3 and TAN)", "nitrogen-cycle"),
     "nitrification": ("Nitrification Rate and Biofilter Sizing", "nitrogen-cycle"),
     "nitrate-removal": ("Nitrate Removal", "nitrogen-cycle"),
+    "nitrite-nitrate-limits": ("Nitrite and Nitrate Limits", "nitrogen-cycle"),
     "plant-nitrogen-uptake": ("Plant Nitrogen Uptake", "nitrogen-cycle"),
     "ph-operating-range": ("pH Operating Range", "ph-alkalinity"),
     "nitrification-acidity": ("Acid from Nitrification", "ph-alkalinity"),
@@ -58,6 +59,10 @@ CONCEPTS = {
     "source-water-alkalinity": ("Source Water Alkalinity", "ph-alkalinity"),
     "ph-nutrient-availability": ("pH and Nutrient Availability", "ph-alkalinity"),
     "dissolved-co2": ("Dissolved CO2", "oxygen-water-quality"),
+    "dissolved-oxygen-needs": ("Dissolved Oxygen Needs", "oxygen-water-quality"),
+    "oxygen-demand": ("Oxygen Demand and Saturation", "oxygen-water-quality"),
+    "suspended-solids": ("Suspended Solids", "oxygen-water-quality"),
+    "water-temperature-limits": ("Water Temperature Limits", "oxygen-water-quality"),
     "fish-feeding-ration": ("Fish Feeding and Ration", "fish-growth-feed"),
     "feed-conversion": ("Feed Conversion (FCR)", "fish-growth-feed"),
     "fish-temperature-response": ("Fish Growth and Temperature", "fish-growth-feed"),
@@ -97,6 +102,7 @@ TOPIC_BY_PREFIX = {
     "CD": "components-design",
     "NITR": "nitrogen-cycle",
     "PHB": "ph-alkalinity",
+    "OWQ": "oxygen-water-quality",
     "VR3": "published-systems",
 }
 TOPIC_KEYWORDS = [

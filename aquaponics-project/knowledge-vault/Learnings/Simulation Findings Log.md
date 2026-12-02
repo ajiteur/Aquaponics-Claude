@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-02: Oxygen balance and aeration energy (scenario estimate, not validated)
+
+Tags: #topic/oxygen-water-quality #topic/components-design #topic/energy-climate #species/tilapia #market/netherlands #market/india
+
+A candidate oxygen model is in (`src/oxygen_aeration.py`, canon `data/knowledge/models/oxygen_aeration_models.json`, approved for scenario use in Batch 013). Oxygen demand = feed × (fish 0.25-0.5 + nitrifiers 0.12 + heterotrophs 0.13-0.5 kg O2/kg feed), so 0.50-1.12 kg O2 per kg feed. Aeration kWh = demand ÷ (diffused-air SAE 0.6-1.8 kg O2/kWh × a field factor for water temperature, saturation at the site's elevation and the 5.0 mg/L DO held). Saturation uses the USGS Benson & Krause equations (checked to 0.001 mg/L). The field factor gives 0.52 at Boyd's pond conditions, inside his 40-60% field rule. In the configurator it is opt-in (`site_models.oxygen_balance`) and, in the two shipped runs, reported beside the aeration parts without changing cost.
+
+- **Aeration energy per kg of feed (mid case, water held at 27-29 °C):** about 2.0 kWh at sea level and 2.8-3.1 kWh at 920 m. The range from the best to the worst ends is wide on purpose: 0.7 to 10 kWh at sea level, 0.9 to 16 at 920 m. The low end of SAE, alpha and DO headroom stacks in the worst case.
+- **Warm water and altitude compound.** At 32 °C and 920 m, saturation is 6.5 mg/L, so holding 5.0 leaves 1.5 mg/L of driving force and the mid case needs 3.6 kWh per kg feed, against 1.7 at 20 °C and sea level (about 2.1 times). The Dutch greenhouse is the easy case for oxygen; the Bengaluru case is the hard one.
+- **The shipped builds (8 kg feed/day, 100 m² basil raft):** demand 4.0-9.0 kg O2/day. Netherlands: the SRAC air rule with 11 Hailea pumps draws about 16,900 kWh/yr; the oxygen balance says about 5,900 (range 2,000-29,200). Karnataka: the single 1.5 kW blower draws 13,140 kWh/yr; the oxygen balance says about 8,600 (range 2,800-46,400). Used for cost (`apply_to_aeration_energy`), mid cost per kg of basil falls about 6% in both markets (NL €36.1 to €33.9; Karnataka ₹157.7 to ₹148.6), but the high case rises.
+- **What it means for the sim:** the air-flow rule of thumb and the oxygen balance agree within a factor of about 3, and the part sizes, not oxygen, set today's aeration bill. Before using the oxygen balance for cost, the evidence needs SAE for airstones in tanks under 0.9 m, an aquaponics-water alpha, plant-root oxygen demand and one measured aeration kWh from a working system. Bengaluru's elevation (920 m) is a Tier 3 candidate. This is not aeration adequacy, oxygen-transfer capacity or total oxygen demand.
+
 ## 2026-12-02: New held-out farms: warm climate, India and basil (scenario estimate, not validated)
 
 Tags: #topic/published-systems #topic/fish-growth-feed #topic/plants-light #species/tilapia #species/basil #species/lettuce #market/india
