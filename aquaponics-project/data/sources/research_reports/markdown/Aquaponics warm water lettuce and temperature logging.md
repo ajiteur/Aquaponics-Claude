@@ -63,7 +63,7 @@ A DS18B20 waterproof probe (±0.5 °C from -10 to 85 °C, OWQ_0051) on a small E
 | Not included in the DIY total | USB power supply, enclosure, cable, software set-up time | Same |
 | HOBO MX2201 sealed logger (±0.5 °C, -20 to 50 °C in water, 96,000 readings, 1-2 year battery, Bluetooth) | EUR 93.60 excl. BTW, 113.26 incl. (Veldshop); Onset lists USD 95 excl. tax | Not found on an Indian site |
 
-All are retail asking prices read once on 2026-12-02 (Tier 3). The probe's ±0.5 °C is enough to tell 24 °C from 26 °C, which is the decision that matters here; a Pt100 Class A (OWQ_0051) is only needed for calibration work.
+Firmed later the same day at Ajit's request (Batch 015): a complete DIY logger (probe, ESP32, 5 V 2 A supply, IP65 box) costs EUR 21.07-33.77 excl. BTW (25.50-40.86 incl.) in the Netherlands (TinyTronics, Kiwi, RS) and Rs 946-2,146 incl. GST (about 802-1,819 excl. at 18%) in India (ThinkRobotics, Robocraze, Robu, Probots). The part-by-part table is in the vault note Project/Warm Water Lettuce Plan and in the catalog. All are retail asking prices read on 2026-12-02 (Tier 3). The probe's ±0.5 °C is enough to tell 24 °C from 26 °C, which is the decision that matters here; a Pt100 Class A (OWQ_0051) is only needed for calibration work.
 
 ## 5. Sources read
 
