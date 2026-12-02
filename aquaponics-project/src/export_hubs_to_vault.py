@@ -1,14 +1,13 @@
 """Export species and market hub notes to Obsidian.
 
-Each hub gathers, for one species or one market, links to the truths that mention it
-(matched by keyword on the truth's statement and context) and, for markets, a count of
+Each hub gathers, for one species or one market, links to the truths tagged with it
+(`contributes_to` in canon, see src/truth_tags.py) and, for markets, a count of
 catalog parts and running prices. Writes:
 
     knowledge-vault/Species/Species.md, Tilapia.md, Basil.md, Lettuce.md
     knowledge-vault/Markets/Markets.md, Netherlands.md, India.md
 
-Keyword matching is a reading aid, not a classification: a truth is listed when its
-text names the species or market. Canon stays in data/knowledge/**; this script only
+Canon stays in data/knowledge/**; this script only
 rewrites these hub notes.
 
 Usage:
@@ -19,45 +18,27 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 from pathlib import Path
 
 from export_truths_to_vault import domain_folder, load_facts, note_title
+from truth_tags import tags_of
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 VAULT_ROOT = PROJECT_ROOT / "knowledge-vault"
 CATALOG_PATH = PROJECT_ROOT / "data" / "catalog" / "components_v0.json"
 
 SPECIES = [
-    # (note name, kind, keyword pattern, canonical profile)
-    ("Tilapia", "fish", r"\btilapia\b", "data/knowledge/species/fish/tilapia.json"),
-    ("Basil", "plant", r"\bbasil\b", "data/knowledge/species/plants/basil.json"),
-    ("Lettuce", "plant", r"\blettuce\b", "data/knowledge/species/plants/lettuce.json"),
+    # (note name, kind, tag slug, canonical profile)
+    ("Tilapia", "fish", "tilapia", "data/knowledge/species/fish/tilapia.json"),
+    ("Basil", "plant", "basil", "data/knowledge/species/plants/basil.json"),
+    ("Lettuce", "plant", "lettuce", "data/knowledge/species/plants/lettuce.json"),
 ]
 
 MARKETS = [
-    # (note name, catalog region, keyword pattern, extra inputs)
-    (
-        "Netherlands",
-        "netherlands",
-        r"\bnetherlands\b|\bdutch\b|\bde bilt\b|\bbleiswijk\b|\bwageningen\b",
-        ["data/scenarios/farm_viability_inputs_v0.json"],
-    ),
-    (
-        "India",
-        "india",
-        r"\bindia\b|\bindian\b|\bkarnataka\b|\bbengaluru\b|\bbangalore\b|\btamil nadu\b|\bandhra\b"
-        r"|\btelangana\b|\bchennai\b|\bkerala\b|\bmidh\b|\bkerc\b|\bbwssb\b",
-        ["data/scenarios/india_state_location_inputs_v0.json"],
-    ),
+    # (note name, catalog region and tag, extra inputs)
+    ("Netherlands", "netherlands", ["data/scenarios/farm_viability_inputs_v0.json"]),
+    ("India", "india", ["data/scenarios/india_state_location_inputs_v0.json"]),
 ]
-
-
-def fact_text(fact: dict) -> str:
-    context = fact.get("context") or {}
-    parts = [fact.get("statement", "")]
-    parts.extend(str(v) for v in context.values() if v is not None)
-    return " ".join(parts).lower()
 
 
 def truth_link(fact: dict) -> str:
@@ -73,9 +54,9 @@ def status_label(fact: dict) -> str:
     return status
 
 
-def matching_facts(facts: list[dict], pattern: str) -> list[dict]:
-    rx = re.compile(pattern, re.IGNORECASE)
-    hits = [f for f in facts if rx.search(fact_text(f))]
+def tagged_facts(facts: list[dict], kind: str, slug: str) -> list[dict]:
+    """Truths whose `contributes_to[kind]` lists slug (kind is "species" or "markets")."""
+    hits = [f for f in facts if slug in (tags_of(f).get(kind) or [])]
     return sorted(hits, key=lambda f: (domain_folder(f), f.get("fact_id", "")))
 
 
@@ -89,7 +70,7 @@ def render_truth_list(facts: list[dict]) -> list[str]:
         if folder != current:
             if current is not None:
                 lines.append("")
-            lines.append(f"### {folder}")
+            lines.append(f"### [[Truths/{folder}/{folder}|{folder}]]")
             lines.append("")
             current = folder
         lines.append(f"- {truth_link(fact)} ({status_label(fact)})")
@@ -106,12 +87,12 @@ def header(title: str) -> list[str]:
     ]
 
 
-def render_species_note(name: str, kind: str, pattern: str, profile: str, facts: list[dict]) -> str:
-    hits = matching_facts(facts, pattern)
+def render_species_note(name: str, kind: str, slug: str, profile: str, facts: list[dict]) -> str:
+    hits = tagged_facts(facts, "species", slug)
     lines = header(name)
     lines += [
-        f"Hub for {name.lower()} ({kind}). Truths are listed when their text names {name.lower()};",
-        "check each note's context (system, location, temperature) before reusing a value.",
+        f"Hub for {name.lower()} ({kind}). Lists every truth tagged `#species/{slug}`, grouped by topic.",
+        "Check each note's context (system, location, temperature) before reusing a value.",
         "",
         f"- Canonical profile: `{profile}`",
         "- Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]",
@@ -125,15 +106,15 @@ def render_species_note(name: str, kind: str, pattern: str, profile: str, facts:
     return "\n".join(lines)
 
 
-def render_market_note(name: str, region: str, pattern: str, inputs: list[str], facts: list[dict], catalog: dict) -> str:
-    hits = matching_facts(facts, pattern)
+def render_market_note(name: str, region: str, inputs: list[str], facts: list[dict], catalog: dict) -> str:
+    hits = tagged_facts(facts, "markets", region)
     parts = [c for c in catalog.get("components", []) if c.get("region") == region]
     running = [r for r in catalog.get("running_inputs", []) if r.get("region") == region]
     approved = sum(1 for c in parts if str(c.get("approval_status", "")).startswith("approved"))
     lines = header(name)
     lines += [
-        f"Hub for the {name} market. Truths are listed when their text names {name} or a place in it;",
-        "check each note's context before reusing a value.",
+        f"Hub for the {name} market. Lists every truth tagged `#market/{region}`, grouped by topic.",
+        "Check each note's context before reusing a value.",
         "",
         "## Prices and parts",
         "",
@@ -165,10 +146,10 @@ def build_outputs() -> dict[Path, str]:
     facts = [f for f, _ in load_facts()]
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     outputs: dict[Path, str] = {}
-    for name, kind, pattern, profile in SPECIES:
-        outputs[VAULT_ROOT / "Species" / f"{name}.md"] = render_species_note(name, kind, pattern, profile, facts)
-    for name, region, pattern, inputs in MARKETS:
-        outputs[VAULT_ROOT / "Markets" / f"{name}.md"] = render_market_note(name, region, pattern, inputs, facts, catalog)
+    for name, kind, slug, profile in SPECIES:
+        outputs[VAULT_ROOT / "Species" / f"{name}.md"] = render_species_note(name, kind, slug, profile, facts)
+    for name, region, inputs in MARKETS:
+        outputs[VAULT_ROOT / "Markets" / f"{name}.md"] = render_market_note(name, region, inputs, facts, catalog)
     outputs[VAULT_ROOT / "Species" / "Species.md"] = render_index(
         "Species", "One hub per fish and plant in the model.", [s[0] for s in SPECIES], "Species", "Markets/Markets|Markets"
     )
