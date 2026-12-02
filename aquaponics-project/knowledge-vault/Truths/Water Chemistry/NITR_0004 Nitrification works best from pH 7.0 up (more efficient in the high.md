@@ -8,6 +8,8 @@ source_id: "srac_454_rakocy_masser_losordo_aquaponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - water_chemistry
@@ -34,6 +36,12 @@ tags:
 - Source gate: trusted (source level E4; direct_quote and paraphrase; context partial)
 - Confidence: medium. Reason: SRAC 454 and the UVI system page agree on the endpoints; matches existing canon (inhibited at or below pH 6.0).
 - Corroboration: corroborated; `uvi_aquaponic_systems_page`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: truth NITR_0004 (medium confidence, Tier 1-2 corroborated)
+- Record: Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)
 
 ## Related Notes
 

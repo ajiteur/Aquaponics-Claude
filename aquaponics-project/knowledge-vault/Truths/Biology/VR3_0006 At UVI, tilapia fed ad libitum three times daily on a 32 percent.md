@@ -8,6 +8,8 @@ source_id: "rakocy_2004_tilapia_basil"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/validation_round3_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -36,6 +38,12 @@ tags:
 - Source gate: trusted (UVI research report.)
 - Confidence: high. Reason: Measured over six harvests; matches SRAC 454's 'usual' 1.7 and the SRAC 282 and FAO 589 range of 1.4 to 1.8.
 - Corroboration: corroborated; `rakocy_2004_tilapia_basil`, `srac_454`, `srac_282`, `fao_tp_589`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth VR3_0006 (C1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 005, approved as recommended (thread message 2026-11-26 16:21 Europe/Amsterdam)
 
 ## Related Notes
 

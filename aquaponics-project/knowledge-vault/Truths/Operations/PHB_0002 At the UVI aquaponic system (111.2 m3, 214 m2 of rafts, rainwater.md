@@ -8,6 +8,8 @@ source_id: "rakocy_ista6_uvi_update"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - operations
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Operator's own measured records in symposium proceedings.)
 - Confidence: medium. Reason: Measured dose totals, but the annual figure is a projection and the trial length is not restated.
 - Corroboration: corroborated; `rakocy_ista6_uvi_update`, `srac_454`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth PHB_0002 (C1: Tier 1, medium or high, corroborated)
+- Record: Approval Batch 006, approved as recommended (thread message 2026-11-26 23:13 Europe/Amsterdam)
 
 ## Related Notes
 

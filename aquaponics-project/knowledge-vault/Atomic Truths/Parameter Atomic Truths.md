@@ -1,14 +1,14 @@
 # Parameter Atomic Truths
 
-Generated at: `2026-04-14T16:13:16Z`
+Generated at: `2026-12-01T22:40:03Z`
 
-Source JSON: `C:\Users\ajith\Documents\Aquaponics\aquaponics-project\data\knowledge\atomic_facts\parameter_ranges.json`
+Source JSON: `data/knowledge/atomic_facts/parameter_ranges.json`
 
 Fact count: **3**
 
 ## PARAM_0001
 
-- Statement: At [[Reference/Explainers/pH|pH]] 7.0 or below, most ammonia is in the non-toxic form NH4+.
+- Statement: At pH 7.0 or below, most ammonia is in the non-toxic form NH4+.
 - Domain: `water_chemistry`
 - Type: `parameter`
 - Confidence: `high`
@@ -21,10 +21,15 @@ Fact count: **3**
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
   - source_gate_reason: `trusted_source`
+  - confidence_reason: `Tier 1 extension; the FA031 table gives about 0.7 percent NH3 at pH 7.0 and 28 C, so over 99 percent is NH4+.`
+  - corroboration: `{'status': 'corroborated', 'source_ids': ['uf_ifas_fa031_ammonia_in_aquatic_systems']}`
+  - source_tier_reason: `New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.`
+  - cross_check_note: `Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).`
+  - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
 
 ## PARAM_0002
 
-- Statement: At 82°F, the percentage of ammonia in the toxic [[Reference/Explainers/Unionized Ammonia NH3|NH3]] form is 2% at pH 7.5.
+- Statement: At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5.
 - Domain: `water_chemistry`
 - Type: `parameter`
 - Confidence: `high`
@@ -37,6 +42,11 @@ Fact count: **3**
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
   - source_gate_reason: `trusted_source`
+  - confidence_reason: `Tier 1 extension; the FA031 table at 28 C gives 1.7 percent at pH 7.4 and 2.7 percent at pH 7.6, which brackets 2 percent at pH 7.5.`
+  - corroboration: `{'status': 'corroborated', 'source_ids': ['uf_ifas_fa031_ammonia_in_aquatic_systems']}`
+  - source_tier_reason: `New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.`
+  - cross_check_note: `Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).`
+  - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
 
 ## PARAM_0003
 
@@ -53,6 +63,11 @@ Fact count: **3**
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
   - source_gate_reason: `trusted_source`
+  - confidence_reason: `Tier 1 extension; the FA031 table at 28 C gives 15.0 percent at pH 8.4 and 21.8 percent at pH 8.6, which brackets 18 percent at pH 8.5.`
+  - corroboration: `{'status': 'corroborated', 'source_ids': ['uf_ifas_fa031_ammonia_in_aquatic_systems']}`
+  - source_tier_reason: `New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.`
+  - cross_check_note: `Checked against: UF/IFAS FA031 'Ammonia in Aquatic Systems' (Tier 2 in the Trusted Source Map), https://ask.ifas.ufl.edu/publication/FA031 (read 2026-12-01).`
+  - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
 
 ## Related Notes
 

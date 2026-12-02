@@ -5,9 +5,11 @@ type: "parameter"
 confidence: "high"
 status: "accepted"
 source_id: "rakocy_2004_uvi_tilapia_basil_acta_hort_648"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/crop_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - biology
@@ -34,10 +36,17 @@ Note: Yield is harvested cut mass; fresh weight is implied but not stated. Culle
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (primary_research_source_already_cited_in_basil_corroboration_report)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: high. Reason: Primary measurement from the UVI system (Tier 1). The Basil corroboration report uses the same 2.0 kg/m2 figure from the same study, so not independent.
+- Corroboration: single_source
+- Why this tier: Primary UVI research paper (Rakocy et al. 2004); UVI system reports are Tier 1 in the Trusted Source Map, and the same paper is already Tier 1 as rakocy_2004_tilapia_basil.
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: UVI basil crop-cycle values from Rakocy et al. 2004 and ISTA6
 
 ## Related Notes
 

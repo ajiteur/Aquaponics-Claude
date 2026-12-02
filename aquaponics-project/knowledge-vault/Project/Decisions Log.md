@@ -2,6 +2,7 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+<<<<<<< HEAD
 ## 2026-12-02: Approval Batch 010
 
 - **Approve Batch 010 as recommended.** Approved for scenario use: the intake-limited fish growth structure with upkeep as the default (B1, still a candidate model; the Batch 003 rule stays as a sensitivity case) and marginal FCR 1.5 (B2). Truth FISH_0012 accepted (C1). The upkeep value (B3), the appetite cap (B4), FISH_0010 and FISH_0011 stay candidates. Decided by Ajit (03:25 Europe/Amsterdam).
@@ -11,6 +12,17 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Make cool water cut appetite, not feed conversion, and add an upkeep ration.** Why: four sources (FAO bioenergetic model, Schrama 2012, Konnert 2022, Mirea 2013) support it, and the old rule missed both directions of the UAE ration trial. Candidate, pending Batch 010. Proposed by Claude.
 - **Keep the appetite cap on by default (UQ-021).** Why: only one low-confidence paper shows tilapia eating about 3% of body weight a day at 22 °C; dropping the cap would make cool, unheated sites look better on that evidence alone. Proposed by Claude, decided by Ajit (2026-12-02, decision card).
 - **Move Subramanian 2025 to "tuned against".** Why: by the held-out rule, a farm that leads to a model change stops being out-of-sample. Proposed by Claude.
+=======
+## 2026-12-01: Approval Batch 009
+
+- **Approve Batch 009 as recommended.** B1: CORE_0012 and WARN_0001 (earthen ponds, one WUR source each) move from accepted back to candidate, at medium confidence; the change is recorded next to each truth. B2: the source tier, confidence reason and cross-check recorded for the 47 oldest truths are accepted as recorded. No simulation input uses these truths, so no results change. Decided by Ajit (23:39 Europe/Amsterdam).
+
+## 2026-12-01: Keep everything visible in Obsidian
+
+- **Show every truth's approval in its note, and generate the Source Register and the open-questions log from canon.** Why: approved-for-scenario truths were shown as "Not yet approved", the Source Register was an empty April placeholder, and the vault listed 6 of 20 open questions. Ajit asked that all information is created and stored in Obsidian. Asked by Ajit; built by Claude.
+- **Record source tier, confidence reason and cross-check for the 47 oldest truths, without changing their status.** Why: they were added before the reliability rule. 34 are corroborated by a second source and 13 rest on one source. Nine candidates (mostly Tier 3) had their confidence lowered from high to medium. Two accepted truths rest on a single source (CORE_0012 and WARN_0001, earthen ponds) and are flagged for Ajit's re-review. Asked by Ajit; checked by Claude, pending Ajit's review.
+- **Keep research files only in the repo.** The project's shared folder and the PC folders were checked file by file: every research file has a copy in `data/sources/`. The repo is the master copy. Checked by Claude.
+>>>>>>> origin/main
 
 ## 2026-12-01: Score validation in two parts, tuned and held out
 

@@ -8,6 +8,8 @@ source_id: "love_2015_commercial_aquaponics_survey"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/unit_economics_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - business
@@ -35,6 +37,13 @@ tags:
 - Source gate: trusted (peer_reviewed_journal_abstract_only_read)
 - Confidence: medium. Reason: Peer-reviewed, but only the abstract was read; associations from a self-selected sample, not causal.
 - Corroboration: corroborated; `engle_2015_srac_5006`
+- Cross-check: Climate and market-premium findings agree with SRAC 5006 (Engle 2015).
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: truth UE_0009 (medium confidence, Tier 1-2 corroborated)
+- Record: Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)
 
 ## Related Notes
 

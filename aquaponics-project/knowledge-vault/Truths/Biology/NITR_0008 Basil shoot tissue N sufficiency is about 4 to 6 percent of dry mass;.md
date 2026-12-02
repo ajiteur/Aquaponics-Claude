@@ -8,6 +8,8 @@ source_id: "solis_toapanta_fisher_gomez_2020_hortscience"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (source level E3; direct_number; context partial)
 - Confidence: medium. Reason: Peer-reviewed; the 4 to 6 percent range is a survey the paper cites, which was not checked itself.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

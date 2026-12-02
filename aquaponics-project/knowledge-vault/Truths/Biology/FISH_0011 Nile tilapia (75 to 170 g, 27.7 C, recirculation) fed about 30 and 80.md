@@ -8,6 +8,8 @@ source_id: "schrama_2012_bjn"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (British Journal of Nutrition, measured balance trial.)
 - Confidence: low. Reason: Table 2 and the maintenance energy read verbatim, but the g feed upkeep is our two-point arithmetic, the feed basis is probably dry matter, and aquaponic and pond sources imply higher apparent upkeep.
 - Corroboration: single_source; `schrama_2012_bjn`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

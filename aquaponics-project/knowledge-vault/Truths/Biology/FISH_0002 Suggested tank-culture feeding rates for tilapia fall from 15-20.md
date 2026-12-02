@@ -8,6 +8,8 @@ source_id: "srac_282"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (SRAC 282.)
 - Confidence: high. Reason: NCRAC 114 (NRC 1993, 28 C) and FAO AFFRIS Table 26b agree above 100 g.
 - Corroboration: corroborated; `srac_282`, `ncrac_114`, `fao_affris_table_26`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth FISH_0002 (D1: Tier 1-2, medium or high, corroborated)
+- Record: Approval Batch 003, approved as recommended (thread message 2026-11-26 05:54 Europe/Amsterdam)
 
 ## Related Notes
 

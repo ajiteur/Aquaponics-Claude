@@ -8,6 +8,8 @@ source_id: "anderson_2017_horticulturae_3_43"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (Open-access peer-reviewed.)
 - Confidence: medium. Reason: Controlled comparison, but koi not tilapia and one trial.
 - Corroboration: single_source; `anderson_2017_horticulturae_3_43`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

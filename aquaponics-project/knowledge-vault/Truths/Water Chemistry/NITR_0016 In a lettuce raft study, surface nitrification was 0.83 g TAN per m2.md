@@ -8,6 +8,8 @@ source_id: "anderson_goldstein_timmons_2019"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (Peer-reviewed (Aquacultural Engineering 86:101997).)
 - Confidence: medium. Reason: Abstract only; the root value is printed without the 'g' unit; TAN level of the measurement not read.
 - Corroboration: single_source; `anderson_goldstein_timmons_2019`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

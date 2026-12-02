@@ -8,6 +8,8 @@ source_id: "walters_currey_2015_ashs"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/basil_yield_response_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - biology
@@ -36,6 +38,12 @@ tags:
 - Source gate: conditional (Conference abstract plus the author's trade-press summary; not a full paper.)
 - Confidence: medium. Reason: Two write-ups of one trial agree; applies to young, open canopies only (context split with established cut-and-regrow crops).
 - Corroboration: corroborated; `walters_currey_2015_ashs`, `ciriello_2021`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth BYR_0005 (B1: Tier 2, medium, corroborated)
+- Record: Approval Batch 004, approved as recommended (thread message 2026-11-26 15:57 Europe/Amsterdam)
 
 ## Related Notes
 

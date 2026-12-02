@@ -5,9 +5,11 @@ type: "parameter"
 confidence: "high"
 status: "provisional"
 source_id: "osu_nitrification_media_bed_hla_6729"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/provisional_parameter_ranges.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -28,10 +30,17 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: high. Reason: Tier 1 extension; overlaps Nelson and Pade's 6.5 to 7.0 and UVI's operating 7.0 to 7.5 (PHB_0002). Ranges differ by context, so treat as guidance, not a limit.
+- Corroboration: corroborated; `nelson_pade_ph_blog`, `rakocy_ista6_uvi_update`
+- Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
+- Cross-check: Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

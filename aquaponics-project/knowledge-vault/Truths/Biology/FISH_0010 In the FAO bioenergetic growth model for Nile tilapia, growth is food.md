@@ -8,6 +8,8 @@ source_id: "fao_w5268e_annex3"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - biology
@@ -37,6 +39,10 @@ tags:
 - Source gate: trusted (FAO technical paper; model by Bolte, Nath and Ernst 1995.)
 - Confidence: medium. Reason: Published model parameters read from the FAO page (equation images unreadable, terms quoted in text). Pond-calibrated; the structure (temperature on intake and upkeep) agrees with Mirea 2013 and Hamed 2024 on conversion, but Workagegn 2014 and Azaza 2008 disagree.
 - Corroboration: conflicting; `fao_w5268e_annex3`, `mirea_2013`, `hamed_2024_bmc_vet_res`, `workagegn_2014`, `azaza_2008`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

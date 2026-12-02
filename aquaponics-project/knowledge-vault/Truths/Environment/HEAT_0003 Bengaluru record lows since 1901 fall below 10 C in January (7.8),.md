@@ -8,6 +8,8 @@ source_id: "wikipedia_bengaluru_weather_box_mirror"
 source_tier: "tier_3"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - environment
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (Tertiary mirror citing IMD; not checked against an IMD extremes document.)
 - Confidence: low. Reason: Single tertiary source.
 - Corroboration: single_source; `wikipedia_bengaluru_weather_box_mirror`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

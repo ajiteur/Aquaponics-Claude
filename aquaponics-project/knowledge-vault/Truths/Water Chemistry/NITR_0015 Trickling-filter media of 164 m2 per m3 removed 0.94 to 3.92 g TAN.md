@@ -8,6 +8,8 @@ source_id: "greiner_timmons_1998"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nitrogen_cycle_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - water_chemistry
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Peer-reviewed (Aquacultural Engineering 18:189-200).)
 - Confidence: medium. Reason: Measured rates; the paper's table and text swap the two filter volumes; heavily loaded RAS, not aquaponics.
 - Corroboration: corroborated; `greiner_timmons_1998`, `srac_453_1999`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth NITR_0015 (B1: Tier 2, medium, corroborated)
+- Record: Approval Batch 004, approved as recommended (thread message 2026-11-26 15:57 Europe/Amsterdam)
 
 ## Related Notes
 

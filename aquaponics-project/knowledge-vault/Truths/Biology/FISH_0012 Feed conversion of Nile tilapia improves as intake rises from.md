@@ -8,6 +8,8 @@ source_id: "konnert_2022_animal"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-12-02"
 tags:
   - truth
   - biology
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Peer-reviewed balance trials.)
 - Confidence: medium. Reason: Two independent Tier 2 trials agree on direction; Subramanian 2025 aquaponics (low confidence) also shows FCR 2.25 to 1.67 from low to high ration. Chowdhury 2011 (MSc thesis, summary only) shows FCR worsening near and above full ration, so the effect holds below appetite only.
 - Corroboration: corroborated; `konnert_2022_animal`, `schrama_2012_bjn`, `subramanian_2025_front_sustain_food_syst`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-12-02.
+- Scope: truth FISH_0012 (C1: Tier 2, medium, corroborated; holds below full appetite only)
+- Record: Approval Batch 010 C1, approved as recommended (project chat 03:25 Europe/Amsterdam)
 
 ## Related Notes
 

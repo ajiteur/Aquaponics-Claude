@@ -8,6 +8,8 @@ source_id: "wecr_2017_070_greenhouse_quickscan"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - business
@@ -38,6 +40,10 @@ tags:
 - Source gate: conditional (research_note_using_builder_quotes)
 - Confidence: low. Reason: 2017 prices for large greenhouses; a small farm greenhouse costs more per m2. KWIN 2026 (paid) has current figures.
 - Corroboration: single_source
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

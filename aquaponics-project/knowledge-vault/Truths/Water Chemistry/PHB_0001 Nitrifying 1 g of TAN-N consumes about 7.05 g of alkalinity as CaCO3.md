@@ -8,6 +8,8 @@ source_id: "ebeling_timmons_bisogni_2006_aquaculture_257_346"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-26"
 tags:
   - truth
   - water_chemistry
@@ -35,6 +37,12 @@ tags:
 - Source gate: trusted (Peer-reviewed RAS engineering paper, widely used.)
 - Confidence: high. Reason: Standard stoichiometry; the no-growth value from the US EPA manual agrees within 1 percent.
 - Corroboration: corroborated; `ebeling_timmons_bisogni_2006_aquaculture_257_346`, `us_epa_625_4_73_004a_via_cwea`
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-26.
+- Scope: truth PHB_0001 (C1: Tier 1, medium or high, corroborated)
+- Record: Approval Batch 006, approved as recommended (thread message 2026-11-26 23:13 Europe/Amsterdam)
 
 ## Related Notes
 

@@ -8,6 +8,8 @@ source_id: "tyson_2008_hortscience_43_719"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - water_chemistry
@@ -37,6 +39,10 @@ tags:
 - Source gate: conditional (Peer-reviewed, read via abstract record.)
 - Confidence: medium. Reason: Abstract-level read; one system.
 - Corroboration: single_source; `tyson_2008_hortscience_43_719`
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

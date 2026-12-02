@@ -8,6 +8,8 @@ source_id: "uvi_aquaponic_system_design"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/component_design_facts.json"
+approved_by: "Ajit"
+approved_date: "2026-11-25"
 tags:
   - truth
   - operations
@@ -36,6 +38,13 @@ tags:
 - Source gate: trusted (university_research_station_design_summary)
 - Confidence: medium. Reason: Direct figure; tropical evaporation, so a greenhouse elsewhere may differ.
 - Corroboration: corroborated; `srac_454`
+- Cross-check: SRAC 454 says closed aquaponic systems replace under 2% of volume a day.
+
+## Approval
+
+- Accepted. Approved by Ajit on 2026-11-25.
+- Scope: truth CD_0002 (medium confidence, Tier 1-2 corroborated)
+- Record: Approval Batch 001, approved as recommended (thread message 2026-11-25 23:56 Europe/Amsterdam)
 
 ## Related Notes
 

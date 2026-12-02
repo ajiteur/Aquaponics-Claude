@@ -5,9 +5,11 @@ type: "dependency"
 confidence: "high"
 status: "provisional"
 source_id: "osu_nitrification_media_bed_hla_6729"
-source_tier: null
+source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/provisional_operational_guidance.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - operations
@@ -28,10 +30,17 @@ tags:
 
 ## Reliability
 
-- Source tier: not recorded
+- Source tier: tier_1
 - Source gate: trusted (trusted_source)
-- Confidence: high. Reason: not recorded
-- Corroboration: not recorded
+- Confidence: high. Reason: Tier 1 extension; UVI dosed base routinely (PHB_0002), and nitrification consumes alkalinity (PHB_0001).
+- Corroboration: corroborated; `rakocy_ista6_uvi_update`, `ebeling_timmons_bisogni_2006_aquaculture_257_346`
+- Why this tier: Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.
+- Cross-check: Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH); canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity).
+- Reliability check added 2026-12-01 by Claude (vault audit thread); accepted by Ajit on 2026-12-01.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 

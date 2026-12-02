@@ -11,7 +11,8 @@
 ## Reference
 
 - [[Components/Components|Components]]
-- [[Sources/Source Register|Source Register]]
+- [[Sources/Source Register|Source Register]]: every source and research file
+- [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - [[Reference/Glossary and Naming Conventions|Glossary and Naming Conventions]]
 - [[Atomic Truths/Atomic Truths|Atomic Truths]] (older grouped view)
 - [[Learnings/Simulation Learnings|Simulation Learnings]] (older generated summary)

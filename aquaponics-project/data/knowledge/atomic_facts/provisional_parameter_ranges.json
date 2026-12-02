@@ -10,12 +10,35 @@
       "source_metadata": {
         "source_id": "osu_nitrification_media_bed_hla_6729",
         "section_id": "section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension; overlaps Nelson and Pade's 6.5 to 7.0 and UVI's operating 7.0 to 7.5 (PHB_0002). Ranges differ by context, so treat as guidance, not a limit.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nelson_pade_ph_blog",
+            "rakocy_ista6_uvi_update"
+          ]
+        },
+        "source_tier_reason": "Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.",
+        "cross_check_note": "Checked against: canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T215615Z",
       "provisional_reason": "guideline_or_recommendation_language"
@@ -25,17 +48,38 @@
       "statement": "A moderate pH range of 6.8 to 7.2 is often recommended for aquaponics.",
       "domain": "water_chemistry",
       "type": "parameter",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "osu_nitrification_media_bed_hla_6729",
         "section_id": "section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension, and the same source says it may be too restrictive (PROV_WARN_0001); sits inside Nelson and Pade's broader compromise range. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nelson_pade_ph_blog"
+          ]
+        },
+        "source_tier_reason": "Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T215615Z",
       "provisional_reason": "guideline_or_recommendation_language"
@@ -45,17 +89,36 @@
       "statement": "TAN in aquaponics systems is recommended to be maintained at less than 1 ppm.",
       "domain": "operations",
       "type": "parameter",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nmsu_cr680_water_quality_parameters",
         "section_id": "ph_section_001",
-        "source_type": "university_extension"
+        "source_type": "university_extension",
+        "source_tier": "tier_1"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json",
         "source_gate": "trusted",
-        "source_gate_reason": "trusted_source"
+        "source_gate_reason": "trusted_source",
+        "confidence_reason": "Tier 1 extension guideline; the Water Chemistry corroboration report repeats NMSU only, and no second source with the same limit was read. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "New Mexico State University extension circular CR-680; Tier 1 (university extension) in the Trusted Source Map.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T222043Z",
       "provisional_reason": "guideline_or_recommendation_language"
@@ -65,17 +128,36 @@
       "statement": "At pH 7.8, the availability of iron, boron, and manganese decreases even if they are present in the water.",
       "domain": "water_chemistry",
       "type": "parameter",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source for the pH 7.8 threshold. The direction is supported by e-GRO (Tier 1) and the Basil corroboration report (Fe uptake inhibited above pH 6.5), but no Tier 1-2 source gives 7.8 for Fe, B and Mn. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"
@@ -85,17 +167,36 @@
       "statement": "At pH 6.2, nitrification begins to slow down.",
       "domain": "water_chemistry",
       "type": "parameter",
-      "confidence": "high",
+      "confidence": "medium",
       "status": "provisional",
       "source_metadata": {
         "source_id": "nelson_pade_ph_blog",
         "section_id": "ph_master_factor_001",
-        "source_type": "commercial_manual"
+        "source_type": "commercial_manual",
+        "source_tier": "tier_3"
       },
       "review_metadata": {
         "reviewed_from_file": "review_nelson_pade_ph_blog_20260404T232541Z.json",
         "source_gate": "conditional",
-        "source_gate_reason": "source_conditional"
+        "source_gate_reason": "source_conditional",
+        "confidence_reason": "Tier 3 source for the pH 6.2 threshold. The direction is supported by SRAC 454 (NITR_0004: nitrification practically stops below 6.0) and Tyson 2008 (PHB_0006), but no Tier 1-2 source gives 6.2. Confidence lowered from high to medium on 2026-12-01.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": []
+        },
+        "source_tier_reason": "Nelson and Pade commercial blog; Tier 3 (commercial) in the Trusted Source Map, needs Tier 1-2 corroboration.",
+        "reliability_backfill": {
+          "date_local": "2026-12-01",
+          "by": "Claude (vault audit thread)",
+          "status": "accepted_by_user",
+          "note": "Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-01",
+            "scope": "backfilled source tier, confidence reason and corroboration accepted as recorded",
+            "record": "Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)"
+          }
+        }
       },
       "merged_at_utc": "20260404T232541Z",
       "provisional_reason": "source_conditional"

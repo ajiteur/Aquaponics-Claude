@@ -8,6 +8,8 @@ source_id: "wur_energiemonitor_2024"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/unit_economics_facts.json"
+approved_by: null
+approved_date: null
 tags:
   - truth
   - operations
@@ -37,6 +39,11 @@ tags:
 - Source gate: trusted (government_funded_wur_statistics_series)
 - Confidence: medium. Reason: Government-funded WUR time series; a sector average, not specific to basil or unheated production.
 - Corroboration: single_source
+- Cross-check: Order of magnitude matches about 95 PJ over about 10,000 ha.
+
+## Approval
+
+- Not yet approved.
 
 ## Related Notes
 
