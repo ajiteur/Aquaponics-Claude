@@ -63,6 +63,7 @@ CONCEPTS = {
     "oxygen-demand": ("Oxygen Demand and Saturation", "oxygen-water-quality"),
     "suspended-solids": ("Suspended Solids", "oxygen-water-quality"),
     "water-temperature-limits": ("Water Temperature Limits", "oxygen-water-quality"),
+    "water-temperature-control": ("Water Temperature Control and Measurement", "oxygen-water-quality"),
     "fish-feeding-ration": ("Fish Feeding and Ration", "fish-growth-feed"),
     "feed-conversion": ("Feed Conversion (FCR)", "fish-growth-feed"),
     "fish-temperature-response": ("Fish Growth and Temperature", "fish-growth-feed"),
