@@ -1,14 +1,14 @@
 {
   "version": "0.1",
   "status": "candidate_pending_user_review",
-  "description": "Oxygen balance and aeration energy model (candidate, pending Ajit's approval). Turns daily feed into an oxygen demand range, corrects aerator transfer for water temperature, saturation and the DO held in the tanks, and gives aeration electricity as kWh per day. Scenario estimate, not validated. Not aeration adequacy, oxygen-transfer capacity or total oxygen demand of a real system.",
+  "description": "Oxygen balance and aeration energy model (candidate model, approved for scenario use in Batch 013; report-only for cost). Turns daily feed into an oxygen demand range, corrects aerator transfer for water temperature, saturation and the DO held in the tanks, and gives aeration electricity as kWh per day. Scenario estimate, not validated. Not aeration adequacy, oxygen-transfer capacity or total oxygen demand of a real system.",
   "source_basis": {
     "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
     "research_notes": "data/sources/research_reports/notes/Aquaponics oxygen and water quality/",
     "canonical_owner": "data/knowledge/models/oxygen_aeration_models.json",
     "code": "src/oxygen_aeration.py",
     "added_date_local": "2026-12-02",
-    "approval_batch": "pending_batch_013"
+    "approval_batch": "batch_013_approved"
   },
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
   "records": [
@@ -19,22 +19,67 @@
       "status": "candidate_pending_user_review",
       "equation_text": "DO_sat = DO0(T) x F_P. ln DO0 = c0 + c1/T + c2/T^2 + c3/T^3 + c4/T^4 (T in K, mg/L, 1 atm). F_P = (P - u)(1 - theta0 P) / ((1 - u)(1 - theta0)), P and u in atm; theta0 = 0.000975 - 1.426e-5 t + 6.436e-8 t^2 (t in C); u = exp(11.8571 - 3840.70/T - 216961/T^2).",
       "coefficients": {
-        "c": [-139.34411, 157570.1, -66423080.0, 12438000000.0, -862194900000.0],
-        "theta0": [0.000975, -1.426e-05, 6.436e-08],
-        "vapour_pressure": [11.8571, -3840.70, -216961.0]
+        "c": [
+          -139.34411,
+          157570.1,
+          -66423080.0,
+          12438000000.0,
+          -862194900000.0
+        ],
+        "theta0": [
+          0.000975,
+          -1.426e-05,
+          6.436e-08
+        ],
+        "vapour_pressure": [
+          11.8571,
+          -3840.7,
+          -216961.0
+        ]
       },
-      "check_values_mg_l_at_1_atm": {"20": 9.0924, "25": 8.2635, "30": 7.5588},
-      "check_value_pressure": {"t_c": 25, "p_atm": 0.9, "do_mg_l": 7.4109},
-      "source_ids": ["usgs_tm_2011_03_do_saturation", "ysi_xa00055_o2_solubility_table"],
-      "source_metadata": {"source_tier": "tier_1", "source_type": "official_agency_method"},
+      "check_values_mg_l_at_1_atm": {
+        "20": 9.0924,
+        "25": 8.2635,
+        "30": 7.5588
+      },
+      "check_value_pressure": {
+        "t_c": 25,
+        "p_atm": 0.9,
+        "do_mg_l": 7.4109
+      },
+      "source_ids": [
+        "usgs_tm_2011_03_do_saturation",
+        "ysi_xa00055_o2_solubility_table"
+      ],
+      "source_metadata": {
+        "source_tier": "tier_1",
+        "source_type": "official_agency_method"
+      },
       "review_metadata": {
         "source_gate": "trusted",
         "source_gate_reason": "USGS Office of Water Quality Technical Memorandum 2011.03 adopts Benson & Krause (1980, 1984), the Standard Methods basis.",
         "confidence": "high",
         "confidence_reason": "Coded values match the YSI solubility table to two decimals at 20, 25 and 30 C.",
-        "corroboration": {"status": "corroborated", "source_ids": ["usgs_tm_2011_03_do_saturation", "ysi_xa00055_o2_solubility_table"]}
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "usgs_tm_2011_03_do_saturation",
+            "ysi_xa00055_o2_solubility_table"
+          ]
+        }
       },
-      "context_tags": ["fresh_water", "salinity_0", "0_to_40_c"]
+      "context_tags": [
+        "fresh_water",
+        "salinity_0",
+        "0_to_40_c"
+      ],
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-02",
+        "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+        "scope": "Approval Batch 013 B1: approved for scenario use"
+      }
     },
     {
       "model_id": "standard_atmosphere_pressure",
@@ -42,17 +87,43 @@
       "kind": "equation",
       "status": "candidate_pending_user_review",
       "equation_text": "p = 101325 x (1 - 2.25577e-5 x h)^5.25588 Pa, h = elevation in m. Same as the troposphere gradient-layer form p/p_s = (T/T_s)^(-g0/(aR)) with a = -0.0065 K/m, T_s = 288.16 K.",
-      "coefficients": {"p0_pa": 101325.0, "k_per_m": 2.25577e-05, "exponent": 5.25588},
-      "check_values": {"914_m_kpa": 90.8},
+      "coefficients": {
+        "p0_pa": 101325.0,
+        "k_per_m": 2.25577e-05,
+        "exponent": 5.25588
+      },
+      "check_values": {
+        "914_m_kpa": 90.8
+      },
       "use_note": "Standard atmosphere only. USGS asks for true station pressure; weather shifts it by a few percent. A site's elevation is a site input, not a model value.",
-      "source_ids": ["engineering_toolbox_air_altitude_pressure", "anderson_mcgraw_hill_ch3_standard_atmosphere"],
-      "source_metadata": {"source_tier": "tier_2", "source_type": "engineering_textbook"},
+      "source_ids": [
+        "engineering_toolbox_air_altitude_pressure",
+        "anderson_mcgraw_hill_ch3_standard_atmosphere"
+      ],
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "engineering_textbook"
+      },
       "review_metadata": {
         "source_gate": "trusted",
         "source_gate_reason": "Textbook standard-atmosphere equation (McGraw-Hill aerospace text, ch. 3), with the closed form from Engineering ToolBox (Tier 3) reproducing its table.",
         "confidence": "high",
         "confidence_reason": "Physical standard; the two forms agree (90.8 kPa at 914 m) and the YSI altitude table (90 percent of sea-level saturation at about 880 m) is consistent.",
-        "corroboration": {"status": "corroborated", "source_ids": ["engineering_toolbox_air_altitude_pressure", "anderson_mcgraw_hill_ch3_standard_atmosphere", "ysi_xa00055_o2_solubility_table"]}
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "engineering_toolbox_air_altitude_pressure",
+            "anderson_mcgraw_hill_ch3_standard_atmosphere",
+            "ysi_xa00055_o2_solubility_table"
+          ]
+        }
+      },
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-02",
+        "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+        "scope": "Approval Batch 013 B1: approved for scenario use"
       }
     },
     {
@@ -62,11 +133,45 @@
       "status": "candidate_pending_user_review",
       "equation_text": "O2 demand (kg/day) = feed (kg/day) x (fish + nitrifiers + heterotrophs). Nitrifiers = protein fraction x 0.092 x 4.18 (low) or 4.57 (high) g O2 per g TAN-N when the feed protein is given, else the budget term.",
       "terms_kg_o2_per_kg_feed": {
-        "fish": {"low": 0.25, "high": 0.5, "source_ids": ["timmons_ista7_loading_growth_slides", "watten_ista7_co2_control_slides"], "note": "0.25 Timmons budget (Westers 0.20-0.25, carp 0.23); 0.25-0.5 Watten et al. Generic warm-water practice, not tilapia-specific."},
-        "nitrifiers_budget": {"low": 0.12, "high": 0.12, "source_ids": ["timmons_ista7_loading_growth_slides"]},
-        "nitrifiers_g_o2_per_g_tan_n": {"low": 4.18, "high": 4.57, "source_ids": ["ebeling_timmons_bisogni_2006_aquaculture_257_346"], "note": "4.18 includes cell synthesis; 4.57 is the traditional value. Different bases, not a conflict."},
-        "tan_n_per_kg_feed_protein": {"value": 0.092, "source_ids": ["ebeling_timmons_bisogni_2006_aquaculture_257_346"], "note": "P_TAN = feed x protein fraction x 0.092 (already used in src/feed_waste_tan_loads.py)."},
-        "heterotrophs": {"low": 0.13, "high": 0.5, "source_ids": ["timmons_ista7_loading_growth_slides"], "note": "0.13 with good solids removal; up to 0.5 when solids stay in the system. Aquaponics keeps solids on purpose (UVI removes about 50 percent), so the high end is plausible but unmeasured."}
+        "fish": {
+          "low": 0.25,
+          "high": 0.5,
+          "source_ids": [
+            "timmons_ista7_loading_growth_slides",
+            "watten_ista7_co2_control_slides"
+          ],
+          "note": "0.25 Timmons budget (Westers 0.20-0.25, carp 0.23); 0.25-0.5 Watten et al. Generic warm-water practice, not tilapia-specific."
+        },
+        "nitrifiers_budget": {
+          "low": 0.12,
+          "high": 0.12,
+          "source_ids": [
+            "timmons_ista7_loading_growth_slides"
+          ]
+        },
+        "nitrifiers_g_o2_per_g_tan_n": {
+          "low": 4.18,
+          "high": 4.57,
+          "source_ids": [
+            "ebeling_timmons_bisogni_2006_aquaculture_257_346"
+          ],
+          "note": "4.18 includes cell synthesis; 4.57 is the traditional value. Different bases, not a conflict."
+        },
+        "tan_n_per_kg_feed_protein": {
+          "value": 0.092,
+          "source_ids": [
+            "ebeling_timmons_bisogni_2006_aquaculture_257_346"
+          ],
+          "note": "P_TAN = feed x protein fraction x 0.092 (already used in src/feed_waste_tan_loads.py)."
+        },
+        "heterotrophs": {
+          "low": 0.13,
+          "high": 0.5,
+          "source_ids": [
+            "timmons_ista7_loading_growth_slides"
+          ],
+          "note": "0.13 with good solids removal; up to 0.5 when solids stay in the system. Aquaponics keeps solids on purpose (UVI removes about 50 percent), so the high end is plausible but unmeasured."
+        }
       },
       "cross_checks": [
         "Timmons total 0.50 kg O2/kg feed, design about 1.0 when solids handling is poor.",
@@ -74,13 +179,30 @@
         "Kim & Jo 1999 respirometry implies 0.38-0.57 kg O2/kg feed for 400 g fish at 30 C fed 1.0-1.5 percent BW/day (derived), above the 0.25 fish term: kept as a separate path, not averaged."
       ],
       "not_included": "Plant root respiration, plant uptake of ammonium before nitrification, and mineralisation offsets are not quantified (gaps).",
-      "source_metadata": {"source_tier": "tier_2", "source_type": "course_material_and_extension"},
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "course_material_and_extension"
+      },
       "review_metadata": {
         "source_gate": "conditional",
         "source_gate_reason": "Budget terms come from RAS short-course slides (Timmons, ISTA7) and SRAC 451; stoichiometry from a peer-reviewed paper.",
         "confidence": "medium",
         "confidence_reason": "Totals agree across Timmons and SRAC 451; no total measured in any coupled aquaponics system; terms are generic warm-water RAS values.",
-        "corroboration": {"status": "corroborated", "source_ids": ["timmons_ista7_loading_growth_slides", "srac_451", "ebeling_timmons_bisogni_2006_aquaculture_257_346"]}
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "timmons_ista7_loading_growth_slides",
+            "srac_451",
+            "ebeling_timmons_bisogni_2006_aquaculture_257_346"
+          ]
+        }
+      },
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-02",
+        "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+        "scope": "Approval Batch 013 B2: approved for scenario use as a range"
       }
     },
     {
@@ -91,18 +213,63 @@
       "equation_text": "Delivered efficiency (kg O2/kWh) = SAE x alpha x theta^(T-20) x (beta x DO_sat(T, P) - DO_target) / DO_sat(20 C, 1 atm). Electricity (kWh/day) = O2 demand / delivered efficiency.",
       "equation_status": "The full expression is consistent with every verified definition (SAE at 20 C, 0 mg/L, clean water; alpha; beta; theta) but was not seen printed in an opened source. Cross-checked against Boyd's field rule: actual transfer at 3-4 mg/L DO is 40-60 percent of SAE.",
       "parameters": {
-        "sae_kg_o2_per_kwh": {"low": 0.6, "high": 1.8, "source_ids": ["srac_3700_tucker_2005"], "note": "Diffusers at 3-4 ft (0.9-1.2 m): 1-3 lb O2/hp-h x 0.61 (SRAC 3700). Boyd 1998 via USDA-NRCS AEN-3: diffused air 1.1-2.0, mean 1.5 lb O2/hp-h (0.67-1.22 kg O2/kWh). Shallower airstones are less efficient: no measurement under 0.9 m."},
-        "alpha": {"low": 0.66, "high": 1.07, "mean": 0.94, "source_ids": ["shelton_boyd_1983_tafs_112_120"], "note": "Pond water. Wastewater alpha is 0.3-0.8; aquaponics water with organics is likely between, unmeasured."},
-        "beta": {"low": 0.92, "high": 1.0, "mean": 0.98, "source_ids": ["shelton_boyd_1983_tafs_112_120"]},
-        "theta": {"value": 1.024, "source_ids": ["roy_2024_heliyon_10_e26367"], "note": "Clean water; Roy et al. cite ASCE 2-06 and Shelton & Boyd 1983."}
+        "sae_kg_o2_per_kwh": {
+          "low": 0.6,
+          "high": 1.8,
+          "source_ids": [
+            "srac_3700_tucker_2005"
+          ],
+          "note": "Diffusers at 3-4 ft (0.9-1.2 m): 1-3 lb O2/hp-h x 0.61 (SRAC 3700). Boyd 1998 via USDA-NRCS AEN-3: diffused air 1.1-2.0, mean 1.5 lb O2/hp-h (0.67-1.22 kg O2/kWh). Shallower airstones are less efficient: no measurement under 0.9 m."
+        },
+        "alpha": {
+          "low": 0.66,
+          "high": 1.07,
+          "mean": 0.94,
+          "source_ids": [
+            "shelton_boyd_1983_tafs_112_120"
+          ],
+          "note": "Pond water. Wastewater alpha is 0.3-0.8; aquaponics water with organics is likely between, unmeasured."
+        },
+        "beta": {
+          "low": 0.92,
+          "high": 1.0,
+          "mean": 0.98,
+          "source_ids": [
+            "shelton_boyd_1983_tafs_112_120"
+          ]
+        },
+        "theta": {
+          "value": 1.024,
+          "source_ids": [
+            "roy_2024_heliyon_10_e26367"
+          ],
+          "note": "Clean water; Roy et al. cite ASCE 2-06 and Shelton & Boyd 1983."
+        }
       },
-      "source_metadata": {"source_tier": "tier_1", "source_type": "extension_and_peer_reviewed"},
+      "source_metadata": {
+        "source_tier": "tier_1",
+        "source_type": "extension_and_peer_reviewed"
+      },
       "review_metadata": {
         "source_gate": "conditional",
         "source_gate_reason": "SAE from SRAC 3700 (extension, Tier 1) and Boyd via USDA-NRCS; alpha and beta from pond water; the full equation is assembled from verified definitions.",
         "confidence": "low",
         "confidence_reason": "SAE range is wide (3x) and from ponds or 0.9-1.2 m depth; no SAE for airstones in shallow tanks; no aquaponics alpha; no measured aeration kWh in any aquaponics system.",
-        "corroboration": {"status": "corroborated", "source_ids": ["srac_3700_tucker_2005", "usda_nrcs_aen_3_pond_aeration", "boyd_2015_gsa_efficiency_of_mechanical_aeration"]}
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_3700_tucker_2005",
+            "usda_nrcs_aen_3_pond_aeration",
+            "boyd_2015_gsa_efficiency_of_mechanical_aeration"
+          ]
+        }
+      },
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-02",
+        "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+        "scope": "Approval Batch 013 B3: approved for reporting only; B4: not yet used for aeration electricity in cost (keep rated part power)"
       }
     },
     {
@@ -111,11 +278,51 @@
       "kind": "threshold_table",
       "status": "candidate_pending_user_review",
       "targets": [
-        {"compartment": "fish_tank", "species": "tilapia", "operating_range_mg_l": {"low": 5.0, "high": 7.5}, "chronic_growth_limit_mg_l": 3.5, "source_ids": ["srac_282"], "note": "Default DO_target for the aeration model is the operating floor 5.0 (also the canon tilapia minimum_dissolved_oxygen_mg_L)."},
-        {"compartment": "fish_tank", "species": "tilapia", "incipient_do_mg_l": 5.5, "life_stage": "over 200 g", "source_ids": ["tran_duy_2011_aquac_res_43_730"], "note": "Feed intake stops rising at about 5.5 mg/L; context split with SRAC's chronic limit."},
-        {"compartment": "biofilter_effluent", "minimum_mg_l": 2.0, "source_ids": ["ebeling_ista7_biofiltration_overview"]},
-        {"compartment": "raft_root_zone", "species": "lettuce", "critical_below_mg_l": 2.1, "temperature_c": 24, "source_ids": ["goto_1996_acta_hort_440"]},
-        {"compartment": "raft_root_zone", "species": "basil", "value": null, "note": "No threshold in the evidence (Huntenburg et al. 2026 calls for one)."}
+        {
+          "compartment": "fish_tank",
+          "species": "tilapia",
+          "operating_range_mg_l": {
+            "low": 5.0,
+            "high": 7.5
+          },
+          "chronic_growth_limit_mg_l": 3.5,
+          "source_ids": [
+            "srac_282"
+          ],
+          "note": "Default DO_target for the aeration model is the operating floor 5.0 (also the canon tilapia minimum_dissolved_oxygen_mg_L)."
+        },
+        {
+          "compartment": "fish_tank",
+          "species": "tilapia",
+          "incipient_do_mg_l": 5.5,
+          "life_stage": "over 200 g",
+          "source_ids": [
+            "tran_duy_2011_aquac_res_43_730"
+          ],
+          "note": "Feed intake stops rising at about 5.5 mg/L; context split with SRAC's chronic limit."
+        },
+        {
+          "compartment": "biofilter_effluent",
+          "minimum_mg_l": 2.0,
+          "source_ids": [
+            "ebeling_ista7_biofiltration_overview"
+          ]
+        },
+        {
+          "compartment": "raft_root_zone",
+          "species": "lettuce",
+          "critical_below_mg_l": 2.1,
+          "temperature_c": 24,
+          "source_ids": [
+            "goto_1996_acta_hort_440"
+          ]
+        },
+        {
+          "compartment": "raft_root_zone",
+          "species": "basil",
+          "value": null,
+          "note": "No threshold in the evidence (Huntenburg et al. 2026 calls for one)."
+        }
       ],
       "use_note": "Targets are context, not fish safety or aeration adequacy."
     }

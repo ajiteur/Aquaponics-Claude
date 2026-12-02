@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Candidates until Ajit approves them (Approval Batch 013). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+  "description": "Atomic facts from the oxygen and water quality deep research (2026-12-02). Batch 013 (2026-12-02): 11 accepted (C1), 22 remain candidates (C2). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
   "facts": [
     {
       "fact_id": "OWQ_0001",
@@ -7,8 +7,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "tank or RAS culture"
       },
@@ -33,7 +32,13 @@
             "srac_453"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -54,7 +59,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -67,8 +78,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "tank trials, satiation feeding"
       },
@@ -91,7 +101,13 @@
             "tran_duy_2008_aquaculture_275_152"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -118,7 +134,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -187,7 +209,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "temperature_c": "28 +/- 2",
@@ -252,7 +280,13 @@
             "note": "sources disagree or use different bases"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "temperature_c": "23-24",
@@ -315,7 +349,13 @@
             "note": "single source, consistency not checkable"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Ocimum basilicum",
@@ -377,7 +417,13 @@
             "note": "single source, consistency not checkable"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Lactuca sativa",
@@ -439,7 +485,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "biofilter"
@@ -503,7 +555,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "temperature_c": "22-25",
@@ -516,8 +574,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "RAS"
       },
@@ -541,7 +598,13 @@
             "watten_ista7_co2_control_slides"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -565,7 +628,13 @@
             "note": "other species, system, scale or water than coupled tilapia aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "ras"
@@ -577,8 +646,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "RAS, autotrophic nitrification"
       },
@@ -602,7 +670,13 @@
             "srac_451"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -622,7 +696,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -685,7 +765,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "temperature_c": "20, 25, 30",
@@ -699,8 +785,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "fresh water, salinity 0"
       },
@@ -723,7 +808,13 @@
             "ysi_xa00055_o2_solubility_table"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -741,7 +832,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -750,8 +847,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "fresh water"
       },
@@ -776,7 +872,13 @@
             "usgs_tm_2011_03_do_saturation"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -795,7 +897,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -804,8 +912,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "ponds and deep tanks, clean water 20 C, DO 0"
       },
@@ -829,7 +936,13 @@
             "watten_ista7_co2_control_slides"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -859,7 +972,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "pond"
@@ -919,7 +1038,13 @@
             "note": "other species, system, scale or water than coupled tilapia aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "pond"
@@ -983,7 +1108,13 @@
             "note": "other species, system, scale or water than coupled tilapia aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "pond"
@@ -1046,7 +1177,13 @@
             "note": "sources disagree or use different bases"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "wastewater"
@@ -1106,7 +1243,13 @@
             "note": "single source, consistency not checkable"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "ras"
@@ -1118,8 +1261,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "UVI coupled DWC raft, tropical"
       },
@@ -1142,7 +1284,13 @@
             "rakocy_ista9_uvi_aquaponic_system"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -1164,7 +1312,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "dwc_raft",
@@ -1231,7 +1385,13 @@
             "note": "other species, system, scale or water than coupled tilapia aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "dwc_raft",
@@ -1299,7 +1459,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus"
@@ -1363,7 +1529,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "ph": "6.5-8.0"
@@ -1422,7 +1594,13 @@
             "note": "sources disagree or use different bases"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "system_type": "ras"
@@ -1487,7 +1665,13 @@
             "note": "sources disagree or use different bases"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -1551,7 +1735,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -1610,7 +1800,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -1678,7 +1874,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -1691,8 +1893,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "RAS and aquaponics guidance"
       },
@@ -1716,7 +1917,13 @@
             "nmsu_cr_680"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -1737,7 +1944,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -1799,7 +2012,13 @@
             "note": "read from abstract, summary or secondary citation, full methods not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "temperature_c": "27.3",
@@ -1863,7 +2082,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -1872,8 +2097,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "RAS and aquaponics guidance"
       },
@@ -1898,7 +2122,13 @@
             "srac_464"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -1917,7 +2147,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     },
     {
@@ -1926,8 +2162,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "species fact sheets"
       },
@@ -1951,7 +2186,13 @@
             "nmsu_cr_680"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C1: accepted as a truth"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -1978,7 +2219,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus"
@@ -2045,7 +2292,13 @@
             "note": "wide range or few data points"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth; candidate, pending Ajit's approval (Batch 013)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 013)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-02",
+          "record": "Approval Batch 013, approved as recommended (project chat 2026-12-02 16:53 Europe/Amsterdam)",
+          "scope": "Approval Batch 013 C3: GRADE certainty as recorded"
+        }
       }
     }
   ]
