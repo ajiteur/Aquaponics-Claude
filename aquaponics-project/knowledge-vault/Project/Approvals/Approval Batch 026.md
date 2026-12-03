@@ -40,7 +40,8 @@ Every value below is a candidate. Answer with one line, for example "approve bat
 | D3 | LET_0003: dry matter 0.039-0.044, tissue N 5.68-5.84 % | **Keep candidate** (single source) |
 | D4 | LET_0004: SRAC 454 Bibb and green leaf design examples | **Accept** (corroborated by Anderson) |
 | D5 | LET_0005: Pantanella 2012 romaine yields | **Keep candidate** (abstract only) |
-| D6 | LET_0006: UVI leaf lettuce 1,404 cases a year | **Accept** (corroborated by SRAC 454) |
+| D6 | LET_0006: UVI leaf lettuce 1,404 cases a year | **Keep candidate.** Gatekeeper change: SRAC 454 comes from the same UVI group, so it is not independent corroboration |
+| D7 | GRADE certainty for LET_0001-0006 as recorded (moderate; LET_0005 low) | **Approve** |
 
 ## E. Known gaps (no action needed now)
 
