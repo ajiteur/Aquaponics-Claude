@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "pH and Alkalinity"
 type: "mechanism"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "watten_ista7_co2_control_slides"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/ph-alkalinity
   - topic/oxygen-water-quality
   - concept/dissolved-co2
@@ -24,8 +24,6 @@ tags:
 # GM_0012
 
 > Removing CO2 by stripping raises pH without changing alkalinity (no alkalinity is lost or gained across a device that only removes CO2); in a worked RAS example at 100 mg/L alkalinity, a stripper taking CO2 from 40 to 13.6 mg/L raised pH from 6.8 to 7.2.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 019 A2: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 

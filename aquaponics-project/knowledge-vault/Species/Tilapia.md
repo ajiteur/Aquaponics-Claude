@@ -95,7 +95,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
-- [[Truths/pH and Alkalinity/GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,|GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,]] (provisional)
+- [[Truths/pH and Alkalinity/GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,|GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,]] (accepted, approved)
 
 ## Related Notes
 

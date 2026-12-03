@@ -1,6 +1,6 @@
 # Approval Batches 019 and 020 (one reply)
 
-Open. Both arrive in one PR (#74, which also records Batches 016 to 018). Reply "approve batches 019 and 020 as recommended", or name the items you want changed (for example "020 A3: accept"). Full tables with sources and reasons stay in each batch note. Rule: accept only corroborated Tier 1 or 2 items with medium or high confidence.
+Approved as recommended by Ajit on 2026-12-03 (04:20 Europe/Amsterdam, "approve batches 019 and 020 as recommended"). Both arrive in one PR (#74, which also records Batches 016 to 018). Full tables with sources and reasons stay in each batch note. Rule: accept only corroborated Tier 1 or 2 items with medium or high confidence.
 
 ## [[Project/Approvals/Approval Batch 019|Batch 019]]: pH swing (one loop, CO2 lowers pH for plants, stripped before the fish)
 
