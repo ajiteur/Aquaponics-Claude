@@ -198,7 +198,14 @@
               ]
             }
           },
-          "schema_choice_todo": "Number of days for \"several\" is not sourced. Ask an operator or find a dosing protocol with a number (Batch 028)."
+          "schema_choice_todo": "Number of days for \"several\" is not sourced. Ask an operator or find a dosing protocol with a number (Batch 028).",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-04",
+            "scope": "Approval Batch 028 A1-A6: dose rule for scenario use (replace the day's loss in full; close a start-of-day gap over base_gap_spread_days, default 3 as a labelled scenario default, sensitivity 2 and 5; operator limit optional; ph_rise_from_dose report-only)",
+            "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+          },
+          "approval_status": "approved_for_scenario_use"
         },
         "fish_nh3_excretion_alkalinity_credit_g_CaCO3_per_g_N": {
           "value": null,

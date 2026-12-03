@@ -11,7 +11,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]]
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]]
 
-## Accepted truths (16)
+## Accepted truths (17)
 
 - [[Truths/Fish Growth and Feed/FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's|FISH_0001]]: Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's aquaponic Nile tilapia averaged 1.7.
 - [[Truths/Fish Growth and Feed/FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20|FISH_0002]]: Suggested tank-culture feeding rates for tilapia fall from 15-20 percent of body weight a day for fry under 0.5 g to 3-5 percent at 18-75 g and 1.5-3 percent from 75 g to market size.
@@ -29,8 +29,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032]]: Nile tilapia have lethal temperature limits of about 11-12 C and 42 C, a preferred range of 31-36 C and a growth optimum of 27-29 C in culture.
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036]]: Nile tilapia stop feeding below about 17.2 C and feed less with more disease at 10-16 C; the FAO bioenergetic model puts feeding at about 1 percent of maximum at 18.7 C, and tilapia do not spawn below 20 C.
 - [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037]]: Nile tilapia grow best at about 27-32 C: SRAC 283 gives 29.4-31.1 C with growth about three times that at 22 C, the FAO bioenergetic model has its feeding optimum at 32.4 C (lower limit 18.7, upper 39.7 C), and a 26/28/30 C trial grew fish best at 30 C.
+- [[Truths/Fish Growth and Feed/WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of|WAT_0007]]: In a European catfish RAS the water balance was 555 L/day in, of which 32 L/day was lost by evaporation and 460 L/day was discarded; adding lettuce aquaponics could cut the input to the water lost by evaporation (about 50 L/day). Water use was 0.59 m3 per kg catfish, against 0.24 m3/kg reported for tilapia RAS, 0.5-0.7 m3/kg in super-intensive recirculation, about 1 m3/kg in RAS on average and up to 45 m3/kg in extensive ponds (Verdegem et al. 2006, cited).
 
-## Candidate truths (28)
+## Candidate truths (27)
 
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002]]: In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of their commercial ration plus fresh duckweed (Lemna minor) at 30% ate 33% less commercial feed with no significant difference in final weight; the authors report 23% lower feed cost per kg of fish.
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003]]: Dried duckweed replaced 50% (1:1 dry weight) of a 40% crude-protein commercial feed for Nile tilapia fingerlings (about 3 g) over 50 days in cages with no significant difference in final weight or specific growth rate; duckweed alone gave the poorest growth.
@@ -58,7 +59,6 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Fish Growth and Feed/PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5|PHB_0013]]: After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5 g) raised oxygen uptake from a standard metabolic rate of 129.2 to a peak of 248.2 umol O2/min/kg (about 1.9 times) at 12.1 h after feeding, and the specific dynamic action lasted 63.8 h.
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008]]: Studies disagree on how tilapia FCR changes below the growth optimum: Azaza et al. 2008 found FCR best at 26 and 30 C (vs 22 and 34 C), Mirea 2013 found FCR rising with temperature from 20 to 30 C, and Workagegn 2014 found feed use worst at 24 C (of 24 to 34 C).
 - [[Truths/Fish Growth and Feed/WAT_0003 Water use per kg of fish was about 267 L in coupled aquaponics, 322 L|WAT_0003]]: Water use per kg of fish was about 267 L in coupled aquaponics, 322 L in decoupled aquaponics and 220 L with anaerobic digestion (the same water also grew 339-368 kg of lettuce); the water exchange rate was 165-260 L per kg feed, within the 100-1000 L/kg feed range of conventional RAS.
-- [[Truths/Fish Growth and Feed/WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of|WAT_0007]]: In a European catfish RAS the water balance was 555 L/day in, of which 32 L/day was lost by evaporation and 460 L/day was discarded; adding lettuce aquaponics could cut the input to the water lost by evaporation (about 50 L/day). Water use was 0.59 m3 per kg catfish, against 0.24 m3/kg reported for tilapia RAS, 0.5-0.7 m3/kg in super-intensive recirculation, about 1 m3/kg in RAS on average and up to 45 m3/kg in extensive ponds (Verdegem et al. 2006, cited).
 - [[Truths/Fish Growth and Feed/WAT_0013 Danish model-type III recirculating trout farms use a maximum of|WAT_0013]]: Danish model-type III recirculating trout farms use a maximum of about 3,600 L of new water per kg of fish produced, with water intake roughly 15-25 times lower than traditional flow-through farms; fully recirculating RAS are defined as systems with a recycle ratio above 90%.
 
 ## Also relevant here (14)

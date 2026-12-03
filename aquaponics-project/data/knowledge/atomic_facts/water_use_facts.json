@@ -7,8 +7,7 @@
       "domain": "system_comparison",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "pilot coupled (CAP), decoupled (DAP) and coupled + anaerobic digestion (CAP-AD) aquaponics, tilapia and lettuce, 3 months"
       },
@@ -32,7 +31,13 @@
             "food_water_watch_2009_ras_water"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A1: accept WAT_0001",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -60,7 +65,13 @@
             "note": "one pilot unit per system type"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_and_decoupled_aquaponics",
@@ -126,7 +137,13 @@
             "note": "share depends on the solids filter design"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_and_decoupled_aquaponics"
@@ -193,7 +210,13 @@
             "note": "allocation of shared water to fish only"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_and_decoupled_aquaponics",
@@ -261,7 +284,13 @@
             "note": "koi, indoor, no sludge discharge"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_aquaponics",
@@ -332,7 +361,13 @@
             "note": "derived per-kg figure"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_aquaponics",
@@ -395,7 +430,13 @@
             "note": "general guidance, read from a summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_aquaponics"
@@ -408,8 +449,7 @@
       "domain": "system_comparison",
       "type": "comparison",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "pilot catfish RAS with lettuce aquaponics, Germany"
       },
@@ -433,7 +473,13 @@
             "zhu_2024_rcr_208_107716"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A7: accept WAT_0007",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -460,7 +506,13 @@
             "note": "catfish, cited tilapia value"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "ras",
@@ -474,8 +526,7 @@
       "domain": "system_comparison",
       "type": "comparison",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "catfish-lettuce aquaponics vs hydroponics, Germany, 3 experiments"
       },
@@ -498,7 +549,13 @@
             "barbosa_2015_ijerph_12_6879"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A8: accept WAT_0008",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -525,7 +582,13 @@
             "note": "three short runs, one site"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_aquaponics_vs_hydroponics",
@@ -539,8 +602,7 @@
       "domain": "system_comparison",
       "type": "comparison",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "modelled hydroponic NFT greenhouse vs conventional field lettuce",
         "location": "Yuma, Arizona"
@@ -565,7 +627,13 @@
             "calone_2019_stoten_catfish_lettuce"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A9: accept WAT_0009",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -592,7 +660,13 @@
             "note": "modelled, one hot site, no cooling water"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "hydroponic_vs_field",
@@ -607,8 +681,7 @@
       "domain": "system_comparison",
       "type": "comparison",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "global crop production model"
       },
@@ -631,7 +704,13 @@
             "barbosa_2015_ijerph_12_6879"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A10: accept WAT_0010",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -655,7 +734,13 @@
             "note": "green and grey water included; vegetable group, not lettuce or basil"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "field_crops"
@@ -725,7 +810,13 @@
             "note": "data not shown, derived per kg"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "indoor_hydroponic",
@@ -795,7 +886,13 @@
             "note": "derived per kg"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_aquaponics",
@@ -860,7 +957,13 @@
             "note": "trout, partial recirculation, read from a summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "ras",
@@ -875,8 +978,7 @@
       "domain": "system_comparison",
       "type": "mechanism",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "decoupled aquaponics prototype, tilapia and tomato",
         "location": "Germany"
@@ -900,7 +1002,13 @@
             "kysu_2021_aquaponics_manual"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A14: accept WAT_0014",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -927,7 +1035,13 @@
             "note": "no measured volume in the abstract"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 029)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 029 A15: GRADE certainty as recorded",
+          "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "decoupled_aquaponics",

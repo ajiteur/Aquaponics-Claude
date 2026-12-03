@@ -1142,9 +1142,15 @@
       },
       "open_question": "UQ-019",
       "status": "candidate",
-      "approval_status": "scenario_range_pending_UQ_019; high end changed 168 -> 210 pending Approval Batch 028",
+      "approval_status": "scenario_range_pending_UQ_019",
       "note": "Source water matters: Dutch tap water (95-155 mg/L alkalinity) still needs base; South Indian borewells (88-530 mg/L) may need acid instead (PHB_0009, PHB_0011). Acid is not modelled.",
-      "used_by": "site_models.ph_base_dosing"
+      "used_by": "site_models.ph_base_dosing",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 028 B1: high end 168 -> 210 g per kg feed (model result, low confidence); the range stays a scenario range pending UQ-019",
+        "record": "Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)"
+      }
     },
     "lamp_photon_utilisation_fraction": {
       "low": 0.86,

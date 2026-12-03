@@ -1,6 +1,6 @@
 # Approval Batch 028
 
-Status: pending Ajit's review. Base-dose rule for the carbonate alkalinity buffer: the unsourced 30 mg/L/day cap is replaced. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry "Base dose rule replaces the 30 mg/L/day cap"). Code: `src/ph_buffer.py`. Model record: `carbonate_alkalinity_buffer` in `data/knowledge/models/water_chemistry_models.json`. Not counted in any cost: transport, own labour, land, packaging.
+Status: approved as recommended by Ajit on 2026-12-04 (00:00 Europe/Amsterdam, "approve batches 028 and 029 as recommended"), after he merged PR #99. Applied: the dose rule (A1-A6) is approved for scenario use in `water_chemistry_models.json` (canon and runtime mirror); `base_gap_spread_days` 3 stays a labelled scenario default and a gap; the catalog high end for base is 210 g per kg feed (B1), still a scenario range pending UQ-019; the run file cases are design choices (B2). Base-dose rule for the carbonate alkalinity buffer: the unsourced 30 mg/L/day cap is replaced. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry "Base dose rule replaces the 30 mg/L/day cap"). Code: `src/ph_buffer.py`. Model record: `carbonate_alkalinity_buffer` in `data/knowledge/models/water_chemistry_models.json`. Not counted in any cost: transport, own labour, land, packaging.
 
 Everything here is a candidate and a scenario estimate, not validated. Nothing here is a fish-safety result.
 
