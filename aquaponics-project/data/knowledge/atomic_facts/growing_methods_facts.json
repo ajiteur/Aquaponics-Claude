@@ -712,6 +712,243 @@
         "system_type": "cage_and_tank"
       },
       "approval_batch": "batch_018"
+    },
+    {
+      "fact_id": "GM_0011",
+      "statement": "RAS CO2 degassers are designed and operated at about 40-78% CO2 removal per pass, gas-to-liquid ratios above 5 add little further removal, and in a forced-ventilated trickling filter each gram of CO2 removed at a gas-to-liquid ratio of 5 cost about 26.0 kJ of heat, 91% of it latent (evaporation).",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS trickling filter / degasser"
+      },
+      "source_metadata": {
+        "source_id": "karimi_2020_aquaeng_88_102042",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Karimi, Eding, Aarnink, Groot Koerkamp & Verreth 2020, The effect of gas to liquid ratio on carbon dioxide removal and heat loss across a forced ventilated trickling filter, Aquacultural Engineering 88:102042, DOI 10.1016/j.aquaeng.2019.102042, https://edepot.wur.nl/512961"
+      },
+      "review_metadata": {
+        "reviewed_from": "pH swing research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal, Tier 1.",
+        "confidence_reason": "The 40-78% range is the paper's literature summary; the 66% packed-tower example and 60%/20% figures in Watten's course material (OWQ_0022) fall inside it. Heat figure is one unit at one site.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "karimi_2020_aquaeng_88_102042",
+            "watten_ista7_co2_control_slides"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "components-design"
+        ],
+        "concepts": [
+          "dissolved-co2",
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "fish-farm degasser, not an aquaponic loop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0012",
+      "statement": "Removing CO2 by stripping raises pH without changing alkalinity (no alkalinity is lost or gained across a device that only removes CO2); in a worked RAS example at 100 mg/L alkalinity, a stripper taking CO2 from 40 to 13.6 mg/L raised pH from 6.8 to 7.2.",
+      "domain": "water_quality",
+      "type": "mechanism",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS packed-column stripper"
+      },
+      "source_metadata": {
+        "source_id": "watten_ista7_co2_control_slides",
+        "source_type": "course_material",
+        "source_tier": "tier_2",
+        "citation": "Watten, Timmons, Vinci, Summerfelt & Piedrahita, Carbon Dioxide Stripping: Fundamentals and Computer Design Model, ISTA7 RAS short course, https://ag.arizona.edu/azaqua/ista/ISTA7/RecircWorkshop/Workshop%20PP%20%20&%20Misc%20Papers%20Adobe%202006/8%20Gas%20Transfer/Degassing/CO2%20Control.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "pH swing research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "Course material by established RAS engineers, not peer-reviewed.",
+        "confidence_reason": "Standard carbonate chemistry; the project's carbonate model (src/ph_buffer.py) gives the same direction and similar values; Karimi 2020 measured higher outlet than inlet pH across a trickling filter.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "watten_ista7_co2_control_slides",
+            "karimi_2020_aquaeng_88_102042"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-co2",
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "course slides, not peer-reviewed"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0013",
+      "statement": "Texas A&M extension guidance states that plants prefer pH below 6.5, Nile tilapia grow best at pH 7-8 and nitrifiers have their optimum near 7.0-8.0 (inhibited at 6.0), so a system pH of 7 is a compromise; it keeps dissolved CO2 below 20 ppm and says limestone or crushed coral buffers pH against acidification from nitrification.",
+      "domain": "water_quality",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "coupled aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "tamu_eht147_2020",
+        "source_type": "extension_guide",
+        "source_tier": "tier_1",
+        "citation": "Masabni & Sink 2020, Water Quality in Aquaponics, Texas A&M AgriLife Extension EHT-147, https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2020/10/Water-Quality-In-Aquaponics-Sink-Masabni.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "pH swing research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension guide, Tier 1.",
+        "confidence_reason": "Agrees with NMSU H-173 (GM_0005) on the one-loop compromise and with NITR_0004 on nitrification pH.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "tamu_eht147_2020",
+            "nmsu_h173_2019"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "system-basics"
+        ],
+        "concepts": [
+          "ph-operating-range",
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "guidance ranges, not measured"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
+    },
+    {
+      "fact_id": "GM_0014",
+      "statement": "Root-zone inorganic carbon raised hydroponic lettuce growth modestly: 1-5 mM bicarbonate increased lettuce biomass by about 10% at pH 6.4, and root-zone CO2 at 1,500 ppm increased aeroponic lettuce shoot dry weight by about 20%, with pH held by HCl or NaOH rather than by CO2.",
+      "domain": "plants",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "deep-flow hydroponics and aeroponics, lettuce and pepper"
+      },
+      "source_metadata": {
+        "source_id": "leibar_porcel_2020_actahort_1273_93",
+        "source_type": "conference_proceedings",
+        "source_tier": "tier_2",
+        "citation": "Leibar-Porcel, McAinsh & Dodd 2020, Root-zone CO2 enrichment increases biomass accumulation in lettuce and pepper grown hydroponically and aeroponically, Acta Horticulturae 1273:93-100, DOI 10.17660/ActaHortic.2020.1273.13"
+      },
+      "review_metadata": {
+        "reviewed_from": "pH swing research (web reads 2026-12-02)",
+        "read_date_local": "2026-12-02",
+        "source_gate": "conditional",
+        "source_gate_reason": "ISHS proceedings, peer-reviewed but conference-level.",
+        "confidence_reason": "One research group; effects modest and partly non-significant in one case.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "leibar_porcel_2020_actahort_1273_93"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+      },
+      "added_date_local": "2026-12-02",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (growing methods thread), 2026-12-02"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "single source"
+          },
+          {
+            "reason": "imprecision",
+            "note": "small effects, one non-significant result"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+      }
     }
   ]
 }

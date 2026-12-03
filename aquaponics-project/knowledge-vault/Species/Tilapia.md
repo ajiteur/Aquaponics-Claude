@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (56)
+## Truths (57)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -90,6 +90,10 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
+
+### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
+
+- [[Truths/pH and Alkalinity/GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,|GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,]] (provisional)
 
 ## Related Notes
 

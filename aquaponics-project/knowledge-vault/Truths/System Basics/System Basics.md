@@ -23,13 +23,14 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/System Basics/CORE_0012 Earthen ponds can use and make unavailable water and nutrient|CORE_0012]]: Earthen ponds can use and make unavailable water and nutrient resources to associated fish and plants.
 - [[Truths/System Basics/WARN_0001 Using earthen ponds can lower the water and nutrient use efficiency|WARN_0001]]: Using earthen ponds can lower the water and nutrient use efficiency of the system.
 
-## Also relevant here (3)
+## Also relevant here (4)
 
 Filed under another topic, but tagged with this one too.
 
 - [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002]]: SRAC 5006 states that, considering only profitability, hydroponic production of vegetables may be more profitable than aquaponics, and that labour was 46% of total operating costs (40% of total annual costs) in the one study based on commercial operations (Tokunaga et al. 2015); it complements UE_0010, which records that the fish portion was often not profitable.
 - [[Truths/Energy and Climate/GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg|GM_0006]]: A climate-model comparison estimated purchased energy to produce 1 kg dry weight of lettuce at 247 kWhe in a plant factory (vertical farm) against 70 kWhe in a Netherlands greenhouse, 111 in the UAE and 182 and 211 in Sweden (with and without supplementary lighting), while the plant factory used water, CO2 and land more efficiently.
 - [[Truths/Costs and Economics/GM_0007 Several large, venture-funded vertical farming companies failed or|GM_0007]]: Several large, venture-funded vertical farming companies failed or restructured in 2023-2025: Infarm went insolvent in its main European markets in 2023, AeroFarms filed for Chapter 11 in June 2023 (emerging in September 2023), Bowery Farming ceased operations in November 2024 after raising over $700 million, and Plenty filed for bankruptcy on 24 March 2025 after raising nearly $1 billion; reported causes include rising energy prices and interest rates, unsustainable expenses, slow ramp-up and plant disease.
+- [[Truths/pH and Alkalinity/GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,|GM_0013]]: Texas A&M extension guidance states that plants prefer pH below 6.5, Nile tilapia grow best at pH 7-8 and nitrifiers have their optimum near 7.0-8.0 (inhibited at 6.0), so a system pH of 7 is a compromise; it keeps dissolved CO2 below 20 ppm and says limestone or crushed coral buffers pH against acidification from nitrification.
 
 ## Related Notes
 

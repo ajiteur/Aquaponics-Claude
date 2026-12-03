@@ -15,7 +15,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
-- [[Concepts/pH Operating Range|pH Operating Range]] (10 truths)
+- [[Concepts/pH Operating Range|pH Operating Range]] (11 truths)
 - [[Concepts/Acid from Nitrification|Acid from Nitrification]] (8 truths)
 - [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (7 truths)
 - [[Concepts/Source Water Alkalinity|Source Water Alkalinity]] (3 truths)
@@ -23,7 +23,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
-- [[Concepts/Dissolved CO2|Dissolved CO2]] (3 truths)
+- [[Concepts/Dissolved CO2|Dissolved CO2]] (5 truths)
 - [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (13 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (5 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (3 truths)
@@ -74,7 +74,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (6 truths)
-- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (9 truths)
+- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (13 truths)
 
 ## Related Notes
 
