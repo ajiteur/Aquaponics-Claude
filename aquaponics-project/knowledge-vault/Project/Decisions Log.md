@@ -8,6 +8,10 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **No nitrite term.** Why: no chronic tilapia growth data were found, and the simulation does not track nitrite. Proposed by Claude.
 - **Do not add a crowding term to explain small-unit losses; keep UQ-023 open.** Why: the trials' own water tests rule out ammonia, nitrite, nitrate and DO; what is left (tank size or social effect, CO2, uneaten feed) has no source that separates the causes. Shown as a problem with counter-measures instead, as Ajit asked for such problems. Proposed by Claude.
 
+## 2026-12-03: Approval Batch 021 approved
+
+- **Approve Batch 021 as recommended.** The ammonia appetite factor (f_NH3: full intake up to 0.068 mg NH3-N/L, falling to 0.48 at 0.88 mg/L) is approved for scenario use with its steep and off sensitivity cases; it stays a candidate model. No nitrite term. UQ-023 stays open, narrowed. Accepted as truths: FISH_0023, FISH_0029, FISH_0031; the other 7 stay candidates. GRADE certainty approved as recorded. Decided by Ajit (project chat, 04:34 Europe/Amsterdam); recorded by Claude.
+
 ## 2026-12-03: Approval Batches 019 and 020 approved
 
 - **Approve Batches 019 and 020 as recommended, in one reply.** Accepted as truths: GM_0011-0013 (CO2 degassing, stripping CO2 raises pH, pH 7 compromise) and OPG_0001, OPG_0002, OPG_0005, OPG_0008 (calcium and potassium bases for pH, no sodium bicarbonate, cool lettuce germination, root-water cooling). GM_0014 and OPG_0003, 0004, 0006, 0007, 0009 stay candidates. GRADE certainty approved as recorded. The pH swing stays a research candidate behind the hydroponic baseline and decoupling. Decided by Ajit (project chat, 04:20 Europe/Amsterdam); recorded by Claude.

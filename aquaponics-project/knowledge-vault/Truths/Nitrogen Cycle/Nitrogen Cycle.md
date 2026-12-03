@@ -18,7 +18,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Reference/Explainers/TAN|TAN]]
 - [[Reference/Explainers/Unionized Ammonia NH3|Unionized Ammonia NH3]]
 
-## Accepted truths (24)
+## Accepted truths (25)
 
 - [[Truths/Nitrogen Cycle/CORE_0004 When microbes convert ammonia to nitrate, hydrogen ions are released|CORE_0004]]: When microbes convert ammonia to nitrate, hydrogen ions are released.
 - [[Truths/Nitrogen Cycle/CORE_0008 Fish waste and uneaten feed release ammonia into the water|CORE_0008]]: Fish waste and uneaten feed release ammonia into the water.
@@ -31,6 +31,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/CORE_0019 The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN)|CORE_0019]]: The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN).
 - [[Truths/Nitrogen Cycle/CORE_0020 Most commercial ammonia test kits measure TAN|CORE_0020]]: Most commercial ammonia test kits measure TAN.
 - [[Truths/Nitrogen Cycle/CORE_0021 Fish can tolerate higher TAN levels if the water pH is less than 7.0|CORE_0021]]: Fish can tolerate higher TAN levels if the water pH is less than 7.0.
+- [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031]]: Nile tilapia tolerate nitrite far better when small: the 96-hour median lethal concentration was 81 mg nitrite-N/L for 4.4 g fish but 8 mg/L for 91 g fish, and adding chloride (calcium or sodium chloride) protected both sizes.
 - [[Truths/Nitrogen Cycle/NITR_0002 In raft aquaponics, a significant amount of nitrification happens on|NITR_0002]]: In raft aquaponics, a significant amount of nitrification happens on the undersides of the polystyrene rafts.
 - [[Truths/Nitrogen Cycle/NITR_0004 Nitrification works best from pH 7.0 up (more efficient in the high|NITR_0004]]: Nitrification works best from pH 7.0 up (more efficient in the high 8s) and practically stops below pH 6.0.
 - [[Truths/Nitrogen Cycle/NITR_0006 Temperature affects fixed-film nitrification less than the Arrhenius|NITR_0006]]: Temperature affects fixed-film nitrification less than the Arrhenius equation predicts: at 20 C the rate rises about 4.3 percent per C when TAN-limited and about 1.1 percent per C when oxygen-limited.
@@ -45,9 +46,8 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
 - [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]: Warmer water has more toxic NH3 at a given pH than cooler water.
 
-## Candidate truths (17)
+## Candidate truths (16)
 
-- [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031]]: Nile tilapia tolerate nitrite far better when small: the 96-hour median lethal concentration was 81 mg nitrite-N/L for 4.4 g fish but 8 mg/L for 91 g fish, and adding chloride (calcium or sodium chloride) protected both sizes.
 - [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032]]: A trade review gives, for fish in general, 0.3 to 0.5 mg/L nitrite as a chronic level that can reduce growth and disease resistance, a chloride to nitrite ratio of 6 to 10 to 1 as protection, and for tilapia keeping nitrate below 500 mg N/L (juveniles at 1,000 mg N/L gained 29 percent less).
 - [[Truths/Nitrogen Cycle/NITR_0001 In UVI-style raft aquaponics, the raft can treat the waste of about|NITR_0001]]: In UVI-style raft aquaponics, the raft can treat the waste of about 180 g of fish feed per m2 of grow area per day, if solids are removed before the raft.
 - [[Truths/Nitrogen Cycle/NITR_0003 Biofilter nitrification rate rises roughly in step with TAN below|NITR_0003]]: Biofilter nitrification rate rises roughly in step with TAN below about 2 mg/L and stops rising above about 3 to 4 mg/L.

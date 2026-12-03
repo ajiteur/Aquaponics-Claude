@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Nitrogen Cycle"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "atwood_2001_naja"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - topic/fish-growth-feed
   - concept/nitrite-nitrate-limits
@@ -24,8 +24,6 @@ tags:
 # FISH_0031
 
 > Nile tilapia tolerate nitrite far better when small: the 96-hour median lethal concentration was 81 mg nitrite-N/L for 4.4 g fish but 8 mg/L for 91 g fish, and adding chloride (calcium or sodium chloride) protected both sizes.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 021 B7: accepted as a truth
+- Record: Approval Batch 021, approved as recommended (project chat 2026-12-03 04:34 Europe/Amsterdam)
 
 ## Contributes to
 

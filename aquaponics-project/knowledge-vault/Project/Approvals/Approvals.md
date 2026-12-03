@@ -24,7 +24,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 019|Approval Batch 019]]: approved as recommended by Ajit on 2026-12-03, pH swing (GM_0011-0014)
 - [[Project/Approvals/Approval Batch 020|Approval Batch 020]]: approved as recommended by Ajit on 2026-12-03, operational guidance (OPG_0001-0009)
 - [[Project/Approvals/Approval Batches 019 and 020 (one reply)|Approval Batches 019 and 020 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-03
-- [[Project/Approvals/Approval Batch 021|Approval Batch 021]]: open, fish growth in small units: ammonia appetite factor, nitrite, UQ-023 (FISH_0023-0032)
+- [[Project/Approvals/Approval Batch 021|Approval Batch 021]]: approved as recommended by Ajit on 2026-12-03, fish growth in small units: ammonia appetite factor, nitrite, UQ-023 (FISH_0023-0032)
 
 ## Related Notes
 
