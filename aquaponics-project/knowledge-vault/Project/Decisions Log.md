@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Fish growth and ammonia (UQ-023)
+
+- **Add an ammonia appetite factor (f_NH3) as a candidate, on by default, with "steep" and "off" sensitivity cases.** Why: four trials agree that un-ionised ammonia lowers tilapia growth above about 0.07 mg NH3-N/L, but disagree on how fast, so the range is run instead of one number. It lowers appetite, as the one trial that measured intake shows. Proposed by Claude; approval in Batch 021 (A1, A2).
+- **No nitrite term.** Why: no chronic tilapia growth data were found, and the simulation does not track nitrite. Proposed by Claude.
+- **Do not add a crowding term to explain small-unit losses; keep UQ-023 open.** Why: the trials' own water tests rule out ammonia, nitrite, nitrate and DO; what is left (tank size or social effect, CO2, uneaten feed) has no source that separates the causes. Shown as a problem with counter-measures instead, as Ajit asked for such problems. Proposed by Claude.
+
 ## 2026-12-03: Approval Batches 016 to 018 approved
 
 - **Approve Batches 016, 017 and 018 as recommended, in one reply.** Accepted as truths: CUT_0001, FISH_0013-0015, GM_0001-0005 and GM_0008. Approved for scenario use: the India tilapia sale price ₹100-250/kg (low confidence, fish sales offset only), the opt-in fish sales offset, the duckweed lever as conditional, the cool-water appetite range as sensitivity cases, and the low-oxygen appetite factor on by default (still a candidate model). No crowding term. UQ-021 and UQ-022 resolved; UQ-023 and UQ-024 stay open. Aeration from the oxygen balance stays a conditional lever. All other truths in the three batches stay candidates. GRADE certainty approved as recorded. Decided by Ajit (project chat, 00:08 Europe/Amsterdam); recorded by Claude.

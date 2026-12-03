@@ -7,10 +7,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
-- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (11 truths)
+- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (17 truths)
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (18 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
-- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (6 truths)
+- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (5 truths)
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
@@ -32,10 +32,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (15 truths)
-- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (11 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (16 truths)
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (12 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (16 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (5 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (8 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
