@@ -1,0 +1,14 @@
+{
+  "label": "Fish loop check: tilapia + basil DWC, Netherlands glasshouse, against the same unit without fish (bought nutrients)",
+  "_how_to_edit": "build_file is the aquaponic base (edit that build, not this file). The no-fish unit is the same build with system_type hydroponic_no_fish. hydro_patch changes only the no-fish unit. Every value here is labelled with its origin.",
+  "fish_loop_check": {
+    "build_file": "runs/configure_basil_dwc_nl.json",
+    "plant_price_band": {
+      "low": 7,
+      "high": 9,
+      "origin": "CBI 2020 basil wholesale band, approved"
+    },
+    "fish_price_grid": [0, 2, 4, 6, 8, 10, 12],
+    "fish_price_grid_origin": "Points to read off, not evidence. No Dutch farm-gate tilapia price (UQ-024)."
+  }
+}

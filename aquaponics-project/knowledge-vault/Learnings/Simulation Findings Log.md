@@ -15,6 +15,17 @@ Research and model pass for UQ-023 (report: `data/sources/research_reports/markd
 - **Validation unchanged:** tuned against 13 of 16, held out 3 of 4 within 25%. Hadjeb's 3.0 and 4.5 kg/m3 tanks are still missed: their measured ammonia is under 0.002 mg NH3-N/L and nitrite under 0.08 mg/L, so neither explains the loss.
 - **What is left for UQ-023:** a small-tank or social effect (a clean-water aquarium trial shows it at 2.6-6.5 kg/m3), CO2 at low pH, or uneaten feed. Not modelled.
 
+## 2026-12-03: Do the fish earn their keep? No-fish hydroponic baseline (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/nitrogen-cycle #topic/system-basics #species/basil #species/tilapia #market/netherlands #market/india
+
+New: any configurator build can be costed without fish (`"system_type": "hydroponic_no_fish"`), buying the crop's nitrogen as fertiliser salts, and `scripts/fish_loop_check.py` (`run.bat fish_loop_basil_karnataka`, `fish_loop_basil_nl`) sets the two side by side. Details in [[Learnings/Fish Loop Check|Fish Loop Check]]. Not counted: transport, labour (same regime in both), land, packaging.
+
+- **Karnataka:** the no-fish unit covers its counted cost at ₹73/kg of basil (mid; ₹47-102), against ₹158 for the aquaponic unit before fish sales. The fish loop pays only if tilapia sells for ₹124/kg or more with basil at ₹100 (₹167 with basil at ₹250; ₹97 if yields were equal). The candidate listings run ₹100-250, so the farm-gate tilapia price (UQ-024) decides it.
+- **Netherlands:** the fish loop needs tilapia at about €10.2-10.5/kg (mid; €12.5 high case). The no-fish unit still costs €19/kg of basil, against €7-9, because heating dominates both.
+- **Yield ratio is the biggest unknown:** from 1.07 to 1.54 (GM_0001 CI), the Karnataka break-even moves from ₹106 to ₹168 (basil ₹100).
+- **Leans:** India blower and pump kept at aquaponic size and fish labour uncounted, both push the real break-even higher; unpriced micronutrients, acid and (NL) three salts push it a little lower.
+
 ## 2026-12-02: Cost levers toward break-even (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #topic/fish-growth-feed #topic/energy-climate #species/basil #species/tilapia #market/netherlands #market/india

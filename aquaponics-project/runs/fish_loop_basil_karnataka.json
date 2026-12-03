@@ -1,0 +1,14 @@
+{
+  "label": "Fish loop check: tilapia + basil DWC, 100 m2, Karnataka polyhouse, against the same unit without fish (bought nutrients)",
+  "_how_to_edit": "build_file is the aquaponic base (edit that build, not this file). The no-fish unit is the same build with system_type hydroponic_no_fish. hydro_patch changes only the no-fish unit (a smaller blower, say). Every value here is labelled with its origin.",
+  "fish_loop_check": {
+    "build_file": "runs/configure_basil_dwc_karnataka.json",
+    "plant_price_band": {
+      "low": 100,
+      "high": 250,
+      "origin": "Ajit's Bangalore basil price, approved Batch 001"
+    },
+    "fish_price_grid": [0, 50, 100, 150, 200, 250, 300],
+    "fish_price_grid_origin": "Points to read off, not evidence. Candidate tilapia listings Rs 100-250/kg (approved for the fish sales offset, Batch 016 B1); no Karnataka farm-gate price (UQ-024)."
+  }
+}
