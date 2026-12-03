@@ -12,13 +12,37 @@
         "description": "fixture scaled to the yearly Karnataka build per m2 of raft (feed, water, plant-loop volume, fish water in); the base fixture feeds about 7 g/m2/day, the build about 80"
       },
       {
-        "case": "build_feed_ratio_no_dose_cap",
+        "case": "build_feed_ratio_old_cap_30",
         "scale_to_build": true,
-        "description": "as build_feed_ratio, with the model's 30 mg/L/day base-dose safeguard (no sourced value) set high enough not to bind",
+        "description": "as build_feed_ratio, with the old 30 mg/L/day dose cap (no source; replaced in Batch 028) given as an operator limit, to show what the cap did",
         "patch": {
           "both": {
             "water_chemistry": {
-              "max_base_dose_mg_L_as_CaCO3_per_day": 1000.0
+              "max_base_dose_mg_L_as_CaCO3_per_day": 30.0
+            }
+          }
+        }
+      },
+      {
+        "case": "build_feed_ratio_gap_spread_2",
+        "scale_to_build": true,
+        "description": "as build_feed_ratio, with a start-of-day pH gap closed over 2 days instead of 3 (sensitivity value of base_gap_spread_days, Batch 028)",
+        "patch": {
+          "both": {
+            "water_chemistry": {
+              "base_gap_spread_days": 2.0
+            }
+          }
+        }
+      },
+      {
+        "case": "build_feed_ratio_gap_spread_5",
+        "scale_to_build": true,
+        "description": "as build_feed_ratio, with a start-of-day pH gap closed over 5 days instead of 3 (sensitivity value of base_gap_spread_days, Batch 028)",
+        "patch": {
+          "both": {
+            "water_chemistry": {
+              "base_gap_spread_days": 5.0
             }
           }
         }

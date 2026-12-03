@@ -551,7 +551,7 @@
           "within_25_percent": false,
           "scored": false,
           "note": "3.0 percent body weight a day offered for 56 days at 28.85 C; f_T 1.000; DO 4.7 mg/L, f_DO at start 1.00; default model (intake_limited_maintenance)",
-          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed)."
         },
         {
           "metric": "fcr_d3_0",
@@ -561,7 +561,7 @@
           "within_25_percent": false,
           "scored": false,
           "note": "FCR on feed offered (default model)",
-          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed)."
         },
         {
           "metric": "fish_end_mean_g_d4_5",
@@ -571,7 +571,7 @@
           "within_25_percent": false,
           "scored": false,
           "note": "3.0 percent body weight a day offered for 56 days at 29.95 C; f_T 1.000; DO 3.95 mg/L, f_DO at start 1.00; default model (intake_limited_maintenance)",
-          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed)."
         },
         {
           "metric": "fcr_d4_5",
@@ -581,7 +581,7 @@
           "within_25_percent": false,
           "scored": false,
           "note": "FCR on feed offered (default model)",
-          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023)."
+          "excluded_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed)."
         }
       ]
     },
@@ -858,10 +858,10 @@
     "knaus_2018_rostock_tilapia: basil_fresh_g_per_plant_dli_low (-48%): DLI bound (sensitivity band); the scored basil case is the midpoint DLI",
     "knaus_2018_rostock_tilapia: basil_fresh_g_per_plant_dli_high (+30%): DLI bound (sensitivity band); the scored basil case is the midpoint DLI",
     "khater_2023_benha_tilapia_lettuce: fcr (+37%): published FCR below the Tier 1 range and not checkable (feed intake not printed); see UQ-017",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d3_0 (+53%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d3_0 (-31%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d4_5 (+91%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
-    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d4_5 (-68%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d3_0 (+53%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d3_0 (-31%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fish_end_mean_g_d4_5 (+91%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed).",
+    "hadjeb_2026_biskra_tilapia_lettuce_nft: fcr_d4_5 (-68%): The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed).",
     "hundley_2018_brasilia_tilapia_basil_gravel: fish_end_mean_g (-59%): Implied FCR of about 1 or below at 20.4 C conflicts with every Tier 1 source; reported to show the size of the gap, not scored.",
     "espinosa_moya_2018_irapuato_tilapia_herbs: fcr (+57%): Ration, production and FCR as printed do not agree; reported, not scored.",
     "howell_askarian_2026_texas_koi_basil: basil_fresh_g_per_plant (-99%): Reported per-plant growth exceeds what the measured light can supply; reported, not scored."
@@ -882,14 +882,14 @@
       ],
       "runs": {
         "nitrification_only__start_alk_88.6": {
-          "base_g_per_kg_feed": 169.8,
-          "pH_end": 6.78,
-          "alkalinity_end_mg_L_as_CaCO3": 30.0
+          "base_g_per_kg_feed": 206.8,
+          "pH_end": 7.25,
+          "alkalinity_end_mg_L_as_CaCO3": 88.596
         },
         "nitrification_only__start_alk_113.2": {
-          "base_g_per_kg_feed": 170.0,
-          "pH_end": 6.674,
-          "alkalinity_end_mg_L_as_CaCO3": 30.0
+          "base_g_per_kg_feed": 210.2,
+          "pH_end": 7.25,
+          "alkalinity_end_mg_L_as_CaCO3": 113.202
         },
         "all_returns_upper__start_alk_88.6": {
           "base_g_per_kg_feed": 23.6,
@@ -897,9 +897,9 @@
           "alkalinity_end_mg_L_as_CaCO3": 88.596
         },
         "all_returns_upper__start_alk_113.2": {
-          "base_g_per_kg_feed": 26.9,
+          "base_g_per_kg_feed": 27.0,
           "pH_end": 7.25,
-          "alkalinity_end_mg_L_as_CaCO3": 113.203
+          "alkalinity_end_mg_L_as_CaCO3": 113.202
         }
       }
     }

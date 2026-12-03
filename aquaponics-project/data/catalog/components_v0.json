@@ -1092,10 +1092,10 @@
     },
     "ph_base_g_per_kg_feed": {
       "low": 11.0,
-      "high": 168.0,
+      "high": 210.0,
       "unit": "g of base (KOH and Ca(OH)2 mix, by mass) bought per kg of fish feed",
       "favourable": "low",
-      "derivation": "Low: UVI's recorded base use, 11 to 12.5 g per kg feed (truth PHB_0003, our arithmetic on Rakocy ISTA6 doses). High: the candidate carbonate buffer model with nitrification only, 168 g per kg feed to hold pH 7.25 at UVI's make-up (Simulation Findings Log 2026-11-26). With every alkalinity return at its upper bound the model needs 24 to 27 g/kg. Which returns to credit is open question UQ-019, so the whole span is kept as a scenario range.",
+      "derivation": "Low: UVI's recorded base use, 11 to 12.5 g per kg feed (truth PHB_0003, our arithmetic on Rakocy ISTA6 doses). High: the candidate carbonate buffer model with nitrification only, 207 to 210 g per kg feed to hold pH 7.25 at UVI's make-up (scripts/validate_published_systems.py, re-run 2026-12-03 with the Batch 028 dose rule; it was 168 to 170 while an unsourced 30 mg/L/day dose cap bound and let pH fall to 6.7). With every alkalinity return at its upper bound the model needs 24 to 27 g/kg. Which returns to credit is open question UQ-019, so the whole span is kept as a scenario range.",
       "source_ids": [
         "rakocy_ista6_uvi_update"
       ],
@@ -1112,7 +1112,7 @@
       },
       "open_question": "UQ-019",
       "status": "candidate",
-      "approval_status": "scenario_range_pending_UQ_019",
+      "approval_status": "scenario_range_pending_UQ_019; high end changed 168 -> 210 pending Approval Batch 028",
       "note": "Source water matters: Dutch tap water (95-155 mg/L alkalinity) still needs base; South Indian borewells (88-530 mg/L) may need acid instead (PHB_0009, PHB_0011). Acid is not modelled.",
       "used_by": "site_models.ph_base_dosing"
     },

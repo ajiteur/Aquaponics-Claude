@@ -15,13 +15,14 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Published Systems/VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was|VR3_0004]]: In a hydroponic basil trial at 23 plants/m2, fresh yield was higher at the first cut (47 days after transplant) than at the second (75 days); the abstract gives a yield reduction of about 20 percent.
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006]]: At UVI, tilapia fed ad libitum three times daily on a 32 percent protein diet over six harvests had feed conversion ratios of 1.71 to 1.92 (mean 1.79), with water about 24 C in winter and spring and 29 C in summer.
 
-## Candidate truths (5)
+## Candidate truths (6)
 
 - [[Truths/Published Systems/LET_0006 The UVI commercial-scale aquaponic system (214 m2 of rafts) produced|LET_0006]]: The UVI commercial-scale aquaponic system (214 m2 of rafts) produced leaf lettuce at 1,404 cases a year, 24-30 heads per case and 27 cases a week, with staggered planting; no head or case mass is given.
 - [[Truths/Published Systems/VR3_0001 In UVI staggered raft production, basil yielded 1.2 kg per m2 (167.1|VR3_0001]]: In UVI staggered raft production, basil yielded 1.2 kg/m2 (167.1 g per plant) at the first harvest 28 days after transplant and 2.4 kg/m2 (327.1 g per plant) at the regrowth harvest; the authors note slow growth after transplanting while plants became established.
 - [[Truths/Published Systems/VR3_0002 In UVI batch raft production, basil yields per harvest were 2.1, 2.0,|VR3_0002]]: In UVI batch raft production, basil yields per harvest were 2.1, 2.0, 1.7 and 2.0 kg/m2 (first harvest after transplant, then three regrowth harvests; production period about 28.3 days), so the first harvest was not lower than later ones.
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005]]: In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at pH 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007]]: Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g fingerlings, 60 days, 23.4 to 23.6 C) but do not print feed intake, and their FCR equation divides feed intake by per-fish gain times the final fish count, so the values cannot be recomputed.
+- [[Truths/Published Systems/WAT_0005 A UVI commercial aquaponic system (about 29,000 gallons) needed a|WAT_0005]]: A UVI commercial aquaponic system (about 29,000 gallons) needed a daily water addition of 1 to 1.5 percent of system volume, lost in waste removal, evaporation and evapotranspiration from plants; the fact sheet works this out as about 7.6 gallons per pound of lettuce (about 63 L/kg, our conversion).
 
 ## Also relevant here (4)
 

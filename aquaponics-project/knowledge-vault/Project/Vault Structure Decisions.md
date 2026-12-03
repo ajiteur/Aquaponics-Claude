@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-03: Water Use per kg concept and a hand-written comparison note
+
+**What was done:** new concept `water-use` (Water Use per kg, home topic System Basics) in `src/truth_tags.py`, and fact-id prefix `WAT` → System Basics. Truths WAT_0001-0014 in `data/knowledge/atomic_facts/water_use_facts.json`. Hand-written [[Learnings/Water Use Compared|Water Use Compared]] with one comparison table across growing methods.
+
+**Why:** Ajit wants water use as a key metric to compare growing methods. 14 truths answer one question ("how much water per kg, and why"), which is the concept rule.
+
+**Alternatives rejected:** folding the truths into Growing Methods Compared (too broad: that concept is about which method to use, not about one metric); a "water" topic (the topic list stays at ten; water use cuts across fish, plants and components); a generated comparison note (choosing like-for-like rows needs judgement, such as blue water only).
+
+**Mistakes made:** none found.
+
+**Future suggestions:** when the water balance is built, link its model from the concept note. Trigger: Ajit approves steps 2-6 in [[Project/Approvals/Approval Batch 029|Approval Batch 029]].
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
+
 ## 2026-12-03: Operational Guidance holds candidates; guidance from topic files listed
 
 **Asked by:** Ajit ("why is there nothing still written in this after you had mentioned that it would be filled").

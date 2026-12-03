@@ -142,10 +142,20 @@ def step_day(
 
     dose_caco3 = 0.0
     base_g_per_m3 = {}
-    if target_ph is not None and ph_from_alkalinity(alk_new, co2, temp_c, model) < target_ph:
-        need = alkalinity_for_ph(target_ph, co2, temp_c, model) - alk_new
-        cap = _setting(cfg, model, "max_base_dose_mg_L_as_CaCO3_per_day", "max_base_dose_mg_L_as_CaCO3_per_day")
-        dose_caco3 = max(0.0, min(need, cap))
+    ph_before_dose = ph_from_alkalinity(alk_new, co2, temp_c, model)
+    if target_ph is not None and ph_before_dose < target_ph:
+        # Dose rule (candidate, Batch 028): replace today's net alkalinity loss in full (daily dosing
+        # matched to use, as UVI and SRAC 452 do), and close any gap already there at the start of the
+        # day over several days, not at once (NMSU CR-680, TAMU EHT-147: "add base very slowly over
+        # several days"). An operator limit, such as a dosing-pump size, applies only when the scenario gives one.
+        alk_target = alkalinity_for_ph(target_ph, co2, temp_c, model)
+        need = alk_target - alk_new
+        loss_today = max(alk - alk_new, 0.0)
+        gap_at_start = max(alk_target - alk, 0.0)
+        spread_days = max(_setting(cfg, model, "base_gap_spread_days", "base_gap_spread_days"), 1.0)
+        dose_caco3 = max(0.0, min(need, loss_today + gap_at_start / spread_days))
+        if cfg.get("max_base_dose_mg_L_as_CaCO3_per_day") is not None:
+            dose_caco3 = min(dose_caco3, float(cfg["max_base_dose_mg_L_as_CaCO3_per_day"]))
         mix = cfg.get("base_mix") or {"KOH": 0.5, "Ca(OH)2": 0.5}
         eqv = c["base_alkalinity_g_CaCO3_per_g"]["values"]
         for base, share in mix.items():
@@ -155,6 +165,7 @@ def step_day(
 
     ph = ph_from_alkalinity(alk_new, co2, temp_c, model)
     return {
+        "ph_rise_from_dose": round(ph - ph_before_dose, 4),
         "model_basis": "carbonate_alkalinity_buffer_candidate",
         "alkalinity_mg_L_as_CaCO3": alk_new,
         "dissolved_co2_mg_L": co2,
