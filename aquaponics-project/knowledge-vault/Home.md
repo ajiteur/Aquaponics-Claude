@@ -13,6 +13,7 @@
 - [[Inbox/Inbox|Inbox]]: drop anything here
 - [[Project/How to Run Locally|How to Run Locally]]: run things yourself
 - [[Project/Status and Roadmap|Status and Roadmap]]: where things stand and what's next
+- [[Project/Lessons for Agents|Lessons for Agents]]: process mistakes and their fixes, read by every thread at the start
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done, what can and can't be claimed
 
 ## Reference

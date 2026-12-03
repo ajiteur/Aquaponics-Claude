@@ -29,6 +29,9 @@ Build a thorough, evidence-first aquaponics knowledge and simulation engine. Use
 - Changes happen on a branch and arrive as a pull request for you to review.
 - Small, scoped commits. Vault, canon and code changes go in separate commits.
 - Every work session ends with a learning capture (below).
+- Every session starts with a read of [[Project/Lessons for Agents|Lessons for Agents]], so old process mistakes are not repeated.
+- For "what next?" questions and large work, the agent sends a short plan first: options, priority, and one check per step. Building starts after you approve it. Small tasks skip the plan.
+- Procedures, how-to notes, status updates and replies use Simplified Technical English (ASD-STE100) principles: short sentences, one instruction per sentence, active voice, simple words, one term for one thing. Truth and research notes keep the exact scientific wording.
 
 ## Learning capture (end of every session)
 
@@ -36,6 +39,7 @@ Build a thorough, evidence-first aquaponics knowledge and simulation engine. Use
 2. New simulation results go into the [[Learnings/Simulation Findings Log|Simulation Findings Log]].
 3. Choices made go into the [[Project/Decisions Log|Decisions Log]].
 4. Anything in the [[Inbox/Inbox|Inbox]] is sorted into the three above.
+5. New process mistakes and their fixes go into [[Project/Lessons for Agents|Lessons for Agents]].
 
 ## Related Notes
 

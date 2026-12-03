@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Writing style, plan first and lessons for agents
+
+- **Use ASD-STE100 (Simplified Technical English) principles for procedures, how-to notes, status updates, PR descriptions and all replies to Ajit.** Short sentences, one instruction per sentence, active voice, simple words, one term for one thing. Truth notes, research notes and source quotes keep the exact scientific wording. Existing notes are not rewritten only for style. Why: clear text is easier to act on and to translate later. Ajit asked to use it for conversation too, not only procedures. Decided by Ajit. Rule: `AGENTS.md` 9A.
+- **Make a plan first for next-step and priority questions and for large work.** The plan gives options, the recommended priority and one check per step. Building starts after Ajit approves it. Small tasks skip it. Why: Ajit wants to choose the direction before work starts, without slowing small tasks. Decided by Ajit. Rule: `AGENTS.md` 7A.
+- **Keep a [[Project/Lessons for Agents|Lessons for Agents]] note.** Every thread reads it at the start and adds new process mistakes at the end. Seeded with five lessons from recent work. Why: process mistakes (tag on an old commit, clashing batch numbers) were repeated across threads. Decided by Ajit. Rules: `AGENTS.md` 0A and 6A.
+
 ## 2026-12-03: Approval Batch 022 approved
 
 - **Approve Batch 022 as recommended.** For scenario use: the no-fish hydroponic build (`system_type: hydroponic_no_fish`), the hydroponic/aquaponic yield ratio 1.21 (1.07-1.54, low confidence, same-yield case always shown), basil N 3.56-6.84 g per kg fresh, N use efficiency 0.5-1.0 (low confidence), the 9.25 kg salts per kg N recipe, and five fertiliser salt prices (India calcium nitrate, potassium nitrate, MKP, magnesium sulphate; NL calcium nitrate; three low confidence) with India fertiliser GST recorded as 5%. HYN_0001-0003 stay candidates; GRADE certainty approved. Decided by Ajit (project chat, 04:42 Europe/Amsterdam); recorded by Claude.
