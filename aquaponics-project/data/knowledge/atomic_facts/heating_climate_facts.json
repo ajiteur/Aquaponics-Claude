@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts on greenhouse climate normals, heat loss and heating/cooling energy, added 2026-11-26 for the Heating and climate checkpoint. Candidates until Ajit approves them (Batch 003). Reliability recorded per AGENTS.md 6A.",
+  "description": "Atomic facts on greenhouse climate normals, heat loss and heating/cooling energy, added 2026-11-26 for the Heating and climate checkpoint. Candidates until Ajit approves them (Batch 003). Reliability recorded per AGENTS.md 6A. HEAT_0011-0019 (2026-12-04): cooling options (ventilation, coatings, evaporative cooling, tank shading, grower reports, Bengaluru humidity), candidates for Approval Batch 032.",
   "facts": [
     {
       "fact_id": "HEAT_0001",
@@ -647,6 +647,592 @@
           "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
         }
       }
+    },
+    {
+      "fact_id": "HEAT_0011",
+      "statement": "In an arid-area greenhouse in Kutch, the empty unshaded house at 1 pm ran 13.5-20.5 C above outside with all vents closed and 4.2-5.9 C above with vents open; with a crop and top shading in June 2005 the gain was 9.8 C closed, 3.1 C with vents open, 2.5 C with an earth-tube heat exchanger and 1.2 C with the exchanger plus fogging.",
+      "domain": "environment",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small polyhouse, natural ventilation, shade, earth-tube heat exchanger, fogging",
+        "location": "Kothara, Kutch, India (hot arid)"
+      },
+      "source_metadata": {
+        "source_id": "iima_2007_09_04_sharan",
+        "source_type": "business_school_working_paper",
+        "source_tier": "tier_3",
+        "citation": "Sharan G 2007. Cropping in arid area greenhouse. IIM Ahmedabad Working Paper 2007-09-04"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Working paper, not peer reviewed (Tier 3).",
+        "confidence_reason": "Measured at one site; arid climate. Direction (a naturally ventilated house runs a few degrees above outside; shade and evaporation pull it back) agrees with Gupta 2020 (Goa) and with ICAR advice that shading is needed in summer.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "iima_2007_09_04_sharan",
+            "gupta_2020_actahort_1271",
+            "iima_2009_11_04_sharan"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "working paper"
+          },
+          {
+            "reason": "indirectness",
+            "note": "arid site"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse",
+        "location": "India (Gujarat)"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0012",
+      "statement": "In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid tropical west coast, 15.5 N), monthly mean daytime air temperature was 34.40 C inside against 29.25 C outside in February and 35.58 C against 34.47 C in March; hourly inside values ran from 13.5 to 52.3 C against 15 to 38 C outside.",
+      "domain": "environment",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "double-span greenhouse, wind (natural) ventilation",
+        "location": "Goa, India (humid tropical)"
+      },
+      "source_metadata": {
+        "source_id": "gupta_2020_actahort_1271",
+        "source_type": "peer_reviewed_conference",
+        "source_tier": "tier_1",
+        "citation": "Gupta MJ, Thangam M, Arunachalam V 2020. Double-span greenhouse study, ICAR-CCARI Goa. Acta Horticulturae 1271:227-234 (ICAR repository PDF)"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed symposium paper (Tier 1).",
+        "confidence_reason": "One greenhouse, one season, humid coastal site (not Bengaluru plateau). Shows a naturally ventilated house can run 1-5 C above outside on monthly means with much higher peaks. Agrees in direction with Sharan 2007.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "gupta_2020_actahort_1271",
+            "iima_2007_09_04_sharan"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-cooling",
+          "site-climate"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one house, one season"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse",
+        "location": "India (Goa)"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0013",
+      "statement": "Evaporative cooling is most effective when relative humidity is below 60%; at 30 C and 50% RH the potential cooling is about 8 C and at 40 C about 10 C at 48% RH; high-pressure fogging (10-20 micron droplets) can cool up to 10 C on a hot day, while misting (100-200 micron) wets the canopy.",
+      "domain": "environment",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse evaporative cooling (pads, fog, mist), general guidance"
+      },
+      "source_metadata": {
+        "source_id": "nsw_dpi_evap_cooling",
+        "source_type": "government_extension",
+        "source_tier": "tier_2",
+        "citation": "NSW Department of Primary Industries. Evaporative cooling (greenhouse structures and technology), web page, undated"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "State government extension page (Tier 2).",
+        "confidence_reason": "Extension guidance, consistent with UF/IFAS AE069 (pad air within 3-4 F of wet bulb, up to 85% pad efficiency) and SRAC 5008 (evaporative cooling is more efficient in arid regions). Cooling values were read from a table, not measured trials.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nsw_dpi_evap_cooling",
+            "ufifas_ae069",
+            "srac_5008_2016"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "general guidance, not a trial"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0014",
+      "statement": "In an unheated, crop-free multitunnel greenhouse in Almeria, whitewashing the polyethylene cover reduced air temperature and global radiation by 32 and 41 per cent, cut the average inside temperature rise from 10.8 C (control) to 7.4 C and raised vapour pressure deficit by 46%.",
+      "domain": "environment",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "multitunnel plastic greenhouse, whitewash on the cover, no crop",
+        "location": "Almeria, Spain"
+      },
+      "source_metadata": {
+        "source_id": "jimenez_ijar_44_131_whitewash",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Jimenez S, Plaza BM, Perez M, Lao MT. Impact of whitewash coated polyethylene film cover on the greenhouse. Indian Journal of Agricultural Research 44(2):131-135 (abstract read, arccjournals.com ARCC1060)"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed journal (Tier 2 by impact); abstract only read.",
+        "confidence_reason": "Abstract only, no crop, which value is temperature and which radiation is not clear. Direction agrees with the NIR-reflective coating studies (Chen 2022). Whitewash also cuts light, which lowers basil growth (BYR_0003).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "jimenez_ijar_44_131_whitewash",
+            "chen_2022_actahort_1353_35"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          },
+          {
+            "reason": "indirectness",
+            "note": "no crop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse",
+        "location": "Spain"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0015",
+      "statement": "A near-infrared-reflective diffuse coating on simple plastic greenhouses in Taiwan lowered mean air temperature by 1.8, 1.9 and 0.7 C and maximum temperature by 6.0, 7.1 and 3.7 C in June, August and September while cutting solar radiation by only 5.2%; muskmelon fresh and fruit weight were not affected. A second Taiwan study found 0.3-0.9 C lower mean air temperature, about 2.4 C lower leaf temperature and 31.4% more summer asparagus yield.",
+      "domain": "environment",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "simple plastic greenhouse, NIR-reflective coating, summer",
+        "location": "Taiwan (subtropical)"
+      },
+      "source_metadata": {
+        "source_id": "chen_2022_actahort_1353_35",
+        "source_type": "peer_reviewed_conference",
+        "source_tier": "tier_1",
+        "citation": "Chen W-L, Shen C-J, Hsu H-S, Chien C-S 2022. Evaluation on near infrared-reflective diffuse coating for muskmelon production in simple plastic greenhouse during summer season. Acta Horticulturae 1353:279-292, DOI 10.17660/ActaHortic.2022.1353.35 (abstract read)"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed symposium paper and journal (Tier 1); abstracts read.",
+        "confidence_reason": "Two Taiwan studies agree that the coating cools peaks without much light loss. Subtropical summers, simple plastic houses, so close to South Indian polyhouses; no basil and no cost figure.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "chen_2022_actahort_1353_35",
+            "hortscience_2022_nir_coating_asparagus"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstracts only"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse",
+        "location": "Taiwan"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0016",
+      "statement": "Covering a Nile tilapia pond with greenhouse net (Philippines, May-August 2019) lowered mean water temperature from 29.68 +/- 0.83 C to 28.43 +/- 0.62 C (p < 0.05), without significant changes in dissolved oxygen overall, cortisol or condition factor.",
+      "domain": "environment",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "earthen tilapia ponds, net shading",
+        "location": "Nueva Ecija, Philippines (tropical)"
+      },
+      "source_metadata": {
+        "source_id": "dayrit_2023_fishes_8_322",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Dayrit GB, Vera Cruz EM, Rodkhum C, Mabrok M, Ponza P, Santos MD 2023. Potential influence of shading in freshwater ponds on the water quality parameters and the hematological and biochemical profiles of Nile tilapia. Fishes 8(6):322, DOI 10.3390/fishes8060322"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); full text read.",
+        "confidence_reason": "One shaded and one control pond; shade percentage not stated. Agrees in direction with Lee 2025 (40% shading cooled ponds without lowering growth) and with grower advice to shade tanks.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "dayrit_2023_fishes_8_322",
+            "lee_2025_fishes_10_490",
+            "jimenez_bartolome_2023_tpjf_30_2"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-control"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one pond per treatment"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "pond",
+        "species": "tilapia",
+        "location": "Philippines"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0017",
+      "statement": "Floating photovoltaic shading of 40% of the pond surface lowered mean water temperature and the daily temperature range compared with no shade, without reducing final body weight; survival was higher with shade (Japanese and Asian sea bass, two outdoor pond trials).",
+      "domain": "environment",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "outdoor earthen ponds, floating PV shading 0 vs 40%",
+        "location": "Taiwan"
+      },
+      "source_metadata": {
+        "source_id": "lee_2025_fishes_10_490",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Lee Y-C, Kuo I-P, Chung Y-T, Yang S-D 2025. Effect of shading ratio on Japanese sea bass and Asian sea bass aquaculture. Fishes 10(10):490, DOI 10.3390/fishes10100490 (abstract read)"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); abstract only.",
+        "confidence_reason": "Abstract only, no degree values, one pond per treatment, not tilapia. Direction agrees with Dayrit 2023.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "lee_2025_fishes_10_490",
+            "dayrit_2023_fishes_8_322"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-control"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          },
+          {
+            "reason": "indirectness",
+            "note": "not tilapia"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "pond",
+        "species": "Lateolabrax japonicus; Lates calcarifer"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0018",
+      "statement": "Growers keeping fish tanks cool in hot climates mostly report shade over the tanks (umbrella, 70% shade cloth, floating plants), buried or insulated sumps, light-coloured tanks and fans or surface blowers (a 3-5 F drop reported); ice and water changes and aerators are reported not to work, chillers to be too costly, mist nozzles to clog with hard water, and a buried sump under full shade still reached 90 F in a South Florida summer.",
+      "domain": "operations",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "backyard and small-farm aquaponics and ponds",
+        "location": "USA (Nevada, Florida, California), South Africa, Thailand"
+      },
+      "source_metadata": {
+        "source_id": "grower_forums_water_cooling_2016_2024",
+        "source_type": "grower_forum_and_blog",
+        "source_tier": "tier_3",
+        "citation": "Grower forums and blogs read 2026-12-04: Youngblood (Las Vegas blog, 2016/2017), r/aquaponics South Florida IBC thread (2024), Physics Forums trout ponds South Africa (2018), MonsterFishKeepers pond cooling (2023), Thaivisa aquaponics tank placement (2019), Go Green Aquaponics company blog (2024)"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Grower forums and blogs (Tier 3, anecdote).",
+        "confidence_reason": "Several independent posters agree on shading and burying; the shading advice is corroborated by peer-reviewed pond trials (Dayrit 2023, Lee 2025). Numbers are single reports without method.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "grower_forums_water_cooling_2016_2024",
+            "dayrit_2023_fishes_8_322",
+            "lee_2025_fishes_10_490"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-control"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "anecdotal forum reports"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_aquaponics"
+      },
+      "approval_batch": "batch_032"
+    },
+    {
+      "fact_id": "HEAT_0019",
+      "statement": "At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly maximum air temperature is 26.3-33.6 C (highest in April) and the lower of the two daily relative humidity readings is 34-35% in March-April and 52-58% in June-December; the higher reading is 77-89% all year. Pan evaporation is 4.2-7.5 mm/day.",
+      "domain": "climate",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "weather station normals",
+        "location": "GKVK campus, Bengaluru, Karnataka"
+      },
+      "source_metadata": {
+        "source_id": "uas_gkvk_normals_1972_2022",
+        "source_type": "university_weather_station_record",
+        "source_tier": "tier_1",
+        "citation": "University of Agricultural Sciences Bangalore, Agrometeorology. Mean monthly normals of weather parameters at GKVK, UAS (Bangalore), 1972/1976-2022"
+      },
+      "review_metadata": {
+        "reviewed_from": "cooling options research (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "University agrometeorology station normals (Tier 1).",
+        "confidence_reason": "Station normals over about 46 years. The table labels the two humidity readings 'I Hr' and 'II Hr' without the hour; the low reading is taken as the afternoon one. Maximum temperatures are close to the IMD 1991-2020 normals already in the climate table (28.4-34.1 C).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "uas_gkvk_normals_1972_2022",
+            "climate_normals_bengaluru_1991_2020"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "site-climate",
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread, cooling research), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "reading hours not labelled"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+      },
+      "qualifiers": {
+        "location": "India (Karnataka)"
+      },
+      "approval_batch": "batch_032"
     }
   ]
 }
