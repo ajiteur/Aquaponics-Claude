@@ -4,6 +4,18 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Daily pH swing per loop (scenario estimate, not validated)
+
+Tags: #topic/ph-alkalinity #topic/oxygen-water-quality #species/tilapia
+
+New candidate model `diel_co2_ph_swing` (`src/ph_swing.py`, record in `data/knowledge/models/water_chemistry_models.json`). It spreads the daily-model CO2 over the hours of the day: fish, bacteria and nitrification make CO2 on a feeding profile, and aeration strips it at a first-order rate. The rate is back-calculated from the daily-mean CO2, so the daily mass balance does not change. pH each hour comes from the carbonate buffer. It takes one loop at a time, so a decoupled system can run it per loop. Approvals in [[Project/Approvals/Approval Batch 024|Approval Batch 024]].
+
+- **UVI-like loop (111.2 m³, 19.3 kg feed/day fed 08:00-20:00, alkalinity 100, mean pH 7.2, 26 °C):** pH swings 0.13-0.23 per day across the six sensitivity cases (feeding peak 1.55 or 1.9, fish O2 low or high). pH is lowest at about 21:00-22:00, just after feeding ends, and highest at about 09:00. CO2 runs about 9-15.5 mg/L around a 12.3 mg/L mean.
+- **Range check:** both UVI contexts stay inside the pH UVI measured (7.0-7.6 batch basil, 6.9-7.3 staggered basil) in every case. This is a plausibility check, not validation: UVI's ranges cover a season, not one day.
+- **What sets the size:** at a fixed mean pH, the swing grows with feed per m³ (0.06-0.12 at 0.05 kg/m³/day, 0.16-0.23 at 0.17, 0.24-0.25 at 0.5). Alkalinity matters less, because the mean pH fixes the CO2-to-bicarbonate ratio. A loop at alkalinity 200 and mean pH 7.0 holds about 39 mg/L CO2 and peaks near 46-49 mg/L, above the 20 mg/L guideline (context, not a safety claim).
+- **Feeding window:** a short window (08:00-12:00) moves the low pH to about 14:00-16:00 but does not change the size much.
+- **Not in the model:** plant root CO2, algae (default 0, no sourced rate), zone splits inside a loop, and short pH steps from a large base dose. No measured hourly pH or CO2 series from an aquaponics loop was found to check the shape.
+
 ## 2026-12-03: Tilapia growth and ammonia; small-unit losses (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia

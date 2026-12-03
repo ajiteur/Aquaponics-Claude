@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-03: Keep the JSON indent when a script rewrites a canon file
+
+- **What happened:** a script added four truths to `ph_buffer_facts.json` with a different indent. The diff showed about 1,700 changed lines for 200 new ones.
+- **Why:** the script wrote the file with `indent=1`, but the file uses `indent=2`.
+- **Fix:** before you write a JSON file from a script, read its indent from the first lines. Write with the same indent and `ensure_ascii=False`.
+- **Check:** `git diff --stat` shows only added lines for an append.
+
 ## 2026-12-03: Check the result, not only the change
 
 - **What happened:** the Operational Guidance note stayed empty after a fix. The fix added an explanation of the gap, but no truths. Ajit read the note and found it still empty.

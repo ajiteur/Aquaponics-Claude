@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Daily pH swing model, per loop
+
+- **Model the daily pH swing as a separate per-loop module on top of the pH buffer.** Ajit chose this option from the next-step plan ("pH swing", 2026-12-03). The CO2 stripping rate is back-calculated from the daily-mean CO2, because no sourced CO2 transfer rate for rafts exists. Why: this keeps the daily alkalinity balance unchanged and needs no invented number. Decided by Ajit (the step); design by Claude.
+- **Do not wire it into the daily simulation yet.** A parallel thread is building the decoupled fish and plant loops in the same files. The swing takes one loop at a time, so it can join each loop after that work merges. Why: avoid two threads editing the same loop code. Decided by Claude, agreed with the coordinator.
+- **Run the feeding peak as sensitivity cases (1.0, 1.55, 1.9), not one value.** No measured daily CO2 production profile for tilapia fed every day was found. Decided by Claude; values in [[Project/Approvals/Approval Batch 024|Approval Batch 024]] for Ajit.
+
 ## 2026-12-03: Writing style, plan first and lessons for agents
 
 - **Use ASD-STE100 (Simplified Technical English) principles for procedures, how-to notes, status updates, PR descriptions and all replies to Ajit.** Short sentences, one instruction per sentence, active voice, simple words, one term for one thing. Truth notes, research notes and source quotes keep the exact scientific wording. Existing notes are not rewritten only for style. Why: clear text is easier to act on and to translate later. Ajit asked to use it for conversation too, not only procedures. Decided by Ajit. Rule: `AGENTS.md` 9A.
