@@ -1,3 +1,423 @@
 {
-  "facts": []
+  "description": "Operational guidance: how to run the system (dosing, feeding, temperature countermeasures). Holds candidates and accepted truths together, like the topic files (changed 2026-12-03; until then it held accepted guidance only and stayed empty). OPG_0001-0009 added 2026-12-03 from research reports already in the repo; all candidates pending Ajit's review.",
+  "facts": [
+    {
+      "fact_id": "OPG_0001",
+      "statement": "To hold pH as nitrification acidifies the water, aquaponics extension guidance doses calcium hydroxide and potassium hydroxide in alternation (SRAC 454: 500 to 1,000 g of each base, alternated several times a week in the UVI-sized system); UVI dosed through a 189 L base tank and checked pH daily to hold 7.0 to 7.5.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "UVI commercial raft aquaponics, 111 m3, tilapia and basil"
+      },
+      "source_metadata": {
+        "source_id": "srac_454",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Rakocy, Masser & Losordo 2006, SRAC 454 Recirculating Aquaculture Tank Production Systems: Aquaponics, https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf; Rakocy et al., ISTA6 UVI update, https://ag.arizona.edu:443/azaqua/ista/ista6/ista6web/pdf/676.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 1 extension fact sheet written by the UVI system operators.",
+        "confidence_reason": "Two sources from the same UVI team agree on the practice; the dose size is for one 111 m3 system and scales with feed, so it is not a general dose rule.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454",
+            "rakocy_ista6_uvi_update",
+            "osu_nitrification_media_bed_hla_6729"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+        "cross_check_note": "Checked against canon PHB_0002 (UVI dose totals, accepted), PROV_GUIDE_0001/0002 (OSU: base is often needed; KOH and Ca(OH)2) and PHB_0001 (nitrification uses about 7 g alkalinity per g TAN-N)."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "concepts": [
+          "base-dosing",
+          "nitrification-acidity"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0002",
+      "statement": "Aquaponics guidance does not use sodium bicarbonate to raise pH or alkalinity, to keep sodium below about 50 mg/L for the plants; the bases used instead are calcium hydroxide and potassium hydroxide (SRAC 454, FAO 589), potassium carbonate (Cornell, daily 1 M K2CO3 to hold pH 7.0) or calcium hydroxide with potassium bicarbonate (Savidov).",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "srac_454",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "SRAC 454; Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589; Vandam et al. 2017, Horticulturae 3(2):32, https://www.mdpi.com/2311-7524/3/2/32; Savidov 2005 (Alberta greenhouse aquaponics report)"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 1 extension guidance, matched by FAO 589 and two research systems.",
+        "confidence_reason": "Two extension sources agree on avoiding sodium; the alternative bases come from single research systems each. The sodium figure is guidance, not a measured plant-damage threshold.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454",
+            "fao_tp_589",
+            "vandam_2017_horticulturae_3_32",
+            "savidov_2005_alberta"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+        "cross_check_note": "Overlaps canon PHB_0005 (accepted), which records the same sodium rule inside an alkalinity range; this truth records it as an operating rule and adds the other bases. SRAC 452's RAS rule of 0.17-0.20 kg NaHCO3 per kg feed does not carry over to the plant loop."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity"
+        ],
+        "concepts": [
+          "base-dosing"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0003",
+      "statement": "Tilapia guidance links feeding to dissolved oxygen: keep DO above 5 mg/L, feed less when DO is 3 to 5 mg/L and stop feeding at 3 mg/L or lower.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "abd_el_hack_2022_ijb",
+        "source_type": "peer_reviewed_review_citing_extension",
+        "source_tier": "tier_3",
+        "citation": "Riche & Garling 2003 and DeLong et al. 2009 (SRAC 282), as cited in the Abd El-Hack et al. 2022 tilapia review; read through the review only (see the fish growth report)"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "conditional",
+        "source_gate_reason": "The rule is read second-hand through a review (Tier 3 via review); the underlying SRAC 282 is Tier 1.",
+        "confidence_reason": "The direction is corroborated by SRAC 282 read directly (chronic DO below 3.5 mg/L cuts growth and conversion) and by satiation trials (intake falls at low DO), but the 3 and 5 mg/L feeding cut-offs themselves were only read through the review.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "abd_el_hack_2022_ijb",
+            "srac_282",
+            "tran_duy_2012_aquac_res"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md",
+        "cross_check_note": "Checked against canon OWQ_0001 (SRAC 282 operating DO 5.0-7.5 mg/L, accepted), OWQ_0002 (intake rises to about 5.5 mg/L in big fish, accepted) and FISH_0013 (intake falls at low DO). Not a claim of fish safety or aeration adequacy."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0004",
+      "statement": "Fish-culture guidance protects fish against nitrite by adding salt to raise chloride relative to nitrite, but the recommended ratio differs in basis: SRAC 452 gives 6-10 parts chloride per part NO2-N in its text and 5-6 in its table, and UF/IFAS gives 6 per NO2- ion with at least 20 mg/L chloride.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "srac_452",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Masser, Rakocy & Losordo 1999, SRAC 452; Francis-Floyd, UF/IFAS VM 86, https://edis.ifas.ufl.edu/publication/VM007/pdf; Yanbo et al. 2006, Fish Physiol. Biochem. 32:49-54"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 1 extension sources, but they disagree with each other on the basis of the ratio.",
+        "confidence_reason": "Chloride protection is shown in tilapia (Yanbo 2006), but the dose ratio conflicts between sources and SRAC 452 contradicts itself; salt also adds sodium, which aquaponics guidance keeps below about 50 mg/L (OPG_0002), so the rule may not carry over to a plant loop.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "srac_452",
+            "uf_ifas_vm86",
+            "yanbo_2006_fpb_32_49"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+        "cross_check_note": "Same evidence as candidate OWQ_0027, which already carries the conflict; no new contradiction ticket opened. Conflict with the sodium rule in OPG_0002 is a reasoned caution, not a sourced finding."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0005",
+      "statement": "In hot conditions, lettuce seed should be germinated cool, below about 20-22 C: a heat-sensitive cultivar germinated 96 percent at 20 C but 40 percent at 25 C, and soaking the seed 16 hours at 20 C or priming it 3 days at 15 C let it germinate at 35 C.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "nascimento_2003_sci_agric_60_477",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nascimento WM 2003, Scientia Agricola 60(3):477-480; UF/IFAS PROPG Seed dormancy: thermodormancy (2023)"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 1 peer-reviewed trial, matched by a university extension page.",
+        "confidence_reason": "One cultivar in one trial, but the extension page gives the same 25 C danger line; cultivars differ in heat sensitivity.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nascimento_2003_sci_agric_60_477",
+            "ufifas_propg_thermodormancy"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+        "cross_check_note": "Operating form of canon OWQ_0054 (accepted). Short-term countermeasure in the Warm Water Lettuce Plan (days, near-zero cost)."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "energy-climate"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0006",
+      "statement": "For lettuce in a hot season, pick bolting-resistant cultivars: in a North Florida summer NFT greenhouse Rex, Flandria, Frank, Green Butter, Muir and Red Oakleaf gave 80-100 percent marketable heads, while Starfighter gave none in August.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "hochmuth_2017_proc_fshs_130_94",
+        "source_type": "peer_reviewed_proceedings",
+        "source_tier": "tier_2",
+        "citation": "Hochmuth R et al. 2017, Proc. Fla. State Hort. Soc. 130:94-99"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 2 peer-reviewed proceedings from a university extension team.",
+        "confidence_reason": "One site and one summer, with 50 percent shade and a chiller in place; cultivar availability in India and the Netherlands was not checked.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hochmuth_2017_proc_fshs_130_94"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+        "cross_check_note": "Operating form of candidate OWQ_0053. Bolting at 26 C and above is in OWQ_0043 (FAO)."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0007",
+      "statement": "In hot, dry open-air NFT, wrapping the pipes in wet jute is a low-cost way to cool the nutrient solution: it lowered solution temperature by up to 5 C, and with a non-electric pot cooler held it at 26-28 C at 30-46 C air.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "nisar_2024_front_plant_sci_1340641",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nisar et al. 2024, Frontiers in Plant Science, doi:10.3389/fpls.2024.1340641"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 1 peer-reviewed journal.",
+        "confidence_reason": "One study in dry Lahore air; evaporative cooling works less in humid air, and humid Karnataka monsoon months were not tested.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nisar_2024_front_plant_sci_1340641"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+        "cross_check_note": "Operating form of candidate OWQ_0048."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "plants-light"
+        ],
+        "concepts": [
+          "water-temperature-control",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0008",
+      "statement": "Where lettuce roots run warm, cooling the plant water to about 20-24 C is the countermeasure with the strongest evidence (much better growth and fewer plant deaths in Singapore greenhouses); a water chiller for this should reach a coefficient of performance of about 3.5-4.5.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "choong_2016_front_physiol_7_405",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Choong et al. 2016, Frontiers in Physiology, doi:10.3389/fphys.2016.00405; Nickerson 2010 and 2011, Global Aquaculture Advocate (chiller COP)"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Tier 1 peer-reviewed for the root temperature; the COP target is Tier 3 trade guidance.",
+        "confidence_reason": "Root cooling is corroborated (He, Lee & Dodd 2001); the COP target comes from trade articles and matches one measured converted-AC chiller (COP 4.02). In a coupled loop, cooling all the water also slows the fish (OWQ_0037).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "choong_2016_front_physiol_7_405",
+            "he_lee_dodd_2001",
+            "nickerson_2010_2011_gsa_chillers",
+            "fatwasauri_2026_jtep_14_162"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
+        "cross_check_note": "Operating form of canon OWQ_0040 (accepted), OWQ_0050 and OWQ_0056. Daily kWh and cost per kg of chilling are not measured in any source read (gap)."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "plants-light"
+        ],
+        "concepts": [
+          "water-temperature-control",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    },
+    {
+      "fact_id": "OPG_0009",
+      "statement": "Extension advice is not to expose basil to temperatures below about 12 C; basil growth was minimal with some cold damage at 11 C.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "source_metadata": {
+        "source_id": "cafre_hydroponic_leafy_salads_herbs",
+        "source_type": "extension_guide",
+        "source_tier": "tier_2",
+        "citation": "CAFRE hydroponic leafy salads and herbs; Walters 2016, Greenhouse Grower (Iowa State growth-chamber work)"
+      },
+      "review_metadata": {
+        "reviewed_from": "research reports already in the repo (no new web reads)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Extension guide (CAFRE) and a trade article by the researcher.",
+        "confidence_reason": "Two sources agree, but the growth-chamber study was read only as a trade summary and both refer to air temperature, not water.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "cafre_hydroponic_leafy_salads_herbs",
+            "walters_2016_greenhouse_grower_basil"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
+        "cross_check_note": "Operating form of candidate OWQ_0045. Relevant to Dutch winter greenhouses and to Bengaluru record lows below 10 C (HEAT_0003)."
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "energy-climate"
+        ],
+        "concepts": [
+          "water-temperature-limits"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (operational guidance thread), 2026-12-03"
+      }
+    }
+  ]
 }
