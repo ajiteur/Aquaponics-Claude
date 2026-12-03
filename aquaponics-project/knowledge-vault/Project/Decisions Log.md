@@ -8,6 +8,10 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **No nitrite term.** Why: no chronic tilapia growth data were found, and the simulation does not track nitrite. Proposed by Claude.
 - **Do not add a crowding term to explain small-unit losses; keep UQ-023 open.** Why: the trials' own water tests rule out ammonia, nitrite, nitrate and DO; what is left (tank size or social effect, CO2, uneaten feed) has no source that separates the causes. Shown as a problem with counter-measures instead, as Ajit asked for such problems. Proposed by Claude.
 
+## 2026-12-03: Coding behaviour rules for Claude
+
+- **Add a "Coding behaviour" section to `CLAUDE.md`: think before coding, simplicity first, surgical changes, goal-driven execution with a check per step.** Why: to keep agent code changes small, traceable and tested. `AGENTS.md` wins wherever the two differ; the no-guess and no-commit rules stay, and taking market, crop, fish or component as inputs (location-agnostic engine) is a requirement, not speculative flexibility. Ajit approved opening it and merged PR #78; reviewed by the Gatekeeper (no conflict with `AGENTS.md`).
+
 ## 2026-12-03: Approval Batch 021 approved
 
 - **Approve Batch 021 as recommended.** The ammonia appetite factor (f_NH3: full intake up to 0.068 mg NH3-N/L, falling to 0.48 at 0.88 mg/L) is approved for scenario use with its steep and off sensitivity cases; it stays a candidate model. No nitrite term. UQ-023 stays open, narrowed. Accepted as truths: FISH_0023, FISH_0029, FISH_0031; the other 7 stay candidates. GRADE certainty approved as recorded. Decided by Ajit (project chat, 04:34 Europe/Amsterdam); recorded by Claude.
