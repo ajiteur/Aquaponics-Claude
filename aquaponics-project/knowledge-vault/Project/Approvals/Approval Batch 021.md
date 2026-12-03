@@ -1,6 +1,6 @@
 # Approval Batch 021
 
-Status: open. Fish growth in small units, ammonia and nitrite (open question UQ-023), 2026-12-03. Summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]. Report: `data/sources/research_reports/markdown/Tilapia growth vs ammonia and nitrite in small units.md`.
+Status: approved as recommended by Ajit on 2026-12-03 (04:34 Europe/Amsterdam, "approve batch 021 as recommended"). Applied: ammonia appetite factor and its two sensitivity cases approved for scenario use (still a candidate model), no nitrite term, UQ-023 stays open and narrowed, FISH_0023, FISH_0029 and FISH_0031 accepted, the other 7 stay candidates, GRADE certainty approved for all 10. Fish growth in small units, ammonia and nitrite (open question UQ-023), 2026-12-03. Summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]. Report: `data/sources/research_reports/markdown/Tilapia growth vs ammonia and nitrite in small units.md`.
 
 Answer with one line, for example "approve batch 021 as recommended", or name the items you want changed.
 
