@@ -1,6 +1,6 @@
 # Approval Batch 024
 
-Status: open. Daily pH swing per loop, 2026-12-03. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry). Model: `diel_co2_ph_swing` in `data/knowledge/models/water_chemistry_models.json`, code `src/ph_swing.py`.
+Status: approved as recommended by Ajit on 2026-12-03 (17:05 Europe/Amsterdam, "approve batches 023 and 024 as recommended"). Applied: `diel_co2_ph_swing` approved for scenario use, report-only, still a candidate model, with its inputs A2-A5; PHB_0015 and PHB_0016 accepted, PHB_0013 and PHB_0014 stay candidates; GRADE certainty approved. Daily pH swing per loop, 2026-12-03. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry). Model: `diel_co2_ph_swing` in `data/knowledge/models/water_chemistry_models.json`, code `src/ph_swing.py`.
 
 Answer with one line, for example "approve batch 024 as recommended", or name the items you want changed.
 

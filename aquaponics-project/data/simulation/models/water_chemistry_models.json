@@ -414,7 +414,15 @@
         "No measured within-day CO2 or pH series from an aquaponics loop was found to validate the shape.",
         "Base dosing is in the end-of-day alkalinity; a large single dose would make a short pH step that is not shown.",
         "The swing is context, not a fish-safety or aeration-adequacy claim."
-      ]
+      ],
+      "approval_batch": "batch_024",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Batch 024 A1-A5: model approved for scenario use, report-only, still a candidate; feeding peak cases 1.0/1.55/1.9 (low confidence); air-equilibrium CO2 about 0.62 mg/L at 25 C; algal uptake default 0 as a gap; CO2 per O2 1.375 g/g and nitrification CO2 5.85 g/g N",
+        "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+      }
     }
   ]
 }

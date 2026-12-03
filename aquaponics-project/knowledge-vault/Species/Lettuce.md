@@ -55,7 +55,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (provisional)
+- [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic|DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic]] (provisional)
 - [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (accepted, approved)
 

@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-015 (2026-12-03)
+
+- **Commit:** the merge of PR #88 on `main`, after PRs #83 to #88.
+- **What it holds:** the agent rules update (STE writing style, plan first, Lessons for Agents, Prompt Template; #83); the farm day snapshot v0, one record per simulated day with a trust mark on every value (#84, game step 0); decoupled aquaponics with the coupled, decoupled and no-fish check (Batch 023: tilapia break-even against no fish falls to about ₹109/kg in Karnataka, scenario estimate, not validated); the daily CO2 and pH swing per loop, report-only (Batch 024). 412 tests.
+- **Checks:** on the PR #88 head: 412 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** UQ-024 (tilapia farm-gate price, the deciding number), UQ-023, UQ-017, UQ-019, UQ-020, wiring the pH swing into the daily simulation, a lettuce crop-cycle scenario (the lettuce starter still runs placeholders), Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, basil unchecked out of sample, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-014 (2026-12-03)
 
 - **Commit:** the merge of PR #82 on `main`, after PRs #76 to #82.

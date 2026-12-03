@@ -1,6 +1,6 @@
 # Approval Batches 023 and 024 (one reply)
 
-Open. Both arrive in one PR (#87, with the farm day snapshot). Reply "approve batches 023 and 024 as recommended", or name the items you want changed (for example "024 B1: accept"). Full tables with sources and reasons stay in each batch note. Rule: accept only corroborated Tier 1 or 2 items with medium or high confidence. Model results are scenario estimates, not validated.
+Approved as recommended by Ajit on 2026-12-03 (17:05 Europe/Amsterdam, "approve batches 023 and 024 as recommended"), after he merged PR #87. Full tables with sources and reasons stay in each batch note. Rule: accept only corroborated Tier 1 or 2 items with medium or high confidence. Model results are scenario estimates, not validated.
 
 ## [[Project/Approvals/Approval Batch 023|Batch 023]]: decoupled aquaponics (two water loops)
 

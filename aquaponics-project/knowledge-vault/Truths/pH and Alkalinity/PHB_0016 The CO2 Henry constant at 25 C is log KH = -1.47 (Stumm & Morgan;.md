@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "pH and Alkalinity"
 type: "parameter"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "stumm_morgan_1996_via_aqion"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/ph_buffer_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/ph-alkalinity
   - topic/oxygen-water-quality
   - concept/dissolved-co2
@@ -23,8 +23,6 @@ tags:
 # PHB_0016
 
 > The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan; WATEQ4F -1.468), and the 2023 global mean atmospheric CO2 was 419.31 ppm (NOAA GML); together they give about 0.62 mg/L dissolved CO2 in water at equilibrium with outdoor air at 1 atm and 25 C.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 024 B4: accepted as a truth
+- Record: Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)
 
 ## Contributes to
 

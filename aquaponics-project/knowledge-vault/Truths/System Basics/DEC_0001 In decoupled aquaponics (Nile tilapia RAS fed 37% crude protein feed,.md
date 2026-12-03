@@ -4,17 +4,17 @@ domain: "system_design"
 topic: "System Basics"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "monsees_2019_plos_one_14_e0218368"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/decoupled_loop_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_design
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/costs-economics
   - concept/growing-methods
@@ -25,8 +25,6 @@ tags:
 # DEC_0001
 
 > In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed, water held near pH 7.2 with calcium hydroxide; lettuce nutrient solution adjusted to pH 5.8 with phosphoric acid), lettuce gave the same yield as a conventional hydroponic control, and 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control' (Monsees et al. 2019).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 023 B1: accepted as a truth
+- Record: Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -1,139 +1,156 @@
 {
- "description": "Atomic facts from the decoupled loop model (2026-12-03): decoupled aquaponics yield against hydroponics and the fertiliser share fish water replaces. All candidates pending Ajit's review (Approval Batch 023). Reliability recorded per AGENTS.md 6A.",
- "facts": [
-  {
-   "fact_id": "DEC_0001",
-   "statement": "In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed, water held near pH 7.2 with calcium hydroxide; lettuce nutrient solution adjusted to pH 5.8 with phosphoric acid), lettuce gave the same yield as a conventional hydroponic control, and 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control' (Monsees et al. 2019).",
-   "domain": "system_design",
-   "type": "finding",
-   "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
-   "context": {
-    "system": "decoupled aquaponics, tilapia RAS + lettuce (Salanova) hydroponic loop",
-    "location": "Germany (IGB Berlin) greenhouse"
-   },
-   "qualifiers": {
-    "species": "lettuce",
-    "system_type": "decoupled_aquaponics"
-   },
-   "source_metadata": {
-    "source_id": "monsees_2019_plos_one_14_e0218368",
-    "source_type": "peer_reviewed_article",
-    "source_tier": "tier_1",
-    "citation": "Monsees H, Suhl J, Paul M, Kloas W, Dannehl D, Wuertz S (2019). Lettuce (Lactuca sativa, variety Salanova) production in decoupled aquaponic systems: Same yield and similar quality as in conventional hydroponic systems but drastically reduced greenhouse gas emissions by saving inorganic fertilizer. PLoS ONE 14(6):e0218368. doi:10.1371/journal.pone.0218368, https://pmc.ncbi.nlm.nih.gov/articles/PMC6586398/"
-   },
-   "review_metadata": {
-    "reviewed_from": "decoupled loop model (web reads 2026-12-03)",
-    "read_date_local": "2026-12-03",
-    "source_gate": "conditional",
-    "source_gate_reason": "Peer-reviewed (Tier 1). Abstract and methods read verbatim on PMC; the results after section 3.2 (per-salt savings, fresh weights) were seen only as a summary and are not used.",
-    "confidence_reason": "One trial at one site with lettuce; the 62.8% depends on that study's fish-to-plant ratio. Same yield as hydroponics agrees with Kloas 2015 (GM_0004).",
-    "corroboration": {
-     "status": "corroborated",
-     "source_ids": [
-      "monsees_2019_plos_one_14_e0218368",
-      "kloas_2015_aei_7_179"
-     ]
+  "description": "Atomic facts from the decoupled loop model (2026-12-03): decoupled aquaponics yield against hydroponics and the fertiliser share fish water replaces. All candidates pending Ajit's review (Approval Batch 023). Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "DEC_0001",
+      "statement": "In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed, water held near pH 7.2 with calcium hydroxide; lettuce nutrient solution adjusted to pH 5.8 with phosphoric acid), lettuce gave the same yield as a conventional hydroponic control, and 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control' (Monsees et al. 2019).",
+      "domain": "system_design",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "decoupled aquaponics, tilapia RAS + lettuce (Salanova) hydroponic loop",
+        "location": "Germany (IGB Berlin) greenhouse"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "system_type": "decoupled_aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "monsees_2019_plos_one_14_e0218368",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Monsees H, Suhl J, Paul M, Kloas W, Dannehl D, Wuertz S (2019). Lettuce (Lactuca sativa, variety Salanova) production in decoupled aquaponic systems: Same yield and similar quality as in conventional hydroponic systems but drastically reduced greenhouse gas emissions by saving inorganic fertilizer. PLoS ONE 14(6):e0218368. doi:10.1371/journal.pone.0218368, https://pmc.ncbi.nlm.nih.gov/articles/PMC6586398/"
+      },
+      "review_metadata": {
+        "reviewed_from": "decoupled loop model (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed (Tier 1). Abstract and methods read verbatim on PMC; the results after section 3.2 (per-salt savings, fresh weights) were seen only as a summary and are not used.",
+        "confidence_reason": "One trial at one site with lettuce; the 62.8% depends on that study's fish-to-plant ratio. Same yield as hydroponics agrees with Kloas 2015 (GM_0004).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "monsees_2019_plos_one_14_e0218368",
+            "kloas_2015_aei_7_179"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Decoupled Loop Check.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 023 B1: accepted as a truth",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "costs-economics"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (decoupled loop thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one trial; fertiliser saving depends on the fish-to-plant ratio"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 023)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 023 B3: GRADE certainty as recorded",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-03",
+      "approval_batch": "batch_023"
     },
-    "research_report": "knowledge-vault/Learnings/Decoupled Loop Check.md"
-   },
-   "contributes_to": {
-    "topics": [
-     "system-basics",
-     "costs-economics"
-    ],
-    "concepts": [
-     "growing-methods"
-    ],
-    "species": [
-     "tilapia",
-     "lettuce"
-    ],
-    "markets": [],
-    "tag_basis": "reviewed",
-    "reviewed_by": "Claude (decoupled loop thread), 2026-12-03"
-   },
-   "certainty": {
-    "level": "moderate",
-    "downgrades": [
-     {
-      "reason": "imprecision",
-      "note": "one trial; fertiliser saving depends on the fish-to-plant ratio"
-     }
-    ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 023)"
-   },
-   "added_date_local": "2026-12-03",
-   "approval_batch": "batch_023"
-  },
-  {
-   "fact_id": "DEC_0002",
-   "statement": "In two lettuce (var. Sucrine) trials, a complemented aquaponic solution (100% RAS water with mineral salts added to reach the hydroponic control's nutrient concentrations, pH adjusted with HCl and Na2CO3) gave a 39% higher shoot growth rate than the hydroponic and plain aquaponic treatments, which did not differ from each other (Delaide et al. 2016).",
-   "domain": "system_design",
-   "type": "finding",
-   "confidence": "low",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
-   "context": {
-    "system": "small-scale nutrient-solution trial, RAS water vs hydroponic solution",
-    "location": "Belgium (Gembloux)"
-   },
-   "qualifiers": {
-    "species": "lettuce",
-    "system_type": "decoupled_aquaponics"
-   },
-   "source_metadata": {
-    "source_id": "delaide_2016_water_8_467",
-    "source_type": "peer_reviewed_article",
-    "source_tier": "tier_1",
-    "citation": "Delaide B, Goddek S, Gott J, Soyeurt H, Jijakli MH (2016). Lettuce (Lactuca sativa L. var. Sucrine) growth performance in complemented aquaponic solution outperforms hydroponics. Water 8(10):467. doi:10.3390/w8100467, https://www.mdpi.com/2073-4441/8/10/467"
-   },
-   "review_metadata": {
-    "reviewed_from": "decoupled loop model (web reads 2026-12-03)",
-    "read_date_local": "2026-12-03",
-    "source_gate": "conditional",
-    "source_gate_reason": "Peer-reviewed (Tier 1, open access). Text read verbatim; Tables 1-3 (nutrient doses, per-treatment weights, pH means) were not readable.",
-    "confidence_reason": "Small trials with one lettuce variety. The 39% gain is not used in the model: Monsees 2019 found the same yield as hydroponics, so the gain is kept as an upside only. Plain aquaponics equal to hydroponics here differs from the GM_0001 average (context split: small trial, one crop).",
-    "corroboration": {
-     "status": "single_source",
-     "source_ids": [
-      "delaide_2016_water_8_467"
-     ]
-    },
-    "research_report": "knowledge-vault/Learnings/Decoupled Loop Check.md"
-   },
-   "contributes_to": {
-    "topics": [
-     "system-basics",
-     "plants-light"
-    ],
-    "concepts": [
-     "growing-methods"
-    ],
-    "species": [
-     "lettuce"
-    ],
-    "markets": [],
-    "tag_basis": "reviewed",
-    "reviewed_by": "Claude (decoupled loop thread), 2026-12-03"
-   },
-   "certainty": {
-    "level": "low",
-    "downgrades": [
-     {
-      "reason": "imprecision",
-      "note": "small trials, tables not read"
-     },
-     {
-      "reason": "inconsistency",
-      "note": "Monsees 2019 found equal, not higher, yield"
-     }
-    ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 023)"
-   },
-   "added_date_local": "2026-12-03",
-   "approval_batch": "batch_023"
-  }
- ]
+    {
+      "fact_id": "DEC_0002",
+      "statement": "In two lettuce (var. Sucrine) trials, a complemented aquaponic solution (100% RAS water with mineral salts added to reach the hydroponic control's nutrient concentrations, pH adjusted with HCl and Na2CO3) gave a 39% higher shoot growth rate than the hydroponic and plain aquaponic treatments, which did not differ from each other (Delaide et al. 2016).",
+      "domain": "system_design",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale nutrient-solution trial, RAS water vs hydroponic solution",
+        "location": "Belgium (Gembloux)"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "system_type": "decoupled_aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "delaide_2016_water_8_467",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Delaide B, Goddek S, Gott J, Soyeurt H, Jijakli MH (2016). Lettuce (Lactuca sativa L. var. Sucrine) growth performance in complemented aquaponic solution outperforms hydroponics. Water 8(10):467. doi:10.3390/w8100467, https://www.mdpi.com/2073-4441/8/10/467"
+      },
+      "review_metadata": {
+        "reviewed_from": "decoupled loop model (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed (Tier 1, open access). Text read verbatim; Tables 1-3 (nutrient doses, per-treatment weights, pH means) were not readable.",
+        "confidence_reason": "Small trials with one lettuce variety. The 39% gain is not used in the model: Monsees 2019 found the same yield as hydroponics, so the gain is kept as an upside only. Plain aquaponics equal to hydroponics here differs from the GM_0001 average (context split: small trial, one crop).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "delaide_2016_water_8_467"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Decoupled Loop Check.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "plants-light"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (decoupled loop thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "small trials, tables not read"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "Monsees 2019 found equal, not higher, yield"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 023)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 023 B3: GRADE certainty as recorded",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-03",
+      "approval_batch": "batch_023"
+    }
+  ]
 }
