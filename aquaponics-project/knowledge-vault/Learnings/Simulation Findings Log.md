@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Decoupled fish and plant loops (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/system-basics #topic/components-design #species/basil #species/tilapia #market/india #market/netherlands
+
+New: any configurator build can be costed as decoupled aquaponics (`"system_type": "decoupled"`), and `scripts/decoupled_loop_check.py` (`run.bat decoupled_basil_karnataka`, `decoupled_basil_nl`) sets coupled, decoupled and no-fish units side by side. Details in [[Learnings/Decoupled Loop Check|Decoupled Loop Check]]. Not counted: transport, labour (same regime), land, packaging.
+
+- **Karnataka:** basil ₹139/kg decoupled against ₹158 coupled (mid; ₹96-188). The whole gain is the plant-loop yield (×1.21). At equal yield, decoupled costs ₹10/kg more: a second pump (+₹15.7k/yr electricity), biofilter and top-up salts.
+- **Tilapia break-even against no fish falls to ₹109/kg** (mid; ₹98-133), from ₹124-167 coupled, and no longer depends on the basil price.
+- **Netherlands:** €30.04 against €36.09/kg basil (mid); tilapia break-even about €9.4/kg.
+- **Leans:** unpriced sump, valve, dosing kit and plant-loop acid, and a higher fish-loop base need (no alkalinity give-back), push decoupled cost up; a full-flow second pump probably overstates it.
+
 ## 2026-12-03: Tilapia growth and ammonia; small-unit losses (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia
