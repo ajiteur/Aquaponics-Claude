@@ -4,17 +4,17 @@ domain: "operations"
 topic: "pH and Alkalinity"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operational_guidance.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/ph-alkalinity
   - concept/base-dosing
 ---
@@ -22,8 +22,6 @@ tags:
 # OPG_0002
 
 > Aquaponics guidance does not use sodium bicarbonate to raise pH or alkalinity, to keep sodium below about 50 mg/L for the plants; the bases used instead are calcium hydroxide and potassium hydroxide (SRAC 454, FAO 589), potassium carbonate (Cornell, daily 1 M K2CO3 to hold pH 7.0) or calcium hydroxide with potassium bicarbonate (Savidov).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -44,7 +42,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 020 A2: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 

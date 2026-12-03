@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "nascimento_2003_sci_agric_60_477"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operational_guidance.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/plants-light
   - topic/energy-climate
   - concept/warm-water-lettuce
@@ -24,8 +24,6 @@ tags:
 # OPG_0005
 
 > In hot conditions, lettuce seed should be germinated cool, below about 20-22 C: a heat-sensitive cultivar germinated 96 percent at 20 C but 40 percent at 25 C, and soaking the seed 16 hours at 20 C or priming it 3 days at 15 C let it germinate at 35 C.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -46,7 +44,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 020 A5: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 

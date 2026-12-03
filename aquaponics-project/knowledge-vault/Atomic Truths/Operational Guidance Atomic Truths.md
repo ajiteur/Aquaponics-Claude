@@ -1,6 +1,6 @@
 # Operational Guidance Atomic Truths
 
-Generated at: `2026-12-03T03:13:53Z`
+Generated at: `2026-12-03T03:21:21Z`
 
 Source JSON: `data/knowledge/atomic_facts/operational_guidance.json`
 
@@ -13,8 +13,7 @@ Fact count: **9**
 - Domain: `operations`
 - Type: `guidance`
 - Confidence: `medium`
-- Status: `provisional`
-- Provisional reason: `candidate_pending_user_review`
+- Status: `accepted`
 - Source metadata:
   - Source ID: `srac_454`
   - Section ID: `unknown`
@@ -29,6 +28,7 @@ Fact count: **9**
   - corroboration: `{'status': 'corroborated', 'source_ids': ['srac_454', 'rakocy_ista6_uvi_update', 'osu_nitrification_media_bed_hla_6729']}`
   - research_report: `data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md`
   - cross_check_note: `Checked against canon PHB_0002 (UVI dose totals, accepted), PROV_GUIDE_0001/0002 (OSU: base is often needed; KOH and Ca(OH)2) and PHB_0001 (nitrification uses about 7 g alkalinity per g TAN-N).`
+  - approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-03', 'scope': 'Approval Batch 020 A1: accepted as a truth', 'record': 'Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)'}`
 
 ## OPG_0002
 
@@ -37,8 +37,7 @@ Fact count: **9**
 - Domain: `operations`
 - Type: `guidance`
 - Confidence: `medium`
-- Status: `provisional`
-- Provisional reason: `candidate_pending_user_review`
+- Status: `accepted`
 - Source metadata:
   - Source ID: `srac_454`
   - Section ID: `unknown`
@@ -53,6 +52,7 @@ Fact count: **9**
   - corroboration: `{'status': 'corroborated', 'source_ids': ['srac_454', 'fao_tp_589', 'vandam_2017_horticulturae_3_32', 'savidov_2005_alberta']}`
   - research_report: `data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md`
   - cross_check_note: `Overlaps canon PHB_0005 (accepted), which records the same sodium rule inside an alkalinity range; this truth records it as an operating rule and adds the other bases. SRAC 452's RAS rule of 0.17-0.20 kg NaHCO3 per kg feed does not carry over to the plant loop.`
+  - approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-03', 'scope': 'Approval Batch 020 A2: accepted as a truth', 'record': 'Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)'}`
 
 ## OPG_0003
 
@@ -109,8 +109,7 @@ Fact count: **9**
 - Domain: `operations`
 - Type: `guidance`
 - Confidence: `medium`
-- Status: `provisional`
-- Provisional reason: `candidate_pending_user_review`
+- Status: `accepted`
 - Source metadata:
   - Source ID: `nascimento_2003_sci_agric_60_477`
   - Section ID: `unknown`
@@ -125,6 +124,7 @@ Fact count: **9**
   - corroboration: `{'status': 'corroborated', 'source_ids': ['nascimento_2003_sci_agric_60_477', 'ufifas_propg_thermodormancy']}`
   - research_report: `data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md`
   - cross_check_note: `Operating form of canon OWQ_0054 (accepted). Short-term countermeasure in the Warm Water Lettuce Plan (days, near-zero cost).`
+  - approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-03', 'scope': 'Approval Batch 020 A5: accepted as a truth', 'record': 'Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)'}`
 
 ## OPG_0006
 
@@ -181,8 +181,7 @@ Fact count: **9**
 - Domain: `operations`
 - Type: `guidance`
 - Confidence: `medium`
-- Status: `provisional`
-- Provisional reason: `candidate_pending_user_review`
+- Status: `accepted`
 - Source metadata:
   - Source ID: `choong_2016_front_physiol_7_405`
   - Section ID: `unknown`
@@ -197,6 +196,7 @@ Fact count: **9**
   - corroboration: `{'status': 'corroborated', 'source_ids': ['choong_2016_front_physiol_7_405', 'he_lee_dodd_2001', 'nickerson_2010_2011_gsa_chillers', 'fatwasauri_2026_jtep_14_162']}`
   - research_report: `data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md`
   - cross_check_note: `Operating form of canon OWQ_0040 (accepted), OWQ_0050 and OWQ_0056. Daily kWh and cost per kg of chilling are not measured in any source read (gap).`
+  - approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-03', 'scope': 'Approval Batch 020 A8: accepted as a truth', 'record': 'Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)'}`
 
 ## OPG_0009
 
@@ -229,6 +229,7 @@ design rule, or are April guidance candidates:
 
 - [[Truths/Plants and Light/CROP_0005 UVI authors observed that a higher basil planting density than 8|CROP_0005]] (accepted, `crop_cycle_facts.json`): UVI authors observed that a higher basil planting density than 8 plants/m2 could be used in raft culture, but did not test one.
 - [[Truths/Components and Design/CUT_0004 Airlift pumps are more energy-efficient than centrifugal pumps in|CUT_0004]] (provisional, `cost_lever_facts.json`): Airlift pumps are more energy-efficient than centrifugal pumps in low-head recirculating systems and aerate as they lift; USDA-ARS and LSU guidance keeps the static lift back into the tank at no more than 30.5 cm with a submergence-to-lift ratio above 80%.
+- [[Truths/pH and Alkalinity/GM_0013 Texas A&M extension guidance states that plants prefer pH below 6.5,|GM_0013]] (accepted, `growing_methods_facts.json`): Texas A&M extension guidance states that plants prefer pH below 6.5, Nile tilapia grow best at pH 7-8 and nitrifiers have their optimum near 7.0-8.0 (inhibited at 6.0), so a system pH of 7 is a compromise; it keeps dissolved CO2 below 20 ppm and says limestone or crushed coral buffers pH against acidification from nitrification.
 - [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or|HEAT_0009]] (accepted, `heating_climate_facts.json`): Naturally ventilated polyhouses in India typically have no heating or cooling devices; cooling is by opening side film, sprinkling and shade nets (ICAR, Bundelkhand). Fan-pad cooling is an optional item in NABARD's model project.
 - [[Truths/pH and Alkalinity/PROV_GUIDE_0001 In many systems, it is necessary to add a base|PROV_GUIDE_0001]] (provisional, `provisional_operational_guidance.json`): In many systems, it is necessary to add a base.
 - [[Truths/pH and Alkalinity/PROV_GUIDE_0002 Potassium hydroxide and calcium hydroxide are bases that may be added|PROV_GUIDE_0002]] (provisional, `provisional_operational_guidance.json`): Potassium hydroxide and calcium hydroxide are bases that may be added in many systems.

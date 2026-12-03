@@ -1,6 +1,6 @@
 # Approval Batch 019
 
-Status: open, waiting on Ajit. Opened 2026-12-03 with the pH swing follow-up PR (Ajit's idea: one loop, CO2 lowers pH for the plants, a stripper raises it again before the fish). Four candidate truths, GM_0011 to GM_0014. Rule used: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation.
+Status: approved as recommended by Ajit on 2026-12-03 (04:20 Europe/Amsterdam, "approve batches 019 and 020 as recommended"). Applied: GM_0011-0013 accepted, GM_0014 stays a candidate, GRADE certainty approved for all 4, the pH swing stays a research candidate behind the hydroponic baseline and decoupling. Opened 2026-12-03 with the pH swing follow-up PR (Ajit's idea: one loop, CO2 lowers pH for the plants, a stripper raises it again before the fish). Four candidate truths, GM_0011 to GM_0014. Rule used: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation.
 
 Evidence: section 3.9 of `data/sources/research_reports/markdown/Growing methods compared to aquaponics.md`. Summary: [[Learnings/Growing Methods Compared|Growing Methods Compared]].
 

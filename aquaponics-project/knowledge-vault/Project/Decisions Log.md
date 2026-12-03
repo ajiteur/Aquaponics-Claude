@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Approval Batches 019 and 020 approved
+
+- **Approve Batches 019 and 020 as recommended, in one reply.** Accepted as truths: GM_0011-0013 (CO2 degassing, stripping CO2 raises pH, pH 7 compromise) and OPG_0001, OPG_0002, OPG_0005, OPG_0008 (calcium and potassium bases for pH, no sodium bicarbonate, cool lettuce germination, root-water cooling). GM_0014 and OPG_0003, 0004, 0006, 0007, 0009 stay candidates. GRADE certainty approved as recorded. The pH swing stays a research candidate behind the hydroponic baseline and decoupling. Decided by Ajit (project chat, 04:20 Europe/Amsterdam); recorded by Claude.
+
 ## 2026-12-03: Approval Batches 016 to 018 approved
 
 - **Approve Batches 016, 017 and 018 as recommended, in one reply.** Accepted as truths: CUT_0001, FISH_0013-0015, GM_0001-0005 and GM_0008. Approved for scenario use: the India tilapia sale price ₹100-250/kg (low confidence, fish sales offset only), the opt-in fish sales offset, the duckweed lever as conditional, the cool-water appetite range as sensitivity cases, and the low-oxygen appetite factor on by default (still a candidate model). No crowding term. UQ-021 and UQ-022 resolved; UQ-023 and UQ-024 stay open. Aeration from the oxygen balance stays a conditional lever. All other truths in the three batches stay candidates. GRADE certainty approved as recorded. Decided by Ajit (project chat, 00:08 Europe/Amsterdam); recorded by Claude.

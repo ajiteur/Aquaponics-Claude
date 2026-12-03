@@ -1,6 +1,6 @@
 # Approval Batch 020
 
-Status: open, waiting on Ajit. Opened 2026-12-03 with the Operational Guidance PR (#73, folded into #74), after Ajit asked why the Operational Guidance note was empty. Nine candidate truths, OPG_0001 to OPG_0009. Rule used: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation; guidance is framed as countermeasures, not model penalties.
+Status: approved as recommended by Ajit on 2026-12-03 (04:20 Europe/Amsterdam, "approve batches 019 and 020 as recommended"). Applied: OPG_0001, 0002, 0005 and 0008 accepted; OPG_0003, 0004, 0006, 0007 and 0009 stay candidates; GRADE certainty approved for all 9. Opened 2026-12-03 with the Operational Guidance PR (#73, folded into #74), after Ajit asked why the Operational Guidance note was empty. Nine candidate truths, OPG_0001 to OPG_0009. Rule used: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation; guidance is framed as countermeasures, not model penalties.
 
 ## A. Truths (9 candidates)
 

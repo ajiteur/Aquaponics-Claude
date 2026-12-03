@@ -13,8 +13,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]]
 - [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]]
 
-## Accepted truths (6)
+## Accepted truths (7)
 
+- [[Truths/Oxygen and Water Quality/GM_0011 RAS CO2 degassers are designed and operated at about 40-78% CO2|GM_0011]]: RAS CO2 degassers are designed and operated at about 40-78% CO2 removal per pass, gas-to-liquid ratios above 5 add little further removal, and in a forced-ventilated trickling filter each gram of CO2 removed at a gas-to-liquid ratio of 5 cost about 26.0 kJ of heat, 91% of it latent (evaporation).
 - [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001]]: Extension guidance for tank-cultured Nile tilapia gives an operating dissolved oxygen range of 5.0-7.5 mg/L; chronic DO below 3.5 mg/L reduces growth and feed conversion, and fish survive under 10 minutes at 0.8 mg/L.
 - [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002]]: Nile tilapia feed intake keeps rising with dissolved oxygen up to an incipient level of about 5.5 mg/L in fish over 200 g; at about 3.0 versus 5.6 mg/L, 21 g and 147 g fish ate and grew less, and larger fish were more oxygen-limited.
 - [[Truths/Oxygen and Water Quality/OWQ_0009 A feed-based oxygen budget for recirculating fish culture uses about|OWQ_0009]]: A feed-based oxygen budget for recirculating fish culture uses about 0.25 kg O2 per kg feed for fish, 0.12 for nitrifiers and 0.13 for heterotrophs (up to 0.5 when solids stay in the system), about 0.50 in total, with about 1 kg suggested for design when solids handling is poor.
@@ -22,9 +23,8 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0013 Dissolved oxygen saturation at altitude is about 90 percent of the|OWQ_0013]]: Dissolved oxygen saturation at altitude is about 90 percent of the sea-level value at 684 mm Hg (about 880 m) and 89 percent at 676 mm Hg (about 972 m); the standard atmosphere gives 90.8 kPa at 914 m.
 - [[Truths/Oxygen and Water Quality/OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,|OWQ_0034]]: Nile tilapia die in cold water at about 10-12 C: FAO gives 11-12 C, SRAC 282 about 10 C, and a cold-tolerance trial found mean temperature at death of 10.1 and 9.0 C (range 13.6 down to 7.5 C), with fish under 5 g dying first.
 
-## Candidate truths (16)
+## Candidate truths (15)
 
-- [[Truths/Oxygen and Water Quality/GM_0011 RAS CO2 degassers are designed and operated at about 40-78% CO2|GM_0011]]: RAS CO2 degassers are designed and operated at about 40-78% CO2 removal per pass, gas-to-liquid ratios above 5 add little further removal, and in a forced-ventilated trickling filter each gram of CO2 removed at a gas-to-liquid ratio of 5 cost about 26.0 kJ of heat, 91% of it latent (evaporation).
 - [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004]]: Fish-culture guidance protects fish against nitrite by adding salt to raise chloride relative to nitrite, but the recommended ratio differs in basis: SRAC 452 gives 6-10 parts chloride per part NO2-N in its text and 5-6 in its table, and UF/IFAS gives 6 per NO2- ion with at least 20 mg/L chloride.
 - [[Truths/Oxygen and Water Quality/OWQ_0003 In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen|OWQ_0003]]: In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen from about 7 to 3.4 mg/L cut daily gain from 0.032-0.034 to 0.014 g/day, and at 1.1-1.3 mg/L to 0.004-0.006 g/day, with FCR rising from 1.45 to 6.75.
 - [[Truths/Oxygen and Water Quality/OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across|OWQ_0004]]: Lettuce in floating rafts at 24 C showed no growth difference across root-zone dissolved oxygen from 2.1 to 16.8 mg/L, so its critical DO is below 2.1 mg/L; lettuce root respiration stopped near 78 umol/L (about 2.5 mg/L) at 23 C.

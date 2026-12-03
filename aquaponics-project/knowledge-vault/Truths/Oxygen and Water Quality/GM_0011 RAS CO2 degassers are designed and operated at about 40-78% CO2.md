@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Oxygen and Water Quality"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "karimi_2020_aquaeng_88_102042"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/components-design
   - concept/dissolved-co2
@@ -24,8 +24,6 @@ tags:
 # GM_0011
 
 > RAS CO2 degassers are designed and operated at about 40-78% CO2 removal per pass, gas-to-liquid ratios above 5 add little further removal, and in a forced-ventilated trickling filter each gram of CO2 removed at a gas-to-liquid ratio of 5 cost about 26.0 kJ of heat, 91% of it latent (evaporation).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 019 A1: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 

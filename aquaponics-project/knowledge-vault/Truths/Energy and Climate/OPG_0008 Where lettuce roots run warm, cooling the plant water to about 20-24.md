@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Energy and Climate"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "choong_2016_front_physiol_7_405"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operational_guidance.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/energy-climate
   - topic/plants-light
   - concept/water-temperature-control
@@ -25,8 +25,6 @@ tags:
 # OPG_0008
 
 > Where lettuce roots run warm, cooling the plant water to about 20-24 C is the countermeasure with the strongest evidence (much better growth and fewer plant deaths in Singapore greenhouses); a water chiller for this should reach a coefficient of performance of about 3.5-4.5.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 020 A8: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 
