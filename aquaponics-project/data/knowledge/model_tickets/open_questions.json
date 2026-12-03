@@ -259,7 +259,13 @@
       "source_section": "UQ-021/UQ-022 pass, 2026-12-02",
       "priority": "medium",
       "status": "open",
-      "resolution_progress": "2026-12-03 (Approval Batch 021, candidate): ammonia now lowers intake capacity (growth_feed_model.ammonia_response, low confidence, two sensitivity cases); it does not explain these trials because their measured ammonia is tiny. The countermeasures are in the vault note Fish Growth in Cool and Crowded Water."
+      "resolution_progress": "2026-12-03 (Approval Batch 021, candidate): ammonia now lowers intake capacity (growth_feed_model.ammonia_response, low confidence, two sensitivity cases); it does not explain these trials because their measured ammonia is tiny. The countermeasures are in the vault note Fish Growth in Cool and Crowded Water.",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 021 A4: UQ-023 stays open, narrowed (ammonia, nitrite, nitrate and DO ruled out by the trials' own measurements)",
+        "record": "Approval Batch 021, approved as recommended (project chat 2026-12-03 04:34 Europe/Amsterdam)"
+      }
     },
     {
       "ticket_id": "UQ-024",
