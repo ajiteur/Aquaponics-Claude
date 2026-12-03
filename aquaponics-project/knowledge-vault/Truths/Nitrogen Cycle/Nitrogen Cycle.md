@@ -46,11 +46,12 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
 - [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]: Warmer water has more toxic NH3 at a given pH than cooler water.
 
-## Candidate truths (18)
+## Candidate truths (19)
 
 - [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032]]: A trade review gives, for fish in general, 0.3 to 0.5 mg/L nitrite as a chronic level that can reduce growth and disease resistance, a chloride to nitrite ratio of 6 to 10 to 1 as protection, and for tilapia keeping nitrate below 500 mg N/L (juveniles at 1,000 mg N/L gained 29 percent less).
 - [[Truths/Nitrogen Cycle/HYN_0001 In small recirculating deep-water-culture basil systems fed a|HYN_0001]]: In small recirculating deep-water-culture basil systems fed a 10N-3.4P-13.3K water-soluble fertiliser at 178 mg/L N every two weeks, greenhouse plants took up all the N supplied after week 4, while plants grown indoors took up less than 50% of the N provided (Solis-Toapanta, Fisher & Gomez 2020).
 - [[Truths/Nitrogen Cycle/HYN_0002 Penn State Extension gives a Modified Sonneveld nutrient solution for|HYN_0002]]: Penn State Extension gives a Modified Sonneveld nutrient solution for herbs (attributed to Mattson and Peters): N 150, P 31, K 210, Ca 90 and Mg 24 mg/L, with Fe 1, Mn 0.25, Zn 0.13, Cu 0.023, B 0.16 and Mo 0.024 mg/L.
+- [[Truths/Nitrogen Cycle/LET_0003 Butterhead lettuce shoots had a dry-to-fresh weight ratio of 0.039 to|LET_0003]]: Butterhead lettuce shoots had a dry-to-fresh weight ratio of 0.039 to 0.044 and a tissue nitrogen content of 5.68 to 5.84 percent of dry mass across aquaponic (pH 7.0) and hydroponic (pH 5.8 and 7.0) treatments, with no significant difference in tissue N.
 - [[Truths/Nitrogen Cycle/NITR_0001 In UVI-style raft aquaponics, the raft can treat the waste of about|NITR_0001]]: In UVI-style raft aquaponics, the raft can treat the waste of about 180 g of fish feed per m2 of grow area per day, if solids are removed before the raft.
 - [[Truths/Nitrogen Cycle/NITR_0003 Biofilter nitrification rate rises roughly in step with TAN below|NITR_0003]]: Biofilter nitrification rate rises roughly in step with TAN below about 2 mg/L and stops rising above about 3 to 4 mg/L.
 - [[Truths/Nitrogen Cycle/NITR_0005 Biofilters perform best at 25 to 30 C (77 to 86 F)|NITR_0005]]: Biofilters perform best at 25 to 30 C (77 to 86 F).

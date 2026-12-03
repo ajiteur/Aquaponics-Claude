@@ -17,6 +17,20 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-03: Do not use a real species as the "missing data" case in a test
+
+- **What happened:** two tests used lettuce as the example of a species with no coupled pH scoring and no N uptake model. When lettuce got both, the tests failed, although the code was correct.
+- **Why:** the tests depended on a gap in real canon. Filling the gap is normal work, so the tests were bound to break.
+- **Fix:** in a test for "no data", copy a real profile and remove the field, or build a small fake profile. Do not rely on a gap in a real species.
+- **Check:** `tests/test_nitrification_model.py` removes the field from a copy of the lettuce profile and passes with the new lettuce canon.
+
+## 2026-12-03: Check what a trust mark says when a model is missing
+
+- **What happened:** the farm snapshot marked the lettuce density and light factors as "modelled", but lettuce has no density or light model. The engine returned a fixed 1.0.
+- **Why:** the snapshot marks a reading "modelled" unless its basis text contains "placeholder". The no-model basis did not.
+- **Fix:** when a model returns a fixed stand-in value, put "placeholder" in its basis text. Check the snapshot of a crop that lacks the model, not only of basil.
+- **Check:** the lettuce snapshot shows the density and light factors as placeholders (`tests/test_lettuce_crop_cycle.py`).
+
 ## 2026-12-03: Test a new output with every optional model switched on
 
 - **What happened:** the farm day snapshot schema rejected the `base_dose_g_total` reading, which is an object. The snapshot tests passed anyway, and the bug showed only when the pH swing work ran a scenario with the pH buffer on.

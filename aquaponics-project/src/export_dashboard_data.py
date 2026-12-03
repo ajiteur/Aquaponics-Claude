@@ -41,7 +41,7 @@ PROJECT_DIR = PROJECT_ROOT.name  # the folder name inside the git repo
 DEFAULT_OUT = PROJECT_ROOT / "data" / "simulation" / "results" / "local_runs" / "dashboard" / "farm_dashboard.json"
 DEFAULT_SCENARIOS = (
     "data/simulation/scenarios/basil_raft_crop_cycle.json:35",
-    "data/simulation/scenarios/starter_tilapia_lettuce_system.json:35",
+    "data/simulation/scenarios/lettuce_raft_crop_cycle.json:35",
     "data/simulation/scenarios/basil_raft_decoupled_ph_swing.json:35",
 )
 DASHBOARD_VERSION = "farm_dashboard_v0"

@@ -10,6 +10,14 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Make the fish water sent to the plant loop a scenario input, and test ×3 and ×10.** Why: no sourced plant-loop water loss for basil. Proposed by Claude.
 - **Do not change `scripts/configure_system.py` in this PR.** Why: the lettuce thread changes `simulation_check()` at the same time. The daily check scales the fixture to the build instead. Proposed by Claude, agreed with the coordinator.
 
+## 2026-12-03: Lettuce as the second base crop
+
+- **Build a lettuce crop-cycle scenario like the basil one, and make lettuce a modelled crop.** Decided by Ajit ("go 1 and 2", project chat); built by Claude.
+- **Anchor lettuce on an aquaponic raft trial (Anderson et al. 2017, butterhead, 30 plants/m², 169 g heads), not on the UVI case count.** Why: UVI gives heads per year but no head mass; Anderson gives density, period, head mass, dry matter and tissue N from one aquaponic study, and SRAC 454 and Pantanella 2012 corroborate it. Proposed by Claude; values in [[Project/Approvals/Approval Batch 026|Approval Batch 026]].
+- **Keep the old UVI-based yield as the low end of the catalog range.** Why: the two sources describe two regimes (leaf lettuce at 16 plants/m² and butterhead at 30), and Ajit's rule is to run low-confidence values as labelled ranges. Proposed by Claude.
+- **Run the lettuce scenario at the anchor water and air temperature, and do not add a warm-water yield penalty.** Why: Ajit's rule (2026-12-02) frames warm-water lettuce as problems plus countermeasures. The air-temperature cliff in the profile is listed as a gap. Proposed by Claude.
+- **Let a catalog plant name its own simulator base scenario (`simulation_base_scenario`).** Why: the configurator cross-check must not hard-code basil (location-agnostic, plug-and-play rule). Proposed by Claude.
+
 ## 2026-12-03: Approval Batch 025 approved
 
 - **Approve Batch 025 as recommended.** The approved pH swing model runs inside the daily simulation for every loop, report-only: daily pH, alkalinity and CO2 do not change. Coupled units use one loop; in decoupled units the plant loop is a held scenario input. Daily pH is shown as a min-max range over all sensitivity cases. The example scenario's inputs (source-water alkalinity 120 mg/L as CaCO3, feeding 08:00-20:00) are design choices, not site values. Open gaps: decoupled fish-loop alkalinity, plant-loop chemistry, and an uncalibrated swing shape. Decided by Ajit (project chat, 17:31 Europe/Amsterdam); recorded by Claude.

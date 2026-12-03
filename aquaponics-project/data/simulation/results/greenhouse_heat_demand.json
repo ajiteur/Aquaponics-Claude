@@ -352,6 +352,48 @@
           355.5
         ],
         "extrapolated_beyond_calibration": true
+      },
+      {
+        "case_id": "lettuce_anchor_24_19_night_screen",
+        "day_setpoint_c": 24.0,
+        "night_setpoint_c": 19.0,
+        "night_screen": true,
+        "setpoint_basis": "lettuce yield-anchor greenhouse heating setpoints, 24 C day and 19 C night (Anderson et al. 2017, Horticulturae 3:43); matches the Cornell CEA 24/19 C and canon lettuce preferred air (night 18-19 C, day up to 24 C). Candidate, Approval Batch 026",
+        "heat_demand_mj_m2_yr": {
+          "low": 1490.0,
+          "high": 1645.0
+        },
+        "heat_demand_m3_aeq_m2_yr": {
+          "low": 47.1,
+          "high": 52.0
+        },
+        "heat_demand_kwh_th_m2_yr": {
+          "low": 414,
+          "high": 457
+        },
+        "gas_m3_m2_yr": {
+          "low": 51.2,
+          "high": 61.9
+        },
+        "gas_cost_eur_m2_yr": {
+          "low": 68.52,
+          "high": 89.97
+        },
+        "monthly_heat_demand_mj_m2_high": [
+          205.9,
+          193.4,
+          193.2,
+          156.8,
+          125.7,
+          86.2,
+          59.1,
+          56.3,
+          84.0,
+          126.3,
+          160.0,
+          198.3
+        ],
+        "extrapolated_beyond_calibration": true
       }
     ]
   },
