@@ -16,15 +16,15 @@ Where the 252 truths sit, so you can see which areas are growing and which are t
 | Topic | Main topic of | Tagged | Accepted | Single source |
 |---|---|---|---|---|
 | [[Truths/Nitrogen Cycle/Nitrogen Cycle\|Nitrogen Cycle]] | 43 | 62 | 32 | 22 |
-| [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 36 | 47 | 25 | 12 |
-| [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 22 | 61 | 20 | 19 |
+| [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 36 | 47 | 27 | 12 |
+| [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 22 | 61 | 22 | 19 |
 | [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 41 | 55 | 23 | 11 |
 | [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 36 | 56 | 21 | 30 |
 | [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 24 | 37 | 12 | 20 |
-| [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 16 | 26 | 8 | 10 |
+| [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 16 | 26 | 9 | 10 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 16 | 29 | 8 | 15 |
 | [[Truths/Published Systems/Published Systems\|Published Systems]] | 8 | 12 | 5 | 2 |
-| [[Truths/System Basics/System Basics\|System Basics]] | 10 | 14 | 8 | 4 |
+| [[Truths/System Basics/System Basics\|System Basics]] | 10 | 14 | 9 | 4 |
 
 ## Concepts, smallest first
 
@@ -50,7 +50,7 @@ Where the 252 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Aquaponics Principles\|Aquaponics Principles]] | System Basics | 6 | 4 |
 | [[Concepts/Heating Systems\|Heating Systems]] | Energy and Climate | 6 | 3 |
 | [[Concepts/Oxygen Demand and Saturation\|Oxygen Demand and Saturation]] | Oxygen and Water Quality | 6 | 4 |
-| [[Concepts/Dissolved CO2\|Dissolved CO2]] | Oxygen and Water Quality | 8 | 2 |
+| [[Concepts/Dissolved CO2\|Dissolved CO2]] | Oxygen and Water Quality | 8 | 4 |
 | [[Concepts/Fish Production per Tank Volume\|Fish Production per Tank Volume]] | Fish Growth and Feed | 8 | 3 |
 | [[Concepts/Nitrite and Nitrate Limits\|Nitrite and Nitrate Limits]] | Nitrogen Cycle | 8 | 2 |
 | [[Concepts/Plant Nitrogen Uptake\|Plant Nitrogen Uptake]] | Nitrogen Cycle | 8 | 1 |
@@ -63,13 +63,13 @@ Where the 252 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Basil Yield and Harvest\|Basil Yield and Harvest]] | Plants and Light | 10 | 6 |
 | [[Concepts/Lettuce in Warm Water\|Lettuce in Warm Water]] | Plants and Light | 11 | 4 |
 | [[Concepts/Feed Conversion (FCR)\|Feed Conversion (FCR)]] | Fish Growth and Feed | 12 | 6 |
-| [[Concepts/pH Operating Range\|pH Operating Range]] | pH and Alkalinity | 12 | 2 |
+| [[Concepts/pH Operating Range\|pH Operating Range]] | pH and Alkalinity | 12 | 3 |
 | [[Concepts/Dissolved Oxygen Needs\|Dissolved Oxygen Needs]] | Oxygen and Water Quality | 14 | 6 |
 | [[Concepts/Fish Growth and Temperature\|Fish Growth and Temperature]] | Fish Growth and Feed | 16 | 7 |
 | [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 16 | 5 |
 | [[Concepts/Ammonia Toxicity (NH3 and TAN)\|Ammonia Toxicity (NH3 and TAN)]] | Nitrogen Cycle | 17 | 12 |
 | [[Concepts/Fish Feeding and Ration\|Fish Feeding and Ration]] | Fish Growth and Feed | 18 | 5 |
-| [[Concepts/Growing Methods Compared\|Growing Methods Compared]] | System Basics | 18 | 8 |
+| [[Concepts/Growing Methods Compared\|Growing Methods Compared]] | System Basics | 18 | 9 |
 | [[Concepts/Nitrification Rate and Biofilter Sizing\|Nitrification Rate and Biofilter Sizing]] | Nitrogen Cycle | 18 | 8 |
 
 ## Species and markets

@@ -1,6 +1,6 @@
 # Approval Batch 023
 
-Status: open. Decoupled aquaponics (two water loops), 2026-12-03. Summary: [[Learnings/Decoupled Loop Check|Decoupled Loop Check]]. Follows Ajit's choice of plan option 1 on 2026-12-03.
+Status: approved as recommended by Ajit on 2026-12-03 (17:05 Europe/Amsterdam, "approve batches 023 and 024 as recommended"). Applied: decoupled build, plant-loop yield ratio, fertiliser saving 0.628 (low confidence, 0 as a case) and plant-loop flow approved for scenario use; DEC_0001 accepted, DEC_0002 stays a candidate; GRADE certainty approved. Decoupled aquaponics (two water loops), 2026-12-03. Summary: [[Learnings/Decoupled Loop Check|Decoupled Loop Check]]. Follows Ajit's choice of plan option 1 on 2026-12-03.
 
 Answer with one line, for example "approve batch 023 as recommended", or name the items you want changed.
 

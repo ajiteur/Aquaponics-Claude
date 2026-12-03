@@ -9,19 +9,19 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]]
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]]
 
-## Accepted truths (6)
+## Accepted truths (7)
 
 - [[Truths/System Basics/CORE_0006 Aquaponics integrates aquaculture and hydroponics in one production|CORE_0006]]: Aquaponics integrates aquaculture and hydroponics in one production system.
 - [[Truths/System Basics/CORE_0007 Fish waste and uneaten feed release nutrients into the water|CORE_0007]]: Fish waste and uneaten feed release nutrients into the water.
 - [[Truths/System Basics/CORE_0011 Plant uptake helps clean the water before it is recirculated back to|CORE_0011]]: Plant uptake helps clean the water before it is recirculated back to the fish tanks.
+- [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001]]: In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed, water held near pH 7.2 with calcium hydroxide; lettuce nutrient solution adjusted to pH 5.8 with phosphoric acid), lettuce gave the same yield as a conventional hydroponic control, and 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control' (Monsees et al. 2019).
 - [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001]]: A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop yields lower on average than conventional hydroponics (log response ratio -0.19, 95% CI -0.43 to -0.067; about 17% lower when back-transformed by the reviewer), with nutrient supplementation of the aquaponic water raising relative yield and lettuce doing relatively better than other crops.
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004]]: Decoupled (double-recirculation) aquaponics runs a fish RAS and a hydroponic loop connected by a one-way valve, so each loop holds its own water quality; a tilapia-tomato prototype gave tilapia productivity similar to a single RAS and tomato production with the potential for efficiency similar to conventional hydroponics, and water use was cut by condensing plant transpiration back into the RAS.
 - [[Truths/System Basics/GM_0005 Extension guidance on decoupled aquaponics states that holding|GM_0005]]: Extension guidance on decoupled aquaponics states that holding optimal water quality for fish, bacteria and plants in one loop is not possible, that decoupling allows separate pH and nutrients, independent shutdown and disinfection of the plant loop, and pairing cold-water fish with warm-water crops, but that decoupled systems need greater capital investment, space, technical expertise and management, and that single-loop systems are probably more appropriate at small scale.
 
-## Candidate truths (4)
+## Candidate truths (3)
 
 - [[Truths/System Basics/CORE_0012 Earthen ponds can use and make unavailable water and nutrient|CORE_0012]]: Earthen ponds can use and make unavailable water and nutrient resources to associated fish and plants.
-- [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001]]: In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed, water held near pH 7.2 with calcium hydroxide; lettuce nutrient solution adjusted to pH 5.8 with phosphoric acid), lettuce gave the same yield as a conventional hydroponic control, and 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control' (Monsees et al. 2019).
 - [[Truths/System Basics/DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic|DEC_0002]]: In two lettuce (var. Sucrine) trials, a complemented aquaponic solution (100% RAS water with mineral salts added to reach the hydroponic control's nutrient concentrations, pH adjusted with HCl and Na2CO3) gave a 39% higher shoot growth rate than the hydroponic and plain aquaponic treatments, which did not differ from each other (Delaide et al. 2016).
 - [[Truths/System Basics/WARN_0001 Using earthen ponds can lower the water and nutrient use efficiency|WARN_0001]]: Using earthen ponds can lower the water and nutrient use efficiency of the system.
 
