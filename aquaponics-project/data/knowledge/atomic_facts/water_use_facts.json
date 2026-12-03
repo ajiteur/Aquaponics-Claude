@@ -1182,6 +1182,317 @@
         "species": "tilapia"
       },
       "approval_batch": "batch_030"
+    },
+    {
+      "fact_id": "WAT_0017",
+      "statement": "FAO-56 gives the Hargreaves equation as an alternative for reference evapotranspiration when only air temperature is available: ETo = 0.0023 (Tmean + 17.8) (Tmax - Tmin)^0.5 Ra, with ETo and Ra in mm/day (Eq. 52); it should be verified in each new region against FAO Penman-Monteith, tends to underpredict at high wind (u2 > 3 m/s) and to overpredict at high relative humidity.",
+      "domain": "climate",
+      "type": "model",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "reference grass evapotranspiration, outdoor"
+      },
+      "source_metadata": {
+        "source_id": "fao_56_allen_1998",
+        "source_type": "un_agency_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Allen RG, Pereira LS, Raes D, Smith M 1998. Crop evapotranspiration: Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56, FAO, Rome (https://www.fao.org/3/X0490E/)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical standard (Tier 1), the reference text for crop water requirements.",
+        "confidence_reason": "Standard, widely used method. The equation and its limits were read from an extracted summary of the FAO page, not word for word; the step-2 test checks the code against FAO's worked examples. Monthly means smooth out daily extremes.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_56_allen_1998"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "site-climate"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "outdoor grass reference, not a greenhouse crop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "field_reference"
+      },
+      "approval_batch": "batch_031"
+    },
+    {
+      "fact_id": "WAT_0018",
+      "statement": "FAO-56 computes daily extraterrestrial radiation Ra from latitude and day of year: inverse relative Earth-Sun distance dr = 1 + 0.033 cos(2πJ/365) (Eq. 23), solar declination δ = 0.409 sin(2πJ/365 - 1.39) (Eq. 24), sunset hour angle ωs = arccos[-tan(φ) tan(δ)] (Eq. 25), solar constant Gsc = 0.0820 MJ m-2 min-1, and radiation converts to equivalent evaporation as mm/day = 0.408 x MJ m-2 day-1 (Eq. 20).",
+      "domain": "climate",
+      "type": "model",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "astronomy input to reference evapotranspiration"
+      },
+      "source_metadata": {
+        "source_id": "fao_56_allen_1998",
+        "source_type": "un_agency_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Allen RG, Pereira LS, Raes D, Smith M 1998. Crop evapotranspiration: Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56, FAO, Rome (https://www.fao.org/3/X0490E/)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical standard (Tier 1).",
+        "confidence_reason": "The sub-equations and Gsc were read; Eq. 21 itself is an image on the FAO page and was not read as text, so the code uses its standard form and is tested against the FAO worked example (Example 8). Gsc read word for word; the others from an extracted summary.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_56_allen_1998"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "energy-climate"
+        ],
+        "concepts": [
+          "site-climate",
+          "water-use"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "equation form partly read from a summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {},
+      "approval_batch": "batch_031"
+    },
+    {
+      "fact_id": "WAT_0019",
+      "statement": "FAO-56 Table 12 gives single time-averaged crop coefficients for non-stressed, well-managed crops in subhumid climates (RHmin about 45%, u2 about 2 m/s): small vegetables Kc ini 0.7, Kc mid 1.05, Kc end 0.95; lettuce Kc mid 1.00 and Kc end 0.95; spinach Kc mid 1.00 and Kc end 0.95. Basil is not listed.",
+      "domain": "climate",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "field crops, FAO Penman-Monteith reference"
+      },
+      "source_metadata": {
+        "source_id": "fao_56_allen_1998",
+        "source_type": "un_agency_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Allen RG, Pereira LS, Raes D, Smith M 1998. Crop evapotranspiration: Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56, FAO, Rome (https://www.fao.org/3/X0490E/)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical standard (Tier 1); table read word for word.",
+        "confidence_reason": "Field values for a soil-grown crop with soil evaporation; a raft crop under cover has no soil evaporation and is harvested in short cycles, so the mid value is an upper estimate. Basil has no own value; the small-vegetables group is the nearest listed.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_56_allen_1998"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "energy-climate"
+        ],
+        "concepts": [
+          "water-use"
+        ],
+        "species": [
+          "lettuce",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "field soil crop, not raft"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "field_crops",
+        "species": "lettuce; small vegetables"
+      },
+      "approval_batch": "batch_031"
+    },
+    {
+      "fact_id": "WAT_0020",
+      "statement": "Under typical ventilated conditions, greenhouse FAO Penman-Monteith reference evapotranspiration was equal to 60% of the outdoor value; solar radiation explained more than 90% of its variance, and greenhouse ETo could be predicted from outdoor ETo, extraterrestrial radiation and the ventilation rate.",
+      "domain": "climate",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "ventilated polycarbonate greenhouse vs outdoor reference",
+        "location": "Lebanon (two sites)"
+      },
+      "source_metadata": {
+        "source_id": "jaafar_ahmad_2019_asce_ir_0001404",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Jaafar HH, Ahmad FA 2019. Determining reference evapotranspiration in greenhouses from external climate. Journal of Irrigation and Drainage Engineering (ASCE), DOI 10.1061/(ASCE)IR.1943-4774.0001404 (abstract read)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed ASCE journal (Tier 1); abstract read.",
+        "confidence_reason": "Polycarbonate greenhouse at a subhumid coastal and a semiarid inland site. Agrees with Orgaz 2005 (evaporative demand 30-40% lower inside an unheated plastic greenhouse, a ratio of 0.6-0.7). Unventilated or heated houses behave differently.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "jaafar_ahmad_2019_asce_ir_0001404",
+            "orgaz_2005_agwat_72_81"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one greenhouse type, abstract only"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse",
+        "location": "Lebanon"
+      },
+      "approval_batch": "batch_031"
+    },
+    {
+      "fact_id": "WAT_0021",
+      "statement": "In an unheated plastic greenhouse in Almería, evaporative demand was 30-40% lower than outdoors throughout the cropping season; greenhouse reference ET0 ran from about 0.5 mm/day in winter to close to 4.0 mm/day in spring, and crop ET from 0.3 to 4.5 mm/day.",
+      "domain": "climate",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "unheated plastic greenhouse, soil crops",
+        "location": "Almería, Spain"
+      },
+      "source_metadata": {
+        "source_id": "orgaz_2005_agwat_72_81",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Orgaz F, Fernandez MD, Bonachela S, Gallardo M, Fereres E 2005. Evapotranspiration of horticultural crops in an unheated plastic greenhouse. Agricultural Water Management 72:81-96, DOI 10.1016/j.agwat.2004.09.010"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); full text read.",
+        "confidence_reason": "Measured over several seasons and crops (melon, bean, pepper, watermelon), no lettuce or basil. The inside/outside ratio is cited from Fernández 2000 within the paper. Agrees with Jaafar 2019 (60%).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "orgaz_2005_agwat_72_81",
+            "jaafar_ahmad_2019_asce_ir_0001404"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "energy-climate",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "greenhouse-cooling"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "soil crops, Mediterranean plastic house"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse",
+        "location": "Spain"
+      },
+      "approval_batch": "batch_031"
     }
   ]
 }
