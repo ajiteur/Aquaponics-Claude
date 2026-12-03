@@ -45,6 +45,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-019 (2026-12-04)
+
+- **Commit:** the merge of the Batch 030 records PR on `main`, after PR #102.
+- **What it holds:** the water balance (`src/water_balance.py`): make-up water by cause (transpiration per kg of crop, fish-side evaporation, sludge water, hydroponic flush, deliberate exchange) in L/day and L/kg, in the configurator and the farm day snapshot; the 1.5 %/day rule kept as a fallback and cross-check (Batch 030). 149 truths accepted, 155 candidates. 454 tests.
+- **Checks:** on the records PR head: 454 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** evaporation and transpiration from site climate (next, Batch 030 D1), cooling-pad water in Karnataka, the number of days for "several" in the dose rule, the hydroponic yield gain in the daily model, plant-loop P, K and micronutrients, lettuce light and density response, the 24 °C air cliff in the lettuce profile, warm water lettuce in Karnataka, the nitrate threshold unit, India lettuce seed price, NL KOH price, UQ-024, UQ-023, UQ-017, UQ-019, UQ-020, Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-018 (2026-12-04)
 
 - **Commit:** the merge of the Batch 028 and 029 records PR on `main`, after PR #99.
