@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (25)
+## Truths (29)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -22,6 +22,8 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
 - [[Truths/Energy and Climate/GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg|GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg]] (provisional)
+- [[Truths/Energy and Climate/OPG_0007 In hot, dry open-air NFT, wrapping the pipes in wet jute is a|OPG_0007 In hot, dry open-air NFT, wrapping the pipes in wet jute is a]] (provisional)
+- [[Truths/Energy and Climate/OPG_0008 Where lettuce roots run warm, cooling the plant water to about 20-24|OPG_0008 Where lettuce roots run warm, cooling the plant water to about 20-24]] (provisional)
 - [[Truths/Energy and Climate/OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly|OWQ_0049 In a Georgia summer greenhouse, deep-water raft beds ran slightly]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
@@ -39,6 +41,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
+- [[Truths/Plants and Light/OPG_0005 In hot conditions, lettuce seed should be germinated cool, below|OPG_0005 In hot conditions, lettuce seed should be germinated cool, below]] (provisional)
+- [[Truths/Plants and Light/OPG_0006 For lettuce in a hot season, pick bolting-resistant cultivars in a|OPG_0006 For lettuce in a hot season, pick bolting-resistant cultivars in a]] (provisional)
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
 - [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air]] (provisional)

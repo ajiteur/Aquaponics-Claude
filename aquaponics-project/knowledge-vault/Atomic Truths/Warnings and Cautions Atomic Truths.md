@@ -1,6 +1,6 @@
 # Warnings and Cautions Atomic Truths
 
-Generated at: `2026-12-02T02:46:10Z`
+Generated at: `2026-12-03T03:13:53Z`
 
 Source JSON: `data/knowledge/atomic_facts/warnings_and_cautions.json`
 
@@ -9,6 +9,7 @@ Fact count: **3**
 ## WARN_0001
 
 - Statement: Using earthen ponds can lower the water and nutrient use efficiency of the system.
+- Truth note: [[Truths/System Basics/WARN_0001 Using earthen ponds can lower the water and nutrient use efficiency|WARN_0001]]
 - Domain: `operations`
 - Type: `risk`
 - Confidence: `medium`
@@ -18,6 +19,7 @@ Fact count: **3**
   - Source ID: `wur_aquaponics_basics`
   - Section ID: `section_001`
   - Source type: `peer_reviewed_article`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_wur_aquaponics_basics_20260404T214315Z.json`
   - source_gate: `trusted`
@@ -31,6 +33,7 @@ Fact count: **3**
 ## WARN_0002
 
 - Statement: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
+- Truth note: [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]
 - Domain: `water_chemistry`
 - Type: `dependency`
 - Confidence: `high`
@@ -39,6 +42,7 @@ Fact count: **3**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -52,6 +56,7 @@ Fact count: **3**
 ## WARN_0003
 
 - Statement: Warmer water has more toxic NH3 at a given pH than cooler water.
+- Truth note: [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]
 - Domain: `water_chemistry`
 - Type: `dependency`
 - Confidence: `high`
@@ -60,6 +65,7 @@ Fact count: **3**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`

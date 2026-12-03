@@ -1,6 +1,6 @@
 # Parameter Atomic Truths
 
-Generated at: `2026-12-02T02:46:10Z`
+Generated at: `2026-12-03T03:13:53Z`
 
 Source JSON: `data/knowledge/atomic_facts/parameter_ranges.json`
 
@@ -9,6 +9,7 @@ Fact count: **3**
 ## PARAM_0001
 
 - Statement: At pH 7.0 or below, most ammonia is in the non-toxic form NH4+.
+- Truth note: [[Truths/Nitrogen Cycle/PARAM_0001 At pH 7.0 or below, most ammonia is in the non-toxic form NH4+|PARAM_0001]]
 - Domain: `water_chemistry`
 - Type: `parameter`
 - Confidence: `high`
@@ -17,6 +18,7 @@ Fact count: **3**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -30,6 +32,7 @@ Fact count: **3**
 ## PARAM_0002
 
 - Statement: At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH 7.5.
+- Truth note: [[Truths/Nitrogen Cycle/PARAM_0002 At 82°F, the percentage of ammonia in the toxic NH3 form is 2% at pH|PARAM_0002]]
 - Domain: `water_chemistry`
 - Type: `parameter`
 - Confidence: `high`
@@ -38,6 +41,7 @@ Fact count: **3**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -51,6 +55,7 @@ Fact count: **3**
 ## PARAM_0003
 
 - Statement: At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH 8.5.
+- Truth note: [[Truths/Nitrogen Cycle/PARAM_0003 At 82°F, the percentage of ammonia in the toxic NH3 form is 18% at pH|PARAM_0003]]
 - Domain: `water_chemistry`
 - Type: `parameter`
 - Confidence: `high`
@@ -59,6 +64,7 @@ Fact count: **3**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`

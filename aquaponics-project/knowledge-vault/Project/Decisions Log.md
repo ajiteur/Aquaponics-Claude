@@ -7,6 +7,10 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Approve Batches 016, 017 and 018 as recommended, in one reply.** Accepted as truths: CUT_0001, FISH_0013-0015, GM_0001-0005 and GM_0008. Approved for scenario use: the India tilapia sale price ₹100-250/kg (low confidence, fish sales offset only), the opt-in fish sales offset, the duckweed lever as conditional, the cool-water appetite range as sensitivity cases, and the low-oxygen appetite factor on by default (still a candidate model). No crowding term. UQ-021 and UQ-022 resolved; UQ-023 and UQ-024 stay open. Aeration from the oxygen balance stays a conditional lever. All other truths in the three batches stay candidates. GRADE certainty approved as recorded. Decided by Ajit (project chat, 00:08 Europe/Amsterdam); recorded by Claude.
 - **Next model step: a no-fish hydroponic baseline beside every aquaponics build, then decoupled aquaponics** (Batch 018 B, approved as recommended). Why: the evidence says aquaponic yields average about 17% below hydroponics, so every build should show the comparison. Decided by Ajit.
 
+## 2026-12-03: Fill Operational Guidance
+
+- **Keep candidates and accepted guidance in one file, `operational_guidance.json`, as the topic files do.** Why: the April split left the note Ajit reads empty, because no guidance candidate had been promoted. Nine candidates (OPG_0001-0009: base dosing, no sodium bicarbonate, feeding by dissolved oxygen, chloride against nitrite, cool germination, bolting-resistant lettuce, jute-wrapped NFT, root-zone chilling, basil above 12 °C) wait for Ajit's review. Asked by Ajit; done by Claude.
+
 ## 2026-12-02: Reference game study and game design direction
 
 - **Use the shared game only as inspiration, and benchmark against its loop shape, not its numbers.** Why: it was never released (put on hold by its developer in 2019), has no player reviews, and its public description names only five water readings, fewer than our engine already models. See [[Project/Reference Game Study|Reference Game Study]]. Asked by Ajit; study by Claude.
