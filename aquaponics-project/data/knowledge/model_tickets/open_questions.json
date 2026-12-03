@@ -223,9 +223,15 @@
       "evidence_still_needed": "A satiation-fed Nile tilapia trial at 20 to 26 C with printed feed intake (for example Azaza 2008 Tables, Mirea 2013 full text, Workagegn 2014 full report); the Subramanian PDF Tables 5 and 8 checked by hand.",
       "source_section": "Fish growth pass, 2026-12-01",
       "priority": "high",
-      "status": "resolved_pending_user_review",
+      "status": "resolved",
       "decision": "Keep the appetite cap on by default (cautious). Decided by Ajit, 2026-12-02 (decision card). The ticket stays open for evidence on cool-water appetite; the no-cap case stays in the validation sensitivity block.",
-      "resolution_note": "2026-12-02 (UQ-021/UQ-022 pass, Approval Batch 017): keep the appetite cap and f_T as they are. Measured satiation at the optimum is at or below the cap (Tran-Duy satiation 16.0 g/kg^0.8/d at 28 C, 2.5 percent body weight at 100 g; Lei and Li 2000: 2.59 percent at 28 C, less at 22 C). Cool-water evidence brackets f_T at 22 C: Qiang 2014 SGR ratio 0.53 (lower), Santos 2013 0.67 (current), Xie 2011 intake flat from 25 to 34 C and Azaza 2008 26 = 30 C (higher near 25 C); both ends are now sensitivity cases in temperature_response.appetite_review_2026_12_02. Subramanian 2025, the only source above the cap, prints no trial length: over the derived 139 to 142 days its fish would have eaten satiation-at-28-C rations at 22 C; over the three 3-month phases the paper describes (about 274 days) the default model is within 25 percent on all three rations (+17, +6, -11 percent). The conflict is the trial length, not the cap. Still open in UQ-017: Likongwe 1996 (fixed ration, conversion worse at 24 C) and Mirea 2013 (no growth loss at 20 and 24 C)."
+      "resolution_note": "2026-12-02 (UQ-021/UQ-022 pass, Approval Batch 017): keep the appetite cap and f_T as they are. Measured satiation at the optimum is at or below the cap (Tran-Duy satiation 16.0 g/kg^0.8/d at 28 C, 2.5 percent body weight at 100 g; Lei and Li 2000: 2.59 percent at 28 C, less at 22 C). Cool-water evidence brackets f_T at 22 C: Qiang 2014 SGR ratio 0.53 (lower), Santos 2013 0.67 (current), Xie 2011 intake flat from 25 to 34 C and Azaza 2008 26 = 30 C (higher near 25 C); both ends are now sensitivity cases in temperature_response.appetite_review_2026_12_02. Subramanian 2025, the only source above the cap, prints no trial length: over the derived 139 to 142 days its fish would have eaten satiation-at-28-C rations at 22 C; over the three 3-month phases the paper describes (about 274 days) the default model is within 25 percent on all three rations (+17, +6, -11 percent). The conflict is the trial length, not the cap. Still open in UQ-017: Likongwe 1996 (fixed ration, conversion worse at 24 C) and Mirea 2013 (no growth loss at 20 and 24 C).",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 017 A4: resolved; small-unit growth loss moved to UQ-023",
+        "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+      }
     },
     {
       "ticket_id": "UQ-022",
@@ -235,8 +241,14 @@
       "evidence_still_needed": "A Tier 1 or 2 tilapia growth response to DO (for example mg/L thresholds from a controlled trial or a bioenergetic model) and, separately, to stocking density at adequate DO.",
       "source_section": "Held-out validation, warm-climate and India farms, 2026-12-01",
       "priority": "medium",
-      "status": "resolved_pending_user_review",
-      "resolution_note": "2026-12-02 (Approval Batch 017): low DO now lowers intake capacity (growth_feed_model.oxygen_response, candidate): f_DO = 1 above the incipient DO (3 mg/L up to 100 g, 5.5 mg/L from 200 g; Tran-Duy 2012, corroborated by Tran-Duy 2008), 0.6 at 1.5 mg/L (Tsadik and Kutty 1987), 0 at 0.8 mg/L (assumed surface-breathing point, Obirikorang 2020). No crowding term: UVI grows well at about 60 kg/m3, and El-Cafsi 2013 shows only about 14 percent lower SGR between about 3 and 12 kg/m3 stocking (23.5 to 69 kg/m3 at the end). Hadjeb 2026 is still not explained: its DO (4.7 and 3.95 mg/L) is above the incipient DO for its 20 to 57 g fish, and 3 to 4.5 kg/m3 is far below tank crowding levels. Ani 2022 (aquaponics, 150 to 450 fish/m3) shows the same pattern with water quality falling. Moved to UQ-023."
+      "status": "resolved",
+      "resolution_note": "2026-12-02 (Approval Batch 017): low DO now lowers intake capacity (growth_feed_model.oxygen_response, candidate): f_DO = 1 above the incipient DO (3 mg/L up to 100 g, 5.5 mg/L from 200 g; Tran-Duy 2012, corroborated by Tran-Duy 2008), 0.6 at 1.5 mg/L (Tsadik and Kutty 1987), 0 at 0.8 mg/L (assumed surface-breathing point, Obirikorang 2020). No crowding term: UVI grows well at about 60 kg/m3, and El-Cafsi 2013 shows only about 14 percent lower SGR between about 3 and 12 kg/m3 stocking (23.5 to 69 kg/m3 at the end). Hadjeb 2026 is still not explained: its DO (4.7 and 3.95 mg/L) is above the incipient DO for its 20 to 57 g fish, and 3 to 4.5 kg/m3 is far below tank crowding levels. Ani 2022 (aquaponics, 150 to 450 fish/m3) shows the same pattern with water quality falling. Moved to UQ-023.",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 017 A4: resolved; small-unit growth loss moved to UQ-023",
+        "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+      }
     },
     {
       "ticket_id": "UQ-023",

@@ -7,8 +7,7 @@
       "domain": "system_comparison",
       "type": "comparison",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "aquaponics vs conventional hydroponics, mostly coupled systems"
       },
@@ -32,7 +31,13 @@
             "kloas_2015_aei_7_179"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A1: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -62,8 +67,15 @@
             "note": "wide confidence interval; percentage back-transformed by the reviewer"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0002",
@@ -71,8 +83,7 @@
       "domain": "economics",
       "type": "finding",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "US aquaponics economic studies"
       },
@@ -96,7 +107,13 @@
             "greenfeld_2019_raq_11_848"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A2: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -123,8 +140,15 @@
             "note": "US budgets, mostly hypothetical; one commercial study"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0003",
@@ -132,8 +156,7 @@
       "domain": "economics",
       "type": "finding",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "self-selected survey, 81% US respondents"
       },
@@ -156,7 +179,13 @@
             "engle_2015_srac_5006"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A3: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -183,8 +212,15 @@
             "note": "figure read from a secondary summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0004",
@@ -192,8 +228,7 @@
       "domain": "system_design",
       "type": "finding",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "decoupled aquaponics prototype, tilapia + tomato"
       },
@@ -216,7 +251,13 @@
             "nmsu_h173_2019"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A4: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -242,8 +283,15 @@
             "note": "no numbers in the part read"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0005",
@@ -251,8 +299,7 @@
       "domain": "system_design",
       "type": "finding",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "single-loop vs decoupled aquaponics"
       },
@@ -275,7 +322,13 @@
             "kloas_2015_aei_7_179"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A5: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -299,8 +352,15 @@
             "note": "qualitative, no cost or yield numbers"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0006",
@@ -360,8 +420,15 @@
             "note": "modelled climate scenarios, not measured farms"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0007",
@@ -423,8 +490,15 @@
             "note": "funding totals differ between outlets"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0008",
@@ -432,8 +506,7 @@
       "domain": "system_comparison",
       "type": "comparison",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse hydroponic systems, Georgia USA, Jun-Jul 2023"
       },
@@ -456,7 +529,13 @@
             "hutchinson_2025_fpls_16_1469430"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A8: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -482,8 +561,15 @@
             "note": "single short trial, one cultivar per crop"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0009",
@@ -542,8 +628,15 @@
             "note": "single source"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_018"
     },
     {
       "fact_id": "GM_0010",
@@ -606,12 +699,19 @@
             "note": "not in aquaponics; local prices"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 018)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 018 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
         "system_type": "cage_and_tank"
-      }
+      },
+      "approval_batch": "batch_018"
     }
   ]
 }

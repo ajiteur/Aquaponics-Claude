@@ -796,9 +796,8 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "status": "accepted",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia, male",
         "system": "aquaria, two successive experiments, four DO levels each, 16 and 20 days"
@@ -821,7 +820,13 @@
             "tsadik_kutty_1987_fao"
           ]
         },
-        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B1: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -848,7 +853,13 @@
             "note": "abstract only; two weight classes"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Nile tilapia",
@@ -861,9 +872,8 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "status": "accepted",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia",
         "system": "tanks, two weight classes x two DO levels, satiation twice daily, commercial diet"
@@ -886,7 +896,13 @@
             "tsadik_kutty_1987_fao"
           ]
         },
-        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B1: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -913,7 +929,13 @@
             "note": "abstract only; no effect sizes"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       }
     },
     {
@@ -922,9 +944,8 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "status": "accepted",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia",
         "system": "static aquaria, 8 fish per treatment, 35 days"
@@ -946,7 +967,13 @@
             "tran_duy_2008_aquaculture"
           ]
         },
-        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+        "reviewed_from_file": "web reads 2026-12-02 (abstracts via Europe PMC records and web-fetch; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B2: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -973,7 +1000,13 @@
             "note": "small fish, static aquaria, 1987"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "temperature_c": 28,
@@ -989,7 +1022,7 @@
       "confidence": "low",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia",
         "system": "tanks, constant normoxia vs constant hypoxia vs nightly hypoxia, 9 weeks"
@@ -1041,7 +1074,13 @@
             "note": "single study"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       }
     },
     {
@@ -1052,7 +1091,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia, monosex male",
         "system": "flow-through tanks, triplicate, 60 days"
@@ -1101,7 +1140,13 @@
             "note": "abstract only"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Nile tilapia",
@@ -1116,7 +1161,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia, monosex",
         "system": "aquaponics with lettuce at 16 plants/m2, five replicates"
@@ -1169,7 +1214,13 @@
             "note": "density and water quality confounded"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Nile tilapia",
@@ -1184,7 +1235,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia",
         "system": "tanks, five temperatures x four replicates, 21 days"
@@ -1233,7 +1284,13 @@
             "note": "abstract only; 21 days"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "temperature_c": "25 to 37",
@@ -1249,7 +1306,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "GIFT Nile tilapia",
         "system": "tanks, triplicate, 28 percent protein high-starch diet, 45 days"
@@ -1297,7 +1354,13 @@
             "note": "abstract only"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "temperature_c": "22, 28, 34",
@@ -1313,7 +1376,7 @@
       "confidence": "low",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Red tilapia hybrid (O. niloticus x O. mossambicus)",
         "system": "energy-budget trial, brackish water (14 ppt)"
@@ -1364,7 +1427,13 @@
             "note": "abstract only"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "temperature_c": 28,
@@ -1379,7 +1448,7 @@
       "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "context": {
         "species": "Nile tilapia",
         "system": "75 L glass tanks, static with partial exchange, salinity 0 to 16 g/L averaged"
@@ -1429,7 +1498,13 @@
             "note": "salinity factorial averaged; OCR"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass (approved, Batch 017)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 017 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "temperature_c": "24, 28, 32",

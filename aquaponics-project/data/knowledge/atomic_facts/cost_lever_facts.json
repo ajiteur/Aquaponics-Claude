@@ -1,5 +1,5 @@
 {
-  "description": "Cost-lever facts (2026-12-02, cost-reduction pass): tariff category, feed replacement, airlifts and grower-forum practices. All candidates pending Ajit's review (Approval Batch 016).",
+  "description": "Cost-lever facts (2026-12-02, cost-reduction pass): tariff category, feed replacement, airlifts and grower-forum practices. Reviewed in Approval Batch 016 (Ajit, 2026-12-03): CUT_0001 accepted; CUT_0002 to CUT_0006 stay candidates.",
   "facts": [
     {
       "fact_id": "CUT_0001",
@@ -7,8 +7,7 @@
       "domain": "operations",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "scope": "Karnataka, all ESCOMs (state-wide KERC schedule)",
         "year_basis": "FY 2026-27, effective 2026-04-01"
@@ -32,7 +31,13 @@
             "thediscombill_karnataka_2026_27"
           ]
         },
-        "cross_check_note": "The LT-4 note lets agricultural pump water also supply fish farms kept alongside agriculture; a stand-alone aquaponics unit reads as LT-5."
+        "cross_check_note": "The LT-4 note lets agricultural pump water also supply fish farms kept alongside agriculture; a stand-alone aquaponics unit reads as LT-5.",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 016 C1: accepted as a truth",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -50,7 +55,8 @@
         ],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, cost-lever pass 2026-12-02"
-      }
+      },
+      "approval_batch": "batch_016"
     },
     {
       "fact_id": "CUT_0002",
@@ -102,7 +108,8 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, cost-lever pass 2026-12-02"
-      }
+      },
+      "approval_batch": "batch_016"
     },
     {
       "fact_id": "CUT_0003",
@@ -154,7 +161,8 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, cost-lever pass 2026-12-02"
-      }
+      },
+      "approval_batch": "batch_016"
     },
     {
       "fact_id": "CUT_0004",
@@ -202,7 +210,8 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, cost-lever pass 2026-12-02"
-      }
+      },
+      "approval_batch": "batch_016"
     },
     {
       "fact_id": "CUT_0005",
@@ -252,7 +261,8 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, cost-lever pass 2026-12-02"
-      }
+      },
+      "approval_batch": "batch_016"
     },
     {
       "fact_id": "CUT_0006",
@@ -301,7 +311,8 @@
         "markets": [],
         "tag_basis": "reviewed",
         "reviewed_by": "Claude, cost-lever pass 2026-12-02"
-      }
+      },
+      "approval_batch": "batch_016"
     }
   ]
 }
