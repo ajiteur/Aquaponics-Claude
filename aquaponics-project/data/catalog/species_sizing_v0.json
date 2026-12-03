@@ -205,13 +205,15 @@
       "status": "candidate",
       "simulation_supported": true,
       "simulation_base_scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-03", "scope": "Approval Batch 026 C1-C3: lettuce sizing for scenario use; C1 and C2 as low-confidence ranges (two growing regimes)", "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"},
       "sizing": {
         "yield_kg_per_m2_yr": {
           "low": 23.6, "high": 71.2, "unit": "kg fresh heads / m2 grow area / year",
           "favourable": "high",
           "source_ids": ["uvi_aquaponic_system_design", "lettuce_canon", "anderson_2017_butterhead_aquaponic_ph", "srac_454_rakocy_masser_losordo"],
           "source_tier": "tier_1", "source_gate": "conditional",
-          "source_gate_reason": "Derived, two growing regimes. Low: UVI leaf lettuce, 1,404 cases/yr x 24 heads per case on 214 m2 = 157 heads/m2/yr, times canon head weight anchor 150 g (mixes two sources). High: butterhead crop-cycle anchor in canon (Approval Batch 026 candidate), 5.07 kg/m2 per 26-day cycle x 365/26, replanted at once with no empty days.",
+          "source_gate_reason": "Derived, two growing regimes. Low: UVI leaf lettuce, 1,404 cases/yr x 24 heads per case on 214 m2 = 157 heads/m2/yr, times canon head weight anchor 150 g (mixes two sources). High: butterhead crop-cycle anchor in canon (approved for scenario use, Approval Batch 026), 5.07 kg/m2 per 26-day cycle x 365/26, replanted at once with no empty days.",
           "confidence": "low",
           "confidence_reason": "The ends are two regimes, not one measured spread: UVI leaf lettuce at about 16 plants/m2 over 4 weeks (SRAC 454) has no head mass; the butterhead anchor is one temperate greenhouse study at DLI about 14 with supplementary light. The mid case (47.4) is their average, not a measured value. Yield per year was not measured directly in either source.",
           "corroboration": {"status": "conflicting", "source_ids": ["uvi_aquaponic_system_design", "anderson_2017_butterhead_aquaponic_ph"]},

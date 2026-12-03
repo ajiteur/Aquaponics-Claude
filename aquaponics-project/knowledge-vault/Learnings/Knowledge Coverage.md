@@ -18,7 +18,7 @@ Where the 258 truths sit, so you can see which areas are growing and which are t
 | [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 36 | 47 | 27 | 12 |
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 22 | 61 | 22 | 19 |
 | [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 41 | 55 | 23 | 11 |
-| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 40 | 62 | 21 | 31 |
+| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 40 | 62 | 24 | 31 |
 | [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 24 | 37 | 12 | 20 |
 | [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 16 | 26 | 9 | 10 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 16 | 29 | 8 | 15 |
@@ -30,7 +30,7 @@ Where the 258 truths sit, so you can see which areas are growing and which are t
 | Concept | Topic | Truths | Accepted |
 |---|---|---|---|
 | [[Concepts/Supplemental Lighting\|Supplemental Lighting]] | Plants and Light | 2 | 0 |
-| [[Concepts/Feed-to-Plant Ratio\|Feed-to-Plant Ratio]] | Plants and Light | 3 | 2 |
+| [[Concepts/Feed-to-Plant Ratio\|Feed-to-Plant Ratio]] | Plants and Light | 3 | 3 |
 | [[Concepts/Greenhouse Structures\|Greenhouse Structures]] | Components and Design | 3 | 0 |
 | [[Concepts/Site Climate Data\|Site Climate Data]] | Energy and Climate | 3 | 1 |
 | [[Concepts/Source Water Alkalinity\|Source Water Alkalinity]] | pH and Alkalinity | 3 | 1 |
@@ -57,7 +57,7 @@ Where the 258 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Alkalinity and Base Dosing\|Alkalinity and Base Dosing]] | pH and Alkalinity | 9 | 5 |
 | [[Concepts/Energy Use\|Energy Use]] | Energy and Climate | 9 | 3 |
 | [[Concepts/Plant Nitrogen Uptake\|Plant Nitrogen Uptake]] | Nitrogen Cycle | 9 | 1 |
-| [[Concepts/Planting Density\|Planting Density]] | Plants and Light | 9 | 4 |
+| [[Concepts/Planting Density\|Planting Density]] | Plants and Light | 9 | 7 |
 | [[Concepts/Pumps and Aeration\|Pumps and Aeration]] | Components and Design | 9 | 3 |
 | [[Concepts/Basil Yield and Harvest\|Basil Yield and Harvest]] | Plants and Light | 10 | 6 |
 | [[Concepts/Lettuce in Warm Water\|Lettuce in Warm Water]] | Plants and Light | 11 | 4 |

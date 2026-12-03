@@ -45,6 +45,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-017 (2026-12-03)
+
+- **Commit:** the merge of the Batch 026 and 027 records PR on `main`, after PR #95.
+- **What it holds:** lettuce as the second modelled base crop: yield anchor 30 plants/m², 26 days, 5.07 kg/m² per harvest, N uptake, coupled pH scoring, catalog yield range and heat case (Batch 026; LET_0001, 0002 and 0004 accepted); the decoupled unit run day by day with a second plant loop and no plant alkalinity back to the fish loop (Batch 027); the dashboard now shows basil, lettuce and the decoupled run. 143 truths accepted, 145 candidates. 444 tests.
+- **Checks:** on the records PR head: 444 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** the 30 mg/L/day base-dose cap (binds at real feed rates), the hydroponic yield gain in the daily model, plant-loop P, K and micronutrients, lettuce light and density response, the 24 °C air cliff in the lettuce profile, warm water lettuce in Karnataka, the nitrate threshold unit, India lettuce seed price, UQ-024, UQ-023, UQ-017, UQ-019, UQ-020, Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-016 (2026-12-03)
 
 - **Commit:** the merge of PR #92 on `main` (Batch 025 records), after PR #91.

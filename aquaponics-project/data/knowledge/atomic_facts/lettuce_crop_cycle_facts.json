@@ -7,8 +7,7 @@
       "domain": "system_design",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "coupled aquaponic floating raft tubs fed from a 2,200 L koi RAS; hydroponic controls in the same raft tubs",
         "location": "Cornell glass greenhouse, Ithaca, New York; DLI about 14.2 mol/m2/day with HPS light; three trials June to November"
@@ -36,7 +35,13 @@
             "srac_454_rakocy_masser_losordo"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-03 entry 'Lettuce crop cycle')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-03 entry 'Lettuce crop cycle')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D1: accept LET_0001",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -60,7 +65,13 @@
             "note": "koi, not tilapia; temperate greenhouse with supplementary light"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 026)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 026)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D7: GRADE certainty as recorded",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_026"
@@ -71,8 +82,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "coupled aquaponic floating raft tubs fed from a 2,200 L koi RAS; hydroponic controls in the same raft tubs",
         "location": "Cornell glass greenhouse, Ithaca, New York; DLI about 14.2 mol/m2/day with HPS light; three trials June to November"
@@ -100,7 +110,13 @@
             "pantanella_2012_lettuce_aquaponics_acta_hort_927"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-03 entry 'Lettuce crop cycle')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-03 entry 'Lettuce crop cycle')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D2: accept LET_0002",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -128,7 +144,13 @@
             "note": "koi water, one cultivar"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 026)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 026)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D7: GRADE certainty as recorded",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_026"
@@ -192,7 +214,13 @@
             "note": "one study, one cultivar"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 026)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 026)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D7: GRADE certainty as recorded",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_026"
@@ -203,8 +231,7 @@
       "domain": "system_design",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "UVI commercial-scale coupled DWC raft (design examples)",
         "location": "St. Croix, US Virgin Islands"
@@ -232,7 +259,13 @@
             "anderson_2017_butterhead_aquaponic_ph"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-03 entry 'Lettuce crop cycle')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-03 entry 'Lettuce crop cycle')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D4: accept LET_0004",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -257,7 +290,13 @@
             "note": "design examples, not measured trials"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 026)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 026)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D7: GRADE certainty as recorded",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_026"
@@ -325,7 +364,13 @@
             "note": "crop 1 and crop 2 differ about 2.4 times"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 026)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 026)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D7: GRADE certainty as recorded",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_026"
@@ -390,7 +435,13 @@
             "note": "same research group for both sources; no mass"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 026)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 026)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 D7: GRADE certainty as recorded",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_026"
