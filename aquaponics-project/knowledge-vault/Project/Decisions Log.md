@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Approval Batch 031 approved; fan-pad cooling next, with research first
+
+- **Approve Batch 031 as recommended.** Decided by Ajit ("Merged. Approve", project chat, 2026-12-04 00:50 Europe/Amsterdam), after he merged PR #104. Plant water use follows the site climate (FAO-56 Hargreaves ET0, greenhouse fraction 0.6-0.7, crop factors) for scenario use. WAT_0020 and WAT_0021 are accepted.
+- **Count fan-pad cooling water next, but research first** (Batch 031 D1). Ajit's condition: before fan-pad is chosen, research its cost and the alternatives that solve the same problem (keeping a polyhouse cool), including cheap tricks. Cross-check white papers and grower forums. First check what the repository already holds (for example the fan-pad electricity note in `greenhouse_heat_models.json` and the Greenhouse Cooling concept). Why: fan-pad may not be the cheapest or best way to cool, and cooling may use more water than the plants. Decided by Ajit.
+
 ## 2026-12-04: Approval Batch 030 approved
 
 - **Approve Batch 030 as recommended.** Decided by Ajit ("Merged and approve", project chat, 2026-12-04 00:37 Europe/Amsterdam, in reply to the "approve batch 030 as recommended" ask), after he merged PR #102. The water balance replaces the 1.5 %/day make-up rule for scenario use; the rule stays as a fallback and a cross-check. WAT_0015 and WAT_0016 stay candidates.

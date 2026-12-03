@@ -12,7 +12,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Concepts/Greenhouse Cooling|Greenhouse Cooling]]
 - [[Concepts/Energy Use|Energy Use]]
 
-## Accepted truths (7)
+## Accepted truths (9)
 
 - [[Truths/Energy and Climate/CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a|CD_0011]]: Air-water heat pumps in Dutch greenhouse case studies reach a modelled seasonal COP of 3.7 (2 ha boiler holding, 45 C supply) to 4.4-4.6 (5 ha CHP holdings, 45/40 C supply). A 2012 KEMA study gives an air-source average of 3.94 and a sector presentation uses COP 4.
 - [[Truths/Energy and Climate/CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers|CD_0012]]: Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers about 8.6 to 8.8 kWh of heat: 31.7 MJ/Nm3 at 98% boiler efficiency (KEMA 2012) gives 8.63 kWh, and a sector presentation states about 8.79 kWh.
@@ -21,8 +21,10 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Energy and Climate/HEAT_0005 One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on|HEAT_0005]]: One Dutch natural-gas equivalent (m3 a.e.) is defined as 31.65 MJ on a lower heating value basis.
 - [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or|HEAT_0009]]: Naturally ventilated polyhouses in India typically have no heating or cooling devices; cooling is by opening side film, sprinkling and shade nets (ICAR, Bundelkhand). Fan-pad cooling is an optional item in NABARD's model project.
 - [[Truths/Energy and Climate/OPG_0008 Where lettuce roots run warm, cooling the plant water to about 20-24|OPG_0008]]: Where lettuce roots run warm, cooling the plant water to about 20-24 C is the countermeasure with the strongest evidence (much better growth and fewer plant deaths in Singapore greenhouses); a water chiller for this should reach a coefficient of performance of about 3.5-4.5.
+- [[Truths/Energy and Climate/WAT_0020 Under typical ventilated conditions, greenhouse FAO Penman-Monteith|WAT_0020]]: Under typical ventilated conditions, greenhouse FAO Penman-Monteith reference evapotranspiration was equal to 60% of the outdoor value; solar radiation explained more than 90% of its variance, and greenhouse ETo could be predicted from outdoor ETo, extraterrestrial radiation and the ventilation rate.
+- [[Truths/Energy and Climate/WAT_0021 In an unheated plastic greenhouse in Almería, evaporative demand was|WAT_0021]]: In an unheated plastic greenhouse in Almería, evaporative demand was 30-40% lower than outdoors throughout the cropping season; greenhouse reference ET0 ran from about 0.5 mm/day in winter to close to 4.0 mm/day in spring, and crop ET from 0.3 to 4.5 mm/day.
 
-## Candidate truths (21)
+## Candidate truths (19)
 
 - [[Truths/Energy and Climate/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008]]: An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of natural gas per m2 per year for heating (2015 Energiemonitor data and 2018 modern-greenhouse estimates).
 - [[Truths/Energy and Climate/GM_0006 A climate-model comparison estimated purchased energy to produce 1 kg|GM_0006]]: A climate-model comparison estimated purchased energy to produce 1 kg dry weight of lettuce at 247 kWhe in a plant factory (vertical farm) against 70 kWhe in a Netherlands greenhouse, 111 in the UAE and 182 and 211 in Sweden (with and without supplementary lighting), while the plant factory used water, CO2 and land more efficiently.
@@ -43,8 +45,6 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Energy and Climate/UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per|UE_0011]]: Average energy use of Dutch greenhouse horticulture was 0.99 GJ per m2 in 2024 (temperature-corrected, provisional), across about 10,000 ha and all crop types.
 - [[Truths/Energy and Climate/WAT_0017 FAO-56 gives the Hargreaves equation as an alternative for reference|WAT_0017]]: FAO-56 gives the Hargreaves equation as an alternative for reference evapotranspiration when only air temperature is available: ETo = 0.0023 (Tmean + 17.8) (Tmax - Tmin)^0.5 Ra, with ETo and Ra in mm/day (Eq. 52); it should be verified in each new region against FAO Penman-Monteith, tends to underpredict at high wind (u2 > 3 m/s) and to overpredict at high relative humidity.
 - [[Truths/Energy and Climate/WAT_0018 FAO-56 computes daily extraterrestrial radiation Ra from latitude and|WAT_0018]]: FAO-56 computes daily extraterrestrial radiation Ra from latitude and day of year: inverse relative Earth-Sun distance dr = 1 + 0.033 cos(2πJ/365) (Eq. 23), solar declination δ = 0.409 sin(2πJ/365 - 1.39) (Eq. 24), sunset hour angle ωs = arccos[-tan(φ) tan(δ)] (Eq. 25), solar constant Gsc = 0.0820 MJ m-2 min-1, and radiation converts to equivalent evaporation as mm/day = 0.408 x MJ m-2 day-1 (Eq. 20).
-- [[Truths/Energy and Climate/WAT_0020 Under typical ventilated conditions, greenhouse FAO Penman-Monteith|WAT_0020]]: Under typical ventilated conditions, greenhouse FAO Penman-Monteith reference evapotranspiration was equal to 60% of the outdoor value; solar radiation explained more than 90% of its variance, and greenhouse ETo could be predicted from outdoor ETo, extraterrestrial radiation and the ventilation rate.
-- [[Truths/Energy and Climate/WAT_0021 In an unheated plastic greenhouse in Almería, evaporative demand was|WAT_0021]]: In an unheated plastic greenhouse in Almería, evaporative demand was 30-40% lower than outdoors throughout the cropping season; greenhouse reference ET0 ran from about 0.5 mm/day in winter to close to 4.0 mm/day in spring, and crop ET from 0.3 to 4.5 mm/day.
 
 ## Also relevant here (15)
 

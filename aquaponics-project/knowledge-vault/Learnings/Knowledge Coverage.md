@@ -18,11 +18,11 @@ Where the 279 truths sit, so you can see which areas are growing and which are t
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 22 | 63 | 22 | 21 |
 | [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 44 | 58 | 24 | 11 |
 | [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 44 | 68 | 26 | 32 |
-| [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 28 | 43 | 13 | 23 |
+| [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 28 | 43 | 15 | 23 |
 | [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 16 | 26 | 9 | 10 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 19 | 33 | 9 | 17 |
 | [[Truths/Published Systems/Published Systems\|Published Systems]] | 10 | 14 | 5 | 2 |
-| [[Truths/System Basics/System Basics\|System Basics]] | 16 | 31 | 15 | 5 |
+| [[Truths/System Basics/System Basics\|System Basics]] | 16 | 31 | 17 | 5 |
 
 ## Concepts, smallest first
 
@@ -46,7 +46,7 @@ Where the 279 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Heating Systems\|Heating Systems]] | Energy and Climate | 6 | 3 |
 | [[Concepts/Oxygen Demand and Saturation\|Oxygen Demand and Saturation]] | Oxygen and Water Quality | 6 | 4 |
 | [[Concepts/Aquaponics Principles\|Aquaponics Principles]] | System Basics | 7 | 4 |
-| [[Concepts/Greenhouse Cooling\|Greenhouse Cooling]] | Energy and Climate | 7 | 1 |
+| [[Concepts/Greenhouse Cooling\|Greenhouse Cooling]] | Energy and Climate | 7 | 3 |
 | [[Concepts/Dissolved CO2\|Dissolved CO2]] | Oxygen and Water Quality | 8 | 4 |
 | [[Concepts/Fish Production per Tank Volume\|Fish Production per Tank Volume]] | Fish Growth and Feed | 8 | 3 |
 | [[Concepts/Nitrite and Nitrate Limits\|Nitrite and Nitrate Limits]] | Nitrogen Cycle | 8 | 2 |
@@ -68,7 +68,7 @@ Where the 279 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Ammonia Toxicity (NH3 and TAN)\|Ammonia Toxicity (NH3 and TAN)]] | Nitrogen Cycle | 17 | 12 |
 | [[Concepts/Fish Feeding and Ration\|Fish Feeding and Ration]] | Fish Growth and Feed | 18 | 5 |
 | [[Concepts/Nitrification Rate and Biofilter Sizing\|Nitrification Rate and Biofilter Sizing]] | Nitrogen Cycle | 18 | 8 |
-| [[Concepts/Water Use per kg\|Water Use per kg]] | System Basics | 21 | 6 |
+| [[Concepts/Water Use per kg\|Water Use per kg]] | System Basics | 21 | 8 |
 | [[Concepts/Growing Methods Compared\|Growing Methods Compared]] | System Basics | 25 | 15 |
 
 ## Species and markets
