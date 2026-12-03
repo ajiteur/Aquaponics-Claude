@@ -21,6 +21,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 017|Approval Batch 017]]: open (fish growth in cool, low-oxygen and crowded water)
 - [[Project/Approvals/Approval Batch 018|Approval Batch 018]]: open, growing methods compared (GM_0001-0010), PR #68
 - [[Project/Approvals/Approval Batches 016 to 018 (one reply)|Approval Batches 016 to 018 (one reply)]]: the three open batches in one list, answered with one reply
+- [[Project/Approvals/Approval Batch 019|Approval Batch 019]]: open, pH swing (GM_0011-0014)
 
 ## Related Notes
 
