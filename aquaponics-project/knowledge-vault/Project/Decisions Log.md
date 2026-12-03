@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Approval Batch 030 approved
+
+- **Approve Batch 030 as recommended.** Decided by Ajit ("Merged and approve", project chat, 2026-12-04 00:37 Europe/Amsterdam, in reply to the "approve batch 030 as recommended" ask), after he merged PR #102. The water balance replaces the 1.5 %/day make-up rule for scenario use; the rule stays as a fallback and a cross-check. WAT_0015 and WAT_0016 stay candidates.
+- **Next for water: make evaporation and transpiration change with site climate** (air temperature, humidity, radiation), starting with a sourced reference evapotranspiration method (Batch 030 D1). Why: without it, a hot, dry Karnataka summer uses as much water per kg as a Dutch winter. Decided by Ajit.
+
 ## 2026-12-04: Approval Batches 028 and 029 approved
 
 - **Approve Batches 028 and 029 as recommended.** Decided by Ajit ("approve batches 028 and 029 as recommended", project chat, 2026-12-04 00:00 Europe/Amsterdam), after he merged PR #99. The sourced base-dose rule replaces the 30 mg/L/day cap for scenario use. Six water-use truths are accepted. See [[Project/Approvals/Approval Batches 028 and 029 (one reply)|Approval Batches 028 and 029 (one reply)]].

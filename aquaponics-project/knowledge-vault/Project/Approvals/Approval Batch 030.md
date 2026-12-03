@@ -1,6 +1,6 @@
 # Approval Batch 030
 
-Status: open. Opened 2026-12-03 with the water balance build (thread "Track water use per kg against other methods"). Ajit approved Batch 029 B1 (build) and B2 (per kg plant, fish and both). This batch holds the values the build uses. All are candidates. The rule used: approve for scenario use when the value is sourced and labelled, even at low confidence (Ajit, 2026-12-01: run low-confidence values as ranges).
+Status: approved as recommended by Ajit on 2026-12-04 (00:37 Europe/Amsterdam, "Merged and approve", in reply to the "approve batch 030 as recommended" ask), after he merged PR #102. Applied: A1-A5 approved for scenario use and A6 as a design choice in the catalog; WAT_0015 and WAT_0016 stay candidates with certainty approved (B3); the water balance model and the snapshot water readings run for scenario use (C1, C2); D1: next, make evaporation and transpiration change with site climate. Opened 2026-12-03 with the water balance build (thread "Track water use per kg against other methods"). Ajit approved Batch 029 B1 (build) and B2 (per kg plant, fish and both). This batch holds the values the build uses. All are candidates. The rule used: approve for scenario use when the value is sourced and labelled, even at low confidence (Ajit, 2026-12-01: run low-confidence values as ranges).
 
 Evidence: `data/sources/research_reports/markdown/Aquaponics water use per kg compared.md`. Summary: [[Learnings/Water Use Compared|Water Use Compared]].
 
