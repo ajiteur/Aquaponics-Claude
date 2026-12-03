@@ -1,0 +1,219 @@
+<title>Farm Snapshot Dashboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a model status board for one person, dense and exact
+   IDEA a farm inspection board: each layer of the unit is a row of tags, each tag coloured by how far it can be trusted
+   PICTURE the trust board (every reading as a cell, grouped by layer) plus a line chart of the chosen reading across days
+   COLOUR white ground, ink #13201a, modelled deep green, input blue, placeholder amber, not modelled hatched grey
+   TYPE Schibsted Grotesk throughout
+   LAYOUT laptop: title + controls across the top, board left 3/5, chart right 2/5; layers and changes below. phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--panel:light-dark(#f4f6f3,#18201b);--ink:light-dark(#13201a,#e6ece7);--mute:light-dark(#56635b,#9aa79f);--rule:light-dark(#d9dfd9,#2a352e);--mod:light-dark(#1d7a46,#4cc27f);--inp:light-dark(#2563a8,#6aa5e6);--ph:light-dark(#c98a06,#e7b23c);--nm:light-dark(#9aa39d,#5d6862);--acc:light-dark(#1d7a46,#4cc27f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:22px;letter-spacing:-.01em;margin:0 0 12px}
+h3{font-size:16px;margin:0 0 8px}
+.lede{font-size:18px;margin:0;max-width:62ch}
+.meta{color:var(--mute);font-size:14px;margin-top:6px}
+.label{display:inline-block;margin-top:10px;padding:3px 10px;border:1px solid var(--ph);border-radius:4px;font-size:14px;font-weight:500}
+.controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px;padding:12px 14px;background:var(--panel);border:1px solid var(--rule);border-radius:8px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button,.btn{font:inherit;font-size:15px;padding:8px 14px;min-height:40px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover,.tabs button:hover{border-color:var(--ink)}
+.day{display:flex;align-items:center;gap:10px;flex:1 1 320px}
+.day input{flex:1;accent-color:var(--acc);height:28px}
+.dayn{font-size:20px;font-weight:700;white-space:nowrap;min-width:5.5em}
+.grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;margin-top:24px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-bottom:12px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.s-modelled{background:var(--mod)}.s-scenario_input{background:var(--inp)}.s-placeholder{background:var(--ph)}
+.s-not_modelled{background:repeating-linear-gradient(45deg,var(--nm) 0 3px,transparent 3px 6px);outline:1px solid var(--nm);outline-offset:-1px}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--rule)}
+.row b{font-size:15px}
+.cells{display:flex;flex-wrap:wrap;gap:4px}
+.cell{width:30px;height:30px;border-radius:4px;border:0;cursor:pointer;padding:0}
+.cell[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:10px;margin-top:14px}
+.tally div{border-top:3px solid;padding-top:6px}
+.tally strong{font-size:28px;display:block;line-height:1.1}
+.tally small{font-size:14px;color:var(--mute)}
+.fig{position:relative;min-height:300px;background:var(--panel);border:1px solid var(--rule);border-radius:8px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Schibsted Grotesk",system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.pick{margin-top:12px;font-size:15px}
+.pick p{margin:4px 0}
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 6px;border-top:1px solid var(--rule);vertical-align:top}
+th{font-weight:500;color:var(--mute);border-top:0}
+td.v{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+tr.sel td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+tbody tr{cursor:pointer}
+.chip{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-size:13px}
+.ev{margin-top:16px;padding:10px 14px;border-left:4px solid var(--mod);background:var(--panel);font-size:15px}
+.chg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.chg ul{margin:0;padding-left:18px;font-size:15px}
+.chg li{margin:4px 0}
+.chg code{font-size:13px;overflow-wrap:anywhere}
+.big{font-size:32px;font-weight:700;line-height:1}
+.note{font-size:14px;color:var(--mute)}
+details summary{cursor:pointer;font-weight:500}
+.err{padding:20px;border:1px solid var(--ph);border-radius:8px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.cell{width:26px;height:26px}}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1>Farm snapshot dashboard</h1>
+  <p class="lede" id="finding">Loading the farm snapshots.</p>
+  <div class="meta" id="meta"></div>
+  <span class="label">Scenario estimate, not validated. Values come from the engine as they are; no number is added here.</span>
+  <div class="controls">
+    <div class="tabs" id="tabs" role="group" aria-label="Scenario"></div>
+    <div class="day">
+      <button class="btn" id="prev" aria-label="Previous day">◀</button>
+      <input type="range" id="slider" min="1" max="1" value="1" aria-label="Day">
+      <button class="btn" id="next" aria-label="Next day">▶</button>
+      <span class="dayn" id="dayn">Day 1</span>
+    </div>
+  </div>
+  <div class="grid">
+    <section>
+      <div class="key" id="key"></div>
+      <div id="board"></div>
+      <div class="tally" id="tally"></div>
+      <div id="events"></div>
+    </section>
+    <section>
+      <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Selected reading over the days"></svg></div>
+      <div class="pick" id="pick"></div>
+    </section>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Every reading on this day</h2>
+  <p class="note" style="margin-top:-6px">Click a row or a cell to chart that reading. The basis says where the value comes from.</p>
+  <div class="layers" id="layers"></div>
+</div></div>
+
+<div class="band" style="background:var(--panel)"><div class="wrap">
+  <h2 id="chgTitle">What changed since the last save point</h2>
+  <div id="changes"></div>
+</div></div>
+
+<script>
+{
+const STAT={modelled:"Modelled",scenario_input:"Scenario input",placeholder:"Placeholder",not_modelled:"Not modelled"};
+const STATHELP={modelled:"a model updates it each day",scenario_input:"set in the scenario and held",placeholder:"a stand-in value with no evidence behind it",not_modelled:"no value; a gap, never guessed"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nice=n=>n.replace(/_/g," ").replace(/ mg L/," (mg/L)").replace(/^pH$/,"pH");
+const fmt=v=>v===null||v===undefined?"—":typeof v==="number"?(Number.isInteger(v)?String(v):Math.abs(v)>=100?v.toFixed(0):Math.abs(v)>=10?v.toFixed(1):+v.toPrecision(3)+""):typeof v==="boolean"?(v?"on":"off"):String(v).replace(/^(fish|plant)_/,"");
+let D,sc=0,day=1,sel="fish.total_biomass_kg";
+
+const snaps=()=>D.scenarios[sc].snapshots;
+const snap=()=>snaps()[day-1];
+const rd=(s,key)=>{const[l,n]=key.split(".");return s.layers[l]&&s.layers[l][n];};
+
+function key(){$("key").innerHTML=D.statuses.map(s=>`<span title="${esc(STATHELP[s])}"><i class="sw s-${s}"></i>${STAT[s]}</span>`).join("");}
+
+function tabs(){
+  $("tabs").innerHTML=D.scenarios.map((r,i)=>`<button aria-pressed="${i===sc}" data-i="${i}">${esc(r.scenario_id.replace(/_/g," "))}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{sc=+b.dataset.i;day=Math.min(day,snaps().length);setup();});
+}
+
+function setup(){
+  const sl=$("slider");sl.max=snaps().length;sl.value=day;
+  if(!rd(snap(),sel))sel="fish.total_biomass_kg";
+  tabs();render();
+}
+
+function render(){
+  const s=snap();$("slider").value=day;$("dayn").textContent=`Day ${s.day}`;
+  const c=s.trust_summary.counts,total=Object.values(c).reduce((a,b)=>a+b,0);
+  const crop=rd(s,"plants.species_id"),fish=rd(s,"fish.species_id");
+  $("finding").textContent=`${fmt(fish&&fish.value)} with ${fmt(crop&&crop.value)}, day ${s.day}: ${c.modelled} of ${total} values are modelled. ${c.placeholder} ${c.placeholder===1?"is a placeholder":"are placeholders"} and ${c.not_modelled} ${c.not_modelled===1?"is":"are"} not modelled.`;
+  $("board").innerHTML=D.layers.map(l=>`<div class="row"><b>${esc(l)}</b><div class="cells">${Object.entries(s.layers[l]).map(([n,r])=>`<button class="cell s-${r.status}" data-k="${esc(l+"."+n)}" aria-pressed="${l+"."+n===sel}" title="${esc(nice(n)+": "+fmt(r.value)+" "+(r.unit||"")+" ("+STAT[r.status]+")")}"></button>`).join("")}</div></div>`).join("");
+  $("tally").innerHTML=D.statuses.map(st=>`<div style="border-color:var(--${{modelled:"mod",scenario_input:"inp",placeholder:"ph",not_modelled:"nm"}[st]})"><strong>${c[st]}</strong><small>${STAT[st]}</small></div>`).join("");
+  $("events").innerHTML=s.events.map(e=>e.kind==="harvest"?`<div class="ev"><b>Harvest on day ${esc(e.day)}:</b> ${esc(fmt(e.harvested_mass_kg))} kg cut from ${esc(e.plant_count)} plants (${esc(fmt(e.harvested_mass_kg_per_m2))} kg/m²). ${esc(e.note||"")} Saleable mass is not set.</div>`:"").join("");
+  $("layers").innerHTML=D.layers.map(l=>`<div class="card"><h3>${esc(l)}</h3><div class="scroll"><table><thead><tr><th>Reading</th><th style="text-align:right">Value</th><th>Trust</th></tr></thead><tbody>${Object.entries(s.layers[l]).map(([n,r])=>`<tr data-k="${esc(l+"."+n)}" class="${l+"."+n===sel?"sel":""}" title="${esc("Basis: "+(r.basis||"none recorded"))}"><td>${esc(nice(n))}</td><td class="v">${esc(fmt(r.value))} <span class="note">${esc(r.unit||"")}</span></td><td><span class="chip"><i class="sw s-${r.status}"></i>${STAT[r.status]}</span></td></tr>`).join("")}</tbody></table></div></div>`).join("");
+  document.querySelectorAll("[data-k]").forEach(el=>el.onclick=()=>{sel=el.dataset.k;render();});
+  pick();draw();
+}
+
+function pick(){
+  const r=rd(snap(),sel);
+  $("pick").innerHTML=`<p><b>${esc(nice(sel.split(".")[1]))}</b> <span class="note">(${esc(sel.split(".")[0])})</span>: ${esc(fmt(r.value))} ${esc(r.unit||"")}</p><p><span class="chip"><i class="sw s-${r.status}"></i>${STAT[r.status]}</span> <span class="note">${esc(STATHELP[r.status])}</span></p><p class="note">Basis: ${esc(r.basis||"none recorded")}</p>`;
+}
+
+const svg=$("chart");
+function draw(){
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!D)return;
+  const pts=snaps().map(s=>{const r=rd(s,sel);return{d:s.day,v:r&&typeof r.value==="number"?r.value:null,st:r?r.status:"not_modelled"};});
+  const vals=pts.filter(p=>p.v!==null).map(p=>p.v);
+  const m={l:52,r:16,t:30,b:34},iw=W-m.l-m.r,ih=H-m.t-m.b;
+  const n=pts.length,x=d=>m.l+(n>1?(d-1)/(n-1):0.5)*iw;
+  let out=`<text x="${m.l}" y="18" style="fill:var(--ink);font-weight:500">${esc(nice(sel.split(".")[1]))} ${esc(rd(snap(),sel).unit?"("+rd(snap(),sel).unit+")":"")}</text>`;
+  if(!vals.length){svg.innerHTML=out+`<text x="${W/2}" y="${H/2}" text-anchor="middle">No number to chart: this reading is text or not modelled.</text>`;return;}
+  let lo=Math.min(...vals),hi=Math.max(...vals);if(lo===hi){lo-=Math.abs(lo)*0.1||1;hi+=Math.abs(hi)*0.1||1;}
+  const pad=(hi-lo)*0.08;lo-=pad;hi+=pad;if(Math.min(...vals)>=0&&lo<0)lo=0;
+  const y=v=>m.t+(1-(v-lo)/(hi-lo))*ih;
+  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4;out+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${esc(fmt(+v.toPrecision(3)))}</text>`;}
+  const step=n>20?(W<520?10:7):1;
+  pts.forEach(p=>{if(p.d===1||p.d%step===0)out+=`<text x="${x(p.d)}" y="${H-12}" text-anchor="middle">${p.d}</text>`;});
+  const col={modelled:"var(--mod)",scenario_input:"var(--inp)",placeholder:"var(--ph)",not_modelled:"var(--nm)"};
+  for(let i=1;i<n;i++){const a=pts[i-1],b=pts[i];if(a.v===null||b.v===null)continue;out+=`<line x1="${x(a.d)}" y1="${y(a.v)}" x2="${x(b.d)}" y2="${y(b.v)}" stroke="${col[b.st]}" stroke-width="2.5" stroke-linecap="round"/>`;}
+  snaps().forEach(s=>s.events.forEach(e=>{if(e.kind==="harvest")out+=`<line x1="${x(s.day)}" x2="${x(s.day)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--mod)" stroke-dasharray="3 4"/><text x="${x(s.day)-4}" y="${m.t+12}" text-anchor="end">harvest</text>`;}));
+  const cur=pts[day-1];out+=`<line x1="${x(day)}" x2="${x(day)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--ink)" stroke-opacity=".35"/>`;
+  if(cur.v!==null)out+=`<circle cx="${x(day)}" cy="${y(cur.v)}" r="5" fill="${col[cur.st]}" stroke="var(--panel)" stroke-width="2"/>`;
+  svg.innerHTML=out;
+}
+const ro=new ResizeObserver(draw);ro.observe($("fig"));
+
+function list(items,f,empty){return items.length?`<ul>${items.map(f).join("")}</ul>`:`<p class="note">${empty}</p>`;}
+function changes(){
+  const C=D.changes;
+  if(!C){$("changes").innerHTML=`<p class="note">No earlier save point was given for this export.</p>`;return;}
+  const I=C.inventory,b=C.inventory_counts_before,a=D.inventory_counts,ref=C.compare_to;
+  $("chgTitle").textContent=`What changed since ${ref.ref}`;
+  const fig=(lbl,x,y)=>`<div><div class="big">${esc(y)}</div><div class="note">${esc(lbl)} (was ${esc(x)})</div></div>`;
+  const snapTxt=C.snapshots.map(s=>!s.available?`<li>${esc(s.scenario_id)}: ${esc(s.reason)}.</li>`:s.status_changed.length?s.status_changed.map(c=>`<li>${esc(s.scenario_id)}: <b>${esc(c.reading)}</b> ${STAT[c.from]} → ${STAT[c.to]}</li>`).join(""):`<li>${esc(s.scenario_id)}, day ${esc(s.day)}: no reading changed its trust mark (${esc(s.counts_after.modelled)} modelled before and after).</li>`).join("");
+  const truthFiles={};I.truths.added.forEach(t=>{(truthFiles[t.file]=truthFiles[t.file]||[]).push(t);});
+  $("changes").innerHTML=`<p class="meta" style="margin-top:-6px">Compared with ${esc(ref.ref)} (${esc(ref.commit)}, ${esc(ref.date)}). Both sides use today's snapshot mapping.</p>
+  <div class="tally" style="margin:12px 0 20px">${fig("models",b.models,a.models)}${fig("engine modules",b.modules,a.modules)}${fig("truths",b.truths,a.truths)}${fig("accepted truths",b.truths_by_status.accepted||0,a.truths_by_status.accepted||0)}${fig("catalog components",b.components,a.components)}</div>
+  <div class="chg">
+    <div class="card"><h3>New engine modules</h3>${list(I.modules.added,m=>`<li><code>${esc(m.id)}</code><br>${esc(m.summary)}</li>`,"None.")}</div>
+    <div class="card"><h3>New models</h3>${list(I.models.added,m=>`<li><b>${esc(m.name||m.id)}</b> <span class="note">${esc(m.status||"")}</span></li>`,"None.")}${I.models.status_changed.length?`<h3 style="margin-top:12px">Models that changed status</h3>`+list(I.models.status_changed,m=>`<li>${esc(m.id)}: ${esc(m.from)} → ${esc(m.to)}</li>`,""):""}
+      <h3 style="margin-top:12px">Catalog components</h3>${list(I.components.added,c=>`<li>${esc(c.name||c.id)} <span class="note">${esc(c.kind)}</span></li>`,"No component added or removed.")}</div>
+    <div class="card"><h3>Trust marks in the daily snapshot</h3><ul>${snapTxt}</ul><p class="note">This lists values that moved, for example from placeholder to modelled.</p></div>
+    <div class="card"><h3>New truths (${I.truths.added.length})</h3>${Object.entries(truthFiles).map(([f,ts])=>`<details><summary>${esc(f.split("/").pop())}: ${ts.length}</summary>${list(ts,t=>`<li><b>${esc(t.id)}</b> <span class="note">${esc(t.status)}</span><br>${esc(t.statement||"")}</li>`,"")}</details>`).join("")||`<p class="note">None.</p>`}
+      ${I.truths.status_changed.length?`<h3 style="margin-top:12px">Truths that changed status</h3>`+list(I.truths.status_changed,t=>`<li>${esc(t.id)}: ${esc(t.from)} → ${esc(t.to)}</li>`,""):""}</div>
+  </div>`;
+}
+
+$("slider").oninput=e=>{day=+e.target.value;render();};
+$("prev").onclick=()=>{day=Math.max(1,day-1);render();};
+$("next").onclick=()=>{day=Math.min(snaps().length,day+1);render();};
+document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowLeft")$("prev").click();if(e.key==="ArrowRight")$("next").click();});
+
+fetch("farm_dashboard.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>{
+  D=d;
+  const sp=D.save_point;
+  $("meta").textContent=`Save point ${sp.label}, commit ${sp.commit}, exported ${D.generated_at_utc.replace("T"," ").replace("Z"," UTC")}.`;
+  const b=D.scenarios.findIndex(r=>/basil/.test(r.scenario_id));sc=b<0?0:b;
+  day=Math.min(28,snaps().length);
+  key();setup();changes();
+}).catch(err=>{$("finding").innerHTML=`<span class="err">The data file did not load (${esc(err.message)}). Re-run src/export_dashboard_data.py and publish again.</span>`;});
+}
+</script>

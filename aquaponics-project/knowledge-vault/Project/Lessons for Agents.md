@@ -24,6 +24,13 @@ Each lesson has four lines:
 - **Fix:** when you add an output or a schema, run it on at least one scenario that turns on every optional model. Add that scenario to the test.
 - **Check:** the schema test validates the output of a scenario with the optional models on.
 
+## 2026-12-03: Run `git ls-tree` with `--full-tree` from a subfolder
+
+- **What happened:** a script read an old tag with `git ls-tree <ref>:<folder>` and found no files. The first change list showed every model and module as new.
+- **Why:** the script ran from `aquaponics-project/`. `git ls-tree` filters its output by the current folder, so the listing was empty.
+- **Fix:** add `--full-tree` to `git ls-tree` in scripts. Check a diff result against a known change before you trust it.
+- **Check:** the save-point-014 to 015 diff lists only the new pH swing and decoupled-loop files.
+
 ## 2026-12-03: Keep the JSON indent when a script rewrites a canon file
 
 - **What happened:** a script added four truths to `ph_buffer_facts.json` with a different indent. The diff showed about 1,700 changed lines for 200 new ones.
