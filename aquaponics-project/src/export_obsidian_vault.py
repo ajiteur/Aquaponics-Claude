@@ -416,6 +416,9 @@ def render_atomic_facts_note(title: str, facts_doc: dict, source_path: Path) -> 
         lines.append(f"## {fact_id}")
         lines.append("")
         lines.append(f"- Statement: {statement}")
+        truth_link = truth_note_link(fact)
+        if truth_link:
+            lines.append(f"- Truth note: {truth_link}")
         lines.append(f"- Domain: `{domain}`")
         lines.append(f"- Type: `{fact_type}`")
         lines.append(f"- Confidence: `{confidence}`")
@@ -429,6 +432,10 @@ def render_atomic_facts_note(title: str, facts_doc: dict, source_path: Path) -> 
             lines.append(f"  - Source ID: `{source_metadata.get('source_id', 'unknown')}`")
             lines.append(f"  - Section ID: `{source_metadata.get('section_id', 'unknown')}`")
             lines.append(f"  - Source type: `{source_metadata.get('source_type', 'unknown')}`")
+            if source_metadata.get("source_tier"):
+                lines.append(f"  - Source tier: `{source_metadata['source_tier']}`")
+            if source_metadata.get("citation"):
+                lines.append(f"  - Citation: {source_metadata['citation']}")
 
         if review_metadata:
             lines.append("- Review metadata:")
@@ -437,8 +444,44 @@ def render_atomic_facts_note(title: str, facts_doc: dict, source_path: Path) -> 
 
         lines.append("")
 
+    if "Operational Guidance" in title:
+        lines.extend(render_guidance_elsewhere({f.get("fact_id") for f in facts}))
+
     append_related_notes(lines, related_links)
     return "\n".join(lines).strip() + "\n"
+
+
+def truth_note_link(fact: dict) -> str:
+    """Wikilink to the truth's own note under Truths/, or "" if it has no main topic yet."""
+    from export_truths_to_vault import domain_folder, note_title
+    try:
+        return f"[[Truths/{domain_folder(fact)}/{note_title(fact)}|{fact.get('fact_id', '?')}]]"
+    except (KeyError, IndexError, TypeError):
+        return ""
+
+
+GUIDANCE_TYPES = {"guidance", "design_rule"}
+
+
+def render_guidance_elsewhere(shown_ids: set) -> list[str]:
+    """Guidance truths kept in other canon files (topic files and the April candidates file)."""
+    from export_truths_to_vault import load_facts
+    others = [(fact, path) for fact, path in load_facts()
+              if fact.get("fact_id") not in shown_ids
+              and (fact.get("type") in GUIDANCE_TYPES or path.name == "provisional_operational_guidance.json")]
+    if not others:
+        return []
+    lines = [
+        "## Guidance kept in other files",
+        "",
+        "Guidance found by topic research stays in its topic file. These truths are of type guidance or",
+        "design rule, or are April guidance candidates:",
+        "",
+    ]
+    for fact, path in sorted(others, key=lambda item: item[0].get("fact_id", "")):
+        lines.append(f"- {truth_note_link(fact)} ({fact.get('status', 'unknown')}, `{path.name}`): {fact.get('statement', '')}")
+    lines.append("")
+    return lines
 
 
 def main():
