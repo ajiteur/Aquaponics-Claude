@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-013 (2026-12-03)
+
+- **Commit:** `9539a29` on `main` (merge of PR #75), after PRs #66 to #75.
+- **What it holds:** cost levers toward break-even (opt-in fish sales offset, duckweed as a conditional lever, India tilapia price ₹100-250/kg approved for scenario use, low confidence; Batch 016); the low-oxygen appetite factor and cool-water appetite range for tilapia (Batch 017, approved for scenario use, still candidate models; UQ-021 and UQ-022 resolved); growing methods compared to aquaponics (Batch 018) and the pH swing idea kept as a research candidate (Batch 019); the Operational Guidance note filled with 9 guidance truths (Batch 020). 134 truths accepted, 129 candidates. Break-even figures are scenario estimates, not validated.
+- **Checks:** on `9539a29`: 366 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** the no-fish hydroponic baseline (next model step), UQ-017, UQ-019, UQ-020, UQ-023 (small-unit growth loss), UQ-024 (tilapia farm-gate price), re-calibrating the 25 unclassified GRADE downgrades, basil unchecked out of sample, the phreeqc.dat check, India GST rates, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-012 (2026-12-02)
 
 - **Commit:** `38a76b0` on `main` (merge of PR #65), after PRs #62 to #65.
