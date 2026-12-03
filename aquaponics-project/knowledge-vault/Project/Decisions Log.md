@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Water use per kg, research first
+
+- **Track water use (litres per day and per kg) as a key metric, to compare with other growing methods.** Asked for by Ajit (thread "Track water use per kg against other methods", 2026-12-03).
+- **Research first, then decide on the build.** Decided by Ajit (decision card, option "Research first, then decide", 2026-12-03 23:44 Europe/Amsterdam). Result: candidates WAT_0001-0014 and [[Learnings/Water Use Compared|Water Use Compared]]; questions in [[Project/Approvals/Approval Batch 029|Approval Batch 029]].
+- **Add one concept, Water Use per kg, for the new truths.** Why: 14 truths answer one question ("how much water per kg, and why"). Proposed by Claude.
+- **Report water per kg of plant, per kg of fish and per kg of both; never add them.** Why: one volume of water grows both. Proposed by Claude; in Batch 029.
+
 ## 2026-12-03: Approval Batches 026 and 027 approved
 
 - **Approve Batches 026 and 027 as recommended.** Decided by Ajit ("approve batches 026 and 027 as recommended", project chat, 2026-12-03 23:23 Europe/Amsterdam), after he merged PR #95. Lettuce is now an approved second base crop for scenario use. LET_0001, 0002 and 0004 are accepted. The decoupled daily plant loop runs for scenario use. See [[Project/Approvals/Approval Batches 026 and 027 (one reply)|Approval Batches 026 and 027 (one reply)]].

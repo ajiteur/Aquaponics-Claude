@@ -4,6 +4,22 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Water use per kg from the configurator (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/components-design #species/basil #species/tilapia #market/india #market/netherlands
+
+Run: `scripts/configure_system.py` builds from `runs/decoupled_basil_karnataka.json` and `runs/decoupled_basil_nl.json`, mid case, read by hand (no new script). Make-up water = system water × 1.5 %/day (catalog `makeup_water_fraction_per_day`). Compared with published figures in [[Learnings/Water Use Compared|Water Use Compared]].
+
+| Unit | L/day | L/kg basil, Karnataka | L/kg basil, NL |
+|---|---:|---:|---:|
+| Coupled | 687 | 104 (60 per kg basil + fish) | 200 |
+| Decoupled | 697 | 87 | 168 |
+| No fish | 476 | 59 | 115 |
+
+- **Water follows tank volume, not crop or climate.** All three units lose the same 1.5 % of their volume. The no-fish unit looks better only because it holds less water. NL looks worse only because its basil yield is lower.
+- **The model is above the published aquaponic lettuce range.** Published: 10-38 L/kg lettuce (WAT_0001, 0008, 0012). Basil yields less per m² than lettuce, so a higher figure is expected, but no measured basil L/kg at commercial scale exists (gap).
+- **Meaning:** the total (1-3 %/day) agrees with the evidence. The cause split does not exist yet. A water balance (transpiration, evaporation, sludge, exchange) is the proposed next step, pending Ajit's decision.
+
 ## 2026-12-03: Decoupled loop run day by day (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/tilapia #market/india

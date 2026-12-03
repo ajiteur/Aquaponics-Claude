@@ -32,9 +32,6 @@ THIN_BELOW = 3
 # Why a node is thin. Keys: "topic:<slug>", "concept:<slug>", "species:<slug>",
 # "market:<slug>", "file:<name>". Written by hand; state what is known, never guess.
 THIN_REASONS = {
-    "concept:supplemental-lighting": (
-        "Two trials (SLM_0004 basil response, SLM_0005 light loss). Lamp prices are in the Component Catalog."
-    ),
 }
 
 
