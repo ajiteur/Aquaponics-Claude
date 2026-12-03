@@ -41,7 +41,8 @@ PROJECT_DIR = PROJECT_ROOT.name  # the folder name inside the git repo
 DEFAULT_OUT = PROJECT_ROOT / "data" / "simulation" / "results" / "local_runs" / "dashboard" / "farm_dashboard.json"
 DEFAULT_SCENARIOS = (
     "data/simulation/scenarios/basil_raft_crop_cycle.json:35",
-    "data/simulation/scenarios/starter_tilapia_lettuce_system.json:35",
+    "data/simulation/scenarios/lettuce_raft_crop_cycle.json:35",
+    "data/simulation/scenarios/basil_raft_decoupled_ph_swing.json:35",
 )
 DASHBOARD_VERSION = "farm_dashboard_v0"
 MODEL_DIR = "data/knowledge/models"
@@ -261,7 +262,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--label", help="name of this save point (default: the git describe of HEAD)")
     parser.add_argument("--compare", help="earlier git ref to compare with, normally the last save point tag")
-    parser.add_argument("--scenario", action="append", help="<path>:<days>; repeat for more (default: basil and lettuce, 35 days)")
+    parser.add_argument("--scenario", action="append", help="<path>:<days>; repeat for more (default: basil, lettuce and decoupled basil, 35 days)")
     parser.add_argument("--out", help=f"output path (default {DEFAULT_OUT.relative_to(PROJECT_ROOT)})")
     args = parser.parse_args()
 

@@ -14,6 +14,7 @@
     "pasch_2021_basil_drf_raft_pipes": {"citation": "Pasch J, Ratajczak B, Appelbaum S, Palm HW, Knaus U (2021). Growth of basil (Ocimum basilicum) in DRF, raft, and grow pipes with effluents of African catfish (Clarias gariepinus) in decoupled aquaponics. AgriEngineering 3(1):92-109. doi:10.3390/agriengineering3010006", "url": "https://www.mdpi.com/2624-7402/3/1/6", "read_date": "2026-11-26", "source_tier": "tier_1"},
     "blunk_2023_basil_soilless_systems": {"citation": "Blunk A, Lee M, Johnson T, Balaguer R, Di Gioia F (2023). Yield, quality and resource use efficiency of basil grown in alternative soilless growing systems. Acta Horticulturae 1377:695-702. doi:10.17660/ActaHortic.2023.1377.85 (abstract read)", "url": "https://ishs.org/ishs-article/1377_85/", "read_date": "2026-11-26", "source_tier": "tier_2"},
     "knaus_2020_basil_pipes_raft_gravel": {"citation": "Knaus U, Pribbernow M, Xu L, Appelbaum S, Palm HW (2020). Basil (Ocimum basilicum) cultivation in decoupled aquaponics with three hydro-components (grow pipes, raft, gravel) and African catfish (Clarias gariepinus) production in northern Germany. Sustainability 12(20):8745. doi:10.3390/su12208745 (HTML text read; Table 2 image not read)", "url": "https://www.mdpi.com/2071-1050/12/20/8745/htm", "read_date": "2026-11-26", "source_tier": "tier_1"},
+    "anderson_2017_butterhead_aquaponic_ph": {"citation": "Anderson TS, de Villiers D, Timmons MB (2017). Growth and tissue elemental composition response of butterhead lettuce (Lactuca sativa, cv. Flandria) to hydroponic and aquaponic conditions. Horticulturae 3(3):43. doi:10.3390/horticulturae3030043", "url": "https://blogs.cornell.edu/aquaculture/files/2019/09/Growth-and-Tissue-Elemental-Composition-Response-of-Butterhead-Lettuce.pdf", "read_date": "2026-12-03", "source_tier": "tier_1"},
     "srac_454_rakocy_masser_losordo": {
       "citation": "Rakocy, Masser, Losordo, SRAC Publication 454, Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture (revised 2016)",
       "url": "https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf",
@@ -200,30 +201,49 @@
     {
       "species_key": "lettuce",
       "canon_ref": "data/knowledge/species/plants/lettuce.json",
-      "common_name": "Lettuce (leaf)",
+      "common_name": "Lettuce (leaf and butterhead)",
       "status": "candidate",
-      "simulation_supported": false,
+      "simulation_supported": true,
+      "simulation_base_scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json",
       "sizing": {
         "yield_kg_per_m2_yr": {
-          "low": 23.6, "high": 29.5, "unit": "kg fresh heads / m2 grow area / year",
+          "low": 23.6, "high": 71.2, "unit": "kg fresh heads / m2 grow area / year",
           "favourable": "high",
-          "source_ids": ["uvi_aquaponic_system_design", "lettuce_canon"],
+          "source_ids": ["uvi_aquaponic_system_design", "lettuce_canon", "anderson_2017_butterhead_aquaponic_ph", "srac_454_rakocy_masser_losordo"],
           "source_tier": "tier_1", "source_gate": "conditional",
-          "source_gate_reason": "Derived: UVI 1,404 cases/yr x 24-30 heads per case on 214 m2 = 157-197 heads/m2/yr, times canon head weight anchor 150 g. Mixes two sources.",
+          "source_gate_reason": "Derived, two growing regimes. Low: UVI leaf lettuce, 1,404 cases/yr x 24 heads per case on 214 m2 = 157 heads/m2/yr, times canon head weight anchor 150 g (mixes two sources). High: butterhead crop-cycle anchor in canon (Approval Batch 026 candidate), 5.07 kg/m2 per 26-day cycle x 365/26, replanted at once with no empty days.",
           "confidence": "low",
-          "confidence_reason": "Case mass is not given by UVI, so head weight is borrowed from the canon anchor; single tropical site.",
-          "corroboration": {"status": "single_source", "source_ids": ["uvi_aquaponic_system_design"]},
-          "derivation": "1,404 x 24 / 214 x 0.150 = 23.6; 1,404 x 30 / 214 x 0.150 = 29.5",
+          "confidence_reason": "The ends are two regimes, not one measured spread: UVI leaf lettuce at about 16 plants/m2 over 4 weeks (SRAC 454) has no head mass; the butterhead anchor is one temperate greenhouse study at DLI about 14 with supplementary light. The mid case (47.4) is their average, not a measured value. Yield per year was not measured directly in either source.",
+          "corroboration": {"status": "conflicting", "source_ids": ["uvi_aquaponic_system_design", "anderson_2017_butterhead_aquaponic_ph"]},
+          "derivation": "Low: 1,404 x 24 / 214 x 0.150 = 23.6 (the earlier high end 29.5 used 30 heads per case). High: 30 plants/m2 x 0.169 kg = 5.07 kg/m2 per cycle; 5.07 x 365 / 26 = 71.2.",
           "applies_to_architectures": ["dwc_raft"]
         },
         "heads_per_m2_yr": {
-          "low": 157.0, "high": 197.0, "unit": "heads (plants) / m2 / year",
-          "source_ids": ["uvi_aquaponic_system_design"],
+          "low": 157.0, "high": 421.0, "unit": "heads (plants) / m2 / year",
+          "source_ids": ["uvi_aquaponic_system_design", "anderson_2017_butterhead_aquaponic_ph"],
+          "source_tier": "tier_1", "source_gate": "conditional",
+          "source_gate_reason": "Low: direct UVI figure, arithmetic only (1,404 x 24 / 214). High: butterhead anchor, 30 plants/m2 x 365 / 26 days = 421, our arithmetic.",
+          "confidence": "low",
+          "confidence_reason": "Same two regimes as yield_kg_per_m2_yr; drives the seed count only.",
+          "corroboration": {"status": "conflicting", "source_ids": ["uvi_aquaponic_system_design", "anderson_2017_butterhead_aquaponic_ph"]}
+        },
+        "planting_density_plants_per_m2": {
+          "low": 30.0, "high": 30.0, "unit": "plants / m2",
+          "source_ids": ["anderson_2017_butterhead_aquaponic_ph", "srac_454_rakocy_masser_losordo"],
           "source_tier": "tier_1", "source_gate": "trusted",
-          "source_gate_reason": "Direct UVI figures, arithmetic only.",
+          "source_gate_reason": "Printed trial density (30 plants/m2), matched by the SRAC 454 Bibb lettuce example (29.3 plants/m2).",
           "confidence": "medium",
-          "confidence_reason": "Direct annual output figure from the UVI system.",
-          "corroboration": {"status": "single_source", "source_ids": ["uvi_aquaponic_system_design"]}
+          "confidence_reason": "Two sources agree for butterhead/Bibb; SRAC 454 gives 16 plants/m2 for green leaf lettuce. Used by the simulator cross-check, which is calibrated at 30.",
+          "corroboration": {"status": "corroborated", "source_ids": ["anderson_2017_butterhead_aquaponic_ph", "srac_454_rakocy_masser_losordo"]}
+        },
+        "cycle_days": {
+          "low": 21.0, "high": 31.0, "unit": "days from transplant to harvest",
+          "source_ids": ["srac_454_rakocy_masser_losordo", "anderson_2017_butterhead_aquaponic_ph"],
+          "source_tier": "tier_1", "source_gate": "trusted",
+          "source_gate_reason": "21: SRAC 454 Bibb lettuce three weeks in a UVI raft. 31: Anderson 2017 Trial 1 (43 days seed to harvest less 12 days propagation). Mid 26 is the canon anchor period.",
+          "confidence": "medium",
+          "confidence_reason": "Two sources; the period varies with season and light.",
+          "corroboration": {"status": "corroborated", "source_ids": ["srac_454_rakocy_masser_losordo", "anderson_2017_butterhead_aquaponic_ph"]}
         },
         "feeding_rate_ratio_g_per_m2_day": {
           "low": 60.0, "high": 100.0, "unit": "g fish feed / m2 plant area / day",

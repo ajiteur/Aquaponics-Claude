@@ -4,6 +4,36 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Decoupled loop run day by day (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/tilapia #market/india
+
+The daily simulation now runs a decoupled unit with two water loops (`system.loop_type: "decoupled"`, `src/decoupled_loop.py`). `scripts/decoupled_daily_check.py` (`run.bat decoupled_daily_basil`) runs the same basil raft unit for 35 days as coupled and as decoupled. Approvals in [[Project/Approvals/Approval Batch 027|Approval Batch 027]]. Not counted: transport, own labour, land, packaging.
+
+- **The fish loop gets no plant alkalinity back.** Its plant-uptake return is 0 every day. At the model default (return 0) the base dose is the same in both units (615 g against 618 g in 35 days). With a return of 0.5 or 1.0 eq/mol N (UQ-019), the coupled dose falls; the decoupled dose does not. Decoupled then needs 29 % or 82 % more base.
+- **The fixture is underfed.** The basil raft fixture feeds about 7 g/m²/day; the Karnataka build feeds 80. At 7 g the coupled loop runs short of nitrate (score falls to 0.43), so decoupled harvests ×1.39. Scaled to the build's feed per m², both units harvest the same (×1.00-1.01). The daily model has no hydroponic yield gain, so it does not test the yearly ×1.21.
+- **Fish water gives most of the plant N at the build's feed per m².** With fish water in at 1.5 % of the plant loop per day, it gives 81-95 % of the plant N. At the fixture it gives 14 %; ×3 gives 38 %, ×10 gives 96 %. The yearly rule is 62.8 % (Monsees 2019, all salts).
+- **The yearly ₹139/kg holds.** With each daily N share in place of the rule, Karnataka decoupled basil is ₹137.3-140.4/kg (mid), against ₹138.5 with the rule.
+- **The base-dose safeguard binds at real feed rates.** At the build's feed per m², the small fish loop needs about 100 mg/L/day of alkalinity. The model caps dosing at 30 mg/L/day (no source). pH then falls to 6.3 and TAN climbs to 232 mg/L in the decoupled fish loop, and to 33 mg/L in the coupled unit. With the cap lifted, TAN stays below 2.4 mg/L and pH at 6.9. The base is then about 190 g of KOH + Ca(OH)₂ per kg feed in both units. This is a model artefact, not a fish-safety result.
+- **Fish-loop nitrate-N** stays at 44-87 mg/L at the build's feed per m² (cap lifted).
+
+Meaning: the cheaper decoupled design runs day by day, and the fertiliser saving is not the weak point. The next fix is the base-dose cap, which affects coupled units too.
+
+## 2026-12-03: Lettuce crop cycle (scenario estimate, not validated)
+
+Tags: #topic/plants-light #topic/nitrogen-cycle #topic/costs-economics #species/lettuce #species/tilapia #market/india #market/netherlands
+
+Lettuce now runs a full crop cycle in the daily simulation, like basil. Anchor: 30 plants/m², 26 days transplant to harvest, 169 g heads, 5.07 kg/m² per harvest (Anderson et al. 2017, corroborated by SRAC 454 and Pantanella 2012). All values are candidates in [[Project/Approvals/Approval Batch 026|Approval Batch 026]]. Costs exclude transport, own labour, land and packaging.
+
+- **Starter fixture (`lettuce_raft_crop_cycle`, 8 kg fish, about 7 g feed/m²/day), 52 days:** two harvests, 3.2 and 1.6 kg/m². Nitrate falls from 41 to 12 mg/L, below the 47 mg/L minimal spec, so growth slows. The fixture is underfed for a raft (UVI design 60-100 g/m²/day); basil in the same fixture also falls short of its anchor (1.4 of 2.0 kg/m²).
+- **At 60 g feed/m²/day (`..._uvi_feed_ratio`):** 4.2 and 4.1 kg/m² per harvest (about 82 % of the anchor). Nitrate settles near 38 mg/L. With the pH buffer on, pH stays at 6.9 and the plant score stays at 1.0.
+- **Configurator, 100 m², sized at the design feed ratio (80 g/m²/day):** one 26-day cycle gives 4.73 kg/m² (93 % of the anchor).
+- **Cost per kg of lettuce, Karnataka polyhouse (₹, incl. GST as listed):** 47 / 80 / 186 (low cost / mid / high cost). At mid prices: ₹162 at the UVI leaf-lettuce yield (23.6 kg/m²/yr), ₹54 at the butterhead anchor yield (71.2 kg/m²/yr). Basil for comparison: ₹134-187/kg.
+- **Cost per kg of lettuce, Netherlands glasshouse at 24/19 °C (€, incl. BTW):** 4.66 / 8.35 / 19.64. At mid prices: €16.8 (UVI yield) and €5.6 (anchor yield). Without BTW: €4.16 / 7.49 / 17.65.
+- **Yield per year decides the lettuce cost.** The 3x span comes from two growing regimes (UVI leaf lettuce with no head mass, and dense butterhead), not from prices. One measured farm year of lettuce kg/m² would firm it.
+- **Not modelled:** warm water (the Karnataka run keeps tilapia water at 27-29 °C, while the anchor grew at 24.8 °C), Dutch winter light for lettuce (no lettuce light response yet), culls and unsold heads.
+- **Snapshot trust marks, lettuce day 28:** 15 modelled, 15 scenario input, 9 placeholder, 6 not modelled (starter lettuce: 8 / 14 / 13 / 10). Head mass is now modelled. Density and light factors now show as placeholders (they were wrongly marked modelled at a fixed 1.0).
+
 ## 2026-12-03: Daily pH swing in the daily simulation (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/oxygen-water-quality #species/basil #species/tilapia

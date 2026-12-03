@@ -62,6 +62,7 @@ value with a model basis in the state, a basis that contains `placeholder` gives
 - **site:** `crop_system_type`, `air_temperature_c`
 - **water:** `water_temperature_c`, `dissolved_oxygen_mg_L`, `tan_mg_L`, `unionized_nh3_mg_L`, `nitrite_mg_L`, `nitrate_mg_L`, `pH`, `alkalinity_mg_L_as_CaCO3`, `base_dose_g_total`
 - **water, per loop (daily pH swing):** `<loop>_loop_pH_daily_min`, `<loop>_loop_pH_daily_max`, `<loop>_loop_pH_swing_low`, `<loop>_loop_pH_swing_high`, `<loop>_loop_co2_daily_max_mg_L`. The loop is `coupled`, or `fish` and `plant` when `system.loop_type` is `decoupled`.
+- **water, plant loop (decoupled only):** `plant_loop_nitrate_mg_L`, `plant_loop_pH`, `plant_loop_fish_water_in_l`, `plant_loop_fish_water_n_g`, `plant_loop_salts_n_g`, `plant_loop_fish_water_share_of_n`, `plant_loop_acid_demand_g_CaCO3_eq`. In a decoupled scenario the other water readings are the fish loop.
 - **fish:** `species_id`, `count`, `mortality_count`, `age_days`, `average_weight_g`, `total_biomass_kg`, `daily_biomass_gain_kg`, `daily_feed_kg`, `fcr_used`, `temperature_factor`, `oxygen_factor`, `ammonia_factor`
 - **plants:** `species_id`, `plant_count`, `days_since_transplant`, `harvestable_cut_mass_g_per_plant`, `average_biomass_g`, `plant_growth_score`, `nitrate_availability_score`, `density_factor`, `light_factor`
 - **equipment:** `daily_energy_kwh`
@@ -76,10 +77,21 @@ The daily model holds one pH per day. When the scenario has `water_chemistry.ph_
 `derived.ph_swing`. The daily pH, alkalinity and CO2 do not change.
 
 - **Coupled:** one loop, `coupled`, with all the water, feed and nitrification.
-- **Decoupled:** the daily water state is the fish loop, `fish`. The daily model does not
-  hold the plant loop, so `water_chemistry.ph_swing.plant_loop` gives its `volume_l`, `pH`
-  and `alkalinity_mg_L_as_CaCO3`. A plant loop with no feed has no CO2 production, so its pH
-  is held. Its readings have the status `scenario_input`.
+- **Decoupled:** the daily water state is the fish loop, `fish`. The plant loop, `plant`,
+  takes its `volume_l`, `pH` and `alkalinity_mg_L_as_CaCO3` from the scenario's `plant_loop`
+  block (the daily plant-loop state, `src/decoupled_loop.py`), or from
+  `water_chemistry.ph_swing.plant_loop` where that is given. A plant loop with no feed has no
+  CO2 production, so its pH is held. Its readings have the status `scenario_input`.
+
+## Decoupled plant loop
+
+When `system.loop_type` is `decoupled`, `src/simulate_day.py` keeps a second water loop in
+the scenario's top-level `plant_loop` block (`src/decoupled_loop.py`, candidate). Plants take
+their N from that loop, not from the fish loop, so the fish loop gets no plant-uptake
+alkalinity back. Fish water goes one way to the plant loop and counts as fish-loop water
+exchange. Salts top the plant-loop nitrate up to its target, and acid holds its pH. The day
+writes `derived.plant_loop`. Example scenario:
+`data/simulation/scenarios/basil_raft_decoupled_ph_swing.json`.
 - **No swing configured:** the readings are `not_modelled` and stay visible as gaps.
 
 `pH_daily_min` and `pH_daily_max` are the lowest and the highest value over all

@@ -1,0 +1,77 @@
+{
+  "label": "Decoupled daily check: the basil raft fixture run day by day as a coupled loop and as a decoupled system",
+  "_how_to_edit": "The two scenarios differ only in the loop split (see the plant_loop basis in the decoupled scenario). Each sensitivity case changes one input: patch.both goes into both scenarios, patch.decoupled only into the decoupled one. The yearly cross-check recalculates the Karnataka decoupled cost with each case's fish-water N share. Every value is a scenario design choice or a model sensitivity value, labelled below.",
+  "decoupled_daily_check": {
+    "coupled_scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json",
+    "decoupled_scenario": "data/simulation/scenarios/basil_raft_decoupled_ph_swing.json",
+    "days": 35,
+    "sensitivity_cases": [
+      {
+        "case": "build_feed_ratio",
+        "scale_to_build": true,
+        "description": "fixture scaled to the yearly Karnataka build per m2 of raft (feed, water, plant-loop volume, fish water in); the base fixture feeds about 7 g/m2/day, the build about 80"
+      },
+      {
+        "case": "build_feed_ratio_no_dose_cap",
+        "scale_to_build": true,
+        "description": "as build_feed_ratio, with the model's 30 mg/L/day base-dose safeguard (no sourced value) set high enough not to bind",
+        "patch": {
+          "both": {
+            "water_chemistry": {
+              "max_base_dose_mg_L_as_CaCO3_per_day": 1000.0
+            }
+          }
+        }
+      },
+      {
+        "case": "fish_water_x3",
+        "run_coupled": false,
+        "description": "fish water in x3 (45 L/day, 4.5 % of the plant loop): design input, no sourced plant-loop water loss",
+        "patch": {
+          "decoupled": {
+            "plant_loop": {
+              "fish_water_in_l_per_day": 45.0
+            }
+          }
+        }
+      },
+      {
+        "case": "fish_water_x10",
+        "run_coupled": false,
+        "description": "fish water in x10 (150 L/day, 15 % of the plant loop): design input, upper test",
+        "patch": {
+          "decoupled": {
+            "plant_loop": {
+              "fish_water_in_l_per_day": 150.0
+            }
+          }
+        }
+      },
+      {
+        "case": "plant_return_0.5",
+        "description": "plant-uptake alkalinity return 0.5 eq/mol N (model sensitivity value, UQ-019)",
+        "patch": {
+          "both": {
+            "water_chemistry": {
+              "plant_uptake_return_eq_per_mol_N": 0.5
+            }
+          }
+        }
+      },
+      {
+        "case": "plant_return_1.0",
+        "description": "plant-uptake alkalinity return 1.0 eq/mol N (model sensitivity value, UQ-019 high end)",
+        "patch": {
+          "both": {
+            "water_chemistry": {
+              "plant_uptake_return_eq_per_mol_N": 1.0
+            }
+          }
+        }
+      }
+    ],
+    "yearly_cross_check": {
+      "run_file": "runs/decoupled_basil_karnataka.json"
+    }
+  }
+}

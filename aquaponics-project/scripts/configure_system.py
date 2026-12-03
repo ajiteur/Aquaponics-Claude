@@ -450,7 +450,7 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
                 shares.append([v / tot for v in prof])
         heat["monthly_share"] = [sum(s[m] for s in shares) / len(shares) for m in range(12)] if shares else None
         if any(c.get("extrapolated_beyond_calibration") for c in chosen):
-            site["notes"].append("Heat demand: basil setpoints extrapolate the heat model beyond its 8-15 C calibration range.")
+            site["notes"].append("Heat demand: the chosen setpoints extrapolate the heat model beyond its 8-15 C calibration range.")
         site["heat"] = heat
 
     cool_spec = spec.get("cooling")
@@ -1341,16 +1341,18 @@ def simulation_check(catalog: Catalog, build: dict, mid: dict, days: int) -> dic
         return {"status": "not_available", "reason": "The crop-cycle simulator models one coupled loop; it has no bought-nutrient or two-loop mode."}
     if not plant.get("simulation_supported") or build["grow_architecture"] != "dwc_raft":
         return {"status": "not_available",
-                "reason": "The crop-cycle simulator is calibrated for basil in a DWC raft only."}
+                "reason": f"The crop-cycle simulator has no calibration for {build['plant']}, or the grow unit is not a DWC raft."}
     s = mid["sizing"]
     if s.get("feed_kg_day") is None or s.get("fish_tank_volume_m3") is None:
         return {"status": "not_available", "reason": "Sizing is incomplete (feed or tank volume missing)."}
-    scenario = json.loads(BASE_SIM_SCENARIO.read_text(encoding="utf-8"))
+    base = plant.get("simulation_base_scenario")
+    scenario = json.loads((PROJECT_ROOT / base if base else BASE_SIM_SCENARIO).read_text(encoding="utf-8"))
     rate = scenario["feeding"]["feed_rate_percent_body_weight_per_day"] / 100.0
     biomass = s["feed_kg_day"] / rate
     avg_kg = scenario["fish_batch"]["average_weight_g"] / 1000.0
     area = s["grow_area_m2"]
     density = species_value(plant, "planting_density_plants_per_m2", "mid", build, "plant") or 8.0
+    cycle_days = species_value(plant, "cycle_days", "mid", build, "plant") or 28.0
     scenario["scenario_id"] = f"configurator_{build.get('build_id', 'build')}"
     # Basil now uses growth-based N uptake (PR #11), which already scales with volume. The legacy
     # placeholder fallback is in mg/L per plant per day, so rescale it to keep mg per plant constant.
@@ -1386,7 +1388,7 @@ def simulation_check(catalog: Catalog, build: dict, mid: dict, days: int) -> dic
         "fish_biomass_kg_simulated": round(biomass, 1),
         "harvested_kg": harvested,
         "harvested_kg_per_m2": round(harvested / area, 3) if area else None,
-        "catalog_yield_per_cut_kg_per_m2": r(s["plant_kg_yr"] / area / (365 / 28), 3) if s.get("plant_kg_yr") else None,
+        "catalog_yield_per_cut_kg_per_m2": r(s["plant_kg_yr"] / area / (365 / cycle_days), 3) if s.get("plant_kg_yr") else None,
         "mean_plant_growth_score": result["summary"]["mean_plant_growth_score"],
         "final_tan_mg_L": last.get("tan_mg_L"),
         "final_unionized_nh3_mg_L": last.get("unionized_nh3_mg_L"),

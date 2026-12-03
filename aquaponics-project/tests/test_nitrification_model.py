@@ -121,7 +121,9 @@ class BasilPhScoringTests(unittest.TestCase):
         self.assertEqual(overlap.score_plant(self.basil, 6.0, 26.5)["pH_score"], 1.0)
 
     def test_species_without_aquaponic_block_falls_back(self):
+        # Lettuce gained its own block in Batch 026; remove it to keep a species without one.
         lettuce = overlap.load_species_profile("lettuce", "plant")
+        lettuce["environment"].pop("aquaponics_coupled_pH_scoring")
         result = overlap.score_plant(lettuce, 6.5, 20.0, "aquaponics_coupled")
         self.assertEqual(result["pH_basis"], "hydroponic_pH_ranges")
 
@@ -140,6 +142,7 @@ class ShootNUptakeTests(unittest.TestCase):
         basil = overlap.load_species_profile("basil", "plant")
         self.assertIsNone(simulate_day.shoot_n_uptake_g_day(basil, None, 90))
         lettuce = overlap.load_species_profile("lettuce", "plant")
+        lettuce["nutrient_response"].pop("shoot_n_uptake_model")  # lettuce gained one in Batch 026
         self.assertIsNone(simulate_day.shoot_n_uptake_g_day(lettuce, 10.0, 90))
 
 

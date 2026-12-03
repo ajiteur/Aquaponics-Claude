@@ -47,6 +47,10 @@ Sensitivity (mid, ₹/kg basil, decoupled minus coupled): equal yield +9.66; yie
 - **Fertiliser saving** is one lettuce trial at its own fish-to-plant ratio. Here the fish feed is about 80 g/m²/day, so fish water may supply more N than the plants need; P, K and iron are the usual shortfalls.
 - **Water:** Monsees fed the plant loop only with fish water, and Kloas recovered transpired water. Neither saving is modelled.
 
+## Daily check
+
+The daily simulation runs the decoupled unit since 2026-12-03 (`run.bat decoupled_daily_basil`). It confirms the cost (₹137-140/kg with the daily fish-water N share) and closes the fish-loop alkalinity lean above. See the [[Learnings/Simulation Findings Log|Simulation Findings Log]] entry "Decoupled loop run day by day".
+
 ## Related Notes
 
 - [[Learnings/Fish Loop Check|Fish Loop Check]]
