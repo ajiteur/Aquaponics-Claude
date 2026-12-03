@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (77)
+## Truths (79)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -25,6 +25,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
+- [[Truths/Energy and Climate/HEAT_0016 Covering a Nile tilapia pond with greenhouse net (Philippines,|HEAT_0016 Covering a Nile tilapia pond with greenhouse net (Philippines,]] (provisional)
+- [[Truths/Energy and Climate/HEAT_0018 Growers keeping fish tanks cool in hot climates mostly report shade|HEAT_0018 Growers keeping fish tanks cool in hot climates mostly report shade]] (provisional)
 - [[Truths/Energy and Climate/OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of|OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of]] (provisional)
 - [[Truths/Energy and Climate/OWQ_0047 A fish system in a Dutch greenhouse held water at 28 C within 0.2 C|OWQ_0047 A fish system in a Dutch greenhouse held water at 28 C within 0.2 C]] (provisional)
 

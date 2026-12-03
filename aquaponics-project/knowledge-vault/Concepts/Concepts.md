@@ -28,7 +28,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (6 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (5 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
-- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (8 truths)
+- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (11 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
@@ -48,10 +48,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
-- [[Concepts/Site Climate Data|Site Climate Data]] (5 truths)
+- [[Concepts/Site Climate Data|Site Climate Data]] (7 truths)
 - [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
 - [[Concepts/Heating Systems|Heating Systems]] (6 truths)
-- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (7 truths)
+- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (17 truths)
 - [[Concepts/Energy Use|Energy Use]] (9 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
@@ -75,7 +75,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (7 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (25 truths)
-- [[Concepts/Water Use per kg|Water Use per kg]] (21 truths)
+- [[Concepts/Water Use per kg|Water Use per kg]] (25 truths)
 
 ## Related Notes
 

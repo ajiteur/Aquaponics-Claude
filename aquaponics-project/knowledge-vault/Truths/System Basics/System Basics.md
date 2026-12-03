@@ -32,7 +32,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/System Basics/WAT_0006 An extension aquaponics manual says typically 1-3% of total system|WAT_0006]]: An extension aquaponics manual says typically 1-3% of total system water is replaced per day depending on climate, time of year and the crops produced, with water lost through evaporation, transpiration, splashing, cleaning and harvesting.
 - [[Truths/System Basics/WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with|WAT_0012]]: A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with no water exchange needed about 2.6-2.7 L of water per lettuce head to replace evapotranspiration and maintenance losses, at a yield of 4.0 ± 0.4 kg/m2; with 276 heads weighing about 76 kg, this is about 9.5-9.8 L/kg lettuce (our arithmetic).
 
-## Also relevant here (15)
+## Also relevant here (17)
 
 Filed under another topic, but tagged with this one too.
 
@@ -51,6 +51,8 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Energy and Climate/WAT_0017 FAO-56 gives the Hargreaves equation as an alternative for reference|WAT_0017]]: FAO-56 gives the Hargreaves equation as an alternative for reference evapotranspiration when only air temperature is available: ETo = 0.0023 (Tmean + 17.8) (Tmax - Tmin)^0.5 Ra, with ETo and Ra in mm/day (Eq. 52); it should be verified in each new region against FAO Penman-Monteith, tends to underpredict at high wind (u2 > 3 m/s) and to overpredict at high relative humidity.
 - [[Truths/Energy and Climate/WAT_0020 Under typical ventilated conditions, greenhouse FAO Penman-Monteith|WAT_0020]]: Under typical ventilated conditions, greenhouse FAO Penman-Monteith reference evapotranspiration was equal to 60% of the outdoor value; solar radiation explained more than 90% of its variance, and greenhouse ETo could be predicted from outdoor ETo, extraterrestrial radiation and the ventilation rate.
 - [[Truths/Energy and Climate/WAT_0021 In an unheated plastic greenhouse in Almería, evaporative demand was|WAT_0021]]: In an unheated plastic greenhouse in Almería, evaporative demand was 30-40% lower than outdoors throughout the cropping season; greenhouse reference ET0 ran from about 0.5 mm/day in winter to close to 4.0 mm/day in spring, and crop ET from 0.3 to 4.5 mm/day.
+- [[Truths/Energy and Climate/WAT_0022 In a single-span tomato greenhouse in Tucson, Arizona (March-October|WAT_0022]]: In a single-span tomato greenhouse in Tucson, Arizona (March-October 2006), pad-and-fan cooling used 1,450 L/m2 against 780 L/m2 for irrigation (about 65% of the water, our arithmetic), with a pad-and-fan peak of 11 L/m2/day against 4.3-7.2 L/m2/day for irrigation; water use efficiency was 30 kg/m3 for irrigation, 16 kg/m3 for pad-and-fan and 11 kg/m3 in total.
+- [[Truths/Energy and Climate/WAT_0024 In Riyadh (desert) tomato greenhouses, evaporative cooling took 85%|WAT_0024]]: In Riyadh (desert) tomato greenhouses, evaporative cooling took 85% and 72% of all greenhouse water in a standard (L) and an improved-design (M) greenhouse; summer cooling water reached up to 35 and 20 L/m2/day, and cooling water per kg tomato was 89 and 45 L against 15.9 and 17.7 L for irrigation. The improved design (shading, better insulation and control) cut total water from 6,443 to 4,435 L/m2 per season.
 
 ## Related Notes
 

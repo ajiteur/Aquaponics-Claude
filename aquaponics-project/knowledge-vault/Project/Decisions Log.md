@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Cooling options, research first
+
+- **Approve Batch 031; research cooling cost and alternatives before modelling fan-pad water.** Decided by Ajit ("Merged. Approve, If we are selecting fan-pad, please also add research on costing as well as alternatives ... cross check white papers as well as forums", project chat, 2026-12-04 00:50 Europe/Amsterdam).
+- **Recommend no fan-pad by default for Karnataka basil; a shade net instead.** Why: Bengaluru peaks are 26-34 °C and basil only dips slightly at 35 °C, while fan-pad costs about Rs 23/kg in electricity and 80-150 L of water per running hour. Proposed by Claude; pending [[Project/Approvals/Approval Batch 032|Approval Batch 032]].
+- **Recommend counting fan-pad water, build cost and electricity together whenever fan-pad is chosen.** Why: the current run counts only the electricity. Proposed by Claude; pending Batch 032.
+
 ## 2026-12-04: Approval Batch 030 approved
 
 - **Approve Batch 030 as recommended.** Decided by Ajit ("Merged and approve", project chat, 2026-12-04 00:37 Europe/Amsterdam, in reply to the "approve batch 030 as recommended" ask), after he merged PR #102. The water balance replaces the 1.5 %/day make-up rule for scenario use; the rule stays as a fallback and a cross-check. WAT_0015 and WAT_0016 stay candidates.

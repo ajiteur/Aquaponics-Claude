@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Fan-pad cooling cost and water in the Karnataka basil run (scenario estimate, not validated)
+
+Tags: #topic/energy-climate #topic/costs-economics #species/basil #market/india
+
+Run: `run.py configure_basil_dwc_karnataka` on main after PR #104, mid case. Research: [[Learnings/Cooling Options Compared|Cooling Options Compared]].
+
+- **Fan-pad electricity is the third-largest cost: Rs 23.3 per kg basil, 14.6 % of counted cost.** The run counts it every day of the year (upper bound, HEAT_0010).
+- **The run mixes two structures.** It builds a naturally ventilated polyhouse (Rs 9.7/kg) but pays fan-pad electricity. It counts no fan-pad build cost and no pad water.
+- **Pad water would be large.** Our psychrometric arithmetic (8 cfm/ft², 85 % pad efficiency, GKVK Tmax and afternoon RH) gives 0.34-0.65 L per m² per running hour. For the 234 m² structure that is 80-150 L per hour, against 674 L/day for the whole unit today. The same method gives about 1 L/m²/h for Tucson, inside Sabeh's measured 0.5-1.4.
+- **A shade net instead would cost about Rs 0.3-0.8/kg** (Rs 14-40/m², 5-year life). Proposed in [[Project/Approvals/Approval Batch 032|Approval Batch 032]] C1-C4; not built.
+
 ## 2026-12-03: Base dose rule replaces the 30 mg/L/day cap (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands

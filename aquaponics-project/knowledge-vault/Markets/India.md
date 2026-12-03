@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (10)
+## Truths (14)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -30,6 +30,10 @@ Check each note's context before reusing a value.
 - [[Truths/Energy and Climate/HEAT_0003 Bengaluru record lows since 1901 fall below 10 C in January (7.8),|HEAT_0003 Bengaluru record lows since 1901 fall below 10 C in January (7.8),]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or|HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or]] (accepted, approved)
 - [[Truths/Energy and Climate/HEAT_0010 A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would|HEAT_0010 A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would]] (provisional)
+- [[Truths/Energy and Climate/HEAT_0011 In an arid-area greenhouse in Kutch, the empty unshaded house at 1 pm|HEAT_0011 In an arid-area greenhouse in Kutch, the empty unshaded house at 1 pm]] (provisional)
+- [[Truths/Energy and Climate/HEAT_0012 In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid|HEAT_0012 In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid]] (provisional)
+- [[Truths/Energy and Climate/HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly|HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly]] (provisional)
+- [[Truths/Energy and Climate/WAT_0025 For a 120 m2 greenhouse in hot semi-arid Kutch (June), fan-pad|WAT_0025 For a 120 m2 greenhouse in hot semi-arid Kutch (June), fan-pad]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
