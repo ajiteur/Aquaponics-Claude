@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "tran_duy_2012_aquac_res"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/dissolved-oxygen-needs
@@ -25,8 +25,6 @@ tags:
 # FISH_0013
 
 > Nile tilapia fed to satiation eat less when dissolved oxygen is low, and bigger fish need more oxygen before intake stops rising: intake of fish under 100 g levelled off at about 3 mg/L, while fish over 200 g kept eating more from 2.6 to 6.0 mg/L (incipient DO about 5.5 mg/L).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 017 B1: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

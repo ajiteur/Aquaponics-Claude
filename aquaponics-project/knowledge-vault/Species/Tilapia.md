@@ -18,7 +18,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
-- [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002 SRAC 5006 states that, considering only profitability, hydroponic]] (provisional)
+- [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002 SRAC 5006 states that, considering only profitability, hydroponic]] (accepted, approved)
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics]] (provisional)
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
 
@@ -44,9 +44,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80|FISH_0011 Nile tilapia (75 to 170 g, 27.7 C, recirculation) fed about 30 and 80]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0012 Feed conversion of Nile tilapia improves as intake rises from|FISH_0012 Feed conversion of Nile tilapia improves as intake rises from]] (accepted, approved)
-- [[Truths/Fish Growth and Feed/FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,|FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,]] (provisional)
-- [[Truths/Fish Growth and Feed/FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L|FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L]] (provisional)
-- [[Truths/Fish Growth and Feed/FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60|FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,|FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L|FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60|FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0016 Nile tilapia held at normal oxygen by day and severe hypoxia for 6|FISH_0016 Nile tilapia held at normal oxygen by day and severe hypoxia for 6]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0017 In flow-through tanks, male Nile tilapia (14.9 g start, 60 days)|FISH_0017 In flow-through tanks, male Nile tilapia (14.9 g start, 60 days)]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0018 In a tilapia and lettuce aquaponic system (56 days), monosex Nile|FISH_0018 In a tilapia and lettuce aquaponic system (56 days), monosex Nile]] (provisional)
@@ -89,7 +89,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (provisional)
+- [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
 
 ## Related Notes
 

@@ -4,17 +4,17 @@ domain: "economics"
 topic: "Costs and Economics"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "love_2015_commercial_aquaponics_survey"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - economics
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/farm-economics-evidence
 ---
@@ -22,8 +22,6 @@ tags:
 # GM_0003
 
 > In the Love et al. 2015 international survey of aquaponics respondents who sold products or services, 31% reported that their operation was profitable in the previous 12 months and 55% expected to be profitable in the next 12 months; it adds the headline share to UE_0009, which records the factors linked to profit.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 018 A3: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

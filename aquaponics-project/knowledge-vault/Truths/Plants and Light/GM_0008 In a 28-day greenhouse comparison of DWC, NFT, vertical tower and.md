@@ -4,17 +4,17 @@ domain: "system_comparison"
 topic: "Plants and Light"
 type: "comparison"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "hortsci_2025_60_601_arugula_lettuce"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_comparison
-  - candidate
+  - accepted
   - topic/plants-light
   - topic/components-design
   - concept/growing-methods
@@ -24,8 +24,6 @@ tags:
 # GM_0008
 
 > In a 28-day greenhouse comparison of DWC, NFT, vertical tower and aeroponic systems, lettuce grew best in DWC or NFT (fresh biomass 30% higher in DWC than the vertical tower), while arugula grew best in aeroponics (fresh biomass 48% higher in the recirculating systems than DWC); the DWC system's 200 W continuous air pump drove its energy penalty against 36-48 W pumps for the others.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 018 A8: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

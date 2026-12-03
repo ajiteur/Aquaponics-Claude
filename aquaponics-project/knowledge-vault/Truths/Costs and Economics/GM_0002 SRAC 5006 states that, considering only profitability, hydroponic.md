@@ -4,17 +4,17 @@ domain: "economics"
 topic: "Costs and Economics"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "engle_2015_srac_5006"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - economics
-  - candidate
+  - accepted
   - topic/costs-economics
   - topic/system-basics
   - concept/farm-economics-evidence
@@ -25,8 +25,6 @@ tags:
 # GM_0002
 
 > SRAC 5006 states that, considering only profitability, hydroponic production of vegetables may be more profitable than aquaponics, and that labour was 46% of total operating costs (40% of total annual costs) in the one study based on commercial operations (Tokunaga et al. 2015); it complements UE_0010, which records that the fish portion was often not profitable.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 018 A2: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

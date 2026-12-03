@@ -1,6 +1,6 @@
 # Approval Batches 016 to 018 (one reply)
 
-Open. Ajit asked to merge everything at once (2026-12-02), so the three open batches are answered together. Reply "approve batches 016 to 018 as recommended", or name the items you want changed (for example "017 A2: no"). The full tables, with sources and reasons, stay in each batch note. Rule used throughout: accept or approve only corroborated Tier 1 or 2 items with medium or high confidence; low-confidence values may be used when labelled and run as ranges (Ajit, 2026-12-01).
+Approved as recommended by Ajit on 2026-12-03 (00:08 Europe/Amsterdam, "approve batches 016 to 018 as recommended"), after he merged the combined PR #71. Ajit asked to merge everything at once (2026-12-02), so the three batches were answered together. The full tables, with sources and reasons, stay in each batch note. Rule used throughout: accept or approve only corroborated Tier 1 or 2 items with medium or high confidence; low-confidence values may be used when labelled and run as ranges (Ajit, 2026-12-01).
 
 Everything below arrives in one combined PR (PRs #67, #69, #70 and #68). Cost and break-even figures are scenario estimates, not validated.
 

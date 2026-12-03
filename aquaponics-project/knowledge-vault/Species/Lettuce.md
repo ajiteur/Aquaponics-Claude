@@ -37,7 +37,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
-- [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (provisional)
+- [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
 - [[Truths/Plants and Light/OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C|OWQ_0040 In tropical greenhouses (Singapore), cooling lettuce roots to 20-24 C]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air|OWQ_0041 In an LED plant factory with NFT, warming the water 3 C above air]] (provisional)
@@ -50,7 +50,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (provisional)
+- [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (accepted, approved)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 

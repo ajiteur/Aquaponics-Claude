@@ -4,17 +4,17 @@ domain: "system_design"
 topic: "System Basics"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "kloas_2015_aei_7_179"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_design
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/components-design
   - concept/growing-methods
@@ -24,8 +24,6 @@ tags:
 # GM_0004
 
 > Decoupled (double-recirculation) aquaponics runs a fish RAS and a hydroponic loop connected by a one-way valve, so each loop holds its own water quality; a tilapia-tomato prototype gave tilapia productivity similar to a single RAS and tomato production with the potential for efficiency similar to conventional hydroponics, and water use was cut by condensing plant transpiration back into the RAS.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 018 A4: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

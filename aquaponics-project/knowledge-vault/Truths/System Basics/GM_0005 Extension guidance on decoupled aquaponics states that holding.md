@@ -4,17 +4,17 @@ domain: "system_design"
 topic: "System Basics"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "nmsu_h173_2019"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_design
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/components-design
   - concept/growing-methods
@@ -23,8 +23,6 @@ tags:
 # GM_0005
 
 > Extension guidance on decoupled aquaponics states that holding optimal water quality for fish, bacteria and plants in one loop is not possible, that decoupling allows separate pH and nutrients, independent shutdown and disinfection of the plant loop, and pairing cold-water fish with warm-water crops, but that decoupled systems need greater capital investment, space, technical expertise and management, and that single-loop systems are probably more appropriate at small scale.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 018 A5: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -29,8 +29,8 @@ is found or Ajit closes it.
 | [[#UQ-018]] | model_added_candidate | high | ph drift without alkalinity buffer |
 | [[#UQ-019]] | open | high | alkalinity return terms default |
 | [[#UQ-020]] | model_changed_candidate | medium | tilapia fcr depends on ration |
-| [[#UQ-021]] | resolved_pending_user_review | high | tilapia appetite in cool water |
-| [[#UQ-022]] | resolved_pending_user_review | medium | tilapia growth ignores stocking density and low do |
+| [[#UQ-021]] | resolved | high | tilapia appetite in cool water |
+| [[#UQ-022]] | resolved | medium | tilapia growth ignores stocking density and low do |
 | [[#UQ-023]] | open | medium | tilapia growth loss in small aquaponic units at low density |
 | [[#UQ-024]] | open | high | tilapia farm gate sale price unknown |
 
@@ -219,7 +219,7 @@ is found or Ajit closes it.
 ### UQ-021
 
 - Topic: tilapia appetite in cool water
-- Status: resolved_pending_user_review; priority: high
+- Status: resolved; priority: high
 - Issue: The model caps intake at the SRAC 282 high band x f_T (about 2.1 percent of body weight per day above 75 g at 22 C). Subramanian 2025 printed intake equal to feed offered at 22 C: 7.65 g/fish/day for the 60 g ration (about 9 percent of body weight at stocking, about 3 percent on average) with FCR 1.67. The model eats 61 percent of that and underpredicts gain by 37 percent; with no cap it is within 3 percent.
 - Why unresolved: Sources disagree on appetite at 20 to 24 C. Lower: Santos 2013 growth rate 0.67 of optimum at 22 C (used as f_T), FAO W5268E anabolism scalar 0.27 at 22.4 C, Workagegn 2014. Higher: Mirea 2013 (growth not significantly lower at 20 and 24 C), Subramanian 2025. No source measures satiation intake by temperature for Nile tilapia above 30 g in tanks. Subramanian is low confidence (fetch summary, Table 5 vs Table 8 mismatch, stocking density mismatch).
 - Evidence still needed: A satiation-fed Nile tilapia trial at 20 to 26 C with printed feed intake (for example Azaza 2008 Tables, Mirea 2013 full text, Workagegn 2014 full report); the Subramanian PDF Tables 5 and 8 checked by hand.
@@ -228,7 +228,7 @@ is found or Ajit closes it.
 ### UQ-022
 
 - Topic: tilapia growth ignores stocking density and low do
-- Status: resolved_pending_user_review; priority: medium
+- Status: resolved; priority: medium
 - Issue: The fish model has no crowding or low-dissolved-oxygen growth penalty, so fish at 3.0 and 4.5 kg/m3 grow as fast as at 1.5 kg/m3. Hadjeb et al. 2026 (Algeria, NFT, 28 to 30 C) printed end weights of 57.2, 36.1 and 29.0 g and FCR 1.54, 2.40 and 5.20 at 1.5, 3.0 and 4.5 kg/m3 with DO 5.6, 4.7 and 3.95 mg/L; the model gives about 54 g and FCR 1.7 for all three (+49 and +86 percent on weight at the higher densities).
 - Why unresolved: One held-out source (Tier 2, read through a fetch extract). The trial cannot separate crowding from low DO, and a penalty needs a sourced DO or density growth response for Nile tilapia, not a fit to this trial.
 - Evidence still needed: A Tier 1 or 2 tilapia growth response to DO (for example mg/L thresholds from a controlled trial or a bioenergetic model) and, separately, to stocking density at adequate DO.
