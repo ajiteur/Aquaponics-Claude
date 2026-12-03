@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Approval Batch 022 approved
+
+- **Approve Batch 022 as recommended.** For scenario use: the no-fish hydroponic build (`system_type: hydroponic_no_fish`), the hydroponic/aquaponic yield ratio 1.21 (1.07-1.54, low confidence, same-yield case always shown), basil N 3.56-6.84 g per kg fresh, N use efficiency 0.5-1.0 (low confidence), the 9.25 kg salts per kg N recipe, and five fertiliser salt prices (India calcium nitrate, potassium nitrate, MKP, magnesium sulphate; NL calcium nitrate; three low confidence) with India fertiliser GST recorded as 5%. HYN_0001-0003 stay candidates; GRADE certainty approved. Decided by Ajit (project chat, 04:42 Europe/Amsterdam); recorded by Claude.
+
 ## 2026-12-03: No-fish hydroponic baseline
 
 - **Cost the no-fish unit as the same build with the fish loop taken out**, not as a separate design: same grow unit, structure, site, prices and labour; no fish, feed, fish tank, settling tank or biofilter; raft air only; yield × the GM_0001 ratio; nutrients bought as salts. Why: the question is whether the fish loop pays for itself, so everything else must stay equal, and it works for any location and crop in the catalog. Proposed by Claude; follows Ajit's choice in Batch 018 B.

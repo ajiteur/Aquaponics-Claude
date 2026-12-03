@@ -1,6 +1,6 @@
 # Approval Batch 022
 
-Status: open. No-fish hydroponic baseline ("do the fish earn their keep?"), 2026-12-03. Summary: [[Learnings/Fish Loop Check|Fish Loop Check]]. Follows Ajit's choice in [[Project/Approvals/Approval Batch 018|Approval Batch 018]] (B).
+Status: approved as recommended by Ajit on 2026-12-03 (04:42 Europe/Amsterdam, "approve batch 022 as recommended"). Applied: the no-fish build, yield ratio, basil N, N use efficiency and salt recipe approved for scenario use (yield ratio and N use efficiency low confidence); five fertiliser salt prices approved for scenario use (three low confidence) with GST as recorded; HYN_0001-0003 stay candidates; GRADE certainty approved. No-fish hydroponic baseline ("do the fish earn their keep?"), 2026-12-03. Summary: [[Learnings/Fish Loop Check|Fish Loop Check]]. Follows Ajit's choice in [[Project/Approvals/Approval Batch 018|Approval Batch 018]] (B).
 
 Answer with one line, for example "approve batch 022 as recommended", or name the items you want changed.
 
