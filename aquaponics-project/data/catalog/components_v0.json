@@ -1427,8 +1427,14 @@
       },
       "used_by": "src/water_balance.py evaporation term",
       "status": "candidate",
-      "approval_status": "pending_ajit_approval",
-      "approval_batch": "batch_030"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_030",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 030 A3: fish_side_evaporation_fraction_per_day for scenario use",
+        "record": "Approval Batch 030, approved as recommended (project chat 2026-12-04 00:37 Europe/Amsterdam)"
+      }
     },
     "sludge_water_l_per_kg_feed": {
       "low": 34.2,
@@ -1452,8 +1458,14 @@
       },
       "used_by": "src/water_balance.py sludge term",
       "status": "candidate",
-      "approval_status": "pending_ajit_approval",
-      "approval_batch": "batch_030"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_030",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 030 A4: sludge_water_l_per_kg_feed for scenario use",
+        "record": "Approval Batch 030, approved as recommended (project chat 2026-12-04 00:37 Europe/Amsterdam)"
+      }
     },
     "hydroponic_flush_fraction_of_transpiration": {
       "low": 0.1,
@@ -1477,8 +1489,14 @@
       },
       "used_by": "src/water_balance.py flush term",
       "status": "candidate",
-      "approval_status": "pending_ajit_approval",
-      "approval_batch": "batch_030"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_030",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 030 A5: hydroponic_flush_fraction_of_transpiration for scenario use",
+        "record": "Approval Batch 030, approved as recommended (project chat 2026-12-04 00:37 Europe/Amsterdam)"
+      }
     },
     "deliberate_exchange_fraction_per_day": {
       "low": 0.0,
@@ -1498,8 +1516,14 @@
       },
       "used_by": "src/water_balance.py exchange term",
       "status": "candidate",
-      "approval_status": "pending_ajit_approval",
-      "approval_batch": "batch_030"
+      "approval_status": "approved_as_design_choice",
+      "approval_batch": "batch_030",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 030 A6: deliberate_exchange_fraction_per_day for scenario use",
+        "record": "Approval Batch 030, approved as recommended (project chat 2026-12-04 00:37 Europe/Amsterdam)"
+      }
     },
     "greenhouse_et0_fraction_of_outdoor": {
       "low": 0.6,
