@@ -24,7 +24,7 @@ graph. Search an id (for example with Ctrl+O) to open the truth.
 | `barbosa_2015_ijerph_12_6879` | tier_1 | peer_reviewed_journal | `WAT_0009` | `WAT_0008`, `WAT_0010`, `WAT_0011` |
 | `bis_is_10500_2012` | tier_1 | official_standard | `PHB_0010` |  |
 | `blasco_2020_jeb_218602` | tier_1 | peer_reviewed_journal | `OWQ_0035` |  |
-| `calone_2019_stoten_catfish_lettuce` | tier_1 | peer_reviewed_journal | `WAT_0007`, `WAT_0008` | `WAT_0003`, `WAT_0009`, `WAT_0012`, `WAT_0013` |
+| `calone_2019_stoten_catfish_lettuce` | tier_1 | peer_reviewed_journal | `WAT_0007`, `WAT_0008`, `WAT_0015` | `WAT_0003`, `WAT_0009`, `WAT_0012`, `WAT_0013` |
 | `cbi_2024_fresh_culinary_herbs` | tier_1 | institutional_report | `UE_0006`, `UE_0007` |  |
 | `choong_2016_front_physiol_7_405` | tier_1 | peer_reviewed_journal | `OPG_0008`, `OWQ_0040` | `OWQ_0041` |
 | `delaide_2016_water_8_467` | tier_1 | peer_reviewed_article | `DEC_0002` |  |
@@ -44,7 +44,7 @@ graph. Search an id (for example with Ctrl+O) to open the truth.
 | `hayashi_2024_front_plant_sci_1352331` | tier_1 | peer_reviewed_journal | `OWQ_0041` |  |
 | `heidemann_bailey_2015_uvi_economics` | tier_1 | institutional_report | `CD_0005`, `CD_0006`, `UE_0003` | `CD_0003`, `UE_0002` |
 | `hortsci_2025_60_601_arugula_lettuce` | tier_1 | peer_reviewed_article | `GM_0008` |  |
-| `howell_askarian_2026_faquc_1914289` | tier_1 | peer_reviewed_journal | `WAT_0004` |  |
+| `howell_askarian_2026_faquc_1914289` | tier_1 | peer_reviewed_journal | `WAT_0004` | `WAT_0015` |
 | `huntenburg_2026_jhsb_101_778` | tier_1 | peer_reviewed_journal | `OWQ_0005` |  |
 | `hutchinson_2025_fpls_16_1469430` | tier_1 | peer_reviewed_article | `GM_0009` | `GM_0008` |
 | `hutchinson_2025_hortscience_18391` | tier_1 | peer_reviewed_journal | `OWQ_0049` |  |
@@ -106,7 +106,7 @@ graph. Search an id (for example with Ctrl+O) to open the truth.
 | `wur_aquaponics_basics` | tier_1 | peer_reviewed_article | `CORE_0012`, `WARN_0001` |  |
 | `wur_energiemonitor_2024` | tier_1 | official_statistics | `UE_0011` |  |
 | `yanbo_2006_fpb_32_49` | tier_1 | peer_reviewed_journal | `OWQ_0027` | `OPG_0004` |
-| `zhu_2024_rcr_208_107716` | tier_1 | peer_reviewed_journal | `WAT_0001`, `WAT_0002`, `WAT_0003` | `WAT_0004`, `WAT_0006`, `WAT_0007` |
+| `zhu_2024_rcr_208_107716` | tier_1 | peer_reviewed_journal | `WAT_0001`, `WAT_0002`, `WAT_0003`, `WAT_0016` | `WAT_0004`, `WAT_0006`, `WAT_0007` |
 | `zou_2016_bioresource_technology_210_81` | tier_1 | peer_reviewed_journal | `PHB_0007` |  |
 | `abd_el_hack_2022_ijb` | tier_2, tier_3 | peer_reviewed_journal, peer_reviewed_review_citing_extension | `OPG_0003`, `VR3_0008` |  |
 | `anderson_goldstein_timmons_2019` | tier_2 | peer_reviewed_journal | `NITR_0016` |  |

@@ -26,7 +26,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
 - [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (14 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (6 truths)
-- [[Concepts/Suspended Solids|Suspended Solids]] (4 truths)
+- [[Concepts/Suspended Solids|Suspended Solids]] (5 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
 - [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (8 truths)
 
@@ -75,7 +75,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (7 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (25 truths)
-- [[Concepts/Water Use per kg|Water Use per kg]] (14 truths)
+- [[Concepts/Water Use per kg|Water Use per kg]] (16 truths)
 
 ## Related Notes
 

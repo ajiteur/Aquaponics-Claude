@@ -53,6 +53,7 @@ DEFAULT_LOCATIONS = PROJECT_ROOT / "data" / "scenarios" / "unit_configuration_ca
 CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
 HEAT_DEMAND_SCRIPT = PROJECT_ROOT / "src" / "heat_demand.py"
 OXYGEN_SCRIPT = PROJECT_ROOT / "src" / "oxygen_aeration.py"
+WATER_BALANCE_SCRIPT = PROJECT_ROOT / "src" / "water_balance.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -228,6 +229,16 @@ class Catalog:
 #   oxygen_balance       oxygen demand from feed and aeration kWh from src/oxygen_aeration.py;
 #                        reported beside the aeration parts, or used for their electricity
 #                        when apply_to_aeration_energy is true
+
+def water_line(s: dict, fmt) -> str:
+    w = s.get("water_balance") or {}
+    t = w.get("terms_l_per_day") or {}
+    return (f"    water {fmt(w.get('total_l_per_day'), 0)} L/day ({fmt((w.get('fraction_of_system_volume_per_day') or 0) * 100, 2)}%"
+            f" of system water): transpiration {fmt(t.get('transpiration_l'), 0)}, evaporation {fmt(t.get('evaporation_l'), 0)},"
+            f" sludge {fmt(t.get('sludge_l'), 0)}, flush {fmt(t.get('flush_l'), 0)}, exchange {fmt(t.get('exchange_l'), 0)}"
+            f" | L/kg plant {fmt(w.get('l_per_kg_plant'), 0)}, fish {fmt(w.get('l_per_kg_fish'), 0)},"
+            f" both {fmt(w.get('l_per_kg_plant_and_fish'), 0)} (shared water: do not add)")
+
 
 def load_module(path: Path, name: str):
     spec = importlib.util.spec_from_file_location(name, path)
@@ -606,6 +617,25 @@ def is_decoupled(build: dict) -> bool:
     return build.get("system_type", "aquaponic") == "decoupled"
 
 
+def water_balance(catalog: Catalog, build: dict, plant: dict, case: str, gaps: set, plant_kg_yr, fish_kg_yr,
+                  feed_kg_day, system_water_m3, fish_side_parts: list) -> dict:
+    """Make-up water by cause (src/water_balance.py). Flush water only where plants get a hydroponic solution."""
+    wb = load_module(WATER_BALANCE_SCRIPT, "water_balance")
+    et = species_value(plant, "evapotranspiration_l_per_kg_fresh", case, build, "plant")
+    if et is None:
+        gaps.add(f"water balance: evapotranspiration per kg fresh for {build['plant']} (species sizing)")
+    flush = rule_value(catalog, build, "hydroponic_flush_fraction_of_transpiration", case) \
+        if is_hydroponic(build) or is_decoupled(build) else 0.0
+    return wb.daily_water_balance(
+        plant_kg_yr=plant_kg_yr, fish_kg_yr=fish_kg_yr, feed_kg_day=feed_kg_day, system_water_m3=system_water_m3,
+        fish_side_water_m3=sum(p for p in fish_side_parts if p),
+        et_l_per_kg_fresh=et,
+        evaporation_fraction_per_day=rule_value(catalog, build, "fish_side_evaporation_fraction_per_day", case),
+        sludge_l_per_kg_feed=rule_value(catalog, build, "sludge_water_l_per_kg_feed", case),
+        flush_fraction=flush or 0.0,
+        exchange_fraction_per_day=rule_value(catalog, build, "deliberate_exchange_fraction_per_day", case) or 0.0)
+
+
 def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict | None = None) -> dict:
     arch = build["grow_architecture"]
     plant = catalog.plants[build["plant"]]
@@ -756,6 +786,15 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         system_water_m3 = sum(p for p in parts if p) if hydro_m3 else None
         makeup_m3_yr = system_water_m3 * makeup * 365 if system_water_m3 is not None and makeup is not None else None
 
+    makeup_rule_m3_yr = makeup_m3_yr
+    water = water_balance(catalog, build, plant, case, gaps, area * yld if yld else None, fish_kg_yr, feed_kg_day,
+                          system_water_m3, [tank_m3, clarifier_m3, biofilter_m3])
+    if water["total_m3_per_yr"] is not None:
+        makeup_m3_yr = water["total_m3_per_yr"]
+    else:
+        gaps.add("water balance: missing " + ", ".join(water["missing_terms"])
+                 + " (make-up water falls back to the makeup_water_fraction_per_day rule)")
+
     plants_m2 = species_value(plant, "planting_density_plants_per_m2", case, build, "plant")
     heads = species_value(plant, "heads_per_m2_yr", case, build, "plant")
     if heads is not None:
@@ -787,6 +826,8 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         "air_flow_lpm": air_lpm,
         "system_water_m3": system_water_m3,
         "makeup_water_m3_yr": makeup_m3_yr,
+        "makeup_water_rule_m3_yr": makeup_rule_m3_yr,
+        "water_balance": water,
         "plant_kg_yr": area * yld if yld else None,
         "plant_yield_basis": yield_basis if yld else None,
         "plants_started_per_yr": plants_yr,
@@ -1255,7 +1296,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     ]
     return {
         "case": case,
-        "sizing": {k: (r(v, 3) if not isinstance(v, str) else v) for k, v in drivers.items()},
+        "sizing": {k: (r(v, 3) if isinstance(v, (int, float)) or v is None else v) for k, v in drivers.items()},
         "components": lines,
         "running": running,
         "labour": labour,
@@ -1558,6 +1599,7 @@ def summary_lines(result: dict) -> list[str]:
         f" | feed {fmt(s['feed_kg_yr'], 0)} kg/yr ({fmt(s['feed_kg_day'], 2)} kg/day)",
         f"    fish tanks {fmt(s['fish_tank_volume_m3'], 1)} m3 | system water {fmt(s['system_water_m3'], 1)} m3"
         f" | make-up water {fmt(s['makeup_water_m3_yr'], 0)} m3/yr | electricity {fmt(mid['electricity_kwh_yr'], 0)} kWh/yr",
+        water_line(s, fmt),
         f"    pump flow {fmt(s['recirculation_flow_lph'], 0)} L/h | air {fmt(s['air_flow_lpm'], 0)} L/min"
         f" | fingerlings {fmt(s['fingerlings_per_yr'], 0)}/yr | plant starts {fmt(s['plants_started_per_yr'], 0)}/yr",
         "",

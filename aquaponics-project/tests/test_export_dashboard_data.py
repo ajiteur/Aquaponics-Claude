@@ -61,7 +61,7 @@ class BuildDashboardTests(unittest.TestCase):
     def test_basil_day_28_trust_counts(self):
         day28 = self.dash["scenarios"][0]["snapshots"][27]
         self.assertEqual(day28["day"], 28)
-        self.assertEqual(day28["trust_summary"]["counts"]["modelled"], 17)
+        self.assertEqual(day28["trust_summary"]["counts"]["modelled"], 23)  # 17 + 6 water use readings
 
     def test_label_and_no_saleable_mass(self):
         self.assertEqual(self.dash["estimate_status"], "scenario_estimate")

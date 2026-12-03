@@ -19,6 +19,29 @@ The carbonate buffer model now replaces each day's alkalinity loss in full and c
 
 Meaning: the base dose no longer hides an ammonia rise at real feed rates. The cost of base is now set by UQ-019, not by a cap.
 
+## 2026-12-03: Water balance in the configurator and the farm day snapshot (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/components-design #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands
+
+Make-up water now comes from a water balance (`src/water_balance.py`, candidate, [[Project/Approvals/Approval Batch 030|Approval Batch 030]]), not from 1.5 % of system water. Terms: transpiration (crop kg × L/kg fresh), fish-side evaporation, sludge water (feed × L/kg feed), hydroponic flush (no-fish unit and decoupled plant loop) and deliberate exchange (0 by default). Runs: `run.bat decoupled_basil_karnataka`, `fish_loop_basil_nl`, `configure_*`.
+
+| Unit (basil, 100 m², mid) | L/day | Sludge share | L/kg basil | L/kg fish | L/kg both |
+|---|---:|---:|---:|---:|---:|
+| Coupled, Karnataka | 550 | 62 % | 83 | 114 | 48 |
+| Decoupled, Karnataka | 612 | about 56 % | 76 | 126 | 48 |
+| No fish, Karnataka | 244 | 0 | 30 | — | 30 |
+| Coupled, NL | 462 | 74 % | 135 | 95 | 56 |
+| Coupled lettuce, Karnataka | 569 | 60 % | 44 | 117 | 32 |
+
+- **Sludge water is the biggest term** where fish are fed at the UVI ratio (80 g/m²/day). This matches Zhu 2024, where sludge was 40-48 % of the loss (WAT_0002). It rests on one pilot with a drum filter (low confidence).
+- **The total is 1.0-1.2 % of system water a day,** under the old 1.5 % rule. The UVI-like check gives 0.8-1.4 %/day across cases, against the measured 1-1.5 %. The model has no tropical evaporation yet.
+- **Water now follows the crop.** The NL unit buys less water than Karnataka because it grows less basil. Its L/kg is higher because the sludge water stays the same.
+- **The no-fish unit uses about 30 L/kg basil,** close to published hydroponic figures for lettuce (10-21 L/kg). The coupled unit is 2-3 times higher per kg of basil, mostly because of sludge water.
+- **Cost moved very little.** Karnataka coupled basil is ₹158.19/kg mid. The Swap Trade-offs base moved from ₹11.68 to ₹11.65/kg. Water is a small cost line.
+- **Daily snapshot:** the basil fixture buys about 34 L/day, the lettuce fixture 41 L/day and the decoupled fixture 37 L/day. The scenario top-up input is 25 L/day.
+
+Not counted: transport, own labour, land, packaging.
+
 ## 2026-12-03: Water use per kg from the configurator (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/components-design #species/basil #species/tilapia #market/india #market/netherlands

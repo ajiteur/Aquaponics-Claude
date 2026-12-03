@@ -88,14 +88,21 @@ def pair(base: dict, view: str, hydro_patch: dict | None = None,
     return (cs.build_result(aq, run_simulation=False, **kw), cs.build_result(hy, run_simulation=False, **kw))
 
 
+def water_row(w: dict | None) -> dict:
+    """Water bought: L/day and L/kg (per kg plant and per kg fish each count all the water; never add them)."""
+    w = w or {}
+    return {k: w.get(k) for k in ("total_l_per_day", "l_per_kg_plant", "l_per_kg_fish", "l_per_kg_plant_and_fish")}
+
+
 def case_row(aq: dict, hy: dict, prices: list[dict]) -> dict:
     s_aq, s_hy = aq["sizing"], hy["sizing"]
     return {
         "aquaponic": {"annual_cost": aq["annual_cost_counted"], "plant_kg_yr": r(s_aq.get("plant_kg_yr"), 0),
-                      "fish_kg_yr": r(s_aq.get("fish_kg_yr"), 0), "cost_per_kg_plant": aq["cost_per_kg_plant"]},
+                      "fish_kg_yr": r(s_aq.get("fish_kg_yr"), 0), "cost_per_kg_plant": aq["cost_per_kg_plant"],
+                      "water": water_row(s_aq.get("water_balance"))},
         "no_fish": {"annual_cost": hy["annual_cost_counted"], "plant_kg_yr": r(s_hy.get("plant_kg_yr"), 0),
                     "cost_per_kg_plant": hy["cost_per_kg_plant"], "yield_ratio": s_hy.get("hydroponic_yield_ratio"),
-                    "nutrient_n_kg_yr": r(s_hy.get("nutrient_n_kg_yr"), 1)},
+                    "nutrient_n_kg_yr": r(s_hy.get("nutrient_n_kg_yr"), 1), "water": water_row(s_hy.get("water_balance"))},
         "break_even_fish_price": {p["label"]: r(break_even_fish_price(aq, hy, p["value"]), 1) for p in prices},
     }
 
@@ -207,6 +214,9 @@ def summary_lines(res: dict) -> list[str]:
         lines.append(f"    {label}  cost/yr {' / '.join(fmt(m[c][side]['annual_cost'], 0) for c in CASES)}"
                      f" | plant kg/yr {' / '.join(fmt(m[c][side]['plant_kg_yr'], 0) for c in CASES)}"
                      f" | cost/kg plant {' / '.join(fmt(m[c][side]['cost_per_kg_plant'], 2) for c in CASES)}")
+        lines.append(f"               water L/day {' / '.join(fmt(m[c][side]['water']['total_l_per_day'], 0) for c in CASES)}"
+                     f" | L/kg plant {' / '.join(fmt(m[c][side]['water']['l_per_kg_plant'], 0) for c in CASES)}"
+                     f" | L/kg both {' / '.join(fmt(m[c][side]['water']['l_per_kg_plant_and_fish'], 0) for c in CASES)}")
     lines.append(f"    fish sold by the aquaponic unit: {' / '.join(fmt(m[c]['aquaponic']['fish_kg_yr'], 0) for c in CASES)} kg/yr;"
                  f" nutrient N bought by the no-fish unit: {' / '.join(fmt(m[c]['no_fish']['nutrient_n_kg_yr'], 1) for c in CASES)} kg/yr;"
                  f" yield ratio {' / '.join(fmt(m[c]['no_fish']['yield_ratio'], 2) for c in CASES)}")

@@ -41,7 +41,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012]]: Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L.
 
-## Also relevant here (40)
+## Also relevant here (41)
 
 Filed under another topic, but tagged with this one too.
 
@@ -85,6 +85,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/pH and Alkalinity/PHB_0015 Carbon dioxide and pH cycle daily in fish ponds in daylight|PHB_0015]]: Carbon dioxide and pH cycle daily in fish ponds: in daylight photosynthesis lowers CO2 and raises pH, at night respiration raises CO2 and lowers pH; the pH of well-buffered pond water normally fluctuates between 6.5 and 9, and a desirable total alkalinity for fish culture is 75-200 mg/L as CaCO3.
 - [[Truths/pH and Alkalinity/PHB_0016 The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan;|PHB_0016]]: The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan; WATEQ4F -1.468), and the 2023 global mean atmospheric CO2 was 419.31 ppm (NOAA GML); together they give about 0.62 mg/L dissolved CO2 in water at equilibrium with outdoor air at 1 atm and 25 C.
 - [[Truths/Components and Design/WAT_0002 In the same comparison, fish sludge was the largest single water loss|WAT_0002]]: In the same comparison, fish sludge was the largest single water loss: 48% of the refill water in coupled aquaponics and 40% in decoupled aquaponics (where wastewater discharge was another 21%); the drum filter discharged 56-64 L/day of sludge water, 3-4.5% of the RAS-unit volume per day. With sludge water returned through an anaerobic digester, plant evapotranspiration became the main loss (77%).
+- [[Truths/Components and Design/WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg|WAT_0016]]: In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg/m3, a daily water exchange rate of 154 L/kg feed (about 13.5% of the system volume per day) was required, and the drum filter discharged sludge water equal to 3-4.5% of the RAS-unit volume per day.
 
 ## Related Notes
 

@@ -15,6 +15,14 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Keep a dose limit only as an optional operator input.** Why: a real limit (dosing-pump size, base tank) belongs to the site, not to the model. Proposed by Claude.
 - **Raise the catalog pH base high end from 168 to 210 g per kg feed, as a candidate.** Why: the 168 was measured while the cap bound. Proposed by Claude; pending Batch 028.
 
+## 2026-12-03: Water balance build
+
+- **Approve Batch 029 as recommended, then build the water balance as one PR.** Decided by Ajit ("approve batches 028 and 029 as recommended", project chat, 2026-12-04 00:00 Europe/Amsterdam). B1: build. B2: show water per kg plant, per kg fish and per kg of both, never added.
+- **Replace the 1.5 % make-up rule with a five-term balance in the configurator; keep the rule as a fallback and cross-check.** Why: water must follow crop, feed and design, not tank size. Proposed by Claude; values in [[Project/Approvals/Approval Batch 030|Approval Batch 030]].
+- **Leave out open-water evaporation from raft troughs.** Why: rafts cover the water, and no sourced rate exists. Proposed by Claude.
+- **Do not make evaporation or transpiration depend on climate yet.** Why: no sourced rate per unit of radiation or air dryness. This is a known gap. Proposed by Claude.
+- **Do not change `src/simulate_day.py`.** The snapshot derives daily water use from the day state. Proposed by Claude.
+
 ## 2026-12-03: Water use per kg, research first
 
 - **Track water use (litres per day and per kg) as a key metric, to compare with other growing methods.** Asked for by Ajit (thread "Track water use per kg against other methods", 2026-12-03).

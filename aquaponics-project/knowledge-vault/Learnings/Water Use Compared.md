@@ -21,7 +21,7 @@ Evidence: `data/sources/research_reports/markdown/Aquaponics water use per kg co
 | Danish trout farms (partial recirculation) | — | — | up to 3,600 | [[Truths/Fish Growth and Feed/WAT_0013 Danish model-type III recirculating trout farms use a maximum of|WAT_0013]] | Read from a summary |
 | Extensive pond | — | — | up to 45,000 | [[Truths/Fish Growth and Feed/WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of|WAT_0007]] | Cited value |
 
-**Our model today (scenario estimate, not validated):** 59-104 L/kg basil in Karnataka and 115-200 L/kg in the Netherlands. See the [[Learnings/Simulation Findings Log|Simulation Findings Log]], 2026-12-03.
+**Our model (scenario estimate, not validated), with the water balance (Batch 030):** coupled basil 83 L/kg in Karnataka and 135 L/kg in the Netherlands (48 and 56 L/kg of basil and fish together). Decoupled 76 L/kg. No-fish 30 L/kg. Before the balance, the 1.5 % rule gave 59-104 and 115-200 L/kg. See the [[Learnings/Simulation Findings Log|Simulation Findings Log]], 2026-12-03.
 
 **Allocation warning:** one volume of water grows both fish and plants. Show water per kg of plant, per kg of fish and per kg of both. Do not add them.
 
@@ -32,10 +32,10 @@ Evidence: `data/sources/research_reports/markdown/Aquaponics water use per kg co
 - **When nothing is drained, plant transpiration is 77-87 % of the loss** ([[Truths/Plants and Light/WAT_0004 In an indoor bench-scale koi-basil deep water culture system with no|WAT_0004]], [[Truths/Components and Design/WAT_0002 In the same comparison, fish sludge was the largest single water loss|WAT_0002]]). Evaporation from open water makes up the rest.
 - **Aquaponics and hydroponics use the same water per plant.** Aquaponics uses about 20 % more per kg because its yield is lower ([[Truths/Plants and Light/WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use|WAT_0008]]).
 
-## What it changes (proposed, not applied)
+## What it changes
 
-1. The model's 1.5 % rule gives about the right total, but water follows tank volume, not crop or climate.
-2. Proposed next step: a water balance with four terms (transpiration, evaporation, sludge, exchange), and L/kg in the configurator, the farm day snapshot and the dashboard. Waiting for Ajit's decision in Batch 029.
+1. Built 2026-12-03 (candidate, [[Project/Approvals/Approval Batch 030|Approval Batch 030]]): make-up water is a balance of transpiration, fish-side evaporation, sludge water, hydroponic flush and exchange (`src/water_balance.py`). The configurator, the fish-loop and decoupled checks show L/day and L/kg. The farm day snapshot and the dashboard show litres per day by cause.
+2. Still open: evaporation and transpiration do not change with climate yet.
 
 ## Gaps
 
