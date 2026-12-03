@@ -4,17 +4,17 @@ domain: "system_comparison"
 topic: "System Basics"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "zhu_2024_rcr_208_107716"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - system_comparison
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/components-design
   - concept/water-use
@@ -26,8 +26,6 @@ tags:
 # WAT_0001
 
 > In a 3-month comparison of three tilapia-lettuce aquaponic systems, refill water was 30 ± 3 L/kg lettuce (113 L/day, 2.1% of system volume per day) for coupled aquaponics, 38 ± 4 L/kg lettuce (152 ± 13 L/day, 2.8%/day) for decoupled aquaponics, and 14 ± 2 L/kg lettuce (57 ± 5 L/day, 1.1%/day) for coupled aquaponics with an anaerobic digester that returns the sludge water.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 029 A1: accept WAT_0001
+- Record: Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)
 
 ## Contributes to
 

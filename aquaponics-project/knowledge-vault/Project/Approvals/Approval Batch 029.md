@@ -1,6 +1,6 @@
 # Approval Batch 029
 
-Status: open. Opened 2026-12-03 with the water use research (thread "Track water use per kg against other methods"). 14 candidate truths, WAT_0001 to WAT_0014. Rule used for the recommendations: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence. Keep the rest as candidates. Nothing here changes the simulation.
+Status: approved as recommended by Ajit on 2026-12-04 (00:00 Europe/Amsterdam, "approve batches 028 and 029 as recommended"), after he merged PR #99. Applied: WAT_0001, 0007, 0008, 0009, 0010 and 0014 accepted; the other 8 stay candidates; certainty approved for all 14 (A15); concept Water Use per kg and prefix WAT approved (A16). B1: next, build the water balance as one PR. B2: show water per kg plant, per kg fish and per kg of both side by side; never add them. Opened 2026-12-03 with the water use research (thread "Track water use per kg against other methods"). 14 candidate truths, WAT_0001 to WAT_0014. Rule used for the recommendations: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence. Keep the rest as candidates. Nothing here changes the simulation.
 
 Evidence: `data/sources/research_reports/markdown/Aquaponics water use per kg compared.md`. Summary: [[Learnings/Water Use Compared|Water Use Compared]].
 

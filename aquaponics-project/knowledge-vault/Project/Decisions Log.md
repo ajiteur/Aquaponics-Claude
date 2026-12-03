@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Approval Batches 028 and 029 approved
+
+- **Approve Batches 028 and 029 as recommended.** Decided by Ajit ("approve batches 028 and 029 as recommended", project chat, 2026-12-04 00:00 Europe/Amsterdam), after he merged PR #99. The sourced base-dose rule replaces the 30 mg/L/day cap for scenario use. Six water-use truths are accepted. See [[Project/Approvals/Approval Batches 028 and 029 (one reply)|Approval Batches 028 and 029 (one reply)]].
+- **Build the water balance next, as one PR** (Batch 029 B1). Four terms: transpiration, evaporation, sludge and exchange, with climate as an input. Decided by Ajit.
+- **Show water per kg plant, per kg fish and per kg of both, side by side; never add them** (Batch 029 B2). Why: fish and plants share the same water. Decided by Ajit.
+
 ## 2026-12-03: Base-dose rule replaces the 30 mg/L/day cap
 
 - **Replace the unsourced 30 mg/L/day base-dose cap with a sourced dose rule.** Decided by Ajit ("1.", project chat, 2026-12-03, option 1 of the next-step plan); built by Claude.

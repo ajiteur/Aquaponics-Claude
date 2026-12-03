@@ -57,7 +57,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50|OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50]] (provisional)
 - [[Truths/Plants and Light/OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20|OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the]] (provisional)
-- [[Truths/Plants and Light/WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use|WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use]] (provisional)
+- [[Truths/Plants and Light/WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use|WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use]] (accepted, approved)
 - [[Truths/Plants and Light/WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants|WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
@@ -70,8 +70,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic|DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic]] (provisional)
 - [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (accepted, approved)
-- [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (provisional)
-- [[Truths/System Basics/WAT_0009 A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L per kg per y of|WAT_0009 A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L per kg per y of]] (provisional)
+- [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
+- [[Truths/System Basics/WAT_0009 A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L per kg per y of|WAT_0009 A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L per kg per y of]] (accepted, approved)
 - [[Truths/System Basics/WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with|WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

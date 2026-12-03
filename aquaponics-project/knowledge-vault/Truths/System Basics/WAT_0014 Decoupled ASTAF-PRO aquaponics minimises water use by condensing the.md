@@ -4,17 +4,17 @@ domain: "system_comparison"
 topic: "System Basics"
 type: "mechanism"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "kloas_2015_aei_7_179"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - system_comparison
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/energy-climate
   - concept/water-use
@@ -25,8 +25,6 @@ tags:
 # WAT_0014
 
 > Decoupled ASTAF-PRO aquaponics minimises water use by condensing the water that plants evapotranspire through air conditioning and returning it to the fish RAS.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 029 A14: accept WAT_0014
+- Record: Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)
 
 ## Contributes to
 
