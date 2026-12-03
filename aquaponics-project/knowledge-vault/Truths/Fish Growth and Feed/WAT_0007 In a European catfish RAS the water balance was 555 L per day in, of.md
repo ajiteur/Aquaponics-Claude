@@ -4,17 +4,17 @@ domain: "system_comparison"
 topic: "Fish Growth and Feed"
 type: "comparison"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "calone_2019_stoten_catfish_lettuce"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - system_comparison
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/system-basics
   - concept/water-use
@@ -25,8 +25,6 @@ tags:
 # WAT_0007
 
 > In a European catfish RAS the water balance was 555 L/day in, of which 32 L/day was lost by evaporation and 460 L/day was discarded; adding lettuce aquaponics could cut the input to the water lost by evaporation (about 50 L/day). Water use was 0.59 m3 per kg catfish, against 0.24 m3/kg reported for tilapia RAS, 0.5-0.7 m3/kg in super-intensive recirculation, about 1 m3/kg in RAS on average and up to 45 m3/kg in extensive ponds (Verdegem et al. 2006, cited).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 029 A7: accept WAT_0007
+- Record: Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)
 
 ## Contributes to
 

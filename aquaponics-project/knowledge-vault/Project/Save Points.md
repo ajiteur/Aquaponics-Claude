@@ -45,6 +45,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-018 (2026-12-04)
+
+- **Commit:** the merge of the Batch 028 and 029 records PR on `main`, after PR #99.
+- **What it holds:** the sourced base-dose rule in place of the unsourced 30 mg/L/day cap: replace the day's alkalinity loss in full and close a start-of-day gap over 3 days (Batch 028; catalog base high end 210 g per kg feed); water use per kg research with 14 truths, 6 accepted (Batch 029). 149 truths accepted, 153 candidates. 446 tests.
+- **Checks:** on the records PR head: 446 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** the water balance (next, Batch 029 B1), the number of days for "several" in the dose rule, the hydroponic yield gain in the daily model, plant-loop P, K and micronutrients, lettuce light and density response, the 24 °C air cliff in the lettuce profile, warm water lettuce in Karnataka, the nitrate threshold unit, India lettuce seed price, NL KOH price, UQ-024, UQ-023, UQ-017, UQ-019, UQ-020, Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-017 (2026-12-03)
 
 - **Commit:** the merge of the Batch 026 and 027 records PR on `main`, after PR #95.

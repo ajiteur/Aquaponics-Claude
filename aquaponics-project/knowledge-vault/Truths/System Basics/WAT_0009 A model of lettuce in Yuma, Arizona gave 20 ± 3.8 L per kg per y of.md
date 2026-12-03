@@ -4,17 +4,17 @@ domain: "system_comparison"
 topic: "System Basics"
 type: "comparison"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "barbosa_2015_ijerph_12_6879"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - system_comparison
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/plants-light
   - concept/water-use
@@ -25,8 +25,6 @@ tags:
 # WAT_0009
 
 > A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L/kg/y of water for a hydroponic greenhouse (NFT, plant evapotranspiration plus 10% for flushing) against 250 ± 25 L/kg/y for conventional flood-furrow field production (965 L/m2 per crop), 13 ± 2.7 times less water, with 41 ± 6.1 vs 3.9 ± 0.21 kg/m2/y yield and 82 ± 11 times more energy.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 029 A9: accept WAT_0009
+- Record: Approval Batches 028 and 029, approved as recommended (project chat 2026-12-04 00:00 Europe/Amsterdam)
 
 ## Contributes to
 

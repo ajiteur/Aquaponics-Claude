@@ -71,7 +71,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5|PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5]] (provisional)
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
 - [[Truths/Fish Growth and Feed/WAT_0003 Water use per kg of fish was about 267 L in coupled aquaponics, 322 L|WAT_0003 Water use per kg of fish was about 267 L in coupled aquaponics, 322 L]] (provisional)
-- [[Truths/Fish Growth and Feed/WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of|WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of]] (provisional)
+- [[Truths/Fish Growth and Feed/WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of|WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of]] (accepted, approved)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
@@ -107,8 +107,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
-- [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (provisional)
-- [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the]] (provisional)
+- [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
+- [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the]] (accepted, approved)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
