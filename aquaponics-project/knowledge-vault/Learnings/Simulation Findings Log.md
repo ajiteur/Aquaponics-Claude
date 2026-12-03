@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Daily pH swing in the daily simulation (scenario estimate, not validated)
+
+Tags: #topic/ph-alkalinity #topic/oxygen-water-quality #species/basil #species/tilapia
+
+The daily simulation now runs the candidate `diel_co2_ph_swing` model per loop each day, when the scenario turns it on (`water_chemistry.ph_swing`). The farm day snapshot shows the daily pH min and max, the swing, the CO2 peak per loop and an hourly pH band. Approvals in [[Project/Approvals/Approval Batch 025|Approval Batch 025]].
+
+- **Basil raft cycle with the pH buffer on (6 m³, 0.08-0.09 kg feed/day, fed 08:00-20:00, alkalinity 120, pH 6.9, 28 °C), 28 days:** pH stays at 6.887-6.914 each day. The swing is 0-0.027 pH (0 in the flat-feeding case). This is about 0.014 kg feed per m³ per day, much less than the UVI-like loop (0.17), so the small swing matches the earlier finding that swing grows with feed per m³.
+- **CO2 in that scenario is about 29.6 mg/L (peak about 29.7).** The scenario's start pair, pH 6.9 at alkalinity 120 mg/L, implies it. It is above the 20 mg/L guideline. This is context about the starter values, not a safety claim; the start pH and alkalinity are scenario inputs, not measurements.
+- **Decoupled:** the fed fish loop swings; the plant loop has no feed, so its pH is held at the scenario value. The daily pH buffer still gives plant nitrate-uptake alkalinity back to the one water body, which a real decoupled fish loop does not get (gap in Batch 025).
+- **Run time:** a 28-day snapshot still takes about 3 seconds.
+
 ## 2026-12-03: How much of a simulated day is modelled (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/nitrogen-cycle #topic/ph-alkalinity #topic/fish-growth-feed #species/basil #species/lettuce #species/tilapia

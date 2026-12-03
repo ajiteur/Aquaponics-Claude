@@ -28,6 +28,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 022|Approval Batch 022]]: approved as recommended by Ajit on 2026-12-03, no-fish hydroponic baseline: yield ratio, nutrient N, recipe, fertiliser salt prices (HYN_0001-0003)
 - [[Project/Approvals/Approval Batch 023|Approval Batch 023]]: approved as recommended by Ajit on 2026-12-03, decoupled aquaponics: build, yield, fertiliser saving, plant-loop pump (DEC_0001-0002)
 - [[Project/Approvals/Approval Batch 024|Approval Batch 024]]: approved as recommended by Ajit on 2026-12-03, daily pH swing per loop (PHB_0013-0016, model `diel_co2_ph_swing`)
+- [[Project/Approvals/Approval Batch 025|Approval Batch 025]]: open, daily pH swing wired into the daily simulation per loop (no new values)
 - [[Project/Approvals/Approval Batches 023 and 024 (one reply)|Approval Batches 023 and 024 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-03
 
 ## Related Notes

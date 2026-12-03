@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Daily pH swing wired into the daily simulation
+
+- **Connect the pH swing to the daily simulation, per loop, and show the pH min-max in the farm day snapshot.** Decided by Ajit (plan option 1, project chat, 2026-12-03); built by Claude.
+- **Make it opt-in per scenario (`water_chemistry.ph_swing`) and report-only.** Why: the daily balance stays the same, and old scenarios give the same results. A scenario without it shows the readings as "not modelled". Proposed by Claude.
+- **In a decoupled scenario, take the plant loop from scenario inputs and hold its pH.** Why: the daily model holds one water body, and the plant loop has no feed to make CO2. Building plant-loop chemistry is a separate step. Proposed by Claude; in [[Project/Approvals/Approval Batch 025|Approval Batch 025]].
+- **Add a top-level `hourly.pH_band` to the snapshot, and keep the version string.** Why: the contract changes the version only when a reading is removed or renamed. A dashboard can draw the hourly band. Proposed by Claude.
+
 ## 2026-12-03: Approval Batches 023 and 024 approved
 
 - **Approve Batches 023 and 024 as recommended, in one reply.** For scenario use: the decoupled build, its plant-loop yield (hydroponic ratio 1.21, equal yield always shown), fertiliser saving 0.628 (low confidence, 0 as a case) and plant-loop flow as a design choice; the daily pH swing model `diel_co2_ph_swing` (report-only, still a candidate) with feeding peak cases 1.0, 1.55 and 1.9, air-equilibrium CO2 about 0.62 mg/L, algal uptake 0 as a gap, and the CO2 stoichiometry. Accepted as truths: DEC_0001, PHB_0015, PHB_0016. DEC_0002, PHB_0013 and PHB_0014 stay candidates. GRADE certainty approved. Decided by Ajit (project chat, 17:05 Europe/Amsterdam); recorded by Claude.

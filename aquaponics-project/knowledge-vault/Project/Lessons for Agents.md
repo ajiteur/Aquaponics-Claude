@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-03: Test a new output with every optional model switched on
+
+- **What happened:** the farm day snapshot schema rejected the `base_dose_g_total` reading, which is an object. The snapshot tests passed anyway, and the bug showed only when the pH swing work ran a scenario with the pH buffer on.
+- **Why:** the tests ran only scenarios with the optional models off. No tracked scenario used the pH buffer.
+- **Fix:** when you add an output or a schema, run it on at least one scenario that turns on every optional model. Add that scenario to the test.
+- **Check:** the schema test validates the output of a scenario with the optional models on.
+
 ## 2026-12-03: Keep the JSON indent when a script rewrites a canon file
 
 - **What happened:** a script added four truths to `ph_buffer_facts.json` with a different indent. The diff showed about 1,700 changed lines for 200 new ones.
