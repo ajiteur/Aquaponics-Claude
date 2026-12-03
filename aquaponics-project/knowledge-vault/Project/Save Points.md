@@ -16,6 +16,19 @@ Every line must hold on `main` before a save point is tagged.
 8. **Labels:** every business output says "scenario estimate, not validated". No blocked claim is stated as fact.
 9. **Vault updated:** Status and Roadmap, Decisions Log, Simulation Findings Log, the [[Project/Feasibility Register|Feasibility Register]] and the [[Project/Simulation Progress Tracker|Simulation Progress Tracker]] reflect the merged work.
 10. **Logged and tagged:** an entry is added below, then an annotated tag `save-point-NNN` is pushed on the `main` commit.
+11. **Dashboard republished:** the [farm snapshot dashboard](https://claude.ai/artifact/9winETFYvRuTSquZjkkDxh) shows this save point. Follow the steps in "Republish the dashboard" below.
+
+## Republish the dashboard
+
+The [farm snapshot dashboard](https://claude.ai/artifact/9winETFYvRuTSquZjkkDxh) shows each simulated day with a trust mark on every value, and what changed since the last save point. It is private to Ajit. It does not update by itself. The Gatekeeper republishes it after each tag.
+
+1. Check out the tagged `main` commit. Fetch the tags (`git fetch --tags`).
+2. From `aquaponics-project`, run `python src/export_dashboard_data.py --label save-point-NNN --compare save-point-MMM`. MMM is the last save point before NNN.
+3. Read the artifact with the Artifact tool (`action: "read"`, `url`: the dashboard link).
+4. Publish `dashboard/farm_snapshot_dashboard.html` to the same `url`. Pass `files`: `{"farm_dashboard.json": "data/simulation/results/local_runs/dashboard/farm_dashboard.json"}`.
+5. Open the link. Check that the header names save-point-NNN and that the changes panel names save-point-MMM.
+
+Warning: publish with the dashboard `url`. A publish without it makes a second dashboard with a new link.
 
 ## PR review checks
 

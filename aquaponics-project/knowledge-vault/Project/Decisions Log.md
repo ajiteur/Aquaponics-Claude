@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Farm snapshot dashboard
+
+- **Show the farm day snapshot as a private dashboard artifact, with a day slider, the seven layers and a colour for each trust mark.** It also lists what changed since the last save point. Why: Ajit can see which values are modelled and which components arrive, and when. Asked by Ajit; plan approved by Ajit ("Do it in parallel"); built by Claude. Link: [farm snapshot dashboard](https://claude.ai/artifact/9winETFYvRuTSquZjkkDxh).
+- **Find changes from git, not from stored dashboard files.** `src/export_dashboard_data.py` reads the models, engine modules, truths and catalog at the earlier tag, and runs the scenarios there in a temporary worktree with today's snapshot mapping. Why: no extra files to commit, and every past save point can be compared. Proposed by Claude.
+- **Keep the export file local (`local_runs`, not tracked).** Why: about 640 KB per export, and it takes about 15 seconds to make again. Proposed by Claude.
+- **The Gatekeeper republishes the dashboard after each save-point tag.** The steps are in [[Project/Save Points|Save Points]]. Why: an artifact does not update by itself. Proposed by the coordinator, approved by Ajit with the plan.
+
 ## 2026-12-03: Approval Batches 023 and 024 approved
 
 - **Approve Batches 023 and 024 as recommended, in one reply.** For scenario use: the decoupled build, its plant-loop yield (hydroponic ratio 1.21, equal yield always shown), fertiliser saving 0.628 (low confidence, 0 as a case) and plant-loop flow as a design choice; the daily pH swing model `diel_co2_ph_swing` (report-only, still a candidate) with feeding peak cases 1.0, 1.55 and 1.9, air-equilibrium CO2 about 0.62 mg/L, algal uptake 0 as a gap, and the CO2 stoichiometry. Accepted as truths: DEC_0001, PHB_0015, PHB_0016. DEC_0002, PHB_0013 and PHB_0014 stay candidates. GRADE certainty approved. Decided by Ajit (project chat, 17:05 Europe/Amsterdam); recorded by Claude.

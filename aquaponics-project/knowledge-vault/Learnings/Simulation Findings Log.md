@@ -4,6 +4,18 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Save point 015 added models, but no daily value became modelled (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/ph-alkalinity #species/basil #species/lettuce #species/tilapia
+
+The dashboard export compares save-point-014 with save-point-015 (`src/export_dashboard_data.py`).
+
+- New: the model `diel_co2_ph_swing`, the modules `scripts/decoupled_loop_check.py`, `src/ph_swing.py` and `src/farm_day_snapshot.py`, and 6 truths (2 decoupled loop, 4 pH swing). Accepted truths went from 107 to 110. The catalog did not change (36 components and variants).
+- No snapshot reading changed its trust mark. Basil day 35 stays at 17 modelled values, and the lettuce starter at 4.
+- Why: the decoupled loop is a cost check, and the pH swing is report-only. Neither feeds the daily simulation yet.
+
+Meaning: new models only improve the daily farm when they are wired into the daily step. The pH swing wiring (in progress) is the first candidate.
+
 ## 2026-12-03: How much of a simulated day is modelled (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/nitrogen-cycle #topic/ph-alkalinity #topic/fish-growth-feed #species/basil #species/lettuce #species/tilapia
