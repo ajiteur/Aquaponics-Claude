@@ -32,6 +32,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-014 (2026-12-03)
+
+- **Commit:** the merge of PR #82 on `main`, after PRs #76 to #82.
+- **What it holds:** the tilapia ammonia appetite factor with steep and off sensitivity cases (Batch 021, approved for scenario use, still a candidate model; FISH_0023, 0029, 0031 accepted; UQ-023 open and narrowed); the no-fish hydroponic baseline and fish loop check ("do the fish earn their keep?", Batch 022: design rules and fertiliser salt prices approved for scenario use; in Karnataka the fish loop pays only if tilapia sells for about ₹124/kg or more with basil at ₹100, ₹167 with basil at ₹250, scenario estimate, not validated); the CLAUDE.md coding behaviour rules (#78).
+- **Checks:** on the PR #82 head: 384 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** UQ-024 (tilapia farm-gate price, now the deciding number), UQ-023, UQ-017, UQ-019, UQ-020, decoupled aquaponics (next after the baseline), Dutch quotes for potassium nitrate, MKP and magnesium sulphate, re-calibrating the 25 unclassified GRADE downgrades, basil unchecked out of sample, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-013 (2026-12-03)
 
 - **Commit:** `9539a29` on `main` (merge of PR #75), after PRs #66 to #75.
