@@ -21,6 +21,11 @@ falls below it through the Tsadik and Kutty 1987 point (0.6 of intake at 1.5 mg/
 where fish switch to surface breathing. No stocking-density (crowding) term: see the
 growth_feed_model.oxygen_response.crowding_note.
 
+Un-ionised ammonia also lowers how much the fish can eat (candidate from 2026-12-03,
+UQ-023): intake capacity is multiplied by f_NH3(NH3-N), which is 1 up to the El-Shafai et
+al. 2004 no-effect level (0.068 mg NH3-N/L) and falls in a straight line to the intake
+measured by Lu et al. 2023 at 0.88 mg/L (0.48 of the control), held there above it.
+
 f_T is piecewise linear through sourced points (feeding stops near 17 C, one third of
 optimum growth at 22 C, full rate 27 to 32 C, zero at the bioenergetic-model Tmax).
 Feed offered is the scenario's direct input (Mode A) unless the scenario asks for the
@@ -115,20 +120,47 @@ def oxygen_factor(do_mg_l: float | None, average_weight_g: float, model: dict) -
     return f_mid * (do_mg_l - d_zero) / (d_mid - d_zero)
 
 
-def intake_capacity_g(average_weight_g: float, water_temp_c: float, model: dict, do_mg_l: float | None = None) -> float:
-    """Most a fish eats per day: SRAC 282 high band at optimum, times f_T, times f_DO when DO is given."""
+def ammonia_factor(nh3_n_mg_l: float | None, model: dict, case: str | None = None) -> float:
+    """Share of intake capacity left at this un-ionised ammonia (mg NH3-N/L).
+
+    1.0 when NH3-N is not given, the model has no ammonia block, or the block is switched off.
+    Piecewise linear through the block's points, held flat beyond the first and last point.
+    `case` picks a named sensitivity case instead of the default points.
+    """
+    block = model.get("ammonia_response")
+    if nh3_n_mg_l is None or not block:
+        return 1.0
+    pts = block["intake_factor_points_nh3_n_mg_L"]
+    apply = block.get("apply", True)
+    if case:
+        sc = block["sensitivity_cases"][case]
+        apply = sc.get("apply", True)
+        pts = sc.get("intake_factor_points_nh3_n_mg_L", pts)
+    if not apply:
+        return 1.0
+    if nh3_n_mg_l <= pts[0][0]:
+        return pts[0][1]
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        if nh3_n_mg_l <= x1:
+            return y0 + (y1 - y0) * (nh3_n_mg_l - x0) / (x1 - x0)
+    return pts[-1][1]
+
+
+def intake_capacity_g(average_weight_g: float, water_temp_c: float, model: dict, do_mg_l: float | None = None,
+                      nh3_n_mg_l: float | None = None) -> float:
+    """Most a fish eats per day: SRAC 282 high band at optimum, times f_T, times f_DO and f_NH3 when given."""
     pct = feeding_rate_pct(average_weight_g, model, model["ration_response"]["intake_capacity"]["size_table_pick"])
     return (average_weight_g * pct / 100.0 * temperature_factor(water_temp_c, model)
-            * oxygen_factor(do_mg_l, average_weight_g, model))
+            * oxygen_factor(do_mg_l, average_weight_g, model) * ammonia_factor(nh3_n_mg_l, model))
 
 
 def fish_day(feed_offered_g: float, average_weight_g: float, water_temp_c: float, model: dict,
              m_ref: float | None = None, marginal_fcr: float | None = None, cap: bool = True,
-             do_mg_l: float | None = None) -> dict:
+             do_mg_l: float | None = None, nh3_n_mg_l: float | None = None) -> dict:
     """One fish, one day, intake-limited structure. Grams in, grams out."""
     rr = model["ration_response"]
     fcr_m = marginal_fcr or rr["marginal_fcr"]["simulation_default"]
-    capacity = intake_capacity_g(average_weight_g, water_temp_c, model, do_mg_l)
+    capacity = intake_capacity_g(average_weight_g, water_temp_c, model, do_mg_l, nh3_n_mg_l)
     eaten = min(feed_offered_g, capacity) if cap else feed_offered_g
     upkeep = maintenance_feed_g(average_weight_g, water_temp_c, model, m_ref)
     return {
@@ -136,6 +168,7 @@ def fish_day(feed_offered_g: float, average_weight_g: float, water_temp_c: float
         "uneaten_g": feed_offered_g - eaten,
         "intake_capacity_g": capacity,
         "oxygen_factor": oxygen_factor(do_mg_l, average_weight_g, model),
+        "ammonia_factor": ammonia_factor(nh3_n_mg_l, model),
         "maintenance_feed_g": upkeep,
         "gain_g": (eaten - upkeep) / fcr_m,
     }
@@ -151,7 +184,7 @@ def batch_gain_kg(feed_kg: float, fish_count: int, average_weight_g: float, wate
     d = fish_day(feed_kg * 1000.0 / n, average_weight_g, water_temp_c, model, **kwargs)
     return {"gain_kg": d["gain_g"] * n / 1000.0, "eaten_kg": d["eaten_g"] * n / 1000.0,
             "uneaten_kg": d["uneaten_g"] * n / 1000.0, "maintenance_feed_kg": d["maintenance_feed_g"] * n / 1000.0,
-            "oxygen_factor": d["oxygen_factor"], "structure": "intake_limited_maintenance"}
+            "oxygen_factor": d["oxygen_factor"], "ammonia_factor": d["ammonia_factor"], "structure": "intake_limited_maintenance"}
 
 
 def gain_g(feed_offered_g: float, average_weight_g: float, water_temp_c: float, model: dict,
@@ -171,7 +204,8 @@ def seasonal_temp_c(day: int, winter_c: float, summer_c: float, start_day_of_yea
 
 
 def grow_out(start_g: float, days: int, model: dict, temp_for_day, pick: str = "mid", fcr: float | None = None,
-             legacy: bool = False, feed_totals: dict | None = None, do_mg_l: float | None = None) -> float:
+             legacy: bool = False, feed_totals: dict | None = None, do_mg_l: float | None = None,
+             nh3_n_mg_l: float | None = None) -> float:
     """Single-fish grow-out with feed offered from the size table. Returns final weight in g.
 
     Pass a dict as feed_totals to get offered and eaten feed (g) back.
@@ -186,7 +220,7 @@ def grow_out(start_g: float, days: int, model: dict, temp_for_day, pick: str = "
             eaten += feed_g
             w += daily_gain_kg(feed_g, t, model, fcr)
         else:
-            d = fish_day(feed_g, w, t, model, do_mg_l=do_mg_l)
+            d = fish_day(feed_g, w, t, model, do_mg_l=do_mg_l, nh3_n_mg_l=nh3_n_mg_l)
             eaten += d["eaten_g"]
             w += d["gain_g"]
     if feed_totals is not None:
