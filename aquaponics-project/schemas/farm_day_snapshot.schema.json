@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/farm_day_snapshot.schema.json",
+  "title": "Farm day snapshot (one simulated day, every layer, every value with a trust mark)",
+  "description": "Written by src/farm_day_snapshot.py, one per line in a JSON Lines file. Contract: docs/farm_day_snapshot_contract.md. Derived runtime output, a scenario estimate, never canon.",
+  "type": "object",
+  "required": ["snapshot_version", "scenario_id", "day", "estimate_status", "label", "layers", "events", "trust_summary"],
+  "additionalProperties": false,
+  "properties": {
+    "snapshot_version": {"const": "farm_day_snapshot_v0"},
+    "scenario_id": {"type": ["string", "null"]},
+    "day": {"type": "integer", "minimum": 1},
+    "estimate_status": {"const": "scenario_estimate"},
+    "label": {"const": "Scenario estimate, not validated."},
+    "layers": {
+      "type": "object",
+      "required": ["site", "water", "fish", "plants", "equipment", "money", "controls"],
+      "additionalProperties": false,
+      "properties": {
+        "site": {"$ref": "#/$defs/layer"},
+        "water": {"$ref": "#/$defs/layer"},
+        "fish": {"$ref": "#/$defs/layer"},
+        "plants": {"$ref": "#/$defs/layer"},
+        "equipment": {"$ref": "#/$defs/layer"},
+        "money": {"$ref": "#/$defs/layer"},
+        "controls": {"$ref": "#/$defs/layer"}
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {"type": "object", "required": ["kind"], "properties": {"kind": {"enum": ["harvest"]}}}
+    },
+    "trust_summary": {
+      "type": "object",
+      "required": ["counts", "gaps"],
+      "additionalProperties": false,
+      "properties": {
+        "counts": {
+          "type": "object",
+          "required": ["modelled", "scenario_input", "placeholder", "not_modelled"],
+          "additionalProperties": {"type": "integer", "minimum": 0}
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["reading", "status", "basis"],
+            "properties": {
+              "reading": {"type": "string"},
+              "status": {"enum": ["placeholder", "not_modelled"]},
+              "basis": {"type": ["string", "null"]}
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "layer": {"type": "object", "additionalProperties": {"$ref": "#/$defs/reading"}},
+    "reading": {
+      "type": "object",
+      "required": ["value", "unit", "status", "basis"],
+      "additionalProperties": false,
+      "properties": {
+        "value": {"type": ["number", "integer", "string", "boolean", "null"]},
+        "unit": {"type": ["string", "null"]},
+        "status": {"enum": ["modelled", "scenario_input", "placeholder", "not_modelled"]},
+        "basis": {"type": ["string", "null"]}
+      }
+    }
+  }
+}
