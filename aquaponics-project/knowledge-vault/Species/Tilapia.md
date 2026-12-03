@@ -9,11 +9,12 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (76)
+## Truths (77)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Truths/Components and Design/CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a|CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a]] (accepted, approved)
+- [[Truths/Components and Design/WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg|WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg]] (provisional)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 

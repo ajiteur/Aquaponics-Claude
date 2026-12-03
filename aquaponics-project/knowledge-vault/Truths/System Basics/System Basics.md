@@ -32,7 +32,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/System Basics/WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with|WAT_0012]]: A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with no water exchange needed about 2.6-2.7 L of water per lettuce head to replace evapotranspiration and maintenance losses, at a yield of 4.0 ± 0.4 kg/m2; with 276 heads weighing about 76 kg, this is about 9.5-9.8 L/kg lettuce (our arithmetic).
 - [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014]]: Decoupled ASTAF-PRO aquaponics minimises water use by condensing the water that plants evapotranspire through air conditioning and returning it to the fish RAS.
 
-## Also relevant here (11)
+## Also relevant here (12)
 
 Filed under another topic, but tagged with this one too.
 
@@ -47,6 +47,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Plants and Light/WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use|WAT_0008]]: In catfish-lettuce aquaponics compared with hydroponics, water use per plant was the same (average 46 mL/plant/day), but aquaponic lettuce yield, nitrogen use efficiency and water use efficiency were 20.3%, 22.3% and 20.6% lower; aquaponic WUE was 48.1-98.5 g fresh weight per L (about 10-21 L/kg, our arithmetic).
 - [[Truths/Plants and Light/WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants|WAT_0011]]: In growth chambers under red and blue LEDs (21-day cycle, 100 plants/m2, one 1 L hydroponic jar per plant), water use rose with light from 0.48 to 0.95 L per lettuce plant and from 0.38 to 0.69 L per basil plant; at 250 umol/m2/s shoot fresh weight was 61.1 g lettuce and 25.0 g basil, about 15.5 L/kg lettuce and 27.6 L/kg basil (our arithmetic).
 - [[Truths/Fish Growth and Feed/WAT_0013 Danish model-type III recirculating trout farms use a maximum of|WAT_0013]]: Danish model-type III recirculating trout farms use a maximum of about 3,600 L of new water per kg of fish produced, with water intake roughly 15-25 times lower than traditional flow-through farms; fully recirculating RAS are defined as systems with a recycle ratio above 90%.
+- [[Truths/Components and Design/WAT_0015 In a European catfish RAS water balance, evaporation was 17.7 L per|WAT_0015]]: In a European catfish RAS water balance, evaporation was 17.7 L/day from the biofilter, 6.7 L/day from the sump, 5.8 L/day from three 1.1 m3 fish tanks and 0.9 L/day from the sedimenter; fish water assimilation was 0.70 L/day and undetermined losses 10.45 L/day of a 555 L/day input.
 
 ## Related Notes
 
