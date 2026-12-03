@@ -4,6 +4,21 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Base dose rule replaces the 30 mg/L/day cap (scenario estimate, not validated)
+
+Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands
+
+The carbonate buffer model now replaces each day's alkalinity loss in full and closes an existing pH gap over 3 days (candidate, [[Project/Approvals/Approval Batch 028|Approval Batch 028]]). The fixed 30 mg/L/day cap (no source) is gone. Not counted: transport, own labour, land, packaging.
+
+- **pH and TAN now hold at real feed rates.** Decoupled check at the Karnataka build's feed per m² (35 days): fish-loop pH 6.9, TAN max 2.4 mg/L, coupled and decoupled. With the old cap: TAN max 232 mg/L.
+- **Basil and lettuce at the UVI feed ratio**, buffer on, source water 120 mg/L, target pH 7.0 (35 days): pH 6.94-7.0; TAN max 2.2 mg/L basil, 1.6 mg/L lettuce. With the old cap, basil fell to pH 6.44 and TAN 12.5 mg/L. Lettuce did not reach the cap (lower feed).
+- **Base use is about 190-210 g KOH + Ca(OH)₂ per kg feed** with nitrification only (no alkalinity returns). UVI records 11-12.5 g/kg. The gap is UQ-019 (which returns to credit), not the dose rule.
+- **The UVI base check moves from 168-170 to 207-210 g/kg feed.** The old value was capped: pH ended at 6.7, below the 7.25 target. The validation score does not change (4 of 20 scored metrics fail, as before).
+- **Cost (Karnataka, mid):** basil ₹157.7 → ₹159.8/kg; lettuce ₹80.5 → ₹81.6/kg; decoupled basil ₹138.5 → ₹140.3/kg. High-cost end: about +₹5/kg each. The Netherlands does not change: its KOH price is a gap.
+- **The gap-spread days do not matter in the shipped runs.** They start at the target pH, so there is no gap to close. The value matters only for a unit that starts below target.
+
+Meaning: the base dose no longer hides an ammonia rise at real feed rates. The cost of base is now set by UQ-019, not by a cap.
+
 ## 2026-12-03: Decoupled loop run day by day (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/tilapia #market/india

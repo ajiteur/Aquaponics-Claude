@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-03: Re-run the generated result after you edit its input
+
+- **What happened:** `data/simulation/results/published_system_validation.json` on `main` still had the old UQ-023 text. An earlier PR changed the observations file but did not re-run the validation script. The base-dose PR picked up the change as an unrelated diff.
+- **Why:** the observations file is the input, and the results file is generated from it. Only the input was edited.
+- **Fix:** after you edit `data/knowledge/validation/published_system_observations.json`, run `python scripts/validate_published_systems.py` and commit the results file in the same PR.
+- **Check:** a fresh run of the script on `main` gives no diff in the results file.
+
 ## 2026-12-03: Do not use a real species as the "missing data" case in a test
 
 - **What happened:** two tests used lettuce as the example of a species with no coupled pH scoring and no N uptake model. When lettuce got both, the tests failed, although the code was correct.

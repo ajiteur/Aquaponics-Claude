@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Base-dose rule replaces the 30 mg/L/day cap
+
+- **Replace the unsourced 30 mg/L/day base-dose cap with a sourced dose rule.** Decided by Ajit ("1.", project chat, 2026-12-03, option 1 of the next-step plan); built by Claude.
+- **Replace each day's alkalinity loss in full; close an existing pH gap over several days (default 3).** Why: UVI and SRAC 452 dose every day in step with the acid load, with no fixed cap. NMSU CR-680 and Texas A&M EHT-147 say to add base slowly over several days. No source gives a number of days, so 3 is a labelled default with 2 and 5 as sensitivity values. Proposed by Claude; in [[Project/Approvals/Approval Batch 028|Approval Batch 028]].
+- **Keep a dose limit only as an optional operator input.** Why: a real limit (dosing-pump size, base tank) belongs to the site, not to the model. Proposed by Claude.
+- **Raise the catalog pH base high end from 168 to 210 g per kg feed, as a candidate.** Why: the 168 was measured while the cap bound. Proposed by Claude; pending Batch 028.
+
 ## 2026-12-03: Approval Batches 026 and 027 approved
 
 - **Approve Batches 026 and 027 as recommended.** Decided by Ajit ("approve batches 026 and 027 as recommended", project chat, 2026-12-03 23:23 Europe/Amsterdam), after he merged PR #95. Lettuce is now an approved second base crop for scenario use. LET_0001, 0002 and 0004 are accepted. The decoupled daily plant loop runs for scenario use. See [[Project/Approvals/Approval Batches 026 and 027 (one reply)|Approval Batches 026 and 027 (one reply)]].
