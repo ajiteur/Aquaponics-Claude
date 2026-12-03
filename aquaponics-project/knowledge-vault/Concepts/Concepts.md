@@ -74,7 +74,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (6 truths)
-- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (16 truths)
+- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (18 truths)
 
 ## Related Notes
 

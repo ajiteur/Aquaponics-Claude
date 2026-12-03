@@ -1,0 +1,16 @@
+{
+  "label": "Decoupled loop check: tilapia + basil DWC, 100 m2, Karnataka polyhouse, coupled vs decoupled vs no fish",
+  "_how_to_edit": "build_file is the coupled aquaponic base (edit that build, not this file). The decoupled unit is the same build with system_type decoupled; decoupled_patch changes only that unit (it adds the fish-loop biofilter, which a coupled raft does not need). The no-fish unit uses system_type hydroponic_no_fish. Every value here is labelled with its origin.",
+  "decoupled_loop_check": {
+    "build_file": "runs/configure_basil_dwc_karnataka.json",
+    "decoupled_patch": {
+      "components": {"biofilter": "biofilter_mbbr_media_in"},
+      "_components": "Design choice: the fish RAS needs its own biofilter once the raft leaves the fish loop. Media from the catalog for this region."
+    },
+    "plant_price_band": {
+      "low": 100,
+      "high": 250,
+      "origin": "Ajit's Bangalore basil price, approved Batch 001"
+    }
+  }
+}

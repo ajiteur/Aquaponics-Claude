@@ -18,6 +18,12 @@ A build can also be costed as a no-fish hydroponic baseline (build["system_type"
 solids filter or biofilter, raft air only, a hydroponic yield ratio on the plant yield and the
 crop's nitrogen bought as fertiliser salts. scripts/fish_loop_check.py sets the two side by side.
 
+A build can also be costed as decoupled aquaponics (build["system_type"] = "decoupled"): the fish
+loop is a RAS with its own biofilter and pH, and it sends water one way to a separate plant loop
+with its own pump. The plant loop runs at the hydroponic yield (GM_0001 ratio) on fish water plus
+top-up salts: the hydroponic recipe less the share fish water replaces (Monsees et al. 2019).
+scripts/decoupled_loop_check.py sets coupled, decoupled and no-fish units side by side.
+
 All output is a scenario estimate, not validated. It is a cost-of-production
 estimate from candidate inputs: not profit, viability or a quote. Missing
 inputs are left out of the totals and listed; they are never filled in.
@@ -51,7 +57,7 @@ DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
 CASES = ("low_cost", "mid", "high_cost")
-SYSTEM_TYPES = ("aquaponic", "hydroponic_no_fish")
+SYSTEM_TYPES = ("aquaponic", "hydroponic_no_fish", "decoupled")
 NUTRIENT_SALT_LABELS = {
     "calcium_nitrate": "calcium nitrate",
     "potassium_nitrate": "potassium nitrate",
@@ -393,6 +399,10 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
     site: dict = {"enabled": sorted(k for k in spec if not k.startswith("_") and spec[k]), "gaps": [], "notes": []}
     if skipped:
         site["notes"].append("Hydroponic baseline: " + ", ".join(skipped) + " not run (they follow the fish feed).")
+    if is_decoupled(build) and spec.get("ph_base_dosing"):
+        site["notes"].append("Decoupled: pH base is for the fish loop only. The plant loop's nitrate uptake no longer "
+                             "gives alkalinity back to the fish loop, which moves its base need toward the "
+                             "nitrification-only (high) end of the UQ-019 range.")
     if not site["enabled"]:
         return site
     hd = load_module(HEAT_DEMAND_SCRIPT, "heat_demand")
@@ -592,6 +602,10 @@ def is_hydroponic(build: dict) -> bool:
     return build.get("system_type", "aquaponic") == "hydroponic_no_fish"
 
 
+def is_decoupled(build: dict) -> bool:
+    return build.get("system_type", "aquaponic") == "decoupled"
+
+
 def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict | None = None) -> dict:
     arch = build["grow_architecture"]
     plant = catalog.plants[build["plant"]]
@@ -679,7 +693,8 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         if per_m2 is None:
             gaps.add("NFT channel metres per m2 of grow area (no sourced layout; set design_overrides.nft_channel_m_per_m2)")
 
-    needs_biofilter = arch in catalog.rules.get("separate_biofilter_needed_for", {}).get("values", [])
+    # A decoupled fish loop has no plant unit to nitrify in it, so it always needs its own biofilter.
+    needs_biofilter = is_decoupled(build) or arch in catalog.rules.get("separate_biofilter_needed_for", {}).get("values", [])
     loading = rule_value(catalog, build, "mbbr_loading_kg_feed_per_m3_day", case)
     biofilter_m3 = feed_kg_day / loading if needs_biofilter and feed_kg_day is not None and loading else 0.0
 
@@ -691,12 +706,15 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
     makeup_m3_yr = system_water_m3 * makeup * 365 if system_water_m3 is not None and makeup is not None else None
 
     hydro = None
-    if is_hydroponic(build):
+    if is_hydroponic(build) or is_decoupled(build):
         # No-fish hydroponic baseline: the same grow unit with the fish loop taken out.
+        # Decoupled: the plant loop runs like that baseline (own pH, topped-up nutrients) beside a fish RAS.
         ratio = rule_value(catalog, build, "hydroponic_to_aquaponic_yield_ratio", case)
         if yld is not None and ratio is not None:
             yld = yld * ratio
             yield_basis += " x hydroponic/aquaponic yield ratio (GM_0001)"
+            if is_decoupled(build):
+                yield_basis += " for the decoupled plant loop (Monsees 2019: same yield as hydroponics)"
         elif yld is not None:
             gaps.add("hydroponic yield ratio (design rule hydroponic_to_aquaponic_yield_ratio) missing: aquaponic yield used")
         raft_air = (fish_air * raft_share) if fish_air is not None and raft_share else 0.0
@@ -711,7 +729,24 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
             gaps.add(f"hydroponic nutrients: N in harvested {build['plant']} (design rule hydroponic_n_need_g_per_kg_fresh)")
         if not nue:
             gaps.add("hydroponic nutrients: N use efficiency (design rule hydroponic_n_use_efficiency)")
-        hydro = {"raft_air": raft_air, "n_kg": n_kg, "n_need": n_need, "nue": nue, "yield_ratio": ratio}
+        hydro = {"raft_air": raft_air, "n_kg": n_kg, "n_need": n_need, "nue": nue, "yield_ratio": ratio, "saving": None}
+    if is_decoupled(build):
+        # Fish water replaces part of the bought salts; the fish side stays as sized above.
+        saving = rule_value(catalog, build, "decoupled_fertiliser_saving_fraction", case)
+        if saving is None:
+            gaps.add("decoupled: fish-water fertiliser saving (design rule decoupled_fertiliser_saving_fraction) missing: full hydroponic salts bought")
+            saving = 0.0
+        hydro["saving"] = saving
+        hydro["n_kg"] = hydro["n_kg"] * (1 - saving) if hydro["n_kg"] is not None else None
+        share = rule_value(catalog, build, "decoupled_plant_loop_flow_share", case)
+        fish_flow = flow_lph
+        if flow_lph is not None and share is not None:
+            flow_lph = flow_lph * (1 + share)
+        gaps.add("decoupled: plant-loop pump flow set equal to the fish-loop flow (design choice, no sourced hydroponic flow rate; likely an upper bound)")
+        gaps.add("decoupled: plant-loop sump, one-way valve and nutrient/acid dosing kit not priced")
+        gaps.add("decoupled: fertiliser saving is from one lettuce trial at its own fish-to-plant ratio, not scaled to this unit's feed per m2")
+        hydro["fish_flow"] = fish_flow
+    if is_hydroponic(build):
         feed_kg_day = feed_kg_yr = fish_kg_yr = tank_m3 = fingerlings_yr = clarifier_m3 = 0.0
         biofilter_m3 = 0.0
         air_lpm = raft_air if arch == "dwc_raft" else 0.0
@@ -760,6 +795,8 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         "hydroponic_n_need_g_per_kg_fresh": hydro["n_need"] if hydro else None,
         "hydroponic_n_use_efficiency": hydro["nue"] if hydro else None,
         "nutrient_n_kg_yr": hydro["n_kg"] if hydro else None,
+        "decoupled_fertiliser_saving_fraction": hydro["saving"] if hydro else None,
+        "fish_loop_flow_lph": hydro.get("fish_flow") if hydro else None,
     }
 
 
@@ -1016,6 +1053,8 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
                 lamp_kwh_by_month = [line["electricity_kwh_yr"] * s for s in lamp_month_shares(lit, case)]
     if is_hydroponic(build):
         gaps.add("labour: same regime as the aquaponic unit (fish feeding and husbandry hours are not split out)")
+    if is_decoupled(build):
+        gaps.add("labour: same regime as the coupled unit; decoupled systems need more management and skill (GM_0005), not counted")
     if (drivers.get("biofilter_media_m3") or 0) > 0 and not any(c["category"] == "biofilter" for c in components):
         gaps.add(f"biofilter: {build['grow_architecture']} needs a separate biofilter, but none is chosen, so its cost is left out")
     if not any(c["category"] == "grow_unit" for c in components):
@@ -1036,9 +1075,10 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         running.append(row)
 
     hydroponic = is_hydroponic(build)
-    if hydroponic:
+    if hydroponic or is_decoupled(build):
         # Bought nutrients: N the crop needs (harvest x N per kg / N use efficiency), as the
-        # catalog recipe's salts. Micronutrients and pH acid are not priced.
+        # catalog recipe's salts (decoupled: less the share fish water replaces). Micronutrients
+        # and pH acid are not priced.
         recipe = (catalog.rules.get("hydroponic_nutrient_recipe_kg_salt_per_kg_n") or {}).get("values") or {}
         n_kg = drivers.get("nutrient_n_kg_yr")
         if not recipe:
@@ -1048,7 +1088,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
                         n_kg * float(kg_per_kg_n) if n_kg is not None else None, "kg/yr", f"{salt}_price_per_kg")
         gaps.add("hydroponic nutrients: micronutrients (iron chelate, trace elements) not priced")
         gaps.add("hydroponic pH: acid to hold solution pH not priced (nitrate uptake raises pH)")
-    else:
+    if not hydroponic:
         add_running("feed", "Fish feed", drivers["feed_kg_yr"], "kg/yr", "fish_feed_price_per_kg")
         add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr", "fingerling_price_each")
     add_running("seeds", "Seeds / plant starts", drivers["plants_started_per_yr"], "plants/yr", f"{build['plant']}_seed_price_each")
@@ -1297,8 +1337,8 @@ def compare_alternatives(catalog: Catalog, build: dict, components: list[dict], 
 
 def simulation_check(catalog: Catalog, build: dict, mid: dict, days: int) -> dict:
     plant = catalog.plants[build["plant"]]
-    if is_hydroponic(build):
-        return {"status": "not_available", "reason": "The crop-cycle simulator models the fish loop; it has no bought-nutrient mode."}
+    if is_hydroponic(build) or is_decoupled(build):
+        return {"status": "not_available", "reason": "The crop-cycle simulator models one coupled loop; it has no bought-nutrient or two-loop mode."}
     if not plant.get("simulation_supported") or build["grow_architecture"] != "dwc_raft":
         return {"status": "not_available",
                 "reason": "The crop-cycle simulator is calibrated for basil in a DWC raft only."}
@@ -1484,7 +1524,8 @@ def summary_lines(result: dict) -> list[str]:
         f"CONFIGURATOR  {b.get('build_id', '')}  [{LABEL}]",
         (f"  {b['fish']} + {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur})"
          if not is_hydroponic(b) else
-         f"  NO-FISH HYDROPONIC BASELINE: {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur}), bought nutrients"),
+         f"  NO-FISH HYDROPONIC BASELINE: {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur}), bought nutrients")
+        + ("  [DECOUPLED: fish RAS + separate plant loop, top-up salts]" if is_decoupled(b) else ""),
         f"  labour: {mid['labour'].get('label', 'not chosen')}",
         "",
         f"  Cost per kg of plant output (low cost / mid / high cost): {cur} {three('cost_per_kg_plant')}",

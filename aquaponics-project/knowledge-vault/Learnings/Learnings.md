@@ -7,6 +7,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Simulation Findings Log|Simulation Findings Log]]: dated model findings, newest work first
 - [[Learnings/Cost Levers|Cost Levers]]: what would bring the base unit to break-even, ranked and stacked, with grower-forum ideas
 - [[Learnings/Fish Loop Check|Fish Loop Check]]: the same unit with and without fish, and the tilapia price at which the fish loop pays
+- [[Learnings/Decoupled Loop Check|Decoupled Loop Check]]: the same unit as coupled, decoupled (two loops) and no-fish aquaponics
 - [[Learnings/Growing Methods Compared|Growing Methods Compared]]: aquaponics against hydroponics, decoupled aquaponics, vertical farms, aeroponics, substrate and insect feed, with the verdict for the model
 - [[Learnings/Location Factors|Location Factors]]: each site factor (altitude, climate, light, water, power, land, labour, subsidies), the equipment it forces and its cost path, with gaps
 - [[Learnings/Nitrification Model Findings|Nitrification Model Findings]]: the nitrification and nitrate fixes in detail

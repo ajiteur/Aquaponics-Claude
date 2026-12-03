@@ -42,6 +42,7 @@ SENSITIVITY_SCRIPT = PROJECT_ROOT / "scripts" / "cost_sensitivity.py"
 LIGHTING_SCRIPT = PROJECT_ROOT / "scripts" / "lighting_sweep.py"
 LEVERS_SCRIPT = PROJECT_ROOT / "scripts" / "cost_levers.py"
 FISH_LOOP_SCRIPT = PROJECT_ROOT / "scripts" / "fish_loop_check.py"
+DECOUPLED_SCRIPT = PROJECT_ROOT / "scripts" / "decoupled_loop_check.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -414,6 +415,17 @@ def run_fish_loop(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, fl.summary_lines(result)
 
 
+def run_decoupled(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Coupled, decoupled and no-fish units side by side (scripts/decoupled_loop_check.py)."""
+    dl = load_module(DECOUPLED_SCRIPT, "decoupled_loop_check")
+    try:
+        result = dl.run_decoupled(spec)
+    except dl.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "decoupled_loop_result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    return result, dl.summary_lines(result)
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -452,10 +464,13 @@ def run(run_file: Path) -> int:
     if spec.get("fish_loop_check") is not None:
         _, fl_lines = run_fish_loop(spec["fish_loop_check"], out_dir)
         lines += fl_lines + [""]
+    if spec.get("decoupled_loop_check") is not None:
+        _, dl_lines = run_decoupled(spec["decoupled_loop_check"], out_dir)
+        lines += dl_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
-                                         "lighting_sweep", "levers_run", "fish_loop_check")):
+                                         "lighting_sweep", "levers_run", "fish_loop_check", "decoupled_loop_check")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
-                       "'lighting_sweep', 'levers_run' or 'fish_loop_check' block.")
+                       "'lighting_sweep', 'levers_run', 'fish_loop_check' or 'decoupled_loop_check' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

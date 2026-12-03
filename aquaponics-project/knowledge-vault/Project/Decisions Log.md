@@ -8,6 +8,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **The snapshot reorganises the engine output only. It changes no model and adds no number.** Why: the game must never tune the physics or the biology. Proposed by Claude.
 - **Write snapshot files to the git-ignored `local_runs` folder.** Why: a 28-day run is about 190 KB and takes 3 seconds to make again. Proposed by Claude.
 
+## 2026-12-03: Decoupled aquaponics
+
+- **Build decoupled aquaponics now (plan option 1).** Decided by Ajit (project chat, 2026-12-03). The pH daily swing runs in a parallel thread.
+- **Cost the decoupled unit as the coupled build split in two,** not as a new design: the same fish loop plus its own biofilter, and a plant loop with its own pump, hydroponic yield and top-up salts. Why: everything else stays equal, so the comparison shows only what the split changes, in any market. Proposed by Claude; values in Batch 023.
+- **Top-up salts = the no-fish salts less the share fish water replaces (Monsees 2019, 62.8%),** with 0 as a sensitivity case, rather than a nitrogen balance from feed protein. Why: aquaponic shortfalls are mostly P, K and iron, not N, and one measured whole-recipe saving is more honest than a modelled N balance. Proposed by Claude.
+- **Do not use the Delaide 2016 +39% yield gain.** Why: one small trial; Monsees found equal yield. Kept as an upside truth only. Proposed by Claude.
+
 ## 2026-12-03: Writing style, plan first and lessons for agents
 
 - **Use ASD-STE100 (Simplified Technical English) principles for procedures, how-to notes, status updates, PR descriptions and all replies to Ajit.** Short sentences, one instruction per sentence, active voice, simple words, one term for one thing. Truth notes, research notes and source quotes keep the exact scientific wording. Existing notes are not rewritten only for style. Why: clear text is easier to act on and to translate later. Ajit asked to use it for conversation too, not only procedures. Decided by Ajit. Rule: `AGENTS.md` 9A.

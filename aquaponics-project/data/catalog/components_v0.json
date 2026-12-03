@@ -747,6 +747,18 @@
       "url": "https://cleartax.in/s/chapter-31-fertilizers-gst-rate-hsn-code",
       "read_date": "2026-12-03",
       "source_tier": "tier_3"
+    },
+    "monsees_2019_plos_one_14_e0218368": {
+      "citation": "Monsees H, Suhl J, Paul M, Kloas W, Dannehl D, Wuertz S (2019). Lettuce (Lactuca sativa, variety Salanova) production in decoupled aquaponic systems: Same yield and similar quality as in conventional hydroponic systems but drastically reduced greenhouse gas emissions by saving inorganic fertilizer. PLoS ONE 14(6):e0218368. doi:10.1371/journal.pone.0218368 (abstract and methods read on PMC6586398; results after section 3.2 seen only as a summary)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6586398/",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "delaide_2016_water_8_467": {
+      "citation": "Delaide B, Goddek S, Gott J, Soyeurt H, Jijakli MH (2016). Lettuce (Lactuca sativa L. var. Sucrine) growth performance in complemented aquaponic solution outperforms hydroponics. Water 8(10):467. doi:10.3390/w8100467 (text read; tables not readable)",
+      "url": "https://www.mdpi.com/2073-4441/8/10/467",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
     }
   },
   "design_rules": {
@@ -1290,6 +1302,35 @@
       ],
       "note": "Parts a no-fish hydroponic unit drops. Design choice, not evidence: without fish there is no fish tank, no fish solids to settle and no ammonia to nitrify (bought nutrients are mostly nitrate).",
       "status": "design_choice"
+    },
+    "decoupled_fertiliser_saving_fraction": {
+      "low": 0.628,
+      "high": 0.628,
+      "unit": "fraction of the hydroponic fertiliser salts that fish water replaces in a decoupled plant loop",
+      "favourable": "high",
+      "derivation": "Monsees et al. 2019 (decoupled tilapia RAS + lettuce, plant loop at pH 5.8): 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control.' Applied to every salt of the hydroponic recipe. Per salt the same study saved more calcium nitrate (84.6%) and potassium nitrate (68.4%), seen only in a summary of the results, so not used.",
+      "source_ids": ["monsees_2019_plos_one_14_e0218368"],
+      "source_tier": "tier_1",
+      "source_gate": "conditional",
+      "source_gate_reason": "Peer-reviewed trial, abstract value read verbatim; one site, one crop (lettuce) at that study's fish-to-plant ratio.",
+      "confidence": "low",
+      "confidence_reason": "Single study. The saving depends on how much fish feed each m2 of plants receives, and the study's ratio is not scaled to the unit being costed. Run with 0 (no saving) as a sensitivity case.",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": ["monsees_2019_plos_one_14_e0218368"]
+      },
+      "status": "candidate",
+      "approval_status": "pending_user_review",
+      "used_by": "system_type decoupled"
+    },
+    "decoupled_plant_loop_flow_share": {
+      "low": 1.0,
+      "high": 1.0,
+      "unit": "plant-loop pump flow / fish-loop recirculation flow",
+      "favourable": "low",
+      "note": "Design choice, not evidence: the plant loop gets its own pump at the same flow as the fish loop (the no-fish baseline also keeps the fish-loop flow). No sourced hydroponic flow rule, so this is likely an upper bound.",
+      "status": "design_choice",
+      "used_by": "system_type decoupled"
     }
   },
   "components": [
