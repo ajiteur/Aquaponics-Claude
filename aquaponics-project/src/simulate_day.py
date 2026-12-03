@@ -8,6 +8,7 @@ import fish_growth
 import nitrate_sinks
 import nitrification_model
 import ph_buffer
+import ph_swing
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
@@ -530,6 +531,7 @@ def main():
     chemistry_cfg = scenario.get("water_chemistry") or {}
     policy = scenario["operations_policy"]
     ph_summary = None
+    ph_swing_summary = None
     if chemistry_cfg.get("model") == ph_buffer.MODEL_ID:
         # Carbonate alkalinity buffer (candidate, UQ-018): pH from an alkalinity balance.
         target_pH = None
@@ -538,6 +540,7 @@ def main():
         exchange = chemistry_cfg.get("water_exchange_fraction_per_day")
         if exchange is None:
             exchange = exchange_fraction
+        alk_start = water["alkalinity_mg_L_as_CaCO3"]
         ph_step = ph_buffer.step_day(
             water=water,
             cfg=chemistry_cfg,
@@ -558,6 +561,18 @@ def main():
             "water_exchange_fraction_per_day": exchange,
             "base_dose_g_total": {b: round(g * water_volume_l / 1000.0, 2) for b, g in ph_step["base_dose_g_per_m3"].items()},
         }
+        if chemistry_cfg.get("ph_swing"):
+            # Daily CO2 and pH swing per loop (candidate diel_co2_ph_swing, Batch 024). Spreads today's
+            # CO2 over the hours; the daily values above do not change.
+            ph_swing_summary = ph_swing.day_summary(
+                scenario,
+                alk_start=alk_start,
+                alk_end=ph_step["alkalinity_mg_L_as_CaCO3"],
+                co2_mean=ph_step["dissolved_co2_mg_L"],
+                temp_c=water_temp_c,
+                feed_kg_day=daily_feed_kg,
+                tan_nitrified_g_day=tan_removed_mg_l * water_volume_l / 1000.0,
+            )
     else:
         # Legacy placeholder: simple pH drift from nitrification acidification
         pH_drift_per_mg_l_tan_removed = nitrogen_model.get("pH_drift_per_mg_l_tan_removed", 0.01)
@@ -605,6 +620,7 @@ def main():
         "nitrate_uptake_basis": nitrate_uptake_basis,
         "nitrate_sinks": nitrate_sink_summary,
         "ph_buffer": ph_summary,
+        "ph_swing": ph_swing_summary,
         "nitrate_availability_score": round(nitrate_availability_score, 3),
         "fish_growth_score": fish_score,
         "plant_growth_score": plant_score,
