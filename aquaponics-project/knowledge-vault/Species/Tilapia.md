@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (69)
+## Truths (71)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -68,6 +68,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest|OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest]] (provisional)
+- [[Truths/Fish Growth and Feed/PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5|PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5]] (provisional)
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
@@ -101,6 +102,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
+- [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (provisional)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

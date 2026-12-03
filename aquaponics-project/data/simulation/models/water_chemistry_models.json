@@ -233,6 +233,188 @@
         "Fish ammonia excretion is not credited separately; the 7.05 figure is applied to TAN nitrified.",
         "Heterotrophic and algal assimilation are not modelled."
       ]
+    },
+    {
+      "model_id": "diel_co2_ph_swing",
+      "name": "Daily (diel) CO2 and pH swing per loop",
+      "kind": "within_day_mass_balance",
+      "status": "candidate_pending_user_review",
+      "estimate_status": "scenario_estimate",
+      "added_date_local": "2026-12-03",
+      "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+      "builds_on": "carbonate_alkalinity_buffer",
+      "summary": "Within one day, dissolved CO2 follows dC/dt = P(t)/V - k (C - C_air) - U(t)/V. P(t) is CO2 production (fish and heterotroph respiration plus nitrification), shaped by the feeding window. U(t) is optional daylight CO2 uptake by algae. k is the first-order CO2 stripping rate. pH each hour comes from the carbonate charge balance of the carbonate_alkalinity_buffer model. The daily mean CO2 stays at the level the daily model holds, so the daily mass balance does not change; the swing only spreads it over the hours.",
+      "equations": {
+        "co2_balance": "dC/dt = P_mean x f(t) / V - k x (C - C_air) - U(t) / V, integrated in 0.1 h steps until the day repeats",
+        "production_mean_g_per_day": "feed_kg x 1000 x co2_per_o2 x (fish O2 + heterotroph O2 per kg feed) + nitrification_co2 x TAN-N nitrified (g)",
+        "stripping_rate_back_calculation": "if k is not given: k = (P_mean - U_mean) / (V x (C_mean - C_air)); C_mean is the daily-model CO2 (Loyless & Malone style back-calculation from a pH and alkalinity pair)",
+        "feeding_profile": "f(t) rises linearly from 1 to peak_over_baseline across the feeding window, then falls linearly back to 1 across the other hours; scaled so its daily mean is 1",
+        "alkalinity_within_day": "alkalinity moves from the start-of-day to the end-of-day value of the daily model in proportion to cumulative production (nitrification follows the same profile)",
+        "air_equilibrium_co2": "C_air = K_H x pCO2 x pressure_atm x 44,010 mg/mol"
+      },
+      "coefficients": {
+        "co2_per_o2_g_per_g": {
+          "value": 1.375,
+          "unit": "g CO2 / g O2",
+          "source": "Watten, Timmons, Vinci, Summerfelt & Piedrahita, Carbon Dioxide Stripping, ISTA7 RAS short course (respiratory quotient 1 mol/mol)",
+          "source_metadata": {
+            "source_id": "watten_ista7_co2_control_slides",
+            "source_tier": "tier_2"
+          },
+          "review_metadata": {
+            "source_gate": "conditional",
+            "source_gate_reason": "Course material by established RAS engineers, not peer-reviewed.",
+            "confidence": "medium",
+            "confidence_reason": "Standard RQ = 1 assumption; 44/32 = 1.375 by molar mass; the OWQ report gives the same 1.38.",
+            "corroboration": {
+              "status": "corroborated",
+              "source_ids": [
+                "watten_ista7_co2_control_slides",
+                "owq_report_co2_o2_ratio"
+              ]
+            }
+          }
+        },
+        "nitrification_co2_g_per_g_n": {
+          "value": 5.85,
+          "unit": "g CO2 / g TAN-N nitrified",
+          "source": "Ebeling, Timmons & Bisogni 2006, Aquaculture 257:346-358, doi:10.1016/j.aquaculture.2006.03.019",
+          "source_metadata": {
+            "source_id": "ebeling_timmons_bisogni_2006_aquaculture_257_346",
+            "source_tier": "tier_1"
+          },
+          "review_metadata": {
+            "source_gate": "trusted",
+            "source_gate_reason": "peer-reviewed RAS stoichiometry paper",
+            "confidence": "high",
+            "confidence_reason": "Stoichiometry; already used in the pH buffer research report. Part of it is HCO3- turned into CO2, not new carbon.",
+            "corroboration": {
+              "status": "single_source",
+              "source_ids": [
+                "ebeling_timmons_bisogni_2006_aquaculture_257_346"
+              ]
+            }
+          }
+        },
+        "henry_constant_log_kh_25C": {
+          "value": -1.47,
+          "unit": "log10 (mol/L/atm), CO2(g) = CO2(aq), 25 C",
+          "source": "Stumm & Morgan 1996, Aquatic Chemistry 3rd ed., as tabled by aqion (https://www.aqion.de/site/146); WATEQ4F (Ball & Nordstrom 1991, USGS OFR 90-129) gives -1.468",
+          "source_metadata": {
+            "source_id": "stumm_morgan_1996_via_aqion",
+            "source_tier": "tier_1"
+          },
+          "review_metadata": {
+            "source_gate": "trusted",
+            "source_gate_reason": "Standard aquatic chemistry textbook value, repeated in the USGS WATEQ4F database.",
+            "confidence": "high",
+            "confidence_reason": "Two independent datasets agree to 0.002 log units. No temperature correction is applied: a warmer loop holds slightly less CO2 from air, a change below 0.1 mg/L.",
+            "corroboration": {
+              "status": "corroborated",
+              "source_ids": [
+                "stumm_morgan_1996_via_aqion",
+                "ball_nordstrom_1991_wateq4f"
+              ]
+            }
+          }
+        },
+        "atmospheric_co2_ppm": {
+          "value": 419.31,
+          "unit": "ppm (micromol/mol), global annual mean 2023",
+          "source": "NOAA Global Monitoring Laboratory, co2_annmean_gl.txt (https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.txt); monthly mean August 2026 is 424.68 ppm (https://gml.noaa.gov/ccgg/trends/global.html)",
+          "source_metadata": {
+            "source_id": "noaa_gml_co2_global_mean",
+            "source_tier": "tier_1"
+          },
+          "review_metadata": {
+            "source_gate": "trusted",
+            "source_gate_reason": "Official monitoring statistics.",
+            "confidence": "high",
+            "confidence_reason": "Official series; the newest monthly value is about 1 percent higher, which changes C_air by under 0.01 mg/L. Greenhouse air with CO2 enrichment can be several times higher; give pCO2 per site when it is known.",
+            "corroboration": {
+              "status": "corroborated",
+              "source_ids": [
+                "noaa_gml_co2_global_mean",
+                "existing_reference_air_equilibrium_co2_0_63_mg_L"
+              ]
+            }
+          }
+        },
+        "feeding_peak_over_baseline": {
+          "value": null,
+          "simulation_default": 1.55,
+          "sensitivity_cases": [
+            1.0,
+            1.55,
+            1.9
+          ],
+          "unit": "peak CO2 production / production before feeding",
+          "source": "1.55: modelled peak in a salmon pilot RAS, 12 h feeding (bioRxiv 10.1101/2024.06.28.600787, preprint); 1.9: tilapia single 2 percent meal, peak 248.2 vs SMR 129.2 umol O2/min/kg, peak 12.1 h after the meal, SDA lasting 63.8 h, 26 C (Moffatt, Rossi, Park, Svendsen & Wilson 2022, Frontiers in Physiology 13:966447, doi:10.3389/fphys.2022.966447); 1.0: no feeding effect",
+          "source_metadata": {
+            "source_id": "moffatt_2022_fphys_13_966447",
+            "source_tier": "tier_1"
+          },
+          "schema_choice_todo": "No measured within-day CO2 production profile for tilapia fed daily was found. The preprint authors state such rates 'have not been reported in the literature'. 1.9 is a single-meal peak over fasting rate, so it is an upper bound for daily-fed fish whose SDA overlaps from day to day.",
+          "review_metadata": {
+            "source_gate": "conditional",
+            "source_gate_reason": "1.9 is from a peer-reviewed respirometry study (Tier 1) but is our ratio from its table; 1.55 is a modelling choice in a preprint (Tier 3).",
+            "confidence": "low",
+            "confidence_reason": "Indirect: single meals or salmon, not a daily-fed tilapia loop. Run as sensitivity cases, not one value.",
+            "corroboration": {
+              "status": "conflicting",
+              "source_ids": [
+                "moffatt_2022_fphys_13_966447",
+                "biorxiv_2024_06_28_600787_ras_alkalinity_model"
+              ]
+            }
+          }
+        },
+        "daylight_algal_co2_uptake_g_per_m3_per_day": {
+          "value": null,
+          "simulation_default": 0.0,
+          "unit": "g CO2 / m3 / day, spread over the light hours",
+          "source": "Direction only: daylight CO2 down and pH up, night CO2 up and pH down (Wurts & Durborow 1992, SRAC 464, ponds)",
+          "source_metadata": {
+            "source_id": "srac_464_wurts_durborow_1992",
+            "source_tier": "tier_2"
+          },
+          "schema_choice_todo": "No rate for algae or biofilm in a shaded aquaponic loop was found. Default 0; a site can give a value.",
+          "review_metadata": {
+            "source_gate": "conditional",
+            "source_gate_reason": "Extension publication about earthen ponds, not RAS or aquaponics.",
+            "confidence": "low",
+            "confidence_reason": "Direction is standard; size in aquaponics is unknown.",
+            "corroboration": {
+              "status": "single_source",
+              "source_ids": [
+                "srac_464_wurts_durborow_1992"
+              ]
+            }
+          }
+        }
+      },
+      "inputs_reused": {
+        "fish_and_heterotroph_o2_kg_per_kg_feed": "oxygen_demand_per_kg_feed in data/knowledge/models/oxygen_aeration_models.json (low and high run as cases)",
+        "carbonate_constants_and_ph_solve": "carbonate_alkalinity_buffer in this file"
+      },
+      "range_check": {
+        "basis": "UVI commercial system (Rakocy et al., ISTA6): pH 7.4 (7.0-7.6) under batch basil and 7.1 (6.9-7.3) under staggered basil, alkalinity 88.6-113.2 mg/L, 111.2 m3, 214 m2 at 81.4-99.6 g feed/m2/day. Extension target about 7.0, tolerable 6.4-7.4 (NMSU CR-680).",
+        "test": "tests/test_ph_swing.py checks that a UVI-like loop stays inside the measured UVI pH range in every sensitivity case."
+      },
+      "context_tags": [
+        "freshwater",
+        "coupled_aquaponics",
+        "decoupled_loop_ready",
+        "RAS_stoichiometry",
+        "pH_6_to_8_5"
+      ],
+      "limitations": [
+        "k is one well-mixed first-order rate for the whole loop; fish tank, biofilter and raft zones are not split.",
+        "Plant root respiration and root CO2 uptake are not in the budget (no source found).",
+        "No measured within-day CO2 or pH series from an aquaponics loop was found to validate the shape.",
+        "Base dosing is in the end-of-day alkalinity; a large single dose would make a short pH step that is not shown.",
+        "The swing is context, not a fish-safety or aeration-adequacy claim."
+      ]
     }
   ]
 }

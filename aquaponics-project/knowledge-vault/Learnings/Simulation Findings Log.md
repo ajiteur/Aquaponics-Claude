@@ -4,6 +4,47 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: How much of a simulated day is modelled (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/nitrogen-cycle #topic/ph-alkalinity #topic/fish-growth-feed #species/basil #species/lettuce #species/tilapia
+
+The new farm day snapshot (`src/farm_day_snapshot.py`) marks each of 40 readings as modelled, scenario input, placeholder or not modelled. Counts on day 28:
+
+| Scenario | Modelled | Scenario input | Placeholder | Not modelled |
+|---|---|---|---|---|
+| Basil raft crop cycle (and the UVI feed-ratio variant) | 17 | 15 | 7 | 1 |
+| Starter tilapia + lettuce | 4 | 14 | 14 | 8 |
+
+- The basil scenarios use the current models. Their gaps are nitrite, pH and alkalinity, base dose, fish mortality, standing plant biomass, fixture energy and fixture cost.
+- No shipped scenario turns on the alkalinity buffer (`water_chemistry.model`). So pH drifts by the old placeholder rule in every run.
+- The lettuce starter still runs the old placeholder paths: TAN, fish growth and plant uptake are placeholders, and it has no harvest calibration. Lettuce has no crop-cycle scenario on the current models yet.
+- Water temperature and dissolved oxygen are held at the scenario value. The heat and oxygen models report demand only.
+
+Meaning: before the game or a farm report shows lettuce, lettuce needs a crop-cycle scenario like the basil one.
+
+## 2026-12-03: Decoupled fish and plant loops (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/system-basics #topic/components-design #species/basil #species/tilapia #market/india #market/netherlands
+
+New: any configurator build can be costed as decoupled aquaponics (`"system_type": "decoupled"`), and `scripts/decoupled_loop_check.py` (`run.bat decoupled_basil_karnataka`, `decoupled_basil_nl`) sets coupled, decoupled and no-fish units side by side. Details in [[Learnings/Decoupled Loop Check|Decoupled Loop Check]]. Not counted: transport, labour (same regime), land, packaging.
+
+- **Karnataka:** basil ₹139/kg decoupled against ₹158 coupled (mid; ₹96-188). The whole gain is the plant-loop yield (×1.21). At equal yield, decoupled costs ₹10/kg more: a second pump (+₹15.7k/yr electricity), biofilter and top-up salts.
+- **Tilapia break-even against no fish falls to ₹109/kg** (mid; ₹98-133), from ₹124-167 coupled, and no longer depends on the basil price.
+- **Netherlands:** €30.04 against €36.09/kg basil (mid); tilapia break-even about €9.4/kg.
+- **Leans:** unpriced sump, valve, dosing kit and plant-loop acid, and a higher fish-loop base need (no alkalinity give-back), push decoupled cost up; a full-flow second pump probably overstates it.
+
+## 2026-12-03: Daily pH swing per loop (scenario estimate, not validated)
+
+Tags: #topic/ph-alkalinity #topic/oxygen-water-quality #species/tilapia
+
+New candidate model `diel_co2_ph_swing` (`src/ph_swing.py`, record in `data/knowledge/models/water_chemistry_models.json`). It spreads the daily-model CO2 over the hours of the day: fish, bacteria and nitrification make CO2 on a feeding profile, and aeration strips it at a first-order rate. The rate is back-calculated from the daily-mean CO2, so the daily mass balance does not change. pH each hour comes from the carbonate buffer. It takes one loop at a time, so a decoupled system can run it per loop. Approvals in [[Project/Approvals/Approval Batch 024|Approval Batch 024]].
+
+- **UVI-like loop (111.2 m³, 19.3 kg feed/day fed 08:00-20:00, alkalinity 100, mean pH 7.2, 26 °C):** pH swings 0.13-0.23 per day across the six sensitivity cases (feeding peak 1.55 or 1.9, fish O2 low or high). pH is lowest at about 21:00-22:00, just after feeding ends, and highest at about 09:00. CO2 runs about 9-15.5 mg/L around a 12.3 mg/L mean.
+- **Range check:** both UVI contexts stay inside the pH UVI measured (7.0-7.6 batch basil, 6.9-7.3 staggered basil) in every case. This is a plausibility check, not validation: UVI's ranges cover a season, not one day.
+- **What sets the size:** at a fixed mean pH, the swing grows with feed per m³ (0.06-0.12 at 0.05 kg/m³/day, 0.16-0.23 at 0.17, 0.24-0.25 at 0.5). Alkalinity matters less, because the mean pH fixes the CO2-to-bicarbonate ratio. A loop at alkalinity 200 and mean pH 7.0 holds about 39 mg/L CO2 and peaks near 46-49 mg/L, above the 20 mg/L guideline (context, not a safety claim).
+- **Feeding window:** a short window (08:00-12:00) moves the low pH to about 14:00-16:00 but does not change the size much.
+- **Not in the model:** plant root CO2, algae (default 0, no sourced rate), zone splits inside a loop, and short pH steps from a large base dose. No measured hourly pH or CO2 series from an aquaponics loop was found to check the shape.
+
 ## 2026-12-03: Tilapia growth and ammonia; small-unit losses (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia

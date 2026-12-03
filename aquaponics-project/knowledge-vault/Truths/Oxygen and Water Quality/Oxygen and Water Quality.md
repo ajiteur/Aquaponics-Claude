@@ -41,7 +41,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012]]: Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L.
 
-## Also relevant here (35)
+## Also relevant here (39)
 
 Filed under another topic, but tagged with this one too.
 
@@ -80,6 +80,10 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Plants and Light/OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50|OWQ_0053]]: In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50 percent shade, solution chilled to about 22 C at night and up to 29 C briefly), lettuce cultivars differed widely: Starfighter bolted severely and gave 0 percent marketable heads in August, while Rex, Flandria, Frank, Green Butter, Muir and Red Oakleaf resisted bolting and gave 80-100 percent marketable heads.
 - [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055]]: In deep-water-culture lettuce inoculated with Pythium ultimum, the root bacterium Pseudomonas strain IALR1619 raised shoot fresh weight by 29-42 percent (by cultivar) and in plates inhibited P. ultimum by 59 percent and P. dissotocum by 64 percent.
 - [[Truths/Energy and Climate/OWQ_0056 A 1 HP split air conditioner converted to a chiller (evaporator coil|OWQ_0056]]: A 1 HP split air conditioner converted to a chiller (evaporator coil in the tank) cooled 25 L of nutrient solution from 27.6 to 17 C in 18 minutes at about 32 C air in lowland Indonesia, with a measured COP of 4.02 (design 4.46); daily energy use was not reported.
+- [[Truths/Fish Growth and Feed/PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5|PHB_0013]]: After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5 g) raised oxygen uptake from a standard metabolic rate of 129.2 to a peak of 248.2 umol O2/min/kg (about 1.9 times) at 12.1 h after feeding, and the specific dynamic action lasted 63.8 h.
+- [[Truths/pH and Alkalinity/PHB_0014 In a pilot salmon RAS fed from 0800 to 2000, measured and modelled|PHB_0014]]: In a pilot salmon RAS fed from 08:00 to 20:00, measured and modelled daily CO2 peaks came toward the end of the feeding period, with the lowest pH at the daily CO2 peak; the authors modelled a peak about 55% above the pre-feeding CO2 production rate and state that CO2 excretion over a 12 h feeding regime has not been reported in the literature.
+- [[Truths/pH and Alkalinity/PHB_0015 Carbon dioxide and pH cycle daily in fish ponds in daylight|PHB_0015]]: Carbon dioxide and pH cycle daily in fish ponds: in daylight photosynthesis lowers CO2 and raises pH, at night respiration raises CO2 and lowers pH; the pH of well-buffered pond water normally fluctuates between 6.5 and 9, and a desirable total alkalinity for fish culture is 75-200 mg/L as CaCO3.
+- [[Truths/pH and Alkalinity/PHB_0016 The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan;|PHB_0016]]: The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan; WATEQ4F -1.468), and the 2023 global mean atmospheric CO2 was 419.31 ppm (NOAA GML); together they give about 0.62 mg/L dissolved CO2 in water at equilibrium with outdoor air at 1 atm and 25 C.
 
 ## Related Notes
 

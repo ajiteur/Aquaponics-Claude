@@ -2,6 +2,25 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Farm day snapshot (game step 0)
+
+- **Add a farm day snapshot: one JSON object per simulated day, with seven layers and a trust status on every value.** The statuses are modelled, scenario input, placeholder and not modelled. Why: a game screen, a dashboard or a farm report can then read one stable shape, and gaps stay visible. Asked by Ajit ("start the suggested first step"); built by Claude.
+- **The snapshot reorganises the engine output only. It changes no model and adds no number.** Why: the game must never tune the physics or the biology. Proposed by Claude.
+- **Write snapshot files to the git-ignored `local_runs` folder.** Why: a 28-day run is about 190 KB and takes 3 seconds to make again. Proposed by Claude.
+
+## 2026-12-03: Decoupled aquaponics
+
+- **Build decoupled aquaponics now (plan option 1).** Decided by Ajit (project chat, 2026-12-03). The pH daily swing runs in a parallel thread.
+- **Cost the decoupled unit as the coupled build split in two,** not as a new design: the same fish loop plus its own biofilter, and a plant loop with its own pump, hydroponic yield and top-up salts. Why: everything else stays equal, so the comparison shows only what the split changes, in any market. Proposed by Claude; values in Batch 023.
+- **Top-up salts = the no-fish salts less the share fish water replaces (Monsees 2019, 62.8%),** with 0 as a sensitivity case, rather than a nitrogen balance from feed protein. Why: aquaponic shortfalls are mostly P, K and iron, not N, and one measured whole-recipe saving is more honest than a modelled N balance. Proposed by Claude.
+- **Do not use the Delaide 2016 +39% yield gain.** Why: one small trial; Monsees found equal yield. Kept as an upside truth only. Proposed by Claude.
+
+## 2026-12-03: Daily pH swing model, per loop
+
+- **Model the daily pH swing as a separate per-loop module on top of the pH buffer.** Ajit chose this option from the next-step plan ("pH swing", 2026-12-03). The CO2 stripping rate is back-calculated from the daily-mean CO2, because no sourced CO2 transfer rate for rafts exists. Why: this keeps the daily alkalinity balance unchanged and needs no invented number. Decided by Ajit (the step); design by Claude.
+- **Do not wire it into the daily simulation yet.** A parallel thread is building the decoupled fish and plant loops in the same files. The swing takes one loop at a time, so it can join each loop after that work merges. Why: avoid two threads editing the same loop code. Decided by Claude, agreed with the coordinator.
+- **Run the feeding peak as sensitivity cases (1.0, 1.55, 1.9), not one value.** No measured daily CO2 production profile for tilapia fed every day was found. Decided by Claude; values in [[Project/Approvals/Approval Batch 024|Approval Batch 024]] for Ajit.
+
 ## 2026-12-03: Writing style, plan first and lessons for agents
 
 - **Use ASD-STE100 (Simplified Technical English) principles for procedures, how-to notes, status updates, PR descriptions and all replies to Ajit.** Short sentences, one instruction per sentence, active voice, simple words, one term for one thing. Truth notes, research notes and source quotes keep the exact scientific wording. Existing notes are not rewritten only for style. Why: clear text is easier to act on and to translate later. Ajit asked to use it for conversation too, not only procedures. Decided by Ajit. Rule: `AGENTS.md` 9A.

@@ -1,0 +1,80 @@
+# Farm day snapshot contract (v0)
+
+Status: candidate, 2026-12-03. Step 0 of the game design in
+`knowledge-vault/Project/Game Design Proposal.md`. It serves the farm path too.
+
+## Purpose
+
+A farm day snapshot is one JSON object for one simulated day. It shows every
+layer of the farm and gives each value a trust mark. A game screen, a dashboard
+or a farm report reads the snapshot. It does not read the engine's internal state.
+
+## Limits
+
+- A snapshot is derived runtime output. It is a scenario estimate, not validated, and never canon.
+- The snapshot adds no number. It only reorganises the day state of `src/simulate_day.py`.
+- It does not hold `saleable_harvest_mass_kg` in any layer. A harvest event keeps the engine's own null value.
+- The money layer is fixture cost pressure only. It is not total operating cost, revenue or profit.
+
+## How to run
+
+From the `aquaponics-project` folder:
+
+```
+python src/farm_day_snapshot.py data/simulation/scenarios/basil_raft_crop_cycle.json 28
+```
+
+The output is JSON Lines, one snapshot per line, day 1 first. The default path is
+`data/simulation/results/local_runs/snapshots/<scenario_id>_<N>d.jsonl`. Git ignores
+that folder. Use `--out` to write somewhere else.
+
+## Shape
+
+Schema: `schemas/farm_day_snapshot.schema.json`.
+
+| Key | Content |
+|---|---|
+| `snapshot_version` | `farm_day_snapshot_v0` |
+| `scenario_id`, `day` | Which run and which day |
+| `estimate_status`, `label` | `scenario_estimate`, "Scenario estimate, not validated." |
+| `layers` | `site`, `water`, `fish`, `plants`, `equipment`, `money`, `controls` |
+| `events` | Events of the day. v0 has `harvest` only. |
+| `trust_summary` | A count of readings per status, and a list of gaps |
+
+Each reading in a layer is `{value, unit, status, basis}`.
+
+## Trust status
+
+| Status | Meaning |
+|---|---|
+| `modelled` | A model updates the value every day. The model can still be a candidate; `basis` names it. |
+| `scenario_input` | The scenario file sets the value and the engine holds it. Later phases make these player controls. |
+| `placeholder` | A fixed or stand-in value with no evidence. The game must show it as a gap. |
+| `not_modelled` | The engine has no value. The value is null. It is never guessed. |
+
+The status comes from a fixed field table in `src/farm_day_snapshot.py`. For a
+value with a model basis in the state, a basis that contains `placeholder` gives
+`placeholder`, and `scenario_direct_input` gives `scenario_input`.
+
+## Readings in v0
+
+- **site:** `crop_system_type`, `air_temperature_c`
+- **water:** `water_temperature_c`, `dissolved_oxygen_mg_L`, `tan_mg_L`, `unionized_nh3_mg_L`, `nitrite_mg_L`, `nitrate_mg_L`, `pH`, `alkalinity_mg_L_as_CaCO3`, `base_dose_g_total`
+- **fish:** `species_id`, `count`, `mortality_count`, `age_days`, `average_weight_g`, `total_biomass_kg`, `daily_biomass_gain_kg`, `daily_feed_kg`, `fcr_used`, `temperature_factor`, `oxygen_factor`, `ammonia_factor`
+- **plants:** `species_id`, `plant_count`, `days_since_transplant`, `harvestable_cut_mass_g_per_plant`, `average_biomass_g`, `plant_growth_score`, `nitrate_availability_score`, `density_factor`, `light_factor`
+- **equipment:** `daily_energy_kwh`
+- **money:** `daily_operating_cost`
+- **controls:** `feed_rate_percent_body_weight_per_day`, `water_top_up_l_per_day`, `base_dosing_enabled`, `aerator_hours_per_day`, `heater_hours_per_day`, `lights_hours_per_day`
+
+## How to change the contract
+
+1. Add or change the row in `FIELDS` in `src/farm_day_snapshot.py`.
+2. Run `python -m unittest tests.test_farm_day_snapshot`.
+3. Change the version string only when a reading is removed or renamed.
+
+## Next steps (not in v0)
+
+- Player actions as daily inputs: change a control, then step one day.
+- Nitrite as a modelled two-step path.
+- Site models (heat, light, oxygen balance) and catalog costs in the snapshot.
+- Events beyond harvest: power cut, pump failure, heat wave.

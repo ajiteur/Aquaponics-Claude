@@ -19,6 +19,7 @@ From `aquaponics-project`:
 
 | What | Command |
 |---|---|
+| Farm day snapshot: one JSON line per day, every value with a trust status | `python src/farm_day_snapshot.py data/simulation/scenarios/basil_raft_crop_cycle.json 28` |
 | List the runs | `.\run.bat` or `python run.py` |
 | Basil crop cycle + Netherlands vs India economics | `.\run.bat basil_nl_vs_india` |
 | Economics for all-India and the four southern states | `.\run.bat india_states` |
