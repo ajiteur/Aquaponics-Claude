@@ -4,17 +4,17 @@ domain: "operations"
 topic: "pH and Alkalinity"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operational_guidance.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/ph-alkalinity
   - concept/base-dosing
   - concept/nitrification-acidity
@@ -23,8 +23,6 @@ tags:
 # OPG_0001
 
 > To hold pH as [[Reference/Explainers/Nitrification|nitrification]] acidifies the water, aquaponics extension guidance doses calcium hydroxide and potassium hydroxide in alternation (SRAC 454: 500 to 1,000 g of each base, alternated several times a week in the UVI-sized system); UVI dosed through a 189 L base tank and checked pH daily to hold 7.0 to 7.5.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 020 A1: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 

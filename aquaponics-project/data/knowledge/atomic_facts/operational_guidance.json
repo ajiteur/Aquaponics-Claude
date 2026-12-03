@@ -7,8 +7,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "UVI commercial raft aquaponics, 111 m3, tilapia and basil"
       },
@@ -32,7 +31,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
-        "cross_check_note": "Checked against canon PHB_0002 (UVI dose totals, accepted), PROV_GUIDE_0001/0002 (OSU: base is often needed; KOH and Ca(OH)2) and PHB_0001 (nitrification uses about 7 g alkalinity per g TAN-N)."
+        "cross_check_note": "Checked against canon PHB_0002 (UVI dose totals, accepted), PROV_GUIDE_0001/0002 (OSU: base is often needed; KOH and Ca(OH)2) and PHB_0001 (nitrification uses about 7 g alkalinity per g TAN-N).",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A1: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -56,9 +61,15 @@
             "note": "guidance or extension advice, not a measured trial result (see confidence_reason)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0002",
@@ -66,8 +77,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "source_metadata": {
         "source_id": "srac_454",
         "source_type": "extension_fact_sheet",
@@ -89,7 +99,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
-        "cross_check_note": "Overlaps canon PHB_0005 (accepted), which records the same sodium rule inside an alkalinity range; this truth records it as an operating rule and adds the other bases. SRAC 452's RAS rule of 0.17-0.20 kg NaHCO3 per kg feed does not carry over to the plant loop."
+        "cross_check_note": "Overlaps canon PHB_0005 (accepted), which records the same sodium rule inside an alkalinity range; this truth records it as an operating rule and adds the other bases. SRAC 452's RAS rule of 0.17-0.20 kg NaHCO3 per kg feed does not carry over to the plant loop.",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A2: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -112,9 +128,15 @@
             "note": "guidance or extension advice, not a measured trial result (see confidence_reason)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0003",
@@ -171,9 +193,15 @@
             "note": "Tier 3 source"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0004",
@@ -228,9 +256,15 @@
             "note": "sources conflict (see confidence_reason)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0005",
@@ -238,8 +272,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "source_metadata": {
         "source_id": "nascimento_2003_sci_agric_60_477",
         "source_type": "peer_reviewed_journal",
@@ -259,7 +292,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
-        "cross_check_note": "Operating form of canon OWQ_0054 (accepted). Short-term countermeasure in the Warm Water Lettuce Plan (days, near-zero cost)."
+        "cross_check_note": "Operating form of canon OWQ_0054 (accepted). Short-term countermeasure in the Warm Water Lettuce Plan (days, near-zero cost).",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A5: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -285,9 +324,15 @@
             "note": "guidance or extension advice, not a measured trial result (see confidence_reason)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0006",
@@ -340,9 +385,15 @@
             "note": "single source, consistency not checkable"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0007",
@@ -397,9 +448,15 @@
             "note": "single source, consistency not checkable"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0008",
@@ -407,8 +464,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "source_metadata": {
         "source_id": "choong_2016_front_physiol_7_405",
         "source_type": "peer_reviewed_journal",
@@ -430,7 +486,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
-        "cross_check_note": "Operating form of canon OWQ_0040 (accepted), OWQ_0050 and OWQ_0056. Daily kWh and cost per kg of chilling are not measured in any source read (gap)."
+        "cross_check_note": "Operating form of canon OWQ_0040 (accepted), OWQ_0050 and OWQ_0056. Daily kWh and cost per kg of chilling are not measured in any source read (gap).",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A8: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -457,9 +519,15 @@
             "note": "guidance or extension advice, not a measured trial result (see confidence_reason)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     },
     {
       "fact_id": "OPG_0009",
@@ -514,9 +582,15 @@
             "note": "guidance or extension advice, not a measured trial result (see confidence_reason)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 020"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 020",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 020 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
-      "approval_batch": "pending_batch_020"
+      "approval_batch": "batch_020"
     }
   ]
 }

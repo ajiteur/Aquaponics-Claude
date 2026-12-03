@@ -719,8 +719,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "RAS trickling filter / degasser"
       },
@@ -743,7 +742,13 @@
             "watten_ista7_co2_control_slides"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A1: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -768,8 +773,15 @@
             "note": "fish-farm degasser, not an aquaponic loop"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 019)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A5: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_019"
     },
     {
       "fact_id": "GM_0012",
@@ -777,8 +789,7 @@
       "domain": "water_quality",
       "type": "mechanism",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "RAS packed-column stripper"
       },
@@ -801,7 +812,13 @@
             "karimi_2020_aquaeng_88_102042"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A2: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -826,8 +843,15 @@
             "note": "course slides, not peer-reviewed"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 019)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A5: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_019"
     },
     {
       "fact_id": "GM_0013",
@@ -835,8 +859,7 @@
       "domain": "water_quality",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "coupled aquaponics"
       },
@@ -859,7 +882,13 @@
             "nmsu_h173_2019"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md"
+        "research_report": "data/sources/research_reports/markdown/Growing methods compared to aquaponics.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A3: accepted as a truth",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-02",
       "contributes_to": {
@@ -886,8 +915,15 @@
             "note": "guidance ranges, not measured"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 019)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A5: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_019"
     },
     {
       "fact_id": "GM_0014",
@@ -947,8 +983,15 @@
             "note": "small effects, one non-significant result"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, pending Ajit's review)"
-      }
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 019)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 019 A5: GRADE certainty as recorded",
+          "record": "Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)"
+        }
+      },
+      "approval_batch": "batch_019"
     }
   ]
 }

@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "pH and Alkalinity"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "tamu_eht147_2020"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/ph-alkalinity
   - topic/system-basics
   - concept/ph-operating-range
@@ -25,8 +25,6 @@ tags:
 # GM_0013
 
 > Texas A&M extension guidance states that plants prefer pH below 6.5, Nile tilapia grow best at pH 7-8 and nitrifiers have their optimum near 7.0-8.0 (inhibited at 6.0), so a system pH of 7 is a compromise; it keeps dissolved CO2 below 20 ppm and says limestone or crushed coral buffers pH against acidification from [[Reference/Explainers/Nitrification|nitrification]].
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 019 A3: accepted as a truth
+- Record: Approval Batches 019 and 020, approved as recommended (project chat 2026-12-03 04:20 Europe/Amsterdam)
 
 ## Contributes to
 
