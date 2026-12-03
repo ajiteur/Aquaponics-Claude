@@ -187,6 +187,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 - India (2026-11-26): trough-wall prices are blocks only; no aquaculture UV unit listed; no diesel generator with a usable price and rating; no low-head pump with a published flow at 1-3 m head (Crompton and Kirloskar pages list 12-38 m heads).
 - New categories (2026-11-26): lighting, monitoring, water treatment, backup power and harvest crates now have NL and India parts, but most lifetimes are missing (no sourced life for meters, lights in years, generators, inverters, crates), so their yearly cost shows as a gap. Lights also need hours per day. Fish handling (nets, graders, feeders) has no priced part yet.
 - Water tariffs (2026-11-26): Bengaluru BWSSB 2025 commercial slabs conflict between sources by 100x (Rs vs paise per litre); Hyderabad HMWSSB has only 2011 and 2014 slab tables (a 2026 bill plans +5% a year). Neither is wired in.
+- Hydroponic nutrients in the Netherlands: potassium nitrate, monopotassium phosphate and magnesium sulphate prices (trade suppliers show prices after login only); ammonium nitrate in both markets; micronutrients and pH acid everywhere.
 
 ## Related Notes
 

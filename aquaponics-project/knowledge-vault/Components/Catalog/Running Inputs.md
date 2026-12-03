@@ -8,6 +8,7 @@ estimates only where the approval column says so. Missing values show as "not re
 | Input | Market | Value | VAT basis | Tier | Confidence | Cross-check | Approval |
 |---|---|---|---|---|---|---|---|
 | `basil_seed_price_each` | netherlands | 0.00052 to 0.00192 EUR/seed | excl. VAT/GST (21%) | tier_3 | low | single_source | pending_batch_002 |
+| `calcium_nitrate_price_per_kg` | netherlands | 1.24 EUR/kg | incl. VAT/GST (21%) | tier_3 | low | single_source | pending_ajit_approval (Approval Batch 022) |
 | `fingerling_price_each` | netherlands | 0.5 to 1.50 EUR/fish | basis not stated | tier_3 | low | single_source | pending_batch_004 |
 | `fish_feed_price_per_kg` | netherlands | 2.92 to 3.67 EUR/kg | basis not stated (21%) | tier_3 | low | single_source | not recorded |
 | `gas_heat_kwh_per_m3` | netherlands | 8.63 to 8.79 kWh heat delivered per m3 natural gas burned in a boiler | not recorded | tier_2 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-11-26) |
@@ -18,9 +19,13 @@ estimates only where the approval column says so. Missing values show as "not re
 | `propagation_cell_price_each` | netherlands | 0.0925 to 0.13 EUR per plug | basis not stated (21%) | tier_3 | medium | corroborated | pending_batch_004 |
 | `water_price_per_m3` | netherlands | 1.34 to 1.82 EUR/m3 | incl. VAT/GST (9%) | tier_1 | medium | corroborated | not recorded |
 | `basil_seed_price_each` | india | 0.099 INR/seed | incl. VAT/GST | tier_3 | low | single_source | pending_batch_004 |
+| `calcium_nitrate_price_per_kg` | india | 30 to 58 INR/kg | basis not stated (5%) | tier_3 | medium | corroborated | pending_ajit_approval (Approval Batch 022) |
 | `fingerling_price_each` | india | 4 INR/fish | basis not stated | tier_1 | medium | corroborated | not recorded |
 | `fish_feed_price_per_kg` | india | 45 to 47 INR/kg | basis not stated | tier_3 | low | conflicting | not recorded |
+| `magnesium_sulphate_price_per_kg` | india | 12 to 48 INR/kg | basis not stated | tier_3 | low | single_source | pending_ajit_approval (Approval Batch 022) |
+| `monopotassium_phosphate_price_per_kg` | india | 65 to 174 INR/kg | basis not stated (5%) | tier_3 | medium | corroborated | pending_ajit_approval (Approval Batch 022) |
 | `ph_base_koh_price_per_kg` | india | 70 to 99 INR/kg KOH flakes | basis not stated | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-11-26) |
+| `potassium_nitrate_price_per_kg` | india | 50 to 105 INR/kg | basis not stated (5%) | tier_3 | low | corroborated | pending_ajit_approval (Approval Batch 022) |
 | `propagation_cell_price_each` | india | 0.05 to 0.34 INR per tray cell | basis not stated | tier_3 | low | corroborated | pending_batch_004 |
 | `tilapia_sale_price_per_kg` | india | 100 to 250 INR/kg | basis not stated | tier_3 | low | conflicting | approved_for_scenario_use (Ajit, 2026-12-03) |
 | `water_price_per_m3` | india | 99 to 163 INR/m3 | basis not stated | tier_1 | medium | single_source | pending_batch_002 |

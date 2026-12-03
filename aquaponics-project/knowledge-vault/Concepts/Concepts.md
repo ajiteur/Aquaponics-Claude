@@ -11,7 +11,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (18 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
-- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (5 truths)
+- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (8 truths)
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
@@ -74,7 +74,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (6 truths)
-- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (13 truths)
+- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (16 truths)
 
 ## Related Notes
 
