@@ -54,6 +54,7 @@ CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
 HEAT_DEMAND_SCRIPT = PROJECT_ROOT / "src" / "heat_demand.py"
 OXYGEN_SCRIPT = PROJECT_ROOT / "src" / "oxygen_aeration.py"
 WATER_BALANCE_SCRIPT = PROJECT_ROOT / "src" / "water_balance.py"
+REFERENCE_ET_SCRIPT = PROJECT_ROOT / "src" / "reference_et.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -236,6 +237,7 @@ def water_line(s: dict, fmt) -> str:
     return (f"    water {fmt(w.get('total_l_per_day'), 0)} L/day ({fmt((w.get('fraction_of_system_volume_per_day') or 0) * 100, 2)}%"
             f" of system water): transpiration {fmt(t.get('transpiration_l'), 0)}, evaporation {fmt(t.get('evaporation_l'), 0)},"
             f" sludge {fmt(t.get('sludge_l'), 0)}, flush {fmt(t.get('flush_l'), 0)}, exchange {fmt(t.get('exchange_l'), 0)}"
+            f" [transpiration basis: {w.get('transpiration_basis', 'n/a')}]"
             f" | L/kg plant {fmt(w.get('l_per_kg_plant'), 0)}, fish {fmt(w.get('l_per_kg_fish'), 0)},"
             f" both {fmt(w.get('l_per_kg_plant_and_fish'), 0)} (shared water: do not add)")
 
@@ -423,6 +425,7 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
     if climate_id and climate is None:
         raise ConfigError(f"Unknown site_models.climate '{climate_id}'. See data/knowledge/models/greenhouse_heat_models.json.")
     site["climate"] = climate_id
+    site["climate_record"] = climate
 
     heat_spec = spec.get("heat_demand")
     if heat_spec:
@@ -618,11 +621,16 @@ def is_decoupled(build: dict) -> bool:
 
 
 def water_balance(catalog: Catalog, build: dict, plant: dict, case: str, gaps: set, plant_kg_yr, fish_kg_yr,
-                  feed_kg_day, system_water_m3, fish_side_parts: list) -> dict:
-    """Make-up water by cause (src/water_balance.py). Flush water only where plants get a hydroponic solution."""
+                  feed_kg_day, system_water_m3, fish_side_parts: list, area: float | None = None,
+                  site: dict | None = None) -> dict:
+    """Make-up water by cause (src/water_balance.py). Flush water only where plants get a hydroponic solution.
+
+    With a site climate (site_models.climate), transpiration follows the climate: Kc x greenhouse fraction x
+    Hargreaves ET0 (src/reference_et.py, Batch 031). Without one, it uses the crop's L per kg fresh."""
     wb = load_module(WATER_BALANCE_SCRIPT, "water_balance")
     et = species_value(plant, "evapotranspiration_l_per_kg_fresh", case, build, "plant")
-    if et is None:
+    climate_et = climate_crop_et(catalog, build, plant, case, gaps, (site or {}).get("climate_record"))
+    if et is None and climate_et is None:
         gaps.add(f"water balance: evapotranspiration per kg fresh for {build['plant']} (species sizing)")
     flush = rule_value(catalog, build, "hydroponic_flush_fraction_of_transpiration", case) \
         if is_hydroponic(build) or is_decoupled(build) else 0.0
@@ -633,7 +641,34 @@ def water_balance(catalog: Catalog, build: dict, plant: dict, case: str, gaps: s
         evaporation_fraction_per_day=rule_value(catalog, build, "fish_side_evaporation_fraction_per_day", case),
         sludge_l_per_kg_feed=rule_value(catalog, build, "sludge_water_l_per_kg_feed", case),
         flush_fraction=flush or 0.0,
-        exchange_fraction_per_day=rule_value(catalog, build, "deliberate_exchange_fraction_per_day", case) or 0.0)
+        exchange_fraction_per_day=rule_value(catalog, build, "deliberate_exchange_fraction_per_day", case) or 0.0,
+        grow_area_m2=area if climate_et else None,
+        crop_et_l_per_m2_day=climate_et["annual_mean_l_per_m2_day"] if climate_et else None) | (
+        {"crop_et_climate": climate_et, "per_kg_cross_check_l_per_kg_fresh": et} if climate_et else {})
+
+
+def climate_crop_et(catalog: Catalog, build: dict, plant: dict, case: str, gaps: set, climate: dict | None) -> dict | None:
+    """Crop evapotranspiration under cover from monthly Tmin, Tmax and latitude, L per m2 per day."""
+    if not climate:
+        return None
+    m = climate.get("monthly") or {}
+    lat, t_min, t_max = climate.get("latitude_deg"), m.get("t_min_c"), m.get("t_max_c")
+    kc = species_value(plant, "crop_coefficient_kc", case, build, "plant")
+    frac = rule_value(catalog, build, "greenhouse_et0_fraction_of_outdoor", case)
+    missing = [n for n, v in (("latitude_deg", lat), ("t_min_c", t_min), ("t_max_c", t_max),
+                              (f"crop_coefficient_kc for {build['plant']}", kc),
+                              ("greenhouse_et0_fraction_of_outdoor", frac)) if v is None]
+    if missing:
+        gaps.add("water balance, climate transpiration: missing " + ", ".join(missing) + " (per-kg rate used)")
+        return None
+    ret = load_module(REFERENCE_ET_SCRIPT, "reference_et")
+    et0 = ret.monthly_et0(lat, t_min, t_max)
+    crop = ret.crop_et_monthly(et0, frac, kc)
+    return {"method": "FAO-56 Hargreaves ET0 x greenhouse fraction x Kc (Batch 031)", "climate": climate.get("model_id"),
+            "kc": kc, "greenhouse_fraction": frac,
+            "et0_outdoor_mm_day_monthly": [round(v, 2) for v in et0],
+            "crop_et_l_per_m2_day_monthly": [round(v, 2) for v in crop],
+            "annual_mean_l_per_m2_day": round(ret.annual_mean(crop), 3)}
 
 
 def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict | None = None) -> dict:
@@ -788,7 +823,7 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
 
     makeup_rule_m3_yr = makeup_m3_yr
     water = water_balance(catalog, build, plant, case, gaps, area * yld if yld else None, fish_kg_yr, feed_kg_day,
-                          system_water_m3, [tank_m3, clarifier_m3, biofilter_m3])
+                          system_water_m3, [tank_m3, clarifier_m3, biofilter_m3], area, site)
     if water["total_m3_per_yr"] is not None:
         makeup_m3_yr = water["total_m3_per_yr"]
     else:

@@ -2,7 +2,9 @@
 
 Make-up water replaces what leaves the loops:
 
-    transpiration_l  = plant fresh mass grown per day x evapotranspiration per kg fresh (per crop)
+    transpiration_l  = grow area x crop evapotranspiration per m2 (from site climate, src/reference_et.py,
+                       Batch 031); without a site climate, plant fresh mass grown per day x
+                       evapotranspiration per kg fresh (per crop)
     evaporation_l    = fish-side water (tanks, clarifier, biofilter) x evaporation fraction per day
     sludge_l         = feed per day x sludge water per kg feed
     flush_l          = transpiration_l x hydroponic flush fraction (no-fish unit and decoupled plant loop)
@@ -40,6 +42,8 @@ def daily_water_balance(
     sludge_l_per_kg_feed: float | None,
     flush_fraction: float = 0.0,
     exchange_fraction_per_day: float = 0.0,
+    grow_area_m2: float | None = None,
+    crop_et_l_per_m2_day: float | None = None,
 ) -> dict:
     """Litres a day by cause, the total, the share of system volume and litres per kg."""
     for name, value in (("plant_kg_yr", plant_kg_yr), ("fish_kg_yr", fish_kg_yr), ("feed_kg_day", feed_kg_day),
@@ -47,7 +51,8 @@ def daily_water_balance(
                         ("et_l_per_kg_fresh", et_l_per_kg_fresh),
                         ("evaporation_fraction_per_day", evaporation_fraction_per_day),
                         ("sludge_l_per_kg_feed", sludge_l_per_kg_feed), ("flush_fraction", flush_fraction),
-                        ("exchange_fraction_per_day", exchange_fraction_per_day)):
+                        ("exchange_fraction_per_day", exchange_fraction_per_day), ("grow_area_m2", grow_area_m2),
+                        ("crop_et_l_per_m2_day", crop_et_l_per_m2_day)):
         if value is not None and value < 0:
             raise ValueError(f"{name} must be >= 0")
 
@@ -56,7 +61,11 @@ def daily_water_balance(
 
     fish_side = fish_side_water_m3 or 0.0
     feed = feed_kg_day or 0.0
-    transpiration = times(plant_kg_yr / 365.0 if plant_kg_yr is not None else None, et_l_per_kg_fresh)
+    if crop_et_l_per_m2_day is not None and grow_area_m2 is not None:
+        transpiration, transpiration_basis = grow_area_m2 * crop_et_l_per_m2_day, "site_climate"
+    else:
+        transpiration = times(plant_kg_yr / 365.0 if plant_kg_yr is not None else None, et_l_per_kg_fresh)
+        transpiration_basis = "per_kg_fresh"
     terms = {
         "transpiration_l": transpiration,
         # No fish water, no fish-side evaporation or sludge: 0 needs no rate.
@@ -72,6 +81,7 @@ def daily_water_balance(
     return {
         "terms_l_per_day": {k: (round(v, 1) if v is not None else None) for k, v in terms.items()},
         "missing_terms": missing,
+        "transpiration_basis": transpiration_basis,
         "total_l_per_day": round(total, 1) if total is not None else None,
         "total_m3_per_yr": round(total * 365.0 / 1000.0, 2) if total is not None else None,
         "fraction_of_system_volume_per_day": (round(total / (system_water_m3 * 1000.0), 5)

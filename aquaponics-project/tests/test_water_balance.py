@@ -7,6 +7,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 
+import reference_et as ret  # noqa: E402
 import water_balance as wb  # noqa: E402
 
 CATALOG = json.loads((PROJECT_ROOT / "data/catalog/components_v0.json").read_text(encoding="utf-8"))["design_rules"]
@@ -64,6 +65,43 @@ class WaterBalanceTests(unittest.TestCase):
                 self.assertLess(out["fraction_of_system_volume_per_day"], 0.02)
 
 
+CLIMATE = {r["model_id"]: r for r in json.loads(
+    (PROJECT_ROOT / "data/knowledge/models/greenhouse_heat_models.json").read_text(encoding="utf-8"))["records"]
+    if r.get("kind") == "climate_normals"}
+
+
+class ReferenceEtTests(unittest.TestCase):
+    def test_fao_56_example_8_extraterrestrial_radiation(self):
+        """FAO-56 Example 8: 20 degrees S on 3 September (J = 246), Ra = 32.2 MJ m-2 day-1."""
+        self.assertAlmostEqual(ret.extraterrestrial_radiation(-20.0, 246), 32.2, delta=0.1)
+
+    def test_bad_inputs_are_rejected(self):
+        with self.assertRaises(ValueError):
+            ret.extraterrestrial_radiation(95.0, 100)
+        with self.assertRaises(ValueError):
+            ret.hargreaves_et0(20.0, 10.0, 30.0)
+        with self.assertRaises(ValueError):
+            ret.monthly_et0(52.0, [1.0] * 11, [5.0] * 12)
+        with self.assertRaises(ValueError):
+            ret.crop_et_monthly([1.0] * 12, -0.1, 1.0)
+
+    def test_warm_site_transpires_more_than_cool_site(self):
+        def annual(model_id):
+            c = CLIMATE[model_id]
+            return ret.annual_mean(ret.monthly_et0(c["latitude_deg"], c["monthly"]["t_min_c"], c["monthly"]["t_max_c"]))
+        self.assertGreater(annual("climate_normals_bengaluru_1991_2020"), annual("climate_normals_de_bilt_1991_2020"))
+
+    def test_lettuce_climate_transpiration_is_near_the_measured_per_kg_range(self):
+        """Cross-check: measured lettuce 10-21 L/kg (WAT_0008, WAT_0011); allow 5-40 for climate and yield spread."""
+        lettuce = next(p for p in SPECIES if p["species_key"] == "lettuce")["sizing"]
+        yld = sum(rng(lettuce["yield_kg_per_m2_yr"])) / 2
+        frac = sum(rng(CATALOG["greenhouse_et0_fraction_of_outdoor"])) / 2
+        for model_id, c in CLIMATE.items():
+            et0 = ret.monthly_et0(c["latitude_deg"], c["monthly"]["t_min_c"], c["monthly"]["t_max_c"])
+            l_per_m2_yr = ret.annual_mean(ret.crop_et_monthly(et0, frac, lettuce["crop_coefficient_kc"]["low"])) * 365
+            self.assertTrue(5.0 < l_per_m2_yr / yld < 40.0, model_id)
+
+
 class ConfiguratorWaterTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -79,6 +117,13 @@ class ConfiguratorWaterTests(unittest.TestCase):
             self.assertIsNotNone(w["total_l_per_day"], unit)
             self.assertAlmostEqual(sum(w["terms_l_per_day"].values()), w["total_l_per_day"], delta=0.3, msg=unit)
             self.assertAlmostEqual(s["makeup_water_m3_yr"], w["total_m3_per_yr"], delta=0.01, msg=unit)
+
+    def test_site_climate_drives_transpiration_when_the_build_has_one(self):
+        for unit, s in self.units.items():
+            w = s["water_balance"]
+            self.assertEqual(w["transpiration_basis"], "site_climate", unit)
+            area_l = s["grow_area_m2"] * w["crop_et_climate"]["annual_mean_l_per_m2_day"]
+            self.assertAlmostEqual(w["terms_l_per_day"]["transpiration_l"], area_l, delta=0.2, msg=unit)
 
     def test_flush_only_where_plants_get_a_hydroponic_solution(self):
         self.assertEqual(self.units["coupled"]["water_balance"]["terms_l_per_day"]["flush_l"], 0.0)

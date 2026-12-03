@@ -215,7 +215,8 @@ WATER_USE_READINGS = (
 )
 WATER_USE_BASIS = ("water_balance_candidate (Batch 030): today's cut-mass gain x evapotranspiration per kg fresh, "
                    "fish-side water x evaporation fraction, today's feed x sludge water per kg feed, catalog mid "
-                   "values; climate does not change the rates yet")
+                   "values; the daily scenario has no site climate table, so the climate-driven transpiration "
+                   "of the configurator (Batch 031) is not used here")
 
 
 def _mid(spec: dict | None) -> float | None:
