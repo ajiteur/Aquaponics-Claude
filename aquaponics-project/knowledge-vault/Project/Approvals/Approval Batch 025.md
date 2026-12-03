@@ -1,6 +1,6 @@
 # Approval Batch 025
 
-Status: open, recommended by Claude on 2026-12-03. Daily pH swing wired into the daily simulation, per loop. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry "Daily pH swing in the daily simulation"). Code: `src/simulate_day.py`, `src/ph_swing.py`, `src/farm_day_snapshot.py`. Contract: `docs/farm_day_snapshot_contract.md`.
+Status: approved as recommended by Ajit on 2026-12-03 (17:31 Europe/Amsterdam, "approve batch 025 as recommended"), after he merged PR #91. Applied: the daily pH swing runs per loop in the daily simulation for scenario use, report-only (A1-A3); the example scenario inputs are design choices (B1); the gaps in C stay open. No canon value changed. Daily pH swing wired into the daily simulation, per loop. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry "Daily pH swing in the daily simulation"). Code: `src/simulate_day.py`, `src/ph_swing.py`, `src/farm_day_snapshot.py`. Contract: `docs/farm_day_snapshot_contract.md`.
 
 This batch adds no new number and no new truth. It asks for the way the approved model ([[Project/Approvals/Approval Batch 024|Approval Batch 024]]) runs inside the daily simulation.
 
