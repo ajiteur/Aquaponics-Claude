@@ -15,6 +15,9 @@ apply in full.
 - The PDFs and the distilled research pack in this folder are source evidence, not canon.
 - Work on a branch, keep commits small and scoped, and do not commit or push unless the
   user asks.
+- At session start, read `knowledge-vault/Project/Lessons for Agents.md` (`AGENTS.md` 0A).
+- Write replies to Ajit in the STE style of `AGENTS.md` 9A. Make a plan first for
+  next-step, priority and large work (`AGENTS.md` 7A).
 
 ## Coding behaviour
 
