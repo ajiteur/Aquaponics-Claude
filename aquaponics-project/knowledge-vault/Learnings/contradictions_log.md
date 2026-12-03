@@ -29,8 +29,8 @@ is found or Ajit closes it.
 | [[#UQ-018]] | model_added_candidate | high | ph drift without alkalinity buffer |
 | [[#UQ-019]] | open | high | alkalinity return terms default |
 | [[#UQ-020]] | model_changed_candidate | medium | tilapia fcr depends on ration |
-| [[#UQ-021]] | resolved_pending_user_review | high | tilapia appetite in cool water |
-| [[#UQ-022]] | resolved_pending_user_review | medium | tilapia growth ignores stocking density and low do |
+| [[#UQ-021]] | resolved | high | tilapia appetite in cool water |
+| [[#UQ-022]] | resolved | medium | tilapia growth ignores stocking density and low do |
 | [[#UQ-023]] | open | medium | tilapia growth loss in small aquaponic units at low density |
 | [[#UQ-024]] | open | high | tilapia farm gate sale price unknown |
 
@@ -219,7 +219,7 @@ is found or Ajit closes it.
 ### UQ-021
 
 - Topic: tilapia appetite in cool water
-- Status: resolved_pending_user_review; priority: high
+- Status: resolved; priority: high
 - Issue: The model caps intake at the SRAC 282 high band x f_T (about 2.1 percent of body weight per day above 75 g at 22 C). Subramanian 2025 printed intake equal to feed offered at 22 C: 7.65 g/fish/day for the 60 g ration (about 9 percent of body weight at stocking, about 3 percent on average) with FCR 1.67. The model eats 61 percent of that and underpredicts gain by 37 percent; with no cap it is within 3 percent.
 - Why unresolved: Sources disagree on appetite at 20 to 24 C. Lower: Santos 2013 growth rate 0.67 of optimum at 22 C (used as f_T), FAO W5268E anabolism scalar 0.27 at 22.4 C, Workagegn 2014. Higher: Mirea 2013 (growth not significantly lower at 20 and 24 C), Subramanian 2025. No source measures satiation intake by temperature for Nile tilapia above 30 g in tanks. Subramanian is low confidence (fetch summary, Table 5 vs Table 8 mismatch, stocking density mismatch).
 - Evidence still needed: A satiation-fed Nile tilapia trial at 20 to 26 C with printed feed intake (for example Azaza 2008 Tables, Mirea 2013 full text, Workagegn 2014 full report); the Subramanian PDF Tables 5 and 8 checked by hand.
@@ -228,7 +228,7 @@ is found or Ajit closes it.
 ### UQ-022
 
 - Topic: tilapia growth ignores stocking density and low do
-- Status: resolved_pending_user_review; priority: medium
+- Status: resolved; priority: medium
 - Issue: The fish model has no crowding or low-dissolved-oxygen growth penalty, so fish at 3.0 and 4.5 kg/m3 grow as fast as at 1.5 kg/m3. Hadjeb et al. 2026 (Algeria, NFT, 28 to 30 C) printed end weights of 57.2, 36.1 and 29.0 g and FCR 1.54, 2.40 and 5.20 at 1.5, 3.0 and 4.5 kg/m3 with DO 5.6, 4.7 and 3.95 mg/L; the model gives about 54 g and FCR 1.7 for all three (+49 and +86 percent on weight at the higher densities).
 - Why unresolved: One held-out source (Tier 2, read through a fetch extract). The trial cannot separate crowding from low DO, and a penalty needs a sourced DO or density growth response for Nile tilapia, not a fit to this trial.
 - Evidence still needed: A Tier 1 or 2 tilapia growth response to DO (for example mg/L thresholds from a controlled trial or a bioenergetic model) and, separately, to stocking density at adequate DO.
@@ -262,6 +262,7 @@ until the conflict is resolved or split by context.
 - [[Truths/Fish Growth and Feed/FISH_0010 In the FAO bioenergetic growth model for Nile tilapia, growth is food|FISH_0010]] (provisional): In the FAO bioenergetic growth model for Nile tilapia, growth is food assimilated for growth (b(1 - a) = 0.7108 x 0.9441) minus fasting catabolism; temperature scales food consumption and catabolism (catabolism rises by exp(0.0288 per C)), not the conversion terms b and a. Checked against `fao_w5268e_annex3`, `mirea_2013`, `hamed_2024_bmc_vet_res`, `workagegn_2014`, `azaza_2008`.
 - [[Truths/Fish Growth and Feed/FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of|FISH_0022]] (provisional): Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of body weight a day grew at 2.03, 2.60 and 2.62 percent a day at 24, 28 and 32 C, and converted feed better as temperature rose (feed conversion efficiency 14.2, 18.8 and 25.0 percent, wet gain on dry feed). Checked against `likongwe_1996`, `mirea_2013`, `hamed_2024_bmc_vet_res`. Mirea 2013 and Hamed 2024 found no conversion penalty in cooler water; kept in UQ-017.
 - [[Truths/Energy and Climate/HEAT_0007 KEMA (2012) modelled heat demand for a 2 ha Venlo greenhouse radish|HEAT_0007]] (provisional): KEMA (2012) modelled heat demand for a 2 ha Venlo greenhouse: radish at 12 C day / 8 C night 381.5 MJ/m2/yr (12.0 m3 a.e.); cold pot plant at 15/13 C with screen 682.4 MJ/m2/yr (21.5 m3 a.e.). Checked against `kema_2012_edepot_289335`, `kema_2009_edepot_289333`. KEMA 2009 radish at the same setpoints: about 5.4 m3 a.e./m2/yr.
+- [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004]] (provisional): Fish-culture guidance protects fish against nitrite by adding salt to raise chloride relative to nitrite, but the recommended ratio differs in basis: SRAC 452 gives 6-10 parts chloride per part NO2-N in its text and 5-6 in its table, and UF/IFAS gives 6 per NO2- ion with at least 20 mg/L chloride. Checked against `srac_452`, `uf_ifas_vm86`, `yanbo_2006_fpb_32_49`.
 - [[Truths/Oxygen and Water Quality/OWQ_0004 Lettuce in floating rafts at 24 C showed no growth difference across|OWQ_0004]] (provisional): Lettuce in floating rafts at 24 C showed no growth difference across root-zone dissolved oxygen from 2.1 to 16.8 mg/L, so its critical DO is below 2.1 mg/L; lettuce root respiration stopped near 78 umol/L (about 2.5 mg/L) at 23 C. Checked against `goto_1996_acta_hort_440`, `chun_takakura_1994_ecb_32_125`, `mattson_2016_gpn_cornell_leafy_greens`.
 - [[Truths/Components and Design/OWQ_0017 Clean-water oxygen transfer efficiency is about 6-7.5 percent per|OWQ_0017]] (provisional): Clean-water oxygen transfer efficiency is about 6-7.5 percent per metre of submergence for fine-pore diffusers (also stated as 3-4 percent) and up to about 3 percent per metre for coarse bubbles, so diffusers 0.3-1.5 m deep dissolve only a few to about 10 percent of the oxygen in the air. Checked against `stenstrom_rosso_2010_ucla_aeration_notes`.
 - [[Truths/Oxygen and Water Quality/OWQ_0021 Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60|OWQ_0021]] (provisional): Fish respiration releases about 1.38 g CO2 per g O2 consumed; the 60 mg/L CO2 operational level often quoted for tilapia rests on unpublished data. Checked against `watten_ista7_co2_control_slides`, `hamad_2024_aquaculture_590_741038`, `srac_452`.

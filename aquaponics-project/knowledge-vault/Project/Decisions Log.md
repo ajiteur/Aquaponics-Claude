@@ -2,6 +2,15 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Approval Batches 016 to 018 approved
+
+- **Approve Batches 016, 017 and 018 as recommended, in one reply.** Accepted as truths: CUT_0001, FISH_0013-0015, GM_0001-0005 and GM_0008. Approved for scenario use: the India tilapia sale price ₹100-250/kg (low confidence, fish sales offset only), the opt-in fish sales offset, the duckweed lever as conditional, the cool-water appetite range as sensitivity cases, and the low-oxygen appetite factor on by default (still a candidate model). No crowding term. UQ-021 and UQ-022 resolved; UQ-023 and UQ-024 stay open. Aeration from the oxygen balance stays a conditional lever. All other truths in the three batches stay candidates. GRADE certainty approved as recorded. Decided by Ajit (project chat, 00:08 Europe/Amsterdam); recorded by Claude.
+- **Next model step: a no-fish hydroponic baseline beside every aquaponics build, then decoupled aquaponics** (Batch 018 B, approved as recommended). Why: the evidence says aquaponic yields average about 17% below hydroponics, so every build should show the comparison. Decided by Ajit.
+
+## 2026-12-03: Fill Operational Guidance
+
+- **Keep candidates and accepted guidance in one file, `operational_guidance.json`, as the topic files do.** Why: the April split left the note Ajit reads empty, because no guidance candidate had been promoted. Nine candidates (OPG_0001-0009: base dosing, no sodium bicarbonate, feeding by dissolved oxygen, chloride against nitrite, cool germination, bolting-resistant lettuce, jute-wrapped NFT, root-zone chilling, basil above 12 °C) wait for Ajit's review. Asked by Ajit; done by Claude.
+
 ## 2026-12-02: Reference game study and game design direction
 
 - **Use the shared game only as inspiration, and benchmark against its loop shape, not its numbers.** Why: it was never released (put on hold by its developer in 2019), has no player reviews, and its public description names only five water readings, fewer than our engine already models. See [[Project/Reference Game Study|Reference Game Study]]. Asked by Ajit; study by Claude.
@@ -186,6 +195,7 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Keep aquaponics as the project's direction.** No method found beats it on cost, energy, water and risk together. Vertical farms use the most purchased energy per kg (GM_0006) and most of the large ones failed in 2023-2025 (GM_0007); aeroponics has no consistent yield gain (GM_0008, GM_0009). Proposed by Claude; waiting on Ajit's review.
 - **Add a no-fish hydroponic baseline next to every aquaponics build.** Why: published yields are a little higher without fish unless the aquaponic water is supplemented (GM_0001), and the fish side usually loses money (GM_0002, GM_0003), so each market needs to show whether the fish loop pays for itself. Needs a fertiliser price per market first. Proposed by Claude; waiting on Ajit's review.
 - **Add decoupled aquaponics as a second configuration, and BSF larvae meal as a candidate feed swap.** Why: decoupling removes the one-pH compromise behind UQ-019 (GM_0004, GM_0005); BSF meal replaced 50-75% of feed without growth loss in small trials (GM_0010). Both wait for local prices. Proposed by Claude; waiting on Ajit's review.
+- **Keep the pH swing (one loop, CO2 down for the plants, stripper up for the fish) as a research candidate behind decoupling.** Why: the chemistry is sound and borrows no net acid (GM_0012), but no aquaponics trial was found, it needs about 90% CO2 removal against 40-78% per degasser pass (GM_0011), and nitrification would have to move to the fish side. Screen it report-only first. Asked for by Ajit; proposed by Claude.
 - **Add the concept "Growing Methods Compared".** Nine truths share the question "how does aquaponics compare with other ways of growing". Recorded in [[Project/Vault Structure Decisions|Vault Structure Decisions]]. Decided by Claude.
 
 ## 2026-11-26: Basil and gravel-bed validation fixes

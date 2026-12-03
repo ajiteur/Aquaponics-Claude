@@ -1,6 +1,6 @@
 # Approval Batch 017
 
-Status: open. Fish growth in cool, low-oxygen and crowded water (open questions UQ-021 and UQ-022), 2026-12-02. Summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]. Report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`.
+Status: approved as recommended by Ajit on 2026-12-03 (00:08 Europe/Amsterdam, "approve batches 016 to 018 as recommended"). Applied: appetite review and low-DO factor approved for scenario use (still candidate models), no crowding term, UQ-021 and UQ-022 resolved, FISH_0013-0015 accepted, FISH_0016-0022 stay candidates, GRADE certainty approved for all 10. Fish growth in cool, low-oxygen and crowded water (open questions UQ-021 and UQ-022), 2026-12-02. Summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]. Report: `data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md`.
 
 Answer with one line, for example "approve batch 017 as recommended", or name the items you want changed.
 

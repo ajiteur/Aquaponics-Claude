@@ -4,17 +4,17 @@ domain: "system_comparison"
 topic: "System Basics"
 type: "comparison"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "ayipio_2019_sustainability_11_6511"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/growing_methods_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_comparison
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/plants-light
   - concept/growing-methods
@@ -24,8 +24,6 @@ tags:
 # GM_0001
 
 > A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop yields lower on average than conventional hydroponics (log response ratio -0.19, 95% CI -0.43 to -0.067; about 17% lower when back-transformed by the reviewer), with nutrient supplementation of the aquaponic water raising relative yield and lettuce doing relatively better than other crops.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 018 A1: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

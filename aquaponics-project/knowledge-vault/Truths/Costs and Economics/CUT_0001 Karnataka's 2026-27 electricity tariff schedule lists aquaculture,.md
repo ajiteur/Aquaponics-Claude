@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Costs and Economics"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "kerc_tariff_order_2026_27"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/cost_lever_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/costs-economics
   - topic/energy-climate
   - concept/market-prices
@@ -25,8 +25,6 @@ tags:
 # CUT_0001
 
 > Karnataka's 2026-27 electricity tariff schedule lists aquaculture, prawn culture, hatcheries and green houses under LT-5 (industrial), at Rs 4.40 per kWh plus Rs 150 per HP per month; the cheaper LT-4(c) rate (Rs 3.45 per kWh) covers horticultural nurseries and plantations, not aquaculture.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -52,7 +50,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 016 C1: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

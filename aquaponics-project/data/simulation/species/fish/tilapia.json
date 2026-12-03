@@ -518,7 +518,7 @@
       },
       "appetite_review_2026_12_02": {
         "status": "candidate_pending_user_review",
-        "approval_batch": "pending_batch_017",
+        "approval_batch": "batch_017",
         "decision_recommended": "Keep f_T points and the intake cap unchanged; record the evidence range as sensitivity cases.",
         "sensitivity_cases": {
           "low_qiang_2014": {
@@ -582,7 +582,14 @@
         },
         "evidence_for_cap_level": "Measured satiation intake at the optimum is at or below the cap: Tran-Duy et al. satiation 16.0 g/kg^0.8/d at 28 C (2.5 percent body weight at 100 g); Lei and Li 2000 (red tilapia hybrid 25 g, 28 C, abstract): maximum food consumption 2.59 percent body weight a day, lower at 22 and 34 C; SRAC 282 high band 3 to 5 percent.",
         "subramanian_resolution": "The only source above the cap, Subramanian 2025 at 22 C, prints total intake per fish but no trial length; the derived 139 to 142 days (total feed / daily feed) puts intake at satiation-at-28-C levels. The paper also describes three 3-month phases: run over about 274 days the default model is within 25 percent on all three rations (+17, +6, -11 percent; validation sensitivity block). The conflict is the trial length, not the cap.",
-        "still_conflicting": "Mirea 2013 (abstract: growth not significantly lower at 20 and 24 C, 33.5 g fish) and Likongwe 1996 (fixed 3 percent ration: SGR 2.03 at 24 C vs 2.60 at 28 C, FCE 14.2 vs 18.8 percent, so conversion, not appetite, fell) are not explained; conversion vs temperature stays in UQ-017."
+        "still_conflicting": "Mirea 2013 (abstract: growth not significantly lower at 20 and 24 C, 33.5 g fish) and Likongwe 1996 (fixed 3 percent ration: SGR 2.03 at 24 C vs 2.60 at 28 C, FCE 14.2 vs 18.8 percent, so conversion, not appetite, fell) are not explained; conversion vs temperature stays in UQ-017.",
+        "approval_status": "approved_for_scenario_use",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "A1: keep f_T and the appetite cap unchanged; the evidence range runs as sensitivity cases",
+          "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        }
       }
     },
     "validation": {
@@ -631,7 +638,7 @@
     ],
     "oxygen_response": {
       "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_017",
+      "approval_batch": "batch_017",
       "added_utc": "2026-12-02",
       "apply": true,
       "rule": "intake capacity x f_DO(DO, fish weight). f_DO = 1 at or above the incipient DO; straight line from (incipient DO, 1.0) down to (1.5 mg/L, 0.6), then to 0 at 0.8 mg/L. DO is the scenario's water_state.dissolved_oxygen_mg_L (a site or design input, so the rule is location-agnostic). When DO is not given, f_DO = 1.",
@@ -681,12 +688,19 @@
             "boyd_hanson_2010_gaa"
           ]
         }
+      },
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "A2: low-DO appetite factor f_DO on by default for scenario use, still a candidate model; A3: no stocking-density term",
+        "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
       }
     }
   },
   "runtime_sync": {
     "scope": "species",
-    "generated_at_utc": "2026-12-02T22:41:42Z",
+    "generated_at_utc": "2026-12-03T03:13:01Z",
     "canonical_source": "data/knowledge/species/fish/tilapia.json",
     "runtime_target": "data/simulation/species/fish/tilapia.json",
     "ownership": "data/knowledge is canonical; data/simulation is a derived runtime mirror."

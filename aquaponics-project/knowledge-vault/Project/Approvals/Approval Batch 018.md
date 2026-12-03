@@ -1,6 +1,6 @@
 # Approval Batch 018
 
-Status: open, waiting on Ajit. Opened 2026-12-02 with PR #68 (growing methods compared to aquaponics). Ten candidate truths, GM_0001 to GM_0010. Rule used for the recommendations: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation.
+Status: approved as recommended by Ajit on 2026-12-03 (00:08 Europe/Amsterdam, "approve batches 016 to 018 as recommended"). Applied: GM_0001-0005 and GM_0008 accepted, GM_0006, 0007, 0009 and 0010 stay candidates, GRADE certainty approved for all 10. B: next model step is a no-fish hydroponic baseline beside every aquaponics build, then decoupled aquaponics.  Opened 2026-12-02 with PR #68 (growing methods compared to aquaponics). Ten candidate truths, GM_0001 to GM_0010. Rule used for the recommendations: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation.
 
 Evidence: `data/sources/research_reports/markdown/Growing methods compared to aquaponics.md`. Summary: [[Learnings/Growing Methods Compared|Growing Methods Compared]].
 

@@ -22,7 +22,7 @@ Check each note's context before reusing a value.
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
-- [[Truths/Costs and Economics/CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,|CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,]] (provisional)
+- [[Truths/Costs and Economics/CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,|CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,]] (accepted, approved)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 

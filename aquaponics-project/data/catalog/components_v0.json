@@ -6198,9 +6198,16 @@
         "vat_rate_basis": null,
         "note": "A sale price, not a cost. GST basis of the listings not recorded; Rs 250 says 'excluding all taxes'."
       },
-      "status": "candidate_pending_user_review",
+      "status": "candidate",
       "approval_batch": "Approval Batch 016",
-      "use": "Fish sales offset only (build.fish_credit). Never part of counted cost."
+      "use": "Fish sales offset only (build.fish_credit). Never part of counted cost.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 016 B1: Rs 100-250/kg for the fish sales offset only, labelled low confidence; farm-gate price stays open as UQ-024",
+        "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+      }
     }
   ],
   "tax_rules": {

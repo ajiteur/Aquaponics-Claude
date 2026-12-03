@@ -17,10 +17,13 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 013|Approval Batch 013]]: approved as recommended by Ajit on 2026-12-02
 - [[Project/Approvals/Approval Batch 014|Approval Batch 014]]: approved as recommended by Ajit on 2026-12-02
 - [[Project/Approvals/Approval Batch 015|Approval Batch 015]]: approved as recommended by Ajit on 2026-12-02
-- [[Project/Approvals/Approval Batch 016|Approval Batch 016]]: open (cost levers, tilapia sale price)
-- [[Project/Approvals/Approval Batch 017|Approval Batch 017]]: open (fish growth in cool, low-oxygen and crowded water)
-- [[Project/Approvals/Approval Batch 018|Approval Batch 018]]: open, growing methods compared (GM_0001-0010), PR #68
-- [[Project/Approvals/Approval Batches 016 to 018 (one reply)|Approval Batches 016 to 018 (one reply)]]: the three open batches in one list, answered with one reply
+- [[Project/Approvals/Approval Batch 016|Approval Batch 016]]: approved as recommended by Ajit on 2026-12-03 (cost levers, tilapia sale price)
+- [[Project/Approvals/Approval Batch 017|Approval Batch 017]]: approved as recommended by Ajit on 2026-12-03 (fish growth in cool, low-oxygen and crowded water)
+- [[Project/Approvals/Approval Batch 018|Approval Batch 018]]: approved as recommended by Ajit on 2026-12-03, growing methods compared (GM_0001-0010), PR #68
+- [[Project/Approvals/Approval Batches 016 to 018 (one reply)|Approval Batches 016 to 018 (one reply)]]: the three batches in one list, approved with one reply on 2026-12-03
+- [[Project/Approvals/Approval Batch 019|Approval Batch 019]]: open, pH swing (GM_0011-0014)
+- [[Project/Approvals/Approval Batch 020|Approval Batch 020]]: open, operational guidance (OPG_0001-0009)
+- [[Project/Approvals/Approval Batches 019 and 020 (one reply)|Approval Batches 019 and 020 (one reply)]]: the two open batches in one list, answered with one reply
 
 ## Related Notes
 

@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "tsadik_kutty_1987_fao"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/dissolved-oxygen-needs
@@ -25,8 +25,6 @@ tags:
 # FISH_0015
 
 > Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60 percent less food when dissolved oxygen fell from about 7 mg/L to about 1.5 mg/L, and FCR rose from 1.45 to 6.75; relative growth was 0.032 to 0.034 g/g/day at high DO, 0.014 at 3.4 mg/L and 0.004 to 0.006 at 1.1 to 1.3 mg/L.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 017 B2: accepted as a truth
+- Record: Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)
 
 ## Contributes to
 

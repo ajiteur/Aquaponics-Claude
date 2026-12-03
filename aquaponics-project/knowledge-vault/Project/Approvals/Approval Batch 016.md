@@ -1,6 +1,6 @@
 # Approval Batch 016
 
-Status: open, waiting for Ajit. Opened 2026-12-02 for the cost-reduction pass ("get the base unit to break even"). Findings: [[Learnings/Cost Levers|Cost Levers]]. Everything is a scenario estimate, not validated: not profit, viability or commercial proof.
+Status: approved as recommended by Ajit on 2026-12-03 (00:08 Europe/Amsterdam, "approve batches 016 to 018 as recommended"). Applied: CUT_0001 accepted; tilapia sale price ₹100-250/kg approved for scenario use (fish sales offset only, low confidence, UQ-024 open); fish sales offset and duckweed lever approved (duckweed conditional); aeration from the oxygen balance stays conditional; CUT_0002-0006 stay candidates.  Opened 2026-12-02 for the cost-reduction pass ("get the base unit to break even"). Findings: [[Learnings/Cost Levers|Cost Levers]]. Everything is a scenario estimate, not validated: not profit, viability or commercial proof.
 
 ## A. Pull request
 
