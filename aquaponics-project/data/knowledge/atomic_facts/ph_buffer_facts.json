@@ -851,7 +851,13 @@
             "note": "single source, consistency not checkable"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 024"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 024",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 024 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
       }
     },
     {
@@ -916,7 +922,13 @@
             "note": "Tier 3 source (preprint)"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 024"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 024",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 024 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
       }
     },
     {
@@ -925,8 +937,7 @@
       "domain": "water_quality",
       "type": "mechanism",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "earthen fish ponds with phytoplankton",
         "note": "direction only for aquaponics; shaded raft loops have far less algae"
@@ -950,7 +961,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
-        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)"
+        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 024 B3: accepted as a truth",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -976,7 +993,13 @@
             "note": "see confidence_reason"
           }
         ],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 024"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 024",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 024 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
       }
     },
     {
@@ -985,8 +1008,7 @@
       "domain": "water_quality",
       "type": "parameter",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "any freshwater loop open to air",
         "note": "0.62 mg/L is our arithmetic; greenhouse air with CO2 enrichment holds more; no temperature correction"
@@ -1011,7 +1033,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
-        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)"
+        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 024 B4: accepted as a truth",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -1031,7 +1059,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; candidate, pending Approval Batch 024"
+        "basis": "mapped from confidence (Batch 012 rule) by the Gatekeeper; approved, Batch 024",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 024 B5: GRADE certainty as recorded",
+          "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+        }
       }
     }
   ]

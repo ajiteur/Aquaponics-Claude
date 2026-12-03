@@ -1309,7 +1309,9 @@
       "unit": "fraction of the hydroponic fertiliser salts that fish water replaces in a decoupled plant loop",
       "favourable": "high",
       "derivation": "Monsees et al. 2019 (decoupled tilapia RAS + lettuce, plant loop at pH 5.8): 'The use of aquaponic fish water saved 62.8% mineral fertilizer and fully substituted the required water for the nutrient solution in comparison to the control.' Applied to every salt of the hydroponic recipe. Per salt the same study saved more calcium nitrate (84.6%) and potassium nitrate (68.4%), seen only in a summary of the results, so not used.",
-      "source_ids": ["monsees_2019_plos_one_14_e0218368"],
+      "source_ids": [
+        "monsees_2019_plos_one_14_e0218368"
+      ],
       "source_tier": "tier_1",
       "source_gate": "conditional",
       "source_gate_reason": "Peer-reviewed trial, abstract value read verbatim; one site, one crop (lettuce) at that study's fish-to-plant ratio.",
@@ -1317,11 +1319,19 @@
       "confidence_reason": "Single study. The saving depends on how much fish feed each m2 of plants receives, and the study's ratio is not scaled to the unit being costed. Run with 0 (no saving) as a sensitivity case.",
       "corroboration": {
         "status": "single_source",
-        "source_ids": ["monsees_2019_plos_one_14_e0218368"]
+        "source_ids": [
+          "monsees_2019_plos_one_14_e0218368"
+        ]
       },
       "status": "candidate",
-      "approval_status": "pending_user_review",
-      "used_by": "system_type decoupled"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "system_type decoupled",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Batch 023 A3: fertiliser saving 0.628 for scenario use, low confidence; 0 run as a sensitivity case",
+        "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+      }
     },
     "decoupled_plant_loop_flow_share": {
       "low": 1.0,
@@ -1330,7 +1340,14 @@
       "favourable": "low",
       "note": "Design choice, not evidence: the plant loop gets its own pump at the same flow as the fish loop (the no-fish baseline also keeps the fish-loop flow). No sourced hydroponic flow rule, so this is likely an upper bound.",
       "status": "design_choice",
-      "used_by": "system_type decoupled"
+      "used_by": "system_type decoupled",
+      "approval_status": "approved_as_design_choice",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Batch 023 A4: plant-loop flow = fish-loop flow, a design choice (likely an upper bound)",
+        "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
+      }
     }
   },
   "components": [
