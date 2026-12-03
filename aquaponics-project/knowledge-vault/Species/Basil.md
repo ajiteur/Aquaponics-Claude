@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (36)
+## Truths (37)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -56,6 +56,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese'|SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese']] (provisional, approved)
 - [[Truths/Plants and Light/WAT_0004 In an indoor bench-scale koi-basil deep water culture system with no|WAT_0004 In an indoor bench-scale koi-basil deep water culture system with no]] (provisional)
 - [[Truths/Plants and Light/WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants|WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants]] (provisional)
+- [[Truths/Plants and Light/WAT_0019 FAO-56 Table 12 gives single time-averaged crop coefficients for|WAT_0019 FAO-56 Table 12 gives single time-averaged crop coefficients for]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 

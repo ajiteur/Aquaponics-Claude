@@ -19,6 +19,26 @@ The carbonate buffer model now replaces each day's alkalinity loss in full and c
 
 Meaning: the base dose no longer hides an ammonia rise at real feed rates. The cost of base is now set by UQ-019, not by a cap.
 
+## 2026-12-04: Climate-driven transpiration (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/energy-climate #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands
+
+With a site climate (`site_models.climate`), transpiration is now crop factor × greenhouse factor × Hargreaves ET0 × grow area, month by month (`src/reference_et.py`, candidate, [[Project/Approvals/Approval Batch 031|Approval Batch 031]]). Inputs: latitude and monthly Tmin and Tmax only. Without a climate, the per-kg rate of Batch 030 stays.
+
+| Site | Outdoor ET0, mean mm/day | Crop ET under cover, L/m²/day (basil) | Basil coupled, L/day (100 m²) | Share of system water/day | L/kg basil | L/kg both |
+|---|---:|---:|---:|---:|---:|---:|
+| Bengaluru | 4.5 (3.5-5.7 by month) | about 3.1 | 674 | 1.47 % | 102 | 59 |
+| De Bilt | 2.1 (0.3-4.3 by month) | about 1.4 | 509 | 1.11 % | 148 | 62 |
+
+- **Karnataka now matches the UVI figure.** 1.47 % a day against the measured 1-1.5 % at UVI, which is also a tropical site.
+- **Lettuce lands near the measured per-kg values.** Transpiration is about 23 L/kg in Bengaluru and about 11 L/kg in De Bilt, against the measured 10-21 L/kg.
+- **The no-fish unit's water now depends on the site.** Karnataka 30-53 L/kg basil, NL 21-64 L/kg.
+- **Hargreaves likely overstates De Bilt.** FAO-56 says it overpredicts in humid air. A heated glasshouse in winter may transpire more than the method shows. Both are unchecked.
+- **Cost moved by less than ₹2/kg** (Karnataka coupled ₹159.67 mid).
+- **The daily snapshot does not use this yet.** Daily scenarios have no climate table.
+
+Not counted: transport, own labour, land, packaging.
+
 ## 2026-12-03: Water balance in the configurator and the farm day snapshot (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/components-design #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands

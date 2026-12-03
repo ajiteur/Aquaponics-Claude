@@ -37,6 +37,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 029|Approval Batch 029]]: approved as recommended by Ajit on 2026-12-04, water use per kg (WAT_0001-0014) and the next water step
 - [[Project/Approvals/Approval Batches 028 and 029 (one reply)|Approval Batches 028 and 029 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-04
 - [[Project/Approvals/Approval Batch 030|Approval Batch 030]]: open, water balance build: evapotranspiration per kg, evaporation, sludge water, flush, exchange (WAT_0015-0016)
+- [[Project/Approvals/Approval Batch 031|Approval Batch 031]]: open, climate-driven transpiration: Hargreaves ET0, greenhouse factor, crop factors (WAT_0017-0021)
 
 ## Related Notes
 
