@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts from the growing methods comparison (2026-12-02): aquaponics vs hydroponics, decoupled aquaponics, vertical farms, aeroponics, substrate and BSF feed. GM_0011-0014 (pH swing) added the same day. All candidates pending Ajit's review. Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Growing methods compared to aquaponics.md GM_0002 and GM_0003 add to the accepted UE_0010 and UE_0009 from the same sources rather than repeating them.",
+  "description": "Atomic facts from the growing methods comparison (2026-12-02): aquaponics vs hydroponics, decoupled aquaponics, vertical farms, aeroponics, substrate and BSF feed. All candidates pending Ajit's review. Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Growing methods compared to aquaponics.md GM_0002 and GM_0003 add to the accepted UE_0010 and UE_0009 from the same sources rather than repeating them.",
   "facts": [
     {
       "fact_id": "GM_0001",

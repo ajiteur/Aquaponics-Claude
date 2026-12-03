@@ -1,6 +1,6 @@
 # Approval Batch 018
 
-Status: open, waiting on Ajit. Opened 2026-12-02 with PR #68 (growing methods compared to aquaponics). Fourteen candidate truths, GM_0001 to GM_0014 (GM_0011-0014 added the same day for the pH swing). Rule used for the recommendations: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation.
+Status: open, waiting on Ajit. Opened 2026-12-02 with PR #68 (growing methods compared to aquaponics). Ten candidate truths, GM_0001 to GM_0010. Rule used for the recommendations: accept only corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates. Nothing here changes the simulation.
 
 Evidence: `data/sources/research_reports/markdown/Growing methods compared to aquaponics.md`. Summary: [[Learnings/Growing Methods Compared|Growing Methods Compared]].
 
@@ -18,17 +18,11 @@ Evidence: `data/sources/research_reports/markdown/Growing methods compared to aq
 | A8 | GM_0008: lettuce best in DWC or NFT, arugula best in aeroponics | Tier 1, medium, corroborated | **Accept** |
 | A9 | GM_0009: substrate beat water culture by 144% for strawberry | Tier 1, low, single source | **Keep as candidate** |
 | A10 | GM_0010: BSF larvae meal replaced 50-75% of tilapia feed or fishmeal without growth loss | Tier 2, low, corroborated | **Keep as candidate** |
-| A11 | GM_0011: CO2 degassers remove 40-78% per pass; about 26 kJ heat per g CO2 removed at GLR 5 | Tier 1, medium, corroborated | **Accept** |
-| A12 | GM_0012: stripping CO2 raises pH without changing alkalinity | Tier 2, medium, corroborated | **Accept** |
-| A13 | GM_0013: TAMU, pH 7 is a compromise for plants, fish and nitrifiers; CO2 below 20 ppm; limestone buffers | Tier 1, medium, corroborated | **Accept** |
-| A14 | GM_0014: root-zone carbon raised lettuce growth about 10-20% | Tier 2, low, single source | **Keep as candidate** |
-| A15 | GRADE certainty for all 14 as recorded | — | **Approve** |
+| A11 | GRADE certainty for all 10 as recorded | — | **Approve** |
 
-Accepting A1-A5, A8 and A11-A13 records nine truths as accepted; the other five stay usable as labelled candidates.
+Accepting A1-A5 and A8 records six truths as accepted; the other four stay usable as labelled candidates.
 
 ## B. Question for Ajit
-
-- The pH swing is proposed as a research candidate only (behind the hydroponic baseline and decoupling), screened report-only first. No value needs approval for it beyond the truths above.
 
 - What should the model do next? Recommended: a no-fish hydroponic baseline beside every aquaponics build, then decoupled aquaponics (asked in the thread, 2026-12-02).
 
