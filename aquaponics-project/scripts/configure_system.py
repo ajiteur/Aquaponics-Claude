@@ -13,6 +13,11 @@ cost over its lifetime, adds running costs, and reports:
 
 Optionally it runs the crop-cycle simulator on the sized system as a cross-check.
 
+A build can also be costed as a no-fish hydroponic baseline (build["system_type"] =
+"hydroponic_no_fish"): the same grow unit, structure and site, with no fish, feed, fish tank,
+solids filter or biofilter, raft air only, a hydroponic yield ratio on the plant yield and the
+crop's nitrogen bought as fertiliser salts. scripts/fish_loop_check.py sets the two side by side.
+
 All output is a scenario estimate, not validated. It is a cost-of-production
 estimate from candidate inputs: not profit, viability or a quote. Missing
 inputs are left out of the totals and listed; they are never filled in.
@@ -46,6 +51,14 @@ DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
 CASES = ("low_cost", "mid", "high_cost")
+SYSTEM_TYPES = ("aquaponic", "hydroponic_no_fish")
+NUTRIENT_SALT_LABELS = {
+    "calcium_nitrate": "calcium nitrate",
+    "potassium_nitrate": "potassium nitrate",
+    "monopotassium_phosphate": "monopotassium phosphate (MKP)",
+    "magnesium_sulphate": "magnesium sulphate",
+    "ammonium_nitrate": "ammonium nitrate",
+}
 LABEL = "Scenario estimate, not validated."
 SCOPE_NOTE = (
     "Cost of production from candidate inputs. Build cost is spread straight-line over each part's "
@@ -101,6 +114,9 @@ def pick(rng: dict | None, case: str, favourable: str | None) -> float | None:
     if rng is None:
         return None
     lo, hi = float(rng["low"]), float(rng["high"])
+    if case == "mid" and rng.get("mid") is not None:
+        # A range may carry its own central value (a meta-analysis point inside its CI, say).
+        return float(rng["mid"])
     if case == "mid" or favourable is None:
         return (lo + hi) / 2
     good = lo if favourable == "low" else hi
@@ -143,7 +159,10 @@ def apply_tax(rng: dict | None, tax: dict | None, build: dict | None, label: str
             gaps.add(f"tax: VAT rate not recorded for {label}, used as listed")
         return rng
     f = 1.0 / (1.0 + float(rate)) if inc else 1.0 + float(rate)
-    return {**rng, "low": float(rng["low"]) * f, "high": float(rng["high"]) * f}
+    out = {**rng, "low": float(rng["low"]) * f, "high": float(rng["high"]) * f}
+    if rng.get("mid") is not None:
+        out["mid"] = float(rng["mid"]) * f
+    return out
 
 
 def r(x: float | None, nd: int = 2) -> float | None:
@@ -366,7 +385,14 @@ def lamp_month_shares(lighting: dict, case: str) -> list[float]:
 def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
     """Ranges from the site models a build turns on. Missing inputs become gaps, never numbers."""
     spec = build.get("site_models") or {}
+    skipped = []
+    if is_hydroponic(build):
+        # No fish: no feed-driven base dosing and no fish/nitrifier oxygen demand.
+        skipped = [k for k in ("ph_base_dosing", "oxygen_balance") if spec.get(k)]
+        spec = {k: v for k, v in spec.items() if k not in skipped}
     site: dict = {"enabled": sorted(k for k in spec if not k.startswith("_") and spec[k]), "gaps": [], "notes": []}
+    if skipped:
+        site["notes"].append("Hydroponic baseline: " + ", ".join(skipped) + " not run (they follow the fish feed).")
     if not site["enabled"]:
         return site
     hd = load_module(HEAT_DEMAND_SCRIPT, "heat_demand")
@@ -562,6 +588,10 @@ def species_value(entry: dict, key: str, case: str, build: dict, kind: str) -> f
     return pick(as_range(spec), case, spec.get("favourable"))
 
 
+def is_hydroponic(build: dict) -> bool:
+    return build.get("system_type", "aquaponic") == "hydroponic_no_fish"
+
+
 def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict | None = None) -> dict:
     arch = build["grow_architecture"]
     plant = catalog.plants[build["plant"]]
@@ -660,6 +690,37 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
     makeup = rule_value(catalog, build, "makeup_water_fraction_per_day", case)
     makeup_m3_yr = system_water_m3 * makeup * 365 if system_water_m3 is not None and makeup is not None else None
 
+    hydro = None
+    if is_hydroponic(build):
+        # No-fish hydroponic baseline: the same grow unit with the fish loop taken out.
+        ratio = rule_value(catalog, build, "hydroponic_to_aquaponic_yield_ratio", case)
+        if yld is not None and ratio is not None:
+            yld = yld * ratio
+            yield_basis += " x hydroponic/aquaponic yield ratio (GM_0001)"
+        elif yld is not None:
+            gaps.add("hydroponic yield ratio (design rule hydroponic_to_aquaponic_yield_ratio) missing: aquaponic yield used")
+        raft_air = (fish_air * raft_share) if fish_air is not None and raft_share else 0.0
+        n_rule = (catalog.rules.get("hydroponic_n_need_g_per_kg_fresh") or {}).get("values", {}).get(build["plant"])
+        n_over = build.get("design_overrides", {}).get("hydroponic_n_need_g_per_kg_fresh")
+        n_need = pick(as_range(n_over), case, None) if n_over is not None else (
+            pick(as_range(n_rule), case, n_rule.get("favourable")) if n_rule else None)
+        nue = rule_value(catalog, build, "hydroponic_n_use_efficiency", case)
+        plant_kg = area * yld if yld else None
+        n_kg = plant_kg * n_need / 1000.0 / nue if plant_kg and n_need is not None and nue else None
+        if n_need is None:
+            gaps.add(f"hydroponic nutrients: N in harvested {build['plant']} (design rule hydroponic_n_need_g_per_kg_fresh)")
+        if not nue:
+            gaps.add("hydroponic nutrients: N use efficiency (design rule hydroponic_n_use_efficiency)")
+        hydro = {"raft_air": raft_air, "n_kg": n_kg, "n_need": n_need, "nue": nue, "yield_ratio": ratio}
+        feed_kg_day = feed_kg_yr = fish_kg_yr = tank_m3 = fingerlings_yr = clarifier_m3 = 0.0
+        biofilter_m3 = 0.0
+        air_lpm = raft_air if arch == "dwc_raft" else 0.0
+        # Recirculation flow is left as sized for the fish loop: no sourced hydroponic flow rule.
+        gaps.add("hydroponic baseline: pump flow kept as sized for the aquaponic unit (no sourced hydroponic flow rate; likely an upper bound)")
+        parts = [hydro_m3]
+        system_water_m3 = sum(p for p in parts if p) if hydro_m3 else None
+        makeup_m3_yr = system_water_m3 * makeup * 365 if system_water_m3 is not None and makeup is not None else None
+
     plants_m2 = species_value(plant, "planting_density_plants_per_m2", case, build, "plant")
     heads = species_value(plant, "heads_per_m2_yr", case, build, "plant")
     if heads is not None:
@@ -694,6 +755,11 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         "plant_kg_yr": area * yld if yld else None,
         "plant_yield_basis": yield_basis if yld else None,
         "plants_started_per_yr": plants_yr,
+        "system_type": build.get("system_type", "aquaponic"),
+        "hydroponic_yield_ratio": hydro["yield_ratio"] if hydro else None,
+        "hydroponic_n_need_g_per_kg_fresh": hydro["n_need"] if hydro else None,
+        "hydroponic_n_use_efficiency": hydro["nue"] if hydro else None,
+        "nutrient_n_kg_yr": hydro["n_kg"] if hydro else None,
     }
 
 
@@ -948,6 +1014,8 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             lines.append(line)
             if line["electricity_kwh_yr"] is not None:
                 lamp_kwh_by_month = [line["electricity_kwh_yr"] * s for s in lamp_month_shares(lit, case)]
+    if is_hydroponic(build):
+        gaps.add("labour: same regime as the aquaponic unit (fish feeding and husbandry hours are not split out)")
     if (drivers.get("biofilter_media_m3") or 0) > 0 and not any(c["category"] == "biofilter" for c in components):
         gaps.add(f"biofilter: {build['grow_architecture']} needs a separate biofilter, but none is chosen, so its cost is left out")
     if not any(c["category"] == "grow_unit" for c in components):
@@ -967,8 +1035,22 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             row["cost_per_year"] = r(qty * price)
         running.append(row)
 
-    add_running("feed", "Fish feed", drivers["feed_kg_yr"], "kg/yr", "fish_feed_price_per_kg")
-    add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr", "fingerling_price_each")
+    hydroponic = is_hydroponic(build)
+    if hydroponic:
+        # Bought nutrients: N the crop needs (harvest x N per kg / N use efficiency), as the
+        # catalog recipe's salts. Micronutrients and pH acid are not priced.
+        recipe = (catalog.rules.get("hydroponic_nutrient_recipe_kg_salt_per_kg_n") or {}).get("values") or {}
+        n_kg = drivers.get("nutrient_n_kg_yr")
+        if not recipe:
+            gaps.add("hydroponic nutrients: no recipe (design rule hydroponic_nutrient_recipe_kg_salt_per_kg_n)")
+        for salt, kg_per_kg_n in recipe.items():
+            add_running(f"nutrient_{salt}", f"Nutrient salt: {NUTRIENT_SALT_LABELS.get(salt, salt)}",
+                        n_kg * float(kg_per_kg_n) if n_kg is not None else None, "kg/yr", f"{salt}_price_per_kg")
+        gaps.add("hydroponic nutrients: micronutrients (iron chelate, trace elements) not priced")
+        gaps.add("hydroponic pH: acid to hold solution pH not priced (nitrate uptake raises pH)")
+    else:
+        add_running("feed", "Fish feed", drivers["feed_kg_yr"], "kg/yr", "fish_feed_price_per_kg")
+        add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr", "fingerling_price_each")
     add_running("seeds", "Seeds / plant starts", drivers["plants_started_per_yr"], "plants/yr", f"{build['plant']}_seed_price_each")
     add_running("water", "Make-up water", drivers["makeup_water_m3_yr"], "m3/yr", "water_price_per_m3")
     if build.get("propagation", {}).get("enabled"):
@@ -1048,7 +1130,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             "cost_per_year": r(cooling_kwh * power_price) if power_price is not None else None,
             "input_id": "site_models.cooling",
         })
-    if site.get("ph") is not None:
+    if site.get("ph") is not None and not hydroponic:
         # Base bought to hold pH: g per kg of feed (scenario range, UQ-019 open) x feed, priced as KOH.
         g_per_kg = rule_value(catalog, build, "ph_base_g_per_kg_feed", case)
         base_kg = drivers["feed_kg_yr"] * g_per_kg / 1000.0 if drivers["feed_kg_yr"] is not None and g_per_kg is not None else None
@@ -1113,7 +1195,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
     # Net cost per kg of plant = (counted cost - fish kg x fish price) / plant kg, the plant price
     # at which the unit covers its counted cost (scenario estimate, not validated).
     fish_credit = None
-    if (build.get("fish_credit") or {}).get("enabled"):
+    if (build.get("fish_credit") or {}).get("enabled") and not hydroponic:
         input_id = f"{build['fish']}_sale_price_per_kg"
         price, item = running_value(catalog, input_id, region, case, build, gaps)
         if price is None:
@@ -1155,8 +1237,9 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
 
 def resolve_components(catalog: Catalog, build: dict) -> list[dict]:
     chosen = []
+    fish_only = set((catalog.rules.get("fish_only_categories") or {}).get("values") or []) if is_hydroponic(build) else set()
     for category, ids in build.get("components", {}).items():
-        if category.startswith("_") or ids in (None, [], ""):
+        if category.startswith("_") or ids in (None, [], "") or category in fish_only:
             continue
         for cid in ids if isinstance(ids, list) else [ids]:
             comp = catalog.component(cid)
@@ -1172,6 +1255,8 @@ def resolve_components(catalog: Catalog, build: dict) -> list[dict]:
 
 
 def validate_build(catalog: Catalog, build: dict) -> None:
+    if build.get("system_type", "aquaponic") not in SYSTEM_TYPES:
+        raise ConfigError(f"Unknown system_type '{build.get('system_type')}'. Known: {', '.join(SYSTEM_TYPES)}")
     if build.get("tax_view", "as_listed") not in TAX_VIEWS:
         raise ConfigError(f"Unknown tax_view '{build.get('tax_view')}'. Known: {', '.join(TAX_VIEWS)}")
     for key in ("region", "location", "fish", "plant", "grow_architecture"):
@@ -1212,6 +1297,8 @@ def compare_alternatives(catalog: Catalog, build: dict, components: list[dict], 
 
 def simulation_check(catalog: Catalog, build: dict, mid: dict, days: int) -> dict:
     plant = catalog.plants[build["plant"]]
+    if is_hydroponic(build):
+        return {"status": "not_available", "reason": "The crop-cycle simulator models the fish loop; it has no bought-nutrient mode."}
     if not plant.get("simulation_supported") or build["grow_architecture"] != "dwc_raft":
         return {"status": "not_available",
                 "reason": "The crop-cycle simulator is calibrated for basil in a DWC raft only."}
@@ -1395,7 +1482,9 @@ def summary_lines(result: dict) -> list[str]:
 
     lines = [
         f"CONFIGURATOR  {b.get('build_id', '')}  [{LABEL}]",
-        f"  {b['fish']} + {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur})",
+        (f"  {b['fish']} + {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur})"
+         if not is_hydroponic(b) else
+         f"  NO-FISH HYDROPONIC BASELINE: {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur}), bought nutrients"),
         f"  labour: {mid['labour'].get('label', 'not chosen')}",
         "",
         f"  Cost per kg of plant output (low cost / mid / high cost): {cur} {three('cost_per_kg_plant')}",
