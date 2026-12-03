@@ -2,6 +2,14 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Decoupled unit in the daily simulation
+
+- **Run a decoupled unit in the daily simulation with a second water loop for the plants.** Decided by Ajit ("go 1 and 2", project chat, 2026-12-03, option 2); built by Claude.
+- **Keep the plant loop in a top-level `plant_loop` block; `water_state` stays the fish loop.** Why: old scenarios and the snapshot keep their shape, and the pH swing reads the same block. Proposed by Claude; in [[Project/Approvals/Approval Batch 027|Approval Batch 027]].
+- **Track only N in the plant loop; top it up to the basil nitrate anchor; hold its pH.** Why: the daily model has no P, K or micronutrient balance. Proposed by Claude.
+- **Make the fish water sent to the plant loop a scenario input, and test ×3 and ×10.** Why: no sourced plant-loop water loss for basil. Proposed by Claude.
+- **Do not change `scripts/configure_system.py` in this PR.** Why: the lettuce thread changes `simulation_check()` at the same time. The daily check scales the fixture to the build instead. Proposed by Claude, agreed with the coordinator.
+
 ## 2026-12-03: Approval Batch 025 approved
 
 - **Approve Batch 025 as recommended.** The approved pH swing model runs inside the daily simulation for every loop, report-only: daily pH, alkalinity and CO2 do not change. Coupled units use one loop; in decoupled units the plant loop is a held scenario input. Daily pH is shown as a min-max range over all sensitivity cases. The example scenario's inputs (source-water alkalinity 120 mg/L as CaCO3, feeding 08:00-20:00) are design choices, not site values. Open gaps: decoupled fish-loop alkalinity, plant-loop chemistry, and an uncalibrated swing shape. Decided by Ajit (project chat, 17:31 Europe/Amsterdam); recorded by Claude.

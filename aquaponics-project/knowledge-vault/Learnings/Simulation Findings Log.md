@@ -4,6 +4,21 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Decoupled loop run day by day (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/tilapia #market/india
+
+The daily simulation now runs a decoupled unit with two water loops (`system.loop_type: "decoupled"`, `src/decoupled_loop.py`). `scripts/decoupled_daily_check.py` (`run.bat decoupled_daily_basil`) runs the same basil raft unit for 35 days as coupled and as decoupled. Approvals in [[Project/Approvals/Approval Batch 027|Approval Batch 027]]. Not counted: transport, own labour, land, packaging.
+
+- **The fish loop gets no plant alkalinity back.** Its plant-uptake return is 0 every day. At the model default (return 0) the base dose is the same in both units (615 g against 618 g in 35 days). With a return of 0.5 or 1.0 eq/mol N (UQ-019), the coupled dose falls; the decoupled dose does not. Decoupled then needs 29 % or 82 % more base.
+- **The fixture is underfed.** The basil raft fixture feeds about 7 g/m²/day; the Karnataka build feeds 80. At 7 g the coupled loop runs short of nitrate (score falls to 0.43), so decoupled harvests ×1.39. Scaled to the build's feed per m², both units harvest the same (×1.00-1.01). The daily model has no hydroponic yield gain, so it does not test the yearly ×1.21.
+- **Fish water gives most of the plant N at the build's feed per m².** With fish water in at 1.5 % of the plant loop per day, it gives 81-95 % of the plant N. At the fixture it gives 14 %; ×3 gives 38 %, ×10 gives 96 %. The yearly rule is 62.8 % (Monsees 2019, all salts).
+- **The yearly ₹139/kg holds.** With each daily N share in place of the rule, Karnataka decoupled basil is ₹137.3-140.4/kg (mid), against ₹138.5 with the rule.
+- **The base-dose safeguard binds at real feed rates.** At the build's feed per m², the small fish loop needs about 100 mg/L/day of alkalinity. The model caps dosing at 30 mg/L/day (no source). pH then falls to 6.3 and TAN climbs to 232 mg/L in the decoupled fish loop, and to 33 mg/L in the coupled unit. With the cap lifted, TAN stays below 2.4 mg/L and pH at 6.9. The base is then about 190 g of KOH + Ca(OH)₂ per kg feed in both units. This is a model artefact, not a fish-safety result.
+- **Fish-loop nitrate-N** stays at 44-87 mg/L at the build's feed per m² (cap lifted).
+
+Meaning: the cheaper decoupled design runs day by day, and the fertiliser saving is not the weak point. The next fix is the base-dose cap, which affects coupled units too.
+
 ## 2026-12-03: Daily pH swing in the daily simulation (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/oxygen-water-quality #species/basil #species/tilapia
