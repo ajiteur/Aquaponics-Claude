@@ -69,7 +69,14 @@ def unit_row(c: dict) -> dict:
     s = c["sizing"]
     return {"annual_cost": c["annual_cost_counted"], "plant_kg_yr": r(s.get("plant_kg_yr"), 0),
             "fish_kg_yr": r(s.get("fish_kg_yr"), 0), "cost_per_kg_plant": c["cost_per_kg_plant"],
-            "nutrient_n_kg_yr": r(s.get("nutrient_n_kg_yr"), 1), "capex_total": c["capex_total"]}
+            "nutrient_n_kg_yr": r(s.get("nutrient_n_kg_yr"), 1), "capex_total": c["capex_total"],
+            "water": water_row(s.get("water_balance"))}
+
+
+def water_row(w: dict | None) -> dict:
+    """Water bought: L/day and L/kg (per kg plant and per kg fish each count all the water; never add them)."""
+    w = w or {}
+    return {k: w.get(k) for k in ("total_l_per_day", "l_per_kg_plant", "l_per_kg_fish", "l_per_kg_plant_and_fish")}
 
 
 def run_decoupled(spec: dict) -> dict:
@@ -165,6 +172,10 @@ def summary_lines(res: dict) -> list[str]:
                      f" | plant kg/yr {three(lambda c: fmt(c[u]['plant_kg_yr'], 0))}"
                      f" | fish kg/yr {three(lambda c: fmt(c[u]['fish_kg_yr'], 0))}"
                      f" | salts N kg/yr {three(lambda c: fmt(c[u]['nutrient_n_kg_yr'], 1))}")
+        lines.append(f"               water L/day {three(lambda c: fmt(c[u]['water']['total_l_per_day'], 0))}"
+                     f" | L/kg plant {three(lambda c: fmt(c[u]['water']['l_per_kg_plant'], 0))}"
+                     f" | L/kg fish {three(lambda c: fmt(c[u]['water']['l_per_kg_fish'], 0))}"
+                     f" | L/kg both {three(lambda c: fmt(c[u]['water']['l_per_kg_plant_and_fish'], 0))} (shared water: do not add)")
     lines.append(f"    decoupled minus coupled, per kg plant: {cur} {three(lambda c: fmt(c['decoupled_minus_coupled_cost_per_kg_plant'], 2))}")
     for view, label in (("incl_vat", "with VAT/GST"), ("excl_vat", "without VAT/GST")):
         t = res["cost_per_kg_plant_tax_views"][view]

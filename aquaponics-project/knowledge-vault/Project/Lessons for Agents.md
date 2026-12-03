@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-03: Commit canon before you read the integrity check
+
+- **What happened:** `check_mvp_integrity.py --quick` failed with "protected path diff is non-empty" after a canon fact file was edited. The code and tests were correct.
+- **Why:** the check fails on any uncommitted change under `data/knowledge/**`. A new, untracked file does not trigger it, so the first run on the same work passed.
+- **Fix:** commit the canon change on its branch first. Then run the integrity check. Do not treat this failure as a model problem.
+- **Check:** the check shows PASS on the committed branch head.
+
 ## 2026-12-03: Re-run the generated result after you edit its input
 
 - **What happened:** `data/simulation/results/published_system_validation.json` on `main` still had the old UQ-023 text. An earlier PR changed the observations file but did not re-run the validation script. The base-dose PR picked up the change as an unrelated diff.
