@@ -194,7 +194,7 @@ def yield_response_factors(
     """
     model = plant_profile.get("yield_response_model")
     if not model:
-        return {"density_factor": 1.0, "light_factor": 1.0, "basis": "no_yield_response_model"}
+        return {"density_factor": 1.0, "light_factor": 1.0, "basis": "no_yield_response_model: placeholder factor 1.0"}
     dens = model["density_response"]
     b = dens["yield_per_m2_exponent_b"] if exponent_b is None else float(exponent_b)
     ratio = density / dens["anchor_density_plants_m2"]
@@ -279,7 +279,7 @@ def update_harvestable_mass(
         "saleable_basis": saleable_basis,
         "output_basis": "runtime_native_calibrated_simulation",
         "estimate_status": "scenario_estimate",
-        "note": "Scenario estimate, not validated. Calibrated to the UVI raft yield anchor; not observed harvest data.",
+        "note": "Scenario estimate, not validated. Calibrated to the species yield anchor in the plant profile; not observed harvest data.",
     }
     events.append(event)
 

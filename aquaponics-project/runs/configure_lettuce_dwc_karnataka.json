@@ -1,0 +1,70 @@
+{
+  "label": "Configurator: tilapia + lettuce DWC raft, 100 m2 grow area, Karnataka polyhouse",
+  "_how_to_edit": "Pick one component id per category from data/catalog/components_v0.json (region must match). Change the target, labour regime or any value under the *_overrides blocks. Every value you add yourself is your own assumption: note where it came from.",
+  "configurator": {
+    "build": {
+      "build_id": "lettuce_dwc_karnataka_100m2",
+      "region": "india",
+      "location": "karnataka",
+      "_location": "Wage and electricity come from data/scenarios/unit_configuration_candidates_v0.json (locations block).",
+      "fish": "tilapia",
+      "plant": "lettuce",
+      "grow_architecture": "dwc_raft",
+      "target": {
+        "grow_area_m2": 100
+      },
+      "_target": "Or {\"plant_output_kg_per_year\": 2500}.",
+      "components": {
+        "fish_tank": "fish_tank_pvc_biofloc_5000l_in",
+        "grow_unit": [
+          "dwc_liner_hdpe_in",
+          "dwc_raft_eps_40mm_in",
+          "dwc_trough_walls_in"
+        ],
+        "water_pump": "pump_submersible_0_5hp_in",
+        "aeration": "air_blower_1_5kw_in",
+        "solids_filter": "settling_tank_pvc_5000l_in",
+        "biofilter": null,
+        "structure": "structure_polyhouse_nvph_in"
+      },
+      "structure_area_basis": "planning_area_m2_uvi_ratio",
+      "_structure_area_basis": "planning_area_m2_uvi_ratio (grow area x UVI land ratio) or minimum_area_m2 (grow area + equipment footprint).",
+      "heating": {
+        "enabled": false
+      },
+      "site_models": {
+        "_site_models": "Site models (scenario estimate). cooling: fan-pad electricity, run every day (upper bound); set cooling.days_per_year to change. light_limited_yield: needs Bengaluru global radiation, which is not recorded yet, so yield stays at the UVI anchor (shown as a gap). ph_base_dosing: base per kg feed, UQ-019 scenario range; borewell water may need acid instead. Heating is off: a naturally ventilated polyhouse has no heater.",
+        "climate": "climate_normals_bengaluru_1991_2020",
+        "cooling": {
+          "method": "fan_pad"
+        },
+        "light_limited_yield": true,
+        "ph_base_dosing": true,
+        "oxygen_balance": {
+          "_oxygen_balance": "Oxygen demand and aeration kWh (candidate model approved for scenario use, Batch 013; scenario estimate). Water temperature is the tilapia growth optimum 27-29 C (SRAC 282), i.e. the water is assumed held there. Bengaluru average elevation 920 m (Wikipedia 'Bangalore geography and environment', Tier 3, uncited; North Bangalore 839-962 m on the same page); site input approved for scenario use by Ajit (Batch 013, 2026-12-02); an official station elevation would replace it. DO target 5.0 mg/L (SRAC 282 operating floor). Reported only: set apply_to_aeration_energy true to cost aeration electricity from it.",
+          "water_temp_c": {
+            "low": 27,
+            "high": 29
+          },
+          "elevation_m": 920,
+          "do_target_mg_l": 5.0,
+          "apply_to_aeration_energy": false
+        }
+      },
+      "labour_regime": "owner_operated_uncosted",
+      "_labour_regime": "uvi_whole_system_hired | hawaii_lean_hired | purdue_per_kg_hired | owner_operated_uncosted",
+      "design_overrides": {},
+      "species_overrides": {
+        "plant": {},
+        "fish": {}
+      },
+      "running_overrides": {
+        "_examples": "\"basil_seed_price_each\": 1.0, \"water_price_per_m3\": 0, \"electricity_per_kwh\": 6, \"wage_per_hour\": 80"
+      },
+      "simulation_check": {
+        "days": 26
+      },
+      "_lettuce": "Lettuce build (Approval Batch 026 candidates). Yield range spans two regimes: UVI leaf lettuce (low) and the butterhead crop-cycle anchor (high); the mid is their average. Lettuce has no light response in canon yet, so light_limited_yield is reported as a gap and yield stays at the anchor. The oxygen block keeps the tilapia water optimum 27-29 C: in a coupled unit that is warm for lettuce roots (about 20-24 C). This run does not model that as a yield penalty; see the Warm Water Lettuce Plan for problems and countermeasures."
+    }
+  }
+}

@@ -35,6 +35,45 @@
       "min": 10.0,
       "max": 24.0,
       "unit": "C"
+    },
+    "aquaponics_coupled_pH_scoring": {
+      "preferred_pH": {
+        "min": 5.6,
+        "max": 7.0,
+        "unit": "pH"
+      },
+      "tolerated_pH": {
+        "min": 5.5,
+        "max": 7.0,
+        "unit": "pH"
+      },
+      "applies_to": "coupled aquaponics loops only; hydroponic scoring keeps preferred_pH / tolerated_pH above",
+      "basis": [
+        "Lower edges from the hydroponic evidence already in this profile: preferred 5.6, tolerated 5.5.",
+        "Upper edge 7.0: in Anderson et al. 2017, aquaponic butterhead lettuce at pH 6.95 (SD 0.40) reached 95 percent of the shoot fresh weight of a pH 5.8 hydroponic control (169 vs 178 g), not significantly different in dry weight; the University of Hawaii small-system context in this profile is pH 6.0 to 7.0."
+      ],
+      "assumptions": [
+        "pH 6.0 to 6.95 is treated as preferred because aquaponic lettuce grew to about 95 percent of the hydroponic control at 6.95; it was not tested at each value in between.",
+        "No aquaponic lettuce evidence above pH 7.0 was read, so the score drops to zero there. This is an evidence boundary, not an observed failure (hydroponic lettuce at pH 7.0 lost 23 percent of fresh weight in the same study)."
+      ],
+      "status": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_026",
+      "added_utc": "2026-12-03",
+      "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
+      "evidence_assessment": {
+        "source_tier": "tier_1",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access journal (MDPI Horticulturae), Cornell controlled greenhouse trial with printed tables.",
+        "confidence": "medium",
+        "confidence_reason": "One aquaponic study (koi, three trials, two tubs not fully independent) sets the upper edge; the UH extension range agrees. Not tested with tilapia water.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "anderson_2017_butterhead_aquaponic_ph",
+            "uh_ctahr_sa2_lettuce"
+          ]
+        }
+      }
     }
   },
   "nutrient_response": {
@@ -51,7 +90,47 @@
     "low_pH_sensitivity_notes": [
       "In calibrated hydroponic lettuce systems, drifting outside the acceptable pH band increases deficiency risk.",
       "Treat pH below the preferred band as a quality and nutrient-balance risk rather than an immediate lethal threshold."
-    ]
+    ],
+    "shoot_n_uptake_model": {
+      "equation_text": "n_uptake_g_day = fresh_shoot_gain_g_day * shoot_dry_matter_fraction * tissue_n_fraction_of_dry_mass",
+      "shoot_dry_matter_fraction": {
+        "simulation_default": 0.04,
+        "range": {
+          "min": 0.039,
+          "max": 0.044
+        },
+        "basis": "Shoot DW/FW, Anderson et al. 2017 Table 6: aquaponic pH 7.0 (A7) 0.040, hydroponic pH 5.8 0.039, hydroponic pH 7.0 0.044. Default is the aquaponic value.",
+        "source": "Anderson, de Villiers, Timmons 2017, 'Growth and Tissue Elemental Composition Response of Butterhead Lettuce (Lactuca sativa, cv. Flandria) to Hydroponic and Aquaponic Conditions', Horticulturae 3(3):43, doi 10.3390/horticulturae3030043",
+        "source_url": "https://blogs.cornell.edu/aquaculture/files/2019/09/Growth-and-Tissue-Elemental-Composition-Response-of-Butterhead-Lettuce.pdf",
+        "evidence_assessment": {
+          "source_tier": "tier_1",
+          "source_gate": "trusted",
+          "confidence": "medium",
+          "confidence_reason": "Printed table values from one peer-reviewed study, three trials; one cultivar."
+        }
+      },
+      "tissue_n_fraction_of_dry_mass": {
+        "simulation_default": 0.0584,
+        "range": {
+          "min": 0.0568,
+          "max": 0.0584
+        },
+        "basis": "Shoot tissue N, Anderson et al. 2017 Table 10: A7 5.84, H5 5.82, H7 5.68 percent of dry mass, no significant difference.",
+        "source": "Anderson, de Villiers, Timmons 2017, 'Growth and Tissue Elemental Composition Response of Butterhead Lettuce (Lactuca sativa, cv. Flandria) to Hydroponic and Aquaponic Conditions', Horticulturae 3(3):43, doi 10.3390/horticulturae3030043",
+        "source_url": "https://blogs.cornell.edu/aquaculture/files/2019/09/Growth-and-Tissue-Elemental-Composition-Response-of-Butterhead-Lettuce.pdf",
+        "evidence_assessment": {
+          "source_tier": "tier_1",
+          "source_gate": "trusted",
+          "confidence": "medium",
+          "confidence_reason": "Printed table values from one peer-reviewed study. The resulting uptake at the anchor (about 0.46 g N/m2/day, our arithmetic) sits below the 0.83 g total N/m2/day raft removal measured under romaine lettuce at UVI (Gloger et al. 1995, in the nitrate sinks model), which also counts bacterial oxidation."
+        }
+      },
+      "scope": "butterhead lettuce shoot (whole head); roots not counted",
+      "status": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_026",
+      "added_utc": "2026-12-03",
+      "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A"
+    }
   },
   "simulation_weights": {
     "pH_weight": 1.0,
@@ -92,7 +171,64 @@
         },
         "system_type": "small_scale_home_system"
       },
-      "notes": "University of Hawaii aquaponics anchor for lettuce growth."
+      "notes": "University of Hawaii aquaponics anchor for lettuce growth.",
+      "yield_anchor_kg_m2_batch": 5.07,
+      "crop_cycle_context": {
+        "planting_density_plants_m2": 30.0,
+        "growing_period_days": 26,
+        "yield_anchor_basis": "Whole-head shoot fresh mass per harvest (kg/m2) = 30 plants/m2 x 169 g mean aquaponic (A7) head (Anderson et al. 2017, Table 6), our arithmetic; assumes every planted head is harvested at the mean mass. Growing period = mean transplant-to-harvest of the three trials (31, 23 and 23 days: seed-to-harvest 43, 35, 35 days minus 12 days in propagation), our arithmetic, because the 169 g mean pools all three trials.",
+        "growing_period_range_days": {
+          "min": 21,
+          "max": 31,
+          "basis": "21 days: SRAC 454 Bibb lettuce 'cultured in a UVI raft system for three weeks'; 31 days: Anderson Trial 1 (summer, warmest air)."
+        },
+        "single_harvest": true,
+        "harvest_note": "Lettuce is harvested once as a whole head; the engine's harvestable_cut_mass_g_per_plant holds the head mass and the crop is replanted at harvest. Head mass is not saleable_harvest_mass_kg.",
+        "context": {
+          "system": "coupled aquaponic floating raft in 1.82 x 0.91 m tubs, fed continuously from a 2,200 L koi RAS (53 koi, 8-10 kg); chelated Fe and K2CO3 added",
+          "location": "Cornell University glass greenhouse, Ithaca, New York, USA; DLI held near 14.2 mol/m2/day with HPS supplementary light",
+          "root_zone_temperature_c": 24.8,
+          "air_temperature_c_context": "setpoints 24-25 C day, 19-20 C night; measured trial means 22.4-28.8 C day and 21.0-26.7 C night",
+          "nitrate_n_mg_L_context": "112 start, 122 end (single samples)",
+          "cultivar": "butterhead, cv. Flandria"
+        },
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454_rakocy_masser_losordo",
+            "pantanella_2012_lettuce_aquaponics_acta_hort_927"
+          ],
+          "notes": [
+            "SRAC 454 (UVI design example): Bibb lettuce 'at a density of 29.3 plants per square meter' for three weeks in a UVI raft; matches the 30 plants/m2 and the 23-day trials.",
+            "Pantanella et al. 2012: romaine 'Integral' in tilapia aquaponic floating rafts at 20 plants/m2 gave 2.3-2.7 kg/m2 (crop 1) and 5.6-5.7 kg/m2 (crop 2) in summer; the anchor 5.07 kg/m2 lies inside that span. Growing period not given in the abstract.",
+            "Lettuce corroboration report (repo PDF): 2-6 kg/m2 per crop cycle in CEA hydroponics; 150 g head at 35 days after seeding at DLI 17 (Cornell CEA handbook)."
+          ]
+        },
+        "source_basis": [
+          "Anderson, de Villiers, Timmons 2017, 'Growth and Tissue Elemental Composition Response of Butterhead Lettuce (Lactuca sativa, cv. Flandria) to Hydroponic and Aquaponic Conditions', Horticulturae 3(3):43, doi 10.3390/horticulturae3030043",
+          "Rakocy, Masser, Losordo, SRAC Publication No. 454, 'Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture'",
+          "Pantanella, Cardarelli, Colla, Rea, Marcucci 2012, 'Aquaponics vs. hydroponics: production and quality of lettuce crop', Acta Horticulturae 927:887-893, doi 10.17660/ActaHortic.2012.927.109 (abstract)"
+        ],
+        "source_url": "https://blogs.cornell.edu/aquaculture/files/2019/09/Growth-and-Tissue-Elemental-Composition-Response-of-Butterhead-Lettuce.pdf",
+        "anchor_reference_conditions": {
+          "pH": 6.95,
+          "water_temperature_c": 24.8,
+          "air_temperature_c": 24.0,
+          "basis": "pH and root-zone temperature are the aquaponic (A7) treatment means (Anderson et al. 2017, Table 3). Air temperature is the greenhouse day setpoint (heat 24 C, cool 25 C); measured trial means ran 22.4 to 28.8 C by day, so 24.0 is a stated assumption, set inside this profile's preferred air range.",
+          "use": "Simulation calibration only: the plant score at these conditions is treated as 100 percent of the yield anchor."
+        },
+        "status": "candidate_pending_user_review",
+        "approval_batch": "pending_batch_026",
+        "added_utc": "2026-12-03",
+        "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
+        "evidence_assessment": {
+          "source_tier": "tier_1",
+          "source_gate": "trusted",
+          "source_gate_reason": "Peer-reviewed controlled trial with printed tables; SRAC 454 is a Tier 1 extension fact sheet by the UVI system's lead researcher.",
+          "confidence": "medium",
+          "confidence_reason": "Density and period corroborated by SRAC 454; per-m2 yield is our arithmetic from per-head mass and lies inside Pantanella's measured span. One cultivar, koi not tilapia, temperate greenhouse with supplementary light."
+        }
+      }
     }
   },
   "future_fields": {
@@ -176,5 +312,5 @@
       "notes": "Structured digest of lettuce corroboration report."
     }
   ],
-  "updated_at_utc": "2026-04-05T07:34:22Z"
+  "updated_at_utc": "2026-12-03T00:00:00Z"
 }
