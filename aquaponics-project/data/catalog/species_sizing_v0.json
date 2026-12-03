@@ -52,7 +52,10 @@
     "basil_canon_crop_cycle": {
       "citation": "data/knowledge/species/plants/basil.json validation_benchmarks.aquaponics_context.crop_cycle_context (8 plants/m2, 28-day growing period, deficiency visible by harvest 4)",
       "source_tier": "tier_1"
-    }
+    },
+    "calone_2019_stoten_catfish_lettuce": {"citation": "Calone R et al. (2019). Improving water management in European catfish recirculating aquaculture systems through catfish-lettuce aquaponics. Science of the Total Environment. doi:10.1016/j.scitotenv.2019.06.167 (author manuscript read)", "url": "https://iris.unito.it/retrieve/e27ce42e-8a10-2581-e053-d805fe0acbaa/Calone%20et%20al_STOTEN.pdf", "read_date": "2026-12-03", "source_tier": "tier_1"},
+    "pennisi_2020_scihort_272_109508": {"citation": "Pennisi G et al. (2020). Optimal light intensity for sustainable water and energy use in indoor cultivation of lettuce and basil under red and blue LEDs. Scientia Horticulturae 272:109508. doi:10.1016/j.scienta.2020.109508", "url": "https://edepot.wur.nl/524676", "read_date": "2026-12-03", "source_tier": "tier_1"},
+    "barbosa_2015_ijerph_12_6879": {"citation": "Barbosa GL et al. (2015). Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods. IJERPH 12(6):6879-6891. doi:10.3390/ijerph120606879", "url": "https://www.mdpi.com/1660-4601/12/6/6879", "read_date": "2026-12-03", "source_tier": "tier_1"}
   },
   "fish": [
     {
@@ -114,6 +117,7 @@
       "status": "candidate",
       "simulation_supported": true,
       "sizing": {
+        "evapotranspiration_l_per_kg_fresh": {"low": 27.6, "high": 27.6, "unit": "L evapotranspired per kg fresh harvest", "favourable": "low", "derivation": "Pennisi et al. 2020 (growth chamber, 250 umol/m2/s): 0.69 L water per plant for 25.0 g shoot fresh weight = 27.6 L/kg (our arithmetic; water use 'data not shown' in the paper).", "source_ids": ["pennisi_2020_scihort_272_109508"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "Peer-reviewed; derived from a single light level in a growth chamber.", "confidence": "low", "confidence_reason": "Only measured basil value found. A bench aquaponic basil system (Howell 2026) used far more water per kg, which looks like low yield in a small unit. Run x2 as a sensitivity case.", "corroboration": {"status": "single_source", "source_ids": ["pennisi_2020_scihort_272_109508"]}, "status": "candidate", "approval_status": "pending_ajit_approval", "approval_batch": "batch_030"},
         "yield_kg_per_m2_yr": {
           "low": 23.4, "high": 25.0, "unit": "kg harvested fresh cut mass / m2 grow area / year",
           "favourable": "high",
@@ -208,6 +212,7 @@
       "approval_status": "approved_for_scenario_use",
       "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-03", "scope": "Approval Batch 026 C1-C3: lettuce sizing for scenario use; C1 and C2 as low-confidence ranges (two growing regimes)", "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"},
       "sizing": {
+        "evapotranspiration_l_per_kg_fresh": {"low": 10.2, "high": 20.8, "unit": "L evapotranspired per kg fresh harvest", "favourable": "low", "derivation": "Calone et al. 2019: aquaponic lettuce WUE 48.1-98.5 g fresh weight per L water (three runs): 1000/98.5 = 10.2 and 1000/48.1 = 20.8 L/kg (our arithmetic).", "cross_check": "Pennisi et al. 2020 about 15.5 L/kg (chamber, LED); Barbosa et al. 2015 modelled 20 L/kg including 10% flush (about 18 L/kg evapotranspiration).", "source_ids": ["calone_2019_stoten_catfish_lettuce"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "Peer-reviewed; measured water use per plant over three runs.", "confidence": "medium", "confidence_reason": "Three independent sources agree within 10-21 L/kg, all in mild or controlled climates. Hot dry air raises it (Barbosa's Arizona model is the high end).", "corroboration": {"status": "corroborated", "source_ids": ["calone_2019_stoten_catfish_lettuce", "pennisi_2020_scihort_272_109508", "barbosa_2015_ijerph_12_6879"]}, "status": "candidate", "approval_status": "pending_ajit_approval", "approval_batch": "batch_030"},
         "yield_kg_per_m2_yr": {
           "low": 23.6, "high": 71.2, "unit": "kg fresh heads / m2 grow area / year",
           "favourable": "high",

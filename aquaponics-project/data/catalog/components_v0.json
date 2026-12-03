@@ -759,6 +759,36 @@
       "url": "https://www.mdpi.com/2073-4441/8/10/467",
       "read_date": "2026-12-03",
       "source_tier": "tier_1"
+    },
+    "calone_2019_stoten_catfish_lettuce": {
+      "citation": "Calone R et al. (2019). Improving water management in European catfish recirculating aquaculture systems through catfish-lettuce aquaponics. Science of the Total Environment. doi:10.1016/j.scitotenv.2019.06.167 (author manuscript read)",
+      "url": "https://iris.unito.it/retrieve/e27ce42e-8a10-2581-e053-d805fe0acbaa/Calone%20et%20al_STOTEN.pdf",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "zhu_2024_rcr_208_107716": {
+      "citation": "Zhu Z, Yogev U, Keesman KJ, Gross A (2024). Promoting circular economy: Comparison of novel coupled aquaponics with anaerobic digestion and conventional aquaponic systems on nutrient dynamics and sustainability. Resources, Conservation & Recycling 208:107716. doi:10.1016/j.resconrec.2024.107716",
+      "url": "https://knowledge-hub.frontagnexus.eu/wp-content/uploads/2024/05/1-s2.0-S0921344924003100-main.pdf",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "barbosa_2015_ijerph_12_6879": {
+      "citation": "Barbosa GL et al. (2015). Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods. IJERPH 12(6):6879-6891. doi:10.3390/ijerph120606879",
+      "url": "https://www.mdpi.com/1660-4601/12/6/6879",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "pennisi_2020_scihort_272_109508": {
+      "citation": "Pennisi G et al. (2020). Optimal light intensity for sustainable water and energy use in indoor cultivation of lettuce and basil under red and blue LEDs. Scientia Horticulturae 272:109508. doi:10.1016/j.scienta.2020.109508",
+      "url": "https://edepot.wur.nl/524676",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "howell_askarian_2026_faquc_1914289": {
+      "citation": "Howell N, Askarian B (2026). Nutrient mass balance of koi-basil aquaponics production systems. Frontiers in Aquaculture 5:1914289. doi:10.3389/faquc.2026.1914289",
+      "url": "https://www.frontiersin.org/journals/aquaculture/articles/10.3389/faquc.2026.1914289/pdf",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
     }
   },
   "design_rules": {
@@ -1348,6 +1378,104 @@
         "scope": "Batch 023 A4: plant-loop flow = fish-loop flow, a design choice (likely an upper bound)",
         "record": "Approval Batches 023 and 024, approved as recommended (project chat 2026-12-03 17:05 Europe/Amsterdam)"
       }
+    },
+    "fish_side_evaporation_fraction_per_day": {
+      "low": 0.0018,
+      "high": 0.0018,
+      "unit": "fraction of fish-side water (fish tanks, clarifier, biofilter) evaporated per day",
+      "favourable": "low",
+      "derivation": "Calone et al. 2019 Table 2 (indoor catfish RAS, Germany): fish tanks lost 5.8 L/day to evaporation from three 1.1 m3 tanks; 5.8 / 3300 L = 0.0018 per day (our arithmetic). The biofilter (17.7 L/day) and sump (6.7 L/day) evaporated more, but their volumes are not stated, so they are not used.",
+      "cross_check": "Howell & Askarian 2026 measured pan evaporation of 1.5-1.9 mm/day indoors (WAT_0004); at 1 m water depth that is 0.0015-0.0019 per day. No tank depth is sourced, so this is a check only.",
+      "source_ids": [
+        "calone_2019_stoten_catfish_lettuce"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "conditional",
+      "source_gate_reason": "Peer-reviewed (author manuscript); value derived from one component row of a measured water balance.",
+      "confidence": "low",
+      "confidence_reason": "One indoor site in a cool climate; a warm, dry or outdoor site evaporates more. Climate does not change it yet (gap: evaporation from site climate).",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "calone_2019_stoten_catfish_lettuce",
+          "howell_askarian_2026_faquc_1914289"
+        ]
+      },
+      "used_by": "src/water_balance.py evaporation term",
+      "status": "candidate",
+      "approval_status": "pending_ajit_approval",
+      "approval_batch": "batch_030"
+    },
+    "sludge_water_l_per_kg_feed": {
+      "low": 34.2,
+      "high": 51.3,
+      "unit": "L of sludge water drained per kg feed",
+      "favourable": "low",
+      "derivation": "Zhu et al. 2024 (pilot tilapia aquaponics, drum filter): decoupled RAS exchange was '154 L/kg feed (~13.5 % of the system volume per day)', and 'The daily sludge discharge ranged from 3 % to 4.5 % of the total volume in the RAS units.' 154 x 3/13.5 = 34.2 and 154 x 4.5/13.5 = 51.3 L/kg feed (our arithmetic; assumes the same RAS volume and feed in both statements).",
+      "source_ids": [
+        "zhu_2024_rcr_208_107716"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "conditional",
+      "source_gate_reason": "Peer-reviewed; per-kg-feed value derived from two verbatim statements.",
+      "confidence": "low",
+      "confidence_reason": "One pilot with a drum filter. A clarifier or a different flushing routine changes the sludge water a lot (KSU: oversized clarifiers waste water). UVI drains clarifiers three times a day but gives no volume.",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "zhu_2024_rcr_208_107716"
+        ]
+      },
+      "used_by": "src/water_balance.py sludge term",
+      "status": "candidate",
+      "approval_status": "pending_ajit_approval",
+      "approval_batch": "batch_030"
+    },
+    "hydroponic_flush_fraction_of_transpiration": {
+      "low": 0.1,
+      "high": 0.1,
+      "unit": "nutrient-solution flush water as a fraction of plant evapotranspiration (no-fish unit and decoupled plant loop)",
+      "favourable": "low",
+      "derivation": "Barbosa et al. 2015 hydroponic water use: evapotranspiration 'increased by an additional 10% to account for periodic flushing of the nutrient solution.'",
+      "source_ids": [
+        "barbosa_2015_ijerph_12_6879"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "conditional",
+      "source_gate_reason": "Peer-reviewed model; the 10% is the authors' modelling assumption, not a measurement.",
+      "confidence": "low",
+      "confidence_reason": "A stated assumption; flushing depends on source-water salts and recipe.",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "barbosa_2015_ijerph_12_6879"
+        ]
+      },
+      "used_by": "src/water_balance.py flush term",
+      "status": "candidate",
+      "approval_status": "pending_ajit_approval",
+      "approval_batch": "batch_030"
+    },
+    "deliberate_exchange_fraction_per_day": {
+      "low": 0.0,
+      "high": 0.0,
+      "unit": "fraction of system water replaced on purpose per day (design choice)",
+      "favourable": "low",
+      "derivation": "Design choice, not a measured value: a recirculating unit drains no water on purpose in normal running (Howell 2026 drained none; UVI lists only solids removal). The KSU manual's 20% exchange is for ammonia or nitrite spikes, not daily. Set it in design_overrides to test exchange.",
+      "source_ids": [],
+      "source_tier": "design_choice",
+      "source_gate": "conditional",
+      "source_gate_reason": "Default design choice, labelled.",
+      "confidence": "medium",
+      "confidence_reason": "Matches the measured coupled systems, where sludge, not exchange, carried the drained water (WAT_0002).",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": []
+      },
+      "used_by": "src/water_balance.py exchange term",
+      "status": "candidate",
+      "approval_status": "pending_ajit_approval",
+      "approval_batch": "batch_030"
     }
   },
   "components": [
