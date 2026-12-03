@@ -15,6 +15,13 @@ use it to make predictions and to decide whether a real farm is worth building.
 - Keep the engine reusable for both paths. Prefer work that produces a runnable
   end-to-end result over new planning documents.
 
+## 0A. Start of every work session
+
+- Read `knowledge-vault/Project/Lessons for Agents.md` before you start. It
+  lists process mistakes that happened before and the fix for each.
+- At the end of the session, add any new process mistake and its fix to that
+  note (see 6A).
+
 ## 1. Repo contract
 
 - `data/knowledge/**` is canonical.
@@ -250,7 +257,7 @@ Use for `knowledge-vault/**/*.md` only.
 ## 6A. Knowledge capture (end of every work session)
 
 The user reads the project in Obsidian, so every work session ends with a learning
-capture. Keep the four kinds of knowledge separate:
+capture. Keep the five kinds of knowledge separate:
 
 1. **Truths** (evidence-backed): add facts to `data/knowledge/atomic_facts/` with
    `status: "provisional"` and `provisional_reason: "candidate_pending_user_review"`,
@@ -263,6 +270,10 @@ capture. Keep the four kinds of knowledge separate:
    with the decision, the reason, and who decided.
 4. **Inbox**: sort items in `knowledge-vault/Inbox/` into the three above, answer
    questions, and remove sorted items.
+5. **Lessons for agents**: add each new process mistake (git, PR, naming,
+   approval or vault workflow) and its fix to
+   `knowledge-vault/Project/Lessons for Agents.md`. Model and evidence findings
+   do not go there.
 
 **Tag every learning with what it contributes to.** Every truth carries
 `contributes_to` in its JSON: `topics` (one or more from the list in
@@ -349,6 +360,17 @@ Candidate future subagents:
 - business-layer cleanup reviewer
 - vault-linking/navigation reviewer
 
+## 7A. Plan first
+
+- Make a short plan before you build when:
+  - the user asks for the next step or the priority, or
+  - the work is large: more than one PR, a new model, a structural vault
+    change, or a change to canon or rules.
+- The plan gives: the options, the recommended priority with the reason, and
+  one check for each step (`1. step -> verify: check`).
+- Send the plan to the user for approval. Do not build until the user approves.
+- Small tasks (one file, one fix, one answer) skip the plan.
+
 ## 8. Commit rules
 
 Before commit:
@@ -393,6 +415,33 @@ Unless told otherwise:
 - show exact diff
 - show any verification run
 - stop with `no commit`
+
+## 9A. Writing style (ASD-STE100)
+
+Use the principles of ASD-STE100 Simplified Technical English for:
+operating procedures, how-to notes, status updates, PR descriptions, decision
+and lessons entries, and all messages to the user.
+
+- Keep sentences short: 20 words or fewer for instructions, 25 words or fewer
+  for descriptions.
+- Write one instruction in each sentence. Put the action first.
+- Use the active voice. Say who or what does the action.
+- Use simple, common words. Use each word with one meaning only.
+- Use one term for one thing. Use the terms in
+  `knowledge-vault/Reference/Glossary and Naming Conventions.md`.
+- Technical names (species, chemicals, units, file names) are allowed.
+- Keep paragraphs to 6 sentences or fewer. Use lists for steps.
+- Put a warning or a limit before the step it applies to.
+
+Do not apply these rules to truth notes, research notes, source quotes or
+canonical text. There, keep the exact scientific wording, and quote sources
+word for word. Do not rewrite existing notes only to change their style.
+
+## 9B. Prompts for agents
+
+Write research prompts and thread briefs with
+`knowledge-vault/Project/Prompt Template.md`: role and goal, rules with a
+reason each, data in its own tags apart from instructions, and one example.
 
 ## 10. Prompt compression rule
 

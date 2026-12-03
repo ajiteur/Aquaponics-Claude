@@ -5,6 +5,8 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Project/Project Rules|Project Rules]]: the rules every agent follows, in plain language
 - [[Project/Status and Roadmap|Status and Roadmap]]: where things stand and what's next
 - [[Project/Decisions Log|Decisions Log]]: choices made and why
+- [[Project/Lessons for Agents|Lessons for Agents]]: process mistakes and their fixes. Every thread reads it first.
+- [[Project/Prompt Template|Prompt Template]]: the form for research prompts and thread briefs, with a worked example
 - [[Project/Vault Structure Decisions|Vault Structure Decisions]]: why the vault is structured this way, what was rejected, and what to change when. Read before changing the structure.
 - [[Inbox/Inbox|Inbox]]: drop anything here and Claude will sort it
 - [[Project/How to Run Locally|How to Run Locally]]: run simulations and unit economics on your own PC

@@ -1,0 +1,66 @@
+# Lessons for Agents
+
+Process mistakes that happened in this project, and the fix for each. Written by hand. Newest first.
+
+**Every thread reads this note at the start of a session.** At the end of a session, add each new process mistake and its fix. This rule is in `AGENTS.md` sections 0A and 6A.
+
+This note is for process mistakes: git, PRs, naming, approvals and vault workflow. Model and evidence findings go in the [[Learnings/Simulation Findings Log|Simulation Findings Log]]. Choices go in the [[Project/Decisions Log|Decisions Log]].
+
+## Format
+
+Each lesson has four lines:
+
+- **What happened:** the mistake, in one or two sentences.
+- **Why:** the cause.
+- **Fix:** what to do from now on. Write it as instructions.
+- **Check:** how to confirm the fix worked.
+
+---
+
+## 2026-12-03: Check the result, not only the change
+
+- **What happened:** the Operational Guidance note stayed empty after a fix. The fix added an explanation of the gap, but no truths. Ajit read the note and found it still empty.
+- **Why:** only accepted truths showed in the note, and the fix did not add any truths. The agent checked that the change was made, not that the note had content.
+- **Fix:** when you promise that a note will be filled, open the generated note after the export. Count the facts in it.
+- **Check:** the note shows the expected number of facts on the PR head. Remind Ajit to close Obsidian and run `git pull`, because a local copy can be older than `main`.
+
+## 2026-12-03: Close folded PRs as soon as they are bundled
+
+- **What happened:** PR #78 was folded into PR #79, but #78 stayed open. Ajit merged #78 on its own, and #79 then needed an extra merge of `main`.
+- **Why:** the folded PR was not closed, so it still looked ready to merge.
+- **Fix:** when you fold a PR into a combined PR, close the folded PR at once. Add a comment that names the combined PR.
+- **Check:** only the combined PR is open for that work.
+
+## 2026-12-03: Confirm a PR is open before you push to it
+
+- **What happened:** approvals were pushed to a PR branch seconds after Ajit merged that PR. The new commits were not in the merge.
+- **Why:** the agent did not check the PR state just before the push.
+- **Fix:** read the PR state (`gh api repos/ajiteur/Aquaponics-Claude/pulls/<n>`) just before each push. If `merged` is true, restart the branch from the latest `main` and open a new PR.
+- **Check:** the pushed commits show on an open PR or on `main`.
+
+## 2026-12-02: Check the latest batch number on `main` before you name a batch
+
+- **What happened:** two PRs both used "Approval Batch 016". One PR had to rename its batch to 017.
+- **Why:** two threads picked the next number at the same time, from their own branch.
+- **Fix:** before you name a batch, read `knowledge-vault/Project/Approvals/` on the latest `main` and on every open PR. Take the next free number. If another thread may use the same number, ask the coordinator.
+- **Check:** no other open PR or `main` has a batch with the same number.
+
+## 2026-12-02: Search for conflict markers before every merge
+
+- **What happened:** PR #51 merged with conflict markers in the Decisions Log. PR #53 removed them.
+- **Why:** a merge of `main` into the PR branch left the markers. The review skipped the marker search, and the tests do not read hand-written notes.
+- **Fix:** before you ask for a merge, search the PR head for conflict markers: `git grep -nE '^(<<<<<<<|=======|>>>>>>>)( |$)'`. Remove each one and keep the correct text.
+- **Check:** the search finds no lines.
+
+## Reported 2026-12-03: Verify the commit before you tag a save point
+
+- **What happened:** a save-point tag landed on an old commit. Ajit's local `main` had not updated.
+- **Why:** local vault edits (from Obsidian) blocked `git pull`, so the pull failed and local `main` stayed old. The tag was made on that old commit.
+- **Fix:** run `git stash`, then `git pull`. Then compare the local `main` commit with the `main` commit on GitHub before you tag. After the tag, run `git stash pop` if the local edits are still needed.
+- **Check:** `git rev-parse save-point-NNN^{commit}` gives the same commit as `main` on GitHub.
+
+## Related Notes
+
+- [[Project/Project|Project]]
+- [[Project/Save Points|Save Points]]
+- [[Project/Decisions Log|Decisions Log]]
