@@ -31,7 +31,11 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
+import water_balance
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+COMPONENTS_CATALOG = PROJECT_ROOT / "data" / "catalog" / "components_v0.json"
+SPECIES_CATALOG = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
 SNAPSHOT_DIR = PROJECT_ROOT / "data" / "simulation" / "results" / "local_runs" / "snapshots"
 SNAPSHOT_VERSION = "farm_day_snapshot_v0"
 STATUSES = ("modelled", "scenario_input", "placeholder", "not_modelled")
@@ -200,6 +204,63 @@ def plant_loop_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return out
 
 
+# Daily make-up water by cause (src/water_balance.py), at the catalog mid values (Approval Batch 030).
+WATER_USE_READINGS = (
+    ("water_makeup_l", None),
+    ("water_transpiration_l", "transpiration_l"),
+    ("water_evaporation_l", "evaporation_l"),
+    ("water_sludge_l", "sludge_l"),
+    ("water_flush_l", "flush_l"),
+    ("water_exchange_l", "exchange_l"),
+)
+WATER_USE_BASIS = ("water_balance_candidate (Batch 030): today's cut-mass gain x evapotranspiration per kg fresh, "
+                   "fish-side water x evaporation fraction, today's feed x sludge water per kg feed, catalog mid "
+                   "values; climate does not change the rates yet")
+
+
+def _mid(spec: dict | None) -> float | None:
+    if not spec or spec.get("low") is None or spec.get("high") is None:
+        return None
+    return (float(spec["low"]) + float(spec["high"])) / 2
+
+
+def water_use_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """Litres of water bought today, by cause. Not modelled when an input is missing."""
+    rules = json.loads(COMPONENTS_CATALOG.read_text(encoding="utf-8"))["design_rules"]
+    plants = json.loads(SPECIES_CATALOG.read_text(encoding="utf-8"))["plants"]
+    species = get_path(state, "plant_crop.species_id")
+    et_spec = next((p["sizing"].get("evapotranspiration_l_per_kg_fresh") for p in plants
+                    if species in (p["species_key"], "plant_" + p["species_key"])), None)
+    gain_g = get_path(state, "plant_crop.last_daily_cut_gain_g_per_plant")
+    count = get_path(state, "plant_crop.plant_count")
+    volume_l = get_path(state, "system.water_volume_l") or 0.0
+    decoupled = get_path(state, "system.loop_type") == "decoupled"
+    if decoupled:  # water_state is the fish loop; the plant loop is its own block
+        fish_side_l = volume_l
+        system_l = volume_l + (get_path(state, "plant_loop.volume_l") or 0.0)
+    else:
+        fish_side_l = volume_l - (get_path(state, "system.plant_zone_volume_l") or 0.0)
+        system_l = volume_l
+    plant_kg_day = gain_g * count / 1000.0 if gain_g is not None and count is not None else None
+    wb = water_balance.daily_water_balance(
+        plant_kg_yr=plant_kg_day * 365.0 if plant_kg_day is not None else None, fish_kg_yr=None,
+        feed_kg_day=get_path(state, "derived.daily_feed_kg"), system_water_m3=system_l / 1000.0,
+        fish_side_water_m3=fish_side_l / 1000.0, et_l_per_kg_fresh=_mid(et_spec),
+        evaporation_fraction_per_day=_mid(rules.get("fish_side_evaporation_fraction_per_day")),
+        sludge_l_per_kg_feed=_mid(rules.get("sludge_water_l_per_kg_feed")),
+        flush_fraction=_mid(rules.get("hydroponic_flush_fraction_of_transpiration")) or 0.0 if decoupled else 0.0,
+        exchange_fraction_per_day=_mid(rules.get("deliberate_exchange_fraction_per_day")) or 0.0)
+    out = {}
+    for name, term in WATER_USE_READINGS:
+        value = wb["total_l_per_day"] if term is None else wb["terms_l_per_day"][term]
+        if value is None:
+            out[name] = {"value": None, "unit": "L/d", "status": "not_modelled",
+                         "basis": "water balance input missing: " + ", ".join(wb["missing_terms"])}
+        else:
+            out[name] = {"value": value, "unit": "L/d", "status": "modelled", "basis": WATER_USE_BASIS}
+    return out
+
+
 def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     """Turn one day state from simulate_day.py into a farm snapshot."""
     layers: dict[str, dict[str, Any]] = {name: {} for name in LAYERS}
@@ -208,6 +269,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     loops, loop_ids = ph_swing_loops(state)
     layers["water"].update(ph_swing_readings(loops, loop_ids))
     layers["water"].update(plant_loop_readings(state))
+    layers["water"].update(water_use_readings(state))
 
     counts = {s: 0 for s in STATUSES}
     gaps = []
