@@ -1549,8 +1549,14 @@
       },
       "used_by": "src/water_balance.py transpiration term with a site climate (src/reference_et.py)",
       "status": "candidate",
-      "approval_status": "pending_ajit_approval",
-      "approval_batch": "batch_031"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_031",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 031 B1: greenhouse_et0_fraction_of_outdoor 0.6-0.7 for scenario use",
+        "record": "Approval Batch 031, approved as recommended (project chat 2026-12-04 00:50 Europe/Amsterdam)"
+      }
     }
   },
   "components": [
