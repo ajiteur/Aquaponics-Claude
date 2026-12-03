@@ -23,6 +23,26 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-03: Operational Guidance holds candidates; guidance from topic files listed
+
+**Asked by:** Ajit ("why is there nothing still written in this after you had mentioned that it would be filled").
+
+**What was found:** `operational_guidance.json` had never held a truth. The April merge pipeline (`src/merge_facts.py`) put every sentence with guidance wording ("should", "may", "recommended") into `provisional_operational_guidance.json`, and the accepted file only fills when a candidate is promoted. None was. All guidance found since April went into topic files (pH, oxygen, fish growth), so the April file stayed at 0. The 2026-12-02 fix only explained the gap; it did not fill it. Ajit's local copy was also older than that fix (generated 02:46 UTC on 2026-12-02), so it still said "No facts found". No other atomic-fact file is empty.
+
+**What was done**
+
+- `operational_guidance.json` now holds candidates and accepted truths together, like every topic file. Nine candidates OPG_0001-0009 were drawn from research reports already in the repo (no new web reads).
+- The Atomic Truths notes link each fact to its truth note and show its tier and citation.
+- The Operational Guidance note also lists guidance-type truths kept in other files (CROP_0005, CUT_0004, HEAT_0009, UE_0007, PROV_GUIDE_0001-0002).
+- The coverage reason for the empty file was removed, since it is no longer empty.
+
+**Alternatives rejected**
+
+- *Put new guidance in `provisional_operational_guidance.json`.* Rejected: the note Ajit opens would still say 0, which is what he asked to fix.
+- *Move all guidance-type truths into this file.* Rejected: it would split their topic files and break links; listing them is enough.
+
+**Mistakes to avoid:** an explanation note is not a fill. When Ajit is told a note "will be filled", check the fact count after the PR, and remind him to `git pull` (with Obsidian closed) to see it.
+
 ## 2026-12-02: Location Factors hub (hand-written)
 
 **What was done:** added `Learnings/Location Factors.md`, a hand-written cross-cut note with one row per site factor: why it matters, the equipment it forces, how it reaches cost per kg, and its gaps. It links the truths and concepts and does not copy their values. Linked from Home and the Learnings hub.

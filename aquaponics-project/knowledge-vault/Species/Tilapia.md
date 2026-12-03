@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (56)
+## Truths (58)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -55,6 +55,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0021 Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59|FISH_0021 Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of|FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of]] (provisional)
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
+- [[Truths/Fish Growth and Feed/OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg|OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C|OWQ_0037 Nile tilapia grow best at about 27-32 C SRAC 283 gives 29.4-31.1 C]] (accepted, approved)
@@ -71,6 +72,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
+- [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0003 In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen|OWQ_0003 In 8.1 g Nile tilapia at 28 C over 35 days, lowering dissolved oxygen]] (provisional)

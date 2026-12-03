@@ -1,6 +1,6 @@
 # Core Atomic Truths
 
-Generated at: `2026-12-02T02:46:10Z`
+Generated at: `2026-12-03T03:13:53Z`
 
 Source JSON: `data/knowledge/atomic_facts/atomic_facts_core.json`
 
@@ -9,6 +9,7 @@ Fact count: **21**
 ## CORE_0001
 
 - Statement: Plants absorb some nutrients better at slightly acidic pH ranges.
+- Truth note: [[Truths/pH and Alkalinity/CORE_0001 Plants absorb some nutrients better at slightly acidic pH ranges|CORE_0001]]
 - Domain: `biology`
 - Type: `dependency`
 - Confidence: `high`
@@ -17,6 +18,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T212946Z.json`
   - source_gate: `trusted`
@@ -30,6 +32,7 @@ Fact count: **21**
 ## CORE_0002
 
 - Statement: Microbes nitrify better at slightly to moderately alkaline pH ranges.
+- Truth note: [[Truths/pH and Alkalinity/CORE_0002 Microbes nitrify better at slightly to moderately alkaline pH ranges|CORE_0002]]
 - Domain: `biology`
 - Type: `dependency`
 - Confidence: `high`
@@ -38,6 +41,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T212946Z.json`
   - source_gate: `trusted`
@@ -51,6 +55,7 @@ Fact count: **21**
 ## CORE_0003
 
 - Statement: Nitrification affects pH in the system.
+- Truth note: [[Truths/pH and Alkalinity/CORE_0003 Nitrification affects pH in the system|CORE_0003]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `high`
@@ -59,6 +64,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T212946Z.json`
   - source_gate: `trusted`
@@ -68,10 +74,13 @@ Fact count: **21**
   - source_tier_reason: `Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.`
   - cross_check_note: `Checked against: canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity); canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).`
   - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
+  - rank_reason: `duplicate of CORE_0013 (same source)`
+  - rank_approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-02', 'record': 'Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)', 'scope': 'Approval Batch 012 C1-C3: rank'}`
 
 ## CORE_0004
 
 - Statement: When microbes convert ammonia to nitrate, hydrogen ions are released.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0004 When microbes convert ammonia to nitrate, hydrogen ions are released|CORE_0004]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `high`
@@ -80,6 +89,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T212946Z.json`
   - source_gate: `trusted`
@@ -89,10 +99,12 @@ Fact count: **21**
   - source_tier_reason: `Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.`
   - cross_check_note: `Checked against: canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity); canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).`
   - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
+  - rank_approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-02', 'record': 'Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)', 'scope': 'Approval Batch 012 C1-C3: rank'}`
 
 ## CORE_0005
 
 - Statement: Release of hydrogen ions lowers pH.
+- Truth note: [[Truths/pH and Alkalinity/CORE_0005 Release of hydrogen ions lowers pH|CORE_0005]]
 - Domain: `water_chemistry`
 - Type: `dependency`
 - Confidence: `high`
@@ -101,6 +113,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T212946Z.json`
   - source_gate: `trusted`
@@ -114,6 +127,7 @@ Fact count: **21**
 ## CORE_0006
 
 - Statement: Aquaponics integrates aquaculture and hydroponics in one production system.
+- Truth note: [[Truths/System Basics/CORE_0006 Aquaponics integrates aquaculture and hydroponics in one production|CORE_0006]]
 - Domain: `system_design`
 - Type: `definition`
 - Confidence: `high`
@@ -122,6 +136,7 @@ Fact count: **21**
   - Source ID: `fao_small_scale_aquaponics_2014`
   - Section ID: `chapter_02_nitrogen_cycle`
   - Source type: `official_technical_manual`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_fao_small_scale_aquaponics_2014_20260404T214308Z.json`
   - source_gate: `trusted`
@@ -135,6 +150,7 @@ Fact count: **21**
 ## CORE_0007
 
 - Statement: Fish waste and uneaten feed release nutrients into the water.
+- Truth note: [[Truths/System Basics/CORE_0007 Fish waste and uneaten feed release nutrients into the water|CORE_0007]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `high`
@@ -143,6 +159,7 @@ Fact count: **21**
   - Source ID: `fao_small_scale_aquaponics_2014`
   - Section ID: `chapter_02_nitrogen_cycle`
   - Source type: `official_technical_manual`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_fao_small_scale_aquaponics_2014_20260404T214308Z.json`
   - source_gate: `trusted`
@@ -156,6 +173,7 @@ Fact count: **21**
 ## CORE_0008
 
 - Statement: Fish waste and uneaten feed release ammonia into the water.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0008 Fish waste and uneaten feed release ammonia into the water|CORE_0008]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `high`
@@ -164,6 +182,7 @@ Fact count: **21**
   - Source ID: `fao_small_scale_aquaponics_2014`
   - Section ID: `chapter_02_nitrogen_cycle`
   - Source type: `official_technical_manual`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_fao_small_scale_aquaponics_2014_20260404T214308Z.json`
   - source_gate: `trusted`
@@ -177,6 +196,7 @@ Fact count: **21**
 ## CORE_0009
 
 - Statement: Nitrifying bacteria convert ammonia first into nitrite and then into nitrate.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0009 Nitrifying bacteria convert ammonia first into nitrite and then into|CORE_0009]]
 - Domain: `biology`
 - Type: `process`
 - Confidence: `high`
@@ -185,6 +205,7 @@ Fact count: **21**
   - Source ID: `fao_small_scale_aquaponics_2014`
   - Section ID: `chapter_02_nitrogen_cycle`
   - Source type: `official_technical_manual`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_fao_small_scale_aquaponics_2014_20260404T214308Z.json`
   - source_gate: `trusted`
@@ -198,6 +219,7 @@ Fact count: **21**
 ## CORE_0010
 
 - Statement: Plants absorb nitrate and other nutrients.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0010 Plants absorb nitrate and other nutrients|CORE_0010]]
 - Domain: `biology`
 - Type: `process`
 - Confidence: `high`
@@ -206,6 +228,7 @@ Fact count: **21**
   - Source ID: `fao_small_scale_aquaponics_2014`
   - Section ID: `chapter_02_nitrogen_cycle`
   - Source type: `official_technical_manual`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_fao_small_scale_aquaponics_2014_20260404T214308Z.json`
   - source_gate: `trusted`
@@ -219,6 +242,7 @@ Fact count: **21**
 ## CORE_0011
 
 - Statement: Plant uptake helps clean the water before it is recirculated back to the fish tanks.
+- Truth note: [[Truths/System Basics/CORE_0011 Plant uptake helps clean the water before it is recirculated back to|CORE_0011]]
 - Domain: `system_design`
 - Type: `process`
 - Confidence: `high`
@@ -227,6 +251,7 @@ Fact count: **21**
   - Source ID: `fao_small_scale_aquaponics_2014`
   - Section ID: `chapter_02_nitrogen_cycle`
   - Source type: `official_technical_manual`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_fao_small_scale_aquaponics_2014_20260404T214308Z.json`
   - source_gate: `trusted`
@@ -240,6 +265,7 @@ Fact count: **21**
 ## CORE_0012
 
 - Statement: Earthen ponds can use and make unavailable water and nutrient resources to associated fish and plants.
+- Truth note: [[Truths/System Basics/CORE_0012 Earthen ponds can use and make unavailable water and nutrient|CORE_0012]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `medium`
@@ -249,6 +275,7 @@ Fact count: **21**
   - Source ID: `wur_aquaponics_basics`
   - Section ID: `section_001`
   - Source type: `peer_reviewed_article`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_wur_aquaponics_basics_20260404T214315Z.json`
   - source_gate: `trusted`
@@ -262,6 +289,7 @@ Fact count: **21**
 ## CORE_0013
 
 - Statement: Nitrification is one process in the system that affects pH.
+- Truth note: [[Truths/pH and Alkalinity/CORE_0013 Nitrification is one process in the system that affects pH|CORE_0013]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `high`
@@ -270,6 +298,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json`
   - source_gate: `trusted`
@@ -279,10 +308,12 @@ Fact count: **21**
   - source_tier_reason: `Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.`
   - cross_check_note: `Checked against: canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity); canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).`
   - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
+  - rank_approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-02', 'record': 'Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)', 'scope': 'Approval Batch 012 C1-C3: rank'}`
 
 ## CORE_0014
 
 - Statement: During nitrification, microbes convert ammonia to nitrate.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0014 During nitrification, microbes convert ammonia to nitrate|CORE_0014]]
 - Domain: `biology`
 - Type: `process`
 - Confidence: `high`
@@ -291,6 +322,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json`
   - source_gate: `trusted`
@@ -304,6 +336,7 @@ Fact count: **21**
 ## CORE_0015
 
 - Statement: During nitrification, hydrogen ions are released.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0015 During nitrification, hydrogen ions are released|CORE_0015]]
 - Domain: `water_chemistry`
 - Type: `process`
 - Confidence: `high`
@@ -312,6 +345,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json`
   - source_gate: `trusted`
@@ -321,10 +355,13 @@ Fact count: **21**
   - source_tier_reason: `Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.`
   - cross_check_note: `Checked against: canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity); canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).`
   - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
+  - rank_reason: `duplicate of CORE_0004 (same source)`
+  - rank_approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-02', 'record': 'Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)', 'scope': 'Approval Batch 012 C1-C3: rank'}`
 
 ## CORE_0016
 
 - Statement: The release of hydrogen ions during nitrification lowers pH.
+- Truth note: [[Truths/pH and Alkalinity/CORE_0016 The release of hydrogen ions during nitrification lowers pH|CORE_0016]]
 - Domain: `water_chemistry`
 - Type: `dependency`
 - Confidence: `high`
@@ -333,6 +370,7 @@ Fact count: **21**
   - Source ID: `osu_nitrification_media_bed_hla_6729`
   - Section ID: `section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_osu_nitrification_media_bed_hla_6729_20260404T215615Z.json`
   - source_gate: `trusted`
@@ -342,10 +380,12 @@ Fact count: **21**
   - source_tier_reason: `Oklahoma State University extension fact sheet; Tier 1 (university extension) in the Trusted Source Map.`
   - cross_check_note: `Checked against: canon truth PHB_0001 (Ebeling et al. 2006: nitrifying 1 g TAN-N consumes about 7 g alkalinity); canon truth PHB_0002 (UVI held pH 7.0-7.5 by dosing Ca(OH)2 and KOH).`
   - reliability_backfill: `{'date_local': '2026-12-01', 'by': 'Claude (vault audit thread)', 'status': 'accepted_by_user', 'note': 'Tier, confidence reason and corroboration added to a legacy truth on 2026-12-01 and accepted by Ajit in Batch 009.', 'approval': {'approved_by': 'Ajit', 'approved_date_local': '2026-12-01', 'scope': 'backfilled source tier, confidence reason and corroboration accepted as recorded', 'record': 'Approval Batch 009 B2, approved as recommended (project chat 2026-12-01 23:39 Europe/Amsterdam)'}}`
+  - rank_approval: `{'approved_by': 'Ajit', 'approved_date_local': '2026-12-02', 'record': 'Approval Batch 012, approved as recommended (project chat 2026-12-02 04:57 Europe/Amsterdam)', 'scope': 'Approval Batch 012 C1-C3: rank'}`
 
 ## CORE_0017
 
 - Statement: The ratio of NH3 to NH4+ in water depends on pH.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0017 The ratio of NH3 to NH4+ in water depends on pH|CORE_0017]]
 - Domain: `water_chemistry`
 - Type: `dependency`
 - Confidence: `high`
@@ -354,6 +394,7 @@ Fact count: **21**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -367,6 +408,7 @@ Fact count: **21**
 ## CORE_0018
 
 - Statement: The ratio of NH3 to NH4+ in water depends on temperature.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0018 The ratio of NH3 to NH4+ in water depends on temperature|CORE_0018]]
 - Domain: `water_chemistry`
 - Type: `dependency`
 - Confidence: `high`
@@ -375,6 +417,7 @@ Fact count: **21**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -388,6 +431,7 @@ Fact count: **21**
 ## CORE_0019
 
 - Statement: The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN).
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0019 The sum of NH3 and NH4+ is called Total Ammonia Nitrogen (TAN)|CORE_0019]]
 - Domain: `water_chemistry`
 - Type: `definition`
 - Confidence: `high`
@@ -396,6 +440,7 @@ Fact count: **21**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -409,6 +454,7 @@ Fact count: **21**
 ## CORE_0020
 
 - Statement: Most commercial ammonia test kits measure TAN.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0020 Most commercial ammonia test kits measure TAN|CORE_0020]]
 - Domain: `operations`
 - Type: `process`
 - Confidence: `high`
@@ -417,6 +463,7 @@ Fact count: **21**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`
@@ -430,6 +477,7 @@ Fact count: **21**
 ## CORE_0021
 
 - Statement: Fish can tolerate higher TAN levels if the water pH is less than 7.0.
+- Truth note: [[Truths/Nitrogen Cycle/CORE_0021 Fish can tolerate higher TAN levels if the water pH is less than 7.0|CORE_0021]]
 - Domain: `risk`
 - Type: `dependency`
 - Confidence: `high`
@@ -438,6 +486,7 @@ Fact count: **21**
   - Source ID: `nmsu_cr680_water_quality_parameters`
   - Section ID: `ph_section_001`
   - Source type: `university_extension`
+  - Source tier: `tier_1`
 - Review metadata:
   - reviewed_from_file: `review_nmsu_cr680_water_quality_parameters_20260404T222043Z.json`
   - source_gate: `trusted`

@@ -10,36 +10,36 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (11 truths)
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (18 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
-- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (5 truths)
+- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (6 truths)
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (5 truths)
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
 - [[Concepts/pH Operating Range|pH Operating Range]] (10 truths)
-- [[Concepts/Acid from Nitrification|Acid from Nitrification]] (8 truths)
-- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (7 truths)
+- [[Concepts/Acid from Nitrification|Acid from Nitrification]] (9 truths)
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (9 truths)
 - [[Concepts/Source Water Alkalinity|Source Water Alkalinity]] (3 truths)
 - [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]] (4 truths)
 
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (3 truths)
-- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (13 truths)
+- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (14 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (5 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (3 truths)
-- [[Concepts/Water Temperature Limits|Water Temperature Limits]] (15 truths)
-- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (6 truths)
+- [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
+- [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (8 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (14 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (15 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (11 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (16 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (5 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
-- [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (7 truths)
+- [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (11 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (10 truths)
 - [[Concepts/Planting Density|Planting Density]] (4 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (5 truths)

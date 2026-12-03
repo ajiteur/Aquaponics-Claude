@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Fill Operational Guidance
+
+- **Keep candidates and accepted guidance in one file, `operational_guidance.json`, as the topic files do.** Why: the April split left the note Ajit reads empty, because no guidance candidate had been promoted. Nine candidates (OPG_0001-0009: base dosing, no sodium bicarbonate, feeding by dissolved oxygen, chloride against nitrite, cool germination, bolting-resistant lettuce, jute-wrapped NFT, root-zone chilling, basil above 12 °C) wait for Ajit's review. Asked by Ajit; done by Claude.
+
 ## 2026-12-02: Reference game study and game design direction
 
 - **Use the shared game only as inspiration, and benchmark against its loop shape, not its numbers.** Why: it was never released (put on hold by its developer in 2019), has no player reviews, and its public description names only five water readings, fewer than our engine already models. See [[Project/Reference Game Study|Reference Game Study]]. Asked by Ajit; study by Claude.
