@@ -32,7 +32,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/System Basics/WAT_0006 An extension aquaponics manual says typically 1-3% of total system|WAT_0006]]: An extension aquaponics manual says typically 1-3% of total system water is replaced per day depending on climate, time of year and the crops produced, with water lost through evaporation, transpiration, splashing, cleaning and harvesting.
 - [[Truths/System Basics/WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with|WAT_0012]]: A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with no water exchange needed about 2.6-2.7 L of water per lettuce head to replace evapotranspiration and maintenance losses, at a yield of 4.0 ± 0.4 kg/m2; with 276 heads weighing about 76 kg, this is about 9.5-9.8 L/kg lettuce (our arithmetic).
 
-## Also relevant here (12)
+## Also relevant here (15)
 
 Filed under another topic, but tagged with this one too.
 
@@ -48,6 +48,9 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Plants and Light/WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants|WAT_0011]]: In growth chambers under red and blue LEDs (21-day cycle, 100 plants/m2, one 1 L hydroponic jar per plant), water use rose with light from 0.48 to 0.95 L per lettuce plant and from 0.38 to 0.69 L per basil plant; at 250 umol/m2/s shoot fresh weight was 61.1 g lettuce and 25.0 g basil, about 15.5 L/kg lettuce and 27.6 L/kg basil (our arithmetic).
 - [[Truths/Fish Growth and Feed/WAT_0013 Danish model-type III recirculating trout farms use a maximum of|WAT_0013]]: Danish model-type III recirculating trout farms use a maximum of about 3,600 L of new water per kg of fish produced, with water intake roughly 15-25 times lower than traditional flow-through farms; fully recirculating RAS are defined as systems with a recycle ratio above 90%.
 - [[Truths/Components and Design/WAT_0015 In a European catfish RAS water balance, evaporation was 17.7 L per|WAT_0015]]: In a European catfish RAS water balance, evaporation was 17.7 L/day from the biofilter, 6.7 L/day from the sump, 5.8 L/day from three 1.1 m3 fish tanks and 0.9 L/day from the sedimenter; fish water assimilation was 0.70 L/day and undetermined losses 10.45 L/day of a 555 L/day input.
+- [[Truths/Energy and Climate/WAT_0017 FAO-56 gives the Hargreaves equation as an alternative for reference|WAT_0017]]: FAO-56 gives the Hargreaves equation as an alternative for reference evapotranspiration when only air temperature is available: ETo = 0.0023 (Tmean + 17.8) (Tmax - Tmin)^0.5 Ra, with ETo and Ra in mm/day (Eq. 52); it should be verified in each new region against FAO Penman-Monteith, tends to underpredict at high wind (u2 > 3 m/s) and to overpredict at high relative humidity.
+- [[Truths/Energy and Climate/WAT_0020 Under typical ventilated conditions, greenhouse FAO Penman-Monteith|WAT_0020]]: Under typical ventilated conditions, greenhouse FAO Penman-Monteith reference evapotranspiration was equal to 60% of the outdoor value; solar radiation explained more than 90% of its variance, and greenhouse ETo could be predicted from outdoor ETo, extraterrestrial radiation and the ventilation rate.
+- [[Truths/Energy and Climate/WAT_0021 In an unheated plastic greenhouse in Almería, evaporative demand was|WAT_0021]]: In an unheated plastic greenhouse in Almería, evaporative demand was 30-40% lower than outdoors throughout the cropping season; greenhouse reference ET0 ran from about 0.5 mm/day in winter to close to 4.0 mm/day in spring, and crop ET from 0.3 to 4.5 mm/day.
 
 ## Related Notes
 

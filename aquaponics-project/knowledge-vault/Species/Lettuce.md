@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (43)
+## Truths (44)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -59,6 +59,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the]] (provisional)
 - [[Truths/Plants and Light/WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use|WAT_0008 In catfish-lettuce aquaponics compared with hydroponics, water use]] (accepted, approved)
 - [[Truths/Plants and Light/WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants|WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants]] (provisional)
+- [[Truths/Plants and Light/WAT_0019 FAO-56 Table 12 gives single time-averaged crop coefficients for|WAT_0019 FAO-56 Table 12 gives single time-averaged crop coefficients for]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 

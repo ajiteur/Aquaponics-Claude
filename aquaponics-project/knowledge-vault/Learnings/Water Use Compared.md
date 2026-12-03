@@ -35,7 +35,11 @@ Evidence: `data/sources/research_reports/markdown/Aquaponics water use per kg co
 ## What it changes
 
 1. Built 2026-12-03 (candidate, [[Project/Approvals/Approval Batch 030|Approval Batch 030]]): make-up water is a balance of transpiration, fish-side evaporation, sludge water, hydroponic flush and exchange (`src/water_balance.py`). The configurator, the fish-loop and decoupled checks show L/day and L/kg. The farm day snapshot and the dashboard show litres per day by cause.
-2. Still open: evaporation and transpiration do not change with climate yet.
+2. Transpiration follows the site climate from 2026-12-04 (candidate, [[Project/Approvals/Approval Batch 031|Approval Batch 031]]): FAO-56 Hargreaves ET0 × greenhouse factor × crop factor. Karnataka coupled basil 102 L/kg (1.47 %/day); NL 148 L/kg (1.11 %/day).
+3. Still open:
+   - fish-side evaporation does not follow climate yet;
+   - cooling-pad water is not counted;
+   - the daily snapshot has no climate table.
 
 ## Gaps
 

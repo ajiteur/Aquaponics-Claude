@@ -20,6 +20,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Keep a dose limit only as an optional operator input.** Why: a real limit (dosing-pump size, base tank) belongs to the site, not to the model. Proposed by Claude.
 - **Raise the catalog pH base high end from 168 to 210 g per kg feed, as a candidate.** Why: the 168 was measured while the cap bound. Proposed by Claude; pending Batch 028.
 
+## 2026-12-04: Climate-driven transpiration
+
+- **Approve Batch 030 as recommended, including D1: make water use follow the site climate.** Decided by Ajit ("Merged and approve", project chat, 2026-12-04 00:37 Europe/Amsterdam).
+- **Use FAO-56 Hargreaves ET0, with crop factor and greenhouse factor; keep the per-kg rates as a cross-check and a fallback.** Why: it needs only monthly Tmin, Tmax and latitude, and Bengaluru has no radiation data. Proposed by Claude. Approved by Ajit on the plan card (option "Approve the plan", 2026-12-04 00:40 Europe/Amsterdam).
+- **Use the FAO small-vegetables Kc 1.05 for basil.** Why: FAO lists no basil value. It is labelled as an assumption. Proposed by Claude; in [[Project/Approvals/Approval Batch 031|Approval Batch 031]].
+- **Keep fish-side evaporation at its fixed rate.** Why: no sourced tank surface or depth. Proposed by Claude.
+
 ## 2026-12-03: Water balance build
 
 - **Approve Batch 029 as recommended, then build the water balance as one PR.** Decided by Ajit ("approve batches 028 and 029 as recommended", project chat, 2026-12-04 00:00 Europe/Amsterdam). B1: build. B2: show water per kg plant, per kg fish and per kg of both, never added.

@@ -789,6 +789,24 @@
       "url": "https://www.frontiersin.org/journals/aquaculture/articles/10.3389/faquc.2026.1914289/pdf",
       "read_date": "2026-12-03",
       "source_tier": "tier_1"
+    },
+    "fao_56_allen_1998": {
+      "citation": "Allen RG, Pereira LS, Raes D, Smith M (1998). Crop evapotranspiration: Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56. FAO, Rome.",
+      "url": "https://www.fao.org/3/X0490E/",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "jaafar_ahmad_2019_asce_ir_0001404": {
+      "citation": "Jaafar HH, Ahmad FA (2019). Determining reference evapotranspiration in greenhouses from external climate. J. Irrig. Drain. Eng. (ASCE). doi:10.1061/(ASCE)IR.1943-4774.0001404 (abstract read)",
+      "url": "https://scholarworks.aub.edu.lb/items/1200337d-68df-4e78-a425-0bff37c04229",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
+    },
+    "orgaz_2005_agwat_72_81": {
+      "citation": "Orgaz F, Fernandez MD, Bonachela S, Gallardo M, Fereres E (2005). Evapotranspiration of horticultural crops in an unheated plastic greenhouse. Agricultural Water Management 72:81-96. doi:10.1016/j.agwat.2004.09.010",
+      "url": "https://publicacionescajamar.es/wp-content/uploads/2023/03/evapotranspiration-of-horticultural.pdf",
+      "read_date": "2026-12-03",
+      "source_tier": "tier_1"
     }
   },
   "design_rules": {
@@ -1506,6 +1524,33 @@
         "scope": "Approval Batch 030 A6: deliberate_exchange_fraction_per_day for scenario use",
         "record": "Approval Batch 030, approved as recommended (project chat 2026-12-04 00:37 Europe/Amsterdam)"
       }
+    },
+    "greenhouse_et0_fraction_of_outdoor": {
+      "low": 0.6,
+      "high": 0.7,
+      "unit": "greenhouse reference evapotranspiration / outdoor reference evapotranspiration",
+      "favourable": "low",
+      "derivation": "Jaafar & Ahmad 2019: 'Under typical ventilated conditions, greenhouse EToPM was found equal to 60% of outdoor EToPM.' Orgaz et al. 2005: evaporative demand inside an unheated plastic greenhouse '30-40% lower than outdoors' (0.6-0.7).",
+      "source_ids": [
+        "jaafar_ahmad_2019_asce_ir_0001404",
+        "orgaz_2005_agwat_72_81"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "trusted",
+      "source_gate_reason": "Two peer-reviewed studies, one abstract-only.",
+      "confidence": "medium",
+      "confidence_reason": "Two independent studies agree; both ventilated or unheated houses in Mediterranean or semiarid climates. A heated Dutch glasshouse in winter or a closed, fogged house may differ.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "jaafar_ahmad_2019_asce_ir_0001404",
+          "orgaz_2005_agwat_72_81"
+        ]
+      },
+      "used_by": "src/water_balance.py transpiration term with a site climate (src/reference_et.py)",
+      "status": "candidate",
+      "approval_status": "pending_ajit_approval",
+      "approval_batch": "batch_031"
     }
   },
   "components": [
