@@ -1,6 +1,6 @@
 # Approval Batch 027
 
-Status: open, waiting for Ajit. Decoupled system in the daily simulation: a second water loop for the plants. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry "Decoupled loop run day by day"). Code: `src/decoupled_loop.py`, `src/simulate_day.py`, `src/ph_swing.py`, `src/farm_day_snapshot.py`, `scripts/decoupled_daily_check.py` (`run.bat decoupled_daily_basil`). Contract: `docs/farm_day_snapshot_contract.md`.
+Status: approved as recommended by Ajit on 2026-12-03 (23:23 Europe/Amsterdam, "approve batches 026 and 027 as recommended"), after he merged PR #95. Applied: the decoupled daily plant loop (A1-A6) runs for scenario use; the example scenario and run file are design choices (B1-B3); the findings in C stay open. No canon value changed. Decoupled system in the daily simulation: a second water loop for the plants. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-03 entry "Decoupled loop run day by day"). Code: `src/decoupled_loop.py`, `src/simulate_day.py`, `src/ph_swing.py`, `src/farm_day_snapshot.py`, `scripts/decoupled_daily_check.py` (`run.bat decoupled_daily_basil`). Contract: `docs/farm_day_snapshot_contract.md`.
 
 This batch adds no new truth and no sourced number. It asks for the way the daily model runs a decoupled unit, and for the example scenario's design choices. Everything is a candidate and a scenario estimate, not validated.
 

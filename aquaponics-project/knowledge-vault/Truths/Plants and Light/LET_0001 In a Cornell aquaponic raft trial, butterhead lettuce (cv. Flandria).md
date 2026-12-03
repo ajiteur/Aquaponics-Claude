@@ -4,17 +4,17 @@ domain: "system_design"
 topic: "Plants and Light"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "anderson_2017_butterhead_aquaponic_ph"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/lettuce_crop_cycle_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_design
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/planting-density
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # LET_0001
 
 > In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria) was grown at 30 plants per square meter, propagated 12 days in rockwool, and harvested 43 days (Trial 1, summer) or 35 days (Trials 2 and 3) after seeding, for a target head of about 150 g.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 026 D1: accept LET_0001
+- Record: Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)
 
 ## Contributes to
 

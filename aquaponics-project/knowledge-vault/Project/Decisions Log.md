@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Approval Batches 026 and 027 approved
+
+- **Approve Batches 026 and 027 as recommended.** Decided by Ajit ("approve batches 026 and 027 as recommended", project chat, 2026-12-03 23:23 Europe/Amsterdam), after he merged PR #95. Lettuce is now an approved second base crop for scenario use. LET_0001, 0002 and 0004 are accepted. The decoupled daily plant loop runs for scenario use. See [[Project/Approvals/Approval Batches 026 and 027 (one reply)|Approval Batches 026 and 027 (one reply)]].
+- **Keep LET_0006 as a candidate.** Why: its second source (SRAC 454) comes from the same UVI group, so it is not independent corroboration. Proposed by the Gatekeeper; approved by Ajit with the batch.
+
 ## 2026-12-03: Decoupled unit in the daily simulation
 
 - **Run a decoupled unit in the daily simulation with a second water loop for the plants.** Decided by Ajit ("go 1 and 2", project chat, 2026-12-03, option 2); built by Claude.

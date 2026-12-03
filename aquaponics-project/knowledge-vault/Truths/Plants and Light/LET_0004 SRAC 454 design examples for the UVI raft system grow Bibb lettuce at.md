@@ -4,17 +4,17 @@ domain: "system_design"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454_rakocy_masser_losordo"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/lettuce_crop_cycle_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - system_design
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/planting-density
   - concept/feed-to-plant-ratio
@@ -24,8 +24,6 @@ tags:
 # LET_0004
 
 > SRAC 454 design examples for the UVI raft system grow Bibb lettuce at 29.3 plants per square meter for three weeks at a feeding rate of 60 g per square meter per day, and green leaf lettuce at 16 plants per square meter for four weeks at 80 g per square meter per day.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 026 D4: accept LET_0004
+- Record: Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)
 
 ## Contributes to
 
