@@ -791,6 +791,209 @@
           "scope": "Approval Batch 012 B1-B2: GRADE certainty mapping"
         }
       }
+    },
+    {
+      "fact_id": "PHB_0013",
+      "statement": "After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5 g) raised oxygen uptake from a standard metabolic rate of 129.2 to a peak of 248.2 umol O2/min/kg (about 1.9 times) at 12.1 h after feeding, and the specific dynamic action lasted 63.8 h.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "lab respirometry, 26 C, 12 h light:12 h dark",
+        "note": "control (sham) meals of a drug study, n = 8; the 1.9 ratio is our arithmetic from Table 2"
+      },
+      "source_metadata": {
+        "source_id": "moffatt_2022_fphys_13_966447",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "PMC full text PMC9552000",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed physiology journal (Moffatt, Rossi, Park, Svendsen & Wilson 2022, Frontiers in Physiology 13:966447, doi:10.3389/fphys.2022.966447).",
+        "confidence_reason": "Measured respirometry, but one meal after fasting in small fish. Fish fed every day have overlapping meals, so the daily swing in a loop is smaller than this peak.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "moffatt_2022_fphys_13_966447"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "oxygen-demand"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (pH swing thread), 2026-12-03"
+      },
+      "approval_batch": "batch_024"
+    },
+    {
+      "fact_id": "PHB_0014",
+      "statement": "In a pilot salmon RAS fed from 08:00 to 20:00, measured and modelled daily CO2 peaks came toward the end of the feeding period, with the lowest pH at the daily CO2 peak; the authors modelled a peak about 55% above the pre-feeding CO2 production rate and state that CO2 excretion over a 12 h feeding regime has not been reported in the literature.",
+      "domain": "water_quality",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "species": "Atlantic salmon (model parameters)",
+        "system": "pilot RAS, 1 m3 tank, moving-bed biofilter, degasser, 17 ppt",
+        "note": "preprint; the 55% is a modelling choice, not a measurement"
+      },
+      "source_metadata": {
+        "source_id": "biorxiv_2024_06_28_600787_ras_alkalinity_model",
+        "source_type": "preprint",
+        "source_tier": "tier_3"
+      },
+      "review_metadata": {
+        "reviewed_from": "bioRxiv full text (truncated after about 40k characters)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "bioRxiv preprint (doi:10.1101/2024.06.28.600787), not peer-reviewed; brackish salmon RAS.",
+        "confidence_reason": "Timing agrees with tilapia respirometry (PHB_0013) in direction; the size is a model choice and the system is not aquaponics.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "biorxiv_2024_06_28_600787_ras_alkalinity_model",
+            "moffatt_2022_fphys_13_966447"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-co2",
+          "fish-feeding-ration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (pH swing thread), 2026-12-03"
+      },
+      "approval_batch": "batch_024"
+    },
+    {
+      "fact_id": "PHB_0015",
+      "statement": "Carbon dioxide and pH cycle daily in fish ponds: in daylight photosynthesis lowers CO2 and raises pH, at night respiration raises CO2 and lowers pH; the pH of well-buffered pond water normally fluctuates between 6.5 and 9, and a desirable total alkalinity for fish culture is 75-200 mg/L as CaCO3.",
+      "domain": "water_quality",
+      "type": "mechanism",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "earthen fish ponds with phytoplankton",
+        "note": "direction only for aquaponics; shaded raft loops have far less algae"
+      },
+      "source_metadata": {
+        "source_id": "srac_464_wurts_durborow_1992",
+        "source_type": "extension_guide",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "reviewed_from": "ncrac.org PDF",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "Extension publication (Wurts & Durborow 1992, SRAC 464), about ponds, not RAS or aquaponics.",
+        "confidence_reason": "Direction is standard carbonate chemistry and agrees with the qualitative statement in Fandino Pelayo et al. 2025 (aquaponics, PID pH control); no rate for an aquaponic loop was found.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_464_wurts_durborow_1992",
+            "fandino_pelayo_2025_sei_7_2_521"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-co2",
+          "ph-operating-range"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (pH swing thread), 2026-12-03"
+      },
+      "approval_batch": "batch_024"
+    },
+    {
+      "fact_id": "PHB_0016",
+      "statement": "The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan; WATEQ4F -1.468), and the 2023 global mean atmospheric CO2 was 419.31 ppm (NOAA GML); together they give about 0.62 mg/L dissolved CO2 in water at equilibrium with outdoor air at 1 atm and 25 C.",
+      "domain": "water_quality",
+      "type": "parameter",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "any freshwater loop open to air",
+        "note": "0.62 mg/L is our arithmetic; greenhouse air with CO2 enrichment holds more; no temperature correction"
+      },
+      "source_metadata": {
+        "source_id": "stumm_morgan_1996_via_aqion",
+        "source_type": "textbook_and_official_statistics",
+        "source_tier": "tier_1"
+      },
+      "review_metadata": {
+        "reviewed_from": "aqion.de/site/146; gml.noaa.gov co2_annmean_gl.txt",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Standard aquatic chemistry constant (two databases agree) and official NOAA monitoring statistics.",
+        "confidence_reason": "Two independent constant datasets agree; NOAA is an official series. Matches the 0.63 mg/L reference value already in the pH buffer model.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "stumm_morgan_1996_via_aqion",
+            "ball_nordstrom_1991_wateq4f",
+            "noaa_gml_co2_global_mean"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics pH buffer and alkalinity.md",
+        "used_by_model": "diel_co2_ph_swing (data/knowledge/models/water_chemistry_models.json)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "ph-alkalinity",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-co2"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (pH swing thread), 2026-12-03"
+      },
+      "approval_batch": "batch_024"
     }
   ]
 }
