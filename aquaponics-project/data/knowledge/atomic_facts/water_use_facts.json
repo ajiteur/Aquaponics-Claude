@@ -1,0 +1,939 @@
+{
+  "description": "Atomic facts from the water use research (2026-12-03): water per kg of crop and fish, daily make-up as a share of system volume, and the split into transpiration, evaporation, sludge and exchange, for aquaponics, hydroponics, RAS, ponds and field crops. All candidates pending Ajit's review (Approval Batch 029). Reliability recorded per AGENTS.md 6A. Report: data/sources/research_reports/markdown/Aquaponics water use per kg compared.md",
+  "facts": [
+    {
+      "fact_id": "WAT_0001",
+      "statement": "In a 3-month comparison of three tilapia-lettuce aquaponic systems, refill water was 30 ± 3 L/kg lettuce (113 L/day, 2.1% of system volume per day) for coupled aquaponics, 38 ± 4 L/kg lettuce (152 ± 13 L/day, 2.8%/day) for decoupled aquaponics, and 14 ± 2 L/kg lettuce (57 ± 5 L/day, 1.1%/day) for coupled aquaponics with an anaerobic digester that returns the sludge water.",
+      "domain": "system_comparison",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pilot coupled (CAP), decoupled (DAP) and coupled + anaerobic digestion (CAP-AD) aquaponics, tilapia and lettuce, 3 months"
+      },
+      "source_metadata": {
+        "source_id": "zhu_2024_rcr_208_107716",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Zhu Z, Yogev U, Keesman KJ, Gross A 2024. Promoting circular economy: Comparison of novel coupled aquaponics with anaerobic digestion and conventional aquaponic systems on nutrient dynamics and sustainability. Resources, Conservation & Recycling 208:107716, DOI 10.1016/j.resconrec.2024.107716"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); measured refill water over a full trial.",
+        "confidence_reason": "Measured values from one pilot of each type in one climate (Israel). The 30-38 L/kg range matches the 30-50 L/kg for one-loop systems the same paper cites and is near the 1-3%/day of the KSU manual.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "zhu_2024_rcr_208_107716",
+            "kysu_2021_aquaponics_manual",
+            "food_water_watch_2009_ras_water"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "components-design"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one pilot unit per system type"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_and_decoupled_aquaponics",
+        "species": "tilapia; lettuce"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0002",
+      "statement": "In the same comparison, fish sludge was the largest single water loss: 48% of the refill water in coupled aquaponics and 40% in decoupled aquaponics (where wastewater discharge was another 21%); the drum filter discharged 56-64 L/day of sludge water, 3-4.5% of the RAS-unit volume per day. With sludge water returned through an anaerobic digester, plant evapotranspiration became the main loss (77%).",
+      "domain": "system_comparison",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pilot CAP, DAP and CAP-AD aquaponics with drum filters"
+      },
+      "source_metadata": {
+        "source_id": "zhu_2024_rcr_208_107716",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Zhu Z, Yogev U, Keesman KJ, Gross A 2024. Promoting circular economy: Comparison of novel coupled aquaponics with anaerobic digestion and conventional aquaponic systems on nutrient dynamics and sustainability. Resources, Conservation & Recycling 208:107716, DOI 10.1016/j.resconrec.2024.107716"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); measured water balance terms.",
+        "confidence_reason": "Only source found that measures a full water split for aquaponics. The sludge share depends on the solids filter and how often it is flushed, so it is design-specific. The KSU manual names inefficient clarifier discharge as a water loss but gives no number.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "zhu_2024_rcr_208_107716"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-use",
+          "suspended-solids"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one pilot per type"
+          },
+          {
+            "reason": "indirectness",
+            "note": "share depends on the solids filter design"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_and_decoupled_aquaponics"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0003",
+      "statement": "Water use per kg of fish was about 267 L in coupled aquaponics, 322 L in decoupled aquaponics and 220 L with anaerobic digestion (the same water also grew 339-368 kg of lettuce); the water exchange rate was 165-260 L per kg feed, within the 100-1000 L/kg feed range of conventional RAS.",
+      "domain": "system_comparison",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pilot CAP, DAP and CAP-AD aquaponics, tilapia"
+      },
+      "source_metadata": {
+        "source_id": "zhu_2024_rcr_208_107716",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Zhu Z, Yogev U, Keesman KJ, Gross A 2024. Promoting circular economy: Comparison of novel coupled aquaponics with anaerobic digestion and conventional aquaponic systems on nutrient dynamics and sustainability. Resources, Conservation & Recycling 208:107716, DOI 10.1016/j.resconrec.2024.107716"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1).",
+        "confidence_reason": "The L/kg feed range was read word for word; the L/kg fish values were read from a summary of Table 2 and match our own arithmetic from the stated volumes and fish biomass (322, 266, 221). Per-kg-fish figures give all water to the fish although it also grew lettuce.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "zhu_2024_rcr_208_107716",
+            "calone_2019_stoten_catfish_lettuce"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one pilot per type"
+          },
+          {
+            "reason": "indirectness",
+            "note": "allocation of shared water to fish only"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_and_decoupled_aquaponics",
+        "species": "tilapia"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0004",
+      "statement": "In an indoor bench-scale koi-basil deep water culture system with no water drained, daily system volume loss was about 1% (0.56-1.2% across cycles); evapotranspiration was 0.86-1.6 cm/day over the grow-bed area, pan evaporation 0.15-0.19 cm/day, and plant transpiration was 82-87% of the total water loss. Water use efficiency was 361-615 g wet basil per 1,000 L.",
+      "domain": "system_comparison",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "bench coupled aquaponics, koi and basil, DWC, 241-250 L, indoor, Texas"
+      },
+      "source_metadata": {
+        "source_id": "howell_askarian_2026_faquc_1914289",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Howell N, Askarian B 2026. Nutrient mass balance of koi-basil aquaponics production systems. Frontiers in Aquaculture 5:1914289, DOI 10.3389/faquc.2026.1914289"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1).",
+        "confidence_reason": "Bench scale (250 L), one system per source water, indoors; the transpiration share is from a pan-evaporation estimate. 361-615 g per 1,000 L is about 1,600-2,800 L per kg basil (our arithmetic), far above the larger systems, which suggests a small unit with low basil yield. Direction (transpiration dominates when nothing is drained) agrees with Zhu 2024 CAP-AD (77%).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "howell_askarian_2026_faquc_1914289",
+            "zhu_2024_rcr_208_107716"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "bench scale, one replicate per water source"
+          },
+          {
+            "reason": "indirectness",
+            "note": "koi, indoor, no sludge discharge"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_aquaponics",
+        "species": "koi; basil"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0005",
+      "statement": "A UVI commercial aquaponic system (about 29,000 gallons) needed a daily water addition of 1 to 1.5 percent of system volume, lost in waste removal, evaporation and evapotranspiration from plants; the fact sheet works this out as about 7.6 gallons per pound of lettuce (about 63 L/kg, our conversion).",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "UVI commercial-scale coupled aquaponics, tilapia and lettuce",
+        "location": "St. Croix, USVI"
+      },
+      "source_metadata": {
+        "source_id": "food_water_watch_2009_ras_water",
+        "source_type": "advocacy_fact_sheet",
+        "source_tier": "tier_3",
+        "citation": "Food & Water Watch 2009. Water Usage in Recirculating Aquaculture/Aquaponic Systems (fact sheet), copy at extension.rwfm.tamu.edu"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "Advocacy fact sheet (Tier 3) hosted by a university extension site.",
+        "confidence_reason": "Names the causes of the UVI make-up water that the accepted NITR UVI truth left unstated, but gives no split. The L/kg figure is the sheet's own arithmetic and depends on the lettuce yield it used. The 1-1.5% matches the accepted UVI 1.5% and SRAC 454 (under 2%).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "food_water_watch_2009_ras_water",
+            "kysu_2021_aquaponics_manual"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "published-systems",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "validation-datasets"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "advocacy fact sheet"
+          },
+          {
+            "reason": "imprecision",
+            "note": "derived per-kg figure"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_aquaponics",
+        "location": "US Virgin Islands"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0006",
+      "statement": "An extension aquaponics manual says typically 1-3% of total system water is replaced per day depending on climate, time of year and the crops produced, with water lost through evaporation, transpiration, splashing, cleaning and harvesting.",
+      "domain": "operations",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small and commercial coupled aquaponics, general guidance"
+      },
+      "source_metadata": {
+        "source_id": "kysu_2021_aquaponics_manual",
+        "source_type": "extension_manual",
+        "source_tier": "tier_2",
+        "citation": "Hager J, Bright LA, Dusci J, Tidwell J 2021. Aquaponics Production Manual: A Practical Handbook for Growers. Kentucky State University (KYSU-000086)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "University extension manual (Tier 2).",
+        "confidence_reason": "Read from an extracted summary of the manual, not word for word. The range agrees with UVI (1-1.5%) and Zhu 2024 (1.1-2.8%). It says the rate depends on climate and crop, which a fixed percentage of volume does not capture.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kysu_2021_aquaponics_manual",
+            "zhu_2024_rcr_208_107716",
+            "food_water_watch_2009_ras_water"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "aquaponics-principles"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "general guidance, read from a summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_aquaponics"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0007",
+      "statement": "In a European catfish RAS the water balance was 555 L/day in, of which 32 L/day was lost by evaporation and 460 L/day was discarded; adding lettuce aquaponics could cut the input to the water lost by evaporation (about 50 L/day). Water use was 0.59 m3 per kg catfish, against 0.24 m3/kg reported for tilapia RAS, 0.5-0.7 m3/kg in super-intensive recirculation, about 1 m3/kg in RAS on average and up to 45 m3/kg in extensive ponds (Verdegem et al. 2006, cited).",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pilot catfish RAS with lettuce aquaponics, Germany"
+      },
+      "source_metadata": {
+        "source_id": "calone_2019_stoten_catfish_lettuce",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Calone R, Pennisi G, Morgenstern R, Sanye-Mengual E, Lorleberg W, Dapprich P, Winkler P, Orsini F, Gianquinto G 2019. Improving water management in European catfish recirculating aquaculture systems through catfish-lettuce aquaponics. Science of the Total Environment, DOI 10.1016/j.scitotenv.2019.06.167 (author manuscript read, iris.unito.it)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); author manuscript read.",
+        "confidence_reason": "Measured balance for one RAS; the tilapia, RAS and pond figures are literature values the paper cites. The RAS-to-pond gap agrees in direction with EUMOFA (RAS intake 15-25 times lower than flow-through). Published values may differ slightly from the manuscript.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "calone_2019_stoten_catfish_lettuce",
+            "eumofa_2020_ras_eu",
+            "zhu_2024_rcr_208_107716"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "catfish, cited tilapia value"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "ras",
+        "species": "African catfish; tilapia (cited)"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0008",
+      "statement": "In catfish-lettuce aquaponics compared with hydroponics, water use per plant was the same (average 46 mL/plant/day), but aquaponic lettuce yield, nitrogen use efficiency and water use efficiency were 20.3%, 22.3% and 20.6% lower; aquaponic WUE was 48.1-98.5 g fresh weight per L (about 10-21 L/kg, our arithmetic).",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "catfish-lettuce aquaponics vs hydroponics, Germany, 3 experiments"
+      },
+      "source_metadata": {
+        "source_id": "calone_2019_stoten_catfish_lettuce",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Calone R, Pennisi G, Morgenstern R, Sanye-Mengual E, Lorleberg W, Dapprich P, Winkler P, Orsini F, Gianquinto G 2019. Improving water management in European catfish recirculating aquaculture systems through catfish-lettuce aquaponics. Science of the Total Environment, DOI 10.1016/j.scitotenv.2019.06.167 (author manuscript read, iris.unito.it)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1).",
+        "confidence_reason": "Measured side by side in three runs. The lower aquaponic WUE comes from lower yield, not more water, which matches the meta-analysis yield gap (GM_0001, about 17%).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "calone_2019_stoten_catfish_lettuce",
+            "barbosa_2015_ijerph_12_6879"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "three short runs, one site"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_aquaponics_vs_hydroponics",
+        "species": "lettuce"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0009",
+      "statement": "A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L/kg/y of water for a hydroponic greenhouse (NFT, plant evapotranspiration plus 10% for flushing) against 250 ± 25 L/kg/y for conventional flood-furrow field production (965 L/m2 per crop), 13 ± 2.7 times less water, with 41 ± 6.1 vs 3.9 ± 0.21 kg/m2/y yield and 82 ± 11 times more energy.",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "modelled hydroponic NFT greenhouse vs conventional field lettuce",
+        "location": "Yuma, Arizona"
+      },
+      "source_metadata": {
+        "source_id": "barbosa_2015_ijerph_12_6879",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Barbosa GL, Gadelha FDA, Kublik N, Proctor A, Reichelm L, Weissinger E, Wohlleb GM, Halden RU 2015. Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods. IJERPH 12(6):6879-6891, DOI 10.3390/ijerph120606879"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1).",
+        "confidence_reason": "Modelled, not measured, for one hot desert site; the hydroponic figure leaves out cooling-pad water. The field figure is within the global average of about 300 L/kg for vegetables (Mekonnen & Hoekstra 2011), and the hydroponic figure is close to the measured 10-21 L/kg of Calone 2019.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "barbosa_2015_ijerph_12_6879",
+            "mekonnen_hoekstra_2011_hess_15_1577",
+            "calone_2019_stoten_catfish_lettuce"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "plants-light"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "modelled, one hot site, no cooling water"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "hydroponic_vs_field",
+        "location": "Arizona, USA",
+        "species": "lettuce"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0010",
+      "statement": "The global average water footprint of vegetables is roughly 300 m3 per ton (1996-2005, 126 crops modelled); for all crop production the footprint is 78% green (rain), 12% blue (irrigation) and 10% grey (dilution of pollution).",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "global crop production model"
+      },
+      "source_metadata": {
+        "source_id": "mekonnen_hoekstra_2011_hess_15_1577",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Mekonnen MM, Hoekstra AY 2011. The green, blue and grey water footprint of crops and derived crop products. Hydrol. Earth Syst. Sci. 15:1577-1600, DOI 10.5194/hess-15-1577-2011"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1), widely cited global dataset.",
+        "confidence_reason": "Global model average, not a farm measurement. It counts rain and grey water, so it is not directly comparable with the blue water (tap or well) a recirculating unit buys; compare it only with that split shown. The lettuce row is in the paper tables, which were not read.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "mekonnen_hoekstra_2011_hess_15_1577",
+            "barbosa_2015_ijerph_12_6879"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "green and grey water included; vegetable group, not lettuce or basil"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "field_crops"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0011",
+      "statement": "In growth chambers under red and blue LEDs (21-day cycle, 100 plants/m2, one 1 L hydroponic jar per plant), water use rose with light from 0.48 to 0.95 L per lettuce plant and from 0.38 to 0.69 L per basil plant; at 250 umol/m2/s shoot fresh weight was 61.1 g lettuce and 25.0 g basil, about 15.5 L/kg lettuce and 27.6 L/kg basil (our arithmetic).",
+      "domain": "system_comparison",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "indoor growth chambers, individual hydroponic jars",
+        "location": "Bologna, Italy"
+      },
+      "source_metadata": {
+        "source_id": "pennisi_2020_scihort_272_109508",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Pennisi G, Pistillo A, Orsini F, Cellini A, Spinelli F, Nicola S, Fernandez JA, Crepaldi A, Gianquinto G, Marcelis LFM 2020. Optimal light intensity for sustainable water and energy use in indoor cultivation of lettuce and basil under red and blue LEDs. Scientia Horticulturae 272:109508, DOI 10.1016/j.scienta.2020.109508"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1).",
+        "confidence_reason": "Water values are 'data not shown' in the paper, and the lettuce 0.95 L is a mean over 200-300 umol/m2/s, so the per-kg values are indicative. Closed chambers, no evaporation from open water and no condensate recovery counted. Lettuce value is close to the 20 L/kg hydroponic model (Barbosa 2015).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "pennisi_2020_scihort_272_109508",
+            "barbosa_2015_ijerph_12_6879"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "supplemental-lighting"
+        ],
+        "species": [
+          "lettuce",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "chamber, single-plant jars"
+          },
+          {
+            "reason": "imprecision",
+            "note": "data not shown, derived per kg"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "indoor_hydroponic",
+        "location": "Italy",
+        "species": "lettuce; basil"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0012",
+      "statement": "A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with no water exchange needed about 2.6-2.7 L of water per lettuce head to replace evapotranspiration and maintenance losses, at a yield of 4.0 ± 0.4 kg/m2; with 276 heads weighing about 76 kg, this is about 9.5-9.8 L/kg lettuce (our arithmetic).",
+      "domain": "system_comparison",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "coupled aquaponics, mullet and lettuce, 3 units of 7.1 m3",
+        "location": "Spain"
+      },
+      "source_metadata": {
+        "source_id": "gisbert_2024_fishes_9_189",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Gisbert E, Molas S, Hernandez E, Carbo R, Ruiz A 2024. Production of Flathead Grey Mullet (Mugil cephalus) and Lettuce (Lactuca sativa) in a Coupled Aquaponic System under Suboptimal Water Temperatures. Fishes 9(6):189, DOI 10.3390/fishes9060189"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1).",
+        "confidence_reason": "Measured per head; the per-kg value assumes equal head mass across varieties. Suboptimal (cool) water and no sludge discharge counted, so it is a low-loss case. Close to Calone's 10-21 L/kg.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "gisbert_2024_fishes_9_189",
+            "calone_2019_stoten_catfish_lettuce"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "plants-light"
+        ],
+        "concepts": [
+          "water-use"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "mullet, cool water"
+          },
+          {
+            "reason": "imprecision",
+            "note": "derived per kg"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "coupled_aquaponics",
+        "location": "Spain",
+        "species": "Mugil cephalus; lettuce"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0013",
+      "statement": "Danish model-type III recirculating trout farms use a maximum of about 3,600 L of new water per kg of fish produced, with water intake roughly 15-25 times lower than traditional flow-through farms; fully recirculating RAS are defined as systems with a recycle ratio above 90%.",
+      "domain": "system_comparison",
+      "type": "comparison",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "Danish model-type III trout farms, partial recirculation",
+        "location": "Denmark"
+      },
+      "source_metadata": {
+        "source_id": "eumofa_2020_ras_eu",
+        "source_type": "official_eu_report",
+        "source_tier": "tier_2",
+        "citation": "EUMOFA 2020. Recirculating aquaculture systems. Publications Office of the European Union, DOI 10.2771/66025 (third-party mirror read)"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official EU market observatory report (Tier 2), read from a third-party mirror.",
+        "confidence_reason": "Read from an extracted summary of the PDF, not word for word. Trout farms with partial recirculation, so the figure is far above the 240-1,000 L/kg of intensive RAS in Calone 2019.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "eumofa_2020_ras_eu",
+            "calone_2019_stoten_catfish_lettuce"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "system-basics"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "trout, partial recirculation, read from a summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "ras",
+        "location": "Denmark",
+        "species": "rainbow trout"
+      },
+      "approval_batch": "batch_029"
+    },
+    {
+      "fact_id": "WAT_0014",
+      "statement": "Decoupled ASTAF-PRO aquaponics minimises water use by condensing the water that plants evapotranspire through air conditioning and returning it to the fish RAS.",
+      "domain": "system_comparison",
+      "type": "mechanism",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "decoupled aquaponics prototype, tilapia and tomato",
+        "location": "Germany"
+      },
+      "source_metadata": {
+        "source_id": "kloas_2015_aei_7_179",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Kloas W et al. 2015. A new concept for aquaponic systems to improve sustainability, increase productivity, and reduce environmental impacts. Aquaculture Environment Interactions 7:179-192, DOI 10.3354/aei00146"
+      },
+      "review_metadata": {
+        "reviewed_from": "water use research (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); abstract read.",
+        "confidence_reason": "Stated design feature, no number in the abstract. It shows that transpiration, the largest loss when no water is drained, can be recovered in a closed greenhouse; the KSU manual describes the same water path from RAS to plants without recovery.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kloas_2015_aei_7_179",
+            "kysu_2021_aquaponics_manual"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Aquaponics water use per kg compared.md"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "energy-climate"
+        ],
+        "concepts": [
+          "water-use",
+          "growing-methods"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (water use thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "no measured volume in the abstract"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 029)"
+      },
+      "qualifiers": {
+        "system_type": "decoupled_aquaponics",
+        "species": "tilapia; tomato"
+      },
+      "approval_batch": "batch_029"
+    }
+  ]
+}
