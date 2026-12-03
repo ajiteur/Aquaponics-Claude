@@ -89,6 +89,7 @@ CONCEPTS = {
     "validation-datasets": ("Validation Datasets", "published-systems"),
     "aquaponics-principles": ("Aquaponics Principles", "system-basics"),
     "growing-methods": ("Growing Methods Compared", "system-basics"),
+    "water-use": ("Water Use per kg", "system-basics"),
 }
 SPECIES = {"tilapia": "Tilapia", "basil": "Basil", "lettuce": "Lettuce"}
 MARKETS = {"netherlands": "Netherlands", "india": "India"}
@@ -108,6 +109,7 @@ TOPIC_BY_PREFIX = {
     "OWQ": "oxygen-water-quality",
     "VR3": "published-systems",
     "GM": "system-basics",
+    "WAT": "system-basics",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),

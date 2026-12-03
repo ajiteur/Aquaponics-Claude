@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (34)
+## Truths (36)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -54,6 +54,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C|OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C]] (provisional)
 - [[Truths/Plants and Light/OWQ_0046 Basil downy mildew sporulates at 10-25.6 C when humidity is above 85|OWQ_0046 Basil downy mildew sporulates at 10-25.6 C when humidity is above 85]] (provisional)
 - [[Truths/Plants and Light/SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese'|SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese']] (provisional, approved)
+- [[Truths/Plants and Light/WAT_0004 In an indoor bench-scale koi-basil deep water culture system with no|WAT_0004 In an indoor bench-scale koi-basil deep water culture system with no]] (provisional)
+- [[Truths/Plants and Light/WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants|WAT_0011 In growth chambers under red and blue LEDs (21-day cycle, 100 plants]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 

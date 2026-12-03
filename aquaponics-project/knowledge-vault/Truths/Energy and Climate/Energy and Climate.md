@@ -42,7 +42,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Energy and Climate/OWQ_0056 A 1 HP split air conditioner converted to a chiller (evaporator coil|OWQ_0056]]: A 1 HP split air conditioner converted to a chiller (evaporator coil in the tank) cooled 25 L of nutrient solution from 27.6 to 17 C in 18 minutes at about 32 C air in lowland Indonesia, with a measured COP of 4.02 (design 4.46); daily energy use was not reported.
 - [[Truths/Energy and Climate/UE_0011 Average energy use of Dutch greenhouse horticulture was 0.99 GJ per|UE_0011]]: Average energy use of Dutch greenhouse horticulture was 0.99 GJ per m2 in 2024 (temperature-corrected, provisional), across about 10,000 ha and all crop types.
 
-## Also relevant here (13)
+## Also relevant here (14)
 
 Filed under another topic, but tagged with this one too.
 
@@ -59,6 +59,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Plants and Light/SLM_0004 In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese'|SLM_0004]]: In a Venlo glasshouse at Knoxville, Tennessee (36 N), 'Genovese' basil given 100 umol/m2/s of supplemental LED or HPS light for 3 to 24 h a day over four seasons (natural DLI 6.9 to 13.9 mol/m2/d by season) did not always out-yield the unlit control: the authors report that 'some SL treatments had lower yields than the non-supplemented NL control'.
 - [[Truths/Plants and Light/SLM_0005 In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental|SLM_0005]]: In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental lamps rated at 187 umol/m2/s (LED, above the crop rows) and 198 umol/m2/s (HPS, above two paths) per m2 of floor gave 170 umol/m2/s measured above the crop in both compartments, i.e. about 91% (LED) and 86% (HPS layout) of the rated lamp photons reached the crop plane (our arithmetic). Nelson and Bugbee 2014 state that canopy photon capture can exceed 90% in large greenhouses with narrow aisles, whatever the fixture type.
 - [[Truths/Costs and Economics/UE_0003 The UVI commercial aquaponics system (about 214 m2 of rafts) used|UE_0003]]: The UVI commercial aquaponics system (about 214 m2 of rafts) used about 3,120 labour hours and 23,360 kWh per year for the whole system (fish, lettuce and basil), with no split by crop.
+- [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014]]: Decoupled ASTAF-PRO aquaponics minimises water use by condensing the water that plants evapotranspire through air conditioning and returning it to the fish RAS.
 
 ## Related Notes
 

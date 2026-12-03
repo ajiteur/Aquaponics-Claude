@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (71)
+## Truths (76)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -70,6 +70,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest|OWQ_0038 In Streptococcus agalactiae challenges, tilapia mortality was highest]] (provisional)
 - [[Truths/Fish Growth and Feed/PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5|PHB_0013 After a single 2% body-mass meal at 26 C, juvenile Nile tilapia (19.5]] (provisional)
 - [[Truths/Fish Growth and Feed/VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum|VR3_0008 Studies disagree on how tilapia FCR changes below the growth optimum]] (provisional)
+- [[Truths/Fish Growth and Feed/WAT_0003 Water use per kg of fish was about 267 L in coupled aquaponics, 322 L|WAT_0003 Water use per kg of fish was about 267 L in coupled aquaponics, 322 L]] (provisional)
+- [[Truths/Fish Growth and Feed/WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of|WAT_0007 In a European catfish RAS the water balance was 555 L per day in, of]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
@@ -99,11 +101,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Published Systems/OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L|OWQ_0019 The UVI aquaponic system held raft-tank DO at about 6-7 mg per L]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent|VR3_0006 At UVI, tilapia fed ad libitum three times daily on a 32 percent]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g]] (provisional)
+- [[Truths/Published Systems/WAT_0005 A UVI commercial aquaponic system (about 29,000 gallons) needed a|WAT_0005 A UVI commercial aquaponic system (about 29,000 gallons) needed a]] (provisional)
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
+- [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (provisional)
+- [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 

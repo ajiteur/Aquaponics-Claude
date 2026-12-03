@@ -26,7 +26,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
 - [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (14 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (6 truths)
-- [[Concepts/Suspended Solids|Suspended Solids]] (3 truths)
+- [[Concepts/Suspended Solids|Suspended Solids]] (4 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
 - [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (8 truths)
 
@@ -43,7 +43,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (10 truths)
 - [[Concepts/Planting Density|Planting Density]] (9 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (5 truths)
-- [[Concepts/Supplemental Lighting|Supplemental Lighting]] (2 truths)
+- [[Concepts/Supplemental Lighting|Supplemental Lighting]] (3 truths)
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (3 truths)
 
 ## [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
@@ -69,12 +69,13 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
 
-- [[Concepts/Validation Datasets|Validation Datasets]] (8 truths)
+- [[Concepts/Validation Datasets|Validation Datasets]] (9 truths)
 
 ## [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Concepts/Aquaponics Principles|Aquaponics Principles]] (6 truths)
-- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (18 truths)
+- [[Concepts/Aquaponics Principles|Aquaponics Principles]] (7 truths)
+- [[Concepts/Growing Methods Compared|Growing Methods Compared]] (25 truths)
+- [[Concepts/Water Use per kg|Water Use per kg]] (14 truths)
 
 ## Related Notes
 

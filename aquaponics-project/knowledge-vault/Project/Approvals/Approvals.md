@@ -34,6 +34,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 027|Approval Batch 027]]: approved as recommended by Ajit on 2026-12-03, decoupled unit in the daily simulation: second plant loop, no plant alkalinity back to the fish loop (no new values)
 - [[Project/Approvals/Approval Batches 026 and 027 (one reply)|Approval Batches 026 and 027 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-03
 - [[Project/Approvals/Approval Batch 028|Approval Batch 028]]: pending, base-dose rule replaces the unsourced 30 mg/L/day cap; pH base high end 168 → 210 g/kg feed
+- [[Project/Approvals/Approval Batch 029|Approval Batch 029]]: open, water use per kg (WAT_0001-0014) and the next water step
 
 ## Related Notes
 

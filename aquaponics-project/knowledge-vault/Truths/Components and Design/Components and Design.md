@@ -17,7 +17,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Components and Design/CD_0003 The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW|CD_0003]]: The UVI aquaponic system used one 0.37 kW water pump, a 1.12 kW blower for fish and degassing and a 0.75 kW blower for the hydroponic tanks, 2.24 kW in total for 214 m2 of plant area.
 - [[Truths/Components and Design/OWQ_0014 Diffused-air aerators deliver about 1-3 lb O2 per hp-h (about 0.6-1.8|OWQ_0014]]: Diffused-air aerators deliver about 1-3 lb O2 per hp-h (about 0.6-1.8 kg O2/kWh) with diffusers 3-4 ft (0.9-1.2 m) deep under standard test conditions; pond tests (Boyd 1998) average 1.5 lb O2/hp-h for diffused air against 3.6 for paddlewheels.
 
-## Candidate truths (12)
+## Candidate truths (13)
 
 - [[Truths/Components and Design/CD_0004 The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for|CD_0004]]: The UVI aquaponic system occupies about 0.05 ha (500 m2) of land for 214 m2 of plant growing area, about 2.3 m2 of land per m2 of grow area.
 - [[Truths/Components and Design/CD_0005 In the UVI economic study, tanks were depreciated over 20 years,|CD_0005]]: In the UVI economic study, tanks were depreciated over 20 years, liner, rafts, hydroponic tank walls, blowers, PVC and other parts over 10 years, and the circulating pump over 5 years (2014 prices, total build about USD 40,500).
@@ -31,8 +31,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Components and Design/OWQ_0017 Clean-water oxygen transfer efficiency is about 6-7.5 percent per|OWQ_0017]]: Clean-water oxygen transfer efficiency is about 6-7.5 percent per metre of submergence for fine-pore diffusers (also stated as 3-4 percent) and up to about 3 percent per metre for coarse bubbles, so diffusers 0.3-1.5 m deep dissolve only a few to about 10 percent of the oxygen in the air.
 - [[Truths/Components and Design/OWQ_0018 Recirculating tank design practice injects air no deeper than about|OWQ_0018]]: Recirculating tank design practice injects air no deeper than about 1.5 m to limit dissolved gas pressure, sizes aeration to replace all oxygen in 20-30 minutes at peak feeding with a 1.5 safety factor on the peak ration, and restores power or blowers within 20 minutes.
 - [[Truths/Components and Design/OWQ_0025 Solids capture differs widely by device the UVI clarifier removes|OWQ_0025]]: Solids capture differs widely by device: the UVI clarifier removes about 50 percent by design (netting tanks take the rest, keeping solids for mineralisation), a radial-flow settler removed 77.9 percent and a swirl separator 37.1 percent in a trout RAS, and a UVI-type raft trial found no TSS or yield difference between clarifier and swirl separator.
+- [[Truths/Components and Design/WAT_0002 In the same comparison, fish sludge was the largest single water loss|WAT_0002]]: In the same comparison, fish sludge was the largest single water loss: 48% of the refill water in coupled aquaponics and 40% in decoupled aquaponics (where wastewater discharge was another 21%); the drum filter discharged 56-64 L/day of sludge water, 3-4.5% of the RAS-unit volume per day. With sludge water returned through an anaerobic digester, plant evapotranspiration became the main loss (77%).
 
-## Also relevant here (13)
+## Also relevant here (14)
 
 Filed under another topic, but tagged with this one too.
 
@@ -49,6 +50,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Energy and Climate/OWQ_0050 Aquaculture water chillers should reach a coefficient of performance|OWQ_0050]]: Aquaculture water chillers should reach a coefficient of performance of about 3.5-4.5 (below 2 needs an engineer's check), and heat pumps heating water above 4; one badly matched chiller ran at COP 1.6 until half its compressor capacity was removed, after which it reached 3.5.
 - [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
 - [[Truths/Energy and Climate/OWQ_0052 A double plastic greenhouse cover keeps more than 30 percent more|OWQ_0052]]: A double plastic greenhouse cover keeps more than 30 percent more heat than a single layer, and air leaks can be up to 20 percent of total heat loss in older greenhouses.
+- [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001]]: In a 3-month comparison of three tilapia-lettuce aquaponic systems, refill water was 30 ± 3 L/kg lettuce (113 L/day, 2.1% of system volume per day) for coupled aquaponics, 38 ± 4 L/kg lettuce (152 ± 13 L/day, 2.8%/day) for decoupled aquaponics, and 14 ± 2 L/kg lettuce (57 ± 5 L/day, 1.1%/day) for coupled aquaponics with an anaerobic digester that returns the sludge water.
 
 ## Related Notes
 
