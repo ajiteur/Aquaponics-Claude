@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Write the current batch number in a new truth's certainty basis
+
+- **What happened:** the water-balance PR (#101, Batch 030) and the climate PR (#104, Batch 031) gave their new truths the certainty basis "(candidate, Batch 029)". The Gatekeeper corrected both labels when it recorded the approvals.
+- **Why:** the new truths were copied from a Batch 029 truth, and the basis text was not changed.
+- **Fix:** when you copy a truth as a template, change every batch reference in it: `approval_batch` and the text in `certainty.basis`.
+- **Check:** `grep -n "Batch 0" data/knowledge/atomic_facts/<file>.json` shows only the new batch number on the new truths.
+
 ## 2026-12-03: Commit canon before you read the integrity check
 
 - **What happened:** `check_mvp_integrity.py --quick` failed with "protected path diff is non-empty" after a canon fact file was edited. The code and tests were correct.

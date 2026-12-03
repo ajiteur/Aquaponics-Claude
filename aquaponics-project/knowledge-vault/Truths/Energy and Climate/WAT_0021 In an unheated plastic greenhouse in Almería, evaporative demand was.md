@@ -4,17 +4,17 @@ domain: "climate"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "orgaz_2005_agwat_72_81"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - climate
-  - candidate
+  - accepted
   - topic/energy-climate
   - topic/system-basics
   - concept/water-use
@@ -24,8 +24,6 @@ tags:
 # WAT_0021
 
 > In an unheated plastic greenhouse in Almería, evaporative demand was 30-40% lower than outdoors throughout the cropping season; greenhouse reference ET0 ran from about 0.5 mm/day in winter to close to 4.0 mm/day in spring, and crop ET from 0.3 to 4.5 mm/day.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 031 A5: accept WAT_0021
+- Record: Approval Batch 031, approved as recommended (project chat 2026-12-04 00:50 Europe/Amsterdam)
 
 ## Contributes to
 

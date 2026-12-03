@@ -45,6 +45,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-020 (2026-12-04)
+
+- **Commit:** the merge of the Batch 031 records PR on `main`, after PR #104.
+- **What it holds:** plant water use from site climate: FAO-56 Hargreaves ET0 from latitude and monthly Tmin and Tmax (`src/reference_et.py`), a greenhouse fraction of 0.6-0.7 and crop factors (lettuce 1.00, basil 1.05 with 0.7 as a sensitivity case), used by the configurator when a build has a climate; the per-kg rate stays as a fallback and cross-check (Batch 031). 151 truths accepted, 158 candidates. 459 tests.
+- **Checks:** on the records PR head: 459 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** fan-pad cooling water, after research on its cost and on cheaper ways to cool a polyhouse (Batch 031 D1, Ajit's condition); a climate table for the daily scenarios; Hargreaves checked against Penman-Monteith per region; the number of days for "several" in the dose rule, the hydroponic yield gain in the daily model, plant-loop P, K and micronutrients, lettuce light and density response, the 24 °C air cliff in the lettuce profile, warm water lettuce in Karnataka, the nitrate threshold unit, India lettuce seed price, NL KOH price, UQ-024, UQ-023, UQ-017, UQ-019, UQ-020, Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-019 (2026-12-04)
 
 - **Commit:** the merge of the Batch 030 records PR on `main`, after PR #102.
