@@ -708,7 +708,7 @@
     },
     "ammonia_response": {
       "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_021",
+      "approval_batch": "batch_021",
       "added_utc": "2026-12-03",
       "apply": true,
       "input": "un-ionised ammonia as nitrogen, mg NH3-N/L: the scenario's water_state.unionized_nh3_n_mg_L, which the simulation computes each day from TAN, pH and temperature (Emerson-type pKa). The day's growth uses the previous day's end value. Location-agnostic: the rule reads only the water state.",
@@ -775,7 +775,14 @@
           "note": "Agree on direction and on a no-effect level near 0.05 to 0.07 mg/L; disagree on steepness. Metwaly 2025 conflicts on level and is not used."
         }
       },
-      "effect_on_shipped_scenarios": "None expected: the four shipped scenarios end with NH3-N between 0.0011 and 0.041 mg/L (120-day runs, 2026-12-03), below the 0.068 mg/L no-effect level."
+      "effect_on_shipped_scenarios": "None expected: the four shipped scenarios end with NH3-N between 0.0011 and 0.041 mg/L (120-day runs, 2026-12-03), below the 0.068 mg/L no-effect level.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "A1: ammonia appetite factor f_NH3 on by default for scenario use, still a candidate model; A2: steep and off sensitivity cases; A3: no nitrite term",
+        "record": "Approval Batch 021, approved as recommended (project chat 2026-12-03 04:34 Europe/Amsterdam)"
+      }
     }
   },
   "runtime_sync": {

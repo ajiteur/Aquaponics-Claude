@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "el_shafai_2004_aquaculture"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_growth_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-03"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/nitrogen-cycle
   - concept/ammonia-toxicity
@@ -25,8 +25,6 @@ tags:
 # FISH_0023
 
 > In a 75-day trial with 20 g Nile tilapia, un-ionised ammonia had no significant effect on growth up to 0.068 mg [[Reference/Explainers/Unionized Ammonia NH3|NH3]]-N/L (no-observed-effect level) and lowered it from 0.144 mg/L (lowest-effect level); feed conversion worsened 1.6, 2.7 and 4.3-fold at 0.144, 0.262 and 0.434 mg/L, and the authors advise keeping un-ionised ammonia below 0.1 mg N/L.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-03.
+- Scope: Approval Batch 021 B1: accepted as a truth
+- Record: Approval Batch 021, approved as recommended (project chat 2026-12-03 04:34 Europe/Amsterdam)
 
 ## Contributes to
 
