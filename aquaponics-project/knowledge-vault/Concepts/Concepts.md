@@ -11,7 +11,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (18 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
-- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (8 truths)
+- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (9 truths)
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
@@ -41,10 +41,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (11 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (10 truths)
-- [[Concepts/Planting Density|Planting Density]] (4 truths)
+- [[Concepts/Planting Density|Planting Density]] (9 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (5 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (2 truths)
-- [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (2 truths)
+- [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (3 truths)
 
 ## [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 

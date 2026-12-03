@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (31)
+## Truths (37)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -28,6 +28,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
+- [[Truths/Nitrogen Cycle/LET_0003 Butterhead lettuce shoots had a dry-to-fresh weight ratio of 0.039 to|LET_0003 Butterhead lettuce shoots had a dry-to-fresh weight ratio of 0.039 to]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2|NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2]] (provisional)
 
@@ -41,6 +42,10 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
+- [[Truths/Plants and Light/LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)|LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)]] (provisional)
+- [[Truths/Plants and Light/LET_0002 In the same trial, aquaponic butterhead lettuce at pH 6.95 averaged|LET_0002 In the same trial, aquaponic butterhead lettuce at pH 6.95 averaged]] (provisional)
+- [[Truths/Plants and Light/LET_0004 SRAC 454 design examples for the UVI raft system grow Bibb lettuce at|LET_0004 SRAC 454 design examples for the UVI raft system grow Bibb lettuce at]] (provisional)
+- [[Truths/Plants and Light/LET_0005 Romaine lettuce (cv. Integral) in summer tilapia aquaponic floating|LET_0005 Romaine lettuce (cv. Integral) in summer tilapia aquaponic floating]] (provisional)
 - [[Truths/Plants and Light/OPG_0005 In hot conditions, lettuce seed should be germinated cool, below|OPG_0005 In hot conditions, lettuce seed should be germinated cool, below]] (accepted, approved)
 - [[Truths/Plants and Light/OPG_0006 For lettuce in a hot season, pick bolting-resistant cultivars in a|OPG_0006 For lettuce in a hot season, pick bolting-resistant cultivars in a]] (provisional)
 - [[Truths/Plants and Light/OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air|OWQ_0039 Lettuce in floating rafts grew best with 24 C pond water and 24 C air]] (provisional)
@@ -52,6 +57,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50|OWQ_0053 In a North Florida summer NFT greenhouse (air peaks 35-43 C, 50]] (provisional)
 - [[Truths/Plants and Light/OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20|OWQ_0054 Lettuce seed of a heat-sensitive cultivar germinated 96 percent at 20]] (accepted, approved)
 - [[Truths/Plants and Light/OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the|OWQ_0055 In deep-water-culture lettuce inoculated with Pythium ultimum, the]] (provisional)
+
+### [[Truths/Published Systems/Published Systems|Published Systems]]
+
+- [[Truths/Published Systems/LET_0006 The UVI commercial-scale aquaponic system (214 m2 of rafts) produced|LET_0006 The UVI commercial-scale aquaponic system (214 m2 of rafts) produced]] (provisional)
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
