@@ -45,6 +45,13 @@ Each lesson has four lines:
 - **Fix:** before you name a batch, read `knowledge-vault/Project/Approvals/` on the latest `main` and on every open PR. Take the next free number. If another thread may use the same number, ask the coordinator.
 - **Check:** no other open PR or `main` has a batch with the same number.
 
+## 2026-12-02: Search for conflict markers before every merge
+
+- **What happened:** PR #51 merged with conflict markers in the Decisions Log. PR #53 removed them.
+- **Why:** a merge of `main` into the PR branch left the markers. The review skipped the marker search, and the tests do not read hand-written notes.
+- **Fix:** before you ask for a merge, search the PR head for conflict markers: `git grep -nE '^(<<<<<<<|=======|>>>>>>>)( |$)'`. Remove each one and keep the correct text.
+- **Check:** the search finds no lines.
+
 ## Reported 2026-12-03: Verify the commit before you tag a save point
 
 - **What happened:** a save-point tag landed on an old commit. Ajit's local `main` had not updated.
