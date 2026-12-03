@@ -15,7 +15,7 @@
       "equations": {
         "alkalinity_balance_mg_L_as_CaCO3_per_day": "dAlk = - nitrification x TAN-N nitrified + denitrification_return x N denitrified + plant_nitrate_uptake_return x NO3-N taken up + water_exchange_fraction x (Alk_source - Alk) + base dose (as CaCO3)",
         "ph_solve": "charge balance Alk = [HCO3-] + 2[CO3--] + [OH-] - [H+], with [HCO3-] = K1 CO2*/[H+] and [CO3--] = K2 [HCO3-]/[H+]; solved for [H+] by bisection; concentrations, no activity correction",
-        "base_dose": "if pH control and base dosing are on and pH is below target: alkalinity needed to reach the target at the held CO2, capped at max_dose_mg_L_as_CaCO3_per_day, split between bases by the scenario's base mix"
+        "base_dose": "if pH control and base dosing are on and pH is below target: dose = min(alkalinity needed to reach the target at the held CO2, today's net alkalinity loss + gap to the target at the start of the day / base_gap_spread_days); an operator limit (max_base_dose_mg_L_as_CaCO3_per_day) applies only when the scenario gives one; the dose is split between bases by the scenario's base mix"
       },
       "coefficients": {
         "nitrification_alkalinity_g_CaCO3_per_g_N": {
@@ -168,18 +168,37 @@
           "value": 14.0,
           "note": "used only in the charge balance; its effect at pH 6 to 8.5 is negligible"
         },
-        "max_base_dose_mg_L_as_CaCO3_per_day": {
+        "base_gap_spread_days": {
           "value": null,
-          "simulation_default": 30.0,
-          "schema_choice_todo": "No sourced cap. Practice guidance says add base slowly (UVI uses a separate base tank; SRAC 454). 30 mg/L/day is a model safeguard, not a sourced rate; it only binds in a large step correction.",
+          "simulation_default": 3.0,
+          "sensitivity_values": [
+            2.0,
+            5.0
+          ],
+          "unit": "days over which a pH gap already there at the start of a day is closed (today's alkalinity loss is always replaced in full)",
+          "basis": "NMSU CR-680 (Sallenave): \"it is crucial to add base very slowly over several days\"; Texas A&M EHT-147 (Masabni & Sink 2020): \"adding a base very slowly over several days\" and \"Do not add a large amount of base at one time\". Both give the reason as the shift of TAN to NH3. Neither gives a number of days or a mass per dose. 3 is our reading of \"several\"; 2 and 5 are sensitivity values.",
+          "replaces": "max_base_dose_mg_L_as_CaCO3_per_day: a fixed 30 mg/L/day model safeguard with no source. It bound at real feed rates (about 100 mg/L/day of use), so pH fell to 6.3 and TAN rose to 232 mg/L in the decoupled fish loop (Simulation Findings Log 2026-12-03). A scenario can still give max_base_dose_mg_L_as_CaCO3_per_day as an operator limit, such as dosing-pump size.",
+          "daily_replacement_basis": "Daily dosing matched to use: UVI checks pH daily and adds Ca(OH)2 and KOH through a base tank to hold pH 7.0-7.5 (Rakocy et al. ISTA6; SRAC 454: 500 to 1,000 g doses several times a week); SRAC 452 (Masser, Rakocy & Losordo 1999) adds sodium bicarbonate every day at 17 to 20 percent of the daily feed. Both scale the daily dose with the day's acid load, with no fixed cap.",
+          "source_metadata": {
+            "source_id": "nmsu_cr680_sallenave; tamu_eht147_masabni_sink_2020",
+            "source_tier": "tier_2"
+          },
           "review_metadata": {
+            "source_gate": "conditional",
+            "source_gate_reason": "extension guidance gives the rule (slowly, over several days) but no number",
             "confidence": "low",
-            "confidence_reason": "model safeguard, not evidence",
+            "confidence_reason": "the rule is corroborated by two extension sources and Oklahoma State's aquaponics fact sheet; the 3-day value is our reading of \"several\"",
             "corroboration": {
-              "status": "single_source",
-              "source_ids": []
+              "status": "corroborated",
+              "source_ids": [
+                "nmsu_cr680_sallenave",
+                "tamu_eht147_masabni_sink_2020",
+                "okstate_aquaponics_fact_sheet_underwood_dunn",
+                "fao_589_somerville_2014"
+              ]
             }
-          }
+          },
+          "schema_choice_todo": "Number of days for \"several\" is not sourced. Ask an operator or find a dosing protocol with a number (Batch 028)."
         },
         "fish_nh3_excretion_alkalinity_credit_g_CaCO3_per_g_N": {
           "value": null,
@@ -231,7 +250,8 @@
         "No activity correction: pH may read about 0.05 to 0.1 low against course worked examples.",
         "CO2 is held, so stripping, feeding peaks and night-time CO2 rise are not modelled.",
         "Fish ammonia excretion is not credited separately; the 7.05 figure is applied to TAN nitrified.",
-        "Heterotrophic and algal assimilation are not modelled."
+        "Heterotrophic and algal assimilation are not modelled.",
+        "Base dose rule (Batch 028 candidate): today's loss is replaced in full; a start-of-day gap closes over base_gap_spread_days. The day's pH rise from dosing is reported (ph_rise_from_dose) as context, not as a fish-safety result."
       ]
     },
     {

@@ -73,11 +73,29 @@ class PhBufferTests(unittest.TestCase):
         koh = r["base_dose_g_per_m3"]["KOH"]
         self.assertAlmostEqual(koh * 0.892 + r["base_dose_g_per_m3"]["Ca(OH)2"] * 1.351, 7.05, places=2)
 
-    def test_dose_cap(self):
+    def test_operator_dose_limit_applies_only_when_given(self):
         r = self.step(target_ph=7.0, tan_nitrified_mg_l=10.0, cfg={"source_water_alkalinity_mg_L_as_CaCO3": 100.0,
                                                                    "max_base_dose_mg_L_as_CaCO3_per_day": 5.0})
         self.assertAlmostEqual(r["terms_mg_L_as_CaCO3"]["base_dose"], 5.0)
         self.assertLess(r["pH"], 7.0)
+
+    def test_heavy_daily_use_is_replaced_in_full(self):
+        # About 100 mg/L/day of use, as in the fish loop at real feed rates: no fixed cap, pH holds the target.
+        r = self.step(target_ph=7.0, tan_nitrified_mg_l=14.0)
+        self.assertAlmostEqual(r["terms_mg_L_as_CaCO3"]["base_dose"], 7.05 * 14.0, places=2)
+        self.assertAlmostEqual(r["pH"], 7.0, places=3)
+        self.assertGreater(r["ph_rise_from_dose"], 0.0)
+
+    def test_start_of_day_gap_closes_over_spread_days(self):
+        co2 = pb.co2_from_ph(7.0, 100.0, 25.0, self.model)
+        start = {"pH": pb.ph_from_alkalinity(40.0, co2, 25.0, self.model), "alkalinity_mg_L_as_CaCO3": 40.0, "dissolved_co2_mg_L": co2}
+        spread = self.model["coefficients"]["base_gap_spread_days"]["simulation_default"]
+        r = self.step(water=start, target_ph=7.0, tan_nitrified_mg_l=1.0)
+        self.assertAlmostEqual(r["terms_mg_L_as_CaCO3"]["base_dose"], 7.05 + 60.0 / spread, places=2)
+        self.assertLess(r["pH"], 7.0)
+        fast = self.step(water=start, target_ph=7.0, tan_nitrified_mg_l=1.0,
+                         cfg={"source_water_alkalinity_mg_L_as_CaCO3": 100.0, "base_gap_spread_days": 1.0})
+        self.assertAlmostEqual(fast["pH"], 7.0, places=3)
 
     def test_requires_source_water(self):
         with self.assertRaises(ValueError):
