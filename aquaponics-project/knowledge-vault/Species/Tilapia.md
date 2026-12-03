@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (59)
+## Truths (69)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -54,6 +54,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0020 GIFT Nile tilapia (11.28 g start, 45 days) reached 27.13 g at 22 C,|FISH_0020 GIFT Nile tilapia (11.28 g start, 45 days) reached 27.13 g at 22 C,]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0021 Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59|FISH_0021 Red tilapia hybrids (about 25 g, salinity 14) ate at most 2.59]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of|FISH_0022 Juvenile Nile tilapia (about 4.7 g, 56 days) fed a fixed 3 percent of]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0023 In a 75-day trial with 20 g Nile tilapia, un-ionised ammonia had no|FISH_0023 In a 75-day trial with 20 g Nile tilapia, un-ionised ammonia had no]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0024 GIFT Nile tilapia (4 g start, 8 weeks, 28 C, pH 7.0, DO above 5 mg|FISH_0024 GIFT Nile tilapia (4 g start, 8 weeks, 28 C, pH 7.0, DO above 5 mg]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0025 Nile tilapia of 19 g under continuous un-ionised ammonia gained 97,|FISH_0025 Nile tilapia of 19 g under continuous un-ionised ammonia gained 97,]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0026 Brief daily exposure of blue tilapia to 0.91 mg NH3-N per L did not|FISH_0026 Brief daily exposure of blue tilapia to 0.91 mg NH3-N per L did not]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0027 A 74-day aquarium trial with 25 g Nile tilapia reported lower growth|FISH_0027 A 74-day aquarium trial with 25 g Nile tilapia reported lower growth]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0028 In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg|FISH_0028 In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to|FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to]] (provisional)
+- [[Truths/Fish Growth and Feed/FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56|FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56]] (provisional)
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
 - [[Truths/Fish Growth and Feed/OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg|OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
@@ -64,6 +72,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
+- [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour]] (provisional)
+- [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L|OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to|OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to]] (provisional)

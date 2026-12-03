@@ -252,13 +252,14 @@
     },
     {
       "ticket_id": "UQ-023",
-      "topic": "tilapia_growth_loss_in_small_aquaponic_units_at_low_density",
-      "issue": "Two aquaponic trials lose a third to half of fish growth when stocking rises within a few kg/m3 (Hadjeb 2026: 57.2, 36.1 and 29.0 g at 1.5, 3.0 and 4.5 kg/m3, FCR 1.54 to 5.20; Ani 2022: 42.6, 32.0 and 25.2 g at 150, 300 and 450 fish/m3), with water quality falling. The model's DO factor does not explain it (DO above the incipient DO for fish under 100 g) and tank trials put crowding effects at tens of kg/m3.",
-      "why_unresolved": "The trials do not print un-ionised ammonia, nitrite or solids per treatment, and no sourced growth or appetite response to un-ionised ammonia or nitrite for Nile tilapia has been put into canon. FCR 5.2 also suggests feed offered was not eaten, which the printed ration ('up to 3 percent') cannot check.",
-      "evidence_still_needed": "A Tier 1 or 2 Nile tilapia growth or intake response to un-ionised ammonia and to nitrite (concentration thresholds from controlled trials); the Hadjeb and Ani full texts for per-treatment water quality and feed actually given.",
+      "topic": "tilapia_growth_loss_in_small_units_not_explained_by_water_chemistry",
+      "issue": "Three small-unit trials lose a quarter to half of fish growth when stocking rises within a few kg/m3: Hadjeb 2026 (aquaponics, 800 L tanks: 57.2, 36.1 and 29.0 g at 1.5, 3.0 and 4.5 kg/m3, FCR 1.54 to 5.20), Ani 2022 (aquaponics: 42.6, 32.0 and 25.2 g at 150, 300 and 450 fish/m3) and Metwaly 2025 (96 L aquaria with 50 percent daily water exchange: SGR 0.97, 0.87, 0.74 and 0.64 percent a day at 10, 15, 20 and 25 fish, about 2.6 to 6.5 kg/m3 at the start). Tank trials put crowding effects at tens of kg/m3 (El-Cafsi 2013; UVI about 60 kg/m3).",
+      "why_unresolved": "Checked and ruled out on 2026-12-03: low DO (above the incipient DO for fish under 100 g), ammonia (Hadjeb TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L, 35 times below the El-Shafai 2004 no-effect level; Ani TAN 0.014 to 0.032 mg/L), nitrite (0.01 to 0.08 mg/L in both, far below the 0.3 to 0.5 mg/L general chronic level and tilapia LC50s of 8 to 81 mg/L) and nitrate (1.1 to 1.4 mg/L). What is left: (1) a small-tank or social effect that does not scale with kg/m3 (Metwaly's clean-water aquaria point this way); (2) CO2: Hadjeb's fish-tank pH fell from 7.80 to 6.75 with density on air-stone aeration, which suggests more dissolved CO2, but CO2 and alkalinity were not measured; (3) feed offered but not eaten (FCR 5.2) and data quality (Hadjeb fish count 1,350 vs 1,080 implied, nitrate implausibly low for a fed system). No source separates these.",
+      "evidence_still_needed": "A Nile tilapia trial that varies stocking density in small tanks (1 m3 or less) with measured dissolved CO2 and alkalinity, or the same density in tanks of different volume; a controlled tilapia growth or intake response to dissolved CO2.",
       "source_section": "UQ-021/UQ-022 pass, 2026-12-02",
       "priority": "medium",
-      "status": "open"
+      "status": "open",
+      "resolution_progress": "2026-12-03 (Approval Batch 021, candidate): ammonia now lowers intake capacity (growth_feed_model.ammonia_response, low confidence, two sensitivity cases); it does not explain these trials because their measured ammonia is tiny. The countermeasures are in the vault note Fish Growth in Cool and Crowded Water."
     },
     {
       "ticket_id": "UQ-024",

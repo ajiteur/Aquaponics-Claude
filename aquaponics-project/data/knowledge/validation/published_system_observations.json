@@ -398,7 +398,7 @@
       "scored_treatments": [
         "d1_5"
       ],
-      "unscored_treatment_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). The loss is open as a water-quality-per-fish question (UQ-023).",
+      "unscored_treatment_reason": "The 3.0 and 4.5 kg/m3 treatments are reported, not scored. Checked 2026-12-02 (UQ-022): their printed DO (4.7 and 3.95 mg/L) is above the incipient DO for fish under 100 g (about 3 mg/L, Tran-Duy 2012), so the candidate low-DO factor leaves them unchanged, and 3 to 4.5 kg/m3 is far below where tank trials show crowding (tens of kg/m3). Checked 2026-12-03 (UQ-023): the paper's own Table 1 rules out ammonia (TAN 0.034 to 0.037 mg/L, under 0.002 mg NH3-N/L), nitrite (0.011 to 0.075 mg/L) and nitrate (1.2 to 1.4 mg/L), so the candidate ammonia factor leaves them unchanged too. The loss stays open in UQ-023 (small-tank or social effect, CO2 at low pH, or uneaten feed).",
       "quality_notes": [
         "Fish count 1,350 vs 1,080 implied by the densities.",
         "SGR in the text (1.88 +/- 0.20) differs slightly from Table 2 (1.88 +/- 0.18)."

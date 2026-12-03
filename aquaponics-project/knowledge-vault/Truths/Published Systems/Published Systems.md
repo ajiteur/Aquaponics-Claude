@@ -22,11 +22,13 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005]]: In a backyard tilapia unit with gravel ebb-and-flow beds in a northern German glasshouse in autumn, basil grown from three-week-old rockwool seedlings averaged 16.1 +/- 13.8 g fresh biomass after 70 days at pH 8.0; the authors attribute below-expectation plant growth mainly to the high alkaline pH.
 - [[Truths/Published Systems/VR3_0007 Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g|VR3_0007]]: Khater et al. 2023 report tilapia FCR of 0.92 to 1.20 (40 g fingerlings, 60 days, 23.4 to 23.6 C) but do not print feed intake, and their FCR equation divides feed intake by per-fish gain times the final fish count, so the values cannot be recomputed.
 
-## Also relevant here (2)
+## Also relevant here (4)
 
 Filed under another topic, but tagged with this one too.
 
 - [[Truths/Fish Growth and Feed/FISH_0018 In a tilapia and lettuce aquaponic system (56 days), monosex Nile|FISH_0018]]: In a tilapia and lettuce aquaponic system (56 days), monosex Nile tilapia stocked at 150, 300 and 450 fish/m3 reached 42.6, 32.0 and 25.2 g, and water quality (DO 3.83 to 5.35 mg/L over the trial) fell as density rose.
+- [[Truths/Fish Growth and Feed/FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to|FISH_0029]]: In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to 30 C, 56 days), measured fish-tank water quality at 1.5, 3.0 and 4.5 kg/m3 was: TAN 0.034, 0.036 and 0.037 mg/L; nitrite 0.011, 0.038 and 0.075 mg/L; nitrate 1.15, 1.18 and 1.35 mg/L; pH 7.80, 7.35 and 6.75; DO 5.6, 4.7 and 3.95 mg/L; while fish ended at 57.2, 36.1 and 29.0 g.
+- [[Truths/Fish Growth and Feed/FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56|FISH_0030]]: In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56 days) at 150, 300 and 450 fish/m3, fish ended at 42.6, 32.0 and 25.2 g while water quality stayed at DO 3.83 to 5.35 mg/L, pH 7.44 to 7.6, TAN 0.014 to 0.032 mg/L, nitrite 0.01 to 0.08 mg/L and nitrate 1.11 to 1.34 mg/L.
 - [[Truths/Energy and Climate/OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of|OWQ_0020]]: A small raft aquaponics system in Baltimore used 19,526 kWh of electricity a year, 56 kWh per kg of crops and 159 kWh per kg of tilapia gain, with in-tank water heaters the largest use; aeration was not reported separately.
 
 ## Related Notes

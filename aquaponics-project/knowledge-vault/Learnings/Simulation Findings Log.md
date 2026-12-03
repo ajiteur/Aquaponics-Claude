@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-03: Tilapia growth and ammonia; small-unit losses (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia
+
+Research and model pass for UQ-023 (report: `data/sources/research_reports/markdown/Tilapia growth vs ammonia and nitrite in small units.md`; summary: [[Project/Fish Growth in Cool and Crowded Water|Fish Growth in Cool and Crowded Water]]). New candidate: un-ionised ammonia lowers how much tilapia can eat (f_NH3, low confidence). Approvals in [[Project/Approvals/Approval Batch 021|Approval Batch 021]].
+
+- **Ammonia held all grow-out, one fish from 79 g, 28 °C, high table ration, 168 days:** end weight unchanged at 0.05 mg NH3-N/L, -7% at 0.1, -16% at 0.15, -39% at 0.3, -61% at 0.5 against clean water. The steep case gives -61% already at 0.1. A daily cut in appetite compounds over a long grow-out, so a held level matters much more than a short spike.
+- **Shipped scenarios do not change:** 120-day runs end with NH3-N between 0.0011 and 0.041 mg/L, under the 0.068 mg/L no-effect level; outputs are identical apart from the new `fish_ammonia_factor` field.
+- **Validation unchanged:** tuned against 13 of 16, held out 3 of 4 within 25%. Hadjeb's 3.0 and 4.5 kg/m3 tanks are still missed: their measured ammonia is under 0.002 mg NH3-N/L and nitrite under 0.08 mg/L, so neither explains the loss.
+- **What is left for UQ-023:** a small-tank or social effect (a clean-water aquarium trial shows it at 2.6-6.5 kg/m3), CO2 at low pH, or uneaten feed. Not modelled.
+
 ## 2026-12-02: Cost levers toward break-even (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #topic/fish-growth-feed #topic/energy-climate #species/basil #species/tilapia #market/netherlands #market/india

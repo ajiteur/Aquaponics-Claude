@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Fish growth and ammonia (UQ-023)
+
+- **Add an ammonia appetite factor (f_NH3) as a candidate, on by default, with "steep" and "off" sensitivity cases.** Why: four trials agree that un-ionised ammonia lowers tilapia growth above about 0.07 mg NH3-N/L, but disagree on how fast, so the range is run instead of one number. It lowers appetite, as the one trial that measured intake shows. Proposed by Claude; approval in Batch 021 (A1, A2).
+- **No nitrite term.** Why: no chronic tilapia growth data were found, and the simulation does not track nitrite. Proposed by Claude.
+- **Do not add a crowding term to explain small-unit losses; keep UQ-023 open.** Why: the trials' own water tests rule out ammonia, nitrite, nitrate and DO; what is left (tank size or social effect, CO2, uneaten feed) has no source that separates the causes. Shown as a problem with counter-measures instead, as Ajit asked for such problems. Proposed by Claude.
+
 ## 2026-12-03: Approval Batches 019 and 020 approved
 
 - **Approve Batches 019 and 020 as recommended, in one reply.** Accepted as truths: GM_0011-0013 (CO2 degassing, stripping CO2 raises pH, pH 7 compromise) and OPG_0001, OPG_0002, OPG_0005, OPG_0008 (calcium and potassium bases for pH, no sodium bicarbonate, cool lettuce germination, root-water cooling). GM_0014 and OPG_0003, 0004, 0006, 0007, 0009 stay candidates. GRADE certainty approved as recorded. The pH swing stays a research candidate behind the hydroponic baseline and decoupling. Decided by Ajit (project chat, 04:20 Europe/Amsterdam); recorded by Claude.

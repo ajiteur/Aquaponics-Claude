@@ -145,7 +145,7 @@
     "approval_batch": "pending_batch_003",
     "added_utc": "2026-11-26",
     "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
-    "equation_text": "Default (intake_limited_maintenance): eaten = min(feed offered, W x SRAC 282 high-band % / 100 x f_T(T) x f_DO(DO, W)); upkeep = m x (W/1000)^0.8 x exp(s x (T - 28)); gain = (eaten - upkeep) / marginal FCR. Legacy (fcr_over_temperature, sensitivity only): daily_gain_kg = feed_offered_kg * f_T(water_temp) / FCR. Optional feed_offered = biomass * feeding_rate_pct(size) / 100.",
+    "equation_text": "Default (intake_limited_maintenance): eaten = min(feed offered, W x SRAC 282 high-band % / 100 x f_T(T) x f_DO(DO, W) x f_NH3(NH3-N)); upkeep = m x (W/1000)^0.8 x exp(s x (T - 28)); gain = (eaten - upkeep) / marginal FCR. Legacy (fcr_over_temperature, sensitivity only): daily_gain_kg = feed_offered_kg * f_T(water_temp) / FCR. Optional feed_offered = biomass * feeding_rate_pct(size) / 100.",
     "replaces": "simulate_day placeholder gain = feed / FCR * overall_fish_score * 0.8 (opt-in per scenario via feeding.growth_model)",
     "structure": {
       "simulation_default": "intake_limited_maintenance",
@@ -307,7 +307,15 @@
         "xie_2011_aquac_nutr": "Xie et al. 2011, Aquaculture Nutrition 17, doi 10.1111/j.1365-2095.2010.00827.x (abstract via Europe PMC)",
         "qiang_2014_jtherbio": "Qiang et al. 2014, J Thermal Biology 40:25-31, doi 10.1016/j.jtherbio.2013.12.003 (abstract via Europe PMC)",
         "lei_li_2000": "Lei and Li 2000, Ying Yong Sheng Tai Xue Bao 11:618-620 (abstract via Europe PMC)",
-        "likongwe_1996": "https://ecowin.org/pdf/documents/Likongwe%201996%20effect%20of%20water%20temperature%20and%20salinity%20of%20tilapia%20growth.pdf"
+        "likongwe_1996": "https://ecowin.org/pdf/documents/Likongwe%201996%20effect%20of%20water%20temperature%20and%20salinity%20of%20tilapia%20growth.pdf",
+        "el_shafai_2004_aquaculture": "El-Shafai, El-Gohary, Nasr, van der Steen and Gijzen 2004, Aquaculture 232:117-127, doi 10.1016/s0044-8486(03)00516-7 (abstract via Europe PMC)",
+        "lu_2023_aquac_nutr": "Lu et al. 2023, Aquaculture Nutrition, PMC10243955 (full text via Europe PMC fullTextXML)",
+        "el_sherif_el_feky_2008_via_kubitza_2026": "El-Sherif and El-Feky 2008, read via Kubitza 2026, Global Seafood Alliance Responsible Seafood Advocate, 'Water quality impacts on health and performance of fish and shrimp, Part 3' (https://www.globalseafood.org/advocate/water-quality-impacts-on-health-and-performance-of-fish-and-shrimp-part-3-the-nitrogenous-compounds-ammonia-nitrite-and-nitrate/), Table 3",
+        "kubitza_2026_gsa": "Kubitza 2026, Global Seafood Alliance Responsible Seafood Advocate, Part 3: ammonia, nitrite and nitrate (Tier 3 trade review), https://www.globalseafood.org/advocate/water-quality-impacts-on-health-and-performance-of-fish-and-shrimp-part-3-the-nitrogenous-compounds-ammonia-nitrite-and-nitrate/",
+        "hargreaves_kucuk_2001_aquaculture": "Hargreaves and Kucuk 2001, Aquaculture, doi 10.1016/s0044-8486(00)00543-3 (abstract via Europe PMC)",
+        "metwaly_2025_fish_physiol_biochem": "Metwaly et al. 2025, Fish Physiology and Biochemistry 51:48, PMC11821662 (full text via Europe PMC fullTextXML)",
+        "atwood_2001_naja": "Atwood, Fontenot, Tomasso and Isely 2001, North American Journal of Aquaculture 63(1):49-51 (abstract, https://academic.oup.com/naja/article/63/1/49/7849245)",
+        "hadjeb_2026_annals_arid_zone": "Hadjeb, Benaissa, Zaghouani and Berbache 2026, Annals of Arid Zone 65(3):285-296, doi 10.56093/aaz.v65i3.173406 (open-access PDF, Table 1 water quality)"
       }
     },
     "feed_conversion_ratio": {
@@ -630,11 +638,12 @@
       "No thermal growth coefficient or SGR for Nile tilapia found.",
       "FCR by fish size not found.",
       "No upper temperature where growth stops.",
-      "Low DO now lowers intake (oxygen_response, candidate Batch 017); un-ionised ammonia and nitrite stress on growth are not modelled (UQ-023).",
+      "Low DO lowers intake (oxygen_response) and un-ionised ammonia lowers intake (ammonia_response, candidate Batch 021, low confidence); nitrite stress on growth is not modelled (no chronic tilapia growth data found) and fish deaths from ammonia or nitrite are not modelled.",
       "No sex or strain effect. No density (crowding) term by decision: tank evidence shows crowding only at tens of kg/m3 (see oxygen_response.crowding_note).",
       "No measured satiation intake by temperature for Nile tilapia above 30 g in tanks (intake capacity uses the SRAC 282 high band x f_T as a proxy).",
       "Maintenance feed for commercial pellets in aquaponics not measured; lab value used with a high sensitivity case.",
-      "Overfeeding above appetite: feed waste is reported as uneaten, but Chowdhury 2011 (MSc thesis) shows FCR worsening at rations near and above the target, which the cap only approximates."
+      "Overfeeding above appetite: feed waste is reported as uneaten, but Chowdhury 2011 (MSc thesis) shows FCR worsening at rations near and above the target, which the cap only approximates.",
+      "Small units (tanks up to about 1 m3) lose growth at 3 to 12 kg/m3 with clean water (Hadjeb 2026, Ani 2022, Metwaly 2025), unlike commercial tanks (El-Cafsi 2013, UVI); not modelled, open in UQ-023 (tank-size or social effect, or CO2 at low pH)."
     ],
     "oxygen_response": {
       "status": "candidate_pending_user_review",
@@ -669,7 +678,7 @@
       "zero_intake_do_mg_L": 0.8,
       "zero_intake_basis": "Assumption, low confidence: feeding taken to stop where Nile tilapia switch to aquatic surface respiration, about 2.1 kPa pO2 (Obirikorang et al. 2020, Comp Biochem Physiol A 248:110768, abstract), which is about 0.8 mg/L at 28 C in fresh water (our conversion: 2.1 / 21.2 kPa x 7.8 mg/L).",
       "context_split": "Tsadik and Kutty's small fish lost 58 percent of growth at 3.4 mg/L, while Tran-Duy 2012 found intake of fish under 100 g levelled off at about 3 mg/L. Different eras, static vs flow-through aquaria and growth vs intake endpoints; the model follows the newer satiation-intake trials and keeps Tsadik and Kutty only below 3 mg/L. Tsadik and Kutty also show conversion worsening at very low DO (FCR 6.75 at 1.5 mg/L); the model only lowers intake, so below about 2 mg/L it is optimistic on FCR (gap). Obirikorang 2020: nightly hypoxia with normoxic days gave the best growth (compensatory appetite), so a daily-mean DO is the right input, not the dawn minimum.",
-      "crowding_note": "No stocking-density (crowding) term, decided on the evidence: (1) UVI aquaponics reaches about 60 kg/m3 at harvest with FCR 1.7 and 4.4 g/day; (2) El-Cafsi et al. 2013 (Animal 7:1865-1874, flow-through tanks, abstract) found final weight 119.3 g at 3 kg/m3 stocking vs 88.9 g at 12 kg/m3 stocking (end 23.5 vs 69 kg/m3) and FCR 1.38 vs 1.91, so crowding costs about 14 percent of SGR only at tens of kg/m3 (our arithmetic); (3) the aquaponic trials that lose growth at 1.5 to 4.5 kg/m3 (Hadjeb 2026) or 150 to 450 fish/m3 (Ani et al. 2022) show falling water quality at the same time, at densities far below where tank trials show a crowding effect. Their losses are not explained by DO either (DO 3.8 to 5.6 mg/L, above the incipient DO for fish under 100 g), so they stay open as a water-quality-per-fish question (UQ-023).",
+      "crowding_note": "No stocking-density (crowding) term, decided on the evidence: (1) UVI aquaponics reaches about 60 kg/m3 at harvest with FCR 1.7 and 4.4 g/day; (2) El-Cafsi et al. 2013 (Animal 7:1865-1874, flow-through tanks, abstract) found final weight 119.3 g at 3 kg/m3 stocking vs 88.9 g at 12 kg/m3 stocking (end 23.5 vs 69 kg/m3) and FCR 1.38 vs 1.91, so crowding costs about 14 percent of SGR only at tens of kg/m3 (our arithmetic); (3) the aquaponic trials that lose growth at 1.5 to 4.5 kg/m3 (Hadjeb 2026) or 150 to 450 fish/m3 (Ani et al. 2022) lose it at densities far below where tank trials show a crowding effect. Their losses are not explained by DO (DO 3.8 to 5.6 mg/L, above the incipient DO for fish under 100 g), nor, as checked on 2026-12-03, by ammonia, nitrite or nitrate: Hadjeb's printed TAN is 0.034 to 0.037 mg/L (under 0.002 mg NH3-N/L), nitrite 0.011 to 0.075 mg/L and nitrate 1.2 to 1.4 mg/L in all three densities, and Ani's are similar. Open in UQ-023.",
       "source_metadata": {
         "source_tier": "tier_2",
         "source_type": "peer_reviewed_journal"
@@ -696,6 +705,77 @@
         "scope": "A2: low-DO appetite factor f_DO on by default for scenario use, still a candidate model; A3: no stocking-density term",
         "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
       }
+    },
+    "ammonia_response": {
+      "status": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "added_utc": "2026-12-03",
+      "apply": true,
+      "input": "un-ionised ammonia as nitrogen, mg NH3-N/L: the scenario's water_state.unionized_nh3_n_mg_L, which the simulation computes each day from TAN, pH and temperature (Emerson-type pKa). The day's growth uses the previous day's end value. Location-agnostic: the rule reads only the water state.",
+      "rule": "intake capacity x f_NH3(NH3-N). f_NH3 = 1 up to 0.068 mg NH3-N/L, straight line down to 0.48 at 0.88 mg/L, held at 0.48 above that. When NH3-N is not given, f_NH3 = 1. Like f_DO, it lowers how much the fish can eat, not upkeep or marginal FCR.",
+      "intake_factor_points_nh3_n_mg_L": [
+        [
+          0.068,
+          1.0
+        ],
+        [
+          0.88,
+          0.48
+        ]
+      ],
+      "points_basis": {
+        "no_effect_point": "0.068 mg NH3-N/L: no-observed-effect concentration for growth of 20 g Nile tilapia over 75 days (El-Shafai et al. 2004, Aquaculture 232:117-127, abstract); lowest-effect concentration 0.144 mg/L. Corroborated by El-Sherif and El-Feky 2008 via Kubitza 2026 (93 percent of control weight gain at 0.05 mg NH3/L) and Kubitza's recommended limit of 0.05 mg NH3/L.",
+        "intake_point": "0.48 of control intake at 0.88 mg/L un-ionised ammonia: GIFT Nile tilapia, 4 g start, 8 weeks, 28 C, pH 7.0, DO above 5 mg/L, fed to apparent satiation on the same 31 percent protein diet (Lu et al. 2023, Aquaculture Nutrition, PMC10243955, Table 2, full text read). Our arithmetic: intake = weight gain / feed efficiency = (68.52 - 4.27) / 0.81 = 79 g in clean water vs (42.04 - 4.41) / 0.98 = 38 g at 0.88 mg/L; ratio 0.48. Feed efficiency was better under ammonia (0.98 vs 0.81), so the loss came through appetite, which is how the model applies it. The paper says ammonia-N was measured by nesslerization and converted to un-ionised ammonia; whether 0.88 is NH3 or NH3-N is not stated (a 17 percent difference), taken here as NH3-N.",
+        "between_points": "Straight line: assumption; no intake data between 0.068 and 0.88 mg/L were found.",
+        "above_last_point": "Held at 0.48: assumption. Above about 1.4 to 2.6 mg NH3-N/L tilapia die within 96 h (Kubitza 2026, Table 2), so the plateau is only a placeholder; mortality is not modelled."
+      },
+      "sensitivity_cases": {
+        "steep_el_sherif_2008": {
+          "intake_factor_points_nh3_n_mg_L": [
+            [
+              0.05,
+              1.0
+            ],
+            [
+              0.1,
+              0.72
+            ],
+            [
+              0.15,
+              0.42
+            ]
+          ],
+          "basis": "El-Sherif and El-Feky 2008 (19 g Nile tilapia, continuous exposure), relative weight gain 0.93, 0.72 and 0.42 at 0.05, 0.1 and 0.15 mg NH3/L, read via Kubitza 2026 Table 3 (secondary). Weight gain falls faster than intake, so using it as an intake factor overstates the effect; it is the pessimistic end of the range. El-Shafai 2004's FCR rising 1.6-fold at 0.144 mg/L points the same way."
+        },
+        "off": {
+          "apply": false,
+          "basis": "No ammonia effect: Hargreaves and Kucuk 2001 found brief daily exposure to 0.91 mg NH3-N/L did not change blue tilapia growth or FCR, so short daily peaks may matter less than a daily mean."
+        }
+      },
+      "context_split": "El-Shafai 2004 (duckweed-fed, 75 d) and El-Sherif 2008 show growth loss from about 0.1 to 0.15 mg/L, while Lu 2023 (GIFT, satiation, 28 C) saw intake only halve at 0.88 mg/L. Strain, diet and the NH3 vs NH3-N basis differ; the default runs between them and both ends are sensitivity cases. Metwaly et al. 2025 (Fish Physiol Biochem 51:48) report growth loss at 0.1 mg/L total ammonia at pH 7.5 and 26 C, about 0.002 mg NH3-N/L by our conversion, 35 times below El-Shafai's no-effect level, measured with a hobby test kit; not used (conflicting, low confidence).",
+      "nitrite_note": "No nitrite term. No controlled Nile tilapia growth or intake response to chronic nitrite was found. Acute 96-h LC50 is 81 mg nitrite-N/L for 4.4 g fish but 8 mg/L for 91 g fish, and chloride protects (Atwood et al. 2001, N Am J Aquac 63:49-51, abstract); Kubitza 2026 gives 0.3 to 0.5 mg/L as a general chronic level that can reduce fish growth (not tilapia-specific, basis not stated). The simulation does not track nitrite.",
+      "source_metadata": {
+        "source_tier": "tier_2",
+        "source_type": "peer_reviewed_journal"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Two peer-reviewed controlled trials (El-Shafai 2004 abstract; Lu 2023 full text) set the two points; the steep case comes through a Tier 3 trade review (Kubitza 2026) citing a primary study we could not read.",
+        "confidence": "low",
+        "confidence_reason": "The sources agree that un-ionised ammonia lowers growth above about 0.07 to 0.1 mg/L, but disagree on how fast (gain 0.42 at 0.15 mg/L vs intake 0.48 at 0.88 mg/L); the shape between the points is a straight line by assumption and the N basis of the Lu point is unstated. Run with the two sensitivity cases.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "el_shafai_2004_aquaculture",
+            "lu_2023_aquac_nutr",
+            "el_sherif_el_feky_2008_via_kubitza_2026",
+            "hargreaves_kucuk_2001_aquaculture",
+            "metwaly_2025_fish_physiol_biochem"
+          ],
+          "note": "Agree on direction and on a no-effect level near 0.05 to 0.07 mg/L; disagree on steepness. Metwaly 2025 conflicts on level and is not used."
+        }
+      },
+      "effect_on_shipped_scenarios": "None expected: the four shipped scenarios end with NH3-N between 0.0011 and 0.041 mg/L (120-day runs, 2026-12-03), below the 0.068 mg/L no-effect level."
     }
   },
   "runtime_sync": {

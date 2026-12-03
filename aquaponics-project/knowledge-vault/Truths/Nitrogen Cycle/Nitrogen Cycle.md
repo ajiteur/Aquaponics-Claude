@@ -45,8 +45,10 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
 - [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]: Warmer water has more toxic NH3 at a given pH than cooler water.
 
-## Candidate truths (15)
+## Candidate truths (17)
 
+- [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031]]: Nile tilapia tolerate nitrite far better when small: the 96-hour median lethal concentration was 81 mg nitrite-N/L for 4.4 g fish but 8 mg/L for 91 g fish, and adding chloride (calcium or sodium chloride) protected both sizes.
+- [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032]]: A trade review gives, for fish in general, 0.3 to 0.5 mg/L nitrite as a chronic level that can reduce growth and disease resistance, a chloride to nitrite ratio of 6 to 10 to 1 as protection, and for tilapia keeping nitrate below 500 mg N/L (juveniles at 1,000 mg N/L gained 29 percent less).
 - [[Truths/Nitrogen Cycle/NITR_0001 In UVI-style raft aquaponics, the raft can treat the waste of about|NITR_0001]]: In UVI-style raft aquaponics, the raft can treat the waste of about 180 g of fish feed per m2 of grow area per day, if solids are removed before the raft.
 - [[Truths/Nitrogen Cycle/NITR_0003 Biofilter nitrification rate rises roughly in step with TAN below|NITR_0003]]: Biofilter nitrification rate rises roughly in step with TAN below about 2 mg/L and stops rising above about 3 to 4 mg/L.
 - [[Truths/Nitrogen Cycle/NITR_0005 Biofilters perform best at 25 to 30 C (77 to 86 F)|NITR_0005]]: Biofilters perform best at 25 to 30 C (77 to 86 F).
@@ -63,7 +65,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/PROV_CORE_0005 When nitrification slows down, ammonia increases and nitrate decreases|PROV_CORE_0005]]: When nitrification slows down, ammonia increases and nitrate decreases.
 - [[Truths/Nitrogen Cycle/PROV_PARAM_0003 TAN in aquaponics systems is recommended to be maintained at less|PROV_PARAM_0003]]: TAN in aquaponics systems is recommended to be maintained at less than 1 ppm.
 
-## Also relevant here (13)
+## Also relevant here (18)
 
 Filed under another topic, but tagged with this one too.
 
@@ -72,6 +74,11 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/pH and Alkalinity/CORE_0013 Nitrification is one process in the system that affects pH|CORE_0013]]: Nitrification is one process in the system that affects pH.
 - [[Truths/pH and Alkalinity/CORE_0016 The release of hydrogen ions during nitrification lowers pH|CORE_0016]]: The release of hydrogen ions during nitrification lowers pH.
 - [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's|CROP_0006]]: At UVI, batch basil production was not sustainable with the system's fish output: nutrient deficiencies would make much of the harvest unmarketable.
+- [[Truths/Fish Growth and Feed/FISH_0023 In a 75-day trial with 20 g Nile tilapia, un-ionised ammonia had no|FISH_0023]]: In a 75-day trial with 20 g Nile tilapia, un-ionised ammonia had no significant effect on growth up to 0.068 mg NH3-N/L (no-observed-effect level) and lowered it from 0.144 mg/L (lowest-effect level); feed conversion worsened 1.6, 2.7 and 4.3-fold at 0.144, 0.262 and 0.434 mg/L, and the authors advise keeping un-ionised ammonia below 0.1 mg N/L.
+- [[Truths/Fish Growth and Feed/FISH_0024 GIFT Nile tilapia (4 g start, 8 weeks, 28 C, pH 7.0, DO above 5 mg|FISH_0024]]: GIFT Nile tilapia (4 g start, 8 weeks, 28 C, pH 7.0, DO above 5 mg/L) fed to satiation on the same diet reached 42.0 g at 0.88 mg/L un-ionised ammonia vs 68.5 g at 0.02 mg/L, with better feed efficiency (0.98 vs 0.81) and 93 vs 96 percent survival; by our arithmetic they ate about 0.48 times as much feed, so the growth loss came through appetite.
+- [[Truths/Fish Growth and Feed/FISH_0025 Nile tilapia of 19 g under continuous un-ionised ammonia gained 97,|FISH_0025]]: Nile tilapia of 19 g under continuous un-ionised ammonia gained 97, 93, 72 and 42 percent of the control's weight at 0.01, 0.05, 0.1 and 0.15 mg NH3/L; a trade review uses this to set 0.05 mg NH3/L as the limit for tilapia.
+- [[Truths/Fish Growth and Feed/FISH_0026 Brief daily exposure of blue tilapia to 0.91 mg NH3-N per L did not|FISH_0026]]: Brief daily exposure of blue tilapia to 0.91 mg NH3-N/L did not change growth or feed conversion, so short daily ammonia peaks may cost tilapia less than the same level held all day.
+- [[Truths/Fish Growth and Feed/FISH_0027 A 74-day aquarium trial with 25 g Nile tilapia reported lower growth|FISH_0027]]: A 74-day aquarium trial with 25 g Nile tilapia reported lower growth at 0.1 and 0.2 mg/L total ammonia nitrogen (final weight 36.9 and 24.0 g vs 45.0 g) and 47 percent mortality at 0.2 mg/L, at pH 7.5 and 26 C, which is only about 0.002 to 0.004 mg NH3-N/L by our conversion.
 - [[Truths/Plants and Light/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007]]: Fresh basil shoots grown in a warm greenhouse were about 11 percent dry matter.
 - [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008]]: Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass; N-limited greenhouse basil measured 2.2 to 2.9 percent.
 - [[Truths/Oxygen and Water Quality/OWQ_0007 Recirculating-aquaculture design keeps biofilter effluent dissolved|OWQ_0007]]: Recirculating-aquaculture design keeps biofilter effluent dissolved oxygen at 2 mg/L or more; ammonia oxidisers are barely affected above 2 mg/L while Nitrobacter growth declines below 4 mg/L, so low biofilter oxygen is likely to show first as nitrite build-up.

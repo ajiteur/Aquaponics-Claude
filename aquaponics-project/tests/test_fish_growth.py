@@ -131,6 +131,45 @@ class OxygenTests(unittest.TestCase):
         self.assertEqual(a["gain_g"], b["gain_g"])
 
 
+class AmmoniaTests(unittest.TestCase):
+    def setUp(self):
+        self.model = fg.load_model()
+
+    def test_ammonia_block_is_candidate_with_reliability_fields(self):
+        am = self.model["ammonia_response"]
+        self.assertEqual(am["status"], "candidate_pending_user_review")
+        for field in ("source_gate", "confidence", "confidence_reason", "corroboration"):
+            self.assertIn(field, am["review_metadata"])
+
+    def test_factor_shape(self):
+        m = self.model
+        self.assertEqual(fg.ammonia_factor(None, m), 1.0)
+        self.assertEqual(fg.ammonia_factor(0.002, m), 1.0)
+        self.assertEqual(fg.ammonia_factor(0.068, m), 1.0)
+        self.assertAlmostEqual(fg.ammonia_factor(0.88, m), 0.48)
+        self.assertAlmostEqual(fg.ammonia_factor(2.0, m), 0.48)
+        mid = fg.ammonia_factor(0.474, m)
+        self.assertAlmostEqual(mid, 0.74, places=3)
+
+    def test_sensitivity_cases(self):
+        m = self.model
+        self.assertEqual(fg.ammonia_factor(0.5, m, case="off"), 1.0)
+        self.assertAlmostEqual(fg.ammonia_factor(0.1, m, case="steep_el_sherif_2008"), 0.72)
+        self.assertAlmostEqual(fg.ammonia_factor(0.3, m, case="steep_el_sherif_2008"), 0.42)
+
+    def test_ammonia_cuts_appetite_not_upkeep(self):
+        clean = fg.fish_day(20.0, 100.0, 28.0, self.model, nh3_n_mg_l=0.01)
+        foul = fg.fish_day(20.0, 100.0, 28.0, self.model, nh3_n_mg_l=0.5)
+        self.assertLess(foul["eaten_g"], clean["eaten_g"])
+        self.assertEqual(foul["maintenance_feed_g"], clean["maintenance_feed_g"])
+        self.assertLess(foul["gain_g"], clean["gain_g"])
+        self.assertLess(foul["ammonia_factor"], 1.0)
+
+    def test_small_unit_water_quality_leaves_growth_unchanged(self):
+        # Hadjeb 2026 measured TAN 0.034 to 0.037 mg/L at pH 6.75 to 7.8: under 0.002 mg NH3-N/L (UQ-023)
+        self.assertEqual(fg.ammonia_factor(0.0015, self.model), 1.0)
+
+
 class UviCheckTests(unittest.TestCase):
     def test_table_range_brackets_uvi_at_uvi_temperatures(self):
         check = fg.uvi_check()

@@ -1511,6 +1511,670 @@
         "species": "Nile tilapia",
         "life_stage": "juvenile"
       }
+    },
+    {
+      "fact_id": "FISH_0023",
+      "statement": "In a 75-day trial with 20 g Nile tilapia, un-ionised ammonia had no significant effect on growth up to 0.068 mg NH3-N/L (no-observed-effect level) and lowered it from 0.144 mg/L (lowest-effect level); feed conversion worsened 1.6, 2.7 and 4.3-fold at 0.144, 0.262 and 0.434 mg/L, and the authors advise keeping un-ionised ammonia below 0.1 mg N/L.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "aquaria, duckweed-fed, continuous exposure"
+      },
+      "source_metadata": {
+        "source_id": "el_shafai_2004_aquaculture",
+        "section_id": "abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture, controlled dose-response trial.",
+        "confidence_reason": "Abstract only (full text paywalled); duckweed diet, not pellets. Level corroborated by El-Sherif and El-Feky 2008 via Kubitza 2026.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "el_shafai_2004_aquaculture",
+            "el_sherif_el_feky_2008_via_kubitza_2026",
+            "kubitza_2026_gsa"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity",
+          "feed-conversion"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "duckweed diet; abstract only"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile",
+        "temperature_c": "not recorded"
+      }
+    },
+    {
+      "fact_id": "FISH_0024",
+      "statement": "GIFT Nile tilapia (4 g start, 8 weeks, 28 C, pH 7.0, DO above 5 mg/L) fed to satiation on the same diet reached 42.0 g at 0.88 mg/L un-ionised ammonia vs 68.5 g at 0.02 mg/L, with better feed efficiency (0.98 vs 0.81) and 93 vs 96 percent survival; by our arithmetic they ate about 0.48 times as much feed, so the growth loss came through appetite.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia (GIFT)",
+        "system": "indoor tanks, 50 percent water change every 2 days, NH4Cl dosed"
+      },
+      "source_metadata": {
+        "source_id": "lu_2023_aquac_nutr",
+        "section_id": "Table 2",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture Nutrition, replicated tanks; full text read.",
+        "confidence_reason": "Full text read, but whether 0.88 mg/L is NH3 or NH3-N is not stated, and intake is our arithmetic from weight gain and feed efficiency. One level only.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "lu_2023_aquac_nutr",
+            "el_sherif_el_feky_2008_via_kubitza_2026",
+            "el_shafai_2004_aquaculture"
+          ],
+          "note": "Others show a similar growth loss at 0.1 to 0.15 mg/L; strain, diet and N basis differ."
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one exposure level; N basis unstated"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia (GIFT)",
+        "life_stage": "juvenile",
+        "temperature_c": "28",
+        "ph": "7.0"
+      }
+    },
+    {
+      "fact_id": "FISH_0025",
+      "statement": "Nile tilapia of 19 g under continuous un-ionised ammonia gained 97, 93, 72 and 42 percent of the control's weight at 0.01, 0.05, 0.1 and 0.15 mg NH3/L; a trade review uses this to set 0.05 mg NH3/L as the limit for tilapia.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "not recorded"
+      },
+      "source_metadata": {
+        "source_id": "el_sherif_el_feky_2008_via_kubitza_2026",
+        "section_id": "Kubitza 2026 Table 3",
+        "source_type": "trade_article",
+        "source_tier": "tier_3"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Primary study (El-Sherif and El-Feky 2008) not read; values via a Tier 3 trade review by a known aquaculture author.",
+        "confidence_reason": "Secondary source; the review mixes NH3 and NH3-N. Direction and onset agree with El-Shafai 2004; steepness conflicts with Lu 2023.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "el_sherif_el_feky_2008_via_kubitza_2026",
+            "el_shafai_2004_aquaculture",
+            "lu_2023_aquac_nutr"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through a secondary review"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "primary methods not seen"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile"
+      }
+    },
+    {
+      "fact_id": "FISH_0026",
+      "statement": "Brief daily exposure of blue tilapia to 0.91 mg NH3-N/L did not change growth or feed conversion, so short daily ammonia peaks may cost tilapia less than the same level held all day.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "blue tilapia (Oreochromis aureus)",
+        "system": "tanks, intermittent daily exposure"
+      },
+      "source_metadata": {
+        "source_id": "hargreaves_kucuk_2001_aquaculture",
+        "section_id": "abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture, controlled exposure trial.",
+        "confidence_reason": "Abstract only; different species and intermittent exposure, so it bounds rather than contradicts continuous-exposure trials.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "hargreaves_kucuk_2001_aquaculture"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "blue tilapia, intermittent exposure"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "blue tilapia",
+        "life_stage": "juvenile"
+      }
+    },
+    {
+      "fact_id": "FISH_0027",
+      "statement": "A 74-day aquarium trial with 25 g Nile tilapia reported lower growth at 0.1 and 0.2 mg/L total ammonia nitrogen (final weight 36.9 and 24.0 g vs 45.0 g) and 47 percent mortality at 0.2 mg/L, at pH 7.5 and 26 C, which is only about 0.002 to 0.004 mg NH3-N/L by our conversion.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "96 L aquaria, 50 percent daily water exchange, 3 percent body weight ration"
+      },
+      "source_metadata": {
+        "source_id": "metwaly_2025_fish_physiol_biochem",
+        "section_id": "Tables 4 and 7",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, full text read, but ammonia was set and checked with a hobby test kit (API) that cannot resolve 0.01 to 0.2 mg/L.",
+        "confidence_reason": "Effect level is 35 times below the El-Shafai 2004 no-effect level for un-ionised ammonia; likely a measurement or dosing problem. Kept as a conflicting record, not used in the model.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "metwaly_2025_fish_physiol_biochem",
+            "el_shafai_2004_aquaculture",
+            "lu_2023_aquac_nutr"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "test-kit measurement below its resolution"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "conflicts with controlled NH3 trials"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile",
+        "temperature_c": "26",
+        "ph": "7.5"
+      }
+    },
+    {
+      "fact_id": "FISH_0028",
+      "statement": "In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg/L, 3 percent body weight ration, 74 days), 25 g Nile tilapia grew more slowly as fish per aquarium rose: SGR 0.97, 0.87, 0.74 and 0.64 percent a day and final weight 45.0, 42.5, 39.1 and 36.7 g at 10, 15, 20 and 25 fish (about 2.6 to 6.5 kg/m3 at the start).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "96 L aquaria"
+      },
+      "source_metadata": {
+        "source_id": "metwaly_2025_fish_physiol_biochem",
+        "section_id": "Table 8",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, full text read; small aquaria, one trial.",
+        "confidence_reason": "Clean-water design rules out ammonia and DO, so it supports a small-tank density effect; conflicts with El-Cafsi 2013 tanks, where crowding showed only at tens of kg/m3. Same paper's ammonia arm has measurement doubts.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "metwaly_2025_fish_physiol_biochem",
+            "hadjeb_2026_annals_arid_zone",
+            "ani_2022_aquac_fish",
+            "el_cafsi_2013_animal"
+          ],
+          "note": "Agrees with Hadjeb 2026 and Ani 2022 (small aquaponic units); conflicts with El-Cafsi 2013 and UVI (larger tanks)."
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-production-density"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one small trial"
+          },
+          {
+            "reason": "indirectness",
+            "note": "aquaria, not production tanks"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile",
+        "temperature_c": "26",
+        "system_type": "aquarium"
+      }
+    },
+    {
+      "fact_id": "FISH_0029",
+      "statement": "In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to 30 C, 56 days), measured fish-tank water quality at 1.5, 3.0 and 4.5 kg/m3 was: TAN 0.034, 0.036 and 0.037 mg/L; nitrite 0.011, 0.038 and 0.075 mg/L; nitrate 1.15, 1.18 and 1.35 mg/L; pH 7.80, 7.35 and 6.75; DO 5.6, 4.7 and 3.95 mg/L; while fish ended at 57.2, 36.1 and 29.0 g.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "coupled NFT aquaponics, Biskra, Algeria, greenhouse"
+      },
+      "source_metadata": {
+        "source_id": "hadjeb_2026_annals_arid_zone",
+        "section_id": "Tables 1 and 2",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed regional journal (ICAR); small replicated trial; weekly photometer readings.",
+        "confidence_reason": "Read from the open-access PDF via an extract. Ammonia and nitrite are far below harmful levels, so they do not explain the growth loss; nitrate this low is odd for a fed system, so the readings carry some doubt.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "hadjeb_2026_annals_arid_zone",
+            "ani_2022_aquac_fish"
+          ],
+          "note": "Ani 2022 reports similar ranges in a similar trial."
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "published-systems"
+        ],
+        "concepts": [
+          "fish-production-density",
+          "ammonia-toxicity"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "internal inconsistencies in fish count and SGR"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile",
+        "temperature_c": "28-30",
+        "system_type": "aquaponics NFT"
+      }
+    },
+    {
+      "fact_id": "FISH_0030",
+      "statement": "In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56 days) at 150, 300 and 450 fish/m3, fish ended at 42.6, 32.0 and 25.2 g while water quality stayed at DO 3.83 to 5.35 mg/L, pH 7.44 to 7.6, TAN 0.014 to 0.032 mg/L, nitrite 0.01 to 0.08 mg/L and nitrate 1.11 to 1.34 mg/L.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia (monosex)",
+        "system": "aquaponics with lettuce, Kenya"
+      },
+      "source_metadata": {
+        "source_id": "ani_2022_aquac_fish",
+        "section_id": "abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Aquaculture and Fisheries (Elsevier), five replicates per density.",
+        "confidence_reason": "Abstract only; ranges, not per-treatment values; fish size and ration not in the abstract.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ani_2022_aquac_fish",
+            "hadjeb_2026_annals_arid_zone"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "published-systems"
+        ],
+        "concepts": [
+          "fish-production-density"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "abstract ranges only"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile",
+        "system_type": "aquaponics"
+      }
+    },
+    {
+      "fact_id": "FISH_0031",
+      "statement": "Nile tilapia tolerate nitrite far better when small: the 96-hour median lethal concentration was 81 mg nitrite-N/L for 4.4 g fish but 8 mg/L for 91 g fish, and adding chloride (calcium or sodium chloride) protected both sizes.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "Nile tilapia",
+        "system": "acute laboratory test"
+      },
+      "source_metadata": {
+        "source_id": "atwood_2001_naja",
+        "section_id": "abstract",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "North American Journal of Aquaculture, standard acute toxicity test.",
+        "confidence_reason": "Abstract read; chloride-level LC50s (81 at 6 mg Cl/L, 338 at 375 mg Cl/L) come via Kubitza 2026. Acute lethality, not growth.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "atwood_2001_naja",
+            "kubitza_2026_gsa"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "acute lethality, not chronic growth"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "Nile tilapia",
+        "life_stage": "juvenile and adult"
+      }
+    },
+    {
+      "fact_id": "FISH_0032",
+      "statement": "A trade review gives, for fish in general, 0.3 to 0.5 mg/L nitrite as a chronic level that can reduce growth and disease resistance, a chloride to nitrite ratio of 6 to 10 to 1 as protection, and for tilapia keeping nitrate below 500 mg N/L (juveniles at 1,000 mg N/L gained 29 percent less).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "approval_batch": "pending_batch_021",
+      "context": {
+        "species": "fish in general; tilapia for nitrate",
+        "system": "review"
+      },
+      "source_metadata": {
+        "source_id": "kubitza_2026_gsa",
+        "section_id": "Part 3 text and Tables 2, 6",
+        "source_type": "trade_article",
+        "source_tier": "tier_3"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Tier 3 trade review by a known aquaculture author; primary nitrite chronic study not named; nitrite N basis not stated.",
+        "confidence_reason": "Single secondary source for chronic nitrite; the nitrate figure has no citation in the text and the same article also says keep nitrate below 100 mg N/L in RAS.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "kubitza_2026_gsa"
+          ]
+        },
+        "reviewed_from_file": "web reads 2026-12-03 (Europe PMC records and full-text XML, publisher abstracts, web-fetch of open-access PDFs; URLs and DOIs in data/knowledge/species/fish/tilapia.json, growth_feed_model.ration_response.sources)"
+      },
+      "added_date_local": "2026-12-03",
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "nitrite-nitrate-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude, 2026-12-03 (UQ-023 pass)"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "secondary, uncited figures"
+          },
+          {
+            "reason": "indirectness",
+            "note": "not tilapia-specific for nitrite"
+          }
+        ],
+        "basis": "mapped from confidence (Batch 012 rule); downgrades named by hand for this pass"
+      },
+      "qualifiers": {
+        "species": "fish in general"
+      }
     }
   ]
 }
