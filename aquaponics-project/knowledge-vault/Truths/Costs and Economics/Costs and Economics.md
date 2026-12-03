@@ -22,17 +22,18 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Costs and Economics/UE_0009 In an international survey of 257 commercial aquaponics operations,|UE_0009]]: In an international survey of 257 commercial aquaponics operations, profitability was associated with aquaponics being the primary income, warmer climate zones (USDA 7-13), sales of USD 5,000 or more, greater knowledge, and non-food sales.
 - [[Truths/Costs and Economics/UE_0010 SRAC 5006 (Engle 2015) summarises that in published studies the fish|UE_0010]]: SRAC 5006 (Engle 2015) summarises that in published studies the fish portion of aquaponics was often not profitable, while lettuce and basil could be, and that a premium market is essential.
 
-## Candidate truths (7)
+## Candidate truths (8)
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009]]: India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5 lakh and its pumps, filters, aerators, pipes and valves at Rs 4.5 lakh, with fingerlings at Rs 4 each and floating feed at Rs 30/kg.
 - [[Truths/Costs and Economics/GM_0007 Several large, venture-funded vertical farming companies failed or|GM_0007]]: Several large, venture-funded vertical farming companies failed or restructured in 2023-2025: Infarm went insolvent in its main European markets in 2023, AeroFarms filed for Chapter 11 in June 2023 (emerging in September 2023), Bowery Farming ceased operations in November 2024 after raising over $700 million, and Plenty filed for bankruptcy on 24 March 2025 after raising nearly $1 billion; reported causes include rising energy prices and interest rates, unsustainable expenses, slow ramp-up and plant disease.
+- [[Truths/Costs and Economics/HYN_0003 Penn State Extension's worked example for that herb solution uses|HYN_0003]]: Penn State Extension's worked example for that herb solution uses 895.3 g calcium nitrate (15.5% N, 19% Ca), 885 g potassium nitrate (13-0-44), 262 g monopotassium phosphate (0-52-34), 498.5 g magnesium sulphate (9.1% Mg) and 86.7 g ammonium nitrate; for a 500 US gallon batch (inferred from the Ca dose) that is about 9.25 kg of salts per kg of N delivered (our arithmetic).
 - [[Truths/Costs and Economics/UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce|UE_0001]]: In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce raceway), labour totalled 44.74 hours per week, of which processing and packing was 19.86 hours (44%).
 - [[Truths/Costs and Economics/UE_0003 The UVI commercial aquaponics system (about 214 m2 of rafts) used|UE_0003]]: The UVI commercial aquaponics system (about 214 m2 of rafts) used about 3,120 labour hours and 23,360 kWh per year for the whole system (fish, lettuce and basil), with no split by crop.
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004]]: In Purdue's representative Indiana basil-and-tilapia aquaponics farms, labour was 62-67% of operating cost, and blended cost per lb of output fell from USD 4.44 (small) to USD 3.60 (large).
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006]]: CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices of EUR 7.50 (Kenya), 8.00 (Ethiopia) and 9.25 (Israel) per kg box, dated March 2020.
 - [[Truths/Costs and Economics/UE_0008 Flemish VBT auction weekly realised producer prices for lettuce|UE_0008]]: Flemish VBT auction weekly realised producer prices for lettuce ('Sla') ranged from about EUR 0.19 (week 24, 2025) to EUR 0.72 (week 24, 2024) per unit, probably per head.
 
-## Also relevant here (8)
+## Also relevant here (9)
 
 Filed under another topic, but tagged with this one too.
 
@@ -44,6 +45,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003]]: Dried duckweed replaced 50% (1:1 dry weight) of a 40% crude-protein commercial feed for Nile tilapia fingerlings (about 3 g) over 50 days in cages with no significant difference in final weight or specific growth rate; duckweed alone gave the poorest growth.
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006]]: Aquaponics growers on forums describe cutting bought fish feed with duckweed, worms, black soldier fly larvae and garden scraps they grow themselves; none of the threads give a measured share of feed replaced.
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010]]: In tilapia feeding trials, replacing 25-75% of fishmeal protein with black soldier fly larvae meal (26 weeks, cages, Kenya) and replacing up to 75% of a commercial feed with BSF larvae meal (42 days, tanks, Sri Lanka) gave no significant difference in growth from the control, while 100% replacement of the commercial feed reduced growth; the Sri Lanka study calculated a feed cost saving of LKR 150 per kg at 75% substitution (commercial feed LKR 600/kg, BSF meal LKR 400/kg).
+- [[Truths/Nitrogen Cycle/HYN_0001 In small recirculating deep-water-culture basil systems fed a|HYN_0001]]: In small recirculating deep-water-culture basil systems fed a 10N-3.4P-13.3K water-soluble fertiliser at 178 mg/L N every two weeks, greenhouse plants took up all the N supplied after week 4, while plants grown indoors took up less than 50% of the N provided (Solis-Toapanta, Fisher & Gomez 2020).
 
 ## Related Notes
 

@@ -41,6 +41,7 @@ SWAPS_SCRIPT = PROJECT_ROOT / "scripts" / "compare_swaps.py"
 SENSITIVITY_SCRIPT = PROJECT_ROOT / "scripts" / "cost_sensitivity.py"
 LIGHTING_SCRIPT = PROJECT_ROOT / "scripts" / "lighting_sweep.py"
 LEVERS_SCRIPT = PROJECT_ROOT / "scripts" / "cost_levers.py"
+FISH_LOOP_SCRIPT = PROJECT_ROOT / "scripts" / "fish_loop_check.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -393,6 +394,26 @@ def run_levers(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, levers.summary_lines(result)
 
 
+def run_fish_loop(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Aquaponic build against the same unit without fish (scripts/fish_loop_check.py)."""
+    fl = load_module(FISH_LOOP_SCRIPT, "fish_loop_check")
+    try:
+        result = fl.run_fish_loop(spec)
+    except fl.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "fish_loop_result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    with open(out_dir / "fish_loop_break_even.csv", "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["estimate_status", "currency", "tax_view", "case", "plant_price",
+                                               "break_even_fish_price"])
+        writer.writeheader()
+        for view, v in result["views"].items():
+            for case, row in v["cases"].items():
+                for key, val in row["break_even_fish_price"].items():
+                    writer.writerow({"estimate_status": "scenario_estimate", "currency": result["currency_code"],
+                                     "tax_view": view, "case": case, "plant_price": key, "break_even_fish_price": val})
+    return result, fl.summary_lines(result)
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -428,10 +449,13 @@ def run(run_file: Path) -> int:
     if spec.get("levers_run") is not None:
         _, lv_lines = run_levers(spec["levers_run"], out_dir)
         lines += lv_lines + [""]
+    if spec.get("fish_loop_check") is not None:
+        _, fl_lines = run_fish_loop(spec["fish_loop_check"], out_dir)
+        lines += fl_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
-                                         "lighting_sweep", "levers_run")):
+                                         "lighting_sweep", "levers_run", "fish_loop_check")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
-                       "'lighting_sweep' or 'levers_run' block.")
+                       "'lighting_sweep', 'levers_run' or 'fish_loop_check' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

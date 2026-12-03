@@ -2,11 +2,22 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: No-fish hydroponic baseline
+
+- **Cost the no-fish unit as the same build with the fish loop taken out**, not as a separate design: same grow unit, structure, site, prices and labour; no fish, feed, fish tank, settling tank or biofilter; raft air only; yield × the GM_0001 ratio; nutrients bought as salts. Why: the question is whether the fish loop pays for itself, so everything else must stay equal, and it works for any location and crop in the catalog. Proposed by Claude; follows Ajit's choice in Batch 018 B.
+- **Price nutrients from the crop's nitrogen, not a per-m² figure.** Harvest × N in the fresh crop ÷ N use efficiency × a sourced herb recipe (9.25 kg salts per kg N), with each salt priced per market. Why: it is location-agnostic (only the salt prices change by market) and reuses the basil canon N model. Proposed by Claude; values in Batch 022.
+- **Show break-even as a tilapia price, across a price grid and the yield-ratio range,** instead of one verdict. Why: no farm-gate tilapia price is known (UQ-024), and the yield ratio is wide. Proposed by Claude.
+- **Keep the India blower and pump the same size** rather than invent a smaller part. Why: no sourced smaller India blower or hydroponic flow rate; the effect is stated as a lean (it understates the break-even). Proposed by Claude.
+
 ## 2026-12-03: Fish growth and ammonia (UQ-023)
 
 - **Add an ammonia appetite factor (f_NH3) as a candidate, on by default, with "steep" and "off" sensitivity cases.** Why: four trials agree that un-ionised ammonia lowers tilapia growth above about 0.07 mg NH3-N/L, but disagree on how fast, so the range is run instead of one number. It lowers appetite, as the one trial that measured intake shows. Proposed by Claude; approval in Batch 021 (A1, A2).
 - **No nitrite term.** Why: no chronic tilapia growth data were found, and the simulation does not track nitrite. Proposed by Claude.
 - **Do not add a crowding term to explain small-unit losses; keep UQ-023 open.** Why: the trials' own water tests rule out ammonia, nitrite, nitrate and DO; what is left (tank size or social effect, CO2, uneaten feed) has no source that separates the causes. Shown as a problem with counter-measures instead, as Ajit asked for such problems. Proposed by Claude.
+
+## 2026-12-03: Coding behaviour rules for Claude
+
+- **Add a "Coding behaviour" section to `CLAUDE.md`: think before coding, simplicity first, surgical changes, goal-driven execution with a check per step.** Why: to keep agent code changes small, traceable and tested. `AGENTS.md` wins wherever the two differ; the no-guess and no-commit rules stay, and taking market, crop, fish or component as inputs (location-agnostic engine) is a requirement, not speculative flexibility. Ajit approved opening it and merged PR #78; reviewed by the Gatekeeper (no conflict with `AGENTS.md`).
 
 ## 2026-12-03: Approval Batch 021 approved
 
