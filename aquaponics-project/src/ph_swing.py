@@ -228,8 +228,9 @@ def daily_loops(*, scenario: dict, alk_start: float, alk_end: float, co2_mean: f
 
     Coupled (any loop_type but "decoupled"): one loop, "coupled", with all the water, feed and nitrification.
     Decoupled: the daily water state is the fish loop ("fish"), with the feed and the biofilter. The plant
-    loop ("plant") is not in the daily model, so water_chemistry.ph_swing.plant_loop gives its volume_l, pH
-    and alkalinity_mg_L_as_CaCO3 (and optional temp_c, light_hours, algal uptake, stripping rate).
+    loop ("plant") takes its volume_l, pH and alkalinity_mg_L_as_CaCO3 (and optional temp_c, light_hours,
+    algal uptake, stripping rate) from water_chemistry.ph_swing.plant_loop, else from the scenario's
+    plant_loop block (the daily plant-loop state, src/decoupled_loop.py).
     """
     cfg = (scenario.get("water_chemistry") or {}).get("ph_swing") or {}
     system = scenario["system"]
@@ -241,11 +242,12 @@ def daily_loops(*, scenario: dict, alk_start: float, alk_end: float, co2_mean: f
     }
     if system.get("loop_type") != "decoupled":
         return {"coupled": main_loop}
-    plant = cfg.get("plant_loop") or {}
+    # The daily model's plant loop (top-level plant_loop, src/decoupled_loop.py) gives the defaults.
+    plant = {**(scenario.get("plant_loop") or {}), **(cfg.get("plant_loop") or {})}
     missing = [k for k in ("volume_l", "pH", "alkalinity_mg_L_as_CaCO3") if plant.get(k) is None]
     if missing:
         raise ValueError("diel_co2_ph_swing: a decoupled scenario needs water_chemistry.ph_swing.plant_loop " + ", ".join(missing))
-    plant_temp = float(plant.get("temp_c", temp_c))
+    plant_temp = float(temp_c if plant.get("temp_c") is None else plant["temp_c"])
     alk = float(plant["alkalinity_mg_L_as_CaCO3"])
     plant_loop = {
         "volume_m3": plant["volume_l"] / 1000.0, "temp_c": plant_temp,

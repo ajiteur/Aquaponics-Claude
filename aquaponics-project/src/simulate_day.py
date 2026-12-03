@@ -4,6 +4,7 @@ import subprocess
 import sys
 from datetime import datetime, UTC
 
+import decoupled_loop
 import fish_growth
 import nitrate_sinks
 import nitrification_model
@@ -335,6 +336,26 @@ def main():
 
     fish_score = overlap["fish_assessment"]["overall_fish_score"]
     plant_score = overlap["plant_assessment"]["overall_plant_score"]
+
+    # Decoupled (candidate, Batch 027): water_state is the fish loop; plants grow in a separate
+    # plant loop (top-level plant_loop block) with its own held pH, nitrate and temperature.
+    decoupled = system.get("loop_type") == "decoupled"
+    plant_loop = decoupled_loop.resolve(scenario, plant_profile, water_temp_c) if decoupled else None
+    plant_water = water
+    if decoupled:
+        plant_water = {**water, "pH": plant_loop["pH"], "nitrate_mg_L": plant_loop["nitrate_mg_L"]}
+        plant_overlap = run_overlap_score(
+            fish_name=fish_name,
+            plant_name=plant_name,
+            pH=plant_loop["pH"],
+            water_temp_c=plant_loop["temp_c"],
+            air_temp_c=air_temp_c,
+            do_mg_l=water["dissolved_oxygen_mg_L"],
+            nh3_mg_l=water["unionized_nh3_mg_L"],
+            mode=system["mode"],
+            ph_context=plant_ph_context(scenario),
+        )
+        plant_score = plant_overlap["plant_assessment"]["overall_plant_score"]
     nitrification_score = overlap["nitrification_assessment"]["score"]
     system_score = overlap["overall_system_score"]
 
@@ -396,7 +417,7 @@ def main():
     nitrate_anchor = nutrient_response.get("aquaponics_nitrate_minimal_spec_mg_L")
     if nitrate_anchor is None:
         nitrate_anchor = nutrient_response.get("aquaponics_nitrateN_anchor_mg_L")
-    nitrate_state = water["nitrate_mg_L"]
+    nitrate_state = plant_water["nitrate_mg_L"]
     if nitrate_anchor is None or nitrate_anchor <= 0:
         nitrate_availability_score = 1.0
     else:
@@ -411,7 +432,7 @@ def main():
 
     # Harvestable cut mass, calibrated to the species yield anchor when available.
     relative_plant_score = plant_score_relative_to_anchor(
-        plant_profile, plant_score, fish_name, plant_name, water, system["mode"], plant_ph_context(scenario)
+        plant_profile, plant_score, fish_name, plant_name, plant_water, system["mode"], plant_ph_context(scenario)
     )
     harvest_event = update_harvestable_mass(
         scenario, plant_crop, plant_profile, relative_plant_score, nitrate_availability_score
@@ -428,6 +449,10 @@ def main():
 
     old_tan = water["tan_mg_L"]
     surfaces = nitrification_model.resolve_surfaces(scenario, plant_profile)
+    if decoupled and surfaces is not None and surfaces.get("raft_grow_area_m2"):
+        # The raft is in the plant loop; only the fish loop's own biofilter treats fish TAN.
+        surfaces = {**surfaces, "raft_grow_area_m2": 0.0,
+                    "decoupled_note": "raft area not counted: it is in the plant loop"}
     if surfaces is not None:
         # Surface-based biofilm model (candidate): capacity from raft area and any
         # dedicated biofilter, limited by TAN concentration, pH, temperature and DO.
@@ -487,6 +512,13 @@ def main():
     else:
         daily_nitrate_uptake_mg_l = plant_crop["plant_count"] * nitrate_uptake_mg_l_per_plant_day * plant_score * nitrate_availability_score
         nitrate_uptake_basis = "legacy_placeholder_per_plant_rate"
+    transfer_fraction = 0.0
+    if decoupled:
+        # Plants take N from the plant loop, not the fish loop. Fish water leaves the fish loop
+        # for the plant loop (replaced by source water), which counts as fish-loop exchange.
+        plant_n_uptake_g = daily_nitrate_uptake_mg_l * water_volume_l / 1000.0
+        daily_nitrate_uptake_mg_l = 0.0
+        transfer_fraction = plant_loop["fish_water_in_l_per_day"] / water_volume_l
     # Plants cannot take up more nitrate than the water holds.
     daily_nitrate_uptake_mg_l = min(daily_nitrate_uptake_mg_l, water["nitrate_mg_L"] + nitrate_generated_mg_l)
     sinks_cfg = system.get("nitrate_sinks")
@@ -507,7 +539,7 @@ def main():
             nitrate_mg_l=water["nitrate_mg_L"],
             nitrified_mg_l=nitrate_generated_mg_l,
             plant_uptake_mg_l=daily_nitrate_uptake_mg_l,
-            exchange_fraction=exchange_fraction,
+            exchange_fraction=exchange_fraction + transfer_fraction,
             residual_loss_fraction=residual_fraction,
         )
         new_nitrate = sink_step["new_nitrate_mg_L"]
@@ -520,10 +552,15 @@ def main():
             "water_exchange_loss_mg_L": round(sink_step["water_exchange_loss_mg_L"], 3),
         }
         residual_n_loss_mg_l = sink_step["residual_loss_mg_L"]
+        fish_nitrate_sent_mg_l = sink_step["new_nitrate_mg_L"] + sink_step["water_exchange_loss_mg_L"]
     else:
         new_nitrate = max(0.0, water["nitrate_mg_L"] + nitrate_generated_mg_l - daily_nitrate_uptake_mg_l)
+        fish_nitrate_sent_mg_l = new_nitrate
+        new_nitrate *= 1.0 - transfer_fraction
         exchange_fraction, residual_n_loss_mg_l = 0.0, 0.0
         nitrate_sink_summary = {"model_basis": "none", "note": "No nitrate_sinks in scenario; only plant uptake removes nitrate."}
+    if decoupled:
+        nitrate_sink_summary["fish_water_to_plant_loop_fraction_per_day"] = round(transfer_fraction, 5)
 
     water["tan_mg_L"] = round(new_tan, 3)
     water["nitrate_mg_L"] = round(new_nitrate, 3)
@@ -540,6 +577,7 @@ def main():
         exchange = chemistry_cfg.get("water_exchange_fraction_per_day")
         if exchange is None:
             exchange = exchange_fraction
+        exchange += transfer_fraction  # decoupled: fish water sent to the plant loop is replaced by source water
         alk_start = water["alkalinity_mg_L_as_CaCO3"]
         ph_step = ph_buffer.step_day(
             water=water,
@@ -592,6 +630,20 @@ def main():
             water["pH"] = round(max(5.0, water["pH"] - pH_drop), 3)
         ph_summary = {"model_basis": "legacy_placeholder_drift"}
 
+    plant_loop_summary = None
+    if decoupled:
+        chem_model = ph_buffer.load_model() if chemistry_cfg.get("model") == ph_buffer.MODEL_ID else None
+        plant_loop_summary = decoupled_loop.step_day(
+            plant_loop,
+            fish_nitrate_mg_l=fish_nitrate_sent_mg_l,
+            fish_alkalinity_mg_l=water.get("alkalinity_mg_L_as_CaCO3") if chem_model else None,
+            plant_n_uptake_g=plant_n_uptake_g,
+            plant_uptake_return_eq_per_mol_n=ph_buffer._setting(
+                chemistry_cfg, chem_model, "plant_uptake_return_eq_per_mol_N",
+                "plant_nitrate_uptake_alkalinity_return_eq_per_mol_N") if chem_model else 0.0,
+        )
+        scenario["plant_loop"]["nitrate_mg_L"] = plant_loop_summary["nitrate_end_mg_L"]
+
     # Unionized ammonia from TAN-N, pH and temperature (Emerson-type pKa formula).
     nh3 = nitrification_model.unionized_nh3(water["tan_mg_L"], water["pH"], water_temp_c)
     water["unionized_nh3_mg_L"] = round(nh3["nh3_mg_L"], 4)
@@ -621,6 +673,7 @@ def main():
         "nitrate_sinks": nitrate_sink_summary,
         "ph_buffer": ph_summary,
         "ph_swing": ph_swing_summary,
+        "plant_loop": plant_loop_summary,
         "nitrate_availability_score": round(nitrate_availability_score, 3),
         "fish_growth_score": fish_score,
         "plant_growth_score": plant_score,

@@ -113,6 +113,21 @@ PH_SWING_BASIS = (
 PH_HELD_BASIS = "pH held at the scenario value: no feed or CO2 production in this loop, so no swing is modelled"
 PH_SWING_MISSING = "no water_chemistry.ph_swing in the scenario (it needs the carbonate_alkalinity_buffer model)"
 
+# Plant loop of a decoupled system (src/decoupled_loop.py): (name, key in derived.plant_loop, unit, status).
+# Shown only when system.loop_type is "decoupled"; the water readings above are then the fish loop.
+PLANT_LOOP_READINGS = (
+    ("plant_loop_nitrate_mg_L", "nitrate_end_mg_L", "mg/L NO3-N", "modelled"),
+    ("plant_loop_pH", "pH_held", None, "scenario_input"),
+    ("plant_loop_fish_water_in_l", "fish_water_in_l", "L/d", "scenario_input"),
+    ("plant_loop_fish_water_n_g", "fish_water_n_g", "g N/d", "modelled"),
+    ("plant_loop_salts_n_g", "salts_n_g", "g N/d", "modelled"),
+    ("plant_loop_fish_water_share_of_n", "fish_water_share_of_n_supplied", "0-1", "modelled"),
+    ("plant_loop_acid_demand_g_CaCO3_eq", "acid_demand_g_CaCO3_eq", "g CaCO3 eq/d", "modelled"),
+)
+PLANT_LOOP_BASIS = ("decoupled_plant_loop_candidate: fish water in, growth-based plant N uptake, salts top up "
+                    "nitrate to its target; pH held by dosing")
+PLANT_LOOP_MISSING = "decoupled scenario, but the day state has no plant-loop result"
+
 
 def get_path(state: dict[str, Any], path: str) -> Any:
     """Return the value at a dotted path, or None when any step is missing."""
@@ -169,6 +184,22 @@ def ph_swing_readings(loops: dict[str, Any], loop_ids: list[str]) -> dict[str, d
     return out
 
 
+def plant_loop_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """Plant-loop readings of a decoupled system; empty for a coupled one."""
+    if get_path(state, "system.loop_type") != "decoupled":
+        return {}
+    loop = get_path(state, "derived.plant_loop")
+    out = {}
+    for name, key, unit, status in PLANT_LOOP_READINGS:
+        value = None if loop is None else loop.get(key)
+        if value is None:
+            out[name] = {"value": None, "unit": unit, "status": "not_modelled",
+                         "basis": PLANT_LOOP_MISSING if loop is None else "no value in the plant-loop result"}
+        else:
+            out[name] = {"value": value, "unit": unit, "status": status, "basis": PLANT_LOOP_BASIS}
+    return out
+
+
 def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     """Turn one day state from simulate_day.py into a farm snapshot."""
     layers: dict[str, dict[str, Any]] = {name: {} for name in LAYERS}
@@ -176,6 +207,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
         layers[layer][name] = reading(state, path, unit, status, basis)
     loops, loop_ids = ph_swing_loops(state)
     layers["water"].update(ph_swing_readings(loops, loop_ids))
+    layers["water"].update(plant_loop_readings(state))
 
     counts = {s: 0 for s in STATUSES}
     gaps = []
