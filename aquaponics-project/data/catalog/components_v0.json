@@ -1162,8 +1162,14 @@
         ]
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "used_by": "system_type hydroponic_no_fish"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "system_type hydroponic_no_fish",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "A2: yield ratio 1.21 (1.07-1.54) for scenario use, low confidence; same-yield case always shown",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     "hydroponic_n_need_g_per_kg_fresh": {
       "unit": "g N in the harvested fresh shoot per kg",
@@ -1193,8 +1199,14 @@
         ]
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "used_by": "system_type hydroponic_no_fish"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "system_type hydroponic_no_fish",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "A3: N in harvested basil 3.56-6.84 g/kg fresh for scenario use",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     "hydroponic_n_use_efficiency": {
       "low": 0.5,
@@ -1217,8 +1229,14 @@
         ]
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "used_by": "system_type hydroponic_no_fish"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "system_type hydroponic_no_fish",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "A4: N use efficiency 0.5-1.0 for scenario use, low confidence",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     "hydroponic_nutrient_recipe_kg_salt_per_kg_n": {
       "unit": "kg of each fertiliser salt bought per kg of N delivered",
@@ -1255,8 +1273,14 @@
         ]
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "used_by": "system_type hydroponic_no_fish"
+      "approval_status": "approved_for_scenario_use",
+      "used_by": "system_type hydroponic_no_fish",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "A5: 9.25 kg salts per kg N recipe for scenario use",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     "fish_only_categories": {
       "values": [
@@ -6436,8 +6460,14 @@
         "note": "GST not stated in the listings."
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "use": "system_type hydroponic_no_fish (bought nutrients)"
+      "approval_status": "approved_for_scenario_use",
+      "use": "system_type hydroponic_no_fish (bought nutrients)",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 022 B1: price for scenario use (no-fish baseline nutrients); B6: GST recorded as listed",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "potassium_nitrate_price_per_kg",
@@ -6482,8 +6512,14 @@
         "note": "GST not stated in the listings."
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "use": "system_type hydroponic_no_fish (bought nutrients)"
+      "approval_status": "approved_for_scenario_use",
+      "use": "system_type hydroponic_no_fish (bought nutrients)",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 022 B2, low confidence: price for scenario use (no-fish baseline nutrients); B6: GST recorded as listed",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "monopotassium_phosphate_price_per_kg",
@@ -6526,8 +6562,14 @@
         "note": "GST not stated in the listings."
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "use": "system_type hydroponic_no_fish (bought nutrients)"
+      "approval_status": "approved_for_scenario_use",
+      "use": "system_type hydroponic_no_fish (bought nutrients)",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 022 B3: price for scenario use (no-fish baseline nutrients); B6: GST recorded as listed",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "magnesium_sulphate_price_per_kg",
@@ -6570,8 +6612,14 @@
         "note": "GST not stated; HSN 2833 rate not found."
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "use": "system_type hydroponic_no_fish (bought nutrients)"
+      "approval_status": "approved_for_scenario_use",
+      "use": "system_type hydroponic_no_fish (bought nutrients)",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 022 B4, low confidence: price for scenario use (no-fish baseline nutrients); B6: GST recorded as listed",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "calcium_nitrate_price_per_kg",
@@ -6614,8 +6662,14 @@
         "note": "Excl. BTW EUR 25.62 per 25 kg."
       },
       "status": "candidate",
-      "approval_status": "pending_ajit_approval (Approval Batch 022)",
-      "use": "system_type hydroponic_no_fish (bought nutrients)"
+      "approval_status": "approved_for_scenario_use",
+      "use": "system_type hydroponic_no_fish (bought nutrients)",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 022 B5, low confidence: price for scenario use (no-fish baseline nutrients); B6: GST recorded as listed",
+        "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+      }
     }
   ],
   "tax_rules": {

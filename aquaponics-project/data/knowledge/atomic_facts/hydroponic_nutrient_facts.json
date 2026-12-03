@@ -66,7 +66,13 @@
             "note": "7.6 L hobby-scale units, not a commercial raft"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 022)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 022 C4: GRADE certainty as recorded",
+          "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_022"
@@ -131,7 +137,13 @@
             "note": "read through a page summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 022)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 022 C4: GRADE certainty as recorded",
+          "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_022"
@@ -193,7 +205,13 @@
             "note": "read through a page summary; volume inferred"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 022)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 022 C4: GRADE certainty as recorded",
+          "record": "Approval Batch 022, approved as recommended (project chat 2026-12-03 04:42 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-03",
       "approval_batch": "batch_022"
