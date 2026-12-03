@@ -1,0 +1,202 @@
+{
+  "description": "Atomic facts from the no-fish hydroponic baseline (2026-12-03): basil N recovery in recirculating hydroponics and a herb nutrient recipe, used to price bought nutrients. All candidates pending Ajit's review (Approval Batch 022). Reliability recorded per AGENTS.md 6A. Prices for the salts are catalog running inputs, not truths.",
+  "facts": [
+    {
+      "fact_id": "HYN_0001",
+      "statement": "In small recirculating deep-water-culture basil systems fed a 10N-3.4P-13.3K water-soluble fertiliser at 178 mg/L N every two weeks, greenhouse plants took up all the N supplied after week 4, while plants grown indoors took up less than 50% of the N provided (Solis-Toapanta, Fisher & Gomez 2020).",
+      "domain": "plant_nutrition",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic DWC, 7.6 L, four plants",
+        "species": "basil (Genovese Compact)",
+        "location": "Florida greenhouse and indoor room"
+      },
+      "qualifiers": {
+        "species": "basil",
+        "system_type": "hydroponic_dwc"
+      },
+      "source_metadata": {
+        "source_id": "solis_toapanta_2020_basil_hydroponics",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_2",
+        "citation": "Solis-Toapanta, Fisher & Gomez 2020, Growth Rate and Nutrient Uptake of Basil in Small-scale Hydroponics, HortScience 55(4):507-514, doi 10.21273/HORTSCI14727-19, https://journals.ashs.org/downloadpdf/view/journals/hortsci/55/4/article-p507.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "no-fish hydroponic baseline (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed (Tier 2: small trial). The sentences were read from the PDF text; the uptake figure itself (Fig. 4) was not readable.",
+        "confidence_reason": "One small study with two settings; the indoor figure reflects slow growth rather than solution dumping. No commercial-scale N recovery figure was found.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "solis_toapanta_2020_basil_hydroponics"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Loop Check.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "costs-economics"
+        ],
+        "concepts": [
+          "plant-nitrogen-uptake",
+          "growing-methods"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish loop thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one small trial, two settings"
+          },
+          {
+            "reason": "indirectness",
+            "note": "7.6 L hobby-scale units, not a commercial raft"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate)"
+      },
+      "added_date_local": "2026-12-03",
+      "approval_batch": "batch_022"
+    },
+    {
+      "fact_id": "HYN_0002",
+      "statement": "Penn State Extension gives a Modified Sonneveld nutrient solution for herbs (attributed to Mattson and Peters): N 150, P 31, K 210, Ca 90 and Mg 24 mg/L, with Fe 1, Mn 0.25, Zn 0.13, Cu 0.023, B 0.16 and Mo 0.024 mg/L.",
+      "domain": "plant_nutrition",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic herbs (NFT)",
+        "species": "herbs"
+      },
+      "qualifiers": {
+        "system_type": "hydroponic"
+      },
+      "source_metadata": {
+        "source_id": "psu_nutrient_programs_recipes",
+        "source_type": "extension_guide",
+        "source_tier": "tier_1",
+        "citation": "Penn State Extension (Sanchez, Di Gioia), Hydroponics Systems: Nutrient Solution Programs and Recipes, updated 2024-03-18, https://extension.psu.edu/hydroponics-systems-nutrient-solution-programs-and-recipes; and Hydroponics Systems: Using the Two Basic Equations to Calculate a Nutrient Solution Recipe, https://extension.psu.edu/hydroponics-systems-using-the-two-basic-equations-to-calculate-a-nutrient-solution-recipe"
+      },
+      "review_metadata": {
+        "reviewed_from": "no-fish hydroponic baseline (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension (Tier 1).",
+        "confidence_reason": "The same values appear on two Penn State pages, but both were read through a web-reader summary of the lower page; the basil canon's own anchor (100-150 mg/L N) agrees on N.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "psu_nutrient_programs_recipes",
+            "psu_two_equations_nutrient_recipe"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Loop Check.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-nitrogen-uptake",
+          "growing-methods"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish loop thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a page summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate)"
+      },
+      "added_date_local": "2026-12-03",
+      "approval_batch": "batch_022"
+    },
+    {
+      "fact_id": "HYN_0003",
+      "statement": "Penn State Extension's worked example for that herb solution uses 895.3 g calcium nitrate (15.5% N, 19% Ca), 885 g potassium nitrate (13-0-44), 262 g monopotassium phosphate (0-52-34), 498.5 g magnesium sulphate (9.1% Mg) and 86.7 g ammonium nitrate; for a 500 US gallon batch (inferred from the Ca dose) that is about 9.25 kg of salts per kg of N delivered (our arithmetic).",
+      "domain": "plant_nutrition",
+      "type": "derived_value",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic herbs",
+        "species": "herbs"
+      },
+      "qualifiers": {
+        "system_type": "hydroponic"
+      },
+      "source_metadata": {
+        "source_id": "psu_two_equations_nutrient_recipe",
+        "source_type": "extension_guide",
+        "source_tier": "tier_1",
+        "citation": "Penn State Extension, Hydroponics Systems: Using the Two Basic Equations to Calculate a Nutrient Solution Recipe, https://extension.psu.edu/hydroponics-systems-using-the-two-basic-equations-to-calculate-a-nutrient-solution-recipe"
+      },
+      "review_metadata": {
+        "reviewed_from": "no-fish hydroponic baseline (web reads 2026-12-03)",
+        "read_date_local": "2026-12-03",
+        "source_gate": "conditional",
+        "source_gate_reason": "University extension (Tier 1), but the gram amounts were read through a web-reader summary and the batch volume is inferred.",
+        "confidence_reason": "The grams agree with the stated analyses (N sums to 150 mg/L and Ca to 90 mg/L in 1,892.7 L), which supports the reading; other recipes use other salts.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "psu_two_equations_nutrient_recipe"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Loop Check.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "plant-nitrogen-uptake",
+          "growing-methods"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish loop thread), 2026-12-03"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a page summary; volume inferred"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate)"
+      },
+      "added_date_local": "2026-12-03",
+      "approval_batch": "batch_022"
+    }
+  ]
+}
