@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-03: Approval Batch 025 approved
+
+- **Approve Batch 025 as recommended.** The approved pH swing model runs inside the daily simulation for every loop, report-only: daily pH, alkalinity and CO2 do not change. Coupled units use one loop; in decoupled units the plant loop is a held scenario input. Daily pH is shown as a min-max range over all sensitivity cases. The example scenario's inputs (source-water alkalinity 120 mg/L as CaCO3, feeding 08:00-20:00) are design choices, not site values. Open gaps: decoupled fish-loop alkalinity, plant-loop chemistry, and an uncalibrated swing shape. Decided by Ajit (project chat, 17:31 Europe/Amsterdam); recorded by Claude.
+
 ## 2026-12-03: Daily pH swing wired into the daily simulation
 
 - **Connect the pH swing to the daily simulation, per loop, and show the pH min-max in the farm day snapshot.** Decided by Ajit (plan option 1, project chat, 2026-12-03); built by Claude.

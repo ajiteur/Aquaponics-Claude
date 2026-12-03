@@ -45,6 +45,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-016 (2026-12-03)
+
+- **Commit:** the merge of the Batch 025 records PR on `main`, after PR #91.
+- **What it holds:** the daily CO2 and pH swing per loop running inside the daily simulation and the farm day snapshot, report-only (Batch 025; example scenario `basil_raft_crop_cycle_ph_swing.json`); the farm snapshot dashboard export (`src/export_dashboard_data.py`) and page, republished after each tag. 426 tests.
+- **Checks:** on the records PR head: 426 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** decoupled fish-loop alkalinity in the daily model, plant-loop chemistry, calibrating the swing shape with hourly pH from a real loop, UQ-024 (tilapia farm-gate price), UQ-023, UQ-017, UQ-019, UQ-020, a lettuce crop-cycle scenario, Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, basil unchecked out of sample, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-015 (2026-12-03)
 
 - **Commit:** the merge of PR #88 on `main`, after PRs #83 to #88.
