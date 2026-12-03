@@ -56,8 +56,8 @@
         "pH 6.0 to 6.95 is treated as preferred because aquaponic lettuce grew to about 95 percent of the hydroponic control at 6.95; it was not tested at each value in between.",
         "No aquaponic lettuce evidence above pH 7.0 was read, so the score drops to zero there. This is an evidence boundary, not an observed failure (hydroponic lettuce at pH 7.0 lost 23 percent of fresh weight in the same study)."
       ],
-      "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_026",
+      "status": "approved_for_scenario_use",
+      "approval_batch": "batch_026",
       "added_utc": "2026-12-03",
       "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
       "evidence_assessment": {
@@ -73,6 +73,12 @@
             "uh_ctahr_sa2_lettuce"
           ]
         }
+      },
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 026 B3: coupled-aquaponics pH scoring for scenario use",
+        "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
       }
     }
   },
@@ -126,10 +132,16 @@
         }
       },
       "scope": "butterhead lettuce shoot (whole head); roots not counted",
-      "status": "candidate_pending_user_review",
-      "approval_batch": "pending_batch_026",
+      "status": "approved_for_scenario_use",
+      "approval_batch": "batch_026",
       "added_utc": "2026-12-03",
-      "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A"
+      "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-03",
+        "scope": "Approval Batch 026 B1-B2: shoot dry matter fraction and tissue N for scenario use",
+        "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+      }
     }
   },
   "simulation_weights": {
@@ -217,8 +229,8 @@
           "basis": "pH and root-zone temperature are the aquaponic (A7) treatment means (Anderson et al. 2017, Table 3). Air temperature is the greenhouse day setpoint (heat 24 C, cool 25 C); measured trial means ran 22.4 to 28.8 C by day, so 24.0 is a stated assumption, set inside this profile's preferred air range.",
           "use": "Simulation calibration only: the plant score at these conditions is treated as 100 percent of the yield anchor."
         },
-        "status": "candidate_pending_user_review",
-        "approval_batch": "pending_batch_026",
+        "status": "approved_for_scenario_use",
+        "approval_batch": "batch_026",
         "added_utc": "2026-12-03",
         "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A",
         "evidence_assessment": {
@@ -227,6 +239,12 @@
           "source_gate_reason": "Peer-reviewed controlled trial with printed tables; SRAC 454 is a Tier 1 extension fact sheet by the UVI system's lead researcher.",
           "confidence": "medium",
           "confidence_reason": "Density and period corroborated by SRAC 454; per-m2 yield is our arithmetic from per-head mass and lies inside Pantanella's measured span. One cultivar, koi not tilapia, temperate greenhouse with supplementary light."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-03",
+          "scope": "Approval Batch 026 A1-A4: yield anchor, density, growing period and reference conditions for scenario use; head mass, not saleable_harvest_mass_kg",
+          "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
         }
       }
     }

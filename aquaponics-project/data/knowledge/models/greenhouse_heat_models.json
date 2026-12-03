@@ -450,8 +450,14 @@
           "case_id": "lettuce_anchor_24_19_night_screen",
           "day_setpoint_c": 24.0,
           "night_setpoint_c": 19.0,
-          "setpoint_basis": "lettuce yield-anchor greenhouse heating setpoints, 24 C day and 19 C night (Anderson et al. 2017, Horticulturae 3:43); matches the Cornell CEA 24/19 C and canon lettuce preferred air (night 18-19 C, day up to 24 C). Candidate, Approval Batch 026",
-          "night_screen": true
+          "setpoint_basis": "lettuce yield-anchor greenhouse heating setpoints, 24 C day and 19 C night (Anderson et al. 2017, Horticulturae 3:43); matches the Cornell CEA 24/19 C and canon lettuce preferred air (night 18-19 C, day up to 24 C). Approved for scenario use, Approval Batch 026",
+          "night_screen": true,
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-03",
+            "scope": "Approval Batch 026 C4: lettuce heat setpoint case for scenario use",
+            "record": "Approval Batches 026 and 027, approved as recommended (project chat 2026-12-03 23:23 Europe/Amsterdam)"
+          }
         }
       ],
       "karnataka_polyhouse": {

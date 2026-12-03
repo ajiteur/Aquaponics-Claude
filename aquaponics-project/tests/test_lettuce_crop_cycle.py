@@ -44,7 +44,7 @@ class LettuceCalibrationTests(unittest.TestCase):
     def test_coupled_ph_scoring_has_evidence_edge_at_7(self):
         env = lettuce_profile()["environment"]["aquaponics_coupled_pH_scoring"]
         self.assertEqual(env["tolerated_pH"]["max"], 7.0)
-        self.assertEqual(env["status"], "candidate_pending_user_review")
+        self.assertEqual(env["status"], "approved_for_scenario_use")
 
     def test_no_light_or_density_model_is_marked_placeholder(self):
         factors = simulate_day.yield_response_factors(lettuce_profile(), 30.0, None)
