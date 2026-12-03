@@ -4,7 +4,7 @@
   "title": "Farm day snapshot (one simulated day, every layer, every value with a trust mark)",
   "description": "Written by src/farm_day_snapshot.py, one per line in a JSON Lines file. Contract: docs/farm_day_snapshot_contract.md. Derived runtime output, a scenario estimate, never canon.",
   "type": "object",
-  "required": ["snapshot_version", "scenario_id", "day", "estimate_status", "label", "layers", "events", "trust_summary"],
+  "required": ["snapshot_version", "scenario_id", "day", "estimate_status", "label", "layers", "events", "hourly", "trust_summary"],
   "additionalProperties": false,
   "properties": {
     "snapshot_version": {"const": "farm_day_snapshot_v0"},
@@ -29,6 +29,32 @@
     "events": {
       "type": "array",
       "items": {"type": "object", "required": ["kind"], "properties": {"kind": {"enum": ["harvest"]}}}
+    },
+    "hourly": {
+      "type": "object",
+      "required": ["pH_band"],
+      "additionalProperties": false,
+      "properties": {
+        "pH_band": {
+          "description": "Per water loop (coupled, or fish and plant): the lowest and highest pH of the sensitivity cases at the end of each hour. Empty when the scenario has no water_chemistry.ph_swing.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 24,
+            "maxItems": 24,
+            "items": {
+              "type": "object",
+              "required": ["hour", "pH_low", "pH_high"],
+              "additionalProperties": false,
+              "properties": {
+                "hour": {"type": "integer", "minimum": 1, "maximum": 24},
+                "pH_low": {"type": "number"},
+                "pH_high": {"type": "number"}
+              }
+            }
+          }
+        }
+      }
     },
     "trust_summary": {
       "type": "object",
@@ -62,7 +88,7 @@
       "required": ["value", "unit", "status", "basis"],
       "additionalProperties": false,
       "properties": {
-        "value": {"type": ["number", "integer", "string", "boolean", "null"]},
+        "value": {"type": ["number", "integer", "string", "boolean", "object", "null"]},
         "unit": {"type": ["string", "null"]},
         "status": {"enum": ["modelled", "scenario_input", "placeholder", "not_modelled"]},
         "basis": {"type": ["string", "null"]}

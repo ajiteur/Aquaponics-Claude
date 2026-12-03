@@ -97,6 +97,22 @@ FIELDS: tuple[tuple[str, str, str, str | None, str, str | None], ...] = (
 
 LAYERS = ("site", "water", "fish", "plants", "equipment", "money", "controls")
 
+# Daily pH swing readings, one set per water loop (src/ph_swing.py): (name, key in the loop summary, unit).
+# Loops: "coupled", or "fish" and "plant" in a decoupled system. Reading names: <loop>_loop_<name>.
+PH_SWING_READINGS = (
+    ("pH_daily_min", "pH_min", None),
+    ("pH_daily_max", "pH_max", None),
+    ("pH_swing_low", "pH_swing_low", "pH units"),
+    ("pH_swing_high", "pH_swing_high", "pH units"),
+    ("co2_daily_max_mg_L", "co2_max_mg_L", "mg/L CO2"),
+)
+PH_SWING_BASIS = (
+    "diel_co2_ph_swing_candidate: lowest and highest value over {n} sensitivity cases "
+    "(feeding peak x fish O2 per kg feed); context, not a fish-safety claim"
+)
+PH_HELD_BASIS = "pH held at the scenario value: no feed or CO2 production in this loop, so no swing is modelled"
+PH_SWING_MISSING = "no water_chemistry.ph_swing in the scenario (it needs the carbonate_alkalinity_buffer model)"
+
 
 def get_path(state: dict[str, Any], path: str) -> Any:
     """Return the value at a dotted path, or None when any step is missing."""
@@ -129,11 +145,37 @@ def reading(state: dict[str, Any], path: str, unit: str | None, status: str, bas
     return {"value": value, "unit": unit, "status": resolve_status(status, basis), "basis": basis}
 
 
+def ph_swing_loops(state: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
+    """The loop summaries of the day and the loop ids to show (from the summary, else from loop_type)."""
+    loops = get_path(state, "derived.ph_swing.loops") or {}
+    if loops:
+        return loops, list(loops)
+    return {}, ["fish", "plant"] if get_path(state, "system.loop_type") == "decoupled" else ["coupled"]
+
+
+def ph_swing_readings(loops: dict[str, Any], loop_ids: list[str]) -> dict[str, dict[str, Any]]:
+    out = {}
+    for loop_id in loop_ids:
+        summary = loops.get(loop_id)
+        for name, key, unit in PH_SWING_READINGS:
+            if summary is None:
+                r = {"value": None, "unit": unit, "status": "not_modelled", "basis": PH_SWING_MISSING}
+            elif summary["swing_basis"] == "no_co2_production_in_loop_pH_held":
+                r = {"value": summary[key], "unit": unit, "status": "scenario_input", "basis": PH_HELD_BASIS}
+            else:
+                r = {"value": summary[key], "unit": unit, "status": "modelled",
+                     "basis": PH_SWING_BASIS.format(n=summary["case_count"])}
+            out[f"{loop_id}_loop_{name}"] = r
+    return out
+
+
 def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     """Turn one day state from simulate_day.py into a farm snapshot."""
     layers: dict[str, dict[str, Any]] = {name: {} for name in LAYERS}
     for layer, name, path, unit, status, basis in FIELDS:
         layers[layer][name] = reading(state, path, unit, status, basis)
+    loops, loop_ids = ph_swing_loops(state)
+    layers["water"].update(ph_swing_readings(loops, loop_ids))
 
     counts = {s: 0 for s in STATUSES}
     gaps = []
@@ -152,6 +194,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
         "label": LABEL,
         "layers": layers,
         "events": [{"kind": "harvest", **harvest}] if harvest else [],
+        "hourly": {"pH_band": {loop_id: summary["hourly_pH_band"] for loop_id, summary in loops.items()}},
         "trust_summary": {"counts": counts, "gaps": gaps},
     }
 

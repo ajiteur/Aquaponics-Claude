@@ -39,6 +39,7 @@ Schema: `schemas/farm_day_snapshot.schema.json`.
 | `estimate_status`, `label` | `scenario_estimate`, "Scenario estimate, not validated." |
 | `layers` | `site`, `water`, `fish`, `plants`, `equipment`, `money`, `controls` |
 | `events` | Events of the day. v0 has `harvest` only. |
+| `hourly` | `pH_band`: per water loop, 24 rows of `{hour, pH_low, pH_high}` (lowest and highest sensitivity case at the end of each hour). Empty when the scenario has no pH swing. |
 | `trust_summary` | A count of readings per status, and a list of gaps |
 
 Each reading in a layer is `{value, unit, status, basis}`.
@@ -60,11 +61,32 @@ value with a model basis in the state, a basis that contains `placeholder` gives
 
 - **site:** `crop_system_type`, `air_temperature_c`
 - **water:** `water_temperature_c`, `dissolved_oxygen_mg_L`, `tan_mg_L`, `unionized_nh3_mg_L`, `nitrite_mg_L`, `nitrate_mg_L`, `pH`, `alkalinity_mg_L_as_CaCO3`, `base_dose_g_total`
+- **water, per loop (daily pH swing):** `<loop>_loop_pH_daily_min`, `<loop>_loop_pH_daily_max`, `<loop>_loop_pH_swing_low`, `<loop>_loop_pH_swing_high`, `<loop>_loop_co2_daily_max_mg_L`. The loop is `coupled`, or `fish` and `plant` when `system.loop_type` is `decoupled`.
 - **fish:** `species_id`, `count`, `mortality_count`, `age_days`, `average_weight_g`, `total_biomass_kg`, `daily_biomass_gain_kg`, `daily_feed_kg`, `fcr_used`, `temperature_factor`, `oxygen_factor`, `ammonia_factor`
 - **plants:** `species_id`, `plant_count`, `days_since_transplant`, `harvestable_cut_mass_g_per_plant`, `average_biomass_g`, `plant_growth_score`, `nitrate_availability_score`, `density_factor`, `light_factor`
 - **equipment:** `daily_energy_kwh`
 - **money:** `daily_operating_cost`
 - **controls:** `feed_rate_percent_body_weight_per_day`, `water_top_up_l_per_day`, `base_dosing_enabled`, `aerator_hours_per_day`, `heater_hours_per_day`, `lights_hours_per_day`
+
+## Daily pH swing per loop
+
+The daily model holds one pH per day. When the scenario has `water_chemistry.ph_swing`
+(and the `carbonate_alkalinity_buffer` model), `src/simulate_day.py` runs the candidate
+`diel_co2_ph_swing` model (`src/ph_swing.py`) for each loop. It writes
+`derived.ph_swing`. The daily pH, alkalinity and CO2 do not change.
+
+- **Coupled:** one loop, `coupled`, with all the water, feed and nitrification.
+- **Decoupled:** the daily water state is the fish loop, `fish`. The daily model does not
+  hold the plant loop, so `water_chemistry.ph_swing.plant_loop` gives its `volume_l`, `pH`
+  and `alkalinity_mg_L_as_CaCO3`. A plant loop with no feed has no CO2 production, so its pH
+  is held. Its readings have the status `scenario_input`.
+- **No swing configured:** the readings are `not_modelled` and stay visible as gaps.
+
+`pH_daily_min` and `pH_daily_max` are the lowest and the highest value over all
+sensitivity cases (feeding peak x fish O2 per kg feed). The swing is context. It is not a
+fish-safety or aeration-adequacy claim.
+
+Example scenario: `data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json`.
 
 ## How to change the contract
 

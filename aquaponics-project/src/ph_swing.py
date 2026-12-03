@@ -218,6 +218,78 @@ def swing_cases(loop: dict, model: dict | None = None, buffer_model: dict | None
     }
 
 
+LOOP_KEYS = ("feeding_hours", "light_hours", "co2_stripping_rate_per_h", "algal_co2_uptake_g_per_m3_per_day",
+             "pco2_ppm", "pressure_atm", "feeding_peak_cases")
+
+
+def daily_loops(*, scenario: dict, alk_start: float, alk_end: float, co2_mean: float, temp_c: float,
+                feed_kg_day: float, tan_nitrified_g_day: float, buffer_model: dict) -> dict[str, dict]:
+    """The loops of one simulated day, keyed by loop id, from water_chemistry.ph_swing.
+
+    Coupled (any loop_type but "decoupled"): one loop, "coupled", with all the water, feed and nitrification.
+    Decoupled: the daily water state is the fish loop ("fish"), with the feed and the biofilter. The plant
+    loop ("plant") is not in the daily model, so water_chemistry.ph_swing.plant_loop gives its volume_l, pH
+    and alkalinity_mg_L_as_CaCO3 (and optional temp_c, light_hours, algal uptake, stripping rate).
+    """
+    cfg = (scenario.get("water_chemistry") or {}).get("ph_swing") or {}
+    system = scenario["system"]
+    shared = {k: cfg[k] for k in LOOP_KEYS if cfg.get(k) is not None}
+    main_loop = {
+        "volume_m3": system["water_volume_l"] / 1000.0, "temp_c": temp_c, "co2_mean_mg_L": co2_mean,
+        "alkalinity_start_mg_L_as_CaCO3": alk_start, "alkalinity_end_mg_L_as_CaCO3": alk_end,
+        "feed_kg_day": feed_kg_day, "tan_nitrified_g_day": tan_nitrified_g_day, **shared,
+    }
+    if system.get("loop_type") != "decoupled":
+        return {"coupled": main_loop}
+    plant = cfg.get("plant_loop") or {}
+    missing = [k for k in ("volume_l", "pH", "alkalinity_mg_L_as_CaCO3") if plant.get(k) is None]
+    if missing:
+        raise ValueError("diel_co2_ph_swing: a decoupled scenario needs water_chemistry.ph_swing.plant_loop " + ", ".join(missing))
+    plant_temp = float(plant.get("temp_c", temp_c))
+    alk = float(plant["alkalinity_mg_L_as_CaCO3"])
+    plant_loop = {
+        "volume_m3": plant["volume_l"] / 1000.0, "temp_c": plant_temp,
+        "co2_mean_mg_L": ph_buffer.co2_from_ph(float(plant["pH"]), alk, plant_temp, buffer_model),
+        "alkalinity_start_mg_L_as_CaCO3": alk, "feed_kg_day": 0.0, "tan_nitrified_g_day": 0.0,
+        **{k: plant[k] for k in LOOP_KEYS if plant.get(k) is not None},
+    }
+    return {"fish": main_loop, "plant": plant_loop}
+
+
+def loop_summary(cases: dict) -> dict:
+    """Daily pH min-max and the hourly pH band (lowest and highest case each hour) of one loop."""
+    rows = cases["cases"]
+    no_swing = all(r["co2_stripping_rate_basis"] == "no_production" for r in rows)
+    return {
+        "swing_basis": "no_co2_production_in_loop_pH_held" if no_swing else "diel_co2_ph_swing_candidate",
+        "pH_min": cases["pH_min_range"][0],
+        "pH_max": cases["pH_max_range"][1],
+        "pH_swing_low": cases["pH_swing_range"][0],
+        "pH_swing_high": cases["pH_swing_range"][1],
+        "co2_max_mg_L": cases["co2_max_mg_L_range"][1],
+        "case_count": len(rows),
+        "hourly_pH_band": [
+            {"hour": h + 1, "pH_low": min(r["hourly"][h]["pH"] for r in rows),
+             "pH_high": max(r["hourly"][h]["pH"] for r in rows)}
+            for h in range(24)
+        ],
+    }
+
+
+def day_summary(scenario: dict, buffer_model: dict | None = None, model: dict | None = None, **day) -> dict:
+    """Run every sensitivity case for each loop of the day. day: the keyword inputs of daily_loops."""
+    buffer_model = buffer_model or ph_buffer.load_model()
+    model = model or load_model()
+    loops = daily_loops(scenario=scenario, buffer_model=buffer_model, **day)
+    return {
+        "model_basis": "diel_co2_ph_swing_candidate",
+        "estimate_status": "scenario_estimate",
+        "label": LABEL,
+        "loop_type": "decoupled" if "fish" in loops else "coupled",
+        "loops": {name: loop_summary(swing_cases(loop, model, buffer_model)) for name, loop in loops.items()},
+    }
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description="Daily CO2 and pH swing for one loop. " + LABEL)
     p.add_argument("--volume-m3", type=float, required=True)

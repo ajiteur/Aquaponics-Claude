@@ -105,5 +105,51 @@ class PhSwingTests(unittest.TestCase):
             self.assertGreater(out["pH_swing_range"][1], 0.05)
 
 
+class DailyLoopTests(unittest.TestCase):
+    """The daily simulation runs the swing per loop: one coupled loop, or a fish and a plant loop."""
+
+    def setUp(self):
+        self.buffer = pb.load_model()
+
+    def scenario(self, loop_type="coupled", **plant_loop):
+        cfg = {"feeding_hours": [8, 20]}
+        if plant_loop:
+            cfg["plant_loop"] = plant_loop
+        return {"system": {"loop_type": loop_type, "water_volume_l": 6000.0}, "water_chemistry": {"ph_swing": cfg}}
+
+    def day(self, scenario):
+        return ps.day_summary(scenario, buffer_model=self.buffer, alk_start=120.0, alk_end=118.0,
+                              co2_mean=pb.co2_from_ph(7.0, 120.0, 26.0, self.buffer), temp_c=26.0,
+                              feed_kg_day=1.0, tan_nitrified_g_day=30.0)
+
+    def test_coupled_has_one_loop_with_a_swing_and_an_hourly_band(self):
+        out = self.day(self.scenario())
+        self.assertEqual(out["estimate_status"], "scenario_estimate")
+        self.assertEqual(list(out["loops"]), ["coupled"])
+        loop = out["loops"]["coupled"]
+        self.assertEqual(loop["swing_basis"], "diel_co2_ph_swing_candidate")
+        self.assertLess(loop["pH_min"], loop["pH_max"])
+        self.assertEqual(len(loop["hourly_pH_band"]), 24)
+        for row in loop["hourly_pH_band"]:
+            self.assertLessEqual(loop["pH_min"], row["pH_low"])
+            self.assertLessEqual(row["pH_low"], row["pH_high"])
+            self.assertLessEqual(row["pH_high"], loop["pH_max"])
+
+    def test_decoupled_fish_loop_swings_and_unfed_plant_loop_holds(self):
+        out = self.day(self.scenario("decoupled", volume_l=3000.0, pH=5.8, alkalinity_mg_L_as_CaCO3=30.0))
+        self.assertEqual(out["loop_type"], "decoupled")
+        fish, plant = out["loops"]["fish"], out["loops"]["plant"]
+        self.assertGreater(fish["pH_swing_high"], 0.0)
+        self.assertEqual(plant["swing_basis"], "no_co2_production_in_loop_pH_held")
+        self.assertEqual(plant["pH_swing_high"], 0.0)
+        self.assertAlmostEqual(plant["pH_min"], 5.8, places=2)
+
+    def test_decoupled_needs_plant_loop_inputs(self):
+        with self.assertRaises(ValueError):
+            self.day(self.scenario("decoupled"))
+        with self.assertRaises(ValueError):
+            self.day(self.scenario("decoupled", volume_l=3000.0, pH=5.8))
+
+
 if __name__ == "__main__":
     unittest.main()
