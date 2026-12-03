@@ -437,6 +437,12 @@ Do not apply these rules to truth notes, research notes, source quotes or
 canonical text. There, keep the exact scientific wording, and quote sources
 word for word. Do not rewrite existing notes only to change their style.
 
+## 9B. Prompts for agents
+
+Write research prompts and thread briefs with
+`knowledge-vault/Project/Prompt Template.md`: role and goal, rules with a
+reason each, data in its own tags apart from instructions, and one example.
+
 ## 10. Prompt compression rule
 
 - Future prompts may rely on this AGENTS.md for stable repo guardrails, MVP
