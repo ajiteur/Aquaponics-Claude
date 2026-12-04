@@ -188,7 +188,7 @@ function pyCall(code, arg) { py.globals.set("ARG", JSON.stringify(arg ?? null));
 /* ---------- game state ---------- */
 let dismissed = new Set(), day = null, hist = [], pending = {}, problems = [], clockMin = 6 * 60, speed = 1, station = null, tab = "fish_tank", lastT = 0;
 const me = {x: 470, y: 520, tx: null, ty: null}, keys = {};
-const ST = {shed:{x:110,y:90,w:150,h:110,label:"Shed"}, fish_tank:{x:250,y:330,r:95,label:"Fish tank"}, sump:{x:450,y:250,w:110,h:80,label:"Sump and biofilter"}, beds:{x:600,y:120,w:330,h:360,label:"Raft beds"}};
+const ST = {shed:{x:110,y:90,w:150,h:110,label:"Shed"}, fish_tank:{x:250,y:330,r:95,label:"Fish tank"}, sump:{x:450,y:250,w:110,h:80,label:"Sump and biofilter"}, beds:{x:600,y:120,w:330,h:360,label:"Raft beds"}, nursery:{x:20,y:430,w:140,h:62,label:"Nursery"}};
 function begin(startId) {
   S = startId; pending = {}; hist = []; problems = []; dismissed = new Set(); clockMin = 6 * 60; tab = "fish_tank";
   pyCall("json.dumps(None)\nS = game_step.start(json.loads(ARG), CFG)\njson.dumps(None)", startId);
@@ -233,6 +233,7 @@ const VIEWS = {
   sump: ["Sump and biofilter", [["water","pH"],["water","alkalinity_mg_L_as_CaCO3"],["water","tan_mg_L"],["water","unionized_nh3_mg_L"],["water","nitrate_mg_L"],["water","nitrite_mg_L"],["water","base_dose_g_total"],["water","water_makeup_l"]]],
   beds: ["Raft beds", [["plants","plant_count"],["plants","days_since_transplant"],["plants","harvestable_cut_mass_g_per_plant"],["plants","plant_growth_score"],["plants","nitrate_availability_score"],["plants","light_factor"],["site","air_temperature_c"]]],
   shed: ["Shed", [["equipment","daily_energy_kwh"],["money","daily_operating_cost"]]],
+  nursery: ["Nursery", []],
 };
 const SPARK = {fish_tank:["fish","average_weight_g"], sump:["water","pH"], beds:["plants","harvestable_cut_mass_g_per_plant"], shed:["water","unionized_nh3_mg_L"]};
 function reading(l, k, d = day) { return d?.snapshot?.layers?.[l]?.[k]; }
@@ -259,6 +260,15 @@ function probsHtml() {
     ${p.held_back.length ? `<div class="mute">Held back: ${p.held_back.map(h => `${esc(h.text)} (would undo the fix for #${problems.find(q => q.rule_id === h.conflicts_with)?.priority ?? "?"})`).join("; ")}</div>` : ""}
     <details><summary class="mute">All countermeasures (${p.countermeasures.length})</summary><ul>${p.countermeasures.map(c => `<li><b>${esc(c.term)}:</b> ${esc(c.text)} <span class="mute">(${esc(c.basis)})</span></li>`).join("")}</ul></details></div>`).join("");
 }
+function nurseryHtml() {
+  const n = day?.nursery;
+  if (!n) return `<p class="mute">No nursery data for this crop.</p>`;
+  const sow = n.sow_to_transplant_days, RES = {ready: "ready", not_yet: "not yet", over: "past the range", not_measured: "check by eye", gap: "no sourced target"};
+  return `<p>Next replant in <b>${num(n.days_to_replant, 0)}</b> days. Sowing to transplant: ${num(sow.low, 0)} to ${num(sow.high, 0)} days.</p>
+    ${n.plug_age_days == null ? `<p>Sow the next tray in <b>${num(n.sow_in_days, 1)}</b> days.</p>` : `<p>Tray sown ${num(n.plug_age_days, 1)} days ago.</p>
+    <table>${n.checks.map(c => `<tr><td>${esc(c.check)}</td><td>${esc(c.target ?? c.gap ?? "")}</td><td>${esc(RES[c.result] || c.result)}</td></tr>`).join("")}</table>`}
+    <p class="mute">${esc(n.note)}</p>`;
+}
 function renderPanel() {
   if (!day) return;
   $("tabs").innerHTML = [...Object.keys(VIEWS), "problems"].map(k => `<button data-tab="${k}" aria-pressed="${tab === k}">${k === "problems" ? `Problems (${problems.length})` : esc(VIEWS[k][0])}</button>`).join("");
@@ -267,7 +277,8 @@ function renderPanel() {
   const r = rowFor(pick), sp = SPARK[tab];
   $("panel").innerHTML = `<h2>${esc(title)} · day ${day.day}</h2>
     <table>${rows.map(([l, k]) => { const x = reading(l, k); return `<tr><td><span class="dot st-${esc(x?.status)}" title="${esc(x?.status)}: ${esc(x?.basis)}"></span>${esc(k)}</td><td class="n">${x ? fmtVal(x.value) : "n/a"} ${x && x.value != null && !(typeof x.value === "object" && !Object.keys(x.value).length) ? esc(x.unit || "") : ""}</td></tr>`; }).join("")}</table>
-    ${spark(sp[0], sp[1])}
+    ${sp ? spark(sp[0], sp[1]) : ""}
+    ${tab === "nursery" ? nurseryHtml() : ""}
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
       <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
     ${actionsHtml(tab)}`;
@@ -308,6 +319,8 @@ function draw(t) {
   const maxMass = Math.max(1, ...hist.map(h => h.snapshot.layers.plants.harvestable_cut_mass_g_per_plant?.value || 0));
   for (let row = 0; row < 2; row++) { ctx.fillStyle = "#2f8f9d"; ctx.fillRect(b.x + 14, b.y + 18 + row * 175, b.w - 28, 150); }
   for (let i = 0; i < nP; i++) { const c = i % 11, rr = Math.floor(i / 11), px = b.x + 32 + c * 27, py0 = b.y + 38 + (rr % 3) * 45 + (rr >= 3 ? 175 : 0); const rad = 4 + 9 * Math.sqrt(mass / maxMass); ctx.fillStyle = "#2e6b2a"; ctx.beginPath(); ctx.arc(px, py0, rad, 0, 7); ctx.fill(); ctx.fillStyle = "#79c25a"; ctx.beginPath(); ctx.arc(px - rad * .3, py0 - rad * .3, rad * .55, 0, 7); ctx.fill(); }
+  const nu = ST.nursery; shade(nu.x, nu.y, nu.w, nu.h, "#b9b2a4", "#8f887a"); const age = day?.nursery?.plug_age_days;
+  for (let i = 0; i < 24; i++) { const px = nu.x + 12 + (i % 8) * 16, py = nu.y + 18 + Math.floor(i / 8) * 14; ctx.fillStyle = "#3b2f25"; ctx.fillRect(px - 5, py - 5, 10, 10); if (age != null) { ctx.fillStyle = "#79c25a"; ctx.beginPath(); ctx.arc(px, py, 1.5 + Math.min(4, age / 4), 0, 7); ctx.fill(); } }
   const ft = ST.fish_tank; ctx.fillStyle = "rgba(0,0,0,.18)"; ctx.beginPath(); ctx.arc(ft.x + 6, ft.y + 8, ft.r, 0, 7); ctx.fill();
   ctx.fillStyle = "#cfd8dc"; ctx.beginPath(); ctx.arc(ft.x, ft.y, ft.r, 0, 7); ctx.fill(); ctx.fillStyle = "#2f8f9d"; ctx.beginPath(); ctx.arc(ft.x, ft.y, ft.r - 10, 0, 7); ctx.fill();
   const nF = Math.min(fish.count?.value || 0, 36), w = fish.average_weight_g?.value || 50, fl = 5 + Math.min(14, Math.sqrt(w) / 2);

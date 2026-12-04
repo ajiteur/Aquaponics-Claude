@@ -54,6 +54,7 @@ CROP_CYCLE_SCRIPT = PROJECT_ROOT / "src" / "simulate_crop_cycle.py"
 HEAT_DEMAND_SCRIPT = PROJECT_ROOT / "src" / "heat_demand.py"
 OXYGEN_SCRIPT = PROJECT_ROOT / "src" / "oxygen_aeration.py"
 WATER_BALANCE_SCRIPT = PROJECT_ROOT / "src" / "water_balance.py"
+NURSERY_SCRIPT = PROJECT_ROOT / "src" / "nursery.py"
 REFERENCE_ET_SCRIPT = PROJECT_ROOT / "src" / "reference_et.py"
 EVAPORATIVE_COOLING_SCRIPT = PROJECT_ROOT / "src" / "evaporative_cooling.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
@@ -898,6 +899,14 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         plants_yr = area * plants_m2 * 365 / (cycle * cuts) if cycle and cuts else None
     else:
         plants_yr = None
+    # Seedling nursery (src/nursery.py): days before transplant and tray area; bed cycles are unchanged.
+    cuts = species_value(plant, "harvests_per_planting", case, build, "plant")
+    nursery = load_module(NURSERY_SCRIPT, "nursery").plan(
+        species_value(plant, "sow_to_transplant_days", case, build, "plant"),
+        species_value(plant, "cycle_days", case, build, "plant"), cuts, plants_yr,
+        area * plants_m2 if plants_m2 is not None else None,
+        species_value(plant, "nursery_cell_density_per_m2", case, build, "plant"))
+    gaps.update(nursery.pop("gaps"))
 
     return {
         "grow_area_m2": area,
@@ -924,6 +933,7 @@ def size_system(catalog: Catalog, build: dict, case: str, gaps: set, site: dict 
         "plant_kg_yr": area * yld if yld else None,
         "plant_yield_basis": yield_basis if yld else None,
         "plants_started_per_yr": plants_yr,
+        "nursery": nursery,
         "system_type": build.get("system_type", "aquaponic"),
         "hydroponic_yield_ratio": hydro["yield_ratio"] if hydro else None,
         "hydroponic_n_need_g_per_kg_fresh": hydro["n_need"] if hydro else None,
