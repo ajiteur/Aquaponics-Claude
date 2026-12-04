@@ -32,6 +32,28 @@ Run: `run.py configure_basil_dwc_karnataka` on main after PR #104, mid case. Res
 - **Pad water would be large.** Our psychrometric arithmetic (8 cfm/ft², 85 % pad efficiency, GKVK Tmax and afternoon RH) gives 0.34-0.65 L per m² per running hour. For the 234 m² structure that is 80-150 L per hour, against 674 L/day for the whole unit today. The same method gives about 1 L/m²/h for Tucson, inside Sabeh's measured 0.5-1.4.
 - **A shade net instead would cost about Rs 0.3-0.8/kg** (Rs 14-40/m², 5-year life). Proposed in [[Project/Approvals/Approval Batch 032|Approval Batch 032]] C1-C4; not built.
 
+## 2026-12-04: Lettuce prices in the break-even view (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/lettuce #species/tilapia #market/india #market/netherlands
+
+Lettuce now has sale prices in the break-even view ([[Project/Approvals/Approval Batch 034|Approval Batch 034]] B5-B7). India: B2B iceberg ₹25-81/kg (base case) and specialty growers ₹80-180/kg (upside). Netherlands: Rungis wholesaler price €0.78-0.91/head excl. BTW, the selling price of a wholesaler, so a grower gets less. The view turns the per-head price into a price per kg with the build's plants started and kg grown per year: every plant started is sold as one head. Lighter heads may not reach category I, so this flatters the Dutch margin. Lettuce, 100 m². Not counted: transport, own labour, land, packaging.
+
+| Market | Unit | Cost per kg (low / mid / high) | Margin per kg, base (worst / mid / best) | Score | Upside score |
+|---|---|---|---|---|---|
+| Karnataka | coupled, bulk fish sold | ₹40 / 70 / 165 | −99 / 23 / 83 | depends | breaks even in every case |
+| | decoupled, bulk fish sold | ₹29 / 61 / 163 | −100 / 25 / 79 | depends | breaks even in every case |
+| | no fish | ₹12 / 25 / 63 | −38 / 28 / 70 | depends | breaks even in every case |
+| Netherlands | coupled, no fish price | €4.6 / 8.3 / 19.6 | −10.1 / −3.2 / −0.9 | needs a fish price | — |
+| | decoupled, no fish price | €3.0 / 6.9 / 18.5 | −9.6 / −2.7 / −0.6 | needs a fish price | — |
+| | no fish | €1.8 / 4.0 / 10.4 | −1.5 / 0.2 / 0.6 | depends | — |
+
+- **Karnataka lettuce at the iceberg B2B price pays in the mid case** in every unit type. The wide cost range comes from the two yield regimes (23.6-71.2 kg/m²/yr).
+- **At the specialty price every Karnataka unit pays in every case.** The upside for coupled and decoupled also uses live fish sale.
+- **In Karnataka, tilapia must fetch about ₹118-120/kg (mid case) at the lowest lettuce price** for the fish units to break even. That is inside the bulk band.
+- **Dutch lettuce with fish does not pay without a fish price.** Tilapia would need about €7-10/kg (mid case). The no-fish unit is near break-even (€0.2/kg mid).
+
+Meaning: lettuce can be a second base crop in Karnataka. In the Netherlands it pays only near break-even, and only without fish.
+
 ## 2026-12-04: Tilapia sales channels in the break-even view (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #species/basil #species/tilapia #market/india
