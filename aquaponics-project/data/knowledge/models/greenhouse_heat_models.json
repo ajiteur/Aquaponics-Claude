@@ -153,6 +153,20 @@
           13.2,
           9.6,
           8.9
+        ],
+        "rh_afternoon_pct": [
+          45,
+          39,
+          34,
+          35,
+          41,
+          52,
+          56,
+          58,
+          57,
+          57,
+          57,
+          52
         ]
       },
       "annual": {
@@ -198,6 +212,31 @@
             ]
           }
         }
+      },
+      "elevation_m": 920,
+      "afternoon_rh_and_elevation": {
+        "rh_afternoon_pct": "GKVK, UAS Bangalore monthly normals 1976-2022: the lower of the two daily RH readings ('I Hr'/'II Hr', hours not labelled), taken as the afternoon one. GKVK is about 12 km north of the IMD city station; its Tmax normals are within about 1 C of IMD's.",
+        "elevation_m": "Bengaluru average elevation 920 m, the site input approved for scenario use in Batch 013 (oxygen balance).",
+        "source": "https://uasbangalore.edu.in/images/Agrometerology/pdf/gkvk-monthly-weather-normals-1972-2020.pdf",
+        "source_metadata": {
+          "source_tier": "tier_1",
+          "source_type": "university_weather_station_normals"
+        },
+        "review_metadata": {
+          "source_gate": "trusted",
+          "source_gate_reason": "University agrometeorology station normals.",
+          "confidence": "medium",
+          "confidence_reason": "Long record (about 46 years); reading hours not labelled; a different station from the IMD Tmax/Tmin.",
+          "corroboration": {
+            "status": "single_source",
+            "source_ids": [
+              "uas_gkvk_normals_1972_2022"
+            ]
+          }
+        },
+        "status": "candidate",
+        "approval_batch": "batch_032",
+        "used_by": "fan-pad pad water (src/evaporative_cooling.py, configurator cooling_l)"
       }
     },
     {
