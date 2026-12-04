@@ -1,6 +1,6 @@
 # Approval Batch 035
 
-Status: open. Opened 2026-12-04 in the thread "Add coriander and common carp". Ajit chose coriander and common carp as the third crop and second fish (2026-12-04). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates; approve sourced and labelled values for scenario use only. Results are scenario estimates, not validated. Costs leave out transport, own labour, land and packaging.
+Status: approved as recommended by Ajit on 2026-12-04 ("merged and approve 035", project chat 18:36 Europe/Amsterdam). Opened 2026-12-04 in the thread "Add coriander and common carp". Ajit chose coriander and common carp as the third crop and second fish (2026-12-04). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates; approve sourced and labelled values for scenario use only. Results are scenario estimates, not validated. Costs leave out transport, own labour, land and packaging.
 
 Evidence: `data/knowledge/atomic_facts/common_carp_facts.json`, `data/knowledge/atomic_facts/coriander_facts.json`. Sizing: `data/catalog/species_sizing_v0.json`. Prices: `data/catalog/components_v0.json` (running inputs with `approval_batch` "Approval Batch 035"). Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-04 entry "Coriander and common carp added through data").
 
@@ -48,10 +48,10 @@ Evidence: `data/knowledge/atomic_facts/common_carp_facts.json`, `data/knowledge/
 
 | # | Item | Value | Recommendation |
 |---|---|---|---|
-| C1 | India carp sale price, bulk farm gate (base case) | Rs 80-140/kg | **Approve for scenario use** |
+| C1 | India carp sale price, bulk farm gate (base case) | Rs 80-140/kg | **Approve for scenario use, low confidence** |
 | C2 | India carp fingerlings | Rs 1-4 each | **Approve for scenario use** |
 | C3 | India coriander mandi price | Rs 13-116/kg (the yearly swing) | **Approve for scenario use, low confidence** |
-| C4 | Coriander seed per 15-seed cell | Rs 0.016-0.059 (India); €0.024-0.107 excl. VAT (NL) | **Approve for scenario use** |
+| C4 | Coriander seed per 15-seed cell | Rs 0.016-0.059 (India); €0.024-0.107 excl. VAT (NL) | **Approve for scenario use, low confidence** |
 | C5 | Netherlands carp price and fingerlings | none found | **Keep as gaps.** Hungarian €5.06/kg is a reference only. |
 | C6 | Netherlands coriander price per kg | none (Rungis is per bunch, weight unknown) | **Keep as a gap.** Next: a bunch weight or a Dutch price per kg. |
 

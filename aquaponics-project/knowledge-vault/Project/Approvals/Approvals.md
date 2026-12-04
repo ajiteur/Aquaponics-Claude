@@ -42,7 +42,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 034|Approval Batch 034]]: approved as recommended by Ajit on 2026-12-04, price drivers: tilapia, basil and lettuce prices by channel, what sets and changes prices (PRC_0001-0021)
 - [[Project/Approvals/Approval Batches 032 and 034 (one reply)|Approval Batches 032 and 034 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-04
 
-- [[Project/Approvals/Approval Batch 035|Approval Batch 035]]: open, coriander and common carp as the third crop and second fish: truths, sizing, prices (CARP_0001-0011, CORI_0001-0009)
+- [[Project/Approvals/Approval Batch 035|Approval Batch 035]]: approved as recommended by Ajit on 2026-12-04, coriander and common carp as the third crop and second fish: truths, sizing, prices (CARP_0001-0011, CORI_0001-0009)
 
 ## Related Notes
 

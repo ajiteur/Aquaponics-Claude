@@ -26,7 +26,7 @@ Ajit chose coriander and common carp as the third crop and second fish (2026-12-
 | Coriander + tilapia | 175 | −213 / −18 / 121 (pending coriander price) |
 | Coriander + carp | 199 | −234 / −39 / 95 (pending prices) |
 
-"Pending" rows use the Batch 035 candidate prices in a preview run; the committed view shows them as price gaps until Ajit approves.
+"Pending" rows use the Batch 035 candidate prices in a preview run; the committed view shows them as price gaps until Ajit approves. Update 2026-12-04: Ajit approved Batch 035, and the committed view now gives the same "pending" numbers.
 
 - **Carp costs more per kg than tilapia** in the same unit (basil +₹20/kg). Carp produce about 44-50 kg per m³ of tank a year against tilapia's 160, so the tanks are 3.4 times larger. The pump flow follows tank volume (fixed retention time), so pump electricity rises by about ₹47,000 a year. Cheaper fingerlings (₹1-4) save only about ₹13,000.
 - **Carp sells for ₹80-140/kg in bulk** against tilapia's ₹60-154. With basil, carp must fetch about ₹92/kg (low basil price) for the coupled unit to cover cost, inside the band.

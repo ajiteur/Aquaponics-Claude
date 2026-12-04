@@ -16,10 +16,10 @@ Where the 333 truths sit, so you can see which areas are growing and which are t
 | [[Truths/Nitrogen Cycle/Nitrogen Cycle\|Nitrogen Cycle]] | 45 | 64 | 32 | 24 |
 | [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 36 | 47 | 27 | 12 |
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 22 | 64 | 22 | 22 |
-| [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 50 | 71 | 26 | 14 |
-| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 49 | 74 | 26 | 35 |
+| [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 50 | 71 | 30 | 14 |
+| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 49 | 74 | 29 | 35 |
 | [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 41 | 56 | 22 | 23 |
-| [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 45 | 55 | 14 | 17 |
+| [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 45 | 55 | 15 | 17 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 19 | 33 | 9 | 17 |
 | [[Truths/Published Systems/Published Systems\|Published Systems]] | 10 | 14 | 5 | 2 |
 | [[Truths/System Basics/System Basics\|System Basics]] | 16 | 34 | 19 | 6 |
@@ -54,12 +54,12 @@ Where the 333 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Validation Datasets\|Validation Datasets]] | Published Systems | 9 | 3 |
 | [[Concepts/Basil Yield and Harvest\|Basil Yield and Harvest]] | Plants and Light | 10 | 6 |
 | [[Concepts/Plant Nitrogen Uptake\|Plant Nitrogen Uptake]] | Nitrogen Cycle | 10 | 1 |
-| [[Concepts/Fish Production per Tank Volume\|Fish Production per Tank Volume]] | Fish Growth and Feed | 11 | 3 |
+| [[Concepts/Fish Production per Tank Volume\|Fish Production per Tank Volume]] | Fish Growth and Feed | 11 | 5 |
 | [[Concepts/Lettuce in Warm Water\|Lettuce in Warm Water]] | Plants and Light | 11 | 4 |
 | [[Concepts/Water Temperature Control and Measurement\|Water Temperature Control and Measurement]] | Oxygen and Water Quality | 11 | 2 |
 | [[Concepts/pH Operating Range\|pH Operating Range]] | pH and Alkalinity | 12 | 3 |
-| [[Concepts/Planting Density\|Planting Density]] | Plants and Light | 13 | 7 |
-| [[Concepts/Feed Conversion (FCR)\|Feed Conversion (FCR)]] | Fish Growth and Feed | 14 | 6 |
+| [[Concepts/Planting Density\|Planting Density]] | Plants and Light | 13 | 10 |
+| [[Concepts/Feed Conversion (FCR)\|Feed Conversion (FCR)]] | Fish Growth and Feed | 14 | 8 |
 | [[Concepts/Dissolved Oxygen Needs\|Dissolved Oxygen Needs]] | Oxygen and Water Quality | 15 | 6 |
 | [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 16 | 5 |
 | [[Concepts/Ammonia Toxicity (NH3 and TAN)\|Ammonia Toxicity (NH3 and TAN)]] | Nitrogen Cycle | 17 | 12 |
@@ -69,7 +69,7 @@ Where the 333 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Nitrification Rate and Biofilter Sizing\|Nitrification Rate and Biofilter Sizing]] | Nitrogen Cycle | 18 | 8 |
 | [[Concepts/Growing Methods Compared\|Growing Methods Compared]] | System Basics | 26 | 15 |
 | [[Concepts/Water Use per kg\|Water Use per kg]] | System Basics | 26 | 11 |
-| [[Concepts/Market Prices\|Market Prices]] | Costs and Economics | 33 | 7 |
+| [[Concepts/Market Prices\|Market Prices]] | Costs and Economics | 33 | 8 |
 
 ## Species and markets
 

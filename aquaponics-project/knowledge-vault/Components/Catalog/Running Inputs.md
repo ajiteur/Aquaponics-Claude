@@ -9,7 +9,7 @@ estimates only where the approval column says so. Missing values show as "not re
 |---|---|---|---|---|---|---|---|
 | `basil_seed_price_each` | netherlands | 0.00052 to 0.00192 EUR/seed | excl. VAT/GST (21%) | tier_3 | low | single_source | pending_batch_002 |
 | `calcium_nitrate_price_per_kg` | netherlands | 1.24 EUR/kg | incl. VAT/GST (21%) | tier_3 | low | single_source | approved_for_scenario_use (Ajit, 2026-12-03) |
-| `coriander_seed_price_each` | netherlands | 0.0236 to 0.107 EUR/cell of 15 seeds | excl. VAT/GST (21%) | tier_3 | low | single_source | pending_batch_035 |
+| `coriander_seed_price_each` | netherlands | 0.0236 to 0.107 EUR/cell of 15 seeds | excl. VAT/GST (21%) | tier_3 | low | single_source | approved_for_scenario_use (Ajit, 2026-12-04) |
 | `fingerling_price_each` | netherlands | 0.5 to 1.50 EUR/fish | basis not stated | tier_3 | low | single_source | pending_batch_004 |
 | `fish_feed_price_per_kg` | netherlands | 2.92 to 3.67 EUR/kg | basis not stated (21%) | tier_3 | low | single_source | not recorded |
 | `gas_heat_kwh_per_m3` | netherlands | 8.63 to 8.79 kWh heat delivered per m3 natural gas burned in a boiler | not recorded | tier_2 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-11-26) |
@@ -22,10 +22,10 @@ estimates only where the approval column says so. Missing values show as "not re
 | `water_price_per_m3` | netherlands | 1.34 to 1.82 EUR/m3 | incl. VAT/GST (9%) | tier_1 | medium | corroborated | not recorded |
 | `basil_seed_price_each` | india | 0.099 INR/seed | incl. VAT/GST | tier_3 | low | single_source | pending_batch_004 |
 | `calcium_nitrate_price_per_kg` | india | 30 to 58 INR/kg | basis not stated (5%) | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-03) |
-| `common_carp_fingerling_price_each` | india | 1 to 4 INR/fish | basis not stated | tier_1 | medium | single_source | pending_batch_035 |
-| `common_carp_sale_price_per_kg` | india | 80 to 140 INR/kg | excl. VAT/GST (0%) | tier_1 + tier_3 | low | corroborated | pending_batch_035 |
-| `coriander_seed_price_each` | india | 0.0157 to 0.0585 INR/cell of 15 seeds | basis not stated | tier_3 | low | corroborated | pending_batch_035 |
-| `coriander_wholesale_price_per_kg` | india | 13 to 116 INR/kg | excl. VAT/GST (0%) | tier_3 | low | corroborated | pending_batch_035 |
+| `common_carp_fingerling_price_each` | india | 1 to 4 INR/fish | basis not stated | tier_1 | medium | single_source | approved_for_scenario_use (Ajit, 2026-12-04) |
+| `common_carp_sale_price_per_kg` | india | 80 to 140 INR/kg | excl. VAT/GST (0%) | tier_1 + tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
+| `coriander_seed_price_each` | india | 0.0157 to 0.0585 INR/cell of 15 seeds | basis not stated | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
+| `coriander_wholesale_price_per_kg` | india | 13 to 116 INR/kg | excl. VAT/GST (0%) | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
 | `fingerling_price_each` | india | 4 INR/fish | basis not stated | tier_1 | medium | corroborated | not recorded |
 | `fish_feed_price_per_kg` | india | 45 to 47 INR/kg | basis not stated | tier_3 | low | conflicting | not recorded |
 | `lettuce_wholesale_price_per_kg` | india | 25 to 81 INR/kg | excl. VAT/GST (0%) | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
