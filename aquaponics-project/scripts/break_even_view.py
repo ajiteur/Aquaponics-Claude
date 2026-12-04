@@ -108,6 +108,7 @@ def resolve_price(spec: dict, region: str | None, catalog: dict, locations: dict
     out = {
         "low": float(value["low"]), "high": float(value["high"]), "ref": ref,
         "channel": item.get("channel"), "product_form": item.get("product_form"),
+        "per": "head" if str(item.get("unit", "")).endswith("/head") else "kg",
         "source": item.get("source") or item.get("price_basis") or ", ".join(item.get("source_ids", [])),
         "confidence": item.get("confidence"),
         "approval": (item.get("approval") or {}).get("scope"),
@@ -180,6 +181,7 @@ def row_for(unit: str, res: dict, plant_price: dict, fish_price: dict,
         cost, s = k["annual_cost_counted"], k["sizing"]
         plant_kg, fish_kg = s.get("plant_kg_yr"), (s.get("fish_kg_yr") or 0) if unit != "no_fish" else 0
         cpk = k["cost_per_kg_plant"]
+        pk = per_kg(pb, k)
         net = {e: r((cost - fish_kg * fb[e]) / plant_kg, 2) if fb and plant_kg and cost is not None else None
                for e in ("low", "high")}
         cases[case] = {
@@ -189,12 +191,13 @@ def row_for(unit: str, res: dict, plant_price: dict, fish_price: dict,
             "cost_per_kg_plant_excl_vat": r(res["tax_views"]["excl_vat"]["cost_per_kg_plant"][case], 2),
             "break_even_plant_price": r(cpk, 2),
             "break_even_plant_price_with_fish_sold": net,
-            "margin_per_kg_plant": {e: r(margin(pb[e], cost, plant_kg, 0, None), 2) if pb else None
+            "plant_price_per_kg": {e: r(pk[e], 2) for e in ("low", "high")} if pk else None,
+            "margin_per_kg_plant": {e: r(margin(pk[e], cost, plant_kg, 0, None), 2) if pk else None
                                     for e in ("low", "high")},
             "margin_per_kg_plant_with_fish_sold": {
-                e: r(margin(pb[e], cost, plant_kg, fish_kg, fb[e]), 2) if pb and fb else None for e in ("low", "high")},
+                e: r(margin(pk[e], cost, plant_kg, fish_kg, fb[e]), 2) if pk and fb else None for e in ("low", "high")},
             "break_even_fish_price": {
-                f"plant_price_{e}": r(break_even_fish(cost, plant_kg, fish_kg, pb[e] if pb else None), 1)
+                f"plant_price_{e}": r(break_even_fish(cost, plant_kg, fish_kg, pk[e] if pk else None), 1)
                 for e in ("low", "high")} if unit != "no_fish" else None,
         }
     worst, middle, best, verdict = scored(unit, c, pb, fb)
@@ -225,12 +228,26 @@ def scored(unit: str, c: dict, pb: dict | None, fb: dict | None) -> tuple:
     Worst = high cost at the low prices; best = low cost at the high prices; mid = mid case at mid prices."""
     def m(case: str, e: str | None) -> float | None:
         k = c[case]
-        price = (mid(pb) if e is None else pb[e]) if pb else None
+        pk = per_kg(pb, k)
+        price = (mid(pk) if e is None else pk[e]) if pk else None
         fish = (mid(fb) if e is None else fb[e]) if fb else None
         fish_kg = (k["sizing"].get("fish_kg_yr") or 0) if unit != "no_fish" else 0
         return r(margin(price, k["annual_cost_counted"], k["sizing"].get("plant_kg_yr"), fish_kg, fish), 2)
     worst, middle, best = m("high_cost", "low"), m("mid", None), m("low_cost", "high")
     return worst, middle, best, score(worst, best, fish_missing=unit != "no_fish" and fb is None)
+
+
+def per_kg(p: dict | None, case: dict) -> dict | None:
+    """The plant price per kg for one cost case. A price per head becomes per kg with the build's own
+    plants started per year and plant kg per year: every plant started is sold as one head (the same
+    assumption as the yield anchor). Lighter heads (a light-limited year) may not reach the grade the
+    price is for, so a per-head price flatters the margin."""
+    if not p or p.get("per") != "head":
+        return p
+    heads, kg = case["sizing"].get("plants_started_per_yr"), case["sizing"].get("plant_kg_yr")
+    if not heads or not kg:
+        return None
+    return {"low": p["low"] * heads / kg, "high": p["high"] * heads / kg}
 
 
 def upside_spec(spec: dict) -> dict | None:
@@ -300,7 +317,7 @@ def band_text(p: dict, cur: str) -> str:
     if "gap" in p:
         return f"GAP: {p['gap']}"
     channel = f"{p['channel']}: " if p.get("channel") else ""
-    return (f"{channel}{cur} {p['low']:g}-{p['high']:g}/kg (confidence {p.get('confidence') or 'not recorded'}; "
+    return (f"{channel}{cur} {p['low']:g}-{p['high']:g}/{p.get('per', 'kg')} (confidence {p.get('confidence') or 'not recorded'}; "
             f"VAT/GST basis {p['vat_basis']})")
 
 

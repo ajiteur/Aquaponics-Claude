@@ -97,6 +97,24 @@ class ChannelTests(unittest.TestCase):
             self.assertEqual(cat.running[("fish_sale_price_per_kg", "a")]["channel"], "bulk")
 
 
+class PerHeadTests(unittest.TestCase):
+    def test_price_per_head_becomes_per_kg_with_the_builds_heads(self):
+        case = {"sizing": {"plants_started_per_yr": 1000, "plant_kg_yr": 200}}
+        self.assertEqual(bev.per_kg({"low": 1.0, "high": 2.0, "per": "head"}, case), {"low": 5.0, "high": 10.0})
+
+    def test_price_per_kg_is_unchanged(self):
+        p = {"low": 1.0, "high": 2.0, "per": "kg"}
+        self.assertIs(bev.per_kg(p, {"sizing": {}}), p)
+
+    def test_per_head_without_a_head_count_is_no_price(self):
+        self.assertIsNone(bev.per_kg({"low": 1.0, "high": 2.0, "per": "head"}, {"sizing": {"plant_kg_yr": 200}}))
+
+    def test_unit_per_head_is_read_from_canon(self):
+        locations = {"here": {"x": dict(price_item(), unit="EUR/head")}}
+        p = bev.resolve_price({"ref": "locations.here.x"}, "r", {}, locations, {}, "here")
+        self.assertEqual(p["per"], "head")
+
+
 class MathTests(unittest.TestCase):
     def test_margin_and_fish_credit(self):
         # cost 1000, 100 kg plant, 50 kg fish: cost/kg 10; fish at 4 -> net 8.

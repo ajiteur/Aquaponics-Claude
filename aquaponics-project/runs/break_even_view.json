@@ -16,7 +16,9 @@
         },
         "prices": {
           "basil": {"ref": "locations.karnataka.basil_wholesale_price_per_kg"},
-          "lettuce": {"gap": "No sourced India lettuce price, national or state (data/scenarios/unit_configuration_candidates_v0.json, price_gap_note)."},
+          "lettuce": {"ref": "catalog.running_inputs.lettuce_wholesale_price_per_kg", "region": "india",
+                      "channel": "b2b_wholesale", "upside": {"channel": "specialty_b2b"},
+                      "_channel": "Approval Batch 034 B6 (iceberg B2B, base case) and B7 (specialty growers, upside case)."},
           "tilapia": {"ref": "catalog.running_inputs.tilapia_sale_price_per_kg", "region": "india",
                       "channel": "farm_gate_bulk", "upside": {"channel": "live_direct"},
                       "_channel": "Approval Batch 034 D1: bulk farm-gate is the base case; live direct sale is the upside case."}
@@ -34,7 +36,9 @@
         },
         "prices": {
           "basil": {"ref": "locations.netherlands.basil_wholesale_price_per_kg"},
-          "lettuce": {"gap": "Only a Belgian auction price per head (EUR 0.188-0.724, unit not printed, pending approval) exists; no price per kg and no head mass in canon."},
+          "lettuce": {"ref": "catalog.running_inputs.lettuce_wholesale_price_per_head", "region": "netherlands",
+                      "channel": "wholesaler_selling",
+                      "_channel": "Approval Batch 034 B5: Rungis wholesaler selling price per head, excl. BTW; a grower gets less. Converted to per kg with the build's plants started and kg per year (every plant sold as one head)."},
           "tilapia": {"gap": "No Dutch farm-gate tilapia price (UQ-024)."}
         }
       }
