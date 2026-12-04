@@ -1,6 +1,5 @@
 from pathlib import Path
 import json
-import subprocess
 import sys
 from datetime import datetime, UTC
 
@@ -10,6 +9,7 @@ import nitrate_sinks
 import nitrification_model
 import ph_buffer
 import ph_swing
+import simulate_overlap_score
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
@@ -51,33 +51,13 @@ def run_overlap_score(
     mode: str,
     ph_context: str = "hydroponic",
 ) -> dict:
-    cmd = [
-        sys.executable,
-        "src/simulate_overlap_score.py",
-        fish_name,
-        plant_name,
-        str(pH),
-        str(water_temp_c),
-        str(air_temp_c),
-        str(do_mg_l),
-        str(nh3_mg_l),
-        mode,
-        ph_context,
-    ]
-
-    result = subprocess.run(
-        cmd,
-        cwd=PROJECT_ROOT,
-        capture_output=True,
-        text=True,
+    # In process (it used to run src/simulate_overlap_score.py as a subprocess). Numbers go in as floats
+    # and the result goes through JSON, as with the subprocess, so the output is unchanged.
+    result = simulate_overlap_score.assess(
+        fish_name, plant_name, float(pH), float(water_temp_c), float(air_temp_c), float(do_mg_l),
+        float(nh3_mg_l), mode, ph_context,
     )
-
-    if result.returncode != 0:
-        raise RuntimeError(
-            f"simulate_overlap_score failed\n\nSTDOUT:\n{result.stdout}\n\nSTDERR:\n{result.stderr}"
-        )
-
-    return json.loads(result.stdout)
+    return json.loads(json.dumps(result))
 
 
 def shoot_n_uptake_g_day(plant_profile: dict, fresh_gain_g_per_plant: float | None, plant_count: int) -> float | None:
@@ -290,17 +270,11 @@ def update_harvestable_mass(
     return event
 
 
-def main():
-    scenario_path = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_SCENARIO
+def step_day(scenario: dict) -> dict:
+    """Advance the scenario one day in memory and return the overlap assessment.
 
-    if not scenario_path.is_absolute():
-        scenario_path = PROJECT_ROOT / scenario_path
-
-    if not scenario_path.exists():
-        raise FileNotFoundError(f"Scenario not found: {scenario_path}")
-
-    scenario = load_json(scenario_path)
-
+    No subprocess and no file writes, so the browser game (Pyodide) runs the same step.
+    main() wraps it and writes the next-day scenario file and the day log."""
     water = scenario["water_state"]
     fish_batch = scenario["fish_batch"]
     plant_crop = scenario["plant_crop"]
@@ -695,6 +669,22 @@ def main():
     }
 
     scenario["updated_at_utc"] = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    return overlap
+
+
+def main():
+    scenario_path = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_SCENARIO
+
+    if not scenario_path.is_absolute():
+        scenario_path = PROJECT_ROOT / scenario_path
+
+    if not scenario_path.exists():
+        raise FileNotFoundError(f"Scenario not found: {scenario_path}")
+
+    scenario = load_json(scenario_path)
+
+    overlap = step_day(scenario)
 
     timestamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     updated_scenario_path = scenario_path.parent / f"{scenario_path.stem}_day_{scenario['time']['day']}.json"

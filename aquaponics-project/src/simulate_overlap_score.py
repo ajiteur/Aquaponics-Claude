@@ -326,6 +326,15 @@ def main():
     unionized_nh3_mg_l = float(sys.argv[7]) if len(sys.argv) > 7 else 0.05
     mode_name = sys.argv[8] if len(sys.argv) > 8 else "robust_compromise_mode"
     ph_context = sys.argv[9] if len(sys.argv) > 9 else "hydroponic"
+    output = assess(fish_name, plant_name, pH, water_temp_c, air_temp_c, do_mg_l, unionized_nh3_mg_l,
+                    mode_name, ph_context)
+    print(json.dumps(output, indent=2))
+
+
+def assess(fish_name: str, plant_name: str, pH: float, water_temp_c: float, air_temp_c: float, do_mg_l: float,
+           unionized_nh3_mg_l: float = 0.05, mode_name: str = "robust_compromise_mode",
+           ph_context: str = "hydroponic") -> dict:
+    """The overlap assessment as a dict (main() prints it). simulate_day.py calls this in process."""
     if ph_context not in PH_CONTEXTS:
         raise ValueError(f"Unknown pH context: {ph_context}")
 
@@ -394,8 +403,7 @@ def main():
         "balance_score": balance_score,
         "overall_system_score": overall_system_score
     }
-
-    print(json.dumps(output, indent=2))
+    return output
 
 
 if __name__ == "__main__":
