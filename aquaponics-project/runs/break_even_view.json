@@ -1,0 +1,41 @@
+{
+  "label": "Break-even view: does the base unit cover its counted cost? Basil and lettuce, with tilapia, per unit type and test market",
+  "_how_to_edit": "Each market lists one configurator build per crop (edit those builds, not this file). Prices are references to canon, not copies: when a price is added or changed in canon, this view picks it up. To add a price, point 'ref' at it. A price with no canon entry stays a gap with a reason; never type a number here. Unit types: coupled (the build), decoupled (system_type decoupled plus decoupled_patch), no_fish (system_type hydroponic_no_fish).",
+  "break_even_view": {
+    "unit_types": ["coupled", "decoupled", "no_fish"],
+    "markets": {
+      "karnataka": {
+        "label": "Karnataka (India)",
+        "builds": {
+          "basil": "runs/configure_basil_dwc_karnataka.json",
+          "lettuce": "runs/configure_lettuce_dwc_karnataka.json"
+        },
+        "decoupled_patch": {
+          "components": {"biofilter": "biofilter_mbbr_media_in"},
+          "_components": "Design choice, as in runs/decoupled_basil_karnataka.json: the fish RAS needs its own biofilter once the raft leaves the fish loop."
+        },
+        "prices": {
+          "basil": {"ref": "locations.karnataka.basil_wholesale_price_per_kg"},
+          "lettuce": {"gap": "No sourced India lettuce price, national or state (data/scenarios/unit_configuration_candidates_v0.json, price_gap_note)."},
+          "tilapia": {"ref": "catalog.running_inputs.tilapia_sale_price_per_kg", "region": "india"}
+        }
+      },
+      "netherlands": {
+        "label": "Netherlands",
+        "builds": {
+          "basil": "runs/configure_basil_dwc_nl.json",
+          "lettuce": "runs/configure_lettuce_dwc_nl.json"
+        },
+        "decoupled_patch": {
+          "components": {"biofilter": "biofilter_k1_media_nl"},
+          "_components": "Design choice, as in runs/decoupled_basil_nl.json."
+        },
+        "prices": {
+          "basil": {"ref": "locations.netherlands.basil_wholesale_price_per_kg"},
+          "lettuce": {"gap": "Only a Belgian auction price per head (EUR 0.188-0.724, unit not printed, pending approval) exists; no price per kg and no head mass in canon."},
+          "tilapia": {"gap": "No Dutch farm-gate tilapia price (UQ-024)."}
+        }
+      }
+    }
+  }
+}

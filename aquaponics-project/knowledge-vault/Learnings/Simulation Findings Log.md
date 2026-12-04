@@ -32,6 +32,30 @@ Run: `run.py configure_basil_dwc_karnataka` on main after PR #104, mid case. Res
 - **Pad water would be large.** Our psychrometric arithmetic (8 cfm/ft², 85 % pad efficiency, GKVK Tmax and afternoon RH) gives 0.34-0.65 L per m² per running hour. For the 234 m² structure that is 80-150 L per hour, against 674 L/day for the whole unit today. The same method gives about 1 L/m²/h for Tucson, inside Sabeh's measured 0.5-1.4.
 - **A shade net instead would cost about Rs 0.3-0.8/kg** (Rs 14-40/m², 5-year life). Proposed in [[Project/Approvals/Approval Batch 032|Approval Batch 032]] C1-C4; not built.
 
+## 2026-12-04: Break-even view of the base unit (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands
+
+A new view sets the counted cost per kg of plant against the sale prices in canon, for each test market, crop and unit type (`scripts/break_even_view.py`, `run.bat break_even_view`). It is the "score" panel on the farm snapshot dashboard. Margin = plant price − cost per kg; with fish sold, the fish sales are set against the cost. Worst = high-cost case at the low prices; best = low-cost case at the high prices. Not counted: transport, own labour, land, packaging.
+
+| Market, crop | Unit | Cost per kg plant (low / mid / high) | Margin per kg (worst / mid / best) | Score |
+|---|---|---|---|---|
+| Karnataka basil (₹100-250) | coupled, tilapia sold at ₹100-250 | ₹132 / 160 / 194 | −25 / 143 / 312 | depends |
+| | decoupled, tilapia sold | ₹96 / 140 / 194 | −30 / 140 / 281 | depends |
+| | no fish | ₹46 / 71 / 100 | −0.3 / 104 / 204 | depends |
+| Netherlands basil (€7-9) | coupled, no fish price | €22.8 / 36.0 / 59.8 | −52.8 / −28.0 / −13.8 | needs a fish price |
+| | decoupled, no fish price | €14.9 / 30.0 / 56.3 | −49.3 / −22.0 / −5.9 | needs a fish price |
+| | no fish | €9.5 / 19.0 / 35.1 | −28.1 / −11.0 / −0.5 | does not break even |
+| Lettuce, both markets | all | KA ₹16-192, NL €1.8-19.6 | — | price gap |
+
+- **Karnataka basil pays in the mid case in every unit type.** It fails only when the high-cost case meets the low price (₹100).
+- **In Karnataka, tilapia must fetch about ₹82/kg (coupled) or ₹67/kg (decoupled), mid case, at basil ₹100.** At basil ₹250 the plants alone cover the cost. The tilapia price is low confidence (Tier 3 listings, UQ-024).
+- **The Netherlands does not pay on basil at €7-9.** Even the no-fish unit misses at the best end (−€0.5/kg). Tilapia would need about €18-20/kg (mid) for the coupled or decoupled unit to break even. There is no Dutch tilapia price.
+- **Lettuce has no usable price per kg in either market.** India has none; the NL price is per head (Belgian auction, pending approval), and canon has no head mass to convert it.
+- **No sale price records its VAT/GST basis.** Costs show with and without VAT; prices show as listed.
+
+Meaning: the base unit can break even in Karnataka at mid prices; the Netherlands needs a higher-value channel, a fish price or lower cost. The next price research (tilapia farm-gate, lettuce per kg, VAT basis) moves the score most.
+
 ## 2026-12-03: Base dose rule replaces the 30 mg/L/day cap (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands
