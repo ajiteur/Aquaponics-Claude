@@ -4,6 +4,21 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Seedling nursery stage (scenario estimate, not validated)
+
+Tags: #topic/plants-light #species/basil #species/lettuce #species/coriander #market/india
+
+Ajit asked how long seedlings take to be ready for the beds, and how to measure it. The crop models started on transplant day. A nursery stage now sits before it (`src/nursery.py`, values in [[Project/Approvals/Approval Batch 038|Approval Batch 038]]). Procedure: [[Project/Seedling Nursery Guide|Seedling Nursery Guide]].
+
+- **Days from sowing to transplant:** basil 14-21, lettuce 11-21, coriander 11-19. Seedling light explains most of the lettuce spread (Cornell: 11 days at full light, about 22 at half).
+- **The nursery does not change yield per year.** It overlaps the bed cycle, so the bed is replanted on harvest day. Seed to first harvest gets longer: basil about 46 days, lettuce 42, coriander 36 (mid).
+- **Seeding straight into the bed would cost bed cycles.** Mid case: lettuce 14.0 to 8.7 cycles a year (-38 %), coriander 17.8 to 10.3 (-42 %), basil 13.0 to 11.3 cuts (-14 %, because one planting gives 4 cuts). This is the value of a nursery.
+- **Nursery tray area is small** for a 100 m² Karnataka raft unit (mid): basil 0.2 m² staggered / 1.1 m² one batch; lettuce 0.9 / 2.2 m²; coriander 3.2 / 5.4 m². Aisles not counted. Lettuce holds 42 % of a bed's plants in the nursery; Alabama Extension's rule of thumb is 50 %.
+- **Basil trade-off:** large cells (32 per tray) gave about twice the plant mass of small cells (162) in Doty 2020, but need 5 times the tray area.
+- **Context splits, not contradictions:** Ball's 4-6 week plug times are for retail plugs; FAO's basil at 4-5 true leaves is older than the raft trial's 2-3.
+- **Gaps:** no sourced transplant height for any of the three crops; no true-leaf count for coriander; the FAO manual was read from a mirror; nursery cost (trays, light, heat mat) and nursery labour are not costed.
+- **Farm game:** a Nursery spot shows when to sow the next tray and the readiness checks for the current one.
+
 ## 2026-12-04: Farm game v1: what play shows (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/fish-growth-feed #topic/components-design #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands

@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (41)
+## Truths (46)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -53,6 +53,11 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of|CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of]] (accepted, approved)
 - [[Truths/Plants and Light/NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent|NITR_0007 Fresh basil shoots grown in a warm greenhouse were about 11 percent]] (provisional)
 - [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;]] (provisional)
+- [[Truths/Plants and Light/NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug|NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug]] (provisional)
+- [[Truths/Plants and Light/NUR_0006 The FAO small-scale aquaponics manual gives for lettuce 'Germination|NUR_0006 The FAO small-scale aquaponics manual gives for lettuce 'Germination]] (provisional)
+- [[Truths/Plants and Light/NUR_0007 Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in|NUR_0007 Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in]] (provisional)
+- [[Truths/Plants and Light/NUR_0008 Ciriello et al. (2023) transplanted six basil types into a floating|NUR_0008 Ciriello et al. (2023) transplanted six basil types into a floating]] (provisional)
+- [[Truths/Plants and Light/NUR_0009 Johnny's Selected Seeds' hydroponic container basil guide says to sow|NUR_0009 Johnny's Selected Seeds' hydroponic container basil guide says to sow]] (provisional)
 - [[Truths/Plants and Light/OPG_0009 Extension advice is not to expose basil to temperatures below about|OPG_0009 Extension advice is not to expose basil to temperatures below about]] (provisional)
 - [[Truths/Plants and Light/OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root|OWQ_0042 Pythium aphanidermatum rots roots severely in hydroponics at root]] (provisional)
 - [[Truths/Plants and Light/OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C|OWQ_0045 Basil growth rose steadily with air temperature from 11 to about 29 C]] (provisional)

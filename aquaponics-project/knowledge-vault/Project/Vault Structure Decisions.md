@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-04: Seedling Nursery concept and a hand-written guide
+
+**What was done:** new concept `seedling-nursery` (Seedling Nursery and Transplant Readiness, home topic Plants and Light) and fact-id prefix `NUR` → Plants and Light, in `src/truth_tags.py`. Truths NUR_0001-0009 in `data/knowledge/atomic_facts/nursery_facts.json`. Hand-written [[Project/Seedling Nursery Guide|Seedling Nursery Guide]] with the days and the checks as a procedure.
+
+**Why:** nine truths answer one question ("when is a seedling ready to transplant, and how do I check it"), which is the concept rule.
+
+**Alternatives rejected:** folding them into Planting Density (that concept is about plants per m² in the bed, not the stage before it); one truth per crop with all values (the sources each cover one or two crops, so atomic truths stay per source).
+
+**Mistakes made:** none found.
+
+**Future suggestions:** link the coriander truths CORI_0001-0003 to this concept when their tags are next reviewed (they give the coriander sowing days). Trigger: the next coriander pass. Add a nursery component (trays, light, heat mat) to the catalog when nursery cost is built.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
+
 ## 2026-12-04: Species tags and hub notes come from the species catalog
 
 **What was done:** `src/truth_tags.py` and `src/export_hubs_to_vault.py` read the species list from `data/catalog/species_sizing_v0.json` (new fields `vault_name` and `tag_keywords`; schema updated). New species `coriander` and `common_carp`, with hub notes `Species/Coriander.md` and `Species/Common Carp.md`. New fact-id prefixes `CARP` (Fish Growth and Feed) and `CORI` (Plants and Light).

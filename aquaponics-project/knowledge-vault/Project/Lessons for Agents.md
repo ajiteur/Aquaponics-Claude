@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Run the vault exporters before the full test run
+
+- **What happened:** the full test run failed in `tests/test_export_hubs_to_vault.py` after new truths were added. The hub notes linked to truth notes that the exporter had not written yet.
+- **Why:** the new truths were tagged, but `src/export_truths_to_vault.py` had not run.
+- **Fix:** after you add truths, run `src/truth_tags.py --fill` and the five exporters (AGENTS.md 6A). Then run the full test suite.
+- **Check:** `python -m unittest tests.test_export_hubs_to_vault` passes.
+
 ## 2026-12-04: Check a new artifact in the real viewer before you call it ready
 
 - **What happened:** the farm game page loaded Pyodide from the web. In Ajit's viewer the engine never started, although the headless test passed.

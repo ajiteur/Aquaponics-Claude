@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (9)
+## Truths (10)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -28,6 +28,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CORI_0003 In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m|CORI_0003 In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m]] (provisional)
 - [[Truths/Plants and Light/CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body|CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body]] (provisional)
 - [[Truths/Plants and Light/CORI_0006 The thousand-seed weight of coriander was 8.72-9.71 g (rising with|CORI_0006 The thousand-seed weight of coriander was 8.72-9.71 g (rising with]] (accepted, approved)
+- [[Truths/Plants and Light/NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug|NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug]] (provisional)
 
 ## Related Notes
 
