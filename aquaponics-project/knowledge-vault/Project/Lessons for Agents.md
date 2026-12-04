@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Check that each new wikilink opens a note
+
+- **What happened:** a new Simulation Findings Log entry linked `[[Project/Approval Batch 034]]`. The note is in `Project/Approvals/`, so the link was broken. A manual check found it before the commit.
+- **Why:** the path was typed by hand. No test reads the links in hand-written notes.
+- **Fix:** after you edit hand-written notes, check that every `[[path]]` in them names an existing `.md` file under `knowledge-vault/`.
+- **Check:** a short script that lists links with no matching file prints nothing.
+
 ## 2026-12-04: Write the current batch number in a new truth's certainty basis
 
 - **What happened:** the water-balance PR (#101, Batch 030) and the climate PR (#104, Batch 031) gave their new truths the certainty basis "(candidate, Batch 029)". The Gatekeeper corrected both labels when it recorded the approvals.
