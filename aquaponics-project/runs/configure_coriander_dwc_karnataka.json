@@ -62,7 +62,7 @@
       "running_overrides": {
         "_examples": "\"basil_seed_price_each\": 1.0, \"water_price_per_m3\": 0, \"electricity_per_kwh\": 6, \"wage_per_hour\": 80"
       },
-      "_coriander": "Coriander build (Approval Batch 035 candidates), a copy of the lettuce build with plant coriander. A 'plant' is one plug cell of about 15 seeds sold as one bunch. Yield range spans two hydroponic regimes: sparse pipes (low) and a dense raft (high); no per-m2 aquaponic coriander yield was found. Coriander has no light response and no crop-cycle simulation in canon yet, so light_limited_yield is a gap and no simulation check runs. Fish: tilapia here; scripts/break_even_view.py also runs it with common carp (fish_options)."
+      "_coriander": "Coriander build (Approval Batch 035, approved for scenario use), a copy of the lettuce build with plant coriander. A 'plant' is one plug cell of about 15 seeds sold as one bunch. Yield range spans two hydroponic regimes: sparse pipes (low) and a dense raft (high); no per-m2 aquaponic coriander yield was found. Coriander has no light response and no crop-cycle simulation in canon yet, so light_limited_yield is a gap and no simulation check runs. Fish: tilapia here; scripts/break_even_view.py also runs it with common carp (fish_options)."
     }
   }
 }

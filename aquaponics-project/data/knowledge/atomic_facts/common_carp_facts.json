@@ -61,7 +61,13 @@
             "note": "general culture statement, not aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -72,8 +78,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "three-phase carp RAS, 96.35 m3 tanks (0.35 + 12 + 84 m3)",
         "location": "Hungary, case-study farm model"
@@ -103,7 +108,13 @@
             "maucieri_2019_carp_aquaponics_plos_one"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A2: accept CARP_0002",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -127,7 +138,13 @@
             "note": "RAS at 20-22 C, 3 kg fish; aquaponic unit at warmer water may differ"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -195,7 +212,13 @@
             "note": "3 kg fish, temperate water"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -206,8 +229,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "three-phase carp RAS",
         "location": "Hungary, case-study farm model"
@@ -235,7 +257,13 @@
             "maucieri_2019_carp_aquaponics_plos_one"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A4: accept CARP_0004",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -259,7 +287,13 @@
             "note": "phase 1 loss inconsistent between text and table"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -270,8 +304,7 @@
       "domain": "biology",
       "type": "observation",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "coupled media-bed aquaponics, 9 small units",
         "location": "Padova, Italy, June-November 2017"
@@ -300,7 +333,13 @@
             "mihaly_karnai_2025_carp_ras_hungary"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A5: accept CARP_0005",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -328,7 +367,13 @@
             "note": "low densities, small units"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -339,8 +384,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "pond culture; market size",
         "location": "global (FAO) and Central Europe (EUMOFA)"
@@ -368,7 +412,13 @@
             "eumofa_2016_carp_price_structure_central_europe"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A6: accept CARP_0006",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -392,7 +442,13 @@
             "note": "pond culture, not tanks"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -462,7 +518,13 @@
             "note": "one farm model"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -525,7 +587,13 @@
             "note": "pond carp, Hungary, a decade old"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -536,8 +604,7 @@
       "domain": "economics",
       "type": "observation",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "government fish seed farm rate list",
         "location": "Hebbal, Bengaluru, Karnataka, 2020"
@@ -566,7 +633,13 @@
             "nfdb_fmpis_weekly_2025_03_24"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A9: accept CARP_0009",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -592,7 +665,13 @@
             "note": "2020 prices; carp species pooled for table fish"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -661,7 +740,13 @@
             "note": "table label inconsistency"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"
@@ -731,7 +816,13 @@
             "note": "one week, one state"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 035)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 035 A21: GRADE certainty as recorded",
+          "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_035"

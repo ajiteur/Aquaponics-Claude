@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Plants and Light"
 type: "observation"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "li_2024_horttech_herb_sowing_density"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/coriander_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/planting-density
   - species/coriander
@@ -23,8 +23,6 @@ tags:
 # CORI_0001
 
 > In a glass greenhouse deep-water-culture raft (36-cell 61 x 122 cm rafts, 23 °C target average daily temperature, 16-h photoperiod, target DLI 13 mol/m2/d), 'Santo' cilantro was transplanted 14 days after sowing and harvested 16 days later. Fresh weight per cell rose by 305% (19 g) from 1 to 15 seeds per cell, with a plateau at about 18 seeds; dry matter content fell from 11% at 1 seed to 8.7% at 10 seeds per cell. This gives about 25.2 g per 15-seed cell and, at 48.4 cells/m2, about 1.22 kg/m2 per raft cycle (our arithmetic).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 035 A12: accept CORI_0001
+- Record: Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)
 
 ## Contributes to
 

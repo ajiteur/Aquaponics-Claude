@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "mihaly_karnai_2025_carp_ras_hungary"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/common_carp_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-production-density
   - species/common_carp
@@ -23,8 +23,6 @@ tags:
 # CARP_0004
 
 > In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20% in phase 2 (nursery) and 3% in the grow-out phase (97% survival, 1,400 fish harvested).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 035 A4: accept CARP_0004
+- Record: Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)
 
 ## Contributes to
 

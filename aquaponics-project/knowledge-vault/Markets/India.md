@@ -21,7 +21,7 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6|CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6]] (provisional)
+- [[Truths/Costs and Economics/CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6|CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6]] (accepted, approved)
 - [[Truths/Costs and Economics/CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of|CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of]] (provisional)
 - [[Truths/Costs and Economics/CARP_0011 The NFDB weekly fish price report for 24-30 March 2025 shows an|CARP_0011 The NFDB weekly fish price report for 24-30 March 2025 shows an]] (provisional)
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)

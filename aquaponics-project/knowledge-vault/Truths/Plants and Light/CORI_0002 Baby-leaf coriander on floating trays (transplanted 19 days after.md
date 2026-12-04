@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Plants and Light"
 type: "observation"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "mourao_2026_baby_leaf_coriander_floating"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/coriander_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/planting-density
   - species/coriander
@@ -23,8 +23,6 @@ tags:
 # CORI_0002
 
 > Baby-leaf coriander on floating trays (transplanted 19 days after sowing) yielded 0.048-0.710 kg/m2 at 10 days and 0.171-1.091 kg/m2 at 13 days after transplanting, rising with density from 408 to 2,040 plants/m2; greenhouse mean air temperature 18.5-26.3 °C, EC about 2 dS/m.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 035 A13: accept CORI_0002
+- Record: Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)
 
 ## Contributes to
 

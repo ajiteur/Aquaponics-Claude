@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Approval Batch 035 approved
+
+- **Approve Batch 035 as recommended.** Decided by Ajit ("merged and approve 035", project chat, 2026-12-04 18:36 Europe/Amsterdam), after he merged PR #113. Eight truths are accepted (CARP_0002, 0004, 0005, 0006, 0009; CORI_0001, 0002, 0006); twelve stay candidates. Carp and coriander sizing and the India carp, fingerling, coriander and seed prices run for scenario use. The Dutch carp and coriander prices stay gaps. See [[Project/Approvals/Approval Batch 035|Approval Batch 035]].
+- **C1 and C4 are low-confidence values.** The Gatekeeper added "low confidence" to the C1 and C4 rows at records time, to match the confidence in the catalog. No value changed.
+
 ## 2026-12-04: Coriander and common carp are the third crop and second fish
 
 - **Add coriander (leaf) and common carp next.** Decided by Ajit ("Start with A and eventually we will run it across all possible combinations to get useful learnings", 2026-12-04 18:03 Europe/Amsterdam), from four options Claude put to him. Why (Claude's recommendation): both have prices in both test markets in the sources Claude expected, and carp grows best at 23-30 °C, which fits the warm basil loop. Rainbow trout was left out: it needs 12-18 °C water.

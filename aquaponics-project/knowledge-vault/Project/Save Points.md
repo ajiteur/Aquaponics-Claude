@@ -45,6 +45,20 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-023 (2026-12-04)
+
+- **Commit:** the merge of the Batch 035 records PR on `main`, after PRs #112 and #113.
+- **What it holds:** coriander (leaf) as the third crop and common carp as the second fish, added through data; the break-even view runs every crop with every fish (Batch 035). UQ-019 closed: the base case credits no alkalinity returns from the plants (PR #112). 171 truths accepted, 192 candidates. 493 tests.
+- **Checks:** on the records PR head: 493 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** a Dutch carp price and fingerling price; a coriander bunch weight or Dutch price per kg; an aquaponic coriander yield per m² (only hydroponic anchors now); carp production per m³ in warm water (one source, 3 kg fish); the game-like configurator; Netherlands tilapia farm-gate price (UQ-024); and the open items listed under save-point-021.
+
+### save-point-022 (2026-12-04)
+
+- **Commit:** `f5ad52c` on `main`, the merge of PR #111.
+- **What it holds:** the Batch 034 sale prices by channel wired into the catalog and the break-even view: India tilapia bulk farm-gate as the base case with live direct sale as the upside, India lettuce B2B as the base case with specialty growers as the upside, and the Dutch lettuce price per head converted to per kg. No approval batch.
+- **Checks:** on the PR #111 head: tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** the open items listed under save-point-021, less the channel-price wiring.
+
 ### save-point-021 (2026-12-04)
 
 - **Commit:** the merge of the Batch 032 and 034 records PR on `main`, after PR #109.

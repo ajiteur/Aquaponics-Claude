@@ -1355,7 +1355,13 @@
           "confidence": "low",
           "confidence_reason": "Leaf N of recently matured leaves applied to the whole harvest; two sources combined. Candidate, Approval Batch 035.",
           "status": "candidate",
-          "approval_status": "pending_batch_035"
+          "approval_status": "approved_for_scenario_use",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-04",
+            "scope": "Approval Batch 035 B9: coriander N in harvest 3.43-6.51 g N/kg fresh, for scenario use (low confidence)",
+            "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+          }
         }
       },
       "missing_for": {
@@ -7481,7 +7487,7 @@
       "source_ids": [
         "kvafsu_fric_hebbal_2020"
       ],
-      "approval_status": "pending_batch_035",
+      "approval_status": "approved_for_scenario_use",
       "source_tier": "tier_1",
       "source_gate": "conditional",
       "source_gate_reason": "Government farm rate list, 2020.",
@@ -7510,7 +7516,13 @@
         "note": "Government rate list; GST basis not stated."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 035"
+      "approval_batch": "Approval Batch 035",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 035 C2: India carp fingerlings Rs 1-4 each, for scenario use",
+        "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "common_carp_sale_price_per_kg",
@@ -7531,7 +7543,7 @@
         "kvafsu_fric_hebbal_2020",
         "nfdb_fmpis_weekly_2025_03_24"
       ],
-      "approval_status": "pending_batch_035",
+      "approval_status": "approved_for_scenario_use",
       "source_tier": "tier_1 + tier_3",
       "source_gate": "conditional",
       "source_gate_reason": "Two official sources and one peer-reviewed survey, plus one anecdote; mostly pooled carp prices.",
@@ -7562,7 +7574,13 @@
         "note": "A sale price of fresh fish; GST nil, so with and without GST are the same."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 035"
+      "approval_batch": "Approval Batch 035",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 035 C1: India carp sale price, bulk farm gate Rs 80-140/kg, for scenario use (low confidence)",
+        "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "coriander_seed_price_each",
@@ -7577,7 +7595,7 @@
         "indiamart_coriander_sowing_seed_2026",
         "coskuner_karababa_2007_coriander_seed_properties"
       ],
-      "approval_status": "pending_batch_035",
+      "approval_status": "approved_for_scenario_use",
       "source_tier": "tier_3",
       "source_gate": "conditional",
       "source_gate_reason": "B2B asking prices; per-cell arithmetic ours.",
@@ -7607,7 +7625,13 @@
         "note": "GST basis not stated in the listings."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 035"
+      "approval_batch": "Approval Batch 035",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 035 C4: coriander seed per 15-seed cell, India, for scenario use (low confidence)",
+        "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "coriander_seed_price_each",
@@ -7622,7 +7646,7 @@
         "bingenheimer_2025_price_list_en",
         "bingenheimer_coriander_konrad"
       ],
-      "approval_status": "pending_batch_035",
+      "approval_status": "approved_for_scenario_use",
       "source_tier": "tier_3",
       "source_gate": "conditional",
       "source_gate_reason": "Seed-company price list; pack-size columns read by layout (our reading).",
@@ -7651,7 +7675,13 @@
         "note": "Net price list; seeds moved from 9% to 21% from 2025."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 035"
+      "approval_batch": "Approval Batch 035",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 035 C4: coriander seed per 15-seed cell, Netherlands excl. VAT, for scenario use (low confidence)",
+        "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+      }
     },
     {
       "input_id": "coriander_wholesale_price_per_kg",
@@ -7671,7 +7701,7 @@
         "napanta_karnataka_coriander_leaves_2025",
         "vegetablemarketprice_bangalore_2026_12_04"
       ],
-      "approval_status": "pending_batch_035",
+      "approval_status": "approved_for_scenario_use",
       "source_tier": "tier_3",
       "source_gate": "conditional",
       "source_gate_reason": "Price aggregators quoting AMC data; the official series could not be read here.",
@@ -7701,7 +7731,13 @@
         "note": "With and without GST are the same."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 035"
+      "approval_batch": "Approval Batch 035",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 035 C3: India coriander mandi price Rs 13-116/kg, for scenario use (low confidence)",
+        "record": "Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)"
+      }
     }
   ],
   "tax_rules": {

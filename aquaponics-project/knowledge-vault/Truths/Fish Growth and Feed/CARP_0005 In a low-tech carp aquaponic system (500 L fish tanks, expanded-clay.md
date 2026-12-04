@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "observation"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "maucieri_2019_carp_aquaponics_plos_one"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/common_carp_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/feed-conversion
   - species/common_carp
@@ -23,8 +23,6 @@ tags:
 # CARP_0005
 
 > In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay beds, 50% shaded greenhouse, median water 21.2 °C), carp stocked at 169 g grew for 133 days at 2.5 or 4.6 kg/m3: FCR 1.55 (low density) and 1.86 (high density), SGR 0.79 and 0.68 %/day, mortality 3%; 40% protein feed.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 035 A5: accept CARP_0005
+- Record: Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)
 
 ## Contributes to
 

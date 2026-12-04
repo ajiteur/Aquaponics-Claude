@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "mihaly_karnai_2025_carp_ras_hungary"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/common_carp_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/feed-conversion
   - species/common_carp
@@ -23,8 +23,6 @@ tags:
 # CARP_0002
 
 > In a modelled Hungarian common carp RAS (2024 prices), feed conversion was 1.05 in phase 1, 1.19 in phase 2 and 1.43 in the 215-day grow-out phase (phase 3), 1.48 kg/kg over the whole roughly 12-month cycle, at 20-22 °C water in phase 3; fish were harvested at 3,000 g.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 035 A2: accept CARP_0002
+- Record: Approval Batch 035, approved as recommended (project chat 2026-12-04 18:36 Europe/Amsterdam)
 
 ## Contributes to
 
