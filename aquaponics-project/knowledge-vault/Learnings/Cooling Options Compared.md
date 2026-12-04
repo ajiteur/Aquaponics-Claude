@@ -27,11 +27,13 @@ Evidence: `data/sources/research_reports/markdown/Greenhouse and water cooling o
 
 Does not work (growers): ice, water changes, aerators (HEAT_0018).
 
-## Proposed model change (Batch 032 C1-C4)
+## Model change (Batch 032 C1-C4, built 2026-12-04)
 
-1. Karnataka basil: shade net, no fan-pad by default. Fan-pad stays a swap.
-2. Fan-pad, when chosen, carries its build cost, electricity and water.
-3. Add afternoon RH to the Bengaluru climate record.
+1. Karnataka basil and lettuce: naturally ventilated polyhouse plus a summer shade net, no fan-pad by default. Fan-pad stays a structure swap.
+2. Fan-pad, when chosen, carries its build cost, electricity and pad water (`src/evaporative_cooling.py`, water term `cooling_l`).
+3. The Bengaluru climate record has afternoon RH (GKVK) and elevation.
+
+Result (mid case, scenario estimate): basil ₹160 → ₹137/kg; lettuce ₹81 → ₹70/kg. The fan-pad swap adds about ₹24/kg to basil before its build cost (fan-pad life is a gap) and 844 L/day of pad water (unit 674 → 1,517 L/day; 102 → 229 L/kg basil).
 
 ## Gaps
 

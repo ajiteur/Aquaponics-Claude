@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Cooling changes C1-C4 built
+
+- **Build Batch 032 C1-C4 as one PR.** Decided by Ajit (decision card "Build C1-C4 as one PR", 2026-12-04 01:03 Europe/Amsterdam).
+- **Fan-pad cooling follows the structure.** `site_models.cooling` says how fan-pad would run at the site; its electricity and pad water count only when the chosen structure has `cooling_method: fan_pad`. Why: the old run paid fan-pad power on a naturally ventilated house. Proposed by Claude.
+- **Fan-pad running hours default to 7.1-8.6 h/day,** the hours implied by the fan-pad electricity already used. Why: water and electricity then rest on the same hours; no measured duty hours exist. Proposed by Claude; candidate in Batch 032 C5.
+- **The same default applies to the Karnataka lettuce run.** Why: cooled air alone does not hold lettuce roots at 20-24 °C; fan-pad stays a costed swap. Proposed by Claude.
+
 ## 2026-12-04: Cooling options compared (research)
 
 - **Recommend no fan-pad by default for Karnataka basil; a shade net instead.** Why: Bengaluru peaks are 26-34 °C and basil only dips slightly at 35 °C, while fan-pad costs about Rs 23/kg in electricity and 80-150 L of water per running hour. Proposed by Claude; pending [[Project/Approvals/Approval Batch 032|Approval Batch 032]].

@@ -4,6 +4,23 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Fan-pad follows the structure; shade net by default in Karnataka (scenario estimate, not validated)
+
+Tags: #topic/energy-climate #topic/costs-economics #topic/system-basics #species/basil #species/lettuce #species/tilapia #market/india
+
+Built [[Project/Approvals/Approval Batch 032|Approval Batch 032]] C1-C4 (candidate values). Fan-pad electricity and pad water now count only with a fan-pad structure. The Karnataka runs use a naturally ventilated polyhouse plus a summer shade net (₹14-40/m², 5 years). Mid case:
+
+| Run | Before | After |
+|---|---:|---:|
+| Basil coupled, ₹/kg | 159.67 | 137.00 |
+| Basil decoupled, ₹/kg | about 140 | 121.66 |
+| Lettuce coupled, ₹/kg | 81.38 | 69.80 |
+| Basil with the fan-pad structure swap, ₹/kg | — | 160.73 (fan-pad build cost not annualised: life is a gap) |
+
+- **The fan-pad swap more than doubles the water.** Pad water is 844 L/day (mid) for the 234 m² house at 7.1-8.6 h/day. The unit goes from 674 to 1,517 L/day, and from 102 to 229 L per kg basil.
+- **Pad water rate:** 0.35-0.66 L/m² per running hour by month, 0.46 year mean (upper value: afternoon peak used for every hour). Air leaves the pads at about 21-24 °C.
+- **The tilapia break-even price against the no-fish unit did not change.** Cooling applies to all three unit types alike.
+
 ## 2026-12-04: Fan-pad cooling cost and water in the Karnataka basil run (scenario estimate, not validated)
 
 Tags: #topic/energy-climate #topic/costs-economics #species/basil #market/india

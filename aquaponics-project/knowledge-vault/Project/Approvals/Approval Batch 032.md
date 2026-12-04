@@ -1,6 +1,6 @@
 # Approval Batch 032
 
-Status: open. Opened 2026-12-04 with the cooling options research (thread "Track water use per kg against other methods"). Ajit approved Batch 031 and asked for research on cost, alternatives and cheap tricks before fan-pad water is modelled ("Merged. Approve", project chat, 2026-12-04 00:50 Europe/Amsterdam). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; approve sourced and labelled values for scenario use.
+Status: open (A and B await Ajit). C1-C4 built on 2026-12-04 after Ajit chose "Build C1-C4 as one PR" (D1, decision card, 2026-12-04 01:03 Europe/Amsterdam); the C values stay candidates until A and B are answered. Opened 2026-12-04 with the cooling options research (thread "Track water use per kg against other methods"). Ajit approved Batch 031 and asked for research on cost, alternatives and cheap tricks before fan-pad water is modelled ("Merged. Approve", project chat, 2026-12-04 00:50 Europe/Amsterdam). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; approve sourced and labelled values for scenario use.
 
 Evidence: `data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md`. Summary: [[Learnings/Cooling Options Compared|Cooling Options Compared]].
 
@@ -38,6 +38,7 @@ Evidence: `data/sources/research_reports/markdown/Greenhouse and water cooling o
 | C2 | When fan-pad is on, count its water as a sixth water term (`cooling_l`) from monthly Tmax, afternoon RH, airflow and pad efficiency; hours of running as an input range | About 80-150 L per hour of running for 234 m² in Bengaluru | **Approve** |
 | C3 | When fan-pad is on, price the fan-pad structure (MIDH Rs 1,500-1,800/m²) instead of the naturally ventilated one | About Rs 1.4 lakh more to build for 234 m² | **Approve** |
 | C4 | Add GKVK afternoon RH to the Bengaluru climate record (needed by C2) | Data only | **Approve** |
+| C5 | Catalog rules for C2, candidates: `fan_pad_airflow_m3_per_s_per_m2_floor` 0.0406 (UMass 8 cfm/ft², Tier 2, medium), `fan_pad_pad_efficiency` 0.85 (UF/IFAS, Tier 2, medium, upper value), `fan_pad_run_hours_per_day` 7.1-8.6 (Sharan kWh/day ÷ 2.1 kW fans, Tier 3, low, our arithmetic) | Same running hours as the fan-pad electricity already counted | **Approve for scenario use** |
 
 ## D. Question for Ajit
 
