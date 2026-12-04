@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: UQ-019 closed: no alkalinity returns in the base case
+
+- **The base case credits no alkalinity returns.** NH3 excretion credit, denitrification and plant nitrate uptake stay at 0, the model default. Why: no source measures any of the three in aquaponics, and 0 is the cautious end (more base bought). Recommended by Claude; decided by Ajit ("For UQ-019 let us do it the way you recommend", thread, 2026-12-04 17:57 Europe/Amsterdam).
+- **"All returns credited" is the upside case.** In the configurator the mid case of `ph_base_g_per_kg_feed` is now 210 g per kg feed (nitrification only). The low-cost case keeps 11 g (UVI's recorded use). Why: the old mid (about 110 g) credited half the returns, which the decision does not support. Effect: Karnataka basil coupled mid cost goes from ₹137 to ₹147 per kg (scenario estimate, not validated).
+- **Ajit's tap or borewell alkalinity test waits for the real-farm phase.** Decided by Ajit (same message). Why: the work now builds the model and the game, not a site.
+
 ## 2026-12-04: Approval Batches 032 and 034 approved
 
 - **Approve Batches 032 and 034 as recommended.** Decided by Ajit ("merged and approve Batches 032 and 034", project chat, 2026-12-04 17:35 Europe/Amsterdam), after he merged PR #109. Twelve truths are accepted (7 cooling, 5 price). The shade-net default for warm sites and the fan-pad swap run for scenario use. See [[Project/Approvals/Approval Batches 032 and 034 (one reply)|Approval Batches 032 and 034 (one reply)]].

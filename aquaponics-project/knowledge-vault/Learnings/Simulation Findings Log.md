@@ -4,6 +4,25 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: pH base with no alkalinity returns in the base case (scenario estimate, not validated)
+
+Tags: #topic/ph-alkalinity #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india
+
+UQ-019 is closed (Ajit, 2026-12-04): the base case credits no alkalinity returns. The configurator mid case for pH base is now 210 g per kg feed (it was the range midpoint, about 110). The low-cost case keeps 11 g, the "all returns credited" upside. Mid case, ₹ per kg plant:
+
+| Run | Before | After |
+|---|---:|---:|
+| Basil coupled | 137.0 | 147.1 |
+| Basil decoupled | 121.7 | 130.0 |
+| Lettuce coupled | 69.8 | 75.0 |
+| Lettuce decoupled | 61.3 | 65.5 |
+
+- **pH base costs about ₹1 (upside) to ₹21 (base case) per kg of basil** in the Karnataka coupled unit. The cost-levers run shows the upside as lever `ph_base_low_end`: −₹20.3 per kg basil at mid.
+- **No break-even score changes.** The low-cost and high-cost cases were already at 11 and 210 g, so only the mid case moves. The Netherlands is unchanged: its base price is still a gap.
+- **The no-fish unit is unchanged.** It buys no base for fish feed.
+
+Meaning: the base case now buys the most base. A measured aquaponics alkalinity series, or the site water test in the real-farm phase, can only lower this cost.
+
 ## 2026-12-04: Fan-pad follows the structure; shade net by default in Karnataka (scenario estimate, not validated)
 
 Tags: #topic/energy-climate #topic/costs-economics #topic/system-basics #species/basil #species/lettuce #species/tilapia #market/india

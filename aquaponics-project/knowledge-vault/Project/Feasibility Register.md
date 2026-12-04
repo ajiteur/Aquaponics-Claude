@@ -27,7 +27,7 @@ Every model below is a candidate. Done in the Progress Tracker means built, not 
 | Basil revenue range | Bangalore price ₹100-250/kg approved (Batch 001). Ranges only; never total revenue or profitability as fact. |
 | Biofilm nitrification and nitrate sinks | Candidate models (SRAC 454 raft capacity; calibrated residual nitrate loss). The residual loss is calibrated at UVI's feed ratio only. |
 | Heating and climate, fish growth and feed | Candidates (PR #30). In-sample validation: 0 of 10 scored metrics fail, 3 reported unscored (Batch 005 wording). Held out (Subramanian 2025): 3 of 6 within 25%; fish gain is underpredicted at high ration and in cool water (UQ-017, UQ-020). |
-| pH and alkalinity buffer | Candidate, opt-in (PR #37). Which alkalinity returns to credit is UQ-019 (Ajit's call). The carbonate constants still need checking against phreeqc.dat. |
+| pH and alkalinity buffer | Candidate, opt-in (PR #37). UQ-019 closed 2026-12-04 (Ajit): no alkalinity returns in the base case; all returns credited is the upside. The carbonate constants still need checking against phreeqc.dat. |
 | Grow lights and light-loss factor | PRs #43 to #45. Light-loss 0.86 to 0.91 (SLM_0005) approved for scenario use, low confidence, one trial. |
 
 ## Blocked

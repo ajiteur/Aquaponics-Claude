@@ -27,7 +27,7 @@ is found or Ajit closes it.
 | [[#UQ-016]] | hypothesis_not_supported | medium | basil establishment after transplant |
 | [[#UQ-017]] | model_changed_candidate | medium | tilapia fcr below optimum temperature |
 | [[#UQ-018]] | model_added_candidate | high | ph drift without alkalinity buffer |
-| [[#UQ-019]] | open | high | alkalinity return terms default |
+| [[#UQ-019]] | resolved | high | alkalinity return terms default |
 | [[#UQ-020]] | model_changed_candidate | medium | tilapia fcr depends on ration |
 | [[#UQ-021]] | resolved | high | tilapia appetite in cool water |
 | [[#UQ-022]] | resolved | medium | tilapia growth ignores stocking density and low do |
@@ -201,7 +201,7 @@ is found or Ajit closes it.
 ### UQ-019
 
 - Topic: alkalinity return terms default
-- Status: open; priority: high
+- Status: resolved; priority: high
 - Issue: The buffer model only reproduces real systems when alkalinity returns are credited: nitrification alone drains alkalinity in weeks and needs about 15 times UVI's recorded base; all returns at upper bounds still need about twice UVI's base.
 - Why unresolved: No source measures the alkalinity released by plant nitrate uptake in aquaponics, the denitrified share of the UVI residual N loss, or states how fish NH3 excretion should be counted. UVI make-up water alkalinity and how much make-up replaces evapotranspiration are also unknown.
 - Evidence still needed: A dosed or undosed aquaponics pH and alkalinity time series with feed, exchange and source-water alkalinity (to calibrate the three return terms); Rakocy 2004 Acta Hort 648 full text; EPA nitrogen-control manual for the excretion convention; measured dissolved CO2 in raft aquaponics.
