@@ -202,7 +202,15 @@
       "evidence_still_needed": "A dosed or undosed aquaponics pH and alkalinity time series with feed, exchange and source-water alkalinity (to calibrate the three return terms); Rakocy 2004 Acta Hort 648 full text; EPA nitrogen-control manual for the excretion convention; measured dissolved CO2 in raft aquaponics.",
       "source_section": "pH buffer pass, 2026-11-26",
       "priority": "high",
-      "status": "open"
+      "status": "resolved",
+      "decision": "Base case credits no alkalinity returns (NH3 excretion credit, denitrification and plant nitrate uptake all 0, the model default). All returns credited is shown as the upside case. Decided by Ajit, 2026-12-04. Ajit's tap or borewell alkalinity test is deferred to the real-farm phase.",
+      "resolution_note": "2026-12-04 (UQ-019 pass): the daily model keeps all three return terms at 0 by default; the terms stay in the scenario for sensitivity runs. In the configurator the catalog rule ph_base_g_per_kg_feed now has mid 210 g per kg feed (nitrification only, the base case) and keeps low 11 (UVI recorded use; the model with all returns at their upper bounds needs 24 to 27) as the upside, low-cost case. Scenario estimate, Karnataka basil + tilapia coupled: pH base adds about Rs 1 (upside) to Rs 20 (base) per kg basil; mid cost per kg basil rises from Rs 137 to Rs 147. The evidence gaps above stay real: a measured aquaponics alkalinity series would replace the cautious base case.",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "UQ-019 closed as a cautious base case: returns 0 by default, all returns credited as the upside",
+        "record": "Thread 'Settle pH buffer give-back terms', 2026-12-04 17:57 Europe/Amsterdam ('For UQ-019 let us do it the way you recommend')"
+      }
     },
     {
       "ticket_id": "UQ-020",

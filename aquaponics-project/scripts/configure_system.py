@@ -234,7 +234,7 @@ class Catalog:
 #                        fan-pad (cooling_method): electricity per m2 (heat model's Karnataka record)
 #                        and pad water per m2 from monthly Tmax and afternoon RH (Batch 032)
 #   light_limited_yield  plant yield x the crop's light factor, from monthly DLI inside the cover
-#   ph_base_dosing       base bought per kg of feed (UQ-019 scenario range) at the base price
+#   ph_base_dosing       base bought per kg of feed (UQ-019: mid credits no returns) at the base price
 #   oxygen_balance       oxygen demand from feed and aeration kWh from src/oxygen_aeration.py;
 #                        reported beside the aeration parts, or used for their electricity
 #                        when apply_to_aeration_energy is true
@@ -424,7 +424,7 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
     if is_decoupled(build) and spec.get("ph_base_dosing"):
         site["notes"].append("Decoupled: pH base is for the fish loop only. The plant loop's nitrate uptake no longer "
                              "gives alkalinity back to the fish loop, which moves its base need toward the "
-                             "nitrification-only (high) end of the UQ-019 range.")
+                             "nitrification-only (high) end of the range.")
     if not site["enabled"]:
         return site
     hd = load_module(HEAT_DEMAND_SCRIPT, "heat_demand")
@@ -568,7 +568,8 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
             site["gaps"].append("pH base dosing: design rule ph_base_g_per_kg_feed missing")
         else:
             site["ph"] = {"rule": "ph_base_g_per_kg_feed", "open_question": rule.get("open_question")}
-            site["notes"].append("pH base: scenario range for UQ-019 (open), from UVI's recorded use to nitrification only.")
+            site["notes"].append("pH base: mid credits no alkalinity returns (nitrification only, UQ-019 decision); "
+                                 "the low-cost case credits all returns, down to UVI's recorded use.")
 
     oxy_spec = spec.get("oxygen_balance")
     if oxy_spec:
@@ -1304,7 +1305,7 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
             "input_id": "site_models.cooling",
         })
     if site.get("ph") is not None and not hydroponic:
-        # Base bought to hold pH: g per kg of feed (scenario range, UQ-019 open) x feed, priced as KOH.
+        # Base bought to hold pH: g per kg of feed (UQ-019: mid = no returns credited) x feed, priced as KOH.
         g_per_kg = rule_value(catalog, build, "ph_base_g_per_kg_feed", case)
         base_kg = drivers["feed_kg_yr"] * g_per_kg / 1000.0 if drivers["feed_kg_yr"] is not None and g_per_kg is not None else None
         drivers["ph_base_kg_yr"] = base_kg
