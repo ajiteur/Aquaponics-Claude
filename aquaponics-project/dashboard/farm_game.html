@@ -85,7 +85,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}td{padding:5px 4px;bord
     </div>
   </div>
   <div class="game">
-    <div><div class="yard" id="yard"><canvas id="cv"></canvas><div class="prompt" id="prompt">Arrow keys or tap to walk. Press E or tap a station.</div></div>
+    <div><div class="yard" id="yard"><canvas id="cv"></canvas><div class="prompt" id="prompt">Walk: arrow keys or tap. Act: E or tap a station.</div></div>
       <p class="mute" style="margin:8px 0 0">One farm day lasts one minute at 1×. The engine steps the farm at midnight. Water temperature and dissolved oxygen are held at the scenario values.</p></div>
     <div class="note">
       <div class="tabs" id="tabs"></div>
@@ -300,7 +300,7 @@ function loop(t) {
     let vx = (keys.ArrowRight || keys.d ? 1 : 0) - (keys.ArrowLeft || keys.a ? 1 : 0), vy = (keys.ArrowDown || keys.s ? 1 : 0) - (keys.ArrowUp || keys.w ? 1 : 0);
     if (!vx && !vy && me.tx != null) { const dx = me.tx - me.x, dy = me.ty - me.y, d = Math.hypot(dx, dy); if (d < 4) me.tx = null; else { vx = dx / d; vy = dy / d; } }
     const n = Math.hypot(vx, vy) || 1; me.x = Math.max(15, Math.min(W - 15, me.x + vx / n * 230 * dt)); me.y = Math.max(15, Math.min(H - 15, me.y + vy / n * 230 * dt));
-    const s = near(); if (s !== station) { station = s; $("prompt").textContent = s ? `${ST[s].label}: press E or tap it` : "Arrow keys or tap to walk. Press E or tap a station."; }
+    const s = near(); if (s !== station) { station = s; $("prompt").textContent = s ? `${ST[s].label}: press E or tap it` : "Walk: arrow keys or tap. Act: E or tap a station."; }
     if (speed) { clockMin += dt * speed * 24; if (clockMin >= 24 * 60) { clockMin -= 24 * 60; stepDay(); } }
     const hh = Math.floor(clockMin / 60), mm = Math.floor(clockMin % 60);
     $("clock").textContent = `Day ${day.day} · ${String(hh).padStart(2, "0")}:${String(mm).padStart(2, "0")}`;
