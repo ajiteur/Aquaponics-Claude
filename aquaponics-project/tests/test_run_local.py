@@ -150,7 +150,7 @@ class RunTests(unittest.TestCase):
     def test_example_run_files_are_valid_json(self):
         for f in run_local.RUNS_DIR.glob("*.json"):
             spec = json.loads(f.read_text(encoding="utf-8"))
-            self.assertTrue(spec.get("simulation") or spec.get("unit_economics") or spec.get("configurator") or spec.get("swaps") or spec.get("sensitivity") or spec.get("lighting_sweep") or spec.get("levers_run") or spec.get("fish_loop_check") or spec.get("decoupled_loop_check") or spec.get("decoupled_daily_check") or spec.get("break_even_view"), f.name)
+            self.assertTrue(spec.get("simulation") or spec.get("unit_economics") or spec.get("configurator") or spec.get("swaps") or spec.get("sensitivity") or spec.get("lighting_sweep") or spec.get("levers_run") or spec.get("fish_loop_check") or spec.get("decoupled_loop_check") or spec.get("decoupled_daily_check") or spec.get("break_even_view") or spec.get("configurator_grid"), f.name)
 
 
 if __name__ == "__main__":

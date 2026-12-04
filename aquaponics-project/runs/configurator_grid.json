@@ -1,0 +1,19 @@
+{
+  "label": "Configurator grid: every site x structure x crop x fish x unit type, for the farm game build card and a later sweep",
+  "_how_to_edit": "The grid reuses the break-even view run file (markets, builds, prices) and adds structure options per market. Each structure option is a patch on every build of that market; it changes the structure part only, one lever at a time, so the shade cloth of the base build stays in every option. Add a structure from data/catalog/components_v0.json (the region must match the market). Never type a price or a value here.",
+  "configurator_grid": {
+    "break_even_run": "runs/break_even_view.json",
+    "structures": {
+      "karnataka": [
+        {"structure_id": "polyhouse_nv", "label": "Polyhouse + shade net (base)", "_label": "Naturally ventilated polyhouse with a summer shade net: the base case since Batch 032 C1.", "build_patch": {}},
+        {"structure_id": "shade_net_house", "label": "Shade net house (bamboo)", "build_patch": {"components": {"structure": "structure_shade_net_in"}}},
+        {"structure_id": "fan_pad_polyhouse", "label": "Fan-and-pad polyhouse", "build_patch": {"components": {"structure": "structure_polyhouse_fan_pad_in"}}},
+        {"structure_id": "existing_space", "label": "Existing space", "_label": "No new structure; rent or the value of the space is not counted.", "build_patch": {"components": {"structure": "structure_none_existing_space"}}}
+      ],
+      "netherlands": [
+        {"structure_id": "venlo_glasshouse", "label": "Venlo glasshouse (base)", "build_patch": {}},
+        {"structure_id": "existing_space", "label": "Existing space", "_label": "No new structure; rent or the value of the space is not counted.", "build_patch": {"components": {"structure": "structure_none_existing_space"}}}
+      ]
+    }
+  }
+}

@@ -45,6 +45,7 @@ FISH_LOOP_SCRIPT = PROJECT_ROOT / "scripts" / "fish_loop_check.py"
 DECOUPLED_SCRIPT = PROJECT_ROOT / "scripts" / "decoupled_loop_check.py"
 DECOUPLED_DAILY_SCRIPT = PROJECT_ROOT / "scripts" / "decoupled_daily_check.py"
 BREAK_EVEN_SCRIPT = PROJECT_ROOT / "scripts" / "break_even_view.py"
+GRID_SCRIPT = PROJECT_ROOT / "scripts" / "configurator_grid.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -447,6 +448,20 @@ def run_break_even(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, be.summary_lines(result)
 
 
+def run_grid(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Every site x structure x crop x fish x unit type (scripts/configurator_grid.py), for the farm game."""
+    cg = load_module(GRID_SCRIPT, "configurator_grid")
+    try:
+        result = cg.run_grid(spec)
+    except cg.bev.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "configurator_grid.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    counts: dict[str, int] = {}
+    for row in result["rows"]:
+        counts[row["score_label"]] = counts.get(row["score_label"], 0) + 1
+    return result, [f"CONFIGURATOR GRID  {len(result['rows'])} combinations"] + [f"  {k}: {v}" for k, v in counts.items()]
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -494,12 +509,15 @@ def run(run_file: Path) -> int:
     if spec.get("break_even_view") is not None:
         _, be_lines = run_break_even(spec["break_even_view"], out_dir)
         lines += be_lines + [""]
+    if spec.get("configurator_grid") is not None:
+        _, cg_lines = run_grid(spec["configurator_grid"], out_dir)
+        lines += cg_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
                                          "lighting_sweep", "levers_run", "fish_loop_check", "decoupled_loop_check",
-                                         "decoupled_daily_check", "break_even_view")):
+                                         "decoupled_daily_check", "break_even_view", "configurator_grid")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
                        "'lighting_sweep', 'levers_run', 'fish_loop_check', 'decoupled_loop_check', "
-                       "'decoupled_daily_check' or 'break_even_view' block.")
+                       "'decoupled_daily_check', 'break_even_view' or 'configurator_grid' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)
