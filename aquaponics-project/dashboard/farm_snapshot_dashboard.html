@@ -71,7 +71,7 @@ tbody tr{cursor:pointer}
 details summary{cursor:pointer;font-weight:500}
 .err{padding:20px;border:1px solid var(--ph);border-radius:8px}
 .be-tabs{display:flex;flex-wrap:wrap;gap:10px 20px;margin:12px 0}
-#beTable{min-width:940px}
+#beTable{min-width:1100px}
 .be-row{cursor:default}
 .be-row td{vertical-align:middle}
 .sc{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;white-space:nowrap}
@@ -80,7 +80,7 @@ details summary{cursor:pointer;font-weight:500}
 .sc-depends_on_price_and_cost_case i{background:var(--ph)}
 .sc-does_not_break_even i,.sc-needs_fish_price i{background:var(--bad)}
 .sc-price_gap i{background:repeating-linear-gradient(45deg,var(--nm) 0 2px,transparent 2px 4px);outline:1px solid var(--nm)}
-.rng{width:180px;height:28px;display:block}
+.rng{width:140px;height:28px;display:block}
 .rng .pb{fill:color-mix(in srgb,var(--acc) 22%,transparent)}
 .rng .cb{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
 .rng .cm{fill:var(--ink);stroke:var(--panel);stroke-width:2}
@@ -244,10 +244,10 @@ const n0=v=>v===null||v===undefined?"—":Math.abs(v)>=100?v.toFixed(0):v.toFixe
 function beTabs(el,items,cur,set){el.innerHTML=items.map((t,i)=>`<button aria-pressed="${i===cur}">${esc(t)}</button>`).join("");[...el.children].forEach((b,i)=>b.onclick=()=>{set(i);beDraw();});}
 function priceText(p,cur,name){
   if(p.gap)return `<b>${esc(name)} price:</b> gap. ${esc(p.gap)}`;
-  return `<b>${esc(name)} price:</b> ${cur} ${p.low}–${p.high}/kg, confidence ${esc(p.confidence||"not recorded")}, VAT/GST basis ${esc(p.vat_basis)}. ${esc(p.approval||"")}`;
+  return `<b>${esc(name)} price${p.channel?` (${esc(p.channel.replace(/_/g," "))})`:""}:</b> ${cur} ${p.low}–${p.high}/kg, confidence ${esc(p.confidence||"not recorded")}, VAT/GST basis ${esc(p.vat_basis)}. ${esc(p.approval||"")}`;
 }
 function rangeSvg(u,p,mx){
-  const W=180,x=v=>4+(W-8)*Math.max(0,v)/mx,c=u.cases,lo=c.low_cost.cost_per_kg_plant,md=c.mid.cost_per_kg_plant,hi=c.high_cost.cost_per_kg_plant;
+  const W=140,x=v=>4+(W-8)*Math.max(0,v)/mx,c=u.cases,lo=c.low_cost.cost_per_kg_plant,md=c.mid.cost_per_kg_plant,hi=c.high_cost.cost_per_kg_plant;
   const band=p.gap?"":`<rect class="pb" x="${x(p.low)}" y="3" width="${Math.max(2,x(p.high)-x(p.low))}" height="22" rx="3"/>`;
   return `<svg class="rng" viewBox="0 0 ${W} 28" role="img" aria-label="cost ${n0(lo)} to ${n0(hi)}${p.gap?"":`, price ${p.low} to ${p.high}`}"><title>Cost per kg ${n0(lo)} / ${n0(md)} / ${n0(hi)}${p.gap?"; price gap":`; price ${p.low}–${p.high}`}</title>${band}<line class="cb" x1="${x(lo)}" y1="14" x2="${x(hi)}" y2="14"/><circle class="cm" cx="${x(md)}" cy="14" r="5"/></svg>`;
 }
@@ -255,24 +255,26 @@ function beDraw(){
   const B=D.break_even,m=B.markets[bm],c=m.crops[Math.min(bc,m.crops.length-1)],cur=c.currency_code||"";
   beTabs($("beMarket"),B.markets.map(x=>x.label),bm,i=>{bm=i;});
   beTabs($("beCrop"),m.crops.map(x=>`${x.crop} + ${x.fish}`),Math.min(bc,m.crops.length-1),i=>{bc=i;});
-  $("bePrices").innerHTML=`<p style="margin:4px 0">${priceText(c.plant_price,cur,c.crop)}</p><p style="margin:4px 0">${priceText(c.fish_price,cur,c.fish)}</p>`;
+  const upTxt=[[c.plant_price_upside,c.crop],[c.fish_price_upside,c.fish]].filter(x=>x[0]).map(([p,n])=>`<p style="margin:4px 0">Upside case: ${priceText(p,cur,n)}</p>`).join("");
+  $("bePrices").innerHTML=`<p style="margin:4px 0">${priceText(c.plant_price,cur,c.crop)}</p><p style="margin:4px 0">${priceText(c.fish_price,cur,c.fish)}</p>${upTxt}`;
+  const hasUp=c.units.some(u=>u.upside);
   const p=c.plant_price;
   const mx=Math.max(...c.units.map(u=>u.cases.high_cost.cost_per_kg_plant||0),p.gap?0:p.high)*1.05||1;
   const le0=v=>v===null||v===undefined?"—":v<=0?"≤ 0":n0(v);
-  const head=`<thead><tr><th>Unit</th><th>Score</th><th>Cost and price, ${cur}/kg plant (0–${n0(mx)})</th><th class="v">Cost per kg<br>low / mid / high</th><th class="v">Margin per kg<br>worst / mid / best</th><th class="v">Break-even ${esc(c.crop)} price, mid<br>alone / fish sold at low · high price</th><th class="v">Break-even ${esc(c.fish)} price, mid<br>at low / high ${esc(c.crop)} price</th></tr></thead>`;
+  const head=`<thead><tr><th>Unit</th><th>Score</th><th>Cost and price, ${cur}/kg plant (0–${n0(mx)})</th><th class="v">Cost per kg<br>low / mid / high</th><th class="v">Margin per kg<br>worst / mid / best</th><th class="v">Break-even ${esc(c.crop)} price, mid<br>alone / fish sold at low · high price</th><th class="v">Break-even ${esc(c.fish)} price, mid<br>at low / high ${esc(c.crop)} price</th>${hasUp?`<th>Upside case<br>score, margin worst / mid / best</th>`:""}</tr></thead>`;
   const rows=c.units.map(u=>{const k=u.cases,mg=u.margin_per_kg_plant_worst_mid_best,net=k.mid.break_even_plant_price_with_fish_sold,be=k.mid.break_even_fish_price;
     return `<tr class="be-row"><td><b>${UNIT[u.unit]||u.unit}</b></td><td><span class="sc sc-${u.score}"><i></i>${esc(u.score_label)}</span>${u.unit!=="no_fish"&&!u.fish_sold_in_score?`<br><span class="note">fish not sold: no ${esc(c.fish)} price</span>`:""}</td>
     <td>${rangeSvg(u,p,mx)}</td>
     <td class="v">${["low_cost","mid","high_cost"].map(x=>n0(k[x].cost_per_kg_plant)).join(" / ")}</td>
     <td class="v">${mg.map(n0).join(" / ")}</td>
     <td class="v">${n0(k.mid.break_even_plant_price)} / ${net&&net.low!==null?`${le0(net.low)} · ${le0(net.high)}`:"—"}</td>
-    <td class="v">${be?`${le0(be.plant_price_low)} / ${le0(be.plant_price_high)}`:"—"}</td></tr>`;}).join("");
+    <td class="v">${be?`${le0(be.plant_price_low)} / ${le0(be.plant_price_high)}`:"—"}</td>${hasUp?`<td>${u.upside?`<span class="sc sc-${u.upside.score}"><i></i>${esc(u.upside.score_label)}</span><br><span class="note">${u.upside.margin_per_kg_plant_worst_mid_best.map(n0).join(" / ")}</span>`:`<span class="note">${u.unit==="no_fish"?"no fish sold":"no upside price"}</span>`}</td>`:""}</tr>`;}).join("");
   $("beTable").innerHTML=head+`<tbody>${rows}</tbody>`;
 }
 function beSetup(){
   const B=D.break_even;if(!B||!B.markets||!B.markets.length)return;
   $("beBand").hidden=false;
-  $("beLede").textContent="Counted cost per kg of plant against the sale prices in canon, per unit type. Worst = high-cost case at the low prices; best = low-cost case at the high prices. Fish sales count only where canon has an approved fish price.";
+  $("beLede").textContent="Counted cost per kg of plant against the sale prices in canon, per unit type. Worst = high-cost case at the low prices; best = low-cost case at the high prices. Fish sales count only where canon has an approved fish price. The score uses the base-case sales channel; the upside column uses the upside channel.";
   $("beScope").textContent=`A break-even price of ≤ 0 means the other product alone covers the counted cost. ${B.label} Run file ${B.run_file}.`;
   beDraw();
 }

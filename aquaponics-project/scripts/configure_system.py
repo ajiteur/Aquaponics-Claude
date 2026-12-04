@@ -194,7 +194,12 @@ class Catalog:
         self.rules = components.get("design_rules", {})
         self.running = {}
         for item in components.get("running_inputs", []):
-            self.running[(item["input_id"], item["region"])] = item
+            key = (item["input_id"], item["region"])
+            # A price can hold several sales channels (bulk, live direct ...). The one marked
+            # scenario_case "base" is the default here; scripts/break_even_view.py picks by channel.
+            if key in self.running and item.get("scenario_case") != "base":
+                continue
+            self.running[key] = item
         self.labour_regimes = {x["regime_id"]: x for x in components.get("labour_regimes", [])}
         self.fish = {f["species_key"]: f for f in species.get("fish", [])}
         self.plants = {p["species_key"]: p for p in species.get("plants", [])}

@@ -6864,29 +6864,32 @@
     {
       "input_id": "tilapia_sale_price_per_kg",
       "region": "india",
+      "channel": "farm_gate_bulk",
+      "scenario_case": "base",
+      "product_form": "whole fish, dead or chilled, sold in bulk to traders or wholesalers",
       "unit": "INR/kg",
       "value": {
-        "low": 100.0,
-        "high": 250.0
+        "low": 60.0,
+        "high": 154.0
       },
       "favourable": "high",
-      "price_basis": "Whole tilapia sold by the grower: Rs 100/kg wholesale from a Satara farmer company (MOQ 300 kg) to Rs 250/kg live bulk for restaurants in Bengaluru. A consumer-facing Bengaluru rate of Rs 320/kg is kept out of the range (retail, source not named).",
+      "price_basis": "Low: Rs 60-90/kg national farm-gate, by size (Business Standard 2022 citing CII-WorldFish; PRC_0001). High: Rs 150/kg wholesale for 500 g GIFT near Pune (2020; PRC_0005) and Rs 153.81/kg average realisation for chilled GIFT in Kerala (Nair et al. 2024; PRC_0002). Not used: Rs 10-20/kg (one Telangana farmer, PRC_0004) is kept as a downside anecdote.",
       "source_ids": [
-        "tradeindia_tilapia_satara",
-        "indiamart_red_tilapia_bengaluru",
-        "oneindia_tilapia_bangalore_2026"
+        "business_standard_2022_tilapia_india",
+        "bridge_chronicle_2020_gift_pune",
+        "nair_2024_ijf_live_fish_kerala"
       ],
-      "source_tier": "tier_3",
+      "source_tier": "tier_1 (Kerala survey) + tier_2/3",
       "source_gate": "conditional",
-      "source_gate_reason": "Online listings (Tier 3), undated, one seller each; no official farm-gate series found.",
+      "source_gate_reason": "One peer-reviewed survey (Kerala) and two news reports; no official state farm-gate series could be read (NFDB weekly PDFs blocked from this environment).",
       "confidence": "low",
-      "confidence_reason": "Three listings span Rs 100-320/kg and differ in channel (wholesale, live restaurant bulk, retail) and state. A farm-gate price for a 0.5 kg fish in Karnataka is not recorded; the low end comes from Maharashtra.",
+      "confidence_reason": "Three sources agree on the order of magnitude, but they are from three states and three years, and size grade is not stated. No Karnataka value.",
       "corroboration": {
-        "status": "conflicting",
+        "status": "corroborated",
         "source_ids": [
-          "tradeindia_tilapia_satara",
-          "indiamart_red_tilapia_bengaluru",
-          "oneindia_tilapia_bangalore_2026"
+          "business_standard_2022_tilapia_india",
+          "bridge_chronicle_2020_gift_pune",
+          "nair_2024_ijf_live_fish_kerala"
         ]
       },
       "currency_code": "INR",
@@ -6894,28 +6897,87 @@
         "region": "india",
         "currency_code": "INR",
         "price_year": {
-          "low": 2026,
-          "high": 2026
+          "low": 2022,
+          "high": 2024
         },
-        "price_year_basis": "retail_listing_read_date",
-        "note": "Rs 250 is Bengaluru (Karnataka); Rs 100 is Satara (Maharashtra)."
+        "price_year_basis": "stated_in_source"
       },
       "tax": {
-        "vat_included": null,
-        "vat_rate": null,
-        "vat_rate_basis": null,
-        "note": "A sale price, not a cost. GST basis of the listings not recorded; Rs 250 says 'excluding all taxes'."
+        "vat_included": false,
+        "vat_rate": 0.0,
+        "vat_rate_basis": "PRC_0021 (fresh or chilled fish HSN 0302 nil GST; live fish HSN 0301 not confirmed)",
+        "note": "A sale price of fresh fish; GST nil, so with and without GST are the same."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 016",
-      "use": "Fish sales offset only (build.fish_credit). Never part of counted cost.",
+      "approval_batch": "Approval Batch 034",
+      "use": "Fish sales offset only (build.fish_credit) and the break-even view. Never part of counted cost.",
       "approval_status": "approved_for_scenario_use",
       "approval": {
         "approved_by": "Ajit",
-        "approved_date_local": "2026-12-03",
-        "scope": "Approval Batch 016 B1: Rs 100-250/kg for the fish sales offset only, labelled low confidence; farm-gate price stays open as UQ-024",
-        "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
-      }
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B1, D1: India tilapia bulk farm-gate price, base case",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      },
+      "replaces": "tilapia_sale_price_per_kg (india) Rs 100-250/kg, Approval Batch 016 B1 (replaced by Batch 034 B3)"
+    },
+    {
+      "input_id": "tilapia_sale_price_per_kg",
+      "region": "india",
+      "channel": "live_direct",
+      "scenario_case": "upside",
+      "product_form": "live whole fish sold by the grower to consumers, retailers or restaurants",
+      "unit": "INR/kg",
+      "value": {
+        "low": 194.0,
+        "high": 250.0
+      },
+      "favourable": "high",
+      "price_basis": "Low: Rs 193.52/kg average realisation for live GIFT in Kerala (Nair et al. 2024; PRC_0002), 25.8% above chilled. High: Rs 250/kg live bulk for Bengaluru restaurants (IndiaMART, already in the catalog) and Rs 250/kg farmer retail near Pune (PRC_0005).",
+      "source_ids": [
+        "nair_2024_ijf_live_fish_kerala",
+        "indiamart_red_tilapia_bengaluru",
+        "bridge_chronicle_2020_gift_pune"
+      ],
+      "source_tier": "tier_1 + tier_3",
+      "source_gate": "conditional",
+      "source_gate_reason": "One peer-reviewed survey plus a listing and a news report.",
+      "confidence": "low",
+      "confidence_reason": "The live premium is measured (26-33% across species); the level depends on a grower building a live-sale channel, which costs time, transport and mortality risk (PRC_0003). Not a base case.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "nair_2024_ijf_live_fish_kerala",
+          "indiamart_red_tilapia_bengaluru",
+          "bridge_chronicle_2020_gift_pune"
+        ]
+      },
+      "currency_code": "INR",
+      "market": {
+        "region": "india",
+        "currency_code": "INR",
+        "price_year": {
+          "low": 2020,
+          "high": 2026
+        },
+        "price_year_basis": "stated_in_source"
+      },
+      "tax": {
+        "vat_included": false,
+        "vat_rate": 0.0,
+        "vat_rate_basis": "PRC_0021 (fresh or chilled fish HSN 0302 nil GST; live fish HSN 0301 not confirmed)",
+        "note": "A sale price of fresh fish; GST nil, so with and without GST are the same."
+      },
+      "status": "candidate",
+      "approval_batch": "Approval Batch 034",
+      "use": "Fish sales offset only (build.fish_credit) and the break-even view. Never part of counted cost.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B2, D1: India tilapia live direct sale, upside case",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      },
+      "replaces": "tilapia_sale_price_per_kg (india) Rs 100-250/kg, Approval Batch 016 B1 (replaced by Batch 034 B3)"
     },
     {
       "input_id": "calcium_nitrate_price_per_kg",
