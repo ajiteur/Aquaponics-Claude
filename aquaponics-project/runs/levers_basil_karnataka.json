@@ -17,7 +17,7 @@
       200,
       250
     ],
-    "fish_price_grid_origin": "Points to read off, not evidence. Candidate listings Rs 100-250/kg (Batch 016 B1); Ajit has no live Bangalore price (2026-12-02); farm-gate price is UQ-024.",
+    "fish_price_grid_origin": "Points to read off, not evidence. Bulk farm-gate Rs 60-154/kg (base case) and live direct sale Rs 194-250/kg (upside), Approval Batch 034 B1-B3; Ajit has no live Bangalore price (2026-12-02); no Karnataka farm-gate series (UQ-024).",
     "levers": [
       {
         "lever_id": "sell_the_fish",
@@ -29,17 +29,17 @@
             "enabled": true
           }
         },
-        "evidence": "Fish output from the configurator (feed / FCR). Price tilapia_sale_price_per_kg Rs 100-250/kg (candidate, Batch 016).",
+        "evidence": "Fish output from the configurator (feed / FCR). Price tilapia_sale_price_per_kg, base-case channel farm_gate_bulk Rs 60-154/kg (approved for scenario use, Batch 034 B1).",
         "source_ids": [
-          "tradeindia_tilapia_satara",
-          "indiamart_red_tilapia_bengaluru",
-          "oneindia_tilapia_bangalore_2026"
+          "business_standard_2022_tilapia_india",
+          "bridge_chronicle_2020_gift_pune",
+          "nair_2024_ijf_live_fish_kerala"
         ],
-        "source_tier": "tier_3",
+        "source_tier": "tier_1 (Kerala survey) + tier_2/3",
         "confidence": "low",
-        "confidence_reason": "Three online listings, different channels and states; no Karnataka farm-gate series. SRAC 5006 notes the fish side of studied systems was often not profitable.",
-        "origin": "candidate price pending Ajit's approval",
-        "caveat": "Fish sold at the listed price with no loss, grading or transport cost. Selling 1.8 t of live fish a year needs a buyer."
+        "confidence_reason": "Three sources agree on the order of magnitude, but from three states and three years, size grade not stated; no Karnataka farm-gate series. SRAC 5006 notes the fish side of studied systems was often not profitable.",
+        "origin": "candidate price approved for scenario use (Approval Batch 034 B1, D1: base case)",
+        "caveat": "Fish sold in bulk at the listed price with no loss, grading or transport cost. Selling 1.8 t of fish a year needs a buyer."
       },
       {
         "lever_id": "aeration_from_oxygen_demand",

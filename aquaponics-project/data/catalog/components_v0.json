@@ -6864,29 +6864,201 @@
     {
       "input_id": "tilapia_sale_price_per_kg",
       "region": "india",
+      "channel": "farm_gate_bulk",
+      "scenario_case": "base",
+      "product_form": "whole fish, dead or chilled, sold in bulk to traders or wholesalers",
       "unit": "INR/kg",
       "value": {
-        "low": 100.0,
+        "low": 60.0,
+        "high": 154.0
+      },
+      "favourable": "high",
+      "price_basis": "Low: Rs 60-90/kg national farm-gate, by size (Business Standard 2022 citing CII-WorldFish; PRC_0001). High: Rs 150/kg wholesale for 500 g GIFT near Pune (2020; PRC_0005) and Rs 153.81/kg average realisation for chilled GIFT in Kerala (Nair et al. 2024; PRC_0002). Not used: Rs 10-20/kg (one Telangana farmer, PRC_0004) is kept as a downside anecdote.",
+      "source_ids": [
+        "business_standard_2022_tilapia_india",
+        "bridge_chronicle_2020_gift_pune",
+        "nair_2024_ijf_live_fish_kerala"
+      ],
+      "source_tier": "tier_1 (Kerala survey) + tier_2/3",
+      "source_gate": "conditional",
+      "source_gate_reason": "One peer-reviewed survey (Kerala) and two news reports; no official state farm-gate series could be read (NFDB weekly PDFs blocked from this environment).",
+      "confidence": "low",
+      "confidence_reason": "Three sources agree on the order of magnitude, but they are from three states and three years, and size grade is not stated. No Karnataka value.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "business_standard_2022_tilapia_india",
+          "bridge_chronicle_2020_gift_pune",
+          "nair_2024_ijf_live_fish_kerala"
+        ]
+      },
+      "currency_code": "INR",
+      "market": {
+        "region": "india",
+        "currency_code": "INR",
+        "price_year": {
+          "low": 2022,
+          "high": 2024
+        },
+        "price_year_basis": "stated_in_source"
+      },
+      "tax": {
+        "vat_included": false,
+        "vat_rate": 0.0,
+        "vat_rate_basis": "PRC_0021 (fresh or chilled fish HSN 0302 nil GST; live fish HSN 0301 not confirmed)",
+        "note": "A sale price of fresh fish; GST nil, so with and without GST are the same."
+      },
+      "status": "candidate",
+      "approval_batch": "Approval Batch 034",
+      "use": "Fish sales offset only (build.fish_credit) and the break-even view. Never part of counted cost.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B1, D1: India tilapia bulk farm-gate price, base case",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      },
+      "replaces": "tilapia_sale_price_per_kg (india) Rs 100-250/kg, Approval Batch 016 B1 (replaced by Batch 034 B3)"
+    },
+    {
+      "input_id": "tilapia_sale_price_per_kg",
+      "region": "india",
+      "channel": "live_direct",
+      "scenario_case": "upside",
+      "product_form": "live whole fish sold by the grower to consumers, retailers or restaurants",
+      "unit": "INR/kg",
+      "value": {
+        "low": 194.0,
         "high": 250.0
       },
       "favourable": "high",
-      "price_basis": "Whole tilapia sold by the grower: Rs 100/kg wholesale from a Satara farmer company (MOQ 300 kg) to Rs 250/kg live bulk for restaurants in Bengaluru. A consumer-facing Bengaluru rate of Rs 320/kg is kept out of the range (retail, source not named).",
+      "price_basis": "Low: Rs 193.52/kg average realisation for live GIFT in Kerala (Nair et al. 2024; PRC_0002), 25.8% above chilled. High: Rs 250/kg live bulk for Bengaluru restaurants (IndiaMART, already in the catalog) and Rs 250/kg farmer retail near Pune (PRC_0005).",
       "source_ids": [
-        "tradeindia_tilapia_satara",
+        "nair_2024_ijf_live_fish_kerala",
         "indiamart_red_tilapia_bengaluru",
-        "oneindia_tilapia_bangalore_2026"
+        "bridge_chronicle_2020_gift_pune"
+      ],
+      "source_tier": "tier_1 + tier_3",
+      "source_gate": "conditional",
+      "source_gate_reason": "One peer-reviewed survey plus a listing and a news report.",
+      "confidence": "low",
+      "confidence_reason": "The live premium is measured (26-33% across species); the level depends on a grower building a live-sale channel, which costs time, transport and mortality risk (PRC_0003). Not a base case.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "nair_2024_ijf_live_fish_kerala",
+          "indiamart_red_tilapia_bengaluru",
+          "bridge_chronicle_2020_gift_pune"
+        ]
+      },
+      "currency_code": "INR",
+      "market": {
+        "region": "india",
+        "currency_code": "INR",
+        "price_year": {
+          "low": 2020,
+          "high": 2026
+        },
+        "price_year_basis": "stated_in_source"
+      },
+      "tax": {
+        "vat_included": false,
+        "vat_rate": 0.0,
+        "vat_rate_basis": "PRC_0021 (fresh or chilled fish HSN 0302 nil GST; live fish HSN 0301 not confirmed)",
+        "note": "A sale price of fresh fish; GST nil, so with and without GST are the same."
+      },
+      "status": "candidate",
+      "approval_batch": "Approval Batch 034",
+      "use": "Fish sales offset only (build.fish_credit) and the break-even view. Never part of counted cost.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B2, D1: India tilapia live direct sale, upside case",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      },
+      "replaces": "tilapia_sale_price_per_kg (india) Rs 100-250/kg, Approval Batch 016 B1 (replaced by Batch 034 B3)"
+    },
+    {
+      "input_id": "lettuce_wholesale_price_per_head",
+      "region": "netherlands",
+      "channel": "wholesaler_selling",
+      "scenario_case": "base",
+      "product_form": "head, category I",
+      "unit": "EUR/head",
+      "value": {
+        "low": 0.78,
+        "high": 0.91
+      },
+      "favourable": "high",
+      "price_basis": "RNM Rungis September 2025 average wholesaler price excl. VAT: EUR 9.38 per carton of 12 French category I lettuces (0.78/head); EUR 9.11 per carton of 10 Dutch iceberg (0.91/head) (PRC_0017).",
+      "source_ids": [
+        "rnm_rungis_2025_09_grossistes"
+      ],
+      "source_tier": "tier_1",
+      "source_gate": "trusted",
+      "source_gate_reason": "Official French market news series, read verbatim.",
+      "confidence": "medium",
+      "confidence_reason": "One month at one market; a wholesaler's selling price, so a grower gets less. The Flemish producer auction range EUR 0.19-0.72 (UE_0008, pending) is the grower-side line.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "rnm_rungis_2025_09_grossistes",
+          "vbt_landbouwcijfers_vlaanderen_weekly_prices"
+        ]
+      },
+      "currency_code": "EUR",
+      "market": {
+        "region": "netherlands",
+        "currency_code": "EUR",
+        "price_year": {
+          "low": 2025,
+          "high": 2025
+        },
+        "price_year_basis": "stated_in_source"
+      },
+      "tax": {
+        "vat_included": false,
+        "vat_rate": 0.09,
+        "vat_rate_basis": "tax_rules.netherlands (food, reduced rate)",
+        "note": "French HT price; with 9% BTW: EUR 0.85-0.99."
+      },
+      "status": "candidate",
+      "approval_batch": "Approval Batch 034",
+      "use": "Sale price for scripts/break_even_view.py only. Never part of counted cost.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B5: Netherlands lettuce wholesaler price, excl. BTW",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      }
+    },
+    {
+      "input_id": "lettuce_wholesale_price_per_kg",
+      "region": "india",
+      "channel": "b2b_wholesale",
+      "scenario_case": "base",
+      "product_form": "iceberg lettuce heads",
+      "unit": "INR/kg",
+      "value": {
+        "low": 25.0,
+        "high": 81.0
+      },
+      "favourable": "high",
+      "price_basis": "IndiaMART Bengaluru 'lettuce iceberg' page (updated 16 Sep 2026): 19 priced sellers, Rs 25-81/kg, median Rs 65; one Rs 0.40 listing dropped as an error (PRC_0019).",
+      "source_ids": [
+        "indiamart_hyperpure_lettuce_bengaluru_2026"
       ],
       "source_tier": "tier_3",
       "source_gate": "conditional",
-      "source_gate_reason": "Online listings (Tier 3), undated, one seller each; no official farm-gate series found.",
+      "source_gate_reason": "B2B asking prices.",
       "confidence": "low",
-      "confidence_reason": "Three listings span Rs 100-320/kg and differ in channel (wholesale, live restaurant bulk, retail) and state. A farm-gate price for a 0.5 kg fish in Karnataka is not recorded; the low end comes from Maharashtra.",
+      "confidence_reason": "Many sellers and a stable median, but asking prices with the market level not stated. First India lettuce price in the repo (closes the 'India lettuce is a gap' note).",
       "corroboration": {
-        "status": "conflicting",
+        "status": "corroborated",
         "source_ids": [
-          "tradeindia_tilapia_satara",
-          "indiamart_red_tilapia_bengaluru",
-          "oneindia_tilapia_bangalore_2026"
+          "indiamart_hyperpure_lettuce_bengaluru_2026"
         ]
       },
       "currency_code": "INR",
@@ -6897,24 +7069,78 @@
           "low": 2026,
           "high": 2026
         },
-        "price_year_basis": "retail_listing_read_date",
-        "note": "Rs 250 is Bengaluru (Karnataka); Rs 100 is Satara (Maharashtra)."
+        "price_year_basis": "retail_listing_read_date"
       },
       "tax": {
-        "vat_included": null,
-        "vat_rate": null,
-        "vat_rate_basis": null,
-        "note": "A sale price, not a cost. GST basis of the listings not recorded; Rs 250 says 'excluding all taxes'."
+        "vat_included": false,
+        "vat_rate": 0.0,
+        "vat_rate_basis": "PRC_0021 (fresh vegetables exempt)",
+        "note": "With and without GST are the same."
       },
       "status": "candidate",
-      "approval_batch": "Approval Batch 016",
-      "use": "Fish sales offset only (build.fish_credit). Never part of counted cost.",
+      "approval_batch": "Approval Batch 034",
+      "use": "Sale price for scripts/break_even_view.py only. Never part of counted cost.",
       "approval_status": "approved_for_scenario_use",
       "approval": {
         "approved_by": "Ajit",
-        "approved_date_local": "2026-12-03",
-        "scope": "Approval Batch 016 B1: Rs 100-250/kg for the fish sales offset only, labelled low confidence; farm-gate price stays open as UQ-024",
-        "record": "Approval Batches 016 to 018, approved as recommended (project chat 2026-12-03 00:08 Europe/Amsterdam)"
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B6: India lettuce B2B iceberg price",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      },
+      "median": 65.0
+    },
+    {
+      "input_id": "lettuce_wholesale_price_per_kg",
+      "region": "india",
+      "channel": "specialty_b2b",
+      "scenario_case": "upside",
+      "product_form": "leafy, butterhead, red oak, hydroponic or aquaponic lettuce",
+      "unit": "INR/kg",
+      "value": {
+        "low": 80.0,
+        "high": 180.0
+      },
+      "favourable": "high",
+      "price_basis": "IndiaMART Bengaluru 'lettuce' page (5 Oct 2026): hydroponic and aquaponic growers list Rs 80-180/kg (Overseasgreens hydroponic 80, Esha Farms 100, Hydrogarden 110, Baasky 120, Jalajashree Aquaponic Farms 175 organic red oak) (PRC_0019).",
+      "source_ids": [
+        "indiamart_hyperpure_lettuce_bengaluru_2026"
+      ],
+      "source_tier": "tier_3",
+      "source_gate": "conditional",
+      "source_gate_reason": "B2B asking prices.",
+      "confidence": "low",
+      "confidence_reason": "Several growers like the base unit; asking prices only.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "indiamart_hyperpure_lettuce_bengaluru_2026"
+        ]
+      },
+      "currency_code": "INR",
+      "market": {
+        "region": "india",
+        "currency_code": "INR",
+        "price_year": {
+          "low": 2026,
+          "high": 2026
+        },
+        "price_year_basis": "retail_listing_read_date"
+      },
+      "tax": {
+        "vat_included": false,
+        "vat_rate": 0.0,
+        "vat_rate_basis": "PRC_0021 (fresh vegetables exempt)",
+        "note": "With and without GST are the same."
+      },
+      "status": "candidate",
+      "approval_batch": "Approval Batch 034",
+      "use": "Sale price for scripts/break_even_view.py only. Never part of counted cost.",
+      "approval_status": "approved_for_scenario_use",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 034 B7: India lettuce specialty growers, upside case",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
       }
     },
     {

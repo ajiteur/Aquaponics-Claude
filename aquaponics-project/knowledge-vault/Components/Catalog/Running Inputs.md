@@ -15,6 +15,7 @@ estimates only where the approval column says so. Missing values show as "not re
 | `greenhouse_heat_demand_m3_gas_per_m2_yr` | netherlands | 21 to 30 m3 gas / m2 greenhouse / yr | unlit sweet-pepper greenhouse: modern 2018 type 21-24, 2005 reference 30 (Energiemonitor 2015 data) | tier_2 | low | single_source | not recorded |
 | `heat_pump_seasonal_cop` | netherlands | 3.70 to 4.60 kWh heat per kWh electricity (seasonal) | not recorded | tier_2 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-11-26) |
 | `lettuce_seed_price_each` | netherlands | 0.0289 to 0.0499 EUR/pelleted seed | basis not stated (21%) | tier_3 | medium | conflicting | pending_batch_004 |
+| `lettuce_wholesale_price_per_head` | netherlands | 0.78 to 0.91 EUR/head | excl. VAT/GST (9%) | tier_1 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
 | `natural_gas_price_per_m3` | netherlands | 1.34 to 1.45 EUR/m3 | incl. VAT/GST (21%) | tier_1 | high | single_source | not recorded |
 | `propagation_cell_price_each` | netherlands | 0.0925 to 0.13 EUR per plug | basis not stated (21%) | tier_3 | medium | corroborated | pending_batch_004 |
 | `water_price_per_m3` | netherlands | 1.34 to 1.82 EUR/m3 | incl. VAT/GST (9%) | tier_1 | medium | corroborated | not recorded |
@@ -22,12 +23,15 @@ estimates only where the approval column says so. Missing values show as "not re
 | `calcium_nitrate_price_per_kg` | india | 30 to 58 INR/kg | basis not stated (5%) | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-03) |
 | `fingerling_price_each` | india | 4 INR/fish | basis not stated | tier_1 | medium | corroborated | not recorded |
 | `fish_feed_price_per_kg` | india | 45 to 47 INR/kg | basis not stated | tier_3 | low | conflicting | not recorded |
+| `lettuce_wholesale_price_per_kg` | india | 25 to 81 INR/kg | excl. VAT/GST (0%) | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
+| `lettuce_wholesale_price_per_kg` | india | 80 to 180 INR/kg | excl. VAT/GST (0%) | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
 | `magnesium_sulphate_price_per_kg` | india | 12 to 48 INR/kg | basis not stated | tier_3 | low | single_source | approved_for_scenario_use (Ajit, 2026-12-03) |
 | `monopotassium_phosphate_price_per_kg` | india | 65 to 174 INR/kg | basis not stated (5%) | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-12-03) |
 | `ph_base_koh_price_per_kg` | india | 70 to 99 INR/kg KOH flakes | basis not stated | tier_3 | medium | corroborated | approved_for_scenario_use (Ajit, 2026-11-26) |
 | `potassium_nitrate_price_per_kg` | india | 50 to 105 INR/kg | basis not stated (5%) | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-03) |
 | `propagation_cell_price_each` | india | 0.05 to 0.34 INR per tray cell | basis not stated | tier_3 | low | corroborated | pending_batch_004 |
-| `tilapia_sale_price_per_kg` | india | 100 to 250 INR/kg | basis not stated | tier_3 | low | conflicting | approved_for_scenario_use (Ajit, 2026-12-03) |
+| `tilapia_sale_price_per_kg` | india | 60 to 154 INR/kg | excl. VAT/GST (0%) | tier_1 (Kerala survey) + tier_2/3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
+| `tilapia_sale_price_per_kg` | india | 194 to 250 INR/kg | excl. VAT/GST (0%) | tier_1 + tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
 | `water_price_per_m3` | india | 99 to 163 INR/m3 | basis not stated | tier_1 | medium | single_source | pending_batch_002 |
 
 ## Related Notes

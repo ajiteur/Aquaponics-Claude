@@ -63,6 +63,58 @@ class PriceTests(unittest.TestCase):
         self.assertEqual((p["low"], p["high"]), (1.0, 2.0))
 
 
+class ChannelTests(unittest.TestCase):
+    CATALOG = {"running_inputs": [
+        dict(price_item(value={"low": 1, "high": 2}), input_id="fish_sale_price_per_kg", region="a", channel="bulk",
+             scenario_case="base"),
+        dict(price_item(value={"low": 5, "high": 6}), input_id="fish_sale_price_per_kg", region="a", channel="live",
+             scenario_case="upside"),
+    ]}
+
+    def resolve(self, spec):
+        return bev.resolve_price({"ref": "catalog.running_inputs.fish_sale_price_per_kg", **spec}, "a",
+                                 self.CATALOG, {}, {}, "here")
+
+    def test_channel_picks_its_price(self):
+        self.assertEqual((self.resolve({"channel": "live"})["low"]), 5.0)
+        self.assertEqual((self.resolve({"channel": "bulk"})["channel"]), "bulk")
+
+    def test_two_channels_without_a_choice_is_an_error(self):
+        with self.assertRaises(bev.ConfigError):
+            self.resolve({})
+
+    def test_unknown_channel_is_a_gap(self):
+        self.assertIn("gap", self.resolve({"channel": "retail"}))
+
+    def test_upside_spec_keeps_the_ref(self):
+        up = bev.upside_spec({"ref": "x", "region": "a", "channel": "bulk", "upside": {"channel": "live"}})
+        self.assertEqual(up, {"ref": "x", "region": "a", "channel": "live"})
+        self.assertIsNone(bev.upside_spec({"ref": "x"}))
+
+    def test_configurator_default_is_the_base_case(self):
+        for order in (self.CATALOG["running_inputs"], list(reversed(self.CATALOG["running_inputs"]))):
+            cat = bev.cs.Catalog({"running_inputs": order}, {}, {})
+            self.assertEqual(cat.running[("fish_sale_price_per_kg", "a")]["channel"], "bulk")
+
+
+class PerHeadTests(unittest.TestCase):
+    def test_price_per_head_becomes_per_kg_with_the_builds_heads(self):
+        case = {"sizing": {"plants_started_per_yr": 1000, "plant_kg_yr": 200}}
+        self.assertEqual(bev.per_kg({"low": 1.0, "high": 2.0, "per": "head"}, case), {"low": 5.0, "high": 10.0})
+
+    def test_price_per_kg_is_unchanged(self):
+        p = {"low": 1.0, "high": 2.0, "per": "kg"}
+        self.assertIs(bev.per_kg(p, {"sizing": {}}), p)
+
+    def test_per_head_without_a_head_count_is_no_price(self):
+        self.assertIsNone(bev.per_kg({"low": 1.0, "high": 2.0, "per": "head"}, {"sizing": {"plant_kg_yr": 200}}))
+
+    def test_unit_per_head_is_read_from_canon(self):
+        locations = {"here": {"x": dict(price_item(), unit="EUR/head")}}
+        p = bev.resolve_price({"ref": "locations.here.x"}, "r", {}, locations, {}, "here")
+        self.assertEqual(p["per"], "head")
+
+
 class MathTests(unittest.TestCase):
     def test_margin_and_fish_credit(self):
         # cost 1000, 100 kg plant, 50 kg fish: cost/kg 10; fish at 4 -> net 8.
@@ -126,6 +178,19 @@ class RunViewTests(unittest.TestCase):
         p = basil["plant_price"]
         expected = (p["low"] + p["high"]) / 2 - no_fish["cases"]["mid"]["cost_per_kg_plant"]
         self.assertAlmostEqual(no_fish["margin_per_kg_plant_worst_mid_best"][1], expected, places=1)
+
+    def test_karnataka_tilapia_uses_bulk_with_live_upside(self):
+        m = next(x for x in self.res["markets"] if x["market"] == "karnataka")
+        basil = next(c for c in m["crops"] if c["crop"] == "basil")
+        self.assertEqual(basil["fish_price"]["channel"], "farm_gate_bulk")
+        self.assertEqual(basil["fish_price_upside"]["channel"], "live_direct")
+        coupled = next(u for u in basil["units"] if u["unit"] == "coupled")
+        self.assertEqual(coupled["upside"]["fish_channel"], "live_direct")
+        # A higher fish price can only raise the margin.
+        for base, up in zip(coupled["margin_per_kg_plant_worst_mid_best"],
+                            coupled["upside"]["margin_per_kg_plant_worst_mid_best"]):
+            self.assertGreater(up, base)
+        self.assertIsNone(next(u for u in basil["units"] if u["unit"] == "no_fish")["upside"])
 
     def test_dashboard_export_carries_the_view(self):
         be = edd.break_even("runs/break_even_view.json")
