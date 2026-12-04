@@ -96,7 +96,7 @@ From Reddit r/aquaponics (2024), permies.com (2012-2016), the Open Source Ecolog
 ## What to do next, in order
 
 1. **A tilapia farm-gate price (UQ-024).** Ajit has none today. Karnataka: a state fisheries or NFDB market report, a KVAFSU rate list, or two buyer quotes for 0.5 kg live fish. Netherlands: one quote decides whether €8-10/kg is realistic.
-2. **Your tap or borewell alkalinity test** (also closes UQ-019 for your site).
+2. **Your tap or borewell alkalinity test** (deferred to the real-farm phase, Ajit 2026-12-04; UQ-019 is closed with a cautious base case).
 3. **A summer heat-stress rule for basil**, so dropping the fan-pad is priced honestly, and fan-pad days per year.
 4. **A part-year season option** for the Netherlands.
 5. **A priced solar PV system and an airlift kWh figure.**

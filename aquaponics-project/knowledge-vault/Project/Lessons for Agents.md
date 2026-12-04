@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Check every reader of a value when a decision "keeps the default"
+
+- **What happened:** the UQ-019 brief said the decision kept the current default (returns 0). The daily model did use 0, but the configurator took the midpoint of 11-210 g, which credits about half the returns.
+- **Why:** the default lives in two places: the daily model's return terms and the catalog range the configurator reads.
+- **Fix:** before you record a decision on a parameter, search for every reader (`grep -rn "<parameter or ticket id>" scripts src runs`). Make each reader follow the decision, or say why not.
+- **Check:** the low, mid and high cases of each reader match the decision; `tests/test_configure_system.py` checks the pH base mid.
+
 ## 2026-12-04: Add a new run block to the run-file test
 
 - **What happened:** a new run file with a `break_even_view` block failed `tests/test_run_local.py`. The test lists every known block by name.

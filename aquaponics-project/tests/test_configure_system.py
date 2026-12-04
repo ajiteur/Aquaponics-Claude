@@ -392,6 +392,8 @@ class SiteModelTests(unittest.TestCase):
         ka = cs.build_result(self.base("configure_basil_dwc_karnataka"), run_simulation=False)
         lines = {k: next(r for r in ka["cases"][k]["running"] if r["line_id"] == "ph_base") for k in cs.CASES}
         self.assertLess(lines["low_cost"]["cost_per_year"], lines["high_cost"]["cost_per_year"])
+        # UQ-019 (Ajit, 2026-12-04): the mid case credits no alkalinity returns, so it buys as much as the high case.
+        self.assertEqual(lines["mid"]["quantity"], lines["high_cost"]["quantity"])
         nl = cs.build_result(self.base("configure_basil_dwc_nl"), run_simulation=False)
         self.assertTrue(any("ph_base_koh_price_per_kg for netherlands" in g for g in nl["gaps"]))
 

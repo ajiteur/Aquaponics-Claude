@@ -124,7 +124,7 @@
       },
       {
         "lever_id": "ph_base_low_end",
-        "label": "Use hard borewell or tap water whose alkalinity covers most of the acid (pH base at the low end)",
+        "label": "Credit all alkalinity returns, or use hard borewell or tap water (pH base at the low end, the UQ-019 upside)",
         "kind": "site_test",
         "group": "conditional",
         "patch": {
@@ -132,12 +132,12 @@
             "ph_base_g_per_kg_feed": 11
           }
         },
-        "evidence": "UQ-019 range 11-168 g base per kg feed. Bengaluru borewells carry 88-530 mg/L alkalinity (PHB_0011).",
+        "evidence": "Catalog range 11-210 g base per kg feed; the base case (mid, UQ-019 decision 2026-12-04) credits no returns (210). Bengaluru borewells carry 88-530 mg/L alkalinity (PHB_0011).",
         "source_tier": "tier_1",
         "confidence": "low",
         "confidence_reason": "Depends on Ajit's own water test; very hard water may need acid instead, which is not priced.",
         "origin": "low end of the UQ-019 scenario range",
-        "caveat": "Conditional on a tap or borewell alkalinity test."
+        "caveat": "Conditional on a tap or borewell alkalinity test, deferred to the real-farm phase (Ajit, 2026-12-04)."
       },
       {
         "lever_id": "rainwater_or_borewell",
