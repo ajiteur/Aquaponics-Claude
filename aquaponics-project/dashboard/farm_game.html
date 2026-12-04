@@ -80,7 +80,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}td{padding:5px 4px;bord
   <div class="hud">
     <div class="row"><span class="clock" id="clock">Day 1 · 06:00</span><span id="sky" class="tag">Day</span></div>
     <div class="row" role="group" aria-label="Speed">
-      <button id="sp0" aria-pressed="false">Pause</button><button id="sp1" aria-pressed="true">1×</button><button id="sp4" aria-pressed="false">4×</button><button id="sp16" aria-pressed="false">16×</button>
+      <button id="sp0" aria-pressed="false">Pause</button><button id="sp1" aria-pressed="true">1×</button><button id="sp4" aria-pressed="false">4×</button><button id="sp16" aria-pressed="false">16×</button><button id="sp64" aria-pressed="false">64×</button><button id="next">Next day</button>
       <button id="newFarm">New farm</button>
     </div>
   </div>
@@ -96,10 +96,11 @@ table{border-collapse:collapse;width:100%;font-size:14px}td{padding:5px 4px;bord
 </div></section>
 <div class="toast" id="toast" aria-live="polite"></div>
 
-<script src="https://cdn.jsdelivr.net/pyodide/v0.27.2/full/pyodide.js"></script>
+<script src="pyodide/pyodide.js"></script>
 <script>
 {
-const PYO = window.PYODIDE_URL || "https://cdn.jsdelivr.net/pyodide/v0.27.2/full/";
+// Pyodide 0.27.2 core files are the artifact's own files under pyodide/: the page may fetch only its own files (connect-src 'self').
+const PYO = new URL("pyodide/", location.href).href;
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num = (v, d = 1) => v == null || isNaN(v) ? "n/a" : Number(v).toLocaleString("en", {maximumFractionDigits: d, minimumFractionDigits: 0});
@@ -170,7 +171,11 @@ $("picks").addEventListener("click", e => { const b = e.target.closest(".card");
 
 /* ---------- engine (Pyodide) ---------- */
 async function loadEngine() {
-  py = await loadPyodide({indexURL: PYO});
+  // The artifact host refuses archive files, so the standard library zip ships as base64 text; it is decoded to a blob URL here.
+  const b64 = await (await fetch(PYO + "python_stdlib.zip.b64.txt")).text();
+  const bin = Uint8Array.from(atob(b64.trim()), c => c.charCodeAt(0));
+  const stdLibURL = URL.createObjectURL(new Blob([bin], {type: "application/zip"}));
+  py = await loadPyodide({indexURL: PYO, stdLibURL});
   for (const [path, text] of Object.entries(pack.files)) {
     const full = "/proj/" + path; let dir = "";
     for (const part of full.split("/").slice(1, -1)) { dir += "/" + part; try { py.FS.mkdir(dir); } catch (e) {} }
@@ -242,7 +247,7 @@ function renderPanel() {
   const [title, rows] = VIEWS[tab];
   const r = rowFor(pick), sp = SPARK[tab];
   $("panel").innerHTML = `<h2>${esc(title)} · day ${day.day}</h2>
-    <table>${rows.map(([l, k]) => { const x = reading(l, k); return `<tr><td><span class="dot st-${esc(x?.status)}" title="${esc(x?.status)}: ${esc(x?.basis)}"></span>${esc(k)}</td><td class="n">${x ? fmtVal(x.value) : "n/a"} ${esc(x?.unit || "")}</td></tr>`; }).join("")}</table>
+    <table>${rows.map(([l, k]) => { const x = reading(l, k); return `<tr><td><span class="dot st-${esc(x?.status)}" title="${esc(x?.status)}: ${esc(x?.basis)}"></span>${esc(k)}</td><td class="n">${x ? fmtVal(x.value) : "n/a"} ${x && x.value != null && !(typeof x.value === "object" && !Object.keys(x.value).length) ? esc(x.unit || "") : ""}</td></tr>`; }).join("")}</table>
     ${spark(sp[0], sp[1])}
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
       <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
@@ -255,7 +260,8 @@ $("panel").addEventListener("click", e => {
   if (c) Object.assign(pending, JSON.parse(c.dataset.cm));
   if (a || c) renderPanel();
 });
-for (const s of [0, 1, 4, 16]) $("sp" + s).onclick = () => { speed = s; for (const t of [0, 1, 4, 16]) $("sp" + t).setAttribute("aria-pressed", t === s); };
+for (const s of [0, 1, 4, 16, 64]) $("sp" + s).onclick = () => { speed = s; for (const t of [0, 1, 4, 16, 64]) $("sp" + t).setAttribute("aria-pressed", t === s); };
+$("next").onclick = () => { if (day) { clockMin = 6 * 60; stepDay(); } };
 $("newFarm").onclick = () => { $("gameView").classList.add("hidden"); $("startView").classList.remove("hidden"); renderPicks(); };
 
 /* ---------- yard ---------- */
