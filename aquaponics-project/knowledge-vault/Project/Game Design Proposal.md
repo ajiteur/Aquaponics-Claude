@@ -71,6 +71,7 @@ Ordered by how much the loop needs it.
 |---|---|---|
 | 0 | Day-state contract: one JSON snapshot per day with all layers and their trust marks | Engine work only |
 | 0 status | Built 2026-12-03 as `farm_day_snapshot_v0`: `src/farm_day_snapshot.py`, contract in `docs/farm_day_snapshot_contract.md` | In review |
+| 1 status | Built 2026-12-04 as the farm game v1: `src/game_step.py`, `data/game/farm_game_v0.json`, `dashboard/farm_game.html`. The engine runs in the browser (Pyodide). Feed and base dosing are the first player actions; problems show with countermeasures (part of phase 2) | In review |
 | 1 | Text or web day-stepper over the existing engine: pick parts, press "next day", read the panels | Phase 0 |
 | 2 | Nitrite start-up, player actions, problems with countermeasures | Phases 0-1, research for nitrite rates |
 | 3 | Goals, sites as levels, unlocks tied to accepted truths | Phase 2 |

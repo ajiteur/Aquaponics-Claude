@@ -188,6 +188,7 @@ def row_for(unit: str, res: dict, plant_price: dict, fish_price: dict,
         cases[case] = {
             "annual_cost": cost, "plant_kg_yr": r(plant_kg, 0), "fish_kg_yr": r(fish_kg, 0),
             "cost_per_kg_plant": r(cpk, 2),
+            "water_l_per_kg_plant": (s.get("water_balance") or {}).get("l_per_kg_plant"),
             "cost_per_kg_plant_incl_vat": r(res["tax_views"]["incl_vat"]["cost_per_kg_plant"][case], 2),
             "cost_per_kg_plant_excl_vat": r(res["tax_views"]["excl_vat"]["cost_per_kg_plant"][case], 2),
             "break_even_plant_price": r(cpk, 2),
@@ -282,6 +283,8 @@ def run_view(spec: dict) -> dict:
         for crop, build_file, fish in crop_fish_pairs(m):
             base = lv.load_base({"build_file": build_file})
             base["fish"] = fish
+            if m.get("build_patch"):
+                base = lv.sw.deep_merge(base, m["build_patch"])  # e.g. a structure swap (scripts/configurator_grid.py)
             region = base.get("region")
             plant_price = resolve_price(prices_spec.get(crop, {"gap": f"no price entry for {crop}"}), region,
                                         catalog, locations, tax_rules, market_id)

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farm Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE playful but exact: a small farm you walk around, every number from the real engine
+   IDEA a top-down farm yard with a day/night sky; pick-cards before play, a field notebook beside the yard
+   PICTURE the yard canvas: fish tank, sump, raft beds, shed, a farmer you move; fish and plants grow with the model
+   COLOUR grass green ground, water teal, soil brown, warm lamp yellow at night, coral for problems
+   TYPE Baloo 2 for titles and the clock, Nunito Sans for text
+   LAYOUT wide: yard left 3/5, notebook right 2/5; phone: yard, then notebook. Start screen: card rows + build card */
+:root{color-scheme:light dark;--bg:light-dark(#f3f1e7,#11170f);--panel:light-dark(#fffdf5,#1a2318);--ink:light-dark(#1d2a17,#e9eedf);--mute:light-dark(#5d6a55,#9fae95);--rule:light-dark(#d9d4bd,#2f3a2a);--grass:#5d9b3e;--water:#2f8f9d;--soil:#8a5a35;--lamp:#ffd36b;--warn:#e8743b;--high:#c8363a;--ok:#2f7d4f;--in:#3e6fb0;--ph:#c99a1e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.clock{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4vw,44px)}h2{font-size:22px;margin-bottom:8px}h3{font-size:17px;margin-bottom:6px}
+.band{padding:clamp(16px,3vw,32px) max(4vw,14px)}.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute);font-size:14px}.tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:13px;font-weight:700;border:1px solid currentColor}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}button:focus-visible{outline:3px solid var(--water);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}button:disabled{opacity:.45;cursor:not-allowed}
+.go{background:var(--grass);color:#fff;border-color:var(--grass);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.picks{display:grid;gap:14px;margin-top:16px}
+.pick h3{font-size:15px;color:var(--mute);font-family:inherit;font-weight:700}
+.cards{display:flex;flex-wrap:wrap;gap:10px}
+.card{flex:0 1 180px;text-align:left;padding:12px;border-radius:14px;min-height:96px;display:grid;gap:4px;align-content:start}
+.card b{font-family:"Baloo 2";font-size:19px}.card small{color:inherit;opacity:.8;font-size:13px;line-height:1.3}
+.card[aria-pressed=true] small{opacity:.9}
+.lock{font-size:12px;font-weight:700;color:var(--warn)}
+.start{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:start}
+.bc{background:var(--panel);border:2px solid var(--rule);border-radius:16px;padding:16px;position:sticky;top:12px}
+.big{font-family:"Baloo 2";font-size:clamp(30px,5vw,44px);line-height:1}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}.kv dt{color:var(--mute)}.kv dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s-breaks_even_in_every_case{color:var(--ok)}.s-depends_on_price_and_cost_case{color:var(--ph)}.s-does_not_break_even,.s-needs_fish_price{color:var(--high)}.s-price_gap{color:var(--mute)}
+.game{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px;align-items:start}
+.yard{position:relative;border-radius:18px;overflow:hidden;border:3px solid var(--soil);background:var(--grass);aspect-ratio:8/5;touch-action:none}
+.yard canvas{position:absolute;inset:0;width:100%;height:100%}
+.prompt{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:rgba(20,28,16,.85);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;pointer-events:none;white-space:nowrap}
+.hud{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.clock{font-size:26px}
+.note{background:var(--panel);border:2px solid var(--rule);border-radius:16px;padding:14px;display:grid;gap:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}.tabs button{min-height:40px;padding:6px 12px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}td{padding:5px 4px;border-bottom:1px solid var(--rule)}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.st-modelled{background:var(--ok)}.st-scenario_input{background:var(--in)}.st-placeholder{background:var(--ph)}.st-not_modelled{background:#999}
+.prob{border-left:5px solid var(--warn);padding:8px 10px;background:light-dark(#fff4ec,#2a1d14);border-radius:8px}
+.prob.high{border-color:var(--high)}.prob.info{border-color:var(--in);background:light-dark(#eef3fb,#162030)}
+.prob ul{margin:6px 0 0;padding-left:18px;font-size:14px}.fix{margin-top:6px;font-size:14px}.fix .go{min-height:36px;padding:4px 12px;margin-left:4px}.prob li{margin-bottom:4px}
+.toast{display:grid;gap:8px}.toast:empty{display:none}
+.toast .prob.new{animation:pop .35s ease-out}
+@keyframes pop{from{transform:translateY(20px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.toast .prob.new{animation:none}}
+.spark{width:100%;height:46px;display:block}
+.foot{font-size:13px;color:var(--mute);margin-top:14px}
+.load{padding:18px;border-radius:14px;background:var(--panel);border:2px dashed var(--rule)}
+.hidden{display:none!important}
+@media(max-width:860px){.start,.game{grid-template-columns:minmax(0,1fr)}.bc{position:static}}
+@media(max-width:600px){.card{flex:1 1 140px}.clock{font-size:22px}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+  <h1>Farm Game</h1>
+  <p class="mute" style="margin:6px 0 0">Pick a farm, then walk the yard and run it day by day on the real engine. Scenario estimate, not validated.</p>
+  <div id="load" class="load" style="margin-top:14px">Loading the farm data…</div>
+</div></section>
+
+<section class="band hidden" id="startView" style="padding-top:0"><div class="wrap start">
+  <div class="picks" id="picks"></div>
+  <aside class="bc" id="build"></aside>
+</div></section>
+
+<section class="band hidden" id="gameView" style="padding-top:0"><div class="wrap">
+  <div class="hud">
+    <div class="row"><span class="clock" id="clock">Day 1 · 06:00</span><span id="sky" class="tag">Day</span></div>
+    <div class="row" role="group" aria-label="Speed">
+      <button id="sp0" aria-pressed="false">Pause</button><button id="sp1" aria-pressed="true">1×</button><button id="sp4" aria-pressed="false">4×</button><button id="sp16" aria-pressed="false">16×</button><button id="sp64" aria-pressed="false">64×</button><button id="next">Next day</button>
+      <button id="newFarm">New farm</button>
+    </div>
+  </div>
+  <div class="game">
+    <div><div class="yard" id="yard"><canvas id="cv"></canvas><div class="prompt" id="prompt">Walk: arrow keys or tap. Act: E or tap a station.</div></div>
+      <p class="mute" style="margin:8px 0 0">One farm day lasts one minute at 1×. The engine steps the farm at midnight. Water temperature and dissolved oxygen are held at the scenario values.</p></div>
+    <div class="note">
+      <div class="toast" id="toast" aria-live="polite"></div>
+      <div class="tabs" id="tabs"></div>
+      <div id="panel"></div>
+    </div>
+  </div>
+  <p class="foot">Dots: <span class="dot st-modelled"></span>modelled <span class="dot st-scenario_input"></span>scenario input <span class="dot st-placeholder"></span>placeholder <span class="dot st-not_modelled"></span>not modelled. Problems are context for play, not a fish-safety or crop-safety claim. Costs on the build card leave out transport, own labour, land and packaging.</p>
+</div></section>
+
+<script src="pyodide/pyodide.js"></script>
+<script>
+{
+// Pyodide 0.27.2 core files are the artifact's own files under pyodide/: the page may fetch only its own files (connect-src 'self').
+const PYO = new URL("pyodide/", location.href).href;
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = (v, d = 1) => v == null || isNaN(v) ? "n/a" : Number(v).toLocaleString("en", {maximumFractionDigits: d, minimumFractionDigits: 0});
+const NAMES = {karnataka:"Karnataka", netherlands:"Netherlands", coupled:"Coupled", decoupled:"Decoupled", no_fish:"No fish", basil:"Basil", lettuce:"Lettuce", coriander:"Coriander", tilapia:"Tilapia", common_carp:"Common carp", base:"Base channel", upside:"Upside channel"};
+const nm = k => NAMES[k] || k;
+let pack, py, S = null, pick = {site:"karnataka", structure:null, unit:"coupled", crop:"basil", fish:"tilapia", channel:"base"};
+
+/* ---------- start screen ---------- */
+function rowFor(p) { return (pack.grid?.rows || []).find(r => r.key === [p.site, p.structure, p.crop, p.fish, p.unit].join("|")); }
+function startFor(p) { return pack.config.starts.find(s => s.fish === p.fish && s.crop === p.crop && s.unit === p.unit); }
+function lockReason(p) {
+  const L = pack.config.locked;
+  return L[p.fish] || L[p.crop] || L[p.unit] || L[`${p.crop}_${p.unit}`] || "Daily model not yet for this pick (build card only).";
+}
+function speciesStats(kind, id) {
+  const f = pack.files[`data/simulation/species/${kind === "fish" ? "fish" : "plants"}/${id}.json`];
+  if (!f) return "Daily model not yet";
+  const e = JSON.parse(f).environment || {};
+  const t = e.preferred_temp_c, ph = e.aquaponics_coupled_pH_scoring?.preferred_pH || e.preferred_pH;
+  return `Likes ${t ? t.min + "–" + t.max + " °C" : "n/a"} · pH ${ph ? ph.min + "–" + ph.max : "n/a"}`;
+}
+function renderPicks() {
+  const sites = pack.grid?.sites || [];
+  const site = sites.find(s => s.site === pick.site) || sites[0];
+  if (!site.structures.some(s => s.structure_id === pick.structure)) pick.structure = site.structures[0].structure_id;
+  const groups = [
+    ["site", "Site", sites.map(s => [s.site, s.label, ""])],
+    ["structure", "Structure", site.structures.map(s => [s.structure_id, s.label, ""])],
+    ["unit", "Unit type", ["coupled", "decoupled", "no_fish"].map(u => [u, nm(u), {coupled:"Fish and plants share one loop", decoupled:"Fish loop sends water to a plant loop", no_fish:"Hydroponic, bought nutrients"}[u]])],
+    ["crop", "Crop", ["basil", "lettuce", "coriander"].map(c => [c, nm(c), speciesStats("plant", c)])],
+    ["fish", "Fish", ["tilapia", "common_carp"].map(f => [f, nm(f), speciesStats("fish", f)])],
+    ["channel", "Sales channel", [["base", "Base channel", "Bulk or B2B"], ["upside", "Upside channel", "Live direct or specialty, where canon has one"]]],
+  ];
+  $("picks").innerHTML = groups.map(([key, title, opts]) => `<div class="pick"><h3>${esc(title)}</h3><div class="cards">${opts.map(([v, label, sub]) => {
+    const locked = (key === "fish" || key === "crop" || key === "unit") && !startFor({...pick, [key]: v});
+    return `<button class="card" data-k="${key}" data-v="${esc(v)}" aria-pressed="${pick[key] === v}"><b>${esc(label)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}${locked ? `<span class="lock">Build card only</span>` : ""}</button>`;
+  }).join("")}</div></div>`).join("");
+  renderBuild();
+}
+function renderBuild() {
+  const r = rowFor(pick), st = startFor(pick), cur = r?.currency_code || "";
+  if (!r) { $("build").innerHTML = `<h2>Build card</h2><p>No grid row for this pick.</p>`; return; }
+  const up = pick.channel === "upside";
+  const score = up ? (r.upside?.score || null) : r.score, label = up ? (r.upside?.score_label || "No upside channel in canon") : r.score_label;
+  const m = up ? (r.upside?.margin_per_kg_plant_worst_mid_best || [null, null, null]) : r.margin_per_kg_plant_worst_mid_best;
+  const c = r.cost_per_kg_plant, price = p => !p ? "n/a" : p.gap ? "gap" : `${num(p.low, 0)}–${num(p.high, 0)} ${cur}/${p.per || "kg"}`;
+  $("build").innerHTML = `<h2>Build card</h2>
+    <div class="mute">${esc(nm(pick.site))} · ${esc(nm(pick.unit))} · ${esc(nm(pick.crop))}${pick.unit === "no_fish" ? "" : " + " + esc(nm(pick.fish))}</div>
+    <div class="big" style="margin:10px 0 2px">${num(c.mid, 0)} <span style="font-size:18px">${esc(cur)}/kg plant</span></div>
+    <div class="mute">Cost per kg, mid case (low ${num(c.low_cost, 0)} · high ${num(c.high_cost, 0)})</div>
+    <p class="tag s-${esc(score)}" style="margin:12px 0">${esc(label)}</p>
+    <dl class="kv">
+      <dt>Margin per kg plant (worst · mid · best)</dt><dd>${m.map(v => num(v, 0)).join(" · ")}</dd>
+      <dt>Water per kg plant</dt><dd>${num(r.water_l_per_kg_plant_mid, 0)} L</dd>
+      <dt>Plants · fish per year (mid)</dt><dd>${num(r.plant_kg_yr_mid, 0)} · ${num(r.fish_kg_yr_mid, 0)} kg</dd>
+      <dt>Cost incl. · excl. VAT/GST (mid)</dt><dd>${num(r.cost_per_kg_plant_incl_vat_mid, 0)} · ${num(r.cost_per_kg_plant_excl_vat_mid, 0)}</dd>
+      <dt>${esc(nm(pick.crop))} price</dt><dd>${esc(price(r.plant_price))}</dd>
+      ${r.fish_price ? `<dt>${esc(nm(pick.fish))} price</dt><dd>${esc(price(r.fish_price))}</dd>` : ""}
+    </dl>
+    ${[r.plant_price, r.fish_price].filter(p => p?.gap).map(p => `<p class="mute">Gap: ${esc(p.gap)}</p>`).join("")}
+    <details style="margin-top:8px"><summary class="mute">Open gaps in this build (${r.gaps_mid.length})</summary><ul class="mute">${r.gaps_mid.map(g => `<li>${esc(g)}</li>`).join("")}</ul></details>
+    <p class="mute">Structure changes cost here; the model does not yet change yield or water temperature by structure. Scenario estimate, not validated. Leaves out transport, own labour, land and packaging.</p>
+    <button class="go" id="play" ${st && py ? "" : "disabled"} style="width:100%;margin-top:6px">${st ? (py ? "Play this farm" : "Loading the engine…") : "Locked: " + esc(lockReason(pick))}</button>
+    ${st?.note ? `<p class="mute">${esc(st.note)}</p>` : ""}`;
+  if (st && py) $("play").onclick = () => begin(st.start_id);
+}
+$("picks").addEventListener("click", e => { const b = e.target.closest(".card"); if (!b) return; pick[b.dataset.k] = b.dataset.v; renderPicks(); });
+
+/* ---------- engine (Pyodide) ---------- */
+async function loadEngine() {
+  // The artifact host refuses archive files, so the standard library zip ships as base64 text; it is decoded to a blob URL here.
+  const b64 = await (await fetch(PYO + "python_stdlib.zip.b64.txt")).text();
+  const bin = Uint8Array.from(atob(b64.trim()), c => c.charCodeAt(0));
+  const stdLibURL = URL.createObjectURL(new Blob([bin], {type: "application/zip"}));
+  py = await loadPyodide({indexURL: PYO, stdLibURL});
+  for (const [path, text] of Object.entries(pack.files)) {
+    const full = "/proj/" + path; let dir = "";
+    for (const part of full.split("/").slice(1, -1)) { dir += "/" + part; try { py.FS.mkdir(dir); } catch (e) {} }
+    py.FS.writeFile(full, text);
+  }
+  py.runPython("import sys, json\nsys.path.insert(0, '/proj/src')\nimport game_step\nCFG = game_step.load_config()");
+}
+function pyCall(code, arg) { py.globals.set("ARG", JSON.stringify(arg ?? null)); return JSON.parse(py.runPython(code)); }
+
+/* ---------- game state ---------- */
+let dismissed = new Set(), day = null, hist = [], pending = {}, problems = [], clockMin = 6 * 60, speed = 1, station = null, tab = "fish_tank", lastT = 0;
+const me = {x: 470, y: 520, tx: null, ty: null}, keys = {};
+const ST = {shed:{x:110,y:90,w:150,h:110,label:"Shed"}, fish_tank:{x:250,y:330,r:95,label:"Fish tank"}, sump:{x:450,y:250,w:110,h:80,label:"Sump and biofilter"}, beds:{x:600,y:120,w:330,h:360,label:"Raft beds"}};
+function begin(startId) {
+  S = startId; pending = {}; hist = []; problems = []; dismissed = new Set(); clockMin = 6 * 60; tab = "fish_tank";
+  pyCall("json.dumps(None)\nS = game_step.start(json.loads(ARG), CFG)\njson.dumps(None)", startId);
+  stepDay();
+  $("startView").classList.add("hidden"); $("gameView").classList.remove("hidden");
+  $("cv").focus?.();
+}
+function stepDay() {
+  const out = pyCall("json.dumps(game_step.play_day(S, json.loads(ARG), CFG))", pending);
+  pending = {}; day = out; problems = out.problems; hist.push(out);
+  for (const id of [...dismissed]) if (!out.problems.some(p => p.rule_id === id)) dismissed.delete(id);
+  for (const el of $("toast").querySelectorAll(".prob[data-rule]")) el.remove();
+  for (const p of out.problems.filter(p => !dismissed.has(p.rule_id)).slice(0, 3)) toast(p, out.new_problems.includes(p.rule_id));
+  if (out.harvest) toast({severity:"info", title:`Harvest day: ${num(out.harvest.harvested_mass_kg, 1)} kg cut (harvested mass, not saleable mass)`, countermeasures:[], value:null});
+  renderPanel();
+}
+const AT_RISK = {fish_survival: "Fish survival", water_chemistry: "Water chemistry", fish_growth: "Fish growth", crop_stress: "Crop stress", cost: "Cost"};
+function fixHtml(p, cls = "") {
+  const f = p.fix;
+  if (!f) return `<div class="mute">No fix that keeps the fixes above it.</div>`;
+  return `<div class="fix ${cls}"><b>Fix:</b> ${esc(f.text)} <span class="mute">(${esc(f.basis)})</span>
+    ${f.action ? `<button class="go" data-cm='${esc(JSON.stringify(f.action))}'>Apply fix</button>` : `<span class="mute">Advice: no button in this version.</span>`}</div>`;
+}
+function toast(p, isNew = true) {
+  if (!p) return;
+  const el = document.createElement("div"); el.className = `prob ${p.severity}${isNew ? " new" : ""}`;
+  if (p.rule_id) {
+    el.dataset.rule = p.rule_id;
+    el.innerHTML = `<b>#${p.priority} ${esc(p.title)}</b><div class="mute">${esc(AT_RISK[p.at_risk] || "")} · ${esc(p.reading)} ${num(p.value, 3)}</div>${fixHtml(p)}<button data-x style="min-height:32px;padding:2px 10px;margin-top:6px">Dismiss</button>`;
+  } else { el.innerHTML = `<b>${esc(p.title)}</b>`; setTimeout(() => el.remove(), 6000); }
+  $("toast").append(el);
+}
+$("toast").addEventListener("click", e => {
+  const c = e.target.closest("[data-cm]"), x = e.target.closest("[data-x]");
+  if (c) { Object.assign(pending, JSON.parse(c.dataset.cm)); c.textContent = "Applied at midnight"; c.disabled = true; renderPanel(); }
+  if (x) { dismissed.add(x.closest(".prob").dataset.rule); x.closest(".prob").remove(); }
+});
+
+/* ---------- notebook panel ---------- */
+const VIEWS = {
+  fish_tank: ["Fish tank", [["fish","count"],["fish","average_weight_g"],["fish","total_biomass_kg"],["fish","daily_feed_kg"],["fish","daily_biomass_gain_kg"],["fish","temperature_factor"],["fish","ammonia_factor"],["water","water_temperature_c"],["water","dissolved_oxygen_mg_L"]]],
+  sump: ["Sump and biofilter", [["water","pH"],["water","alkalinity_mg_L_as_CaCO3"],["water","tan_mg_L"],["water","unionized_nh3_mg_L"],["water","nitrate_mg_L"],["water","nitrite_mg_L"],["water","base_dose_g_total"],["water","water_makeup_l"]]],
+  beds: ["Raft beds", [["plants","plant_count"],["plants","days_since_transplant"],["plants","harvestable_cut_mass_g_per_plant"],["plants","plant_growth_score"],["plants","nitrate_availability_score"],["plants","light_factor"],["site","air_temperature_c"]]],
+  shed: ["Shed", [["equipment","daily_energy_kwh"],["money","daily_operating_cost"]]],
+};
+const SPARK = {fish_tank:["fish","average_weight_g"], sump:["water","pH"], beds:["plants","harvestable_cut_mass_g_per_plant"], shed:["water","unionized_nh3_mg_L"]};
+function reading(l, k, d = day) { return d?.snapshot?.layers?.[l]?.[k]; }
+function fmtVal(v) { if (v && typeof v === "object") return Object.entries(v).map(([k, x]) => `${esc(k)} ${num(x, 1)}`).join(", ") || "none"; return typeof v === "number" ? num(v, 3) : esc(v); }
+function spark(l, k) {
+  const vals = hist.map(h => reading(l, k, h)?.value).filter(v => typeof v === "number");
+  if (vals.length < 2) return "";
+  const lo = Math.min(...vals), hi = Math.max(...vals), sp = hi - lo || 1, W = 300, H = 46;
+  const pts = vals.map((v, i) => `${(i / (vals.length - 1) * W).toFixed(1)},${(H - 4 - (v - lo) / sp * (H - 8)).toFixed(1)}`).join(" ");
+  return `<div class="mute">${esc(k)} over ${vals.length} days (${num(lo, 3)} to ${num(hi, 3)})</div><svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--water)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function actionsHtml(id) {
+  const set = day?.settings || {};
+  return pack.config.actions.filter(a => a.station === id).map(a => `<div><h3>${esc(a.label)}</h3><div class="row">${a.options.map(o => {
+    const cur = pending[a.action_id] ?? set[a.action_id];
+    return `<button data-act="${esc(a.action_id)}" data-val='${esc(JSON.stringify(o.value))}' aria-pressed="${cur === o.value}">${esc(o.label)}</button>`;
+  }).join("")}</div><p class="mute">${esc(a.applies)}${pending[a.action_id] !== undefined ? " Takes effect at midnight." : ""}</p></div>`).join("");
+}
+function probsHtml() {
+  if (!problems.length) return `<p class="mute">No problem rule is active today.</p>`;
+  return `<p class="mute">Order: ${esc(pack.config.priority?.rule || "")}</p>` + problems.map(p => `<div class="prob ${esc(p.severity)}"><b>#${p.priority} ${esc(p.title)}</b> <span class="tag">${esc(AT_RISK[p.at_risk] || p.at_risk || "")}</span>
+    <div class="mute">${esc(p.reading)} ${num(p.value, 3)} ${esc(p.unit || "")}; range ${p.range.low != null ? num(p.range.low, 3) : "–"} to ${p.range.high != null ? num(p.range.high, 3) : "–"} (${esc(p.threshold_basis)}${p.sources.length ? "; " + esc(p.sources.join(", ")) : ""})</div>
+    ${fixHtml(p)}
+    ${p.held_back.length ? `<div class="mute">Held back: ${p.held_back.map(h => `${esc(h.text)} (would undo the fix for #${problems.find(q => q.rule_id === h.conflicts_with)?.priority ?? "?"})`).join("; ")}</div>` : ""}
+    <details><summary class="mute">All countermeasures (${p.countermeasures.length})</summary><ul>${p.countermeasures.map(c => `<li><b>${esc(c.term)}:</b> ${esc(c.text)} <span class="mute">(${esc(c.basis)})</span></li>`).join("")}</ul></details></div>`).join("");
+}
+function renderPanel() {
+  if (!day) return;
+  $("tabs").innerHTML = [...Object.keys(VIEWS), "problems"].map(k => `<button data-tab="${k}" aria-pressed="${tab === k}">${k === "problems" ? `Problems (${problems.length})` : esc(VIEWS[k][0])}</button>`).join("");
+  if (tab === "problems") { $("panel").innerHTML = probsHtml(); return; }
+  const [title, rows] = VIEWS[tab];
+  const r = rowFor(pick), sp = SPARK[tab];
+  $("panel").innerHTML = `<h2>${esc(title)} · day ${day.day}</h2>
+    <table>${rows.map(([l, k]) => { const x = reading(l, k); return `<tr><td><span class="dot st-${esc(x?.status)}" title="${esc(x?.status)}: ${esc(x?.basis)}"></span>${esc(k)}</td><td class="n">${x ? fmtVal(x.value) : "n/a"} ${x && x.value != null && !(typeof x.value === "object" && !Object.keys(x.value).length) ? esc(x.unit || "") : ""}</td></tr>`; }).join("")}</table>
+    ${spark(sp[0], sp[1])}
+    ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
+      <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
+    ${actionsHtml(tab)}`;
+}
+$("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; renderPanel(); } });
+$("panel").addEventListener("click", e => {
+  const a = e.target.closest("[data-act]"), c = e.target.closest("[data-cm]");
+  if (a) pending[a.dataset.act] = JSON.parse(a.dataset.val);
+  if (c) Object.assign(pending, JSON.parse(c.dataset.cm));
+  if (a || c) renderPanel();
+});
+for (const s of [0, 1, 4, 16, 64]) $("sp" + s).onclick = () => { speed = s; for (const t of [0, 1, 4, 16, 64]) $("sp" + t).setAttribute("aria-pressed", t === s); };
+$("next").onclick = () => { if (day) { clockMin = 6 * 60; stepDay(); } };
+$("newFarm").onclick = () => { $("toast").innerHTML = ""; $("gameView").classList.add("hidden"); $("startView").classList.remove("hidden"); renderPicks(); };
+
+/* ---------- yard ---------- */
+const cv = $("cv"), ctx = cv.getContext("2d"), W = 960, H = 600;
+function size() { const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1; cv.width = r.width * d; cv.height = r.height * d; }
+const ro = new ResizeObserver(size); ro.observe(cv);
+function near() {
+  for (const [id, s] of Object.entries(ST)) {
+    const cx = s.r ? s.x : s.x + s.w / 2, cy = s.r ? s.y : s.y + s.h / 2, reach = s.r ? s.r + 40 : Math.max(s.w, s.h) / 2 + 40;
+    if (Math.hypot(me.x - cx, me.y - cy) < reach) return id;
+  }
+  return null;
+}
+function shade(x, y, w, h, base, top) { ctx.fillStyle = "rgba(0,0,0,.18)"; ctx.fillRect(x + 6, y + 8, w, h); ctx.fillStyle = base; ctx.fillRect(x, y, w, h); ctx.fillStyle = top; ctx.fillRect(x, y, w, 8); }
+function draw(t) {
+  const sx = cv.width / W, sy = cv.height / H; ctx.setTransform(sx, 0, 0, sy, 0, 0);
+  ctx.fillStyle = "#5d9b3e"; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = "#6aa84a"; for (let i = 0; i < 70; i++) { ctx.fillRect((i * 137) % W, (i * 89) % H, 6, 3); }
+  ctx.fillStyle = "#c9a675"; ctx.fillRect(0, 520, W, 30); ctx.fillRect(440, 0, 30, H);
+  const sh = ST.shed; shade(sh.x, sh.y, sh.w, sh.h, "#a5683c", "#7a4524"); ctx.fillStyle = "#5a3418"; ctx.fillRect(sh.x + 60, sh.y + 70, 30, 40);
+  const sp = ST.sump; shade(sp.x, sp.y, sp.w, sp.h, "#7e8c95", "#5d6a72"); ctx.fillStyle = "#2f8f9d"; ctx.fillRect(sp.x + 10, sp.y + 18, sp.w - 20, sp.h - 28);
+  const b = ST.beds; shade(b.x, b.y, b.w, b.h, "#8a5a35", "#6b4426");
+  const fish = day?.snapshot?.layers?.fish || {}, plants = day?.snapshot?.layers?.plants || {};
+  const nP = Math.min(plants.plant_count?.value || 0, 66), mass = plants.harvestable_cut_mass_g_per_plant?.value || 0;
+  const maxMass = Math.max(1, ...hist.map(h => h.snapshot.layers.plants.harvestable_cut_mass_g_per_plant?.value || 0));
+  for (let row = 0; row < 2; row++) { ctx.fillStyle = "#2f8f9d"; ctx.fillRect(b.x + 14, b.y + 18 + row * 175, b.w - 28, 150); }
+  for (let i = 0; i < nP; i++) { const c = i % 11, rr = Math.floor(i / 11), px = b.x + 32 + c * 27, py0 = b.y + 38 + (rr % 3) * 45 + (rr >= 3 ? 175 : 0); const rad = 4 + 9 * Math.sqrt(mass / maxMass); ctx.fillStyle = "#2e6b2a"; ctx.beginPath(); ctx.arc(px, py0, rad, 0, 7); ctx.fill(); ctx.fillStyle = "#79c25a"; ctx.beginPath(); ctx.arc(px - rad * .3, py0 - rad * .3, rad * .55, 0, 7); ctx.fill(); }
+  const ft = ST.fish_tank; ctx.fillStyle = "rgba(0,0,0,.18)"; ctx.beginPath(); ctx.arc(ft.x + 6, ft.y + 8, ft.r, 0, 7); ctx.fill();
+  ctx.fillStyle = "#cfd8dc"; ctx.beginPath(); ctx.arc(ft.x, ft.y, ft.r, 0, 7); ctx.fill(); ctx.fillStyle = "#2f8f9d"; ctx.beginPath(); ctx.arc(ft.x, ft.y, ft.r - 10, 0, 7); ctx.fill();
+  const nF = Math.min(fish.count?.value || 0, 36), w = fish.average_weight_g?.value || 50, fl = 5 + Math.min(14, Math.sqrt(w) / 2);
+  for (let i = 0; i < nF; i++) { const a = t / 1600 * (1 + (i % 5) / 7) + i * 2.1, rr = 18 + (i * 23) % (ft.r - 30); const x = ft.x + Math.cos(a) * rr, y = ft.y + Math.sin(a) * rr; ctx.save(); ctx.translate(x, y); ctx.rotate(a + Math.PI / 2); ctx.fillStyle = "#d9d2b8"; ctx.beginPath(); ctx.ellipse(0, 0, fl / 2.4, fl, 0, 0, 7); ctx.fill(); ctx.restore(); }
+  ctx.font = "700 16px 'Baloo 2', sans-serif"; ctx.textAlign = "center"; ctx.fillStyle = "#14200f";
+  for (const s of Object.values(ST)) { const lx = s.r ? s.x : s.x + s.w / 2, ly = s.r ? s.y + s.r + 22 : s.y + s.h + 22; ctx.fillStyle = "rgba(255,253,245,.9)"; const tw = ctx.measureText(s.label).width + 14; ctx.fillRect(lx - tw / 2, ly - 15, tw, 21); ctx.fillStyle = "#14200f"; ctx.fillText(s.label, lx, ly); }
+  ctx.fillStyle = "rgba(0,0,0,.25)"; ctx.beginPath(); ctx.ellipse(me.x + 3, me.y + 14, 13, 6, 0, 0, 7); ctx.fill();
+  ctx.fillStyle = "#e8743b"; ctx.beginPath(); ctx.arc(me.x, me.y, 13, 0, 7); ctx.fill(); ctx.fillStyle = "#f3d1a8"; ctx.beginPath(); ctx.arc(me.x, me.y - 3, 7, 0, 7); ctx.fill(); ctx.fillStyle = "#5a3418"; ctx.fillRect(me.x - 10, me.y - 14, 20, 5);
+  const hr = clockMin / 60, dark = hr < 5 || hr > 21 ? .55 : hr < 7 ? .55 * (7 - hr) / 2 : hr > 19 ? .55 * (hr - 19) / 2 : 0;
+  if (dark > 0) { ctx.fillStyle = `rgba(12,20,48,${dark})`; ctx.fillRect(0, 0, W, H); for (const s of [ST.shed, ST.sump]) { const g = ctx.createRadialGradient(s.x + s.w / 2, s.y + s.h / 2, 5, s.x + s.w / 2, s.y + s.h / 2, 120); g.addColorStop(0, `rgba(255,211,107,${dark * .6})`); g.addColorStop(1, "rgba(255,211,107,0)"); ctx.fillStyle = g; ctx.fillRect(s.x - 120, s.y - 120, s.w + 240, s.h + 240); } }
+}
+function loop(t) {
+  const dt = Math.min(.1, (t - lastT) / 1000 || 0); lastT = t;
+  if (!$("gameView").classList.contains("hidden") && day) {
+    let vx = (keys.ArrowRight || keys.d ? 1 : 0) - (keys.ArrowLeft || keys.a ? 1 : 0), vy = (keys.ArrowDown || keys.s ? 1 : 0) - (keys.ArrowUp || keys.w ? 1 : 0);
+    if (!vx && !vy && me.tx != null) { const dx = me.tx - me.x, dy = me.ty - me.y, d = Math.hypot(dx, dy); if (d < 4) me.tx = null; else { vx = dx / d; vy = dy / d; } }
+    const n = Math.hypot(vx, vy) || 1; me.x = Math.max(15, Math.min(W - 15, me.x + vx / n * 230 * dt)); me.y = Math.max(15, Math.min(H - 15, me.y + vy / n * 230 * dt));
+    const s = near(); if (s !== station) { station = s; $("prompt").textContent = s ? `${ST[s].label}: press E or tap it` : "Walk: arrow keys or tap. Act: E or tap a station."; }
+    if (speed) { clockMin += dt * speed * 24; if (clockMin >= 24 * 60) { clockMin -= 24 * 60; stepDay(); } }
+    const hh = Math.floor(clockMin / 60), mm = Math.floor(clockMin % 60);
+    $("clock").textContent = `Day ${day.day} · ${String(hh).padStart(2, "0")}:${String(mm).padStart(2, "0")}`;
+    $("sky").textContent = hh >= 6 && hh < 20 ? "Day" : "Night";
+    draw(t);
+  }
+  requestAnimationFrame(loop);
+}
+addEventListener("keydown", e => {
+  if ($("gameView").classList.contains("hidden") || e.target.closest("input,select,textarea")) return;
+  if (["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key)) e.preventDefault();
+  keys[e.key] = true; if ((e.key === "e" || e.key === "E") && station) { tab = station; renderPanel(); }
+});
+addEventListener("keyup", e => { keys[e.key] = false; });
+cv.addEventListener("pointerdown", e => {
+  const r = cv.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W, y = (e.clientY - r.top) / r.height * H;
+  me.tx = x; me.ty = y;
+  for (const [id, s] of Object.entries(ST)) { const hit = s.r ? Math.hypot(x - s.x, y - s.y) < s.r : x > s.x && x < s.x + s.w && y > s.y && y < s.y + s.h; if (hit) { tab = id; renderPanel(); } }
+});
+
+/* ---------- boot ---------- */
+fetch("game_pack.json").then(r => { if (!r.ok) throw new Error("game_pack.json " + r.status); return r.json(); }).then(p => {
+  pack = p;
+  $("load").textContent = `Engine data from commit ${p.commit || "?"}, ${p.generated_at_utc}. Starting Python in the browser…`;
+  $("startView").classList.remove("hidden"); renderPicks();
+  return loadEngine().then(() => { $("load").textContent = `Engine ready: the real daily model runs in this page (commit ${p.commit || "?"}). Scenario estimate, not validated.`; renderBuild(); });
+}).catch(err => { $("load").textContent = "Could not load the farm: " + err.message; });
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

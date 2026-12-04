@@ -1,0 +1,88 @@
+{
+  "game_config_version": "farm_game_v0",
+  "label": "Farm game v1: pick a unit, play it day by day on the daily engine, meet problems with countermeasures. Scenario estimate, not validated.",
+  "_how_to_edit": "This file is game content, not canon. Each playable start points at a tracked scenario under data/simulation/scenarios. Each problem rule reads a reading from the day snapshot (src/farm_day_snapshot.py) and compares it with a value in the species profile of the scenario's own fish or plant, so a new species brings its own ranges. A countermeasure names its basis: a truth id from data/knowledge/atomic_facts, a vault note, or 'model mechanism' with the file. Do not type a threshold or a number here unless it is a model definition (as for nitrate_availability_score).",
+  "starts": [
+    {"start_id": "tilapia_basil_coupled", "fish": "tilapia", "crop": "basil", "unit": "coupled",
+     "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json"},
+    {"start_id": "tilapia_basil_decoupled", "fish": "tilapia", "crop": "basil", "unit": "decoupled",
+     "scenario": "data/simulation/scenarios/basil_raft_decoupled_ph_swing.json"},
+    {"start_id": "tilapia_lettuce_coupled", "fish": "tilapia", "crop": "lettuce", "unit": "coupled",
+     "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json",
+     "note": "No pH buffer in this scenario: pH and alkalinity are placeholders, so base dosing has no modelled effect."}
+  ],
+  "locked": {
+    "common_carp": "Daily model not yet: no carp growth and feed model in data/simulation/species (build card only).",
+    "coriander": "Daily model not yet: no coriander crop-cycle profile in data/simulation/species (build card only).",
+    "no_fish": "Daily model not yet: the daily engine always has a fish loop (build card only).",
+    "lettuce_decoupled": "Daily model not yet: no decoupled lettuce scenario (build card only)."
+  },
+  "actions": [
+    {"action_id": "feed", "label": "Feed ration", "station": "fish_tank",
+     "options": [{"value": 0, "label": "Skip"}, {"value": 0.5, "label": "Half"}, {"value": 1, "label": "Normal"}, {"value": 2, "label": "Double"}],
+     "applies": "feeding.feed_rate_percent_body_weight_per_day = the scenario's own rate x the option. The options are player choices, not evidence. Uneaten feed still adds ammonia in the model."},
+    {"action_id": "base_dosing", "label": "Base dosing", "station": "sump",
+     "options": [{"value": true, "label": "On"}, {"value": false, "label": "Off"}],
+     "applies": "operations_policy.base_dosing_enabled. With the pH buffer model the doser holds the target pH (Ca(OH)2 and KOH, OPG_0001)."}
+  ],
+  "priority": {
+    "rule": "Problems show in this order: what is at risk first (fish survival, then water chemistry, then fish growth, then crop stress, then cost), then severity (high, warning, info). Each problem shows one recommended fix: its first countermeasure with an action that does not undo the fix of a problem above it. A fix that would undo one is held back and named.",
+    "at_risk_order": ["fish_survival", "water_chemistry", "fish_growth", "crop_stress", "cost"],
+    "severity_order": ["high", "warning", "info"],
+    "basis": "Game design rule, not evidence. A fish loss lasts the whole batch, while the crop is replanted every cycle; pH and alkalinity drive both the free-NH3 share and the biofilter, so they come next. Severity comes from the profile thresholds (warning and critical NH3, SRAC 283). No cost rule exists yet."
+  },
+  "problems": [
+    {"rule_id": "fish_ph_low", "at_risk": "water_chemistry", "title": "pH below the fish range", "severity": "warning",
+     "reading": "water.pH", "compare": "below", "profile": "fish", "threshold_path": "environment.preferred_pH.min",
+     "countermeasures": [
+       {"term": "short", "text": "Turn base dosing on at the sump.", "action": {"base_dosing": true}, "basis": "OPG_0001"},
+       {"term": "short", "text": "Use calcium hydroxide and potassium hydroxide in turn, not sodium bicarbonate.", "basis": "OPG_0001, OPG_0002"}
+     ]},
+    {"rule_id": "plant_ph_out", "at_risk": "water_chemistry", "title": "pH outside the crop range", "severity": "warning", "applies_to_unit": "coupled",
+     "reading": "water.pH", "compare": "outside", "profile": "plant",
+     "threshold_path": ["environment.aquaponics_coupled_pH_scoring.preferred_pH.min", "environment.aquaponics_coupled_pH_scoring.preferred_pH.max"],
+     "countermeasures": [
+       {"term": "short", "text": "Hold pH with base dosing.", "action": {"base_dosing": true}, "basis": "OPG_0001"},
+       {"term": "long", "text": "Run a decoupled unit, so the plant loop holds its own pH.", "basis": "vault: Learnings/Decoupled Loop Check (Batch 023)"}
+     ]},
+    {"rule_id": "nh3_warning", "at_risk": "fish_survival", "title": "Free ammonia (NH3) above the warning level", "severity": "warning",
+     "reading": "water.unionized_nh3_mg_L", "compare": "above", "profile": "fish", "threshold_path": "chemistry_response.unionized_nh3_warning_mg_L",
+     "countermeasures": [
+       {"term": "short", "text": "Feed a half ration today: less feed makes less ammonia.", "action": {"feed": 0.5}, "basis": "model mechanism: TAN from feed (src/nitrification_model.py)"},
+       {"term": "medium", "text": "Hold pH lower in the fish range: less of the TAN is free NH3 at lower pH.", "basis": "model mechanism: Emerson NH3 fraction (src/nitrification_model.py)"},
+       {"term": "long", "text": "Add biofilter surface, so the bacteria remove more TAN each day.", "basis": "model mechanism: nitrification capacity (src/nitrification_model.py)"}
+     ]},
+    {"rule_id": "nh3_critical", "at_risk": "fish_survival", "title": "Free ammonia (NH3) at the critical level", "severity": "high",
+     "reading": "water.unionized_nh3_mg_L", "compare": "above", "profile": "fish", "threshold_path": "chemistry_response.unionized_nh3_critical_mg_L",
+     "countermeasures": [
+       {"term": "short", "text": "Skip feeding today.", "action": {"feed": 0}, "basis": "model mechanism: TAN from feed (src/nitrification_model.py)"},
+       {"term": "long", "text": "Add biofilter surface.", "basis": "model mechanism: nitrification capacity (src/nitrification_model.py)"}
+     ]},
+    {"rule_id": "fish_water_cool", "at_risk": "fish_growth", "title": "Water below the fish's preferred temperature", "severity": "info",
+     "reading": "water.water_temperature_c", "compare": "below", "profile": "fish", "threshold_path": "environment.preferred_temp_c.min",
+     "countermeasures": [
+       {"term": "short", "text": "Expect slower growth: the fish eat less in cool water.", "basis": "model mechanism: temperature factor (src/fish_growth.py)"},
+       {"term": "long", "text": "Heat the water, or pick a fish and crop pair with the same temperature band.", "basis": "vault: Project/Water Temperature Targets"}
+     ]},
+    {"rule_id": "plant_air_warm", "at_risk": "crop_stress", "title": "Too warm for the crop", "severity": "warning",
+     "reading": "site.air_temperature_c", "compare": "above", "profile": "plant", "threshold_path": "environment.preferred_temp_c.max",
+     "countermeasures": [
+       {"term": "short", "text": "Germinate seed cool, below about 20-22 C.", "basis": "OPG_0005", "species": "plant_lettuce"},
+       {"term": "short", "text": "Wrap pipes in wet jute to cool the water.", "basis": "OPG_0007", "species": "plant_lettuce"},
+       {"term": "medium", "text": "Grow bolting-resistant cultivars.", "basis": "OPG_0006", "species": "plant_lettuce"},
+       {"term": "long", "text": "Cool the plant water to about 20-24 C with a chiller.", "basis": "OPG_0008", "species": "plant_lettuce"}
+     ]},
+    {"rule_id": "plant_air_cold", "at_risk": "crop_stress", "title": "Too cold for the crop", "severity": "warning",
+     "reading": "site.air_temperature_c", "compare": "below", "profile": "plant", "threshold_path": "environment.tolerated_temp_c.min",
+     "countermeasures": [
+       {"term": "short", "text": "Keep basil above about 12 C.", "basis": "OPG_0009", "species": "plant_basil"}
+     ]},
+    {"rule_id": "nitrate_short", "at_risk": "crop_stress", "title": "Plants short of nitrate", "severity": "info",
+     "reading": "plants.nitrate_availability_score", "compare": "below", "threshold_value": 1.0,
+     "threshold_basis": "model definition: the score is nitrate / the crop's nitrate anchor, capped at 1 (src/simulate_day.py)",
+     "countermeasures": [
+       {"term": "short", "text": "Keep a full ration: fish feed is the plants' nitrogen.", "action": {"feed": 1}, "basis": "model mechanism: feed -> TAN -> nitrate (src/simulate_day.py)"},
+       {"term": "long", "text": "Stock more fish for this plant area.", "basis": "model mechanism: feed-to-plant ratio (src/simulate_day.py)"}
+     ]}
+  ]
+}
