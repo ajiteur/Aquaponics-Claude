@@ -17,13 +17,25 @@
     "no_fish": "Daily model not yet: the daily engine always has a fish loop (build card only).",
     "lettuce_decoupled": "Daily model not yet: no decoupled lettuce scenario (build card only)."
   },
+  "motor_control": {
+    "_note": "Every playable start runs the pump and aerator model (src/motor_control.py, candidate motor_control_v0). Parts come from the component catalog for the picked site's region. night_hours is a player setting (clock hours), not evidence.",
+    "site_regions": {"karnataka": "india", "netherlands": "netherlands"},
+    "default_region": "netherlands",
+    "block": {"pump_mode": "continuous", "aerator_mode": "continuous", "night_hours": [20, 6]}
+  },
   "actions": [
     {"action_id": "feed", "label": "Feed ration", "station": "fish_tank",
      "options": [{"value": 0, "label": "Skip"}, {"value": 0.5, "label": "Half"}, {"value": 1, "label": "Normal"}, {"value": 2, "label": "Double"}],
      "applies": "feeding.feed_rate_percent_body_weight_per_day = the scenario's own rate x the option. The options are player choices, not evidence. Uneaten feed still adds ammonia in the model."},
     {"action_id": "base_dosing", "label": "Base dosing", "station": "sump",
      "options": [{"value": true, "label": "On"}, {"value": false, "label": "Off"}],
-     "applies": "operations_policy.base_dosing_enabled. With the pH buffer model the doser holds the target pH (Ca(OH)2 and KOH, OPG_0001)."}
+     "applies": "operations_policy.base_dosing_enabled. With the pH buffer model the doser holds the target pH (Ca(OH)2 and KOH, OPG_0001)."},
+    {"action_id": "aerator_mode", "label": "Aerator", "station": "motors",
+     "options": [{"value": "continuous", "label": "On 24 h"}, {"value": "do_band", "label": "DO control"}, {"value": "off_at_night", "label": "Off at night"}],
+     "applies": "motor_control.aerator_mode. DO control switches on below 5.0 and off above 5.5 mg/L (motor_control_models.json). Off at night stops it from 20:00 to 06:00."},
+    {"action_id": "pump_mode", "label": "Water pump", "station": "motors",
+     "options": [{"value": "continuous", "label": "On 24 h"}, {"value": "off_at_night", "label": "Off at night"}],
+     "applies": "motor_control.pump_mode. With the pump off, the fish tank is not mixed with the rest of the water."}
   ],
   "priority": {
     "rule": "Problems show in this order: what is at risk first (fish survival, then water chemistry, then fish growth, then crop stress, then cost), then severity (high, warning, info). Each problem shows one recommended fix: its first countermeasure with an action that does not undo the fix of a problem above it. A fix that would undo one is held back and named.",
@@ -65,6 +77,21 @@
        {"term": "short", "text": "Harvest the biggest fish, or split the batch into a second tank. Grade the fish by size when you move them.", "basis": "FST_0001 (candidate)"},
        {"term": "medium", "text": "Keep size classes apart: big tilapia eat small ones.", "basis": "FST_0005 (candidate)", "species": "fish_tilapia"},
        {"term": "long", "text": "Stock about 50 g fingerlings in staggered batches and harvest about every 3 months, so the tank stays below its limit.", "basis": "FST_0005 (candidate)"}
+     ]},
+    {"rule_id": "do_low", "at_risk": "fish_growth", "title": "Dissolved oxygen fell below the fish minimum", "severity": "warning",
+     "reading": "water.dissolved_oxygen_min_mg_L", "compare": "below", "profile": "fish", "threshold_path": "environment.minimum_dissolved_oxygen_mg_L",
+     "countermeasures": [
+       {"term": "short", "text": "Run the aerator 24 h.", "action": {"aerator_mode": "continuous"}, "basis": "OWQ_0001 (SRAC 282 operating range 5.0-7.5 mg/L); model mechanism: src/motor_control.py"},
+       {"term": "short", "text": "Keep the pump on at night, so the fish tank shares the oxygen of the whole system.", "action": {"pump_mode": "continuous"}, "basis": "model mechanism: mixed volume (src/motor_control.py)"},
+       {"term": "medium", "text": "Fit a DO probe and a controller, so the aerator runs when DO is low and saves power when it is high.", "basis": "motor_control_models.json motor_on_off_rules do_band"},
+       {"term": "long", "text": "Keep a backup air pump or power supply: restore aeration within about 20 minutes.", "basis": "OWQ_0018 (SRAC 453)"}
+     ]},
+    {"rule_id": "do_critical", "at_risk": "fish_survival", "title": "Dissolved oxygen at a level fish survive only minutes", "severity": "high",
+     "reading": "water.dissolved_oxygen_min_mg_L", "compare": "below", "threshold_value": 0.8,
+     "threshold_basis": "OWQ_0001 (SRAC 282): fish survive under 10 minutes at 0.8 mg/L; motor_control_models.json do_flags_mg_L",
+     "countermeasures": [
+       {"term": "short", "text": "Run the aerator 24 h now.", "action": {"aerator_mode": "continuous"}, "basis": "OWQ_0001; model mechanism: src/motor_control.py"},
+       {"term": "short", "text": "Skip feeding today: less feed uses less oxygen.", "action": {"feed": 0}, "basis": "OWQ_0009 feed-based oxygen budget"}
      ]},
     {"rule_id": "fish_water_cool", "at_risk": "fish_growth", "title": "Water below the fish's preferred temperature", "severity": "info",
      "reading": "water.water_temperature_c", "compare": "below", "profile": "fish", "threshold_path": "environment.preferred_temp_c.min",

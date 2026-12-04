@@ -309,6 +309,30 @@ def fish_stage_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return out
 
 
+MOTOR_BASIS = "motor_control_v0 (candidate): hourly DO balance with the pump and aerator on/off rules (src/motor_control.py)"
+MOTOR_READINGS = (
+    # (layer, name, key in derived.motors, unit)
+    ("water", "dissolved_oxygen_min_mg_L", "mid.do_min_mg_L", "mg/L"),
+    ("water", "hours_below_fish_do_floor", "mid.hours_below_mg_L.fish_operating_floor", "h/d"),
+    ("water", "dissolved_oxygen_min_high_demand_mg_L", "high_demand.do_min_mg_L", "mg/L"),
+    ("equipment", "pump_on_hours", "mid.pump_on_hours", "h/d"),
+    ("equipment", "aerator_on_hours", "mid.aerator_on_hours", "h/d"),
+    ("equipment", "pump_kwh", "pump_kwh", "kWh/d"),
+    ("equipment", "aerator_kwh", "aerator_kwh", "kWh/d"),
+)
+
+
+def motor_readings(state: dict[str, Any], layers: dict[str, dict[str, Any]]) -> list[float]:
+    """Pump and aerator readings when the scenario runs motor_control; returns the hourly DO (else [])."""
+    motors = get_path(state, "derived.motors")
+    if not motors:
+        return []
+    layers["water"]["dissolved_oxygen_mg_L"].update(status="modelled", basis=MOTOR_BASIS + "; daily mean")
+    for layer, name, key, unit in MOTOR_READINGS:
+        layers[layer][name] = {"value": get_path(motors, key), "unit": unit, "status": "modelled", "basis": MOTOR_BASIS}
+    return motors["mid"]["hourly_do_mg_L"]
+
+
 def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     """Turn one day state from simulate_day.py into a farm snapshot."""
     layers: dict[str, dict[str, Any]] = {name: {} for name in LAYERS}
@@ -319,6 +343,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     layers["water"].update(plant_loop_readings(state))
     layers["water"].update(water_use_readings(state))
     layers["fish"].update(fish_stage_readings(state))
+    hourly_do = motor_readings(state, layers)
 
     counts = {s: 0 for s in STATUSES}
     gaps = []
@@ -337,7 +362,8 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
         "label": LABEL,
         "layers": layers,
         "events": [{"kind": "harvest", **harvest}] if harvest else [],
-        "hourly": {"pH_band": {loop_id: summary["hourly_pH_band"] for loop_id, summary in loops.items()}},
+        "hourly": {"pH_band": {loop_id: summary["hourly_pH_band"] for loop_id, summary in loops.items()},
+                   **({"dissolved_oxygen_mg_L": hourly_do} if hourly_do else {})},
         "trust_summary": {"counts": counts, "gaps": gaps},
     }
 

@@ -1,0 +1,192 @@
+{
+  "version": "0.1",
+  "status": "candidate_pending_user_review",
+  "description": "Pump and aerator sizing, on/off control and an hourly dissolved-oxygen balance (candidate model). Sizes the water pump from tank turnover and the air pump or blower from the feed-based oxygen demand, runs both motors by a schedule or a DO band, steps DO hour by hour through the day and night, and gives motor electricity from the rated power of catalog parts x their on-hours. Scenario estimate, not validated. Not aeration adequacy, oxygen-transfer capacity, total oxygen demand or fish safety.",
+  "source_basis": {
+    "builds_on": [
+      "data/knowledge/models/oxygen_aeration_models.json",
+      "data/knowledge/models/pump_aeration_models.json"
+    ],
+    "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
+    "canonical_owner": "data/knowledge/models/motor_control_models.json",
+    "code": "src/motor_control.py",
+    "added_date_local": "2026-12-04",
+    "approval_batch": "pending"
+  },
+  "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A. This file adds no new measured value: every number is read from the two files above, from accepted or candidate OWQ truths, from the component catalog, or from the scenario.",
+  "records": [
+    {
+      "model_id": "pump_flow_from_turnover",
+      "name": "Water pump flow from tank turnover",
+      "kind": "equation",
+      "status": "candidate_pending_user_review",
+      "equation_text": "Required flow (L/h) = turnover volume (L) / turnover time (h). Turnover volume is the fish tank volume by default (the design target is for rearing tanks). Pumps = ceil(required flow / rated flow per pump). Hydraulic power (W) = 1000 kg/m3 x 9.81 m/s2 x flow (m3/s) x head (m); implied wire-to-water efficiency = hydraulic power / rated electrical power.",
+      "inputs": {
+        "turnover_time_h": "pump_aeration_models.json pump_turnover_targets rearing_tank_design_target (1.0 h, draft); observed 0.8-1.37 h kept as context",
+        "rated_flow_lph": "component catalog sizing.capacity_per_unit (rated at zero head)",
+        "head_m": "scenario input; missing means the hydraulic power is not reported"
+      },
+      "gaps": [
+        "Catalog pumps have no pump curve, so the rated zero-head flow is not derated for the real head. The pump count can be too low at high head.",
+        "No sourced wire-to-water efficiency for small circulation pumps: the model reports the implied value only."
+      ],
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Turnover target is a draft value from the Pumps and Aeration corroboration report; the hydraulic power formula is standard physics.",
+        "confidence": "low",
+        "confidence_reason": "One nominal turnover target; no pump curves; rated flow used as delivered flow.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [],
+          "source_files": [
+            "data/sources/research_reports/raw/Pumps and aeration_Corroboration report for Aquaponics Layer 1.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "model_id": "aerator_sizing_from_demand",
+      "name": "Air pump or blower count from peak oxygen demand",
+      "kind": "equation",
+      "status": "candidate_pending_user_review",
+      "equation_text": "Design O2 rate (kg/h) = feed (kg/day) x high O2 demand per kg feed x peak factor / 24. Transfer per unit at the DO target (kg O2/h) = rated power (kW) x SAE_low x alpha_low x theta^(T-20) x (beta_low x DO_sat(T, P) - DO_target) / DO_sat(20 C, 1 atm). Units = ceil(design rate / transfer per unit), at least 1.",
+      "inputs": {
+        "o2_demand_per_kg_feed": "oxygen_aeration_models.json oxygen_demand_per_kg_feed (high end)",
+        "peak_factor": {
+          "value": 1.5,
+          "fact_ids": [
+            "OWQ_0018"
+          ],
+          "source_ids": [
+            "srac_453"
+          ],
+          "note": "SRAC 453 sizes aeration with a 1.5 safety factor on the peak ration. The 20-30 minute oxygen replacement rule in the same source is not used."
+        },
+        "transfer": "oxygen_aeration_models.json aerator_field_transfer, low-efficiency end (SAE, alpha, beta), so the count is not too small",
+        "rated_power_w": "component catalog energy.power_w_per_unit"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Demand and transfer reuse the Batch 013 oxygen model; the peak factor is SRAC 453 extension guidance (Tier 1).",
+        "confidence": "low",
+        "confidence_reason": "Inherits the 3x SAE range and the pond-water alpha of the oxygen model; no SAE for shallow airstones.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "srac_453"
+          ]
+        }
+      }
+    },
+    {
+      "model_id": "hourly_do_balance",
+      "name": "Hourly dissolved-oxygen balance (well-mixed water)",
+      "kind": "equation",
+      "status": "candidate_pending_user_review",
+      "equation_text": "dDO/dt (mg/L/h) = (aerator transfer - oxygen use) x 1e6 / mixed volume (L). Aerator transfer (kg/h) = units x rated kW x SAE x alpha x theta^(T-20) x (beta x DO_sat(T, P) - DO) / DO_sat(20 C, 1 atm) while the aerator runs, else 0. Oxygen use (kg/h) = feed (kg/day) x O2 demand per kg feed / 24, spread evenly over the day. Mixed volume = system water volume while the pump runs; fish tank volume while it is off, and then only the fish term of the demand counts. Step 0.1 h; DO is kept between 0 and saturation.",
+      "inputs": {
+        "transfer_and_saturation": "oxygen_aeration_models.json (Benson & Krause saturation, standard atmosphere pressure, aerator_field_transfer; mid case uses mid SAE and the mean alpha and beta)",
+        "demand": "oxygen_aeration_models.json oxygen_demand_per_kg_feed (mid case = midpoint; high case = high end)"
+      },
+      "not_included": [
+        "Surface re-aeration of tanks and rafts with no aerator running (model gives a faster DO fall than a real open tank).",
+        "Fish respiration by size and temperature (OWQ_0011): the fish-stage work can replace the even feed-based spread later.",
+        "Plant root respiration and algae photosynthesis.",
+        "A higher oxygen use in the hours after feeding (the 1.5 peak factor is used for sizing only)."
+      ],
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "A mass balance assembled from the Batch 013 oxygen model terms; the even spread over 24 h is a model choice.",
+        "confidence": "low",
+        "confidence_reason": "No measured diel DO curve from an aquaponics unit to check it against; no surface re-aeration term.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "timmons_ista7_loading_growth_slides",
+            "srac_3700_tucker_2005"
+          ]
+        }
+      }
+    },
+    {
+      "model_id": "motor_on_off_rules",
+      "name": "Pump and aerator on/off rules",
+      "kind": "control_rule_table",
+      "status": "candidate_pending_user_review",
+      "rules": [
+        {
+          "motor": "pump",
+          "mode": "continuous",
+          "text": "Run 24 h. Default for a recirculating unit."
+        },
+        {
+          "motor": "pump",
+          "mode": "off_at_night",
+          "text": "Stop during the scenario's night hours. The fish tank is then not mixed with the rest of the water."
+        },
+        {
+          "motor": "aerator",
+          "mode": "continuous",
+          "text": "Run 24 h. Default."
+        },
+        {
+          "motor": "aerator",
+          "mode": "do_band",
+          "text": "Switch on when DO falls below on_below_mg_L; switch off when DO rises above off_above_mg_L.",
+          "default_on_below_mg_L": {
+            "value": 5.0,
+            "basis": "oxygen_aeration_models.json do_targets_by_compartment fish_tank operating floor (SRAC 282, OWQ_0001); pump_aeration_models.json low_action_threshold"
+          },
+          "default_off_above_mg_L": {
+            "value": 5.5,
+            "basis": "oxygen_aeration_models.json do_targets_by_compartment incipient DO 5.5 mg/L for tilapia over 200 g (OWQ_0002)"
+          },
+          "note": "A scenario can set other band values; they are operating choices, not evidence."
+        },
+        {
+          "motor": "aerator",
+          "mode": "off_at_night",
+          "text": "Stop during the scenario's night hours. Included to show the risk: the model gives a falling DO at night."
+        }
+      ],
+      "do_flags_mg_L": {
+        "fish_operating_floor": {
+          "value": 5.0,
+          "fact_ids": ["OWQ_0001"],
+          "source_ids": ["srac_282"]
+        },
+        "fish_chronic_growth_limit": {
+          "value": 3.5,
+          "fact_ids": ["OWQ_0001"],
+          "source_ids": ["srac_282"]
+        },
+        "biofilter_minimum": {
+          "value": 2.0,
+          "fact_ids": ["OWQ_0007"],
+          "source_ids": ["ebeling_ista7_biofiltration_overview"]
+        },
+        "fish_short_survival": {
+          "value": 0.8,
+          "fact_ids": ["OWQ_0001"],
+          "source_ids": ["srac_282"],
+          "note": "SRAC 282: fish survive under 10 minutes at 0.8 mg/L."
+        }
+      },
+      "night_hours_note": "Night hours are a scenario or player setting (clock hours), not evidence.",
+      "use_note": "Hours below a flag are context for play and design, not fish safety or aeration adequacy.",
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Thresholds come from accepted OWQ truths (SRAC 282) and candidate OWQ truths; the band logic is a common controller pattern, not a sourced rule.",
+        "confidence": "medium",
+        "confidence_reason": "The DO floor and incipient level are corroborated in the oxygen research; the band width is an operating choice.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_282",
+            "tran_duy_2011_aquac_res_43_730"
+          ]
+        }
+      }
+    }
+  ]
+}

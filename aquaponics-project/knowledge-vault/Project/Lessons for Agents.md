@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Drive the farm game test through its buttons
+
+- **What happened:** a Playwright check of the farm game set `tab` and `pending` with `page.evaluate`. Nothing changed, and then `pending` was "not defined".
+- **Why:** the page keeps its game state inside a `{ ... }` block, so `page.evaluate` cannot reach it. A plain assignment only made a new global.
+- **Fix:** in a browser check of the game, click the real controls (`button[data-tab=...]`, `button[data-act=...]`, `#next`). Read results from the page text.
+- **Check:** the motors check (2026-12-04) set "Off at night", stepped two days and read the do_low card from `#toast`.
+
 ## 2026-12-04: Check a new artifact in the real viewer before you call it ready
 
 - **What happened:** the farm game page loaded Pyodide from the web. In Ajit's viewer the engine never started, although the headless test passed.

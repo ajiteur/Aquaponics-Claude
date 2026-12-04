@@ -39,7 +39,8 @@ def get_path(data: Any, dotted: str) -> Any:
     return data
 
 
-def start(start_id: str, config: dict | None = None) -> dict[str, Any]:
+def start(start_id: str, config: dict | None = None, site: str | None = None) -> dict[str, Any]:
+    """The start scenario. site (for example karnataka) picks the catalog region for the pump and aerator."""
     config = config or load_config()
     entry = next((s for s in config["starts"] if s["start_id"] == start_id), None)
     if entry is None:
@@ -48,8 +49,12 @@ def start(start_id: str, config: dict | None = None) -> dict[str, Any]:
     scenario["game"] = {
         "start_id": start_id, "unit": entry["unit"], "scenario": entry["scenario"],
         "base_feed_rate_percent": scenario["feeding"]["feed_rate_percent_body_weight_per_day"],
-        "feed": 1, "active_problems": [], "harvests": [],
+        "feed": 1, "active_problems": [], "harvests": [], "site": site,
     }
+    motors = config.get("motor_control")
+    if motors:
+        region = motors["site_regions"].get(site, motors["default_region"])
+        scenario["motor_control"] = {**copy.deepcopy(motors["block"]), "region": region}
     return scenario
 
 
@@ -135,6 +140,8 @@ def apply_actions(scenario: dict, actions: dict | None) -> None:
             game["feed"] = float(value)
         elif key == "base_dosing":
             scenario["operations_policy"]["base_dosing_enabled"] = bool(value)
+        elif key in ("pump_mode", "aerator_mode") and "motor_control" in scenario:
+            scenario["motor_control"][key] = str(value)
         else:
             raise ValueError(f"unknown action: {key}")
     scenario["feeding"]["feed_rate_percent_body_weight_per_day"] = game["base_feed_rate_percent"] * game["feed"]
@@ -158,6 +165,8 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
         "problems": problems,
         "new_problems": [p["rule_id"] for p in problems if p["rule_id"] not in before],
         "harvest": copy.deepcopy(harvest),
+        "motors": copy.deepcopy((scenario.get("derived") or {}).get("motors")),
         "settings": {"feed": scenario["game"]["feed"],
-                     "base_dosing": scenario["operations_policy"].get("base_dosing_enabled")},
+                     "base_dosing": scenario["operations_policy"].get("base_dosing_enabled"),
+                     **{k: (scenario.get("motor_control") or {}).get(k) for k in ("pump_mode", "aerator_mode")}},
     }
