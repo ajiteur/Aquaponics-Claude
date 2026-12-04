@@ -70,6 +70,14 @@
        {"term": "short", "text": "Skip feeding today.", "action": {"feed": 0}, "basis": "model mechanism: TAN from feed (src/nitrification_model.py)"},
        {"term": "long", "text": "Add biofilter surface.", "basis": "model mechanism: nitrification capacity (src/nitrification_model.py)"}
      ]},
+    {"rule_id": "fish_density_high", "at_risk": "fish_growth", "title": "Fish tank above its density limit", "severity": "warning",
+     "reading": "fish.density_share_of_limit", "compare": "above", "threshold_value": 1.0,
+     "threshold_basis": "model definition: fish biomass per m3 of fish tank / the density limit of the system context (src/fish_stages.py; limits FST_0002, FST_0004; candidates, Batch 036)",
+     "countermeasures": [
+       {"term": "short", "text": "Harvest the biggest fish, or split the batch into a second tank. Grade the fish by size when you move them.", "basis": "FST_0001 (candidate)"},
+       {"term": "medium", "text": "Keep size classes apart: big tilapia eat small ones.", "basis": "FST_0005 (candidate)", "species": "fish_tilapia"},
+       {"term": "long", "text": "Stock about 50 g fingerlings in staggered batches and harvest about every 3 months, so the tank stays below its limit.", "basis": "FST_0005 (candidate)"}
+     ]},
     {"rule_id": "do_low", "at_risk": "fish_growth", "title": "Dissolved oxygen fell below the fish minimum", "severity": "warning",
      "reading": "water.dissolved_oxygen_min_mg_L", "compare": "below", "profile": "fish", "threshold_path": "environment.minimum_dissolved_oxygen_mg_L",
      "countermeasures": [

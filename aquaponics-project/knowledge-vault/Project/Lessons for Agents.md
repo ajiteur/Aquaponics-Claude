@@ -30,6 +30,13 @@ Each lesson has four lines:
 - **Fix:** after you add truths, run `src/truth_tags.py --fill` and the five exporters (AGENTS.md 6A). Then run the full test suite.
 - **Check:** `python -m unittest tests.test_export_hubs_to_vault` passes.
 
+## 2026-12-04: Copy source ids from the truths you cite
+
+- **What happened:** two new truths listed corroboration source ids typed from memory (`kvafsu_hebbal_rate_list_2020`, `uvi_aquaponic_system_design`). The truths they meant use `kvafsu_fric_hebbal_2020` and `uvi_ista6_rakocy_2004`. No test caught it.
+- **Why:** the ids were guessed from the source name, not read from the cited truth.
+- **Fix:** when a corroboration names another truth's source, read that truth's `source_metadata.source_id` and copy it.
+- **Check:** every id in `review_metadata.corroboration.source_ids` of the new truths appears as a `source_id` in `data/knowledge/atomic_facts/` or in `data/catalog/`.
+
 ## 2026-12-04: Check a new artifact in the real viewer before you call it ready
 
 - **What happened:** the farm game page loaded Pyodide from the web. In Ajit's viewer the engine never started, although the headless test passed.

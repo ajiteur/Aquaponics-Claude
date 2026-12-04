@@ -25,17 +25,18 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
 - [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (15 truths)
-- [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (6 truths)
+- [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (11 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (5 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
 - [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (11 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (18 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (19 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (14 truths)
-- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (17 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (11 truths)
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (19 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (16 truths)
+- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (12 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
@@ -58,7 +59,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (5 truths)
-- [[Concepts/Market Prices|Market Prices]] (33 truths)
+- [[Concepts/Market Prices|Market Prices]] (34 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (5 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (6 truths)
 

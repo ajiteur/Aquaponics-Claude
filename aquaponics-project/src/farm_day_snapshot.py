@@ -31,6 +31,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
+import fish_stages
 import water_balance
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -262,6 +263,52 @@ def water_use_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return out
 
 
+# Fish life-stage readings (src/fish_stages.py, candidate model, Approval Batch 036): (name, unit).
+FISH_STAGE_READINGS = (
+    ("life_stage", None),
+    ("stocking_density_kg_m3", "kg/m3"),
+    ("density_limit_kg_m3", "kg/m3"),
+    ("density_share_of_limit", "0-1+"),
+    ("respiration_o2_kg_per_day", "kg O2/d"),
+)
+FISH_STAGE_BASIS = ("fish_stage_models candidate (Batch 036): stage from weight bands (FST_0007); density = fish biomass / "
+                    "fish tank volume; limit for the system's density context ({context}, {facts}); respiration from "
+                    "the size-by-temperature table (FST_0009), fish only, not total oxygen demand")
+
+
+def fish_stage_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """Life stage, tank density against its limit, and fish respiration. Not modelled when data is missing."""
+    species = get_path(state, "fish_batch.species_id") or ""
+    weight = get_path(state, "fish_batch.average_weight_g")
+    biomass = get_path(state, "fish_batch.total_biomass_kg")
+    tank_l = get_path(state, "system.fish_tank_volume_l")
+    temp = get_path(state, "water_state.water_temperature_c")
+    try:
+        model = fish_stages.load_model()
+        context = fish_stages.density_context(state, model)
+        limit = fish_stages.density_limit(species, context, model)
+    except KeyError as err:
+        return {name: {"value": None, "unit": unit, "status": "not_modelled", "basis": str(err)}
+                for name, unit in FISH_STAGE_READINGS}
+    basis = FISH_STAGE_BASIS.format(context=context, facts=", ".join(limit["fact_ids"]))
+    density = round(biomass / (tank_l / 1000.0), 2) if biomass is not None and tank_l else None
+    o2 = fish_stages.oxygen_kg_per_day(species, weight, temp, biomass, model) if None not in (weight, temp, biomass) else None
+    values = {
+        "life_stage": fish_stages.stage_for_weight(species, weight, model) if weight is not None else None,
+        "stocking_density_kg_m3": density,
+        "density_limit_kg_m3": limit["high"],
+        "density_share_of_limit": round(density / limit["high"], 3) if density is not None else None,
+        "respiration_o2_kg_per_day": o2,
+    }
+    out = {}
+    for name, unit in FISH_STAGE_READINGS:
+        if values[name] is None:
+            out[name] = {"value": None, "unit": unit, "status": "not_modelled", "basis": "input missing in the day state"}
+        else:
+            out[name] = {"value": values[name], "unit": unit, "status": "modelled", "basis": basis}
+    return out
+
+
 MOTOR_BASIS = "motor_control_v0 (candidate): hourly DO balance with the pump and aerator on/off rules (src/motor_control.py)"
 MOTOR_READINGS = (
     # (layer, name, key in derived.motors, unit)
@@ -295,6 +342,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     layers["water"].update(ph_swing_readings(loops, loop_ids))
     layers["water"].update(plant_loop_readings(state))
     layers["water"].update(water_use_readings(state))
+    layers["fish"].update(fish_stage_readings(state))
     hourly_do = motor_readings(state, layers)
 
     counts = {s: 0 for s in STATUSES}

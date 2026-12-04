@@ -48,7 +48,8 @@ class BuildSnapshotTests(unittest.TestCase):
         snap = fds.build_snapshot(self.state(pH=6.9))
         total = sum(len(layer) for layer in snap["layers"].values())
         self.assertEqual(sum(snap["trust_summary"]["counts"].values()), total)
-        self.assertEqual(total, len(fds.FIELDS) + len(fds.PH_SWING_READINGS) + len(fds.WATER_USE_READINGS))  # one coupled loop
+        self.assertEqual(total, len(fds.FIELDS) + len(fds.PH_SWING_READINGS) + len(fds.WATER_USE_READINGS)
+                         + len(fds.FISH_STAGE_READINGS))  # one coupled loop
 
     def test_ph_swing_without_model_is_a_gap_per_loop(self):
         state = self.state(pH=6.9)
