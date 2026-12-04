@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Build the break-even view first, then price research, then the game-like UI
+
+- **Order approved by Ajit** ("Perfect sounds good", project chat, 2026-12-04 00:57 Europe/Amsterdam): 1) a break-even view on the dashboard, 2) deep research on prices (tilapia farm-gate first, also basil and lettuce), including what sets prices and what could change them, 3) a game-like configurator after item 1. Why: the break-even view answers "does the base unit pay?" and gives the game its score.
+- **The view reads prices from canon by reference and never holds a number.** A price that is missing or not approved shows as a gap with its reason. Why: the price research thread can add prices without changing the view. Decided by the agent under the "no invented numbers" rule.
+
 ## 2026-12-04: Approval Batch 031 approved; fan-pad cooling next, with research first
 
 - **Approve Batch 031 as recommended.** Decided by Ajit ("Merged. Approve", project chat, 2026-12-04 00:50 Europe/Amsterdam), after he merged PR #104. Plant water use follows the site climate (FAO-56 Hargreaves ET0, greenhouse fraction 0.6-0.7, crop factors) for scenario use. WAT_0020 and WAT_0021 are accepted.
