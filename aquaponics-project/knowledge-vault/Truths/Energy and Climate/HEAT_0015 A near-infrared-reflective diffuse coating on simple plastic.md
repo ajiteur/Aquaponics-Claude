@@ -4,17 +4,17 @@ domain: "environment"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "chen_2022_actahort_1353_35"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - environment
-  - candidate
+  - accepted
   - topic/energy-climate
   - concept/greenhouse-cooling
 ---
@@ -22,8 +22,6 @@ tags:
 # HEAT_0015
 
 > A near-infrared-reflective diffuse coating on simple plastic greenhouses in Taiwan lowered mean air temperature by 1.8, 1.9 and 0.7 C and maximum temperature by 6.0, 7.1 and 3.7 C in June, August and September while cutting solar radiation by only 5.2%; muskmelon fresh and fruit weight were not affected. A second Taiwan study found 0.3-0.9 C lower mean air temperature, about 2.4 C lower leaf temperature and 31.4% more summer asparagus yield.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A9: accept HEAT_0015
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

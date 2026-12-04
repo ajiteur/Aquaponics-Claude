@@ -4,17 +4,17 @@ domain: "market_prices"
 topic: "Costs and Economics"
 type: "survey"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "davis_2024_aquacult_int_wtp_uk"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/price_driver_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - market_prices
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/market-prices
 ---
@@ -22,8 +22,6 @@ tags:
 # PRC_0015
 
 > In a UK survey of 588 consumers (Feb-Apr 2022), over 43% were willing to pay a premium for aquaponic produce, valued on average at a 23% price increase over conventional alternatives, in line with organic premiums and independent of prior familiarity with aquaponics.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 034 A15: accept PRC_0015
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "environment"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "sabeh_2006_actahort_719_46"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - environment
-  - candidate
+  - accepted
   - topic/energy-climate
   - concept/water-use
   - concept/greenhouse-cooling
@@ -23,8 +23,6 @@ tags:
 # WAT_0023
 
 > Pad-and-fan water use rose with the air exchange rate, from 0.145 to 0.387 g m-2 s-1 as air exchange rose from 0.017 to 0.079 m3 m-2 s-1 (about 12.5-33.4 L/m2/day if sustained, our arithmetic); at the control setting it was 14.8 L/m2/day against 8.9 L/m2/day for tomato irrigation (Tucson summer, 38.5 C, 15% RH).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A2: accept WAT_0023
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

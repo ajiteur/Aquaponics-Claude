@@ -13,8 +13,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (provisional)
-- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (provisional)
+- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
+- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0018 Trade reports say European winter basil depends on air-freighted|PRC_0018 Trade reports say European winter basil depends on air-freighted]] (provisional)
 - [[Truths/Costs and Economics/PRC_0020 The HoReCa platform Hyperpure listed generic basil leaves at Rs 12|PRC_0020 The HoReCa platform Hyperpure listed generic basil leaves at Rs 12]] (provisional)
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics]] (provisional)

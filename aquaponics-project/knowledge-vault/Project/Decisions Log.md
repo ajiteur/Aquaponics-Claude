@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Approval Batches 032 and 034 approved
+
+- **Approve Batches 032 and 034 as recommended.** Decided by Ajit ("merged and approve Batches 032 and 034", project chat, 2026-12-04 17:35 Europe/Amsterdam), after he merged PR #109. Twelve truths are accepted (7 cooling, 5 price). The shade-net default for warm sites and the fan-pad swap run for scenario use. See [[Project/Approvals/Approval Batches 032 and 034 (one reply)|Approval Batches 032 and 034 (one reply)]].
+- **Tilapia in India: bulk farm-gate Rs 60-154/kg is the base case; live direct sale Rs 194-250/kg is an upside case** (Batch 034 D1). Why: bulk sale is what a new small farm can count on; live direct sale needs buyers and handling. Decided by Ajit.
+- **Each sale price carries a sales channel and a product form** (Batch 034 C1); an "aquaponic" premium is an upside case only, with no EU organic premium (C2). Decided by Ajit. Wiring the channels into the catalog and the break-even view is the next build.
+
 ## 2026-12-04: Cooling changes C1-C4 built
 
 - **Build Batch 032 C1-C4 as one PR.** Decided by Ajit (decision card "Build C1-C4 as one PR", 2026-12-04 01:03 Europe/Amsterdam).

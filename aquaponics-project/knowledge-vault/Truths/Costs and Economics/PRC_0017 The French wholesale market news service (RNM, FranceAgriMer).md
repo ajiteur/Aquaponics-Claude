@@ -4,17 +4,17 @@ domain: "market_prices"
 topic: "Costs and Economics"
 type: "market_price_report"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "rnm_rungis_2025_09_grossistes"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/price_driver_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - market_prices
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/market-prices
   - species/basil
@@ -25,8 +25,6 @@ tags:
 # PRC_0017
 
 > The French wholesale market news service (RNM, FranceAgriMer) reported September 2025 average wholesaler prices at Rungis, excl. VAT, of EUR 5.00 per 10 bunches of French basil, EUR 9.38 per carton of 12 heads of French category I lettuce (butterhead, batavia, oak leaf), and EUR 9.11 per carton of 10 Dutch iceberg lettuces (EUR 7.83 for Spanish).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -53,7 +51,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 034 A17: accept PRC_0017
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "market_prices"
 topic: "Costs and Economics"
 type: "regulation"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "ec_organic_production_hydroponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/price_driver_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - market_prices
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/market-prices
   - species/basil
@@ -25,8 +25,6 @@ tags:
 # PRC_0014
 
 > The European Commission states that EU rules do not allow hydroponically grown plants to be marketed as organic, except plants that grow naturally in water, because organic production requires plants grown in soil, and that this also applies to plants grown in an aquaponics system.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 034 A14: accept PRC_0014
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

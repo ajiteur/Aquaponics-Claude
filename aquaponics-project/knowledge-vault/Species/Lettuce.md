@@ -13,8 +13,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (provisional)
-- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (provisional)
+- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
+- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce|PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce]] (provisional)
 - [[Truths/Costs and Economics/PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and|PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and]] (provisional)
 - [[Truths/Costs and Economics/UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce|UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce]] (provisional)

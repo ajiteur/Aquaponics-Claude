@@ -45,6 +45,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-021 (2026-12-04)
+
+- **Commit:** the merge of the Batch 032 and 034 records PR on `main`, after PR #109.
+- **What it holds:** cooling for warm sites: a naturally ventilated polyhouse with a summer shade net by default, and fan-pad as a swap with its water, electricity and structure cost (Batch 032); the break-even view on the dashboard (cost against price per market, crop and unit type; scenario estimate, counted cost only); price drivers research with prices by sales channel, approved but not yet wired into the catalog (Batch 034). 163 truths accepted, 180 candidates. 480 tests.
+- **Checks:** on the records PR head: 480 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** wire the Batch 034 sale prices by channel into the catalog and the break-even view (B3, C1); one real tilapia price (NFDB weekly report or a Bengaluru live-tilapia quote); Netherlands tilapia farm-gate price (UQ-024); the game-like configurator; a climate table for the daily scenarios; Hargreaves checked against Penman-Monteith per region; the number of days for "several" in the dose rule, the hydroponic yield gain in the daily model, plant-loop P, K and micronutrients, lettuce light and density response, the 24 °C air cliff in the lettuce profile, warm water lettuce in Karnataka, the nitrate threshold unit, NL KOH price, UQ-023, UQ-017, UQ-019, UQ-020, Dutch salt quotes, re-calibrating the 25 unclassified GRADE downgrades, the phreeqc.dat check, NL fingerling and feed quotes, Karnataka fixed electricity charge, and the Telangana rates gap.
+
 ### save-point-020 (2026-12-04)
 
 - **Commit:** the merge of the Batch 031 records PR on `main`, after PR #104.

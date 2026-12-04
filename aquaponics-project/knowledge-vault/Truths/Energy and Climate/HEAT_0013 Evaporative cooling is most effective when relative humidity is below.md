@@ -4,17 +4,17 @@ domain: "environment"
 topic: "Energy and Climate"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "nsw_dpi_evap_cooling"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - environment
-  - candidate
+  - accepted
   - topic/energy-climate
   - concept/greenhouse-cooling
 ---
@@ -22,8 +22,6 @@ tags:
 # HEAT_0013
 
 > Evaporative cooling is most effective when relative humidity is below 60%; at 30 C and 50% RH the potential cooling is about 8 C and at 40 C about 10 C at 48% RH; high-pressure fogging (10-20 micron droplets) can cool up to 10 C on a hot day, while misting (100-200 micron) wets the canopy.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A7: accept HEAT_0013
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -21,11 +21,11 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists|PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists]] (provisional)
+- [[Truths/Costs and Economics/PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists|PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0010 CBI's 2018 tilapia market study says pangasius is tilapia's main|PRC_0010 CBI's 2018 tilapia market study says pangasius is tilapia's main]] (provisional)
 - [[Truths/Costs and Economics/PRC_0011 Dutch retail prices for tilapia fillet read in December 2026 were EUR|PRC_0011 Dutch retail prices for tilapia fillet read in December 2026 were EUR]] (provisional)
-- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (provisional)
-- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (provisional)
+- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
+- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0018 Trade reports say European winter basil depends on air-freighted|PRC_0018 Trade reports say European winter basil depends on air-freighted]] (provisional)
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices]] (provisional)
 

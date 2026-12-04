@@ -4,17 +4,17 @@ domain: "environment"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "tsafaras_2021_agwat_250_106807"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - environment
-  - candidate
+  - accepted
   - topic/energy-climate
   - topic/system-basics
   - concept/water-use
@@ -24,8 +24,6 @@ tags:
 # WAT_0024
 
 > In Riyadh (desert) tomato greenhouses, evaporative cooling took 85% and 72% of all greenhouse water in a standard (L) and an improved-design (M) greenhouse; summer cooling water reached up to 35 and 20 L/m2/day, and cooling water per kg tomato was 89 and 45 L against 15.9 and 17.7 L for irrigation. The improved design (shading, better insulation and control) cut total water from 6,443 to 4,435 L/m2 per season.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A3: accept WAT_0024
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 
