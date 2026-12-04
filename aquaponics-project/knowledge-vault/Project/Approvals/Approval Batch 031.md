@@ -1,6 +1,6 @@
 # Approval Batch 031
 
-Status: open. Opened 2026-12-04 with the climate-driven transpiration build (thread "Track water use per kg against other methods"). Ajit approved Batch 030 D1 and the plan (option "Approve the plan"). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; approve sourced and labelled values for scenario use.
+Status: approved as recommended by Ajit on 2026-12-04 (00:50 Europe/Amsterdam, "Merged. Approve"), after he merged PR #104. Applied: WAT_0020 and WAT_0021 accepted; WAT_0017-0019 stay candidates; certainty approved for all five (A6, basis label corrected from Batch 029 to Batch 031); B1-B3 approved for scenario use in the catalog; the climate-driven transpiration (C1, C2) runs for scenario use. D1: fan-pad water next, with Ajit's condition (see the Decisions Log). Opened 2026-12-04 with the climate-driven transpiration build (thread "Track water use per kg against other methods"). Ajit approved Batch 030 D1 and the plan (option "Approve the plan"). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; approve sourced and labelled values for scenario use.
 
 Evidence: FAO-56 (Allen et al. 1998), Jaafar & Ahmad 2019, Orgaz et al. 2005. Summary: [[Learnings/Water Use Compared|Water Use Compared]].
 

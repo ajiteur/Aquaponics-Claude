@@ -2,11 +2,15 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
-## 2026-12-04: Cooling options, research first
+## 2026-12-04: Cooling options compared (research)
 
-- **Approve Batch 031; research cooling cost and alternatives before modelling fan-pad water.** Decided by Ajit ("Merged. Approve, If we are selecting fan-pad, please also add research on costing as well as alternatives ... cross check white papers as well as forums", project chat, 2026-12-04 00:50 Europe/Amsterdam).
 - **Recommend no fan-pad by default for Karnataka basil; a shade net instead.** Why: Bengaluru peaks are 26-34 °C and basil only dips slightly at 35 °C, while fan-pad costs about Rs 23/kg in electricity and 80-150 L of water per running hour. Proposed by Claude; pending [[Project/Approvals/Approval Batch 032|Approval Batch 032]].
 - **Recommend counting fan-pad water, build cost and electricity together whenever fan-pad is chosen.** Why: the current run counts only the electricity. Proposed by Claude; pending Batch 032.
+
+## 2026-12-04: Approval Batch 031 approved; fan-pad cooling next, with research first
+
+- **Approve Batch 031 as recommended.** Decided by Ajit ("Merged. Approve", project chat, 2026-12-04 00:50 Europe/Amsterdam), after he merged PR #104. Plant water use follows the site climate (FAO-56 Hargreaves ET0, greenhouse fraction 0.6-0.7, crop factors) for scenario use. WAT_0020 and WAT_0021 are accepted.
+- **Count fan-pad cooling water next, but research first** (Batch 031 D1). Ajit's condition: before fan-pad is chosen, research its cost and the alternatives that solve the same problem (keeping a polyhouse cool), including cheap tricks. Cross-check white papers and grower forums. First check what the repository already holds (for example the fan-pad electricity note in `greenhouse_heat_models.json` and the Greenhouse Cooling concept). Why: fan-pad may not be the cheapest or best way to cool, and cooling may use more water than the plants. Decided by Ajit.
 
 ## 2026-12-04: Approval Batch 030 approved
 

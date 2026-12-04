@@ -18,11 +18,11 @@ Where the 292 truths sit, so you can see which areas are growing and which are t
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 22 | 63 | 22 | 21 |
 | [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 44 | 61 | 24 | 11 |
 | [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 44 | 68 | 26 | 32 |
-| [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 41 | 56 | 13 | 23 |
+| [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 41 | 56 | 15 | 23 |
 | [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 16 | 26 | 9 | 10 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 19 | 33 | 9 | 17 |
 | [[Truths/Published Systems/Published Systems\|Published Systems]] | 10 | 14 | 5 | 2 |
-| [[Truths/System Basics/System Basics\|System Basics]] | 16 | 33 | 15 | 5 |
+| [[Truths/System Basics/System Basics\|System Basics]] | 16 | 33 | 17 | 5 |
 
 ## Concepts, smallest first
 
@@ -65,11 +65,11 @@ Where the 292 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Fish Growth and Temperature\|Fish Growth and Temperature]] | Fish Growth and Feed | 16 | 7 |
 | [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 16 | 5 |
 | [[Concepts/Ammonia Toxicity (NH3 and TAN)\|Ammonia Toxicity (NH3 and TAN)]] | Nitrogen Cycle | 17 | 12 |
-| [[Concepts/Greenhouse Cooling\|Greenhouse Cooling]] | Energy and Climate | 17 | 1 |
+| [[Concepts/Greenhouse Cooling\|Greenhouse Cooling]] | Energy and Climate | 17 | 3 |
 | [[Concepts/Fish Feeding and Ration\|Fish Feeding and Ration]] | Fish Growth and Feed | 18 | 5 |
 | [[Concepts/Nitrification Rate and Biofilter Sizing\|Nitrification Rate and Biofilter Sizing]] | Nitrogen Cycle | 18 | 8 |
 | [[Concepts/Growing Methods Compared\|Growing Methods Compared]] | System Basics | 25 | 15 |
-| [[Concepts/Water Use per kg\|Water Use per kg]] | System Basics | 25 | 6 |
+| [[Concepts/Water Use per kg\|Water Use per kg]] | System Basics | 25 | 8 |
 
 ## Species and markets
 

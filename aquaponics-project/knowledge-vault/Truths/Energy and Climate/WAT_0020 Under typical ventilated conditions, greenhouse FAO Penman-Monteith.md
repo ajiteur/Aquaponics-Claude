@@ -4,17 +4,17 @@ domain: "climate"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "jaafar_ahmad_2019_asce_ir_0001404"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - climate
-  - candidate
+  - accepted
   - topic/energy-climate
   - topic/system-basics
   - concept/water-use
@@ -24,8 +24,6 @@ tags:
 # WAT_0020
 
 > Under typical ventilated conditions, greenhouse FAO Penman-Monteith reference evapotranspiration was equal to 60% of the outdoor value; solar radiation explained more than 90% of its variance, and greenhouse ETo could be predicted from outdoor ETo, extraterrestrial radiation and the ventilation rate.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 031 A4: accept WAT_0020
+- Record: Approval Batch 031, approved as recommended (project chat 2026-12-04 00:50 Europe/Amsterdam)
 
 ## Contributes to
 
