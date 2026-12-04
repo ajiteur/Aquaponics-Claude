@@ -30,7 +30,7 @@ class ExportHubsTests(unittest.TestCase):
 
     def test_every_hub_is_written(self):
         names = {p.name for p in exporter.build_outputs() if p.parent.name != "Concepts"}
-        self.assertEqual(names, {"Tilapia.md", "Basil.md", "Lettuce.md", "Species.md",
+        self.assertEqual(names, {"Tilapia.md", "Common Carp.md", "Basil.md", "Lettuce.md", "Coriander.md", "Species.md",
                                  "Netherlands.md", "India.md", "Markets.md"})
 
     def test_one_note_per_concept_with_a_table_row_per_truth(self):

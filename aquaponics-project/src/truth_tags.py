@@ -91,7 +91,25 @@ CONCEPTS = {
     "growing-methods": ("Growing Methods Compared", "system-basics"),
     "water-use": ("Water Use per kg", "system-basics"),
 }
-SPECIES = {"tilapia": "Tilapia", "basil": "Basil", "lettuce": "Lettuce"}
+SPECIES_CATALOG = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
+
+
+def load_species(path: Path = SPECIES_CATALOG) -> tuple[dict, dict, set, set]:
+    """Species tags come from the species catalog, so a new fish or crop needs no code change here.
+
+    Returns (vault note name by species key, tag keyword regex by key, fish keys, plant keys)."""
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    names, keywords, kinds = {}, {}, {"fish": set(), "plants": set()}
+    for kind in kinds:
+        for entry in doc.get(kind, []):
+            key = entry["species_key"]
+            names[key] = entry["vault_name"]
+            keywords[key] = entry["tag_keywords"]
+            kinds[kind].add(key)
+    return names, keywords, kinds["fish"], kinds["plants"]
+
+
+SPECIES, SPECIES_KEYWORDS, FISH_SPECIES, PLANT_SPECIES = load_species()
 MARKETS = {"netherlands": "Netherlands", "india": "India"}
 TAG_BASES = {"keyword_rule", "reviewed"}
 
@@ -110,6 +128,8 @@ TOPIC_BY_PREFIX = {
     "VR3": "published-systems",
     "GM": "system-basics",
     "WAT": "system-basics",
+    "CARP": "fish-growth-feed",
+    "CORI": "plants-light",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),
@@ -121,11 +141,6 @@ TOPIC_KEYWORDS = [
     ("costs-economics", r"cost|price|labou?r|revenue|\brs\b|\beur\b|€|₹|wage"),
 ]
 DEFAULT_TOPIC = "system-basics"
-SPECIES_KEYWORDS = {
-    "tilapia": r"tilapia",
-    "basil": r"basil",
-    "lettuce": r"lettuce",
-}
 MARKET_KEYWORDS = {
     "netherlands": r"\bnetherlands\b|\bdutch\b|\bde bilt\b|\bbleiswijk\b|\bwageningen\b",
     "india": r"\bindia\b|\bindian\b|\bkarnataka\b|\bbengaluru\b|\bbangalore\b|\btamil nadu\b|\bandhra\b"
@@ -155,9 +170,9 @@ def suggest_tags(fact: dict) -> dict:
     for topic in matched:
         if topic == main:
             continue
-        if topic == "fish-growth-feed" and "tilapia" not in species:
+        if topic == "fish-growth-feed" and not FISH_SPECIES & set(species):
             continue
-        if topic == "plants-light" and not ({"basil", "lettuce"} & set(species) or re.search(r"\blight|\bdli\b", statement)):
+        if topic == "plants-light" and not (PLANT_SPECIES & set(species) or re.search(r"\blight|\bdli\b", statement)):
             continue
         secondary.append(topic)
     return {

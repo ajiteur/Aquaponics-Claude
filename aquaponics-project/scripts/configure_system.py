@@ -1062,6 +1062,22 @@ def location_running(catalog: Catalog, build: dict) -> dict:
     return (catalog.locations.get(build.get("location")) or {}).get("running_inputs") or {}
 
 
+def fingerling_input(catalog: Catalog, build: dict, region: str) -> str:
+    """The fingerling price input for the build's fish. '<fish>_fingerling_price_each' wins where it exists.
+    The generic 'fingerling_price_each' is used only where its entry names no fish or names this one
+    ('species'), so a new fish never takes another fish's fingerling price; with neither it is a gap."""
+    own = f"{build['fish']}_fingerling_price_each"
+    if own in build.get("running_overrides", {}) or own in location_running(catalog, build) \
+            or (own, region) in catalog.running:
+        return own
+    generic = location_running(catalog, build).get("fingerling_price_each") \
+        or catalog.running.get(("fingerling_price_each", region))
+    if "fingerling_price_each" in build.get("running_overrides", {}) or (
+            generic is not None and generic.get("species") in (None, build["fish"])):
+        return "fingerling_price_each"
+    return own
+
+
 def running_value(catalog: Catalog, input_id: str, region: str, case: str, build: dict,
                   gaps: set | None = None) -> tuple[float | None, dict | None]:
     overrides = build.get("running_overrides", {})
@@ -1224,7 +1240,8 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         gaps.add("hydroponic pH: acid to hold solution pH not priced (nitrate uptake raises pH)")
     if not hydroponic:
         add_running("feed", "Fish feed", drivers["feed_kg_yr"], "kg/yr", "fish_feed_price_per_kg")
-        add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr", "fingerling_price_each")
+        add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr",
+                    fingerling_input(catalog, build, region))
     add_running("seeds", "Seeds / plant starts", drivers["plants_started_per_yr"], "plants/yr", f"{build['plant']}_seed_price_each")
     add_running("water", "Make-up water", drivers["makeup_water_m3_yr"], "m3/yr", "water_price_per_m3")
     if build.get("propagation", {}).get("enabled"):

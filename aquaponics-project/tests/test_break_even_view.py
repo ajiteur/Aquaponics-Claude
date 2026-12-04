@@ -149,7 +149,10 @@ class RunViewTests(unittest.TestCase):
     def test_every_market_crop_and_unit_is_scored(self):
         self.assertEqual({m["market"] for m in self.res["markets"]}, {"karnataka", "netherlands"})
         for m in self.res["markets"]:
-            self.assertEqual({c["crop"] for c in m["crops"]}, {"basil", "lettuce"})
+            self.assertEqual({c["crop"] for c in m["crops"]}, {"basil", "lettuce", "coriander"})
+            # fish_options: every crop runs with every fish (a crop x fish grid), set in the run file only.
+            self.assertEqual({(c["crop"], c["fish"]) for c in m["crops"]},
+                             {(c, f) for c in ("basil", "lettuce", "coriander") for f in ("tilapia", "common_carp")})
             for c in m["crops"]:
                 self.assertEqual([u["unit"] for u in c["units"]], list(bev.UNITS))
                 for u in c["units"]:
@@ -191,6 +194,18 @@ class RunViewTests(unittest.TestCase):
                             coupled["upside"]["margin_per_kg_plant_worst_mid_best"]):
             self.assertGreater(up, base)
         self.assertIsNone(next(u for u in basil["units"] if u["unit"] == "no_fish")["upside"])
+
+    def test_new_fish_never_takes_another_fishs_fingerling_price(self):
+        m = next(x for x in self.res["markets"] if x["market"] == "netherlands")
+        carp = next(c for c in m["crops"] if c["crop"] == "basil" and c["fish"] == "common_carp")
+        coupled = next(u for u in carp["units"] if u["unit"] == "coupled")
+        self.assertIn("Fingerlings: price (common_carp_fingerling_price_each for netherlands)", coupled["gaps_mid"])
+
+    def test_crop_fish_pairs_default_to_the_builds_own_fish(self):
+        market = {"builds": {"basil": "runs/configure_basil_dwc_karnataka.json"}}
+        self.assertEqual(bev.crop_fish_pairs(market), [("basil", "runs/configure_basil_dwc_karnataka.json", "tilapia")])
+        market["fish_options"] = ["common_carp"]
+        self.assertEqual(bev.crop_fish_pairs(market)[0][2], "common_carp")
 
     def test_dashboard_export_carries_the_view(self):
         be = edd.break_even("runs/break_even_view.json")
