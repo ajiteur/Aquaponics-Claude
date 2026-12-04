@@ -4,7 +4,7 @@ Each hub gathers, for one species or one market, links to the truths tagged with
 (`contributes_to` in canon, see src/truth_tags.py) and, for markets, a count of
 catalog parts and running prices. Writes:
 
-    knowledge-vault/Species/Species.md, Tilapia.md, Basil.md, Lettuce.md
+    knowledge-vault/Species/Species.md and one note per species in data/catalog/species_sizing_v0.json
     knowledge-vault/Markets/Markets.md, Netherlands.md, India.md
     knowledge-vault/Concepts/Concepts.md and one note per concept in truth_tags.CONCEPTS
 
@@ -32,12 +32,18 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 VAULT_ROOT = PROJECT_ROOT / "knowledge-vault"
 CATALOG_PATH = PROJECT_ROOT / "data" / "catalog" / "components_v0.json"
 
-SPECIES = [
-    # (note name, kind, tag slug, canonical profile)
-    ("Tilapia", "fish", "tilapia", "data/knowledge/species/fish/tilapia.json"),
-    ("Basil", "plant", "basil", "data/knowledge/species/plants/basil.json"),
-    ("Lettuce", "plant", "lettuce", "data/knowledge/species/plants/lettuce.json"),
-]
+SPECIES_CATALOG = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
+
+
+def species_hubs(path: Path = SPECIES_CATALOG) -> list[tuple[str, str, str, str]]:
+    """(note name, kind, tag slug, canonical profile) for every species in the catalog, so a new
+    fish or crop gets its hub with no code change."""
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    return [(e["vault_name"], kind, e["species_key"], e["canon_ref"])
+            for section, kind in (("fish", "fish"), ("plants", "plant")) for e in doc.get(section, [])]
+
+
+SPECIES = species_hubs()
 
 MARKETS = [
     # (note name, catalog region and tag, extra inputs)

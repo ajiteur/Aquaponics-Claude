@@ -163,10 +163,12 @@
     },
     "species_entry": {
       "type": "object",
-      "required": ["species_key", "canon_ref", "status", "sizing"],
+      "required": ["species_key", "canon_ref", "vault_name", "tag_keywords", "status", "sizing"],
       "properties": {
         "species_key": {"type": "string"},
         "canon_ref": {"type": "string", "description": "Path of the canonical species profile in data/knowledge/species/**."},
+        "vault_name": {"type": "string", "description": "Obsidian hub note name (knowledge-vault/Species/<vault_name>.md) and species tag label."},
+        "tag_keywords": {"type": "string", "description": "Lower-case regex that src/truth_tags.py uses to tag truths with this species."},
         "simulation_supported": {"type": "boolean"},
         "sizing": {
           "type": "object",

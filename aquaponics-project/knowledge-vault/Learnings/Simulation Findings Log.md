@@ -4,6 +4,41 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Coriander and common carp added through data (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/fish-growth-feed #topic/plants-light #species/coriander #species/common_carp #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands
+
+Ajit chose coriander and common carp as the third crop and second fish (2026-12-04). The test: can a new crop and fish enter through data only? Answer: almost. Three small code changes were needed, and each now makes the next species data-only. Values are candidates in [[Project/Approvals/Approval Batch 035|Approval Batch 035]]. Costs leave out transport, own labour, land and packaging.
+
+**Code changes that were needed (findings):**
+
+- The species list for tags and hub notes was typed into two scripts. It now comes from the species catalog (`vault_name`, `tag_keywords`).
+- The fingerling price had one name for every fish, so carp would have taken the tilapia price without a warning. Each fish now has its own price (`<fish>_fingerling_price_each`); a missing one is a gap.
+- The break-even view ran one fish per crop build. A `fish_options` list now runs every crop with every fish (a crop x fish grid), set in the run file only.
+
+**Karnataka, mid case, ₹ per kg plant (coupled unit, cost / margin with fish sold):**
+
+| Crop + fish | Cost per kg | Margin per kg, worst / mid / best |
+|---|---:|---|
+| Basil + tilapia | 147 | −25 / 106 / 256 |
+| Basil + carp | 167 | −37 / 89 / 227 (pending carp price) |
+| Lettuce + carp | 85 | −110 / 9 / 73 (pending carp price) |
+| Coriander + tilapia | 175 | −213 / −18 / 121 (pending coriander price) |
+| Coriander + carp | 199 | −234 / −39 / 95 (pending prices) |
+
+"Pending" rows use the Batch 035 candidate prices in a preview run; the committed view shows them as price gaps until Ajit approves.
+
+- **Carp costs more per kg than tilapia** in the same unit (basil +₹20/kg). Carp produce about 44-50 kg per m³ of tank a year against tilapia's 160, so the tanks are 3.4 times larger. The pump flow follows tank volume (fixed retention time), so pump electricity rises by about ₹47,000 a year. Cheaper fingerlings (₹1-4) save only about ₹13,000.
+- **Carp sells for ₹80-140/kg in bulk** against tilapia's ₹60-154. With basil, carp must fetch about ₹92/kg (low basil price) for the coupled unit to cover cost, inside the band.
+- **Coriander does not pay in the mid case in Karnataka.** The mandi price swings from about ₹13 to ₹116/kg in a year, and its yield is lower than basil (13-28 kg/m² a year against 23-25). The no-fish coriander unit costs ₹62/kg mid.
+- **Netherlands: no score for the new rows.** Coriander has a Rungis price per bunch (€4.86 per 10) but no bunch weight. Carp has no Dutch market price; the only recent ex-farm price is Hungarian RAS carp at €5.06/kg (2024). Carp does not close the Dutch fish-price gap. Cost per kg mid: coriander + tilapia €20.9, coriander + carp €19.4.
+
+**Model limits this exposed:**
+
+- The no-fish unit's cost changes with the fish chosen (basil ₹52 → ₹72/kg), because the hydroponic baseline keeps the pump flow sized for the fish loop. This was a known gap; carp's larger tanks make it visible.
+- Coriander has no light response, so the Netherlands coriander yield is not cut for winter light (basil's is). The NL coriander cost is too low until a light response exists.
+- The coriander yield anchors are hydroponic. No aquaponic yield per m² was found.
+
 ## 2026-12-04: pH base with no alkalinity returns in the base case (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india

@@ -1,0 +1,740 @@
+{
+  "description": "Atomic facts on common carp (Cyprinus carpio) as the second fish (2026-12-04): temperature, feed conversion, production per tank volume, survival, market size and prices in India and Europe. All candidates pending Ajit's review (Approval Batch 035). Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "CARP_0001",
+      "statement": "\"Best growth is obtained when water temperature ranges between 23 °C and 30 °C.\" The species can survive low oxygen concentration (0.3-0.5 mg/litre).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "general culture (ponds, tanks, cages)",
+        "location": "global species fact sheet"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "23-30"
+      },
+      "source_metadata": {
+        "source_id": "fao_casip_common_carp",
+        "source_type": "official_species_profile",
+        "source_tier": "tier_1",
+        "citation": "FAO Cultured Aquatic Species Information Programme: Cyprinus carpio (Linnaeus, 1758), https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_commoncarp.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO species fact sheet, quoted.",
+        "confidence_reason": "Official fact sheet; growth optimum is a general statement, not a measured response curve. Matches the 20-22 C used in two trials below as sub-optimal but workable.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_casip_common_carp"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "general culture statement, not aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0002",
+      "statement": "In a modelled Hungarian common carp RAS (2024 prices), feed conversion was 1.05 in phase 1, 1.19 in phase 2 and 1.43 in the 215-day grow-out phase (phase 3), 1.48 kg/kg over the whole roughly 12-month cycle, at 20-22 °C water in phase 3; fish were harvested at 3,000 g.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "three-phase carp RAS, 96.35 m3 tanks (0.35 + 12 + 84 m3)",
+        "location": "Hungary, case-study farm model"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "ras",
+        "temperature_c": "20-22",
+        "life_stage": "grow-out to 3 kg"
+      },
+      "source_metadata": {
+        "source_id": "mihaly_karnai_2025_carp_ras_hungary",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mihaly-Karnai L, Feher M, Barsony P, Szucs I, Mihaly T, Frona D, Szollosi L (2025). Sustainability in intensive aquaculture: profitability of common carp (Cyprinus carpio) production in recirculating aquaculture systems based on a Hungarian case study. Animals 15:1055. doi:10.3390/ani15071055, https://pmc.ncbi.nlm.nih.gov/articles/PMC11987920/"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access journal; numbers read from the article text and tables.",
+        "confidence_reason": "One farm model; FCR corroborated by the 1.55-1.86 measured in carp aquaponics (CARP_0005).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "mihaly_karnai_2025_carp_ras_hungary",
+            "maucieri_2019_carp_aquaponics_plos_one"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "feed-conversion"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "RAS at 20-22 C, 3 kg fish; aquaponic unit at warmer water may differ"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0003",
+      "statement": "The same Hungarian carp RAS produced 4.2 t of market carp a year; the grow-out phase reached a specific gross yield of 50.00 kg/m3 in 84 m3 of tanks (biomass rising from 2.1 to 50 kg/m3 at 17 fish/m3). Over all 96.35 m3 of tanks this is about 43.6 kg/m3/yr (our arithmetic).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "three-phase carp RAS, one grow-out cycle a year",
+        "location": "Hungary, case-study farm model"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "ras",
+        "temperature_c": "20-22"
+      },
+      "source_metadata": {
+        "source_id": "mihaly_karnai_2025_carp_ras_hungary",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mihaly-Karnai L, Feher M, Barsony P, Szucs I, Mihaly T, Frona D, Szollosi L (2025). Sustainability in intensive aquaculture: profitability of common carp (Cyprinus carpio) production in recirculating aquaculture systems based on a Hungarian case study. Animals 15:1055. doi:10.3390/ani15071055, https://pmc.ncbi.nlm.nih.gov/articles/PMC11987920/"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed planning model of one farm.",
+        "confidence_reason": "Single source; production per m3 depends on market size and temperature. No second intensive carp tank figure was found.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "mihaly_karnai_2025_carp_ras_hungary"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-production-density"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one farm model"
+          },
+          {
+            "reason": "indirectness",
+            "note": "3 kg fish, temperate water"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0004",
+      "statement": "In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20% in phase 2 (nursery) and 3% in the grow-out phase (97% survival, 1,400 fish harvested).",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "three-phase carp RAS",
+        "location": "Hungary, case-study farm model"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "ras"
+      },
+      "source_metadata": {
+        "source_id": "mihaly_karnai_2025_carp_ras_hungary",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mihaly-Karnai L, Feher M, Barsony P, Szucs I, Mihaly T, Frona D, Szollosi L (2025). Sustainability in intensive aquaculture: profitability of common carp (Cyprinus carpio) production in recirculating aquaculture systems based on a Hungarian case study. Animals 15:1055. doi:10.3390/ani15071055, https://pmc.ncbi.nlm.nih.gov/articles/PMC11987920/"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Printed in the article's table; the text gives 60% for phase 1, which conflicts with the table, so phase 1 is not used.",
+        "confidence_reason": "Grow-out survival matches the 3% mortality in carp aquaponics (CARP_0005).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "mihaly_karnai_2025_carp_ras_hungary",
+            "maucieri_2019_carp_aquaponics_plos_one"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-production-density"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "phase 1 loss inconsistent between text and table"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0005",
+      "statement": "In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay beds, 50% shaded greenhouse, median water 21.2 °C), carp stocked at 169 g grew for 133 days at 2.5 or 4.6 kg/m3: FCR 1.55 (low density) and 1.86 (high density), SGR 0.79 and 0.68 %/day, mortality 3%; 40% protein feed.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "coupled media-bed aquaponics, 9 small units",
+        "location": "Padova, Italy, June-November 2017"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "coupled_aquaponics",
+        "temperature_c": "21.2 (median)"
+      },
+      "source_metadata": {
+        "source_id": "maucieri_2019_carp_aquaponics_plos_one",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Maucieri C, Nicoletto C, Zanin G, Birolo M, Trocino A, Sambo P, Borin M, Xiccato G (2019). Effect of stocking density of fish on water quality and growth performance of European carp and leafy vegetables in a low-tech aquaponic system. PLOS ONE 14(5):e0217561. doi:10.1371/journal.pone.0217561"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access article; abstract and results read.",
+        "confidence_reason": "Measured in aquaponics; the final weights differ between abstract (515/413 g) and results (446 g mean), so growth figures carry some doubt. FCR range matches CARP_0002.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "maucieri_2019_carp_aquaponics_plos_one",
+            "mihaly_karnai_2025_carp_ras_hungary"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "feed-conversion"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "final weight differs between abstract and results"
+          },
+          {
+            "reason": "imprecision",
+            "note": "low densities, small units"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0006",
+      "statement": "Common carp reach 0.6-1.0 kg in one season in subtropical and tropical polyculture, and 1-2 kg after 2-4 rearing seasons in temperate zones (FAO). In Central Europe, carp sold for domestic consumption usually weigh 1.5-2.0 kg live (EUMOFA 2016).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pond culture; market size",
+        "location": "global (FAO) and Central Europe (EUMOFA)"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "market size"
+      },
+      "source_metadata": {
+        "source_id": "fao_casip_common_carp",
+        "source_type": "official_species_profile",
+        "source_tier": "tier_1",
+        "citation": "FAO Cultured Aquatic Species Information Programme: Cyprinus carpio (Linnaeus, 1758), https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_commoncarp.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Two official sources, quoted.",
+        "confidence_reason": "Two official sources agree; market size is a choice per market.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_casip_common_carp",
+            "eumofa_2016_carp_price_structure_central_europe"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-production-density"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond culture, not tanks"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0007",
+      "statement": "The Hungarian carp RAS model sold carp ex-farm at 5.061 EUR/kg (2024) against a unit production cost of 5.47 EUR/kg, a loss of 0.41 EUR/kg; break-even sale price 5.47 EUR/kg; grow-out feed 0.886 EUR/kg; electricity 0.218 EUR/kWh.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "three-phase carp RAS",
+        "location": "Hungary, 2024 prices (HUF 395.2/EUR)"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "ras",
+        "location": "Hungary"
+      },
+      "source_metadata": {
+        "source_id": "mihaly_karnai_2025_carp_ras_hungary",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mihaly-Karnai L, Feher M, Barsony P, Szucs I, Mihaly T, Frona D, Szollosi L (2025). Sustainability in intensive aquaculture: profitability of common carp (Cyprinus carpio) production in recirculating aquaculture systems based on a Hungarian case study. Animals 15:1055. doi:10.3390/ani15071055, https://pmc.ncbi.nlm.nih.gov/articles/PMC11987920/"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed case study; a price for RAS carp in Hungary, not in the Netherlands.",
+        "confidence_reason": "One farm model. The only recent intensive-carp ex-farm price found; no Dutch carp market price exists in the sources read (EUMOFA 2016 does not mention the Netherlands).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "mihaly_karnai_2025_carp_ras_hungary"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "market-prices",
+          "farm-economics-evidence"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Hungarian market, RAS premium carp"
+          },
+          {
+            "reason": "imprecision",
+            "note": "one farm model"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0008",
+      "statement": "Ex-farm prices of live common carp in Hungary were 1.91-2.38 EUR/kg in October 2010-2015 (2.25 EUR/kg in September 2015; about 1.95-1.97 EUR/kg in 2012-2015). The study covers Hungary, Germany, the Czech Republic and Poland; it does not mention the Netherlands.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pond carp, live, domestic market",
+        "location": "Hungary, 2010-2015"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "location": "Hungary"
+      },
+      "source_metadata": {
+        "source_id": "eumofa_2016_carp_price_structure_central_europe",
+        "source_type": "official_market_study",
+        "source_tier": "tier_1",
+        "citation": "EUMOFA (2016). Price structure in the supply chain for fresh carp in Central Europe. https://eumofa.eu/documents/20178/257415/Price+structure+in+the+supply+chain+for+fresh+carp+in+Central+Europe.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official EU market observatory study citing Globefish data.",
+        "confidence_reason": "Official series, but old (2010-2015) and from pond culture; Hungarian retail carp prices about doubled from 2017 to 2024 (trade press, not used).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "eumofa_2016_carp_price_structure_central_europe"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond carp, Hungary, a decade old"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0009",
+      "statement": "The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6 January 2020) sold common carp seed at Rs 20 per 1,000 spawn, Rs 200 per 1,000 fry, Rs 1,000 per 1,000 fingerlings, Rs 2,000 per 1,000 advanced fingerlings and Rs 4,000 per 1,000 stunted fingerlings, and table fish of all carp species in bulk at Rs 125/kg (catla live Rs 200/kg). Tilapia fingerlings cost Rs 4,000 per 1,000 on the same list.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "government fish seed farm rate list",
+        "location": "Hebbal, Bengaluru, Karnataka, 2020"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "location": "Bengaluru"
+      },
+      "source_metadata": {
+        "source_id": "kvafsu_fric_hebbal_2020",
+        "source_type": "government_rate_list",
+        "source_tier": "tier_1",
+        "citation": "KVAFSU Fisheries Research and Information Centre (Inland), Hebbal, Bengaluru. Rate list, office order FRIC(I)/Hebbal/112/2019-20, 2020-01-06, https://www.kvafsu.edu.in/services_and_inputs/FRIC-Hebbal-Benagaluru-1.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Government university rate list, read in full.",
+        "confidence_reason": "Official prices from a Bengaluru government farm, but from 2020. The bulk table-fish price is for all carps; it agrees with Odisha farm gate Rs 140 (CARP_0010) and Haryana wholesale Rs 123 (CARP_0011).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kvafsu_fric_hebbal_2020",
+            "shasani_2021_fishery_technology_carp_odisha",
+            "nfdb_fmpis_weekly_2025_03_24"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "2020 prices; carp species pooled for table fish"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0010",
+      "statement": "In a 2021 survey of composite carp culture in Odisha, \"the price of fish at the farm gate level is Rs 140 kg-1\" and retailers sold at Rs 200 kg-1.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "composite carp pond culture (Indian major carps with exotic carps)",
+        "location": "Odisha, India"
+      },
+      "qualifiers": {
+        "location": "Odisha"
+      },
+      "source_metadata": {
+        "source_id": "shasani_2021_fishery_technology_carp_odisha",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Shasani S, Das MK, De HK, Saha GS, Mahapatra AS (2021). Economic evaluation of composite carp culture in Odisha. Fishery Technology 58:257-262 (ICAR), https://epubs.icar.org.in/index.php/FT/article/download/117415/45458/306931"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed (ICAR journal); one pooled price for all carps.",
+        "confidence_reason": "Pooled carp price, not common carp alone; the paper has inconsistent group labels in its tables (not used here).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "shasani_2021_fishery_technology_carp_odisha",
+            "kvafsu_fric_hebbal_2020"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "all carps pooled"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "table label inconsistency"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CARP_0011",
+      "statement": "The NFDB weekly fish price report for 24-30 March 2025 shows an average wholesale price in Haryana of about Rs 123/kg for common carp (catla about Rs 137/kg, mrigal about Rs 86/kg). The values were read from a bar chart whose bars and labels are both in ascending order; the pairing is our reading.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "wholesale fish market prices",
+        "location": "Haryana, India, March 2025"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "location": "Haryana"
+      },
+      "source_metadata": {
+        "source_id": "nfdb_fmpis_weekly_2025_03_24",
+        "source_type": "official_market_price_series",
+        "source_tier": "tier_1",
+        "citation": "NFDB Fish Market Price Information System, weekly fish price analysis report 24-30 March 2025, https://www.fmpisnfdb.in/assets/weekly/06%20FMPIS_24.03.2025%20-%2030.03.2025.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official national price series; chart values paired with species by order (our reading).",
+        "confidence_reason": "Official and recent, but one week, one state, and the pairing is inferred from chart order.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nfdb_fmpis_weekly_2025_03_24",
+            "kvafsu_fric_hebbal_2020"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "chart pairing inferred"
+          },
+          {
+            "reason": "imprecision",
+            "note": "one week, one state"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    }
+  ]
+}

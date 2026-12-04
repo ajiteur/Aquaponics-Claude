@@ -46,8 +46,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Nitrogen Cycle/WARN_0002 The proportion of non-toxic to toxic ammonia increases greatly as pH|WARN_0002]]: The proportion of non-toxic to toxic ammonia increases greatly as pH increases.
 - [[Truths/Nitrogen Cycle/WARN_0003 Warmer water has more toxic NH3 at a given pH than cooler water|WARN_0003]]: Warmer water has more toxic NH3 at a given pH than cooler water.
 
-## Candidate truths (19)
+## Candidate truths (20)
 
+- [[Truths/Nitrogen Cycle/CORI_0005 In hydroponic sand culture, coriander leaf tissue held 5.92% N in|CORI_0005]]: In hydroponic sand culture, coriander leaf tissue held 5.92% N in control plants and 2.50% in N-deficient plants; the derived sufficiency range is 3.94-5.48% N (deficiency below 2.36%).
 - [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032]]: A trade review gives, for fish in general, 0.3 to 0.5 mg/L nitrite as a chronic level that can reduce growth and disease resistance, a chloride to nitrite ratio of 6 to 10 to 1 as protection, and for tilapia keeping nitrate below 500 mg N/L (juveniles at 1,000 mg N/L gained 29 percent less).
 - [[Truths/Nitrogen Cycle/HYN_0001 In small recirculating deep-water-culture basil systems fed a|HYN_0001]]: In small recirculating deep-water-culture basil systems fed a 10N-3.4P-13.3K water-soluble fertiliser at 178 mg/L N every two weeks, greenhouse plants took up all the N supplied after week 4, while plants grown indoors took up less than 50% of the N provided (Solis-Toapanta, Fisher & Gomez 2020).
 - [[Truths/Nitrogen Cycle/HYN_0002 Penn State Extension gives a Modified Sonneveld nutrient solution for|HYN_0002]]: Penn State Extension gives a Modified Sonneveld nutrient solution for herbs (attributed to Mattson and Peters): N 150, P 31, K 210, Ca 90 and Mg 24 mg/L, with Fe 1, Mn 0.25, Zn 0.13, Cu 0.023, B 0.16 and Mo 0.024 mg/L.

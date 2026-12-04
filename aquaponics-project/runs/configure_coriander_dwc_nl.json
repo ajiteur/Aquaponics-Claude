@@ -1,0 +1,69 @@
+{
+  "label": "Configurator: tilapia + coriander DWC raft, 100 m2 grow area, Netherlands greenhouse",
+  "_how_to_edit": "Pick one component id per category from data/catalog/components_v0.json (region must match). Change the target, labour regime or any value under the *_overrides blocks. Every value you add yourself is your own assumption: note where it came from.",
+  "configurator": {
+    "build": {
+      "build_id": "coriander_dwc_nl_100m2",
+      "region": "netherlands",
+      "location": "netherlands",
+      "_location": "Wage and electricity come from data/scenarios/unit_configuration_candidates_v0.json (locations block).",
+      "fish": "tilapia",
+      "plant": "coriander",
+      "grow_architecture": "dwc_raft",
+      "target": {
+        "grow_area_m2": 100
+      },
+      "_target": "Or {\"plant_output_kg_per_year\": 2500}.",
+      "components": {
+        "fish_tank": "fish_tank_ibc_1000l_used_nl",
+        "grow_unit": [
+          "dwc_liner_epdm_1mm_nl",
+          "dwc_raft_xps_30mm_nl",
+          "dwc_trough_walls_nl"
+        ],
+        "water_pump": "pump_aquaforte_dme_10000_nl",
+        "aeration": "air_hailea_aco500_nl",
+        "solids_filter": "settling_tank_ibc_used_nl",
+        "biofilter": null,
+        "structure": "structure_venlo_glasshouse_nl"
+      },
+      "structure_area_basis": "planning_area_m2_uvi_ratio",
+      "_structure_area_basis": "planning_area_m2_uvi_ratio (grow area x UVI land ratio) or minimum_area_m2 (grow area + equipment footprint).",
+      "heating": {
+        "enabled": true
+      },
+      "site_models": {
+        "_site_models": "Site models (scenario estimate). heat_demand: src/heat_demand.py for the lettuce anchor setpoints (24 C day, 19 C night, candidate Batch 026), replacing the sweet-pepper gas figure. light_limited_yield: yield x light factor from De Bilt radiation inside the glass (no grow lights). ph_base_dosing: base per kg feed, UQ-019 scenario range. Remove a key to switch a model off.",
+        "climate": "climate_normals_de_bilt_1991_2020",
+        "heat_demand": {
+          "setpoint_cases": [
+            "lettuce_anchor_24_19_night_screen"
+          ]
+        },
+        "light_limited_yield": true,
+        "ph_base_dosing": true,
+        "oxygen_balance": {
+          "_oxygen_balance": "Oxygen demand and aeration kWh (candidate model approved for scenario use, Batch 013; scenario estimate). Water temperature is the tilapia growth optimum 27-29 C (SRAC 282), i.e. the water is assumed held there. Netherlands sites lie near sea level (0 m used); site input approved for scenario use by Ajit (Batch 013, 2026-12-02). DO target 5.0 mg/L (SRAC 282 operating floor). Reported only: set apply_to_aeration_energy true to cost aeration electricity from it.",
+          "water_temp_c": {
+            "low": 27,
+            "high": 29
+          },
+          "elevation_m": 0,
+          "do_target_mg_l": 5.0,
+          "apply_to_aeration_energy": false
+        }
+      },
+      "labour_regime": "owner_operated_uncosted",
+      "_labour_regime": "uvi_whole_system_hired | hawaii_lean_hired | purdue_per_kg_hired | owner_operated_uncosted",
+      "design_overrides": {},
+      "species_overrides": {
+        "plant": {},
+        "fish": {}
+      },
+      "running_overrides": {
+        "_examples": "\"fingerling_price_each\": 0.5, \"basil_seed_price_each\": 0.02, \"electricity_per_kwh\": 0.25, \"wage_per_hour\": 17"
+      },
+      "_coriander": "Coriander build (Approval Batch 035 candidates), a copy of the lettuce build with plant coriander. A 'plant' is one plug cell of about 15 seeds sold as one bunch. Yield range spans two hydroponic regimes: sparse pipes (low) and a dense raft (high); no per-m2 aquaponic coriander yield was found. Coriander has no light response and no crop-cycle simulation in canon yet, so light_limited_yield is a gap and no simulation check runs. Fish: tilapia here; scripts/break_even_view.py also runs it with common carp (fish_options). Heating keeps the lettuce anchor setpoints (24 C day, 19 C night): the coriander raft trial (CORI_0001) ran at a 23 C target average daily temperature, so this is a design choice, not a coriander setpoint."
+    }
+  }
+}

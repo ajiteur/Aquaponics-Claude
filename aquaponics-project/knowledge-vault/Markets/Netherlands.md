@@ -7,13 +7,13 @@ Check each note's context before reusing a value.
 
 ## Prices and parts
 
-- 29 catalog parts (15 approved for scenario use) and 12 running prices:
+- 29 catalog parts (15 approved for scenario use) and 13 running prices:
   [[Components/Catalog/Component Catalog|Component Catalog]], [[Components/Catalog/Running Inputs|Running Inputs]]
 - Prices keep their VAT/GST tag and cost per kg is shown with and without VAT.
 - Scenario inputs: `data/scenarios/farm_viability_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (20)
+## Truths (22)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -21,6 +21,8 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/CORI_0008 The French wholesale market news service (RNM) reported a September|CORI_0008 The French wholesale market news service (RNM) reported a September]] (provisional)
+- [[Truths/Costs and Economics/CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART|CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART]] (provisional)
 - [[Truths/Costs and Economics/PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists|PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0010 CBI's 2018 tilapia market study says pangasius is tilapia's main|PRC_0010 CBI's 2018 tilapia market study says pangasius is tilapia's main]] (provisional)
 - [[Truths/Costs and Economics/PRC_0011 Dutch retail prices for tilapia fillet read in December 2026 were EUR|PRC_0011 Dutch retail prices for tilapia fillet read in December 2026 were EUR]] (provisional)

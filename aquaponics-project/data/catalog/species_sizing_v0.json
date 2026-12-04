@@ -56,13 +56,22 @@
     "calone_2019_stoten_catfish_lettuce": {"citation": "Calone R et al. (2019). Improving water management in European catfish recirculating aquaculture systems through catfish-lettuce aquaponics. Science of the Total Environment. doi:10.1016/j.scitotenv.2019.06.167 (author manuscript read)", "url": "https://iris.unito.it/retrieve/e27ce42e-8a10-2581-e053-d805fe0acbaa/Calone%20et%20al_STOTEN.pdf", "read_date": "2026-12-03", "source_tier": "tier_1"},
     "pennisi_2020_scihort_272_109508": {"citation": "Pennisi G et al. (2020). Optimal light intensity for sustainable water and energy use in indoor cultivation of lettuce and basil under red and blue LEDs. Scientia Horticulturae 272:109508. doi:10.1016/j.scienta.2020.109508", "url": "https://edepot.wur.nl/524676", "read_date": "2026-12-03", "source_tier": "tier_1"},
     "barbosa_2015_ijerph_12_6879": {"citation": "Barbosa GL et al. (2015). Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods. IJERPH 12(6):6879-6891. doi:10.3390/ijerph120606879", "url": "https://www.mdpi.com/1660-4601/12/6/6879", "read_date": "2026-12-03", "source_tier": "tier_1"},
-    "fao_56_allen_1998": {"citation": "Allen RG, Pereira LS, Raes D, Smith M (1998). Crop evapotranspiration: Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56. FAO, Rome.", "url": "https://www.fao.org/3/X0490E/", "read_date": "2026-12-03", "source_tier": "tier_1"}
+    "fao_56_allen_1998": {"citation": "Allen RG, Pereira LS, Raes D, Smith M (1998). Crop evapotranspiration: Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56. FAO, Rome.", "url": "https://www.fao.org/3/X0490E/", "read_date": "2026-12-03", "source_tier": "tier_1"},
+    "mihaly_karnai_2025_carp_ras_hungary": {"citation": "Mihaly-Karnai L, Feher M, Barsony P, Szucs I, Mihaly T, Frona D, Szollosi L (2025). Sustainability in intensive aquaculture: profitability of common carp (Cyprinus carpio) production in recirculating aquaculture systems based on a Hungarian case study. Animals 15:1055. doi:10.3390/ani15071055", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11987920/", "read_date": "2026-12-04", "source_tier": "tier_1"},
+    "maucieri_2019_carp_aquaponics_plos_one": {"citation": "Maucieri C, Nicoletto C, Zanin G, Birolo M, Trocino A, Sambo P, Borin M, Xiccato G (2019). Effect of stocking density of fish on water quality and growth performance of European carp and leafy vegetables in a low-tech aquaponic system. PLOS ONE 14(5):e0217561. doi:10.1371/journal.pone.0217561", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6542511/", "read_date": "2026-12-04", "source_tier": "tier_1"},
+    "fao_casip_common_carp": {"citation": "FAO Cultured Aquatic Species Information Programme: Cyprinus carpio (Linnaeus, 1758)", "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_commoncarp.htm", "read_date": "2026-12-04", "source_tier": "tier_1"},
+    "eumofa_2016_carp_price_structure_central_europe": {"citation": "EUMOFA (2016). Price structure in the supply chain for fresh carp in Central Europe (case study, survey July 2015)", "url": "https://eumofa.eu/documents/20178/257415/Price+structure+in+the+supply+chain+for+fresh+carp+in+Central+Europe.pdf", "read_date": "2026-12-04", "source_tier": "tier_1"},
+    "li_2024_horttech_herb_sowing_density": {"citation": "Li J, Martin A, Carver L, Armstrong S, Givens S, Walters K (2024). Optimizing sowing density for parsley, cilantro, and sage in controlled environment production. HortTechnology 34(3):305-312", "url": "https://journals.ashs.org/view/journals/horttech/34/3/article-p305.xml", "read_date": "2026-12-04", "source_tier": "tier_1"},
+    "mourao_2026_baby_leaf_coriander_floating": {"citation": "Mourao GMB, Pimentel FAG, Andrade FLN, Humel Junior AR, Alves DP, Cecilio Filho AB (2026). Planting density and harvest time for baby leaf coriander in floating hydroponics. Agriculture 16(20):2269. doi:10.3390/agriculture16202269", "url": "https://www.mdpi.com/2077-0472/16/20/2269", "read_date": "2026-12-04", "source_tier": "tier_1"},
+    "rbeaa_2016_coriander_dft_brackish": {"citation": "Growth, production and water consumption of coriander in hydroponic system using brackish waters. Revista Brasileira de Engenharia Agricola e Ambiental, May 2016 (experiment February-March 2014). Author list not read in this pass.", "url": "https://scielo.br/j/rbeaa/a/zMN6hjQfFBSYcZbPwYLSC6v/?lang=en", "read_date": "2026-12-04", "source_tier": "tier_1"}
   },
   "fish": [
     {
       "species_key": "tilapia",
       "canon_ref": "data/knowledge/species/fish/tilapia.json",
       "common_name": "Nile tilapia",
+      "vault_name": "Tilapia",
+      "tag_keywords": "tilapia",
       "status": "candidate",
       "sizing": {
         "fcr": {
@@ -108,6 +117,22 @@
           "corroboration": {"status": "single_source", "source_ids": ["nfdb_ras_recent_trends"]}
         }
       }
+    },
+    {
+      "species_key": "common_carp",
+      "vault_name": "Common Carp",
+      "tag_keywords": "common carp|cyprinus carpio",
+      "canon_ref": "data/knowledge/atomic_facts/common_carp_facts.json",
+      "common_name": "Common carp (Cyprinus carpio)",
+      "status": "candidate",
+      "approval_status": "pending_batch_035",
+      "note": "Added 2026-12-04 (Approval Batch 035) as the second fish, through data only. No species profile in data/knowledge/species/ yet: canon_ref points at its candidate truths CARP_0001-0011. Best growth 23-30 C (FAO, CARP_0001), so it shares the warm loop with basil and tilapia. Feed: the catalog fish feed (India floating 30-32% protein; NL koi grower line) is used for carp too.",
+      "sizing": {
+        "fcr": {"low": 1.43, "high": 1.86, "unit": "kg feed / kg fish gain", "favourable": "low", "derivation": "Low: 1.43 in the grow-out phase of a Hungarian carp RAS (1.48 over the whole cycle; Mihaly-Karnai et al. 2025, CARP_0002). High: 1.86 at the higher stocking density in a low-tech carp aquaponic unit (1.55 at the lower one; Maucieri et al. 2019, CARP_0005).", "source_ids": ["mihaly_karnai_2025_carp_ras_hungary", "maucieri_2019_carp_aquaponics_plos_one"], "source_tier": "tier_1", "source_gate": "trusted", "source_gate_reason": "Two peer-reviewed open-access studies, numbers read from the text.", "confidence": "medium", "confidence_reason": "Two independent sources agree on 1.4-1.9; both at about 20-22 C water, below the 23-30 C growth optimum, so warm-water FCR may differ.", "corroboration": {"status": "corroborated", "source_ids": ["mihaly_karnai_2025_carp_ras_hungary", "maucieri_2019_carp_aquaponics_plos_one"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "annual_production_kg_per_m3_tank": {"low": 43.6, "high": 50.0, "unit": "kg fish harvested / m3 rearing tank / year", "favourable": "high", "derivation": "Hungarian carp RAS model farm: 4.2 t market carp a year from seven 12 m3 grow-out tanks (84 m3) = 50 kg/m3/yr (the stated phase-3 specific yield, one cycle a year); over all 96.35 m3 of tanks including nursery = 43.6 kg/m3/yr (our arithmetic).", "source_ids": ["mihaly_karnai_2025_carp_ras_hungary"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "Peer-reviewed case study of one farm model; production per tank volume is a planning figure for 3 kg fish at 20-22 C.", "confidence": "low", "confidence_reason": "Single source. A different market size (0.6-1 kg) or warmer water would change it. Tilapia's UVI figure is 160 kg/m3/yr, so tank cost per kg fish is about 3 times higher here. The low-tech carp aquaponic unit (Maucieri 2019) ran at only 2.5-4.6 kg/m3, which is not a production density.", "corroboration": {"status": "single_source", "source_ids": ["mihaly_karnai_2025_carp_ras_hungary"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "harvest_weight_kg": {"low": 0.6, "high": 3.0, "unit": "kg per fish", "derivation": "Low: carp reach 0.6-1.0 kg in one season in subtropical and tropical culture (FAO, CARP_0006). High: 3 kg market carp in the Hungarian RAS (CARP_0002). Central European domestic markets take 1.5-2.0 kg live carp (EUMOFA 2016, CARP_0006).", "source_ids": ["fao_casip_common_carp", "mihaly_karnai_2025_carp_ras_hungary", "eumofa_2016_carp_price_structure_central_europe"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "The ends are two market sizes, not a measured spread.", "confidence": "medium", "confidence_reason": "Market size is a choice per market: set species_overrides.fish.harvest_weight_kg for a given market. It only changes the fingerling count here.", "corroboration": {"status": "corroborated", "source_ids": ["fao_casip_common_carp", "mihaly_karnai_2025_carp_ras_hungary", "eumofa_2016_carp_price_structure_central_europe"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "survival_fraction": {"low": 0.78, "high": 0.97, "unit": "fraction", "favourable": "high", "derivation": "High: 97% survival in the RAS grow-out phase (CARP_0004) and 3% mortality in carp aquaponics (CARP_0005). Low: 0.80 x 0.97 = 0.78 when fingerlings are stocked small (20% loss in the RAS phase 2, CARP_0004; our arithmetic).", "source_ids": ["mihaly_karnai_2025_carp_ras_hungary", "maucieri_2019_carp_aquaponics_plos_one"], "source_tier": "tier_1", "source_gate": "trusted", "source_gate_reason": "Printed survival in two studies.", "confidence": "medium", "confidence_reason": "Two sources agree on 97% for grow-out from about 170 g; the low end depends on the fingerling size bought.", "corroboration": {"status": "corroborated", "source_ids": ["mihaly_karnai_2025_carp_ras_hungary", "maucieri_2019_carp_aquaponics_plos_one"]}, "status": "candidate", "approval_status": "pending_batch_035"}
+      }
     }
   ],
   "plants": [
@@ -115,6 +140,8 @@
       "species_key": "basil",
       "canon_ref": "data/knowledge/species/plants/basil.json",
       "common_name": "Sweet basil (Genovese)",
+      "vault_name": "Basil",
+      "tag_keywords": "basil",
       "status": "candidate",
       "simulation_supported": true,
       "sizing": {
@@ -208,6 +235,8 @@
       "species_key": "lettuce",
       "canon_ref": "data/knowledge/species/plants/lettuce.json",
       "common_name": "Lettuce (leaf and butterhead)",
+      "vault_name": "Lettuce",
+      "tag_keywords": "lettuce",
       "status": "candidate",
       "simulation_supported": true,
       "simulation_base_scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json",
@@ -265,6 +294,26 @@
           "corroboration": {"status": "corroborated", "source_ids": ["uvi_aquaponic_system_design", "srac_454_rakocy_masser_losordo"]},
           "applies_to_architectures": ["dwc_raft"]
         }
+      }
+    },
+    {
+      "species_key": "coriander",
+      "vault_name": "Coriander",
+      "tag_keywords": "coriander|cilantro|coriandrum",
+      "canon_ref": "data/knowledge/atomic_facts/coriander_facts.json",
+      "common_name": "Coriander, leaf (Coriandrum sativum)",
+      "status": "candidate",
+      "simulation_supported": false,
+      "approval_status": "pending_batch_035",
+      "note": "Added 2026-12-04 (Approval Batch 035) as the third crop, through data only. No species profile in data/knowledge/species/ and no crop-cycle simulation yet: canon_ref points at its candidate truths CORI_0001-0009. A 'plant' here is one plug cell of about 15 seeds, sold as one bunch: plants_started_per_yr counts cells, and the seed price is per cell. The yield anchors are hydroponic; no per-m2 aquaponic coriander yield was found (CORI_0004).",
+      "sizing": {
+        "crop_coefficient_kc": {"low": 1.05, "high": 1.05, "unit": "FAO-56 single crop coefficient Kc (mid season)", "favourable": "low", "derivation": "Coriander is not in FAO-56 Table 12. The 'small vegetables' group value Kc mid 1.05 is used as the nearest listed value (assumption, as for basil).", "source_ids": ["fao_56_allen_1998"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "FAO group value applied to a crop it does not list.", "confidence": "low", "confidence_reason": "Not a coriander measurement. Run 0.7 (FAO small-vegetables initial stage) as a low sensitivity case.", "corroboration": {"status": "single_source", "source_ids": ["fao_56_allen_1998"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "evapotranspiration_l_per_kg_fresh": {"low": 28.8, "high": 28.8, "unit": "L evapotranspired per kg fresh harvest", "favourable": "low", "derivation": "Brazilian pipe hydroponics (2016, CORI_0003): 1.45 L water per 12-plant bunch over 2-24 days after transplant for 50.33 g fresh bunch mass at 25 days = 34.7 g/L, so 28.8 L/kg (our arithmetic).", "source_ids": ["rbeaa_2016_coriander_dft_brackish"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "Peer-reviewed; derived from one freshwater control in a hot greenhouse (mean 27.9 C).", "confidence": "low", "confidence_reason": "Only measured coriander value found; close to basil's 27.6 L/kg. Run x2 as a sensitivity case.", "corroboration": {"status": "single_source", "source_ids": ["rbeaa_2016_coriander_dft_brackish"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "yield_kg_per_m2_yr": {"low": 13.1, "high": 27.8, "unit": "kg fresh bunches / m2 grow area / year", "favourable": "high", "derivation": "Low: Brazilian pipe hydroponics, 17.9 bunches/m2 (holes 0.07 m apart, pipes 0.80 m apart) x 50.33 g = 0.90 kg/m2 per 25-day crop, x 365/25 = 13.1 (CORI_0003, our arithmetic). High: US greenhouse raft, 48.4 cells/m2 (36-cell 61 x 122 cm raft) x 25.2 g per 15-seed cell = 1.22 kg/m2 per 16 days in the raft, x 365/16 = 27.8 (CORI_0001; 25.2 g from 'increasing by 305% (19 g)' between 1 and 15 seeds per cell, our arithmetic). Both replanted at once, no empty days.", "cross_check": "Baby-leaf coriander on floating trays at 2,040 plants/m2: 1.091 kg/m2 at 13 days after transplant, about 30.6 kg/m2/yr (Mourao et al. 2026, CORI_0002, our arithmetic), close to the high end.", "source_ids": ["rbeaa_2016_coriander_dft_brackish", "li_2024_horttech_herb_sowing_density", "mourao_2026_baby_leaf_coriander_floating"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "Derived from three peer-reviewed hydroponic studies; two growing regimes (sparse pipes vs dense raft).", "confidence": "low", "confidence_reason": "Hydroponic anchors used as the aquaponic yield: no per-m2 aquaponic coriander yield was found (CORI_0004 found aquaponic plants heavier than hydroponic ones, basis unclear). Ends are two regimes, not one measured spread. Light and temperature differ by site and are not modelled for coriander.", "corroboration": {"status": "conflicting", "source_ids": ["rbeaa_2016_coriander_dft_brackish", "li_2024_horttech_herb_sowing_density", "mourao_2026_baby_leaf_coriander_floating"]}, "applies_to_architectures": ["dwc_raft"], "status": "candidate", "approval_status": "pending_batch_035"},
+        "heads_per_m2_yr": {"low": 261.0, "high": 1104.0, "unit": "plug cells (bunches) / m2 / year", "derivation": "Low: 17.9 bunches/m2 x 365/25 = 261. High: 48.4 cells/m2 x 365/16 = 1,104 (our arithmetic). One cell of about 12-15 seeds is one bunch.", "source_ids": ["rbeaa_2016_coriander_dft_brackish", "li_2024_horttech_herb_sowing_density"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "Arithmetic on printed spacing and crop days.", "confidence": "low", "confidence_reason": "Same two regimes as yield_kg_per_m2_yr; drives the seed and plug count only.", "corroboration": {"status": "conflicting", "source_ids": ["rbeaa_2016_coriander_dft_brackish", "li_2024_horttech_herb_sowing_density"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "planting_density_plants_per_m2": {"low": 48.4, "high": 48.4, "unit": "plug cells / m2 (about 15 seeds per cell)", "derivation": "36 cells per 61 x 122 cm raft = 36 / 0.744 m2 = 48.4 cells/m2 (CORI_0001, our arithmetic); 15 seeds per cell is the tested density nearest the suggested 18.", "source_ids": ["li_2024_horttech_herb_sowing_density"], "source_tier": "tier_1", "source_gate": "trusted", "source_gate_reason": "Printed raft and cell counts.", "confidence": "medium", "confidence_reason": "One study; the pipe layout in CORI_0003 is sparser (17.9 bunches/m2).", "corroboration": {"status": "single_source", "source_ids": ["li_2024_horttech_herb_sowing_density"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "cycle_days": {"low": 16.0, "high": 25.0, "unit": "days from transplant to harvest", "derivation": "16: raft, 14 days in propagation then 16 days in the raft (CORI_0001). 25: pipe hydroponics, 11 days in propagation then 25 days (CORI_0003).", "source_ids": ["li_2024_horttech_herb_sowing_density", "rbeaa_2016_coriander_dft_brackish"], "source_tier": "tier_1", "source_gate": "trusted", "source_gate_reason": "Printed crop days.", "confidence": "medium", "confidence_reason": "Two sources; one harvest per planting in both (no regrowth cut counted).", "corroboration": {"status": "corroborated", "source_ids": ["li_2024_horttech_herb_sowing_density", "rbeaa_2016_coriander_dft_brackish"]}, "status": "candidate", "approval_status": "pending_batch_035"},
+        "feeding_rate_ratio_g_per_m2_day": {"low": 60.0, "high": 100.0, "unit": "g fish feed / m2 plant area / day", "source_ids": ["uvi_aquaponic_system_design", "srac_454_rakocy_masser_losordo"], "source_tier": "tier_1", "source_gate": "conditional", "source_gate_reason": "UVI raft design ratio for leafy greens and herbs, not measured for coriander.", "confidence": "low", "confidence_reason": "Same design range as basil and lettuce; coriander's N demand per m2 is not measured in aquaponics.", "corroboration": {"status": "corroborated", "source_ids": ["uvi_aquaponic_system_design", "srac_454_rakocy_masser_losordo"]}, "applies_to_architectures": ["dwc_raft"], "status": "candidate", "approval_status": "pending_batch_035"}
       }
     }
   ]

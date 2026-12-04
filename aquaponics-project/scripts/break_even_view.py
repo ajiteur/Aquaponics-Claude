@@ -1,13 +1,14 @@
 """Break-even view: does the base unit cover its counted cost at the prices in canon?
 
-For each test market, crop (with tilapia) and unit type (coupled, decoupled, no fish) it runs the
-configurator build and sets the counted cost against the sale prices that canon holds:
+For each test market, crop, fish (the build's own, or each of the market's fish_options) and unit
+type (coupled, decoupled, no fish) it runs the configurator build and sets the counted cost against
+the sale prices that canon holds:
 
     cost per kg plant          counted cost / plant kg (low cost / mid / high cost case)
     margin per kg plant        plant price - cost per kg plant (plants only)
     with fish sold             plant price - (counted cost - fish kg x fish price) / plant kg
     break-even plant price     the plant price at which margin is 0, without and with fish sold
-    break-even tilapia price   (counted cost - plant price x plant kg) / fish kg, at each end of the
+    break-even fish price      (counted cost - plant price x plant kg) / fish kg, at each end of the
                                plant price band: the fish price at which the whole unit covers cost
 
 A score sums up each row: "breaks even in every case" (worst case still >= 0: high cost, low plant
@@ -257,6 +258,18 @@ def upside_spec(spec: dict) -> dict | None:
     return {**{k: v for k, v in spec.items() if k != "upside"}, **spec["upside"]}
 
 
+def crop_fish_pairs(market: dict) -> list[tuple[str, str, str]]:
+    """(crop, build file, fish) for every row of a market. Each crop build runs with its own fish, or with
+    each fish in the market's 'fish_options' (a combination grid: every crop x every fish), so a new fish
+    or crop is added through the run file only."""
+    out = []
+    for crop, build_file in (market.get("builds") or {}).items():
+        own = lv.load_base({"build_file": build_file}).get("fish")
+        for fish in market.get("fish_options") or [own]:
+            out.append((crop, build_file, fish))
+    return out
+
+
 def run_view(spec: dict) -> dict:
     catalog = cs.load_json(cs.DEFAULT_COMPONENTS)
     locations = cs.load_json(cs.DEFAULT_LOCATIONS).get("locations", {})
@@ -266,12 +279,12 @@ def run_view(spec: dict) -> dict:
     for market_id, m in (spec.get("markets") or {}).items():
         prices_spec = m.get("prices") or {}
         crops = []
-        for crop, build_file in (m.get("builds") or {}).items():
+        for crop, build_file, fish in crop_fish_pairs(m):
             base = lv.load_base({"build_file": build_file})
+            base["fish"] = fish
             region = base.get("region")
             plant_price = resolve_price(prices_spec.get(crop, {"gap": f"no price entry for {crop}"}), region,
                                         catalog, locations, tax_rules, market_id)
-            fish = base.get("fish")
             fish_price = resolve_price(prices_spec.get(fish, {"gap": f"no price entry for {fish}"}), region,
                                        catalog, locations, tax_rules, market_id)
             ups = {k: upside_spec(prices_spec.get(k) or {}) for k in (crop, fish)}

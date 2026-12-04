@@ -1,0 +1,606 @@
+{
+  "description": "Atomic facts on leaf coriander (Coriandrum sativum) as the third crop (2026-12-04): raft and pipe hydroponic yields, crop days, water use, tissue N, seed weight and prices in India and Europe. All candidates pending Ajit's review (Approval Batch 035). Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "CORI_0001",
+      "statement": "In a glass greenhouse deep-water-culture raft (36-cell 61 x 122 cm rafts, 23 °C target average daily temperature, 16-h photoperiod, target DLI 13 mol/m2/d), 'Santo' cilantro was transplanted 14 days after sowing and harvested 16 days later. Fresh weight per cell rose by 305% (19 g) from 1 to 15 seeds per cell, with a plateau at about 18 seeds; dry matter content fell from 11% at 1 seed to 8.7% at 10 seeds per cell. This gives about 25.2 g per 15-seed cell and, at 48.4 cells/m2, about 1.22 kg/m2 per raft cycle (our arithmetic).",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic DWC raft after phenolic-foam plugs (ebb-and-flow propagation)",
+        "location": "glass greenhouse, USA, 2023"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "system_type": "hydroponic_raft",
+        "temperature_c": "23 (target)"
+      },
+      "source_metadata": {
+        "source_id": "li_2024_horttech_herb_sowing_density",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Li J, Martin A, Carver L, Armstrong S, Givens S, Walters K (2024). Optimizing sowing density for parsley, cilantro, and sage in controlled environment production: balancing productivity and plant quality. HortTechnology 34(3):305-312, https://journals.ashs.org/view/journals/horttech/34/3/article-p305.xml"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed (ASHS HortTechnology); text read in the browser.",
+        "confidence_reason": "Per-cell mass is derived from a stated percentage; the per-m2 figure is our arithmetic. The high-density baby-leaf result (CORI_0002) is of the same order per m2 and day.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "li_2024_horttech_herb_sowing_density",
+            "mourao_2026_baby_leaf_coriander_floating"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "planting-density"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "hydroponic, not aquaponic"
+          },
+          {
+            "reason": "imprecision",
+            "note": "per-cell mass derived from a percentage"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0002",
+      "statement": "Baby-leaf coriander on floating trays (transplanted 19 days after sowing) yielded 0.048-0.710 kg/m2 at 10 days and 0.171-1.091 kg/m2 at 13 days after transplanting, rising with density from 408 to 2,040 plants/m2; greenhouse mean air temperature 18.5-26.3 °C, EC about 2 dS/m.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "floating hydroponics, 63-cell trays, non-recirculating 14 L reservoirs",
+        "location": "Jaboticabal, Brazil, May"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "system_type": "hydroponic_raft"
+      },
+      "source_metadata": {
+        "source_id": "mourao_2026_baby_leaf_coriander_floating",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mourao GMB, Pimentel FAG, Andrade FLN, Humel Junior AR, Alves DP, Cecilio Filho AB (2026). Planting density and harvest time for baby leaf coriander in floating hydroponics. Agriculture 16(20):2269. doi:10.3390/agriculture16202269"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access article.",
+        "confidence_reason": "Baby leaf, not bunch coriander; used as a cross-check of yield per m2 per day only.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "mourao_2026_baby_leaf_coriander_floating",
+            "li_2024_horttech_herb_sowing_density"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "planting-density"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "baby leaf product, hydroponic"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0003",
+      "statement": "In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m apart, tubes 0.80 m apart, 12 seeds per cup), freshwater coriander transplanted 11 days after sowing reached 50.33 g per bunch at 25 days after transplanting (36 days from sowing) and used 1.45 L water per bunch from day 2 to day 24; greenhouse air 19.9-48.4 °C, mean 27.9 °C. This is about 17.9 bunches/m2, 0.90 kg/m2 per crop and 28.8 L water per kg fresh (our arithmetic).",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic deep-flow pipes (DFT)",
+        "location": "Brazil, February-March 2014, hot greenhouse"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "system_type": "hydroponic_pipes",
+        "temperature_c": "27.9 mean air"
+      },
+      "source_metadata": {
+        "source_id": "rbeaa_2016_coriander_dft_brackish",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Growth, production and water consumption of coriander in hydroponic system using brackish waters. Revista Brasileira de Engenharia Agricola e Ambiental, May 2016, https://scielo.br/j/rbeaa/a/zMN6hjQfFBSYcZbPwYLSC6v/?lang=en (author list not read in this pass)"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed journal (SciELO); author list not read in this pass.",
+        "confidence_reason": "One freshwater control; per-m2 and per-kg values are our arithmetic from spacing and water use.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "rbeaa_2016_coriander_dft_brackish"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "system-basics"
+        ],
+        "concepts": [
+          "planting-density",
+          "water-use"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one control treatment"
+          },
+          {
+            "reason": "indirectness",
+            "note": "hydroponic pipes"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0004",
+      "statement": "In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body weight per day; water 22-23.5 °C), aquaponic coriander had an average total weight of 657.34 g against 309.34 g in hydroponics 60 days after transplanting; the paper does not say whether this is per plant or per hole and gives no yield per m2.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "coupled NFT aquaponics vs hydroponic NFT, vertical PVC",
+        "location": "United Arab Emirates, polycarbonate greenhouse"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "system_type": "coupled_aquaponics",
+        "temperature_c": "22-23.5 (water)"
+      },
+      "source_metadata": {
+        "source_id": "al_jenaid_2026_coriander_nft_uae",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Al Jenaid A, et al. (2026). Nutrient film technique systems for coriander production: a comparison of aquaponics and hydroponics in UAE. PLOS ONE. doi:10.1371/journal.pone.0340364, https://pmc.ncbi.nlm.nih.gov/articles/PMC12818671/"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed (PLOS ONE); basis of the weight not stated.",
+        "confidence_reason": "Only aquaponic coriander yield comparison found; it cannot give a yield per m2. Two other aquaponic herb studies (Valdez-Sandoval 2020 Guatemala; Kotzen and Appelbaum, Negev) did not report coriander yield per area.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "al_jenaid_2026_coriander_nft_uae"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "growing-methods"
+        ],
+        "species": [
+          "coriander",
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "basis of weight unclear"
+          },
+          {
+            "reason": "indirectness",
+            "note": "NFT, 60-day crop"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0005",
+      "statement": "In hydroponic sand culture, coriander leaf tissue held 5.92% N in control plants and 2.50% in N-deficient plants; the derived sufficiency range is 3.94-5.48% N (deficiency below 2.36%).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic sand culture, recirculating modified Hoagland solution",
+        "location": "USA greenhouse"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "system_type": "hydroponic"
+      },
+      "source_metadata": {
+        "source_id": "clade_2025_coriander_nutrient_disorders",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Clade D, Veazie P, Boldt J, Hicks K, Currey C, Flax N, Walters K, Whipker B (2025). Applied Sciences 15(17):9266, https://mdpi.com/2076-3417/15/17/9266"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed; most recently matured leaves, dry basis assumed (oven-dried tissue).",
+        "confidence_reason": "Leaf tissue, not whole shoot; used with the dry matter in CORI_0001 for N in the harvest (3.4-6.5 g N/kg fresh, our arithmetic).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "clade_2025_coriander_nutrient_disorders"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-nitrogen-uptake"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "recently matured leaves, not the whole harvest"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0006",
+      "statement": "The thousand-seed weight of coriander was 8.72-9.71 g (rising with moisture, Coskuner and Karababa 2007); Indian genotypes range from under 10 g to over 15 g (Kumar et al. 2017); a European organic variety ('Konrad') is listed at 10-17 g (Bingenheimer Saatgut).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "seed physical properties",
+        "location": "Turkey, India and Germany sources"
+      },
+      "qualifiers": {
+        "species": "coriander"
+      },
+      "source_metadata": {
+        "source_id": "coskuner_karababa_2007_coriander_seed_properties",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Coskuner Y, Karababa E (2007). Physical properties of coriander seeds (Coriandrum sativum L.). Journal of Food Engineering 80(2):408-416"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed measurement plus a genotype survey and a seed-company listing.",
+        "confidence_reason": "Three sources agree on about 9-17 g; used to turn seed price per kg into price per seed.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "coskuner_karababa_2007_coriander_seed_properties",
+            "kumar_2017_coriander_genotype_seed",
+            "bingenheimer_coriander_konrad"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "planting-density"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "varieties differ"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0007",
+      "statement": "Karnataka mandi prices for coriander leaves in May-September 2025 averaged Rs 6,000-11,600 per quintal (Rs 60-116/kg) across Malur, Tumkur, Hubli and Chintamani, with a minimum of Rs 1,500 per quintal (Rs 15/kg) at Chintamani on 12 June 2025. A Bengaluru price aggregator showed Rs 13/kg (retail Rs 14-17/kg) on 4 December 2026.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "APMC mandi wholesale, local coriander leaves",
+        "location": "Karnataka, 2025-2026"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "location": "Karnataka"
+      },
+      "source_metadata": {
+        "source_id": "napanta_karnataka_coriander_leaves_2025",
+        "source_type": "price_aggregator",
+        "source_tier": "tier_3",
+        "citation": "NaPanta (FarmGreen Agritech) Karnataka coriander (leaves) mandi prices 'as per AMC', pages for 26 Jun 2025 and 13 Sep 2025, https://www.napanta.com/agri-commodity-prices/karnataka/coriander-leaves/13-Sep-2025"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Price aggregators (Tier 3) quoting AMC data; the official Agmarknet and NFDB-style pages could not be read from this environment.",
+        "confidence_reason": "Two aggregators agree that coriander leaf prices swing about tenfold within a year in Karnataka; no official series read.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "napanta_karnataka_coriander_leaves_2025",
+            "vegetablemarketprice_bangalore_2026_12_04"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "aggregator, not the official series"
+          },
+          {
+            "reason": "imprecision",
+            "note": "few markets and dates"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0008",
+      "statement": "The French wholesale market news service (RNM) reported a September 2025 average wholesaler price at Rungis, excl. VAT, of EUR 4.86 per 10 bunches of coriander (French and imported alike, +0.67 on the month); the bunch weight is not stated.",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "wholesale market, wholesaler selling price",
+        "location": "Rungis, Paris, September 2025"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "location": "Rungis (France)"
+      },
+      "source_metadata": {
+        "source_id": "rnm_rungis_2025_09_grossistes",
+        "source_type": "official_market_price_series",
+        "source_tier": "tier_1",
+        "citation": "RNM (FranceAgriMer) MIN de Rungis fruits et legumes, cours grossistes, septembre 2025, https://mapa.aji-france.com/mapa/mapa/file/amendment/14326/MIN%20de%20Rungis%20_%20fruits%20et%20l%C3%A9gumes%20-%20RNM%20-%20sept25%20-%20cours%20Grossistes.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official market news series, read verbatim.",
+        "confidence_reason": "Official and recent, but per bunch with no weight, and a French wholesaler price used as the nearest series for the Netherlands (as for lettuce, Batch 034 B5).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "rnm_rungis_2025_09_grossistes"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "French market for NL; per bunch, weight not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    },
+    {
+      "fact_id": "CORI_0009",
+      "statement": "Coriander sowing seed was listed at Rs 120-260/kg on IndiaMART (six listings, Rs 120 to Rs 260 per kg, plus small packs at Rs 50 per 10 g and Rs 210 per 250 g). Bingenheimer Saatgut's 2025 professional price list gives organic coriander 'Konrad' at EUR 4.20 for 10 g and EUR 78.80 for 500 g, net of VAT (columns 10-500 g, our reading of the table layout; the 2 g portion is EUR 1.82).",
+      "domain": "economics",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "seed prices",
+        "location": "India (online B2B) and Germany (seed company)"
+      },
+      "qualifiers": {
+        "species": "coriander"
+      },
+      "source_metadata": {
+        "source_id": "indiamart_coriander_sowing_seed_2026",
+        "source_type": "retail_listing",
+        "source_tier": "tier_3",
+        "citation": "IndiaMART 'hybrid coriander seed' category page, sowing-seed listings read 2026-12-04, https://m.indiamart.com/impcat/hybrid-coriander-seed.html"
+      },
+      "review_metadata": {
+        "reviewed_from": "coriander and common carp thread (web reads 2026-12-04)",
+        "read_date_local": "2026-12-04",
+        "source_gate": "conditional",
+        "source_gate_reason": "Retail and B2B listings (Tier 3) and a seed-company price list.",
+        "confidence_reason": "Several Indian listings agree; the Bingenheimer pack-size mapping is our reading of the table (6 prices for 8 pack columns; the larger packs are cheaper per gram, which fits).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "indiamart_coriander_sowing_seed_2026",
+            "bingenheimer_2025_price_list_en"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Coriander and common carp added through data')"
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [
+          "india",
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (coriander and common carp thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "listings, pack-size mapping inferred"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 035)"
+      },
+      "added_date_local": "2026-12-04",
+      "approval_batch": "batch_035"
+    }
+  ]
+}

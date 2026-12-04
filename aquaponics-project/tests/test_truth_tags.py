@@ -57,6 +57,17 @@ class TruthTagsTests(unittest.TestCase):
         self.assertEqual(tags["markets"], ["india"])
         self.assertEqual(tags["tag_basis"], "keyword_rule")
 
+    def test_species_vocabulary_comes_from_the_catalog(self):
+        """A new fish or crop is a catalog entry, not a code change (vault_name, tag_keywords)."""
+        import json
+        catalog = json.loads(truth_tags.SPECIES_CATALOG.read_text(encoding="utf-8"))
+        self.assertEqual(set(truth_tags.SPECIES), {e["species_key"] for e in catalog["fish"] + catalog["plants"]})
+        self.assertIn("common_carp", truth_tags.FISH_SPECIES)
+        self.assertIn("coriander", truth_tags.PLANT_SPECIES)
+        tags = truth_tags.suggest_tags({"fact_id": "X_1", "statement": "Common carp FCR was 1.5 on fish feed."})
+        self.assertEqual(tags["species"], ["common_carp"])
+        self.assertIn("fish-growth-feed", tags["topics"])
+
     def test_every_findings_log_entry_is_tagged(self):
         """Each dated Simulation Findings Log entry has a Tags: line in the truth vocabulary."""
         log = PROJECT_ROOT / "knowledge-vault" / "Learnings" / "Simulation Findings Log.md"
