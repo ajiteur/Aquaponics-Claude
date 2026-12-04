@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Check a new artifact in the real viewer before you call it ready
+
+- **What happened:** the farm game page loaded Pyodide from the web. In Ajit's viewer the engine never started, although the headless test passed.
+- **Why:** the artifact viewer lets a page load scripts from the CDN, but its `connect-src` allows fetches only from the page's own files. Pyodide fetches its wasm and standard library, so the fetch was blocked. The headless test had no such policy.
+- **Fix:** check every new artifact with the artifact-emulator skill before you report it. Ship large libraries that fetch their own files as artifact files. The host refuses `.zip` files, so send an archive as base64 text and decode it to a blob URL in the page.
+- **Check:** the emulator run shows "Engine ready" and no console errors (bot run 2026-12-04: 216 picks, 3 starts, 30-day run).
+
 ## 2026-12-04: Read the game design note before you plan a UI
 
 - **What happened:** the first configurator plan was a static picker with a results table. Ajit rejected it twice: he wanted a farm that grows over time, then a character who moves and decides, with a day/night clock.

@@ -38,6 +38,8 @@ The [farm game](https://claude.ai/artifact/6cZEHgsFLmEqiaFK4GNyCu) loads one dat
 2. Publish `dashboard/farm_game.html` as `index.html` and `data/simulation/results/local_runs/game/game_pack.json` as `game_pack.json` to the farm game artifact (slug `2d74964e-a643-4d70-8a00-09a72ce0632a`).
 3. Open the link. Check that the header names the tagged commit and that "Play this farm" starts day 1.
 
+The artifact also holds the Pyodide 0.27.2 engine files under `pyodide/`. A republish keeps them, so steps 1-3 do not send them again. Only a new artifact needs them: run `npm pack pyodide@0.27.2`, then publish `pyodide.js`, `pyodide.asm.js`, `pyodide.asm.wasm` and `pyodide-lock.json` under `pyodide/`, and the standard library as base64 text, `pyodide/python_stdlib.zip.b64.txt` (`base64 -w0 python_stdlib.zip`). The artifact host refuses `.zip` files.
+
 Warning: publish to the existing slug. A publish without it makes a second game with a new link.
 
 ## PR review checks
