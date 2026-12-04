@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Farm game problems show their fix, in a set order
+
+- **Each problem card shows one recommended fix, with an "Apply fix" button where the fix is a game action.** Asked by Ajit ("when a problem arises, can it also showcase the solution for it? Which takes precidence?", project chat, 2026-12-04 20:20 Europe/Amsterdam). He left the choice to Claude ("Take the best decision you can make", 20:20).
+- **Order: what is at risk first, then severity.** At risk: fish survival (free NH3), then water chemistry (pH), then fish growth (water temperature), then crop stress (air temperature, nitrate), then cost (no rule yet). Severity: high, warning, info. Decided by Claude on Ajit's delegation. Why: a fish loss lasts the whole batch, while the crop is replanted every cycle; pH drives the free-NH3 share and the biofilter. This is a game design rule, not evidence. It is in `data/game/farm_game_v0.json` (`priority`).
+- **A lower problem cannot undo a higher fix.** Example: "plants short of nitrate" wants a full ration, but "free NH3 high" wants a half ration. The NH3 fix wins, and the nitrate card shows its feed fix as held back.
+
 ## 2026-12-04: The configurator becomes an interactive farm game on the real engine
 
 - **Make the configurator a top-down farm game, not a static picker.** Decided by Ajit (project chat, 2026-12-04 19:27 and 19:28 Europe/Amsterdam): levers on the dashboard "like a pokemon style", "see how it grows over a period of time along with the problems", "interactive ... where people should move and make decisions and there is a timer for day and night along with potential seasons added in later". The look is original: no names, characters or art from other games.
