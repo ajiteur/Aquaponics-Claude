@@ -9,7 +9,9 @@ Make-up water replaces what leaves the loops:
     sludge_l         = feed per day x sludge water per kg feed
     flush_l          = transpiration_l x hydroponic flush fraction (no-fish unit and decoupled plant loop)
     exchange_l       = system water x deliberate exchange fraction per day (a design choice, default 0)
-    total_l          = the sum of the five terms
+    cooling_l        = fan-pad pad water, only when the structure has fan-pad cooling (src/evaporative_cooling.py,
+                       Batch 032); 0 otherwise
+    total_l          = the sum of the six terms
 
 Inputs are per unit, so the same function serves every crop, fish and market. A missing input
 returns None for its term and for the total; the caller reports it as a gap. Values come from the
@@ -21,7 +23,7 @@ fish and per kg of both together. Never add the first two (Approval Batch 029 B2
 
 from __future__ import annotations
 
-TERMS = ("transpiration_l", "evaporation_l", "sludge_l", "flush_l", "exchange_l")
+TERMS = ("transpiration_l", "evaporation_l", "sludge_l", "flush_l", "exchange_l", "cooling_l")
 
 
 def _per_kg(total_l_day: float | None, kg_yr: float | None) -> float | None:
@@ -44,6 +46,7 @@ def daily_water_balance(
     exchange_fraction_per_day: float = 0.0,
     grow_area_m2: float | None = None,
     crop_et_l_per_m2_day: float | None = None,
+    cooling_l_per_day: float | None = 0.0,
 ) -> dict:
     """Litres a day by cause, the total, the share of system volume and litres per kg."""
     for name, value in (("plant_kg_yr", plant_kg_yr), ("fish_kg_yr", fish_kg_yr), ("feed_kg_day", feed_kg_day),
@@ -52,7 +55,7 @@ def daily_water_balance(
                         ("evaporation_fraction_per_day", evaporation_fraction_per_day),
                         ("sludge_l_per_kg_feed", sludge_l_per_kg_feed), ("flush_fraction", flush_fraction),
                         ("exchange_fraction_per_day", exchange_fraction_per_day), ("grow_area_m2", grow_area_m2),
-                        ("crop_et_l_per_m2_day", crop_et_l_per_m2_day)):
+                        ("crop_et_l_per_m2_day", crop_et_l_per_m2_day), ("cooling_l_per_day", cooling_l_per_day)):
         if value is not None and value < 0:
             raise ValueError(f"{name} must be >= 0")
 
@@ -74,6 +77,7 @@ def daily_water_balance(
         "flush_l": 0.0 if not flush_fraction else times(transpiration, flush_fraction),
         "exchange_l": 0.0 if not exchange_fraction_per_day else times(
             system_water_m3 * 1000.0 if system_water_m3 is not None else None, exchange_fraction_per_day),
+        "cooling_l": cooling_l_per_day,
     }
     missing = [k for k in TERMS if terms[k] is None]
     total = None if missing else sum(terms.values())

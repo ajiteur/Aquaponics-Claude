@@ -89,7 +89,8 @@
         "lever_id": "no_fan_pad_cooling",
         "label": "Run the naturally ventilated polyhouse without fan-pad cooling",
         "kind": "site_model",
-        "group": "conditional",
+        "group": "not_run",
+        "reason_not_run": "Now the base (Batch 032 C1, 2026-12-04): the Karnataka build is a naturally ventilated polyhouse with a summer shade net and no fan-pad, so this lever has nothing left to remove. Fan-pad, with its electricity and pad water, is the structure swap structure_polyhouse_fan_pad_in.",
         "patch": {
           "site_models": {
             "cooling": null
