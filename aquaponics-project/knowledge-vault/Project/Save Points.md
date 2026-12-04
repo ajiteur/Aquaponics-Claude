@@ -30,6 +30,16 @@ The [farm snapshot dashboard](https://claude.ai/artifact/9winETFYvRuTSquZjkkDxh)
 
 Warning: publish with the dashboard `url`. A publish without it makes a second dashboard with a new link.
 
+## Republish the farm game
+
+The [farm game](https://claude.ai/artifact/6cZEHgsFLmEqiaFK4GNyCu) loads one data file, `game_pack.json`, with the engine source, its data, the game rules and the build-card grid. It does not update by itself. The Gatekeeper republishes it after each tag, together with the dashboard.
+
+1. From `aquaponics-project` on the tagged commit, run `python src/export_game_pack.py`.
+2. Publish `dashboard/farm_game.html` as `index.html` and `data/simulation/results/local_runs/game/game_pack.json` as `game_pack.json` to the farm game artifact (slug `2d74964e-a643-4d70-8a00-09a72ce0632a`).
+3. Open the link. Check that the header names the tagged commit and that "Play this farm" starts day 1.
+
+Warning: publish to the existing slug. A publish without it makes a second game with a new link.
+
 ## PR review checks
 
 The Gatekeeper checks every PR for these before giving a merge verdict:

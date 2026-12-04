@@ -17,6 +17,20 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-04: Read the game design note before you plan a UI
+
+- **What happened:** the first configurator plan was a static picker with a results table. Ajit rejected it twice: he wanted a farm that grows over time, then a character who moves and decides, with a day/night clock.
+- **Why:** the plan came from the thread brief only. The vault already had the idea in `Project/Game Design Proposal.md` (core play loop, day stepper, problems with countermeasures).
+- **Fix:** before you plan any configurator, dashboard or game work, read `Project/Game Design Proposal.md` and the Decisions Log. Build the plan on the play loop there.
+- **Check:** the plan names the play-loop steps it covers and the ones it leaves for later.
+
+## 2026-12-04: Test Pyodide pages with the npm package when the CDN is blocked
+
+- **What happened:** the cloud container could not reach `cdn.jsdelivr.net`, so the game page could not load Python in a headless browser test.
+- **Why:** the container's network policy blocks the CDN. The npm registry is open.
+- **Fix:** run `npm pack pyodide@<version>` and unpack it. In Playwright, route the CDN URLs to those files. Compare the browser run with a Python run of the same days.
+- **Check:** the browser and Python results are identical (3 starts x 30 days in the farm game check).
+
 ## 2026-12-04: Check every reader of a value when a decision "keeps the default"
 
 - **What happened:** the UQ-019 brief said the decision kept the current default (returns 0). The daily model did use 0, but the configurator took the midpoint of 11-210 g, which credits about half the returns.

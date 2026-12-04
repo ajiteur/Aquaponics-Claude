@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: The configurator becomes an interactive farm game on the real engine
+
+- **Make the configurator a top-down farm game, not a static picker.** Decided by Ajit (project chat, 2026-12-04 19:27 and 19:28 Europe/Amsterdam): levers on the dashboard "like a pokemon style", "see how it grows over a period of time along with the problems", "interactive ... where people should move and make decisions and there is a timer for day and night along with potential seasons added in later". The look is original: no names, characters or art from other games.
+- **Run the Python engine in the browser (Pyodide).** Decided by Ajit (decision card, 2026-12-04 19:29 Europe/Amsterdam), from three options Claude put to him. Why (Claude's recommendation): every action changes the real model state, no model maths is copied into JavaScript, and no server has to run. Rejected: a step server on Ajit's PC (works only while the PC runs) and precomputed branches (only a few fixed choices).
+- **Version 1 scope.** Pick cards and a build card (site, structure, unit type, crop, fish, sales channel), a yard with a day/night clock, feed and base-dosing actions, and problem cards with countermeasures. Seasons, nitrite start-up, power cuts and workers come later.
+
 ## 2026-12-04: Approval Batch 035 approved
 
 - **Approve Batch 035 as recommended.** Decided by Ajit ("merged and approve 035", project chat, 2026-12-04 18:36 Europe/Amsterdam), after he merged PR #113. Eight truths are accepted (CARP_0002, 0004, 0005, 0006, 0009; CORI_0001, 0002, 0006); twelve stay candidates. Carp and coriander sizing and the India carp, fingerling, coriander and seed prices run for scenario use. The Dutch carp and coriander prices stay gaps. See [[Project/Approvals/Approval Batch 035|Approval Batch 035]].

@@ -4,6 +4,24 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Farm game v1: what play shows (scenario estimate, not validated)
+
+Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/fish-growth-feed #topic/components-design #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands
+
+The [farm game](https://claude.ai/artifact/6cZEHgsFLmEqiaFK4GNyCu) runs the daily engine in the browser (Pyodide). The player's actions change the real model state. Over 3 starts x 30 days the browser gives the same numbers as Python. These findings come from play runs of the same engine.
+
+- **Base dosing off: pH leaves the tilapia range in about four weeks.** Coupled basil + tilapia, pH buffer on, dosing off from day 1: pH falls from 6.9 to below 6.5 on day 29 and to 6.0 by day 30. The second basil harvest is 8.2 kg against 16.2 kg for the first, because the basil pH score falls with the pH.
+- **Double feed raises TAN to about 4.2 mg/L in 20 days**, but at pH 6.0 the free NH3 stays below the warning level. Low pH hides the ammonia risk and slows the biofilter.
+- **Lettuce + tilapia: the fish are below their preferred water temperature from day 1.** The lettuce scenario holds water at 24.8 °C, against the tilapia preferred minimum of 27 °C. The fish eat less (temperature factor 0.86). This is the warm-water / cool-water conflict of [[Project/Water Temperature Targets|Water Temperature Targets]], now shown as a problem card.
+- **Structure swaps (Karnataka basil + tilapia, coupled, mid cost per kg):** polyhouse + shade net ₹147, shade net house ₹146, fan-pad polyhouse ₹171 (water 229 L/kg against 102), existing space ₹137. Netherlands: Venlo glasshouse €36, existing space €18.
+
+**Model limits this exposed:**
+
+- A structure changes cost and fan-pad water only. It does not change yield, light or water temperature in the model. The shade net house looks as good as the polyhouse for this reason.
+- Water temperature and dissolved oxygen are held at the scenario values each day, so heat, cold and low-oxygen problems cannot grow or shrink during play.
+- The lettuce start has no pH buffer, so its pH and base dosing are placeholders.
+- Carp, coriander, the no-fish unit and decoupled lettuce have no daily scenario. They have a build card only.
+
 ## 2026-12-04: Coriander and common carp added through data (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #topic/fish-growth-feed #topic/plants-light #species/coriander #species/common_carp #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands
