@@ -32,6 +32,26 @@ Run: `run.py configure_basil_dwc_karnataka` on main after PR #104, mid case. Res
 - **Pad water would be large.** Our psychrometric arithmetic (8 cfm/ft², 85 % pad efficiency, GKVK Tmax and afternoon RH) gives 0.34-0.65 L per m² per running hour. For the 234 m² structure that is 80-150 L per hour, against 674 L/day for the whole unit today. The same method gives about 1 L/m²/h for Tucson, inside Sabeh's measured 0.5-1.4.
 - **A shade net instead would cost about Rs 0.3-0.8/kg** (Rs 14-40/m², 5-year life). Proposed in [[Project/Approvals/Approval Batch 032|Approval Batch 032]] C1-C4; not built.
 
+## 2026-12-04: Tilapia sales channels in the break-even view (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/basil #species/tilapia #market/india
+
+The India tilapia sale price is now two channels, not one Rs 100-250/kg band ([[Project/Approvals/Approval Batch 034|Approval Batch 034]] B1-B3, C1, D1): bulk farm-gate Rs 60-154/kg is the base case, and live direct sale Rs 194-250/kg is the upside case. Both are GST nil. The break-even view scores the base case and shows the upside beside it. Karnataka basil (₹100-250), 100 m², after the shade-net default. Not counted: transport, own labour, land, packaging.
+
+| Unit | Cost per kg basil (low / mid / high) | Margin per kg, bulk fish (worst / mid / best) | Score | Margin per kg, live fish | Upside score |
+|---|---|---|---|---|---|
+| Coupled | ₹114 / 137 / 167 | −25 / 116 / 256 | depends | 68 / 200 / 331 | breaks even in every case |
+| Decoupled | ₹84 / 122 / 169 | −30 / 118 / 244 | depends | 57 / 188 / 293 | breaks even in every case |
+| No fish | ₹34 / 53 / 75 | 26 / 122 / 216 | breaks even in every case | — | — |
+
+- **At basil ₹100, tilapia must fetch about ₹51/kg (coupled) or ₹36/kg (decoupled), mid case.** Both are below the bulk band (₹60-154).
+- **Only the worst case fails with bulk fish:** high cost, ₹100 basil and ₹60 fish. With live direct sale every case pays.
+- **The no-fish unit now breaks even in every case.** The shade-net default lowered its cost.
+- **The configurator's fish sales offset uses the base case** (bulk), so the Cost Levers and Fish Loop runs now use Rs 60-154/kg.
+- The Netherlands has no tilapia sale channel (only benchmarks), so its score does not change.
+
+Meaning: in Karnataka the base unit covers its counted cost at mid prices with fish sold in bulk. A live-sale channel removes the losing case, but it needs a buyer and costs time and transport (PRC_0003).
+
 ## 2026-12-04: Break-even view of the base unit (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands
