@@ -63,7 +63,7 @@
       "running_overrides": {
         "_examples": "\"fingerling_price_each\": 0.5, \"basil_seed_price_each\": 0.02, \"electricity_per_kwh\": 0.25, \"wage_per_hour\": 17"
       },
-      "_coriander": "Coriander build (Approval Batch 035 candidates), a copy of the lettuce build with plant coriander. A 'plant' is one plug cell of about 15 seeds sold as one bunch. Yield range spans two hydroponic regimes: sparse pipes (low) and a dense raft (high); no per-m2 aquaponic coriander yield was found. Coriander has no light response and no crop-cycle simulation in canon yet, so light_limited_yield is a gap and no simulation check runs. Fish: tilapia here; scripts/break_even_view.py also runs it with common carp (fish_options). Heating keeps the lettuce anchor setpoints (24 C day, 19 C night): the coriander raft trial (CORI_0001) ran at a 23 C target average daily temperature, so this is a design choice, not a coriander setpoint."
+      "_coriander": "Coriander build (Approval Batch 035, approved for scenario use), a copy of the lettuce build with plant coriander. A 'plant' is one plug cell of about 15 seeds sold as one bunch. Yield range spans two hydroponic regimes: sparse pipes (low) and a dense raft (high); no per-m2 aquaponic coriander yield was found. Coriander has no light response and no crop-cycle simulation in canon yet, so light_limited_yield is a gap and no simulation check runs. Fish: tilapia here; scripts/break_even_view.py also runs it with common carp (fish_options). Heating keeps the lettuce anchor setpoints (24 C day, 19 C night): the coriander raft trial (CORI_0001) ran at a 23 C target average daily temperature, so this is a design choice, not a coriander setpoint."
     }
   }
 }

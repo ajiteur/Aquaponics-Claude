@@ -26,10 +26,10 @@
                       "_channel": "Approval Batch 034 D1: bulk farm-gate is the base case; live direct sale is the upside case."},
           "coriander": {"ref": "catalog.running_inputs.coriander_wholesale_price_per_kg", "region": "india",
                         "channel": "mandi_wholesale",
-                        "_channel": "Approval Batch 035 (candidate): Karnataka mandi coriander leaves, the yearly swing Rs 13-116/kg. A gap until approved."},
+                        "_channel": "Approval Batch 035 C3 (approved for scenario use, low confidence): Karnataka mandi coriander leaves, the yearly swing Rs 13-116/kg."},
           "common_carp": {"ref": "catalog.running_inputs.common_carp_sale_price_per_kg", "region": "india",
                           "channel": "farm_gate_bulk",
-                          "_channel": "Approval Batch 035 (candidate): carp farm-gate/bulk Rs 80-140/kg. A gap until approved."}
+                          "_channel": "Approval Batch 035 C1 (approved for scenario use, low confidence): carp farm-gate/bulk Rs 80-140/kg."}
         }
       },
       "netherlands": {
