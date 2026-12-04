@@ -7,6 +7,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 
+import evaporative_cooling as evc  # noqa: E402
 import reference_et as ret  # noqa: E402
 import water_balance as wb  # noqa: E402
 
@@ -100,6 +101,37 @@ class ReferenceEtTests(unittest.TestCase):
             et0 = ret.monthly_et0(c["latitude_deg"], c["monthly"]["t_min_c"], c["monthly"]["t_max_c"])
             l_per_m2_yr = ret.annual_mean(ret.crop_et_monthly(et0, frac, lettuce["crop_coefficient_kc"]["low"])) * 365
             self.assertTrue(5.0 < l_per_m2_yr / yld < 40.0, model_id)
+
+
+class EvaporativeCoolingTests(unittest.TestCase):
+    AIRFLOW = CATALOG["fan_pad_airflow_m3_per_s_per_m2_floor"]["high"]
+    EFF = CATALOG["fan_pad_pad_efficiency"]["high"]
+
+    def test_tucson_summer_lands_in_the_measured_pad_water_range(self):
+        """Sabeh 2006 (WAT_0023): 0.145-0.387 g m-2 s-1 = 0.52-1.39 L/m2/h at 38.5 C, 15 % RH (Tucson, 728 m)."""
+        out = evc.pad_water_l_per_m2_h(38.5, 15.0, 728.0, self.AIRFLOW, self.EFF)
+        self.assertTrue(0.52 < out["l_per_m2_h"] < 1.39, out)
+        self.assertLess(out["air_out_c"], 25.0)
+
+    def test_humid_air_gives_less_water_and_less_cooling(self):
+        dry = evc.pad_water_l_per_m2_h(33.0, 35.0, 920.0, self.AIRFLOW, self.EFF)
+        wet = evc.pad_water_l_per_m2_h(33.0, 80.0, 920.0, self.AIRFLOW, self.EFF)
+        self.assertGreater(dry["l_per_m2_h"], wet["l_per_m2_h"])
+        self.assertLess(dry["air_out_c"], wet["air_out_c"])
+
+    def test_bad_inputs_are_rejected(self):
+        with self.assertRaises(ValueError):
+            evc.pad_water_l_per_m2_h(30.0, 0.0, 0.0, self.AIRFLOW, self.EFF)
+        with self.assertRaises(ValueError):
+            evc.pad_water_l_per_m2_h(30.0, 50.0, 0.0, self.AIRFLOW, 1.5)
+        with self.assertRaises(ValueError):
+            evc.monthly_pad_water([30.0] * 11, [50.0] * 12, 0.0, self.AIRFLOW, self.EFF)
+
+    def test_cooling_water_is_a_term_of_the_balance(self):
+        out = wb.daily_water_balance(**BASE, cooling_l_per_day=500.0)
+        self.assertEqual(out["terms_l_per_day"]["cooling_l"], 500.0)
+        self.assertAlmostEqual(sum(out["terms_l_per_day"].values()), out["total_l_per_day"], delta=0.3)
+        self.assertIsNone(wb.daily_water_balance(**BASE, cooling_l_per_day=None)["total_l_per_day"])
 
 
 class ConfiguratorWaterTests(unittest.TestCase):

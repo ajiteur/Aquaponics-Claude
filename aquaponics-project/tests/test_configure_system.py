@@ -365,14 +365,28 @@ class SiteModelTests(unittest.TestCase):
         self.assertTrue(any("light-limited yield not applied" in g for g in res["gaps"]))
         self.assertEqual(res["cases"]["mid"]["sizing"]["plant_kg_yr"], 2420.0)
 
-    def test_cooling_adds_fan_pad_electricity(self):
+    def test_cooling_adds_fan_pad_electricity_and_water_with_a_fan_pad_structure(self):
         build = self.base("configure_basil_dwc_karnataka")
+        build["components"]["structure"] = "structure_polyhouse_fan_pad_in"
         off = self.mid(self.without(build, "cooling"))
         on = self.mid(build)
         cool = next(r for r in on["running"] if r["line_id"] == "cooling")
         self.assertGreater(cool["cost_per_year"], 0)
-        self.assertAlmostEqual(on["annual_cost_counted"] - off["annual_cost_counted"], cool["cost_per_year"], delta=0.05)
+        water = on["sizing"]["water_balance"]["terms_l_per_day"]["cooling_l"]
+        self.assertGreater(water, 0)
+        self.assertEqual(off["sizing"]["water_balance"]["terms_l_per_day"]["cooling_l"], 0.0)
         self.assertAlmostEqual(on["electricity_kwh_yr"] - off["electricity_kwh_yr"], cool["quantity"], delta=1)
+        self.assertAlmostEqual(on["sizing"]["makeup_water_m3_yr"] - off["sizing"]["makeup_water_m3_yr"],
+                               water * 365 / 1000, delta=0.1)
+
+    def test_no_fan_pad_without_a_fan_pad_structure(self):
+        """Batch 032 C1: the Karnataka basil default (naturally ventilated + shade net) pays no fan-pad."""
+        res = cs.build_result(self.base("configure_basil_dwc_karnataka"), run_simulation=False)
+        mid = res["cases"]["mid"]
+        self.assertFalse(any(r["line_id"] == "cooling" for r in mid["running"]))
+        self.assertEqual(mid["sizing"]["water_balance"]["terms_l_per_day"]["cooling_l"], 0.0)
+        self.assertTrue(any(l["component_id"] == "shade_net_cloth_50_in" for l in mid["components"]))
+        self.assertTrue(any("has no fan-pad" in n for n in res["site_models"]["notes"]))
 
     def test_ph_base_is_a_range_and_a_gap_without_a_price(self):
         ka = cs.build_result(self.base("configure_basil_dwc_karnataka"), run_simulation=False)

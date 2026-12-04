@@ -39,6 +39,10 @@
         "generator": {
           "missing_in": "india",
           "reason": "The only listing (Kirloskar 5 kVA at Rs 2,00,000, Ahmedabad) shows the same price for 3.5 kVA, so it looks like a placeholder; no kW rating read."
+        },
+        "shading": {
+          "missing_in": "netherlands",
+          "reason": "Summer shade net is a warm-site cooling measure (Batch 032 C1); no Dutch shade-net price read. Dutch glasshouses use screens, not priced here."
         }
       }
     }
@@ -807,6 +811,42 @@
       "url": "https://publicacionescajamar.es/wp-content/uploads/2023/03/evapotranspiration-of-horticultural.pdf",
       "read_date": "2026-12-03",
       "source_tier": "tier_1"
+    },
+    "umass_fan_pad_factsheet": {
+      "citation": "UMass Extension Greenhouse Crops and Floriculture, Fan and pad evaporative cooling systems (fact sheet): ventilation 8 cfm per ft2 of floor at 0.1 in water static pressure",
+      "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/fan-pad-evaporative-cooling-systems",
+      "read_date": "2026-11-25",
+      "source_tier": "tier_2"
+    },
+    "ufifas_ae069": {
+      "citation": "University of Florida IFAS Extension AE069, Fan and pad greenhouse evaporative cooling systems: pad efficiency up to 85%, pad air within 3-4 F of wet bulb",
+      "url": "https://ask.ifas.ufl.edu/publication/AE069",
+      "read_date": "2026-11-25",
+      "source_tier": "tier_2"
+    },
+    "iima_2007_09_04_sharan": {
+      "citation": "Sharan G 2007. Cropping in arid area greenhouse. IIM Ahmedabad Working Paper 2007-09-04 (fan-pad computed for the Kothara house: 7 m2 pad, 2.1 kW fans)",
+      "url": "https://iima.ac.in/sites/default/files/rnpfiles/2007-09-04GSharan.pdf",
+      "read_date": "2026-12-04",
+      "source_tier": "tier_3"
+    },
+    "indiamart_shade_net_2026_12": {
+      "citation": "IndiaMART agro shade net category page, 7 sellers listing Rs 14-40 per m2 (Planet Polynet Nagpur 15, Tulip Agro Net Vapi 27, Fortune Agro Net Vapi 16, Amit Agroplast Ahmedabad 40, Sunsafe Rajkot 18, Apex Green Surat 20 (50%), Betala Canvas Chennai 14); outliers Garg Pune 150 (90%) and Mipa Pune 170 (50%, excl. taxes)",
+      "url": "https://m.indiamart.com/impcat/agro-shade-net.html",
+      "read_date": "2026-12-04",
+      "source_tier": "tier_3"
+    },
+    "uas_gkvk_normals_1972_2022": {
+      "citation": "University of Agricultural Sciences Bangalore, Agrometeorology: mean monthly normals at GKVK (RH two daily readings 1976-2022, Tmax, Tmin, rainfall, evaporation)",
+      "url": "https://uasbangalore.edu.in/images/Agrometerology/pdf/gkvk-monthly-weather-normals-1972-2020.pdf",
+      "read_date": "2026-12-04",
+      "source_tier": "tier_1"
+    },
+    "sabeh_2006_actahort_719_46": {
+      "citation": "Sabeh NC, Giacomelli GA, Kubota C 2006. Water use for pad and fan evaporative cooling of a greenhouse in a semi-arid climate. Acta Horticulturae 719:409-416",
+      "url": "https://experts.arizona.edu/en/publications/water-use-for-pad-and-fan-evaporative-cooling-of-a-greenhouse-in-/",
+      "read_date": "2026-12-04",
+      "source_tier": "tier_1"
     }
   },
   "design_rules": {
@@ -1557,6 +1597,83 @@
         "scope": "Approval Batch 031 B1: greenhouse_et0_fraction_of_outdoor 0.6-0.7 for scenario use",
         "record": "Approval Batch 031, approved as recommended (project chat 2026-12-04 00:50 Europe/Amsterdam)"
       }
+    },
+    "fan_pad_airflow_m3_per_s_per_m2_floor": {
+      "low": 0.0406,
+      "high": 0.0406,
+      "unit": "m3 of air per s per m2 of floor",
+      "derivation": "UMass: 'eight cubic feet per minute (cfm) per square foot of floor area' = 8 x 0.0283 / 60 / 0.0929 = 0.0406 m3/s per m2 (our conversion). UF/IFAS sizes pads for the same airflow.",
+      "source_ids": [
+        "umass_fan_pad_factsheet",
+        "ufifas_ae069"
+      ],
+      "source_tier": "tier_2",
+      "source_gate": "trusted",
+      "source_gate_reason": "University extension fact sheets (Tier 2).",
+      "confidence": "medium",
+      "confidence_reason": "Standard US extension design rule; UMass says to raise it for unshaded summer light, so the real airflow may be higher.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "umass_fan_pad_factsheet",
+          "ufifas_ae069"
+        ]
+      },
+      "used_by": "src/evaporative_cooling.py pad water (configurator cooling_l term)",
+      "status": "candidate",
+      "approval_status": "pending_review",
+      "approval_batch": "batch_032"
+    },
+    "fan_pad_pad_efficiency": {
+      "low": 0.85,
+      "high": 0.85,
+      "unit": "fraction of the dry-bulb to wet-bulb depression removed by the pads",
+      "derivation": "UF/IFAS AE069: pad efficiency up to 85%; entering air can come within 3-4 F of outside wet bulb. The upper value gives the most water (upper bound).",
+      "source_ids": [
+        "ufifas_ae069"
+      ],
+      "source_tier": "tier_2",
+      "source_gate": "trusted",
+      "source_gate_reason": "University extension publication (Tier 2).",
+      "confidence": "medium",
+      "confidence_reason": "Extension value for good pads; worn or clogged pads are less efficient (and use less water).",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "ufifas_ae069"
+        ]
+      },
+      "used_by": "src/evaporative_cooling.py pad water",
+      "status": "candidate",
+      "approval_status": "pending_review",
+      "approval_batch": "batch_032"
+    },
+    "fan_pad_run_hours_per_day": {
+      "low": 7.1,
+      "high": 8.6,
+      "unit": "hours of fan-pad running per day of use",
+      "favourable": "low",
+      "derivation": "Our arithmetic: the fan-pad electricity already used (15-18 kWh/day for a 120 m2 house, Sharan & Madhavan 2009) divided by the 2.1 kW of fans computed for that house (Sharan 2007) = 7.1-8.6 h. Keeps the water and the electricity on the same running hours.",
+      "source_ids": [
+        "iima_2009_11_04_sharan",
+        "iima_2007_09_04_sharan"
+      ],
+      "source_tier": "tier_3",
+      "source_gate": "conditional",
+      "source_gate_reason": "Working papers, not peer reviewed; computed, not measured; semi-arid North-West India.",
+      "confidence": "low",
+      "confidence_reason": "Derived from two computed figures by one author; no measured duty hours for South India. A build can override it (site_models.cooling.hours_per_day).",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "iima_2009_11_04_sharan",
+          "iima_2007_09_04_sharan"
+        ]
+      },
+      "used_by": "configurator fan-pad water (cooling_l)",
+      "status": "candidate",
+      "approval_status": "pending_review",
+      "approval_batch": "batch_032"
     }
   },
   "components": [
@@ -3972,7 +4089,7 @@
       },
       "labour_effect": "Pads need cleaning and replacing; fans need servicing (not sourced).",
       "trade_offs": [
-        "Cooler in summer than a naturally ventilated house; costs about 1.5 times as much per m2 and uses electricity (not sourced).",
+        "Cooler in summer than a naturally ventilated house; costs about 1.5 times as much per m2. With site_models.cooling it also carries fan-pad electricity and pad water (Batch 032).",
         "Norm is a subsidy ceiling, not a quote; lifetime and power are gaps, so annual cost is understated."
       ],
       "occupies_floor": false,
@@ -3992,6 +4109,96 @@
       },
       "notes": [
         "From candidates_batch_002_v0.jsonl structure_polyhouse_fan_pad_midh_2025 (price approved in Batch 002 F1)."
+      ],
+      "cooling_method": "fan_pad"
+    },
+    {
+      "component_id": "shade_net_cloth_50_in",
+      "name": "Shade net cloth, 35-50 %, over the polyhouse (summer)",
+      "category": "shading",
+      "function": "Cuts sun load on the house and the tanks in the hot months; no water or electricity.",
+      "region": "india",
+      "currency_code": "INR",
+      "status": "candidate",
+      "approval_status": "pending_review",
+      "approval_batch": "batch_032",
+      "sizing": {
+        "driver": "structure_area_m2",
+        "mode": "continuous",
+        "per_driver_unit": 1.0,
+        "unit_label": "m2 of net (one layer over the covered floor)"
+      },
+      "capex_per_unit": {
+        "low": 14.0,
+        "high": 40.0,
+        "price_basis": "IndiaMART agro shade net, 7 sellers Rs 14-40/m2 (2026-12-04); IIHR 2009 used Rs 20/m2. Two outliers (Rs 150 for 90%, Rs 170 for 50%, excl. taxes) left out. One layer over the floor area; roof slope and side drop not added (undercount).",
+        "source_ids": [
+          "indiamart_shade_net_2026_12",
+          "iihr_polyhouse_2009"
+        ],
+        "market": {
+          "region": "india",
+          "currency_code": "INR",
+          "price_year": {
+            "low": 2026,
+            "high": 2026
+          },
+          "price_year_basis": "read_date",
+          "note": "Online listings"
+        },
+        "tax": {
+          "vat_included": null,
+          "vat_rate": null,
+          "vat_rate_basis": null,
+          "note": "GST basis not stated on the category page; one product page says excluding taxes."
+        }
+      },
+      "lifetime_years": {
+        "low": 5,
+        "high": 5,
+        "unit": "years",
+        "source_ids": [
+          "iihr_polyhouse_2009",
+          "prakash_polyhouse_mh"
+        ],
+        "source_tier": "tier_1",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed Indian studies (shade net life, approved Batch 002 E1).",
+        "confidence": "medium",
+        "confidence_reason": "Two studies agree on 5 yr for shade net.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "iihr_polyhouse_2009",
+            "prakash_polyhouse_mh"
+          ]
+        }
+      },
+      "energy": null,
+      "labour_effect": "Fit before March and take off after May (hours not sourced).",
+      "trade_offs": [
+        "Cheapest heat cut for basil; less light in the shaded months (basil yield falls with light, BYR_0003; not modelled).",
+        "Does not cool the water to lettuce root temperatures (20-24 C)."
+      ],
+      "occupies_floor": false,
+      "footprint_m2_per_unit": null,
+      "price_reliability": {
+        "source_tier": "tier_3",
+        "source_gate": "conditional",
+        "source_gate_reason": "Online listings, corroborated by one Tier 1 study price.",
+        "confidence": "low",
+        "confidence_reason": "Listing prices, GST basis unknown; Rs 20 in IIHR 2009 sits inside the range.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "indiamart_shade_net_2026_12",
+            "iihr_polyhouse_2009"
+          ]
+        }
+      },
+      "role": "shading",
+      "notes": [
+        "Batch 032 C1/B1 (candidate): research report 'Greenhouse and water cooling options compared'."
       ]
     },
     {

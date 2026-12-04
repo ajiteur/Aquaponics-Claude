@@ -6,7 +6,7 @@ Status: candidate manual inputs, not canon. Prices are approved for scenario est
 approval column says so (cost-per-kg ranges, not quotes). Each market keeps its own currency; no exchange
 rate or VAT is applied here. Missing values show as "not recorded".
 
-- Catalog: `components_v0`, 53 parts
+- Catalog: `components_v0`, 54 parts
 - Running prices (feed, power, water, fingerlings): [[Components/Catalog/Running Inputs|Running Inputs]]
 - How to add a part: [[Project/How to Add Components|How to Add Components]]
 - Trade-offs between parts: [[Learnings/Swap Trade-offs|Swap Trade-offs]]
@@ -15,6 +15,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 
 - `generator` missing in india: The only listing (Kirloskar 5 kVA at Rs 2,00,000, Ahmedabad) shows the same price for 3.5 kVA, so it looks like a placeholder; no kW rating read.
 - `heat_source` missing in india: Indian naturally ventilated polyhouses are not heated (truth HEAT_0009, approved Batch 003).
+- `shading` missing in netherlands: Summer shade net is a warm-site cooling measure (Batch 032 C1); no Dutch shade-net price read. Dutch glasshouses use screens, not priced here.
 
 ## Aeration
 
@@ -117,6 +118,12 @@ rate or VAT is applied here. Missing values show as "not recorded".
 | EPS board 40 mm as rafts (`dwc_raft_eps_40mm_nl`) | netherlands | EUR 5.10 per unit (m2 raft) | basis not stated (21%) | 10 | tier_3 | low | single_source | pending_ajit_approval (conflicting lifetime, excluded from batch 001) |
 | XPS board 30 mm as rafts (`dwc_raft_xps_30mm_nl`) | netherlands | EUR 9.69 per unit (m2 raft) | basis not stated | 10 | tier_3 | low | single_source | pending_ajit_approval (conflicting lifetime, excluded from batch 001) |
 | EPS (thermocol) sheet 40 mm as rafts (`dwc_raft_eps_40mm_in`) | india | INR 104 per unit (m2 raft) | basis not stated | 10 | tier_3 | low | single_source | pending_ajit_approval (conflicting lifetime, excluded from batch 001) |
+
+## Shading
+
+| Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
+|---|---|---|---|---|---|---|---|---|
+| Shade net cloth, 35-50 %, over the polyhouse (summer) (`shade_net_cloth_50_in`) | india | INR 14 to 40 per unit (m2 of net (one layer over the covered floor)) | basis not stated | 5 | tier_3 | low | corroborated | pending_review |
 
 ## Solids filter
 

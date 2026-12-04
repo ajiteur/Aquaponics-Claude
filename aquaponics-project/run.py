@@ -44,6 +44,7 @@ LEVERS_SCRIPT = PROJECT_ROOT / "scripts" / "cost_levers.py"
 FISH_LOOP_SCRIPT = PROJECT_ROOT / "scripts" / "fish_loop_check.py"
 DECOUPLED_SCRIPT = PROJECT_ROOT / "scripts" / "decoupled_loop_check.py"
 DECOUPLED_DAILY_SCRIPT = PROJECT_ROOT / "scripts" / "decoupled_daily_check.py"
+BREAK_EVEN_SCRIPT = PROJECT_ROOT / "scripts" / "break_even_view.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -435,6 +436,17 @@ def run_decoupled_daily(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, dd.summary_lines(result)
 
 
+def run_break_even(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Cost against price per crop, unit type and test market (scripts/break_even_view.py)."""
+    be = load_module(BREAK_EVEN_SCRIPT, "break_even_view")
+    try:
+        result = be.run_view(spec)
+    except be.ConfigError as exc:
+        raise RunError(str(exc))
+    (out_dir / "break_even_result.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result, be.summary_lines(result)
+
+
 # --- main ------------------------------------------------------------------
 
 def run(run_file: Path) -> int:
@@ -479,12 +491,15 @@ def run(run_file: Path) -> int:
     if spec.get("decoupled_daily_check") is not None:
         _, dd_lines = run_decoupled_daily(spec["decoupled_daily_check"], out_dir)
         lines += dd_lines + [""]
+    if spec.get("break_even_view") is not None:
+        _, be_lines = run_break_even(spec["break_even_view"], out_dir)
+        lines += be_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
                                          "lighting_sweep", "levers_run", "fish_loop_check", "decoupled_loop_check",
-                                         "decoupled_daily_check")):
+                                         "decoupled_daily_check", "break_even_view")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
-                       "'lighting_sweep', 'levers_run', 'fish_loop_check', 'decoupled_loop_check' or "
-                       "'decoupled_daily_check' block.")
+                       "'lighting_sweep', 'levers_run', 'fish_loop_check', 'decoupled_loop_check', "
+                       "'decoupled_daily_check' or 'break_even_view' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

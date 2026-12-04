@@ -2,6 +2,23 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Cooling changes C1-C4 built
+
+- **Build Batch 032 C1-C4 as one PR.** Decided by Ajit (decision card "Build C1-C4 as one PR", 2026-12-04 01:03 Europe/Amsterdam).
+- **Fan-pad cooling follows the structure.** `site_models.cooling` says how fan-pad would run at the site; its electricity and pad water count only when the chosen structure has `cooling_method: fan_pad`. Why: the old run paid fan-pad power on a naturally ventilated house. Proposed by Claude.
+- **Fan-pad running hours default to 7.1-8.6 h/day,** the hours implied by the fan-pad electricity already used. Why: water and electricity then rest on the same hours; no measured duty hours exist. Proposed by Claude; candidate in Batch 032 C5.
+- **The same default applies to the Karnataka lettuce run.** Why: cooled air alone does not hold lettuce roots at 20-24 °C; fan-pad stays a costed swap. Proposed by Claude.
+
+## 2026-12-04: Cooling options compared (research)
+
+- **Recommend no fan-pad by default for Karnataka basil; a shade net instead.** Why: Bengaluru peaks are 26-34 °C and basil only dips slightly at 35 °C, while fan-pad costs about Rs 23/kg in electricity and 80-150 L of water per running hour. Proposed by Claude; pending [[Project/Approvals/Approval Batch 032|Approval Batch 032]].
+- **Recommend counting fan-pad water, build cost and electricity together whenever fan-pad is chosen.** Why: the current run counts only the electricity. Proposed by Claude; pending Batch 032.
+
+## 2026-12-04: Build the break-even view first, then price research, then the game-like UI
+
+- **Order approved by Ajit** ("Perfect sounds good", project chat, 2026-12-04 00:57 Europe/Amsterdam): 1) a break-even view on the dashboard, 2) deep research on prices (tilapia farm-gate first, also basil and lettuce), including what sets prices and what could change them, 3) a game-like configurator after item 1. Why: the break-even view answers "does the base unit pay?" and gives the game its score.
+- **The view reads prices from canon by reference and never holds a number.** A price that is missing or not approved shows as a gap with its reason. Why: the price research thread can add prices without changing the view. Decided by the agent under the "no invented numbers" rule.
+
 ## 2026-12-04: Approval Batch 031 approved; fan-pad cooling next, with research first
 
 - **Approve Batch 031 as recommended.** Decided by Ajit ("Merged. Approve", project chat, 2026-12-04 00:50 Europe/Amsterdam), after he merged PR #104. Plant water use follows the site climate (FAO-56 Hargreaves ET0, greenhouse fraction 0.6-0.7, crop factors) for scenario use. WAT_0020 and WAT_0021 are accepted.

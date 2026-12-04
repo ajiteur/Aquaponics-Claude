@@ -5,6 +5,8 @@ The dashboard (dashboard/farm_snapshot_dashboard.html) reads one JSON file. This
 
     scenarios   one farm day snapshot per simulated day (src/farm_day_snapshot.py), per scenario
     inventory   what the engine holds now: models, engine modules, truths, catalog components
+    break_even  cost against price per crop, unit type and test market (scripts/break_even_view.py with
+                runs/break_even_view.json): the "score" panel
     changes     the difference from an earlier git ref (normally the last save point): new or
                 removed models, modules, truths and components, truths that changed status, and
                 snapshot readings whose trust mark changed (for example placeholder -> modelled)
@@ -16,6 +18,7 @@ use the same trust marks.
 Usage (from the aquaponics-project folder):
     python src/export_dashboard_data.py --label save-point-015 --compare save-point-014
         [--scenario data/simulation/scenarios/basil_raft_crop_cycle.json:35 ...] [--out <path.json>]
+        [--break-even runs/break_even_view.json | --break-even none]
 
 Default output: data/simulation/results/local_runs/dashboard/farm_dashboard.json (not tracked).
 Only the Python standard library is used.
@@ -25,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import importlib.util
 import json
 import shutil
 import subprocess
@@ -51,6 +55,7 @@ FACT_SKIP = {"approved_facts_backup.json"}  # a copy of other files, not its own
 COMPONENT_LIBRARY = "data/knowledge/components/component_library.json"
 COMPONENT_VARIANTS = "data/knowledge/component_variants/component_variants.json"
 MODULE_DIRS = ("src", "scripts")
+DEFAULT_BREAK_EVEN = "runs/break_even_view.json"
 
 Reader = Callable[[str], "str | None"]
 Lister = Callable[[str], "list[str]"]
@@ -221,7 +226,17 @@ def ref_info(ref: str) -> dict[str, Any]:
             "date": git("log", "-1", "--format=%cs", f"{ref}^{{commit}}").strip()}
 
 
-def build_dashboard(label: str, compare: str | None, scenarios: list[tuple[str, int]]) -> dict[str, Any]:
+def break_even(run_file: str) -> dict[str, Any]:
+    """The break-even view (scripts/break_even_view.py) for the run file, unchanged."""
+    spec = importlib.util.spec_from_file_location("break_even_view", PROJECT_ROOT / "scripts" / "break_even_view.py")
+    bev = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bev)
+    run = json.loads((PROJECT_ROOT / run_file).read_text(encoding="utf-8"))
+    return {"run_file": run_file, **bev.run_view(run.get("break_even_view", run))}
+
+
+def build_dashboard(label: str, compare: str | None, scenarios: list[tuple[str, int]],
+                    break_even_file: str | None = None) -> dict[str, Any]:
     head = git("rev-parse", "--short", "HEAD").strip()
     inventory = build_inventory(*disk_access())
     runs = []
@@ -240,6 +255,7 @@ def build_dashboard(label: str, compare: str | None, scenarios: list[tuple[str, 
         "statuses": list(fds.STATUSES),
         "scenarios": runs,
         "inventory_counts": inventory_counts(inventory),
+        "break_even": break_even(break_even_file) if break_even_file else None,
         "changes": None,
     }
     if compare:
@@ -263,12 +279,15 @@ def main() -> int:
     parser.add_argument("--label", help="name of this save point (default: the git describe of HEAD)")
     parser.add_argument("--compare", help="earlier git ref to compare with, normally the last save point tag")
     parser.add_argument("--scenario", action="append", help="<path>:<days>; repeat for more (default: basil, lettuce and decoupled basil, 35 days)")
+    parser.add_argument("--break-even", default=DEFAULT_BREAK_EVEN,
+                        help=f"break-even run file for the score panel (default {DEFAULT_BREAK_EVEN}; 'none' leaves it out)")
     parser.add_argument("--out", help=f"output path (default {DEFAULT_OUT.relative_to(PROJECT_ROOT)})")
     args = parser.parse_args()
 
     scenarios = [parse_scenario(s) for s in (args.scenario or DEFAULT_SCENARIOS)]
     label = args.label or git("describe", "--tags", "--always").strip()
-    dashboard = build_dashboard(label, args.compare, scenarios)
+    be_file = None if args.break_even.lower() == "none" else args.break_even
+    dashboard = build_dashboard(label, args.compare, scenarios, be_file)
 
     out = Path(args.out) if args.out else DEFAULT_OUT
     if not out.is_absolute():

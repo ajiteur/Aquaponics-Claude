@@ -55,6 +55,7 @@ HEAT_DEMAND_SCRIPT = PROJECT_ROOT / "src" / "heat_demand.py"
 OXYGEN_SCRIPT = PROJECT_ROOT / "src" / "oxygen_aeration.py"
 WATER_BALANCE_SCRIPT = PROJECT_ROOT / "src" / "water_balance.py"
 REFERENCE_ET_SCRIPT = PROJECT_ROOT / "src" / "reference_et.py"
+EVAPORATIVE_COOLING_SCRIPT = PROJECT_ROOT / "src" / "evaporative_cooling.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -224,7 +225,9 @@ class Catalog:
 # turns a site (climate, structure, source water) into a range the costing uses:
 #   heat_demand          greenhouse heat from src/heat_demand.py (replaces the transferred
 #                        greenhouse_heat_demand_m3_gas_per_m2_yr running input)
-#   cooling              fan-pad electricity per m2 of structure (heat model's Karnataka record)
+#   cooling              how fan-pad would run at the site; counted only when the structure has
+#                        fan-pad (cooling_method): electricity per m2 (heat model's Karnataka record)
+#                        and pad water per m2 from monthly Tmax and afternoon RH (Batch 032)
 #   light_limited_yield  plant yield x the crop's light factor, from monthly DLI inside the cover
 #   ph_base_dosing       base bought per kg of feed (UQ-019 scenario range) at the base price
 #   oxygen_balance       oxygen demand from feed and aeration kWh from src/oxygen_aeration.py;
@@ -236,7 +239,8 @@ def water_line(s: dict, fmt) -> str:
     t = w.get("terms_l_per_day") or {}
     return (f"    water {fmt(w.get('total_l_per_day'), 0)} L/day ({fmt((w.get('fraction_of_system_volume_per_day') or 0) * 100, 2)}%"
             f" of system water): transpiration {fmt(t.get('transpiration_l'), 0)}, evaporation {fmt(t.get('evaporation_l'), 0)},"
-            f" sludge {fmt(t.get('sludge_l'), 0)}, flush {fmt(t.get('flush_l'), 0)}, exchange {fmt(t.get('exchange_l'), 0)}"
+            f" sludge {fmt(t.get('sludge_l'), 0)}, flush {fmt(t.get('flush_l'), 0)}, exchange {fmt(t.get('exchange_l'), 0)},"
+            f" fan-pad cooling {fmt(t.get('cooling_l'), 0)}"
             f" [transpiration basis: {w.get('transpiration_basis', 'n/a')}]"
             f" | L/kg plant {fmt(w.get('l_per_kg_plant'), 0)}, fish {fmt(w.get('l_per_kg_fish'), 0)},"
             f" both {fmt(w.get('l_per_kg_plant_and_fish'), 0)} (shared water: do not add)")
@@ -468,10 +472,19 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         site["heat"] = heat
 
     cool_spec = spec.get("cooling")
+    structure = next((c for c in components if c["category"] == "structure"), None)
+    fan_structure = (structure or {}).get("cooling_method") == "fan_pad"
+    if fan_structure and not cool_spec:
+        site["gaps"].append(f"{structure['component_id']}: fan-pad structure without site_models.cooling, so its "
+                            "electricity and pad water are not counted")
     if cool_spec:
         method = cool_spec.get("method") if isinstance(cool_spec, dict) else None
         if method != "fan_pad":
             raise ConfigError("site_models.cooling needs {\"method\": \"fan_pad\"} (the only cooling model so far).")
+    if cool_spec and not fan_structure:
+        site["notes"].append(f"Cooling: the structure ({(structure or {}).get('component_id', 'none')}) has no fan-pad, "
+                             "so no fan-pad electricity or pad water is counted (Batch 032 C1).")
+    elif cool_spec:
         fan = models["greenhouse_heat_demand_degree_hour"]["karnataka_polyhouse"]["fan_pad_electricity"]
         days = as_range(cool_spec.get("days_per_year", 365))
         site["cooling"] = {
@@ -484,7 +497,7 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
         }
         if "days_per_year" not in cool_spec:
             site["notes"].append("Cooling: fan-pad assumed to run every day (upper bound; days of use per year are not sourced).")
-        site["gaps"].append("cooling hardware: fan-pad fans, pads and pump are not priced as a part; only their electricity is counted")
+        site["cooling"]["pad_water"] = fan_pad_water(catalog, build, cool_spec, climate, days, site["gaps"])
 
     if spec.get("light_limited_yield"):
         plant = catalog.plants[build["plant"]]
@@ -565,6 +578,35 @@ def site_models(catalog: Catalog, build: dict, components: list[dict]) -> dict:
     return site
 
 
+def fan_pad_water(catalog: Catalog, build: dict, cool_spec: dict, climate: dict | None, days: dict,
+                  gaps: list) -> dict | None:
+    """Pad water per m2 of covered floor per day (src/evaporative_cooling.py, Batch 032); None with a gap if inputs are missing."""
+    m = (climate or {}).get("monthly") or {}
+    t_max, rh = m.get("t_max_c"), m.get("rh_afternoon_pct")
+    hours = as_range(cool_spec.get("hours_per_day")) or as_range(catalog.rules.get("fan_pad_run_hours_per_day"))
+    hours = {"low": hours["low"], "high": hours["high"]} if hours else None
+    flow = as_range(catalog.rules.get("fan_pad_airflow_m3_per_s_per_m2_floor"))
+    eff = as_range(catalog.rules.get("fan_pad_pad_efficiency"))
+    missing = [n for n, v in (("site_models.climate monthly t_max_c", t_max), ("climate monthly rh_afternoon_pct", rh),
+                              ("fan_pad_run_hours_per_day", hours), ("fan_pad_airflow_m3_per_s_per_m2_floor", flow),
+                              ("fan_pad_pad_efficiency", eff)) if v is None]
+    if missing:
+        gaps.append("fan-pad pad water: missing " + ", ".join(missing) + " (water balance falls back to the 1.5 % rule)")
+        return None
+    elevation = climate.get("elevation_m")
+    if elevation is None:
+        gaps.append("fan-pad pad water: site elevation missing, sea-level air pressure used")
+    ec = load_module(EVAPORATIVE_COOLING_SCRIPT, "evaporative_cooling")
+    res = ec.monthly_pad_water(t_max, rh, elevation or 0.0, flow["high"], eff["high"])
+    rate = res["annual_mean_l_per_m2_h"]
+    return {"method": "airflow x humidity added at monthly Tmax and afternoon RH (upper value per running hour)",
+            "l_per_m2_h_monthly": [round(v, 3) for v in res["l_per_m2_h_monthly"]],
+            "air_out_c_monthly": [round(v, 1) for v in res["air_out_c_monthly"]],
+            "annual_mean_l_per_m2_h": round(rate, 3), "hours_per_day": hours, "days_per_year": days,
+            "l_per_m2_day": {"low": rate * float(hours["low"]) * float(days["low"]) / 365.0,
+                             "high": rate * float(hours["high"]) * float(days["high"]) / 365.0}}
+
+
 def oxygen_balance_spec(spec: dict, site: dict) -> dict | None:
     """Read site_models.oxygen_balance. Water temperature is required; elevation or pressure should be set."""
     if not isinstance(spec, dict):
@@ -634,6 +676,15 @@ def water_balance(catalog: Catalog, build: dict, plant: dict, case: str, gaps: s
         gaps.add(f"water balance: evapotranspiration per kg fresh for {build['plant']} (species sizing)")
     flush = rule_value(catalog, build, "hydroponic_flush_fraction_of_transpiration", case) \
         if is_hydroponic(build) or is_decoupled(build) else 0.0
+    cooling_l = 0.0
+    cool = (site or {}).get("cooling")
+    if cool is not None:
+        # Fan-pad pad water over the covered floor (same area basis as the structure line).
+        pad = cool.get("pad_water")
+        ratio = rule_value(catalog, build, "land_to_grow_area_ratio_uvi", case)
+        s_area = area * ratio if ratio and area and build.get(
+            "structure_area_basis", "planning_area_m2_uvi_ratio") == "planning_area_m2_uvi_ratio" else area
+        cooling_l = s_area * pick(pad["l_per_m2_day"], case, "low") if pad and s_area else None
     return wb.daily_water_balance(
         plant_kg_yr=plant_kg_yr, fish_kg_yr=fish_kg_yr, feed_kg_day=feed_kg_day, system_water_m3=system_water_m3,
         fish_side_water_m3=sum(p for p in fish_side_parts if p),
@@ -643,7 +694,8 @@ def water_balance(catalog: Catalog, build: dict, plant: dict, case: str, gaps: s
         flush_fraction=flush or 0.0,
         exchange_fraction_per_day=rule_value(catalog, build, "deliberate_exchange_fraction_per_day", case) or 0.0,
         grow_area_m2=area if climate_et else None,
-        crop_et_l_per_m2_day=climate_et["annual_mean_l_per_m2_day"] if climate_et else None) | (
+        crop_et_l_per_m2_day=climate_et["annual_mean_l_per_m2_day"] if climate_et else None,
+        cooling_l_per_day=cooling_l) | (
         {"crop_et_climate": climate_et, "per_kg_cross_check_l_per_kg_fresh": et} if climate_et else {})
 
 
@@ -1680,6 +1732,11 @@ def summary_lines(result: dict) -> list[str]:
         if site.get("cooling"):
             k = site["cooling"]["kwh_m2_yr"]
             lines.append(f"    fan-pad cooling {k['low']:,.0f}-{k['high']:,.0f} kWh/m2/yr (confidence {site['cooling']['confidence']})")
+            pw = site["cooling"].get("pad_water")
+            if pw:
+                lines.append(f"    fan-pad pad water {pw['annual_mean_l_per_m2_h']:.2f} L/m2 per running hour (year mean, upper value), "
+                             f"{pw['l_per_m2_day']['low']:.1f}-{pw['l_per_m2_day']['high']:.1f} L/m2/day at "
+                             f"{pw['hours_per_day']['low']:g}-{pw['hours_per_day']['high']:g} h/day")
         if site.get("light"):
             f = site["light"]["annual_light_factor"]
             lines.append(f"    annual light factor on yield {f['low']:.2f}-{f['high']:.2f} (structure {site['light']['structure']})")

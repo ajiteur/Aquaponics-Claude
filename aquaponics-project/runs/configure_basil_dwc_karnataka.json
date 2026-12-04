@@ -25,7 +25,8 @@
         "aeration": "air_blower_1_5kw_in",
         "solids_filter": "settling_tank_pvc_5000l_in",
         "biofilter": null,
-        "structure": "structure_polyhouse_nvph_in"
+        "structure": "structure_polyhouse_nvph_in",
+        "shading": "shade_net_cloth_50_in"
       },
       "structure_area_basis": "planning_area_m2_uvi_ratio",
       "_structure_area_basis": "planning_area_m2_uvi_ratio (grow area x UVI land ratio) or minimum_area_m2 (grow area + equipment footprint).",
@@ -33,7 +34,7 @@
         "enabled": false
       },
       "site_models": {
-        "_site_models": "Site models (scenario estimate). cooling: fan-pad electricity, run every day (upper bound); set cooling.days_per_year to change. light_limited_yield: needs Bengaluru global radiation, which is not recorded yet, so yield stays at the UVI anchor (shown as a gap). ph_base_dosing: base per kg feed, UQ-019 scenario range; borewell water may need acid instead. Heating is off: a naturally ventilated polyhouse has no heater.",
+        "_site_models": "Site models (scenario estimate). cooling: how fan-pad would run here (electricity every day, an upper bound, plus pad water from Tmax and afternoon RH); counted only with a fan-pad structure (swap structure_polyhouse_fan_pad_in). Default since Batch 032 C1: naturally ventilated polyhouse plus a summer shade net, no fan-pad. light_limited_yield: needs Bengaluru global radiation, which is not recorded yet, so yield stays at the UVI anchor (shown as a gap). ph_base_dosing: base per kg feed, UQ-019 scenario range; borewell water may need acid instead. Heating is off: a naturally ventilated polyhouse has no heater.",
         "climate": "climate_normals_bengaluru_1991_2020",
         "cooling": {
           "method": "fan_pad"

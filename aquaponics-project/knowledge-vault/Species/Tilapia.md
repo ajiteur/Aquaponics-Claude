@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (77)
+## Truths (92)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -20,11 +20,26 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002 SRAC 5006 states that, considering only profitability, hydroponic]] (accepted, approved)
+- [[Truths/Costs and Economics/PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study|PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study]] (provisional)
+- [[Truths/Costs and Economics/PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts|PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts]] (provisional)
+- [[Truths/Costs and Economics/PRC_0003 The same Kerala survey names the drivers of live-fish prices|PRC_0003 The same Kerala survey names the drivers of live-fish prices]] (provisional)
+- [[Truths/Costs and Economics/PRC_0004 A Telangana tilapia and carp farmer (Khammam district) told a 2024|PRC_0004 A Telangana tilapia and carp farmer (Khammam district) told a 2024]] (provisional)
+- [[Truths/Costs and Economics/PRC_0005 GIFT tilapia farmers near Pune told a 2020 news report that their|PRC_0005 GIFT tilapia farmers near Pune told a 2020 news report that their]] (provisional)
+- [[Truths/Costs and Economics/PRC_0006 A February 2021 trade news item reported that tilapia in Kerala fell|PRC_0006 A February 2021 trade news item reported that tilapia in Kerala fell]] (provisional)
+- [[Truths/Costs and Economics/PRC_0008 During Kerala's 2025 monsoon trawling ban, sea fish became scarce and|PRC_0008 During Kerala's 2025 monsoon trawling ban, sea fish became scarce and]] (provisional)
+- [[Truths/Costs and Economics/PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists|PRC_0009 The FAO GLOBEFISH European Fish Price Report for May 2026 lists]] (provisional)
+- [[Truths/Costs and Economics/PRC_0010 CBI's 2018 tilapia market study says pangasius is tilapia's main|PRC_0010 CBI's 2018 tilapia market study says pangasius is tilapia's main]] (provisional)
+- [[Truths/Costs and Economics/PRC_0011 Dutch retail prices for tilapia fillet read in December 2026 were EUR|PRC_0011 Dutch retail prices for tilapia fillet read in December 2026 were EUR]] (provisional)
+- [[Truths/Costs and Economics/PRC_0012 A Vietnamese seafood trade site reports that tilapia farm-gate prices|PRC_0012 A Vietnamese seafood trade site reports that tilapia farm-gate prices]] (provisional)
+- [[Truths/Costs and Economics/PRC_0013 In Guangdong, China (2024), processing plants cut the price for|PRC_0013 In Guangdong, China (2024), processing plants cut the price for]] (provisional)
+- [[Truths/Costs and Economics/PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and|PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and]] (provisional)
 - [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics]] (provisional)
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
+- [[Truths/Energy and Climate/HEAT_0016 Covering a Nile tilapia pond with greenhouse net (Philippines,|HEAT_0016 Covering a Nile tilapia pond with greenhouse net (Philippines,]] (provisional)
+- [[Truths/Energy and Climate/HEAT_0018 Growers keeping fish tanks cool in hot climates mostly report shade|HEAT_0018 Growers keeping fish tanks cool in hot climates mostly report shade]] (provisional)
 - [[Truths/Energy and Climate/OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of|OWQ_0020 A small raft aquaponics system in Baltimore used 19,526 kWh of]] (provisional)
 - [[Truths/Energy and Climate/OWQ_0047 A fish system in a Dutch greenhouse held water at 28 C within 0.2 C|OWQ_0047 A fish system in a Dutch greenhouse held water at 28 C within 0.2 C]] (provisional)
 

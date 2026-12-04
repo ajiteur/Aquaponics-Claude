@@ -9,7 +9,7 @@
    COLOUR white ground, ink #13201a, modelled deep green, input blue, placeholder amber, not modelled hatched grey
    TYPE Schibsted Grotesk throughout
    LAYOUT laptop: title + controls across the top, board left 3/5, chart right 2/5; layers and changes below. phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--panel:light-dark(#f4f6f3,#18201b);--ink:light-dark(#13201a,#e6ece7);--mute:light-dark(#56635b,#9aa79f);--rule:light-dark(#d9dfd9,#2a352e);--mod:light-dark(#1d7a46,#4cc27f);--inp:light-dark(#2563a8,#6aa5e6);--ph:light-dark(#c98a06,#e7b23c);--nm:light-dark(#9aa39d,#5d6862);--acc:light-dark(#1d7a46,#4cc27f)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--panel:light-dark(#f4f6f3,#18201b);--ink:light-dark(#13201a,#e6ece7);--mute:light-dark(#56635b,#9aa79f);--rule:light-dark(#d9dfd9,#2a352e);--mod:light-dark(#1d7a46,#4cc27f);--inp:light-dark(#2563a8,#6aa5e6);--ph:light-dark(#c98a06,#e7b23c);--nm:light-dark(#9aa39d,#5d6862);--acc:light-dark(#1d7a46,#4cc27f);--bad:light-dark(#b3261e,#f2766b)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -70,6 +70,23 @@ tbody tr{cursor:pointer}
 .note{font-size:14px;color:var(--mute)}
 details summary{cursor:pointer;font-weight:500}
 .err{padding:20px;border:1px solid var(--ph);border-radius:8px}
+.be-tabs{display:flex;flex-wrap:wrap;gap:10px 20px;margin:12px 0}
+#beTable{min-width:940px}
+.be-row{cursor:default}
+.be-row td{vertical-align:middle}
+.sc{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;white-space:nowrap}
+.sc i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.sc-breaks_even_in_every_case i{background:var(--mod)}
+.sc-depends_on_price_and_cost_case i{background:var(--ph)}
+.sc-does_not_break_even i,.sc-needs_fish_price i{background:var(--bad)}
+.sc-price_gap i{background:repeating-linear-gradient(45deg,var(--nm) 0 2px,transparent 2px 4px);outline:1px solid var(--nm)}
+.rng{width:180px;height:28px;display:block}
+.rng .pb{fill:color-mix(in srgb,var(--acc) 22%,transparent)}
+.rng .cb{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.rng .cm{fill:var(--ink);stroke:var(--panel);stroke-width:2}
+.be-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:8px}
+.be-key span{display:inline-flex;align-items:center;gap:6px}
+
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.cell{width:26px;height:26px}}
 </style>
 
@@ -99,6 +116,19 @@ details summary{cursor:pointer;font-weight:500}
       <div class="pick" id="pick"></div>
     </section>
   </div>
+</div></div>
+
+<div class="band" id="beBand" style="background:var(--panel);padding-top:24px" hidden><div class="wrap">
+  <h2>Does the base unit break even?</h2>
+  <p class="lede" id="beLede" style="font-size:16px"></p>
+  <div class="be-tabs">
+    <div class="tabs" id="beMarket" role="group" aria-label="Market"></div>
+    <div class="tabs" id="beCrop" role="group" aria-label="Crop"></div>
+  </div>
+  <div id="bePrices" class="note"></div>
+  <div class="scroll card" style="margin-top:10px;background:var(--bg)"><table id="beTable"></table></div>
+  <div class="be-key"><span><svg width="34" height="12"><rect x="0" y="1" width="34" height="10" class="pb" style="fill:color-mix(in srgb,var(--acc) 22%,transparent)"/></svg>Price band in canon</span><span><svg width="34" height="12"><line x1="3" y1="6" x2="31" y2="6" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="6" r="4" fill="currentColor"/></svg>Cost per kg plant: low cost to high cost case, dot = mid</span></div>
+  <p class="note" id="beScope"></p>
 </div></div>
 
 <div class="band" style="padding-top:0"><div class="wrap">
@@ -207,13 +237,52 @@ $("prev").onclick=()=>{day=Math.max(1,day-1);render();};
 $("next").onclick=()=>{day=Math.min(snaps().length,day+1);render();};
 document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowLeft")$("prev").click();if(e.key==="ArrowRight")$("next").click();});
 
+
+const UNIT={coupled:"Coupled",decoupled:"Decoupled",no_fish:"No fish"};
+let bm=0,bc=0;
+const n0=v=>v===null||v===undefined?"—":Math.abs(v)>=100?v.toFixed(0):v.toFixed(1);
+function beTabs(el,items,cur,set){el.innerHTML=items.map((t,i)=>`<button aria-pressed="${i===cur}">${esc(t)}</button>`).join("");[...el.children].forEach((b,i)=>b.onclick=()=>{set(i);beDraw();});}
+function priceText(p,cur,name){
+  if(p.gap)return `<b>${esc(name)} price:</b> gap. ${esc(p.gap)}`;
+  return `<b>${esc(name)} price:</b> ${cur} ${p.low}–${p.high}/kg, confidence ${esc(p.confidence||"not recorded")}, VAT/GST basis ${esc(p.vat_basis)}. ${esc(p.approval||"")}`;
+}
+function rangeSvg(u,p,mx){
+  const W=180,x=v=>4+(W-8)*Math.max(0,v)/mx,c=u.cases,lo=c.low_cost.cost_per_kg_plant,md=c.mid.cost_per_kg_plant,hi=c.high_cost.cost_per_kg_plant;
+  const band=p.gap?"":`<rect class="pb" x="${x(p.low)}" y="3" width="${Math.max(2,x(p.high)-x(p.low))}" height="22" rx="3"/>`;
+  return `<svg class="rng" viewBox="0 0 ${W} 28" role="img" aria-label="cost ${n0(lo)} to ${n0(hi)}${p.gap?"":`, price ${p.low} to ${p.high}`}"><title>Cost per kg ${n0(lo)} / ${n0(md)} / ${n0(hi)}${p.gap?"; price gap":`; price ${p.low}–${p.high}`}</title>${band}<line class="cb" x1="${x(lo)}" y1="14" x2="${x(hi)}" y2="14"/><circle class="cm" cx="${x(md)}" cy="14" r="5"/></svg>`;
+}
+function beDraw(){
+  const B=D.break_even,m=B.markets[bm],c=m.crops[Math.min(bc,m.crops.length-1)],cur=c.currency_code||"";
+  beTabs($("beMarket"),B.markets.map(x=>x.label),bm,i=>{bm=i;});
+  beTabs($("beCrop"),m.crops.map(x=>`${x.crop} + ${x.fish}`),Math.min(bc,m.crops.length-1),i=>{bc=i;});
+  $("bePrices").innerHTML=`<p style="margin:4px 0">${priceText(c.plant_price,cur,c.crop)}</p><p style="margin:4px 0">${priceText(c.fish_price,cur,c.fish)}</p>`;
+  const p=c.plant_price;
+  const mx=Math.max(...c.units.map(u=>u.cases.high_cost.cost_per_kg_plant||0),p.gap?0:p.high)*1.05||1;
+  const le0=v=>v===null||v===undefined?"—":v<=0?"≤ 0":n0(v);
+  const head=`<thead><tr><th>Unit</th><th>Score</th><th>Cost and price, ${cur}/kg plant (0–${n0(mx)})</th><th class="v">Cost per kg<br>low / mid / high</th><th class="v">Margin per kg<br>worst / mid / best</th><th class="v">Break-even ${esc(c.crop)} price, mid<br>alone / fish sold at low · high price</th><th class="v">Break-even ${esc(c.fish)} price, mid<br>at low / high ${esc(c.crop)} price</th></tr></thead>`;
+  const rows=c.units.map(u=>{const k=u.cases,mg=u.margin_per_kg_plant_worst_mid_best,net=k.mid.break_even_plant_price_with_fish_sold,be=k.mid.break_even_fish_price;
+    return `<tr class="be-row"><td><b>${UNIT[u.unit]||u.unit}</b></td><td><span class="sc sc-${u.score}"><i></i>${esc(u.score_label)}</span>${u.unit!=="no_fish"&&!u.fish_sold_in_score?`<br><span class="note">fish not sold: no ${esc(c.fish)} price</span>`:""}</td>
+    <td>${rangeSvg(u,p,mx)}</td>
+    <td class="v">${["low_cost","mid","high_cost"].map(x=>n0(k[x].cost_per_kg_plant)).join(" / ")}</td>
+    <td class="v">${mg.map(n0).join(" / ")}</td>
+    <td class="v">${n0(k.mid.break_even_plant_price)} / ${net&&net.low!==null?`${le0(net.low)} · ${le0(net.high)}`:"—"}</td>
+    <td class="v">${be?`${le0(be.plant_price_low)} / ${le0(be.plant_price_high)}`:"—"}</td></tr>`;}).join("");
+  $("beTable").innerHTML=head+`<tbody>${rows}</tbody>`;
+}
+function beSetup(){
+  const B=D.break_even;if(!B||!B.markets||!B.markets.length)return;
+  $("beBand").hidden=false;
+  $("beLede").textContent="Counted cost per kg of plant against the sale prices in canon, per unit type. Worst = high-cost case at the low prices; best = low-cost case at the high prices. Fish sales count only where canon has an approved fish price.";
+  $("beScope").textContent=`A break-even price of ≤ 0 means the other product alone covers the counted cost. ${B.label} Run file ${B.run_file}.`;
+  beDraw();
+}
 fetch("farm_dashboard.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>{
   D=d;
   const sp=D.save_point;
   $("meta").textContent=`Save point ${sp.label}, commit ${sp.commit}, exported ${D.generated_at_utc.replace("T"," ").replace("Z"," UTC")}.`;
   const b=D.scenarios.findIndex(r=>/basil/.test(r.scenario_id));sc=b<0?0:b;
   day=Math.min(28,snaps().length);
-  key();setup();changes();
+  key();setup();changes();beSetup();
 }).catch(err=>{$("finding").innerHTML=`<span class="err">The data file did not load (${esc(err.message)}). Re-run src/export_dashboard_data.py and publish again.</span>`;});
 }
 </script>

@@ -10,6 +10,8 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Decoupled Loop Check|Decoupled Loop Check]]: the same unit as coupled, decoupled (two loops) and no-fish aquaponics
 - [[Learnings/Growing Methods Compared|Growing Methods Compared]]: aquaponics against hydroponics, decoupled aquaponics, vertical farms, aeroponics, substrate and insect feed, with the verdict for the model
 - [[Learnings/Water Use Compared|Water Use Compared]]: litres of water per kg of crop and fish across field, hydroponic, aquaponic, RAS and pond production, and what causes the loss
+- [[Learnings/Cooling Options Compared|Cooling Options Compared]]: fan-pad, shade, coatings, fogging and tank cooling for warm sites, with cost, power and water
+- [[Learnings/Price Drivers|Price Drivers]]: what sets and changes tilapia, basil and lettuce prices, the price by sales channel, and whether the fish loop pays
 - [[Learnings/Location Factors|Location Factors]]: each site factor (altitude, climate, light, water, power, land, labour, subsidies), the equipment it forces and its cost path, with gaps
 - [[Learnings/Nitrification Model Findings|Nitrification Model Findings]]: the nitrification and nitrate fixes in detail
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
