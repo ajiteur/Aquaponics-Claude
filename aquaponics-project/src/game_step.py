@@ -91,13 +91,41 @@ def check_problems(scenario: dict, snapshot: dict, config: dict) -> list[dict[st
         if not hit:
             continue
         found.append({
-            "rule_id": rule["rule_id"], "title": rule["title"], "severity": rule["severity"],
+            "rule_id": rule["rule_id"], "title": rule["title"], "severity": rule["severity"], "at_risk": rule.get("at_risk"),
             "reading": rule["reading"], "value": value, "unit": reading.get("unit"), "status": reading.get("status"),
             "range": {"low": low if cmp != "above" else None, "high": high if cmp != "below" else None},
             "threshold_basis": basis, "sources": sources,
             "countermeasures": [c for c in rule["countermeasures"] if c.get("species") in (None, *species)],
         })
     return found
+
+
+def prioritise(problems: list[dict], config: dict) -> list[dict]:
+    """Order problems by what is at risk, then by severity, and give each one recommended fix.
+
+    The fix is the first countermeasure with an action that does not undo a fix chosen for a problem
+    above it; a countermeasure that would undo one is listed in held_back. With no such action, the
+    fix is the first countermeasure with no action (advice only)."""
+    pr = config.get("priority") or {}
+    sev, risk = pr.get("severity_order", []), pr.get("at_risk_order", [])
+    rank = lambda p: (risk.index(p.get("at_risk")) if p.get("at_risk") in risk else len(risk),
+                      sev.index(p["severity"]) if p["severity"] in sev else len(sev))
+    chosen: dict[str, tuple[Any, str]] = {}
+    ordered = sorted(problems, key=rank)
+    for n, p in enumerate(ordered, 1):
+        p["priority"], p["fix"], p["held_back"] = n, None, []
+        for c in p["countermeasures"]:
+            act = c.get("action") or {}
+            clash = next((chosen[k][1] for k, v in act.items() if k in chosen and chosen[k][0] != v), None)
+            if clash:
+                p["held_back"].append({"text": c["text"], "conflicts_with": clash})
+            elif act and p["fix"] is None:
+                p["fix"] = c
+        if p["fix"] is None:
+            p["fix"] = next((c for c in p["countermeasures"] if not c.get("action")), None)
+        for k, v in ((p["fix"] or {}).get("action") or {}).items():
+            chosen.setdefault(k, (v, p["rule_id"]))
+    return ordered
 
 
 def apply_actions(scenario: dict, actions: dict | None) -> None:
@@ -118,7 +146,7 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
     apply_actions(scenario, actions)
     simulate_day.step_day(scenario)
     snapshot = fds.build_snapshot(scenario)
-    problems = check_problems(scenario, snapshot, config)
+    problems = prioritise(check_problems(scenario, snapshot, config), config)
     before = set(scenario["game"]["active_problems"])
     scenario["game"]["active_problems"] = [p["rule_id"] for p in problems]
     harvest = (scenario.get("derived") or {}).get("harvest_event_today")

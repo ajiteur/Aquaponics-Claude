@@ -108,6 +108,43 @@ class GameTests(unittest.TestCase):
                     self.assertIn(key, {a["action_id"] for a in self.config["actions"]})
 
 
+class PriorityTests(unittest.TestCase):
+    def setUp(self):
+        self.config = game_step.load_config()
+
+    def problem(self, rule_id, severity, at_risk, *countermeasures):
+        return {"rule_id": rule_id, "severity": severity, "at_risk": at_risk, "countermeasures": list(countermeasures)}
+
+    def test_at_risk_then_severity(self):
+        out = game_step.prioritise([
+            self.problem("crop", "warning", "crop_stress"), self.problem("ph", "warning", "water_chemistry"),
+            self.problem("nh3_warn", "warning", "fish_survival"), self.problem("nh3_high", "high", "fish_survival")],
+            self.config)
+        self.assertEqual([p["rule_id"] for p in out], ["nh3_high", "nh3_warn", "ph", "crop"])
+        self.assertEqual([p["priority"] for p in out], [1, 2, 3, 4])
+
+    def test_lower_problem_cannot_undo_a_higher_fix(self):
+        nh3 = self.problem("nh3_warning", "warning", "fish_survival", {"text": "half", "action": {"feed": 0.5}})
+        short = self.problem("nitrate_short", "info", "crop_stress", {"text": "full", "action": {"feed": 1}},
+                             {"text": "more fish", "basis": "x"})
+        out = game_step.prioritise([short, nh3], self.config)
+        self.assertEqual(out[0]["fix"]["action"], {"feed": 0.5})
+        self.assertEqual(out[1]["held_back"], [{"text": "full", "conflicts_with": "nh3_warning"}])
+        self.assertEqual(out[1]["fix"]["text"], "more fish")
+
+    def test_every_rule_has_an_at_risk_in_the_order(self):
+        for rule in self.config["problems"]:
+            self.assertIn(rule["at_risk"], self.config["priority"]["at_risk_order"], rule["rule_id"])
+
+    def test_play_day_problems_carry_a_fix(self):
+        s = game_step.start("tilapia_lettuce_coupled", self.config)
+        out = game_step.play_day(s, None, self.config)
+        self.assertTrue(out["problems"])
+        for p in out["problems"]:
+            self.assertIn("fix", p)
+            self.assertIn("priority", p)
+
+
 class PackTests(unittest.TestCase):
     def test_pack_holds_every_file_the_engine_reads(self):
         import builtins
