@@ -86,7 +86,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}td{padding:5px 4px;bord
   </div>
   <div class="game">
     <div><div class="yard" id="yard"><canvas id="cv"></canvas><div class="prompt" id="prompt">Walk: arrow keys or tap. Act: E or tap a station.</div></div>
-      <p class="mute" style="margin:8px 0 0">One farm day lasts one minute at 1×. The engine steps the farm at midnight. Water temperature and dissolved oxygen are held at the scenario values.</p></div>
+      <p class="mute" style="margin:8px 0 0">One farm day lasts one minute at 1×. The engine steps the farm at midnight. Water temperature is held at the scenario value. Dissolved oxygen follows the pump and aerator (hourly balance, candidate model).</p></div>
     <div class="note">
       <div class="toast" id="toast" aria-live="polite"></div>
       <div class="tabs" id="tabs"></div>
@@ -188,10 +188,10 @@ function pyCall(code, arg) { py.globals.set("ARG", JSON.stringify(arg ?? null));
 /* ---------- game state ---------- */
 let dismissed = new Set(), day = null, hist = [], pending = {}, problems = [], clockMin = 6 * 60, speed = 1, station = null, tab = "fish_tank", lastT = 0;
 const me = {x: 470, y: 520, tx: null, ty: null}, keys = {};
-const ST = {shed:{x:110,y:90,w:150,h:110,label:"Shed"}, fish_tank:{x:250,y:330,r:95,label:"Fish tank"}, sump:{x:450,y:250,w:110,h:80,label:"Sump and biofilter"}, beds:{x:600,y:120,w:330,h:360,label:"Raft beds"}};
+const ST = {shed:{x:110,y:90,w:150,h:110,label:"Shed"}, fish_tank:{x:250,y:330,r:95,label:"Fish tank"}, sump:{x:450,y:250,w:110,h:80,label:"Sump and biofilter"}, motors:{x:300,y:105,w:110,h:80,label:"Pump and aerator"}, beds:{x:600,y:120,w:330,h:360,label:"Raft beds"}};
 function begin(startId) {
   S = startId; pending = {}; hist = []; problems = []; dismissed = new Set(); clockMin = 6 * 60; tab = "fish_tank";
-  pyCall("json.dumps(None)\nS = game_step.start(json.loads(ARG), CFG)\njson.dumps(None)", startId);
+  pyCall("json.dumps(None)\nA = json.loads(ARG)\nS = game_step.start(A[0], CFG, A[1])\njson.dumps(None)", [startId, pick.site]);
   stepDay();
   $("startView").classList.add("hidden"); $("gameView").classList.remove("hidden");
   $("cv").focus?.();
@@ -232,9 +232,10 @@ const VIEWS = {
   fish_tank: ["Fish tank", [["fish","count"],["fish","average_weight_g"],["fish","total_biomass_kg"],["fish","daily_feed_kg"],["fish","daily_biomass_gain_kg"],["fish","temperature_factor"],["fish","ammonia_factor"],["water","water_temperature_c"],["water","dissolved_oxygen_mg_L"]]],
   sump: ["Sump and biofilter", [["water","pH"],["water","alkalinity_mg_L_as_CaCO3"],["water","tan_mg_L"],["water","unionized_nh3_mg_L"],["water","nitrate_mg_L"],["water","nitrite_mg_L"],["water","base_dose_g_total"],["water","water_makeup_l"]]],
   beds: ["Raft beds", [["plants","plant_count"],["plants","days_since_transplant"],["plants","harvestable_cut_mass_g_per_plant"],["plants","plant_growth_score"],["plants","nitrate_availability_score"],["plants","light_factor"],["site","air_temperature_c"]]],
+  motors: ["Pump and aerator", [["water","dissolved_oxygen_mg_L"],["water","dissolved_oxygen_min_mg_L"],["water","dissolved_oxygen_min_high_demand_mg_L"],["water","hours_below_fish_do_floor"],["equipment","pump_on_hours"],["equipment","aerator_on_hours"],["equipment","pump_kwh"],["equipment","aerator_kwh"]]],
   shed: ["Shed", [["equipment","daily_energy_kwh"],["money","daily_operating_cost"]]],
 };
-const SPARK = {fish_tank:["fish","average_weight_g"], sump:["water","pH"], beds:["plants","harvestable_cut_mass_g_per_plant"], shed:["water","unionized_nh3_mg_L"]};
+const SPARK = {motors:["water","dissolved_oxygen_min_mg_L"], fish_tank:["fish","average_weight_g"], sump:["water","pH"], beds:["plants","harvestable_cut_mass_g_per_plant"], shed:["water","unionized_nh3_mg_L"]};
 function reading(l, k, d = day) { return d?.snapshot?.layers?.[l]?.[k]; }
 function fmtVal(v) { if (v && typeof v === "object") return Object.entries(v).map(([k, x]) => `${esc(k)} ${num(x, 1)}`).join(", ") || "none"; return typeof v === "number" ? num(v, 3) : esc(v); }
 function spark(l, k) {
@@ -243,6 +244,17 @@ function spark(l, k) {
   const lo = Math.min(...vals), hi = Math.max(...vals), sp = hi - lo || 1, W = 300, H = 46;
   const pts = vals.map((v, i) => `${(i / (vals.length - 1) * W).toFixed(1)},${(H - 4 - (v - lo) / sp * (H - 8)).toFixed(1)}`).join(" ");
   return `<div class="mute">${esc(k)} over ${vals.length} days (${num(lo, 3)} to ${num(hi, 3)})</div><svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--water)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function motorsHtml() {
+  const m = day?.motors, hd = day?.snapshot?.hourly?.dissolved_oxygen_mg_L;
+  if (!m) return `<p class="mute">No pump and aerator model in this start.</p>`;
+  const z = m.sizing, row = (k, p) => `${esc(k)}: ${p.units} × ${esc(p.name)} (${num(p.rated_w_per_unit, 0)} W rated)`;
+  let svg = "";
+  if (hd?.length === 24) {
+    const hi = Math.max(8, ...hd), Wd = 300, Hd = 70, y = v => (Hd - 4 - v / hi * (Hd - 8)).toFixed(1), x = i => (i / 23 * Wd).toFixed(1);
+    svg = `<div class="mute">DO by hour today (mg/L, 0 to ${num(hi, 1)}); dashed line: fish minimum 5.0</div><svg class="spark" viewBox="0 0 ${Wd} ${Hd}" preserveAspectRatio="none"><line x1="0" x2="${Wd}" y1="${y(5)}" y2="${y(5)}" stroke="var(--warn, #c0392b)" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/><polyline points="${hd.map((v, i) => `${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="var(--water)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`;
+  }
+  return `${svg}<p class="mute">${row("Pump", z.pump.part)}, for ${num(z.pump.required_flow_lph, 0)} L/h (tank turnover ${num(z.pump.turnover_time_h, 1)} h). ${row("Aerator", z.aerator.part)}, for a peak ${num(z.aerator.design_o2_kg_h * 1000, 1)} g O2/h. Rated watts, not measured; pump flow not derated for head.</p>`;
 }
 function actionsHtml(id) {
   const set = day?.settings || {};
@@ -270,6 +282,7 @@ function renderPanel() {
     ${spark(sp[0], sp[1])}
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
       <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
+    ${tab === "motors" ? motorsHtml() : ""}
     ${actionsHtml(tab)}`;
 }
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; renderPanel(); } });
@@ -302,6 +315,11 @@ function draw(t) {
   ctx.fillStyle = "#c9a675"; ctx.fillRect(0, 520, W, 30); ctx.fillRect(440, 0, 30, H);
   const sh = ST.shed; shade(sh.x, sh.y, sh.w, sh.h, "#a5683c", "#7a4524"); ctx.fillStyle = "#5a3418"; ctx.fillRect(sh.x + 60, sh.y + 70, 30, 40);
   const sp = ST.sump; shade(sp.x, sp.y, sp.w, sp.h, "#7e8c95", "#5d6a72"); ctx.fillStyle = "#2f8f9d"; ctx.fillRect(sp.x + 10, sp.y + 18, sp.w - 20, sp.h - 28);
+  const mo = ST.motors; shade(mo.x, mo.y, mo.w, mo.h, "#9aa5ab", "#6f7b82");
+  const hrNow = clockMin / 60, set = day?.settings || {}, night = hrNow >= 20 || hrNow < 6;
+  const aerOn = set.aerator_mode === "continuous" || (set.aerator_mode === "off_at_night" && !night) || (set.aerator_mode === "do_band" && (t / 1000) % 24 < (day?.motors?.mid?.aerator_on_hours || 0));
+  ctx.save(); ctx.translate(mo.x + 35, mo.y + 45); if (aerOn) ctx.rotate(t / 120); ctx.fillStyle = "#37474f"; for (let k = 0; k < 4; k++) { ctx.rotate(Math.PI / 2); ctx.fillRect(-3, 0, 6, 22); } ctx.restore();
+  ctx.fillStyle = set.pump_mode === "off_at_night" && night ? "#7f8c8d" : "#2f8f9d"; ctx.fillRect(mo.x + 70, mo.y + 25, 28, 40);
   const b = ST.beds; shade(b.x, b.y, b.w, b.h, "#8a5a35", "#6b4426");
   const fish = day?.snapshot?.layers?.fish || {}, plants = day?.snapshot?.layers?.plants || {};
   const nP = Math.min(plants.plant_count?.value || 0, 66), mass = plants.harvestable_cut_mass_g_per_plant?.value || 0;
@@ -312,6 +330,7 @@ function draw(t) {
   ctx.fillStyle = "#cfd8dc"; ctx.beginPath(); ctx.arc(ft.x, ft.y, ft.r, 0, 7); ctx.fill(); ctx.fillStyle = "#2f8f9d"; ctx.beginPath(); ctx.arc(ft.x, ft.y, ft.r - 10, 0, 7); ctx.fill();
   const nF = Math.min(fish.count?.value || 0, 36), w = fish.average_weight_g?.value || 50, fl = 5 + Math.min(14, Math.sqrt(w) / 2);
   for (let i = 0; i < nF; i++) { const a = t / 1600 * (1 + (i % 5) / 7) + i * 2.1, rr = 18 + (i * 23) % (ft.r - 30); const x = ft.x + Math.cos(a) * rr, y = ft.y + Math.sin(a) * rr; ctx.save(); ctx.translate(x, y); ctx.rotate(a + Math.PI / 2); ctx.fillStyle = "#d9d2b8"; ctx.beginPath(); ctx.ellipse(0, 0, fl / 2.4, fl, 0, 0, 7); ctx.fill(); ctx.restore(); }
+  if (aerOn) { ctx.fillStyle = "rgba(255,255,255,.75)"; for (let k = 0; k < 6; k++) { const by = ft0y(t, k); ctx.beginPath(); ctx.arc(ST.fish_tank.x - 40 + k * 16, by, 3, 0, 7); ctx.fill(); } }
   ctx.font = "700 16px 'Baloo 2', sans-serif"; ctx.textAlign = "center"; ctx.fillStyle = "#14200f";
   for (const s of Object.values(ST)) { const lx = s.r ? s.x : s.x + s.w / 2, ly = s.r ? s.y + s.r + 22 : s.y + s.h + 22; ctx.fillStyle = "rgba(255,253,245,.9)"; const tw = ctx.measureText(s.label).width + 14; ctx.fillRect(lx - tw / 2, ly - 15, tw, 21); ctx.fillStyle = "#14200f"; ctx.fillText(s.label, lx, ly); }
   ctx.fillStyle = "rgba(0,0,0,.25)"; ctx.beginPath(); ctx.ellipse(me.x + 3, me.y + 14, 13, 6, 0, 0, 7); ctx.fill();
@@ -319,6 +338,7 @@ function draw(t) {
   const hr = clockMin / 60, dark = hr < 5 || hr > 21 ? .55 : hr < 7 ? .55 * (7 - hr) / 2 : hr > 19 ? .55 * (hr - 19) / 2 : 0;
   if (dark > 0) { ctx.fillStyle = `rgba(12,20,48,${dark})`; ctx.fillRect(0, 0, W, H); for (const s of [ST.shed, ST.sump]) { const g = ctx.createRadialGradient(s.x + s.w / 2, s.y + s.h / 2, 5, s.x + s.w / 2, s.y + s.h / 2, 120); g.addColorStop(0, `rgba(255,211,107,${dark * .6})`); g.addColorStop(1, "rgba(255,211,107,0)"); ctx.fillStyle = g; ctx.fillRect(s.x - 120, s.y - 120, s.w + 240, s.h + 240); } }
 }
+function ft0y(t, k) { const ft = ST.fish_tank; return ft.y + ft.r - 25 - ((t / 15 + k * 37) % (ft.r * 1.4)); }
 function loop(t) {
   const dt = Math.min(.1, (t - lastT) / 1000 || 0); lastT = t;
   if (!$("gameView").classList.contains("hidden") && day) {
