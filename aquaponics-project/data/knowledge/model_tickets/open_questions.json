@@ -274,6 +274,7 @@
       "why_unresolved": "Ajit has no live Bangalore price (2026-12-02). No official farm-gate series was found for Karnataka tilapia or for Dutch tilapia.",
       "evidence_still_needed": "Karnataka: a state fisheries department or NFDB market price report, an FFDA or KVAFSU rate list, or two buyer quotes for 0.5 kg live tilapia. Netherlands: a buyer quote or a Dutch market report for whole fresh tilapia.",
       "source_section": "Cost levers toward break-even, 2026-12-02 (runs/levers_basil_karnataka.json, levers_basil_nl.json)",
+      "progress_2026_12_04": "Price drivers research (Batch 034, candidates): India bulk farm-gate Rs 60-154/kg and live direct sale Rs 194-250/kg (PRC_0001, PRC_0002, PRC_0005); the price depends on channel, live vs chilled (+26%) and size. Netherlands: still no whole-fish price; import floor EUR 3.10-3.45/kg frozen (PRC_0009) and retail fillet EUR 19-25/kg (PRC_0011). NFDB weekly price PDFs could not be read from the cloud environment. Report: data/sources/research_reports/markdown/Crop and fish price drivers.md.",
       "priority": "high",
       "status": "open"
     }

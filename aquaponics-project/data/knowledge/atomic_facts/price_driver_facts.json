@@ -1,0 +1,1394 @@
+{
+  "description": "Market price and price-driver facts (2026-12-04, price drivers research for tilapia, basil and lettuce). All candidates in Approval Batch 034. Research report: data/sources/research_reports/markdown/Crop and fish price drivers.md.",
+  "facts": [
+    {
+      "fact_id": "PRC_0001",
+      "statement": "A 2022 Business Standard report, citing a CII-WorldFish tilapia study and Aquaconnect research, gives Indian tilapia a cost of production of Rs 40-65 per kg, a farm-gate price of around Rs 60-90 per kg depending on size, and a market price of Rs 80-150 per kg; it states that only 20% of tilapia weigh over 1 kg.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India (national)",
+        "year": "2022",
+        "channel": "farm-gate and market",
+        "product_form": "whole fish, form not stated"
+      },
+      "source_metadata": {
+        "source_id": "business_standard_2022_tilapia_india",
+        "source_type": "news_citing_industry_report",
+        "source_tier": "tier_2",
+        "citation": "Mukherjee S. 2022. Is tilapia the next big idea for boosting India's aquaculture sector? Business Standard, 5 Dec 2022 (citing CII-WorldFish and Aquaconnect).",
+        "url": "https://www.business-standard.com/article/economy-policy/is-tilapia-the-next-big-idea-for-boosting-india-s-aquaculture-sector-122120500157_1.html"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Industry-body study (Tier 2) read through a news report; the underlying report was not read.",
+        "confidence_reason": "National band, no state, no live or dressed split. Other sources give higher prices in Maharashtra and Kerala (PRC_0002, PRC_0005), so the band looks like a bulk pond-trader price.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "business_standard_2022_tilapia_india",
+            "nair_2024_ijf_live_fish_kerala",
+            "bridge_chronicle_2020_gift_pune"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "news summary of an industry report"
+          },
+          {
+            "reason": "imprecision",
+            "note": "national band, size not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "location": "India"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0002",
+      "statement": "In a survey of 180 aquaculture farmers in six Kerala districts (Indian J. Fish. 71(3), 2024), GIFT tilapia realised an average of Rs 153.81 per kg sold chilled and Rs 193.52 per kg sold live, a 25.82% premium for live fish; across the species surveyed the live premium was about 26-33%.",
+      "domain": "market_prices",
+      "type": "survey",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Kerala, India",
+        "year": "survey year not stated (paper received 2023)",
+        "channel": "farmer price realisation",
+        "product_form": "whole, chilled vs live"
+      },
+      "source_metadata": {
+        "source_id": "nair_2024_ijf_live_fish_kerala",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nair VR, Dona P, Parvathy U, Jithin TJ, Binsi PK 2024. Exploring the prospects, challenges and need assessment of live fish marketing from aquaculture farms in Kerala. Indian Journal of Fisheries 71(3):96-101, DOI 10.21077/ijf.2024.71.3.142597-11, Table 2.",
+        "url": "https://epubs.icar.org.in/index.php/IJF/article/download/142597/56044/467075"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed ICAR journal (Tier 1); full text read.",
+        "confidence_reason": "Large farmer sample, but survey year and fish size are not stated, and it is not said whether the prices are farm-gate or retail. Kerala prices are known to be high for India.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nair_2024_ijf_live_fish_kerala",
+            "bridge_chronicle_2020_gift_pune",
+            "indiamart_red_tilapia_bengaluru"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Kerala, price level (farm-gate or retail) not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus (GIFT)",
+        "location": "Kerala, India"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0003",
+      "statement": "The same Kerala survey names the drivers of live-fish prices: consumers perceive chilled fish as inferior (52.6% of farmers said buyers asked for live fish), mortality in live transport lowers the price, selling small lots to retailers added up to 20% income, and the chance of a sale falls as distance to market rises.",
+      "domain": "market_prices",
+      "type": "survey",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Kerala, India",
+        "channel": "live fish marketing from farms"
+      },
+      "source_metadata": {
+        "source_id": "nair_2024_ijf_live_fish_kerala",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Nair et al. 2024, Indian Journal of Fisheries 71(3):96-101 (results and discussion).",
+        "url": "https://epubs.icar.org.in/index.php/IJF/article/download/142597/56044/467075"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed ICAR journal (Tier 1); full text read.",
+        "confidence_reason": "Survey results from one state; the distance effect is cited from Onoja et al. 2013, not measured here.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nair_2024_ijf_live_fish_kerala"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one state, mixed species"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0004",
+      "statement": "A Telangana tilapia and carp farmer (Khammam district) told a 2024 feature article that carps fetch Rs 80-100 per kg while tilapias fetch around Rs 10-20 per kg, with the same feed cost, because consumers have developed an aversion to tilapia after decades of Mozambique tilapia; he said there are no buyers even for GIFT.",
+      "domain": "market_prices",
+      "type": "anecdote",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Telangana, India",
+        "year": "2024",
+        "channel": "farm sale",
+        "product_form": "not stated"
+      },
+      "source_metadata": {
+        "source_id": "gfm_2024_tilapia_india",
+        "source_type": "feature_article",
+        "source_tier": "tier_3",
+        "citation": "Bhattacharjee P. 2024. The rise and fall of India's Tilapia dream. Good Food Movement (Akshayakalpa), 16 July 2024.",
+        "url": "https://gfm.akshayakalpa.org/read/feature-article/the-rise-and-fall-of-indias-tilapia-dream"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "One farmer quoted in a feature article (Tier 3, anecdote).",
+        "confidence_reason": "Single anecdote; the Rs 10-20 figure is far below every other Indian source and may be a margin or a local glut price. Kept because it names a real driver: consumer aversion.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "gfm_2024_tilapia_india",
+            "business_standard_2022_tilapia_india",
+            "nair_2024_ijf_live_fish_kerala"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "one interviewed farmer"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "far below other sources"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0005",
+      "statement": "GIFT tilapia farmers near Pune told a 2020 news report that their fish (average 500 g) fetch Rs 150 per kg wholesale and up to Rs 250 per kg sold retail.",
+      "domain": "market_prices",
+      "type": "anecdote",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Pune district, Maharashtra, India",
+        "year": "2020",
+        "channel": "wholesale vs farmer retail",
+        "product_form": "whole, 500 g"
+      },
+      "source_metadata": {
+        "source_id": "bridge_chronicle_2020_gift_pune",
+        "source_type": "news",
+        "source_tier": "tier_3",
+        "citation": "Srivastava A. 2020. 'GIFT' is fetching more profits for Maharashtra farmers. The Bridge Chronicle, 30 Jan 2020.",
+        "url": "https://www.thebridgechronicle.com/pune/%E2%80%98gift%E2%80%99-fetching-more-profits-maharashtra-farmers-45811"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Farmer quotes in a news report (Tier 3).",
+        "confidence_reason": "One farmer's figures; the same article's per-acre revenue implies about Rs 100/kg. Retail is about 1.7 times wholesale, which agrees with the channel gap in other sources.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "bridge_chronicle_2020_gift_pune",
+            "nair_2024_ijf_live_fish_kerala"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "farmer self-report"
+          },
+          {
+            "reason": "imprecision",
+            "note": "2020 prices"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus (GIFT)",
+        "location": "Maharashtra, India"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0006",
+      "statement": "A February 2021 trade news item reported that tilapia in Kerala fell from Rs 250 per kg to Rs 110-140 per kg, and blamed cheap fish brought in from other states, mainly Andhra Pradesh.",
+      "domain": "market_prices",
+      "type": "market_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Kerala, India",
+        "year": "2021",
+        "channel": "not stated"
+      },
+      "source_metadata": {
+        "source_id": "agronfood_2021_cheap_imports_kerala",
+        "source_type": "trade_news",
+        "source_tier": "tier_3",
+        "citation": "Agro & Food Processing, 'Domestic Fish Farmers take hit by cheap imports', 27 Feb 2021.",
+        "url": "https://agronfoodprocessing.com/domestic-fish-farmers-take-hit-by-cheap-imports/"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade news (Tier 3); the price sentence was read verbatim, the cause partly from a page summary.",
+        "confidence_reason": "One report; channel and live or dead not stated. The direction (inter-state supply lowers local prices) agrees with the Kerala consumer preference for local fish in PRC_0008.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "agronfood_2021_cheap_imports_kerala"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "farmer federation view"
+          },
+          {
+            "reason": "imprecision",
+            "note": "channel not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0007",
+      "statement": "Fish demand and prices in Indian markets fall in religious months when many households avoid meat: in Chennai, fish prices fell 20-30% at the start of Purattasi (September 2025), and in Paradip, Odisha, about half of the fish stalls closed during Shravan (August 2025).",
+      "domain": "market_prices",
+      "type": "market_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Tamil Nadu and Odisha, India",
+        "year": "2025",
+        "channel": "wholesale and retail fish markets",
+        "product_form": "mostly marine fish"
+      },
+      "source_metadata": {
+        "source_id": "dtnext_2025_purattasi_kasimedu",
+        "source_type": "news",
+        "source_tier": "tier_3",
+        "citation": "DT Next, 'Dip in demand during Purattasi pulls down fish prices by 30%', 21 Sep 2025; Orissa Post, 'Fish business faces slump in holy month of Shravan', 5 Aug 2025.",
+        "url": "https://www.dtnext.in/amp/story/news/chennai/fish-prices-fall-in-kasimedu-as-purattasi-month-begins-847236"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Local news (Tier 3), two independent reports in two states.",
+        "confidence_reason": "Direction is consistent across two states; the size is one market on one day and mostly marine fish, not tilapia.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "dtnext_2025_purattasi_kasimedu",
+            "orissapost_2025_shravan"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "marine fish, not tilapia"
+          },
+          {
+            "reason": "imprecision",
+            "note": "single-day observation"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0008",
+      "statement": "During Kerala's 2025 monsoon trawling ban, sea fish became scarce and sales of farmed tilapia and other freshwater fish rose; consumers preferred locally farmed fish over fish trucked in from other states, but farmers said the lack of a marketing network was their biggest problem.",
+      "domain": "market_prices",
+      "type": "market_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Kottayam, Kerala, India",
+        "year": "2025",
+        "season": "monsoon trawling ban (June-July)"
+      },
+      "source_metadata": {
+        "source_id": "onmanorama_2025_trawling_ban",
+        "source_type": "news",
+        "source_tier": "tier_3",
+        "citation": "Onmanorama, 'Trawling ban boosts demand for freshwater fish in Kerala, but farmers struggle to find market', 17 Jul 2025.",
+        "url": "https://www.onmanorama.com/news/kerala/2025/07/17/local-fish-farms-thrive-trawling-ban.amp.html"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Regional news (Tier 3), no prices.",
+        "confidence_reason": "Qualitative; agrees with the 2024 Kerala survey on preference for fresh local fish (PRC_0003).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "onmanorama_2025_trawling_ban",
+            "nair_2024_ijf_live_fish_kerala"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "no price numbers"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0009",
+      "statement": "The FAO GLOBEFISH European Fish Price Report for May 2026 lists frozen Nile tilapia from China (CFR Spain, 20% glaze) at EUR 3.10 per kg gutted and scale-less (200-500 g fish), EUR 3.45 per kg for fish over 800 g, and EUR 4.35-4.75 per kg for skinless fillets (70-200 g).",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "EU import (Spain, CFR)",
+        "year": "2026 (May)",
+        "channel": "import, cost and freight",
+        "product_form": "frozen, gutted or fillet"
+      },
+      "source_metadata": {
+        "source_id": "fao_globefish_epr_2026_05",
+        "source_type": "international_agency_report",
+        "source_tier": "tier_1",
+        "citation": "FAO GLOBEFISH, European Fish Price Report 05/2026, Nile tilapia table.",
+        "url": "https://ceipa.com.ec/wp-content/uploads/2026/06/cd9941en-1-comprimido.pdf"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO price report (Tier 1), read from a third-party copy; the tilapia rows came from a page summary of the second half of the PDF.",
+        "confidence_reason": "Official series, but the rows were not read verbatim and the >800 g product form is inferred. Order of magnitude agrees with CBI's 2017 EU import price of EUR 2.66/kg for frozen fillets (PRC_0010).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_globefish_epr_2026_05",
+            "cbi_2018_tilapia_europe"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Spain CFR, frozen import, not fresh Dutch fish"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "location": "EU (Spain import)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0010",
+      "statement": "CBI's 2018 tilapia market study says pangasius is tilapia's main competitor in Europe and competition is mainly on price; EU frozen tilapia fillet imports averaged EUR 2.66 per kg in 2017; ASC certification is already a buyer requirement for large retail and food service in the Netherlands and Germany; and whole tilapia is bought mainly by African ethnic minorities.",
+      "domain": "market_prices",
+      "type": "market_study",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "EU, Netherlands, Germany",
+        "year": "2013-2018"
+      },
+      "source_metadata": {
+        "source_id": "cbi_2018_tilapia_europe",
+        "source_type": "government_market_study",
+        "source_tier": "tier_1",
+        "citation": "CBI (Netherlands Enterprise Agency programme), Exporting tilapia to Europe, last updated 25 Sep 2018.",
+        "url": "https://www.cbi.eu/market-information/fish-seafood/tilapia"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Government-backed market study (Tier 1); full text read.",
+        "confidence_reason": "Data are 2013-2017, so prices are old; the market structure (pangasius competition, ASC demand, ethnic market for whole fish) is unlikely to have reversed.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "cbi_2018_tilapia_europe",
+            "gsa_2014_tilapia_eu_trade",
+            "fao_globefish_epr_2026_05"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "old data"
+          },
+          {
+            "reason": "imprecision",
+            "note": "EU averages"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0011",
+      "statement": "Dutch retail prices for tilapia fillet read in December 2026 were EUR 19.19 per kg (Jumbo, thawed, ASC, farmed in Indonesia, listed as no longer sold), EUR 21.90 per kg (Bal Vismeesters, chilled, farmed in China) and EUR 25.00 per kg incl. VAT (Vishandel Wennekes, fresh portions, 'Tilapia uit Twente').",
+      "domain": "market_prices",
+      "type": "market_price_listing",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Netherlands",
+        "year": "2025-2026",
+        "channel": "retail",
+        "product_form": "fillet, fresh or thawed"
+      },
+      "source_metadata": {
+        "source_id": "nl_retail_tilapia_fillet_2026",
+        "source_type": "retail_listing",
+        "source_tier": "tier_3",
+        "citation": "Jumbo product 187340STK; balvismeesters.nl product 'tilapia'; vishandelwennekes.nl 'Tilapiafilet vers porties' (read 2026-12-04).",
+        "url": "https://www.vishandelwennekes.nl/particulieren-markt-en-winkel/assortiment/vis-vers-en-diepvries/tilapia/verse-vis/tilapiafilet-vers-porties"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Retail listings (Tier 3), undated except one page change date.",
+        "confidence_reason": "Three sellers within 1.3x. Fillet is only part of the fish, so a whole-fish farm-gate price cannot be read from these without a sourced fillet yield.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nl_retail_tilapia_fillet_2026",
+            "cbi_2018_tilapia_europe"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "retail fillet, not grower whole fish"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "location": "Netherlands"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0012",
+      "statement": "A Vietnamese seafood trade site reports that tilapia farm-gate prices in Tra Vinh Province rose from 15,000 to 36,000 VND per kg (about USD 0.60 to 1.45) in 2025, driven mainly by new export demand from the US market.",
+      "domain": "market_prices",
+      "type": "market_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Vietnam",
+        "year": "2025",
+        "channel": "farm-gate"
+      },
+      "source_metadata": {
+        "source_id": "vnseafoodinsider_2025_tilapia",
+        "source_type": "trade_website",
+        "source_tier": "tier_3",
+        "citation": "VN Seafood Insider, 'Vietnam Tilapia Farming: How Farm-Gate Prices Doubled in 2025', 18 Jul 2025.",
+        "url": "https://vnseafoodinsider.com/vietnam-tilapia-farming-2025/"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Seller-side trade website (Tier 3).",
+        "confidence_reason": "One source with a selling interest; kept only as an example of export demand moving farm-gate prices.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "vnseafoodinsider_2025_tilapia"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "seller-side source"
+          },
+          {
+            "reason": "indirectness",
+            "note": "Vietnam"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0013",
+      "statement": "In Guangdong, China (2024), processing plants cut the price for 0.5-0.6 kg tilapia from CNY 8.6 to 7.2 per kg after factory orders fell, while wet markets paid CNY 10.6 per kg only for fish over 0.7 kg; buyers required 0.75 kg fish with at least 30% over 1 kg, so farmers held fish longer and FCR rose from about 1.1 to 1.3-1.4.",
+      "domain": "market_prices",
+      "type": "market_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Guangdong, China",
+        "year": "2024",
+        "channel": "processing plant vs wet market",
+        "product_form": "whole live fish by size grade"
+      },
+      "source_metadata": {
+        "source_id": "aquaasiapac_2025_tilapia_china",
+        "source_type": "trade_magazine",
+        "source_tier": "tier_2",
+        "citation": "Aqua Culture Asia Pacific, 'Tilapia in China: easy to farm but harder to sell', published online 8 Feb 2025 (print Jul/Aug 2024).",
+        "url": "https://aquaasiapac.com/2025/02/08/tilapia-in-china-easy-to-farm-but-harder-to-sell/"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade magazine (Tier 2), field reporting with prices.",
+        "confidence_reason": "One report; shows size grade and channel as price drivers, which agrees with the Business Standard note that farm-gate price depends on size (PRC_0001).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "aquaasiapac_2025_tilapia_china",
+            "business_standard_2022_tilapia_india"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "China"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0014",
+      "statement": "The European Commission states that EU rules do not allow hydroponically grown plants to be marketed as organic, except plants that grow naturally in water, because organic production requires plants grown in soil, and that this also applies to plants grown in an aquaponics system.",
+      "domain": "market_prices",
+      "type": "regulation",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "European Union",
+        "regulation": "Regulation (EU) 2018/848"
+      },
+      "source_metadata": {
+        "source_id": "ec_organic_production_hydroponics",
+        "source_type": "government_website",
+        "source_tier": "tier_1",
+        "citation": "European Commission, Organic production and products, section 'Hydroponics and Aquaponics' (read 2026-12-04).",
+        "url": "https://agriculture.ec.europa.eu/farming/organic-farming/organic-production-and-products_en"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "European Commission page (Tier 1).",
+        "confidence_reason": "Agrees with the Fruscella et al. 2021 review (Reviews in Aquaculture), which also names the organic ban on recirculating aquaculture. The article number of the soil rule was not read.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ec_organic_production_hydroponics",
+            "fruscella_2021_organic_aquaponics_eu"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "basil",
+          "lettuce"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "location": "European Union"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0015",
+      "statement": "In a UK survey of 588 consumers (Feb-Apr 2022), over 43% were willing to pay a premium for aquaponic produce, valued on average at a 23% price increase over conventional alternatives, in line with organic premiums and independent of prior familiarity with aquaponics.",
+      "domain": "market_prices",
+      "type": "survey",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "United Kingdom",
+        "year": "2022",
+        "method": "stated-preference survey, convenience sample"
+      },
+      "source_metadata": {
+        "source_id": "davis_2024_aquacult_int_wtp_uk",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Davis et al. 2024. Bridging the gap: exploring consumer knowledge, perceptions, and willingness to pay for aquaponics products across the UK. Aquaculture International 33:30, DOI 10.1007/s10499-024-01680-4.",
+        "url": "https://link.springer.com/article/10.1007/s10499-024-01680-4"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1); abstract read verbatim, product split from a summary.",
+        "confidence_reason": "Stated, not revealed, willingness to pay, with a convenience sample; the direction agrees with a Kenyan buyer study (10-25% more).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "davis_2024_aquacult_int_wtp_uk",
+            "vangorcum_2019_aquacult_int_kenya"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "stated preference, convenience sample"
+          },
+          {
+            "reason": "indirectness",
+            "note": "UK consumers"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0016",
+      "statement": "In 2017 interviews with 14 Nairobi restaurants, hotels and retailers, 70% said they would pay more for aquaponic vegetables, mostly 10-25% more, and none would pay less; none knew the concept beforehand, and the buyers did not pay clearly higher prices for organic vegetables.",
+      "domain": "market_prices",
+      "type": "survey",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Nairobi, Kenya",
+        "year": "2017",
+        "channel": "HoReCa and retail buyers"
+      },
+      "source_metadata": {
+        "source_id": "vangorcum_2019_aquacult_int_kenya",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "van Gorcum B, Goddek S, Keesman KJ 2019. Gaining market insights for aquaponically produced vegetables in Kenya. Aquaculture International 27(5):1231-1237, DOI 10.1007/s10499-019-00379-1.",
+        "url": "https://link.springer.com/article/10.1007/s10499-019-00379-1"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed short communication (Tier 1); full text read.",
+        "confidence_reason": "Very small sample, and the definition read to buyers called aquaponic products 'sustainable, local and organic', which may inflate the answers.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "vangorcum_2019_aquacult_int_kenya",
+            "davis_2024_aquacult_int_wtp_uk"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "n = 14"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "leading definition"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0017",
+      "statement": "The French wholesale market news service (RNM, FranceAgriMer) reported September 2025 average wholesaler prices at Rungis, excl. VAT, of EUR 5.00 per 10 bunches of French basil, EUR 9.38 per carton of 12 heads of French category I lettuce (butterhead, batavia, oak leaf), and EUR 9.11 per carton of 10 Dutch iceberg lettuces (EUR 7.83 for Spanish).",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Rungis, France",
+        "year": "2025 (September average)",
+        "channel": "wholesaler selling price",
+        "product_form": "basil bunch, lettuce head"
+      },
+      "source_metadata": {
+        "source_id": "rnm_rungis_2025_09_grossistes",
+        "source_type": "official_market_price_series",
+        "source_tier": "tier_1",
+        "citation": "RNM / FranceAgriMer, MIN de Rungis fruits et légumes, cours grossistes, septembre 2025 (copy on mapa.aji-france.com).",
+        "url": "https://mapa.aji-france.com/mapa/mapa/file/amendment/14326/MIN%20de%20Rungis%20_%20fruits%20et%20l%C3%A9gumes%20-%20RNM%20-%20sept25%20-%20cours%20Grossistes.pdf"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "Official market news series (Tier 1); rows read verbatim.",
+        "confidence_reason": "One month, one market. Bunch weight is not stated, so a basil price per kg cannot be derived. Lettuce at EUR 0.78-0.91 per head is above the Flemish producer auction range EUR 0.19-0.72 (UE_0008), as expected for a wholesaler price.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "rnm_rungis_2025_09_grossistes",
+            "vbt_landbouwcijfers_vlaanderen_weekly_prices"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "basil",
+          "lettuce"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "French wholesale market, not Dutch grower price"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "location": "France"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0018",
+      "statement": "Trade reports say European winter basil depends on air-freighted imports from East Africa (Kenya supplied about 80% of European basil in 2023), so airfreight, fuel, handling and storage costs drive winter prices; in March 2026 a regional war cut Kenya-Europe cargo capacity by nearly 50% and rain cut Kenyan basil supply by over 30%, leaving supply well under half of normal.",
+      "domain": "market_prices",
+      "type": "market_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Europe (incl. Netherlands)",
+        "year": "2023-2026",
+        "season": "winter (about October-April)"
+      },
+      "source_metadata": {
+        "source_id": "freshplaza_basil_supply_2023_2026",
+        "source_type": "trade_news",
+        "source_tier": "tier_3",
+        "citation": "FreshPlaza: 'Kenya is currently the leading supplier of basil to Europe' (14 Jul 2023); 'War, rain and flight cancellations disrupt basil supply to Europe' (12 Mar 2026); 'European winter herb supply shifts towards imports as costs rise' (29 Oct 2026).",
+        "url": "https://www.freshplaza.com/north-america/article/9819156/war-rain-and-flight-cancellations-disrupt-basil-supply-to-europe/"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade news quoting importers (Tier 3), three articles over three years.",
+        "confidence_reason": "Consistent across three articles and with CBI on the summer peak of local supply (UE_0007); no prices given.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "freshplaza_basil_supply_2023_2026",
+            "cbi_2024_fresh_culinary_herbs"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "no price numbers"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0019",
+      "statement": "Bengaluru B2B listings read in December 2026 priced iceberg lettuce at Rs 25-81 per kg (19 sellers, median Rs 65, page updated September 2026) and lettuce of all types at Rs 25-180 per kg (22 sellers, median about Rs 80, October 2026), with hydroponic and aquaponic sellers at Rs 80-180; a HoReCa delivery platform (Hyperpure) listed lettuce at Rs 95-234 per kg (16 items, median Rs 168).",
+      "domain": "market_prices",
+      "type": "market_price_listing",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Bengaluru, Karnataka, India",
+        "year": "2026",
+        "channel": "B2B directory vs HoReCa platform",
+        "product_form": "whole heads"
+      },
+      "source_metadata": {
+        "source_id": "indiamart_hyperpure_lettuce_bengaluru_2026",
+        "source_type": "b2b_listing",
+        "source_tier": "tier_3",
+        "citation": "IndiaMART Bengaluru 'lettuce iceberg' and 'lettuce' city pages; Hyperpure lettuce search (read 2026-12-04).",
+        "url": "https://dir.indiamart.com/bengaluru/lettuce-iceberg.html"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Asking prices on B2B directories (Tier 3).",
+        "confidence_reason": "Many sellers with a stable median; prices are asking prices, GST not shown, and the market level (farm-gate or wholesale) is not stated. The HoReCa platform price is about 2.5 times the B2B median, which shows the channel gap.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "indiamart_hyperpure_lettuce_bengaluru_2026"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "asking prices"
+          },
+          {
+            "reason": "indirectness",
+            "note": "market level not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "qualifiers": {
+        "location": "Bengaluru, India"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0020",
+      "statement": "The HoReCa platform Hyperpure listed generic basil leaves at Rs 12 per 100 g (Rs 120 per kg) and hydroponic Italian basil at Rs 36 per 100 g (Rs 360 per kg) in December 2026.",
+      "domain": "market_prices",
+      "type": "market_price_listing",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India (Hyperpure, city not stated)",
+        "year": "2026",
+        "channel": "HoReCa delivery platform",
+        "product_form": "100 g pack"
+      },
+      "source_metadata": {
+        "source_id": "hyperpure_basil_2026",
+        "source_type": "b2b_listing",
+        "source_tier": "tier_3",
+        "citation": "Hyperpure basil search (read 2026-12-04).",
+        "url": "https://www.hyperpure.com/in/search/basil"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "One platform's listing (Tier 3).",
+        "confidence_reason": "One listing each; basil type of the Rs 120 item not stated. The 3x gap shows that 'hydroponic Italian' and small packs carry a premium over generic basil. Agrees with Ajit's Rs 100-250 Bengaluru band at the low end.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "hyperpure_basil_2026",
+            "ajit_local_knowledge_2026-11-25"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one listing each"
+          },
+          {
+            "reason": "indirectness",
+            "note": "city not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    },
+    {
+      "fact_id": "PRC_0021",
+      "statement": "Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and fresh vegetables, including lettuce, are exempt; the sources read did not state the rate for live fish (HSN 0301) or for fresh herbs such as basil.",
+      "domain": "market_prices",
+      "type": "regulation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India",
+        "year": "rates as of Nov 2025"
+      },
+      "source_metadata": {
+        "source_id": "cleartax_gst_fish_vegetables",
+        "source_type": "tax_guide",
+        "source_tier": "tier_3",
+        "citation": "ClearTax, 'Fish fresh chilled GST rates HSN code 302' (updated to notification 05/2020) and 'GST rates of fruits and vegetables' (updated 12 Nov 2025).",
+        "url": "https://cleartax.in/s/gst-rates-fruits-vegetables"
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Tax guide summarising the GST schedules (Tier 3); the CBIC notification was not read.",
+        "confidence_reason": "Two pages agree, and the nil rate for fresh food is widely reported; the primary notification is still to be read.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "cleartax_gst_fish_vegetables"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
+        "read_date_local": "2026-12-04"
+      },
+      "added_date_local": "2026-12-04",
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [
+          "tilapia",
+          "lettuce"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (price drivers thread), 2026-12-04"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "secondary summary of the law"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+      },
+      "approval_batch": "batch_034"
+    }
+  ]
+}
