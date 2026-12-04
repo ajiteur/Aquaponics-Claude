@@ -38,6 +38,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batches 028 and 029 (one reply)|Approval Batches 028 and 029 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-04
 - [[Project/Approvals/Approval Batch 030|Approval Batch 030]]: approved as recommended by Ajit on 2026-12-04, water balance build: evapotranspiration per kg, evaporation, sludge water, flush, exchange (WAT_0015-0016)
 - [[Project/Approvals/Approval Batch 031|Approval Batch 031]]: approved as recommended by Ajit on 2026-12-04, climate-driven transpiration: Hargreaves ET0, greenhouse factor, crop factors (WAT_0017-0021)
+- [[Project/Approvals/Approval Batch 034|Approval Batch 034]]: open, price drivers: tilapia, basil and lettuce prices by channel, what sets and changes prices (PRC_0001-0021)
 
 ## Related Notes
 

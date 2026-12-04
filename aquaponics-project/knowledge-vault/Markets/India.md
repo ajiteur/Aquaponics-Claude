@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (10)
+## Truths (21)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -23,6 +23,17 @@ Check each note's context before reusing a value.
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Costs and Economics/CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,|CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,]] (accepted, approved)
+- [[Truths/Costs and Economics/PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study|PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study]] (provisional)
+- [[Truths/Costs and Economics/PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts|PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts]] (provisional)
+- [[Truths/Costs and Economics/PRC_0003 The same Kerala survey names the drivers of live-fish prices|PRC_0003 The same Kerala survey names the drivers of live-fish prices]] (provisional)
+- [[Truths/Costs and Economics/PRC_0004 A Telangana tilapia and carp farmer (Khammam district) told a 2024|PRC_0004 A Telangana tilapia and carp farmer (Khammam district) told a 2024]] (provisional)
+- [[Truths/Costs and Economics/PRC_0005 GIFT tilapia farmers near Pune told a 2020 news report that their|PRC_0005 GIFT tilapia farmers near Pune told a 2020 news report that their]] (provisional)
+- [[Truths/Costs and Economics/PRC_0006 A February 2021 trade news item reported that tilapia in Kerala fell|PRC_0006 A February 2021 trade news item reported that tilapia in Kerala fell]] (provisional)
+- [[Truths/Costs and Economics/PRC_0007 Fish demand and prices in Indian markets fall in religious months|PRC_0007 Fish demand and prices in Indian markets fall in religious months]] (provisional)
+- [[Truths/Costs and Economics/PRC_0008 During Kerala's 2025 monsoon trawling ban, sea fish became scarce and|PRC_0008 During Kerala's 2025 monsoon trawling ban, sea fish became scarce and]] (provisional)
+- [[Truths/Costs and Economics/PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce|PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce]] (provisional)
+- [[Truths/Costs and Economics/PRC_0020 The HoReCa platform Hyperpure listed generic basil leaves at Rs 12|PRC_0020 The HoReCa platform Hyperpure listed generic basil leaves at Rs 12]] (provisional)
+- [[Truths/Costs and Economics/PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and|PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and]] (provisional)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 

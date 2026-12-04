@@ -9,10 +9,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (44)
+## Truths (48)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (provisional)
+- [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (provisional)
+- [[Truths/Costs and Economics/PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce|PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce]] (provisional)
+- [[Truths/Costs and Economics/PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and|PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and]] (provisional)
 - [[Truths/Costs and Economics/UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce|UE_0001 In the Hawaii model aquaponics farm (about 1,142 m2 of lettuce]] (provisional)
 - [[Truths/Costs and Economics/UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1|UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1]] (accepted, approved)
 - [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics]] (accepted, approved)
