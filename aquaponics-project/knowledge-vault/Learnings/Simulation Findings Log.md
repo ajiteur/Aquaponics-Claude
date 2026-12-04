@@ -56,6 +56,18 @@ A new view sets the counted cost per kg of plant against the sale prices in cano
 
 Meaning: the base unit can break even in Karnataka at mid prices; the Netherlands needs a higher-value channel, a fish price or lower cost. The next price research (tilapia farm-gate, lettuce per kg, VAT basis) moves the score most.
 
+## 2026-12-04: Sale prices by channel against the fish-loop break-even (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/tilapia #species/lettuce #species/basil #market/india #market/netherlands
+
+No new model run. The break-even tilapia prices from the decoupled and no-fish checks (2026-12-03) are set against the new price candidates (in [[Project/Approvals/Approval Batch 034|Approval Batch 034]]; see [[Learnings/Price Drivers|Price Drivers]]). Not counted: transport, own labour, land, packaging.
+
+- **India, bulk farm-gate (Rs 60-154/kg):** the decoupled line (Rs 109 mid, 98-133) sits near the band midpoint (about Rs 107). The coupled line (Rs 124-167) sits in the top third or above it. In bulk, the fish loop pays only with a good price.
+- **India, live direct sale (Rs 194-250/kg):** above both lines. The fish loop pays, but the channel needs buyers, live transport and the grower's time (not counted).
+- **Netherlands:** the line (EUR 9.4 decoupled, EUR 10.2-10.5 coupled) is about 3x the frozen import floor (EUR 3.10-3.45) and about half the retail fillet price (EUR 19-25). No grower price is known, so the answer is open.
+
+Meaning: the sales channel decides whether the fish pay, more than any cost lever. The break-even view should show the result per channel.
+
 ## 2026-12-03: Base dose rule replaces the 30 mg/L/day cap (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/costs-economics #species/basil #species/lettuce #species/tilapia #market/india #market/netherlands

@@ -57,7 +57,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (5 truths)
-- [[Concepts/Market Prices|Market Prices]] (4 truths)
+- [[Concepts/Market Prices|Market Prices]] (25 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (5 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (5 truths)
 
