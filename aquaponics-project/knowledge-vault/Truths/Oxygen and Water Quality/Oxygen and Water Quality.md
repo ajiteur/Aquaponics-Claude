@@ -41,10 +41,11 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Oxygen and Water Quality/OWQ_0051 A DS18B20 digital temperature sensor reads to plus or minus 0.5 C|OWQ_0051]]: A DS18B20 digital temperature sensor reads to plus or minus 0.5 C from -10 to 85 C (resolution down to 0.0625 C); Pt100 sensors to IEC 60751 are Class A plus or minus (0.15 + 0.002 t) C and Class B plus or minus (0.3 + 0.005 t) C.
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012]]: Short CO2 exposure depresses Nile tilapia resting metabolism (about 11, 22 and 29 percent at 10, 30 and 60 mg/L CO2 after one hour at 26 C), while extension guidance keeps dissolved CO2 below 20 mg/L.
 
-## Also relevant here (41)
+## Also relevant here (42)
 
 Filed under another topic, but tagged with this one too.
 
+- [[Truths/Fish Growth and Feed/CARP_0001 Best growth is obtained when water temperature ranges between 23 °C|CARP_0001]]: "Best growth is obtained when water temperature ranges between 23 °C and 30 °C." The species can survive low oxygen concentration (0.3-0.5 mg/litre).
 - [[Truths/Fish Growth and Feed/FISH_0013 Nile tilapia fed to satiation eat less when dissolved oxygen is low,|FISH_0013]]: Nile tilapia fed to satiation eat less when dissolved oxygen is low, and bigger fish need more oxygen before intake stops rising: intake of fish under 100 g levelled off at about 3 mg/L, while fish over 200 g kept eating more from 2.6 to 6.0 mg/L (incipient DO about 5.5 mg/L).
 - [[Truths/Fish Growth and Feed/FISH_0014 Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg per L|FISH_0014]]: Nile tilapia of 21 g and 147 g fed to satiation at about 3.0 mg/L dissolved oxygen ate and grew significantly less than at 5.6 mg/L, and the bigger fish ate and grew less relative to their weight, which the authors link to gill area growing more slowly than body weight.
 - [[Truths/Fish Growth and Feed/FISH_0015 Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60|FISH_0015]]: Nile tilapia of 8 g at 28 C ate 40 percent less and assimilated 60 percent less food when dissolved oxygen fell from about 7 mg/L to about 1.5 mg/L, and FCR rose from 1.45 to 6.75; relative growth was 0.032 to 0.034 g/g/day at high DO, 0.014 at 3.4 mg/L and 0.004 to 0.006 at 1.1 to 1.3 mg/L.

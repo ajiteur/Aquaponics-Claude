@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Coriander and common carp are the third crop and second fish
+
+- **Add coriander (leaf) and common carp next.** Decided by Ajit ("Start with A and eventually we will run it across all possible combinations to get useful learnings", 2026-12-04 18:03 Europe/Amsterdam), from four options Claude put to him. Why (Claude's recommendation): both have prices in both test markets in the sources Claude expected, and carp grows best at 23-30 °C, which fits the warm basil loop. Rainbow trout was left out: it needs 12-18 °C water.
+- **Run every crop with every fish later.** Ajit's aim. The break-even view now takes a `fish_options` list, so the crop x fish grid is a run-file change.
+- **Found after the choice:** carp has no Dutch market price either, so the Dutch fish-price gap stays open. See [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-04 entry "Coriander and common carp added through data").
+
 ## 2026-12-04: UQ-019 closed: no alkalinity returns in the base case
 
 - **The base case credits no alkalinity returns.** NH3 excretion credit, denitrification and plant nitrate uptake stay at 0, the model default. Why: no source measures any of the three in aquaponics, and 0 is the cautious end (more base bought). Recommended by Claude; decided by Ajit ("For UQ-019 let us do it the way you recommend", thread, 2026-12-04 17:57 Europe/Amsterdam).

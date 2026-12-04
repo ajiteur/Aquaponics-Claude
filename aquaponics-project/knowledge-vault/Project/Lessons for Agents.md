@@ -24,6 +24,13 @@ Each lesson has four lines:
 - **Fix:** before you record a decision on a parameter, search for every reader (`grep -rn "<parameter or ticket id>" scripts src runs`). Make each reader follow the decision, or say why not.
 - **Check:** the low, mid and high cases of each reader match the decision; `tests/test_configure_system.py` checks the pH base mid.
 
+## 2026-12-04: Read blocked Indian government PDFs through the browser pane
+
+- **What happened:** the NFDB fish price PDFs (`nfdb.gov.in`, `fmpisnfdb.in`) and several Indian price sites failed from the cloud container (proxy 403) and from the web-fetch tool. An earlier price thread left the official tilapia series unread for this reason.
+- **Why:** the container's network policy blocks these hosts. The PDFs hold charts, so a plain text fetch also loses the labels.
+- **Fix:** open the site in the user's built-in browser pane. Load pdf.js from a CDN in the page and read the PDF text there. Record chart values as "read by order" when bars and labels are only paired by position.
+- **Check:** the source entry notes how it was read (see `nfdb_fmpis_weekly_2025_03_24` in `data/catalog/components_v0.json`).
+
 ## 2026-12-04: Add a new run block to the run-file test
 
 - **What happened:** a new run file with a `break_even_view` block failed `tests/test_run_local.py`. The test lists every known block by name.

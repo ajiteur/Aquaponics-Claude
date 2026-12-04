@@ -46,6 +46,14 @@ Then refresh the Obsidian view with `python src/export_catalog_to_vault.py`. It 
 
 Add an entry under `fish` or `plants` in `species_sizing_v0.json` with `canon_ref` pointing at its profile in `data/knowledge/species/`. A fish needs FCR, production per m3 of tank per year, harvest weight and survival. A plant needs yield per m2 per year (per architecture), feeding rate ratio, and planting density or heads per m2 per year.
 
+A new species is data only (proved with coriander and common carp, 2026-12-04). Do these steps:
+
+1. Add its candidate truths in a new file in `data/knowledge/atomic_facts/` with a new fact-id prefix.
+2. Add its catalog entry with `vault_name` (the hub note name) and `tag_keywords` (a regex for the truth tags). Point `canon_ref` at the species profile, or at its truths file until a profile exists.
+3. Add its running prices in `components_v0.json`: `<plant>_seed_price_each`, `<fish>_fingerling_price_each` and `<fish>_sale_price_per_kg` per region. A missing price is a gap, never another species' price.
+4. Add a build per market in `runs/`, and list the fish in `fish_options` in `runs/break_even_view.json`.
+5. Run `python src/truth_tags.py --fill` and the vault exporters. The species hub note is made from the catalog.
+
 ## Add a region
 
 A new country is data only. No code changes are needed, and `tests/test_multi_market.py` proves it with a stub third market.

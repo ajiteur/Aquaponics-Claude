@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-04: Species tags and hub notes come from the species catalog
+
+**What was done:** `src/truth_tags.py` and `src/export_hubs_to_vault.py` read the species list from `data/catalog/species_sizing_v0.json` (new fields `vault_name` and `tag_keywords`; schema updated). New species `coriander` and `common_carp`, with hub notes `Species/Coriander.md` and `Species/Common Carp.md`. New fact-id prefixes `CARP` (Fish Growth and Feed) and `CORI` (Plants and Light).
+
+**Why:** Ajit's model principle is plug-and-play: a new crop or fish must be data only. Two scripts had the species typed in, so each new species needed a code change.
+
+**Alternatives rejected:** keep the lists in code and add two entries (works once, but the next species needs code again); derive names from `common_name` (it would rename the existing hub notes, for example "Nile tilapia").
+
+**Mistakes made:** none found.
+
+**Future suggestions:** the topic keyword rules in `truth_tags.py` still name basil, lettuce and tilapia; read them from the catalog too if rule tags for new species miss their topic. Trigger: a `--fill` run gives a new species' truth the wrong main topic.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`, `src/export_hubs_to_vault.py`, `tests/test_truth_tags.py`.
+
 ## 2026-12-03: Water Use per kg concept and a hand-written comparison note
 
 **What was done:** new concept `water-use` (Water Use per kg, home topic System Basics) in `src/truth_tags.py`, and fact-id prefix `WAT` → System Basics. Truths WAT_0001-0014 in `data/knowledge/atomic_facts/water_use_facts.json`. Hand-written [[Learnings/Water Use Compared|Water Use Compared]] with one comparison table across growing methods.

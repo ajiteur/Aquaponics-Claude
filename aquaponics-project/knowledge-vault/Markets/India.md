@@ -7,13 +7,13 @@ Check each note's context before reusing a value.
 
 ## Prices and parts
 
-- 24 catalog parts (14 approved for scenario use) and 14 running prices:
+- 24 catalog parts (14 approved for scenario use) and 18 running prices:
   [[Components/Catalog/Component Catalog|Component Catalog]], [[Components/Catalog/Running Inputs|Running Inputs]]
 - Prices keep their VAT/GST tag and cost per kg is shown with and without VAT.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (25)
+## Truths (30)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -21,7 +21,12 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6|CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6]] (provisional)
+- [[Truths/Costs and Economics/CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of|CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of]] (provisional)
+- [[Truths/Costs and Economics/CARP_0011 The NFDB weekly fish price report for 24-30 March 2025 shows an|CARP_0011 The NFDB weekly fish price report for 24-30 March 2025 shows an]] (provisional)
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
+- [[Truths/Costs and Economics/CORI_0007 Karnataka mandi prices for coriander leaves in May-September 2025|CORI_0007 Karnataka mandi prices for coriander leaves in May-September 2025]] (provisional)
+- [[Truths/Costs and Economics/CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART|CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART]] (provisional)
 - [[Truths/Costs and Economics/CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,|CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study|PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study]] (provisional)
 - [[Truths/Costs and Economics/PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts|PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts]] (accepted, approved)
