@@ -4,17 +4,17 @@ domain: "environment"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "sabeh_2011_tasabe_54_1069"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/water_use_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - environment
-  - candidate
+  - accepted
   - topic/energy-climate
   - topic/system-basics
   - concept/water-use
@@ -24,8 +24,6 @@ tags:
 # WAT_0022
 
 > In a single-span tomato greenhouse in Tucson, Arizona (March-October 2006), pad-and-fan cooling used 1,450 L/m2 against 780 L/m2 for irrigation (about 65% of the water, our arithmetic), with a pad-and-fan peak of 11 L/m2/day against 4.3-7.2 L/m2/day for irrigation; water use efficiency was 30 kg/m3 for irrigation, 16 kg/m3 for pad-and-fan and 11 kg/m3 in total.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A1: accept WAT_0022
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

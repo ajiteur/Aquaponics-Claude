@@ -709,7 +709,13 @@
             "note": "arid site"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -774,7 +780,13 @@
             "note": "one house, one season"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -788,8 +800,7 @@
       "domain": "environment",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse evaporative cooling (pads, fog, mist), general guidance"
       },
@@ -813,7 +824,13 @@
             "srac_5008_2016"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A7: accept HEAT_0013",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -836,7 +853,13 @@
             "note": "general guidance, not a trial"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse"
@@ -901,7 +924,13 @@
             "note": "no crop"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -915,8 +944,7 @@
       "domain": "environment",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "simple plastic greenhouse, NIR-reflective coating, summer",
         "location": "Taiwan (subtropical)"
@@ -940,7 +968,13 @@
             "hortscience_2022_nir_coating_asparagus"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A9: accept HEAT_0015",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -963,7 +997,13 @@
             "note": "abstracts only"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -977,8 +1017,7 @@
       "domain": "environment",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "earthen tilapia ponds, net shading",
         "location": "Nueva Ecija, Philippines (tropical)"
@@ -1003,7 +1042,13 @@
             "jimenez_bartolome_2023_tpjf_30_2"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A10: accept HEAT_0016",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -1029,7 +1074,13 @@
             "note": "one pond per treatment"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "pond",
@@ -1097,7 +1148,13 @@
             "note": "not tilapia"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "pond",
@@ -1163,7 +1220,13 @@
             "note": "anecdotal forum reports"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "coupled_aquaponics"
@@ -1176,8 +1239,7 @@
       "domain": "climate",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "weather station normals",
         "location": "GKVK campus, Bengaluru, Karnataka"
@@ -1201,7 +1263,13 @@
             "climate_normals_bengaluru_1991_2020"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A13: accept HEAT_0019",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -1227,7 +1295,13 @@
             "note": "reading hours not labelled"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "location": "India (Karnataka)"

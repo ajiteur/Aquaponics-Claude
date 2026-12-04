@@ -123,7 +123,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 
 | Part | Market | Price | VAT basis | Lifetime (years) | Tier | Confidence | Cross-check | Approval |
 |---|---|---|---|---|---|---|---|---|
-| Shade net cloth, 35-50 %, over the polyhouse (summer) (`shade_net_cloth_50_in`) | india | INR 14 to 40 per unit (m2 of net (one layer over the covered floor)) | basis not stated | 5 | tier_3 | low | corroborated | pending_review |
+| Shade net cloth, 35-50 %, over the polyhouse (summer) (`shade_net_cloth_50_in`) | india | INR 14 to 40 per unit (m2 of net (one layer over the covered floor)) | basis not stated | 5 | tier_3 | low | corroborated | approved_for_scenario_use (Ajit, 2026-12-04) |
 
 ## Solids filter
 

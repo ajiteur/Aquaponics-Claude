@@ -4,17 +4,17 @@ domain: "environment"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "dayrit_2023_fishes_8_322"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - environment
-  - candidate
+  - accepted
   - topic/energy-climate
   - topic/fish-growth-feed
   - concept/water-temperature-control
@@ -24,8 +24,6 @@ tags:
 # HEAT_0016
 
 > Covering a Nile tilapia pond with greenhouse net (Philippines, May-August 2019) lowered mean water temperature from 29.68 +/- 0.83 C to 28.43 +/- 0.62 C (p < 0.05), without significant changes in dissolved oxygen overall, cortisol or condition factor.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A10: accept HEAT_0016
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

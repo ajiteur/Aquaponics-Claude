@@ -4,17 +4,17 @@ domain: "climate"
 topic: "Energy and Climate"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "uas_gkvk_normals_1972_2022"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/heating_climate_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - climate
-  - candidate
+  - accepted
   - topic/energy-climate
   - concept/site-climate
   - concept/greenhouse-cooling
@@ -24,8 +24,6 @@ tags:
 # HEAT_0019
 
 > At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly maximum air temperature is 26.3-33.6 C (highest in April) and the lower of the two daily relative humidity readings is 34-35% in March-April and 52-58% in June-December; the higher reading is 77-89% all year. Pan evaporation is 4.2-7.5 mm/day.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 032 A13: accept HEAT_0019
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

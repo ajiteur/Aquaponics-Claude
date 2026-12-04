@@ -7,7 +7,7 @@ Check each note's context before reusing a value.
 
 ## Prices and parts
 
-- 24 catalog parts (13 approved for scenario use) and 11 running prices:
+- 24 catalog parts (14 approved for scenario use) and 11 running prices:
   [[Components/Catalog/Component Catalog|Component Catalog]], [[Components/Catalog/Running Inputs|Running Inputs]]
 - Prices keep their VAT/GST tag and cost per kg is shown with and without VAT.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
@@ -24,7 +24,7 @@ Check each note's context before reusing a value.
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Costs and Economics/CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,|CUT_0001 Karnataka's 2026-27 electricity tariff schedule lists aquaculture,]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study|PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study]] (provisional)
-- [[Truths/Costs and Economics/PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts|PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts]] (provisional)
+- [[Truths/Costs and Economics/PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts|PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0003 The same Kerala survey names the drivers of live-fish prices|PRC_0003 The same Kerala survey names the drivers of live-fish prices]] (provisional)
 - [[Truths/Costs and Economics/PRC_0004 A Telangana tilapia and carp farmer (Khammam district) told a 2024|PRC_0004 A Telangana tilapia and carp farmer (Khammam district) told a 2024]] (provisional)
 - [[Truths/Costs and Economics/PRC_0005 GIFT tilapia farmers near Pune told a 2020 news report that their|PRC_0005 GIFT tilapia farmers near Pune told a 2020 news report that their]] (provisional)
@@ -43,7 +43,7 @@ Check each note's context before reusing a value.
 - [[Truths/Energy and Climate/HEAT_0010 A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would|HEAT_0010 A fan-pad cooled 120 m2 polyhouse in semi-arid North-West India would]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0011 In an arid-area greenhouse in Kutch, the empty unshaded house at 1 pm|HEAT_0011 In an arid-area greenhouse in Kutch, the empty unshaded house at 1 pm]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0012 In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid|HEAT_0012 In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid]] (provisional)
-- [[Truths/Energy and Climate/HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly|HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly]] (provisional)
+- [[Truths/Energy and Climate/HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly|HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly]] (accepted, approved)
 - [[Truths/Energy and Climate/WAT_0025 For a 120 m2 greenhouse in hot semi-arid Kutch (June), fan-pad|WAT_0025 For a 120 m2 greenhouse in hot semi-arid Kutch (June), fan-pad]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]

@@ -4,17 +4,17 @@ domain: "market_prices"
 topic: "Costs and Economics"
 type: "survey"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "nair_2024_ijf_live_fish_kerala"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/price_driver_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-04"
 tags:
   - truth
   - market_prices
-  - candidate
+  - accepted
   - topic/costs-economics
   - topic/fish-growth-feed
   - concept/market-prices
@@ -25,8 +25,6 @@ tags:
 # PRC_0002
 
 > In a survey of 180 aquaculture farmers in six Kerala districts (Indian J. Fish. 71(3), 2024), GIFT tilapia realised an average of Rs 153.81 per kg sold chilled and Rs 193.52 per kg sold live, a 25.82% premium for live fish; across the species surveyed the live premium was about 26-33%.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -53,7 +51,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-04.
+- Scope: Approval Batch 034 A2: accept PRC_0002
+- Record: Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)
 
 ## Contributes to
 

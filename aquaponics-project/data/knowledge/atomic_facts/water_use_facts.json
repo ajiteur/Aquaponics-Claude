@@ -1552,8 +1552,7 @@
       "domain": "environment",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "single-span greenhouse, tomato, pad-and-fan cooling",
         "location": "Tucson, Arizona, USA (semi-arid)"
@@ -1578,7 +1577,13 @@
             "tsafaras_2021_agwat_250_106807"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A1: accept WAT_0022",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -1603,7 +1608,13 @@
             "note": "tomato, semi-arid desert climate"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -1617,8 +1628,7 @@
       "domain": "environment",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse, pad-and-fan cooling, variable ventilation rate",
         "location": "Tucson, Arizona, USA"
@@ -1643,7 +1653,13 @@
             "tsafaras_2021_agwat_250_106807"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A2: accept WAT_0023",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -1667,7 +1683,13 @@
             "note": "hot dry summer, not tropical"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -1681,8 +1703,7 @@
       "domain": "environment",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "hydroponic tomato greenhouses, pad wall and fog cooling",
         "location": "Riyadh, Saudi Arabia (desert)"
@@ -1706,7 +1727,13 @@
             "sabeh_2011_tasabe_54_1069"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md"
+        "research_report": "data/sources/research_reports/markdown/Greenhouse and water cooling options compared.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A3: accept WAT_0024",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -1731,7 +1758,13 @@
             "note": "desert climate, tomato"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
@@ -1801,7 +1834,13 @@
             "note": "computed fan-pad need, arid site"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 032)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 032)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 A14: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "system_type": "greenhouse",
