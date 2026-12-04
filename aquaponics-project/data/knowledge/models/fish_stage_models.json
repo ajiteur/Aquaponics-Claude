@@ -1,0 +1,342 @@
+{
+  "version": "0.1",
+  "status": "candidate_pending_user_review",
+  "approval_batch": "batch_036",
+  "description": "Fish life-stage model (candidate, Approval Batch 036): stage names by weight, nursery and grow-out phases, smallest grow-out stocking size, market size by sales channel, tank density limit by system context, a move-and-grade rule, and fish oxygen use by size and temperature. Used by src/fish_stages.py. Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety, aeration adequacy or total oxygen demand.",
+  "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
+  "code": "src/fish_stages.py",
+  "added_date_local": "2026-12-04",
+  "range_convention": "{low, high} are the ends of the sourced range. A single sourced value has low == high.",
+  "move_rule": {
+    "text": "Move or split a cohort into more tank volume when its biomass reaches the density limit of the system context, or when the fish reach the start weight of the next phase. Grade the fish by size at each move. Do not stock fry or small fingerlings straight into the final grow-out tank.",
+    "fact_ids": [
+      "FST_0001",
+      "FST_0005",
+      "FST_0006"
+    ],
+    "basis": "SRAC 282 phased tanks and grading at transfer; FAO TP 589 separate size classes; UVI nursery 1-50 g before grow-out"
+  },
+  "density_context_choice": {
+    "default_context": "small_scale_aquaponics",
+    "choice_status": "candidate choice for Ajit (Approval Batch 036): the starter units have 1-2 m3 fish tanks, which is the FAO TP 589 scale",
+    "override": "scenario system.fish_density_context"
+  },
+  "species": {
+    "tilapia": {
+      "common_name": "Nile tilapia",
+      "stages_by_weight_g": {
+        "fact_ids": [
+          "FST_0007"
+        ],
+        "stages": [
+          {
+            "stage": "early_fry",
+            "min_g": 0.0,
+            "max_g": 1.0
+          },
+          {
+            "stage": "fry",
+            "min_g": 1.0,
+            "max_g": 5.0
+          },
+          {
+            "stage": "fingerling",
+            "min_g": 5.0,
+            "max_g": 20.0
+          },
+          {
+            "stage": "juvenile",
+            "min_g": 20.0,
+            "max_g": 100.0
+          },
+          {
+            "stage": "grower",
+            "min_g": 100.0,
+            "max_g": 250.0
+          },
+          {
+            "stage": "grower_market",
+            "min_g": 250.0,
+            "max_g": null
+          }
+        ]
+      },
+      "phases": {
+        "nursery": {
+          "start_g": 1.0,
+          "end_g": 50.0,
+          "days": 84,
+          "fish_per_m2": 1000,
+          "fact_ids": [
+            "FST_0006"
+          ],
+          "note": "UVI nursery, 12 weeks; density per tank floor area, depth not given"
+        },
+        "grow_out": {
+          "start_g": {
+            "low": 50.0,
+            "high": 79.0
+          },
+          "fact_ids": [
+            "FST_0005",
+            "FISH_0006"
+          ],
+          "note": "FAO TP 589 stocks 50 g fingerlings; UVI aquaponics stocked 79 g"
+        }
+      },
+      "min_growout_stocking_g": {
+        "low": 50.0,
+        "high": 79.0,
+        "fact_ids": [
+          "FST_0005",
+          "FST_0006",
+          "FISH_0006"
+        ]
+      },
+      "market_size_g_by_channel": {
+        "small_scale_aquaponics": {
+          "low": 500.0,
+          "high": 500.0,
+          "fact_ids": [
+            "FST_0005"
+          ]
+        },
+        "government_ras_plan_india": {
+          "low": 500.0,
+          "high": 500.0,
+          "fact_ids": [
+            "FST_0008"
+          ]
+        },
+        "live_market_us": {
+          "low": 340.0,
+          "high": 908.0,
+          "typical": 680.0,
+          "fact_ids": [
+            "FST_0003"
+          ]
+        },
+        "frozen_whole_import_eu": {
+          "low": 200.0,
+          "high": 500.0,
+          "note": "a second price band is for fish over 800 g",
+          "fact_ids": [
+            "PRC_0009"
+          ]
+        },
+        "commercial_raft_aquaponics_observed": {
+          "low": 814.0,
+          "high": 814.0,
+          "note": "observed UVI harvest mean, not a market rule",
+          "fact_ids": [
+            "FISH_0006"
+          ]
+        }
+      },
+      "density_limit_kg_m3_by_context": {
+        "small_scale_aquaponics": {
+          "low": 10.0,
+          "high": 20.0,
+          "kind": "design_limit",
+          "fact_ids": [
+            "FST_0004"
+          ]
+        },
+        "aerated_tank": {
+          "low": 30.0,
+          "high": 30.0,
+          "kind": "design_limit",
+          "fact_ids": [
+            "FST_0002",
+            "FST_0008"
+          ]
+        },
+        "commercial_raft_aquaponics_observed": {
+          "low": 61.5,
+          "high": 61.5,
+          "kind": "observed_harvest_density",
+          "fact_ids": [
+            "FISH_0006"
+          ]
+        },
+        "supplemental_oxygen": {
+          "low": 60.0,
+          "high": 120.0,
+          "kind": "design_limit",
+          "fact_ids": [
+            "FST_0002"
+          ]
+        }
+      },
+      "oxygen_consumption_mg_per_kg_h": {
+        "status": "table",
+        "fact_ids": [
+          "FST_0009"
+        ],
+        "corroboration_fact_ids": [
+          "FST_0010",
+          "FST_0011"
+        ],
+        "weights_g": [
+          4.0,
+          40.0,
+          120.0,
+          400.0
+        ],
+        "temperatures_c": [
+          20.0,
+          25.0,
+          30.0
+        ],
+        "values": [
+          [
+            318.8,
+            214.9,
+            84.1,
+            69.4
+          ],
+          [
+            435.2,
+            345.9,
+            151.5,
+            115.9
+          ],
+          [
+            611.1,
+            538.4,
+            320.8,
+            236.0
+          ]
+        ],
+        "method": "Interpolate linearly in log(weight) and linearly in temperature between table points. Outside 4-400 g or 20-30 C, hold the nearest table edge and flag the result as outside the measured range (no extrapolation).",
+        "limits": "Routine consumption, feeding state not stated; daytime is higher than night-time. Fish respiration only: no biofilter or plant-root oxygen. Not total oxygen demand."
+      }
+    },
+    "common_carp": {
+      "common_name": "Common carp",
+      "stages_by_weight_g": {
+        "fact_ids": [
+          "FST_0012",
+          "CARP_0009"
+        ],
+        "stages": [
+          {
+            "stage": "nursed_fry",
+            "min_g": 0.0,
+            "max_g": 0.5
+          },
+          {
+            "stage": "fingerling",
+            "min_g": 0.5,
+            "max_g": 100.0
+          },
+          {
+            "stage": "one_summer",
+            "min_g": 100.0,
+            "max_g": 400.0
+          },
+          {
+            "stage": "grower_market",
+            "min_g": 400.0,
+            "max_g": null
+          }
+        ],
+        "note": "FAO gives nursed fry 0.2-0.5 g, fingerlings 30-100 g, one-summer fish 20-100 g and two-summer fish 250-400 g (temperate). The bands overlap; the boundaries here are the upper ends of each FAO class."
+      },
+      "phases": {
+        "nursery": {
+          "start_g": 0.0,
+          "end_g": {
+            "low": 0.2,
+            "high": 0.5
+          },
+          "days": {
+            "low": 21,
+            "high": 28
+          },
+          "fish_per_m2": {
+            "low": 100,
+            "high": 400
+          },
+          "survival": {
+            "low": 0.4,
+            "high": 0.7
+          },
+          "fact_ids": [
+            "FST_0012"
+          ],
+          "note": "pond nursing"
+        },
+        "grow_out": {
+          "start_g": {
+            "low": 30.0,
+            "high": 100.0
+          },
+          "fact_ids": [
+            "FST_0012",
+            "CARP_0005"
+          ],
+          "note": "FAO fingerlings 30-100 g; the carp aquaponic trial stocked 169 g fish"
+        }
+      },
+      "phase_survival_ras": {
+        "larvae_to_fry": 0.6,
+        "nursery": 0.8,
+        "grow_out": 0.97,
+        "fact_ids": [
+          "CARP_0004"
+        ]
+      },
+      "min_growout_stocking_g": {
+        "low": 30.0,
+        "high": 100.0,
+        "fact_ids": [
+          "FST_0012"
+        ]
+      },
+      "market_size_g_by_channel": {
+        "tropical_one_season": {
+          "low": 600.0,
+          "high": 1000.0,
+          "fact_ids": [
+            "CARP_0006"
+          ]
+        },
+        "central_europe_domestic_live": {
+          "low": 1500.0,
+          "high": 2000.0,
+          "fact_ids": [
+            "CARP_0006"
+          ]
+        }
+      },
+      "density_limit_kg_m3_by_context": {
+        "small_scale_aquaponics": {
+          "low": 10.0,
+          "high": 20.0,
+          "kind": "design_limit",
+          "fact_ids": [
+            "FST_0004"
+          ],
+          "note": "general FAO TP 589 guidance, not carp-specific"
+        },
+        "ras_observed": {
+          "low": 50.0,
+          "high": 50.0,
+          "kind": "observed_harvest_density",
+          "fact_ids": [
+            "CARP_0003"
+          ]
+        }
+      },
+      "oxygen_consumption_mg_per_kg_h": {
+        "status": "gap",
+        "fact_ids": [
+          "FST_0013",
+          "FST_0014"
+        ],
+        "gap": "No carp oxygen consumption table by size and temperature was found. Context only: fed 806 g carp at 12 C about 80 and unfed carp at 20 C about 50 mg O2/kg/h (second-hand, FST_0013); Q10 1.53 for 0.8 g fingerlings at 25-35 C (FST_0014). Use the per-feed oxygen path (src/oxygen_aeration.py) for carp until a table is found."
+      }
+    }
+  }
+}

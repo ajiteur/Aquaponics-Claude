@@ -69,6 +69,7 @@ CONCEPTS = {
     "feed-conversion": ("Feed Conversion (FCR)", "fish-growth-feed"),
     "fish-temperature-response": ("Fish Growth and Temperature", "fish-growth-feed"),
     "fish-production-density": ("Fish Production per Tank Volume", "fish-growth-feed"),
+    "fish-life-stages": ("Fish Life Stages and Tank Moves", "fish-growth-feed"),
     "basil-yield-harvest": ("Basil Yield and Harvest", "plants-light"),
     "planting-density": ("Planting Density", "plants-light"),
     "daylight-dli": ("Daylight and DLI", "plants-light"),
@@ -130,6 +131,7 @@ TOPIC_BY_PREFIX = {
     "WAT": "system-basics",
     "CARP": "fish-growth-feed",
     "CORI": "plants-light",
+    "FST": "fish-growth-feed",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),
