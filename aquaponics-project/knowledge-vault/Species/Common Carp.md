@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (11)
+## Truths (14)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -27,6 +27,12 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CARP_0004 In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20%|CARP_0004 In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20%]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/CARP_0005 In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay|CARP_0005 In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/CARP_0006 Common carp reach 0.6-1.0 kg in one season in subtropical and|CARP_0006 Common carp reach 0.6-1.0 kg in one season in subtropical and]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FST_0012 FAO (common carp) fry are nursed for 3 to 4 weeks at 100-400 fry per|FST_0012 FAO (common carp) fry are nursed for 3 to 4 weeks at 100-400 fry per]] (provisional)
+
+### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
+
+- [[Truths/Oxygen and Water Quality/FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as|FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as]] (provisional)
+- [[Truths/Oxygen and Water Quality/FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C|FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C]] (provisional)
 
 ## Related Notes
 

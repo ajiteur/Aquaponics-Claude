@@ -4,6 +4,24 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Fish life stages and tank moves (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #species/tilapia #species/common_carp
+
+New candidate model `fish_stage_models.json` and `src/fish_stages.py` ([[Project/Approvals/Approval Batch 036|Approval Batch 036]]). It names the stage by weight, checks tank density against a limit, finds the move day, and gives fish O2 use by size and temperature. The daily snapshot now shows life stage, density, density limit and fish respiration; the game has a density problem card. Answer note: [[Learnings/Fish Life Stages|Fish Life Stages]].
+
+| Run (tilapia, 28 °C, size-table feed, mid) | Model | Published |
+|---|---:|---:|
+| UVI grow-out 79 g to 814 g | 171 days, 62.9 kg/m³ | 168 days, 61.5 kg/m³ (FISH_0006) |
+| UVI nursery 1 g to 50 g | 90 days | 84 days (FST_0006) |
+| 50 g to 500 g | 156 days | 6-8 months at 25 °C (FST_0005) |
+
+- **100 fish in a 2,000 L tank reach the 20 kg/m³ limit on day 140 at about 404 g.** A 500 g harvest needs about 2,500 L at that limit, so split or harvest first.
+- **Fish respiration sits at or below the low end of the feed-based fish O2 share.** 50 g: about 10 g O2/kg fish/day against 10-20 g from feed; 500 g: 4.5 g against 5.6-11.3 g. The feed path also counts bacteria, so it stays the sizing path for aeration.
+- **Carp has stages but no growth or O2 table,** so the model gives no move day or respiration for carp.
+
+**Model limits:** fish count held (no mortality by stage); O2 above 400 g and above 30 °C holds the table edge; nursery density is per m² of floor only.
+
 ## 2026-12-04: Pumps and aerators on and off (scenario estimate, not validated)
 
 Tags: #topic/oxygen-water-quality #topic/energy-climate #topic/components-design #species/tilapia #species/basil #market/india #market/netherlands

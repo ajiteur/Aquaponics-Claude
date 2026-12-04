@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (30)
+## Truths (33)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -50,6 +50,15 @@ Check each note's context before reusing a value.
 - [[Truths/Energy and Climate/HEAT_0012 In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid|HEAT_0012 In a wind-ventilated double-span greenhouse at ICAR-CCARI Goa (humid]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly|HEAT_0019 At GKVK, Bengaluru (UAS Bangalore normals, 1976-2022), mean monthly]] (accepted, approved)
 - [[Truths/Energy and Climate/WAT_0025 For a 120 m2 greenhouse in hot semi-arid Kutch (June), fan-pad|WAT_0025 For a 120 m2 greenhouse in hot semi-arid Kutch (June), fan-pad]] (provisional)
+
+### [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
+
+- [[Truths/Fish Growth and Feed/FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3|FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3]] (provisional)
+- [[Truths/Fish Growth and Feed/FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per|FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per]] (provisional)
+
+### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
+
+- [[Truths/Oxygen and Water Quality/FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C|FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
