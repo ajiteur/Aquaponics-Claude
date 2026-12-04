@@ -5,6 +5,7 @@ from datetime import datetime, UTC
 
 import decoupled_loop
 import fish_growth
+import motor_control
 import nitrate_sinks
 import nitrification_model
 import ph_buffer
@@ -623,6 +624,10 @@ def step_day(scenario: dict) -> dict:
     water["unionized_nh3_mg_L"] = round(nh3["nh3_mg_L"], 4)
     water["unionized_nh3_n_mg_L"] = round(nh3["nh3_n_mg_L"], 4)
 
+    # Pumps and aerators (candidate motor_control_v0): sizes the motors from the catalog, steps DO
+    # over the day and sets the pump and aerator watts and hours used below. Off when not in the scenario.
+    motor_summary = motor_control.step_day(scenario, daily_feed_kg) if scenario.get("motor_control") else None
+
     # Energy / cost
     daily_energy_kwh = (
         (equipment["pump_power_w"] * equipment["pump_hours_per_day"]) +
@@ -648,6 +653,7 @@ def step_day(scenario: dict) -> dict:
         "ph_buffer": ph_summary,
         "ph_swing": ph_swing_summary,
         "plant_loop": plant_loop_summary,
+        "motors": motor_summary,
         "nitrate_availability_score": round(nitrate_availability_score, 3),
         "fish_growth_score": fish_score,
         "plant_growth_score": plant_score,

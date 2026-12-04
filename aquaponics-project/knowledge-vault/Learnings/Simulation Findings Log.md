@@ -4,6 +4,31 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Pumps and aerators on and off (scenario estimate, not validated)
+
+Tags: #topic/oxygen-water-quality #topic/energy-climate #topic/components-design #species/tilapia #species/basil #market/india #market/netherlands
+
+The daily engine can now size a water pump and an air pump or blower from the component catalog, run them by a schedule or a DO band, and step dissolved oxygen (DO) hour by hour. Model: candidate `motor_control_v0`, [[Project/Approvals/Approval Batch 037|Approval Batch 037]]. Run: coupled basil + tilapia (8 kg fish, 0.08 kg feed/day, 6,000 L, 28 °C), day 3. Motor watts are rated part power, not measured.
+
+| Site parts, aerator rule | DO min, mid demand | DO min, high demand | Aerator hours | Pump + aerator kWh/day |
+|---|---:|---:|---:|---:|
+| NL (75 W pump, 175 W air pump), on 24 h | 7.6 | 6.8 | 24 | 6.0 |
+| NL, DO control 5.0-5.5 mg/L | 5.0 | 4.9 | 0.9 | 2.0 |
+| NL, off 20:00-06:00 | 3.0 | 0.5 | 14 | 4.3 |
+| India (373 W pump, 1.5 kW blower), on 24 h | 7.6 | 7.2 | 24 | 45.0 |
+| India, DO control 5.0-5.5 mg/L | 5.0 | 4.9 | 0.4 | 9.6 |
+| India, off 20:00-06:00 | 3.1 | 0.9 | 14 | 30.0 |
+
+- **Aerator off at night: DO falls below the tilapia floor (5.0 mg/L) for about 4.3 h each night.** At the high demand end it falls to 0.5-0.9 mg/L, near the 0.8 mg/L level where SRAC 282 says fish survive under 10 minutes. Night-off saves power but is the riskiest rule.
+- **DO control saves most of the aerator power in a lightly stocked unit.** The catalog parts are far larger than this unit needs: the 1.5 kW Indian blower can deliver about 31 times the peak O2 rate (0.17 against 0.0056 kg O2/h). The parts, not the fish, set the power bill.
+- **The Indian parts use about 7 times the Dutch power on 24 h** (45 against 6 kWh/day). The old fixture (80 W + 60 W, 24 h) was 3.4 kWh/day. A smaller blower or air pump for India is a cost lever; the catalog has none yet.
+- **Pump off at night is worse than aerator off alone in the model.** The fish tank then holds the oxygen of 2,000 L, not 6,000 L.
+
+**Model limits:**
+
+- No surface re-aeration: with the aerator off, an open tank gains some oxygen from the air, so the real fall is slower.
+- O2 use is spread evenly over 24 h from the feed. Fish O2 use by size and temperature (OWQ_0011) waits for the fish-stages work.
+- Pump flow is rated at zero head (no pump curves in the catalog).
 ## 2026-12-04: Seedling nursery stage (scenario estimate, not validated)
 
 Tags: #topic/plants-light #species/basil #species/lettuce #species/coriander #market/india

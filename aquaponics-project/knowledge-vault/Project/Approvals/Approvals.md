@@ -43,6 +43,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batches 032 and 034 (one reply)|Approval Batches 032 and 034 (one reply)]]: the two batches in one list, approved with one reply on 2026-12-04
 
 - [[Project/Approvals/Approval Batch 035|Approval Batch 035]]: approved as recommended by Ajit on 2026-12-04, coriander and common carp as the third crop and second fish: truths, sizing, prices (CARP_0001-0011, CORI_0001-0009)
+- [[Project/Approvals/Approval Batch 037|Approval Batch 037]]: open, pump and aerator sizing, on/off rules and hourly DO balance (candidate model motor_control_v0)
 - [[Project/Approvals/Approval Batch 038|Approval Batch 038]]: open, seedling nursery: days from sowing to transplant, readiness checks, tray density (NUR_0001-0009)
 
 ## Related Notes

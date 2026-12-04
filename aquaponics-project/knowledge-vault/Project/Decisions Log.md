@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-04: Nursery, motors and fish stages run in parallel
+
+- **Run three workstreams at once: seedling nursery, pump and aerator on/off control, fish life stages.** Decided by Ajit ("All 3 we can run simultaneously", project chat, 2026-12-04 23:35 Europe/Amsterdam). Why: Ajit asked for all three in one message (23:33) and the work touches mostly different files.
+- **Motors use the per-kg-feed O2 demand now, not O2 by fish size.** Decided by Claude in the motors thread. Why: the fish-stage work runs at the same time; it can swap in OWQ_0011 later without a change to the on/off rules.
+- **Default rule: pump and aerator on 24 h; DO control and night-off are player or scenario choices.** Decided by Claude, pending [[Project/Approvals/Approval Batch 037|Approval Batch 037]] (C1). Why: the model shows night-off takes DO below 5.0 mg/L every night.
 ## 2026-12-04: The seedling nursery overlaps the bed cycle
 
 - **Model the nursery as a separate area that grows the next batch while the bed is in production.** The bed is replanted on harvest day, so bed cycles and yield per year do not change. Proposed by Claude in the thread "Add seedling nursery stage"; put to Ajit as C1 in [[Project/Approvals/Approval Batch 038|Approval Batch 038]]. Why: every source with a transplant age grows seedlings apart from the beds, and the existing yield values already assume no empty bed days.
