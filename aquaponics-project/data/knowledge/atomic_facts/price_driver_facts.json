@@ -67,7 +67,13 @@
             "note": "national band, size not stated"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -81,8 +87,7 @@
       "domain": "market_prices",
       "type": "survey",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "location": "Kerala, India",
         "year": "survey year not stated (paper received 2023)",
@@ -109,7 +114,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
-        "read_date_local": "2026-12-04"
+        "read_date_local": "2026-12-04",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A2: accept PRC_0002",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -137,7 +148,13 @@
             "note": "Kerala, price level (farm-gate or retail) not stated"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus (GIFT)",
@@ -202,7 +219,13 @@
             "note": "one state, mixed species"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -271,7 +294,13 @@
             "note": "far below other sources"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -339,7 +368,13 @@
             "note": "2020 prices"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus (GIFT)",
@@ -409,7 +444,13 @@
             "note": "channel not stated"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -475,7 +516,13 @@
             "note": "single-day observation"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -538,7 +585,13 @@
             "note": "no price numbers"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -548,8 +601,7 @@
       "domain": "market_prices",
       "type": "market_price_report",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "location": "EU import (Spain, CFR)",
         "year": "2026 (May)",
@@ -575,7 +627,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
-        "read_date_local": "2026-12-04"
+        "read_date_local": "2026-12-04",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A9: accept PRC_0009",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -602,7 +660,13 @@
             "note": "Spain CFR, frozen import, not fresh Dutch fish"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -673,7 +737,13 @@
             "note": "EU averages"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -737,7 +807,13 @@
             "note": "retail fillet, not grower whole fish"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "species": "Oreochromis niloticus",
@@ -805,7 +881,13 @@
             "note": "Vietnam"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -868,7 +950,13 @@
             "note": "China"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -878,8 +966,7 @@
       "domain": "market_prices",
       "type": "regulation",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "location": "European Union",
         "regulation": "Regulation (EU) 2018/848"
@@ -903,7 +990,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
-        "read_date_local": "2026-12-04"
+        "read_date_local": "2026-12-04",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A14: accept PRC_0014",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -926,7 +1019,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "location": "European Union"
@@ -939,8 +1038,7 @@
       "domain": "market_prices",
       "type": "survey",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "location": "United Kingdom",
         "year": "2022",
@@ -965,7 +1063,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
-        "read_date_local": "2026-12-04"
+        "read_date_local": "2026-12-04",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A15: accept PRC_0015",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -992,7 +1096,13 @@
             "note": "UK consumers"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -1055,7 +1165,13 @@
             "note": "leading definition"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -1065,8 +1181,7 @@
       "domain": "market_prices",
       "type": "market_price_report",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "location": "Rungis, France",
         "year": "2025 (September average)",
@@ -1092,7 +1207,13 @@
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Crop and fish price drivers.md",
-        "read_date_local": "2026-12-04"
+        "read_date_local": "2026-12-04",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A17: accept PRC_0017",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "contributes_to": {
@@ -1120,7 +1241,13 @@
             "note": "French wholesale market, not Dutch grower price"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "location": "France"
@@ -1186,7 +1313,13 @@
             "note": "no price numbers"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -1253,7 +1386,13 @@
             "note": "market level not stated"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "qualifiers": {
         "location": "Bengaluru, India"
@@ -1324,7 +1463,13 @@
             "note": "city not stated"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     },
@@ -1386,7 +1531,13 @@
             "note": "secondary summary of the law"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 034)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 034)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 034 A22: GRADE certainty as recorded",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       },
       "approval_batch": "batch_034"
     }

@@ -1621,8 +1621,14 @@
       },
       "used_by": "src/evaporative_cooling.py pad water (configurator cooling_l term)",
       "status": "candidate",
-      "approval_status": "pending_review",
-      "approval_batch": "batch_032"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_032",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 032 C5: fan_pad_airflow_m3_per_s_per_m2_floor for scenario use (used only when fan-pad is on)",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      }
     },
     "fan_pad_pad_efficiency": {
       "low": 0.85,
@@ -1645,8 +1651,14 @@
       },
       "used_by": "src/evaporative_cooling.py pad water",
       "status": "candidate",
-      "approval_status": "pending_review",
-      "approval_batch": "batch_032"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_032",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 032 C5: fan_pad_pad_efficiency for scenario use (used only when fan-pad is on)",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      }
     },
     "fan_pad_run_hours_per_day": {
       "low": 7.1,
@@ -1672,8 +1684,14 @@
       },
       "used_by": "configurator fan-pad water (cooling_l)",
       "status": "candidate",
-      "approval_status": "pending_review",
-      "approval_batch": "batch_032"
+      "approval_status": "approved_for_scenario_use",
+      "approval_batch": "batch_032",
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 032 C5: fan_pad_run_hours_per_day for scenario use (used only when fan-pad is on)",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      }
     }
   },
   "components": [
@@ -4120,7 +4138,7 @@
       "region": "india",
       "currency_code": "INR",
       "status": "candidate",
-      "approval_status": "pending_review",
+      "approval_status": "approved_for_scenario_use",
       "approval_batch": "batch_032",
       "sizing": {
         "driver": "structure_area_m2",
@@ -4199,7 +4217,13 @@
       "role": "shading",
       "notes": [
         "Batch 032 C1/B1 (candidate): research report 'Greenhouse and water cooling options compared'."
-      ]
+      ],
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-04",
+        "scope": "Approval Batch 032 B1, C1: shade net Rs 14-40/m2, 5-year life, low confidence; default for warm sites",
+        "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+      }
     },
     {
       "component_id": "nft_channel_upvc_100x80_nl",

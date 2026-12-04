@@ -236,7 +236,14 @@
         },
         "status": "candidate",
         "approval_batch": "batch_032",
-        "used_by": "fan-pad pad water (src/evaporative_cooling.py, configurator cooling_l)"
+        "used_by": "fan-pad pad water (src/evaporative_cooling.py, configurator cooling_l)",
+        "approval_status": "approved_for_scenario_use",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-04",
+          "scope": "Approval Batch 032 C4: GKVK afternoon RH for the Bengaluru climate record",
+          "record": "Approval Batches 032 and 034, approved as recommended (project chat 2026-12-04 17:35 Europe/Amsterdam)"
+        }
       }
     },
     {
