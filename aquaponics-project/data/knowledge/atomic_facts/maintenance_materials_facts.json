@@ -1,0 +1,926 @@
+{
+ "description": "Atomic facts for setting up and maintaining fish tanks, grow units, pumps, air stones and probes: safe and unsafe materials, cleaning and replacement intervals, added 2026-12-05 (Approval Batch 044, candidates). Prices are in data/catalog/candidates_batch_044_v0.jsonl. Reliability recorded per AGENTS.md 6A.",
+ "facts": [
+  {
+   "fact_id": "MNT_0001",
+   "statement": "FAO TP 589 on fish tank materials: 'Either strong inert plastic or fibreglass is recommended because of their durability and long life span'; 'Metal is not possible because of rust'; plastic containers must be 'UV-resistant because direct sunlight can destroy plastic'; LDPE tanks 'are preferable because of their high resistance and food-grade characteristics'; for used containers (IBCs, barrels, bathtubs) 'make sure the container has not been used previously to store toxic material', because chemicals soaked into the plastic 'are impossible to remove with washing'. 'White or other light colours are strongly advised' (easier viewing; reflect sunlight and keep water cool); 'round tanks with flat bottoms are recommended', square tanks 'require more active solid-waste removal'; 'All fish tanks should be covered', with shade nets that block 80-90 percent of sunlight.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics",
+    "scale": "small-scale"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_somerville_2014",
+    "source_type": "technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper on small-scale aquaponics, read through a mirror that reproduces it.",
+    "confidence_reason": "Aqu@teach (EU university course) also names PE and inert plastics and warns on porous plastics; UMD Extension EM-2023-0698 asks for a food-grade IBC cleaned of previous cargo; SRAC 5007 prefers circular tanks (inventory report).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "aquateach_farmhub_fish_tank",
+      "umd_em_2023_0698_low_cost_aquaponics"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0002",
+   "statement": "Aqu@teach (The fish tank): 'galvanized materials should be avoided, because of zinc toxicity'; 'The wrong type of plastic can also be harmful to the fish'; 'Thermally weldable plastics (so called thermoplasts such as PE, PP or PVC) are the best option' but 'tend to be more expensive'; 'black PE is UV resistant'; 'PP is more porous than PE and therefore enables biofilms to grow'; 'PVC becomes brittle below 0°C'; 'PE is the material to choose for long-lasting installations in greenhouses or outdoors'; square tanks have 'Low self-cleaning (possible dead zones, concentration gradients of dissolved oxygen and ammonia emerge)'; 'every tank needs an option for overflow'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "aquaponics, general"
+   },
+   "qualifiers": {
+    "system_type": "aquaponics, general"
+   },
+   "source_metadata": {
+    "source_id": "aquateach_farmhub_fish_tank",
+    "source_type": "course_material",
+    "source_tier": "tier_2",
+    "citation": "Aqu@teach (Erasmus+ university aquaponics course). The fish tank, section 12 Design and build. https://learn.farmhub.ag/resources/aquateach/12-design-and-build/the-fish-tank/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "University course material (Erasmus+ Aqu@teach); no author named on the page.",
+    "confidence_reason": "Zinc from galvanised piping is also flagged by the NIH ORF technical bulletin; OSU says avoid unlined metals; FAO 589 says metal rusts. No durability test behind the plastic statements.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "aquateach_farmhub_fish_tank",
+      "nih_orf_tb_aquatic_facilities_water_2012",
+      "osu_aquaponics_fact_sheet"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "course guidance, not a materials trial"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0003",
+   "statement": "NIH Office of Research Facilities technical bulletin (Aquatic Facilities: Think Beyond 'The Guide' Part II: Water, June 2012) lists metal ions that leach from piping into fish water: 'Zinc from galvanized iron piping', 'Copper from copper piping and brass fittings if levels exceed 5μg/L', 'Cadmium from solder used in copper fittings'; 'Porous materials, organic materials and materials prone to delamination should be avoided'; materials should be chosen to 'prevent corrosion and galvanic reactions', because 'Slight variations in water quality may be toxic to the fish'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "research fish facility (transferred)"
+   },
+   "qualifiers": {
+    "system_type": "research fish facility (transferred)"
+   },
+   "source_metadata": {
+    "source_id": "nih_orf_tb_aquatic_facilities_water_2012",
+    "source_type": "government_technical_bulletin",
+    "source_tier": "tier_2",
+    "citation": "NIH Office of Research Facilities (2012). Aquatic Facilities: Think Beyond 'The Guide' - Part II: Water. Technical Bulletin, Issue 06, June 2012. https://orf.od.nih.gov/TechnicalResources/Documents/Technical%20Bulletins/12TB/AquaticFacilitiesThinkBeyondTheGuidePartllWaterJun.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "US government facility design bulletin for research fish rooms.",
+    "confidence_reason": "Agrees with Aqu@teach on zinc from galvanised parts; UF/IFAS FA-13 (Watson and Yanong) confirms copper can kill fish at low alkalinity. Written for lab fish rooms, so it is indirect for farms.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "nih_orf_tb_aquatic_facilities_water_2012",
+      "aquateach_farmhub_fish_tank",
+      "ufifas_fa13_copper_watson_yanong"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "laboratory fish rooms, not farms"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0004",
+   "statement": "FAO TP 589 on plumbing: 'Make sure that the pipes and plumbing used in the system have never previously been used to hold toxic substances'; plumbing should be 'of food-grade quality to prevent possible leeching of chemicals into the system water'; 'use pipes that are black and/or non-transparent to light, which will stop algae from growing'; PVC parts are joined permanently with PVC cement, silicone only where 'the plumbing is not permanent and the joints are not under high water pressure'; 'a larger pipe does not require any maintenance to remove the buildup of solids accumulating inside'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics",
+    "scale": "small-scale"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_somerville_2014",
+    "source_type": "technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "confidence_reason": "OSU fact sheet: PVC and CPVC 'common and safe to use', HDPE an alternative, avoid 'plastics or metal plumbing that can be toxic'. Pipe-size rule is qualitative.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "osu_aquaponics_fact_sheet"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "no pipe size or algae numbers given"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0005",
+   "statement": "FAO TP 589 on pumps: 'High-quality water pumps should preferably be used in order to guarantee a long life span and energy efficiency' (they keep their capacity for at least 1-2 years); 'the internal filter will need cleaning every 2-3 weeks'; place the submersible pump 'in an accessible location because periodic cleaning is necessary' and lift it off the tank bottom 'so that the tank can never be pumped dry'; 'Air pumps generally have a longer life than submersible water pumps'; a combined AC/DC air pump is 'preferable' for power cuts. OASE (Aquamax Eco Twin manual): 'Clean the pump as required but at least twice a year' (housing, impeller and seal, with a brush); 'Never use aggressive cleaning agents or chemical solutions'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_somerville_2014",
+    "source_type": "technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper; OASE is a maker's manual (Tier 3) for one pump series.",
+    "confidence_reason": "Two sources give two different intervals for two different tasks (inlet filter every 2-3 weeks; full clean at least twice a year). Kept as a context split by task. 'Never run dry' is already PRB_0003.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "oase_aquamax_eco_twin_manual"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "pump life 1-2 yr is a quality statement, not a test"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0006",
+   "statement": "Hiblow HP-series maintenance guide (linear diaphragm air pumps, HP-10 to HP-120): 'Replace the diaphragms and the valves with new ones at least once a year or one and a half years' (HP-10/20: 'every one year or one and half years'); 'Parts require repair or maintenance at least once a year'; the air filter is cleaned or replaced when dirty (no fixed interval).",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "diaphragm air pumps"
+   },
+   "qualifiers": {
+    "system_type": "diaphragm air pumps"
+   },
+   "source_metadata": {
+    "source_id": "hiblow_hp_series_maintenance_guide",
+    "source_type": "manufacturer_manual",
+    "source_tier": "tier_3",
+    "citation": "Techno Takatsuki. Hiblow HP Series Maintenance Guide (PDF via retailer). https://cdn.shopify.com/s/files/1/2394/4493/files/Hiblow_HP-Series_Maintenance_Guide_PDF.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "conditional",
+    "source_gate_reason": "Maker's own service instruction for its pumps; not an independent life test.",
+    "confidence_reason": "Clear interval from the maker for this pump type. The repo's diaphragm air-pump rows used a 10-year blower life (UVI) and flagged that membrane kits are needed sooner; this confirms the flag. Other brands not checked.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "hiblow_hp_series_maintenance_guide"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "pumps-aeration"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "one maker; other diaphragm pumps may differ"
+     },
+     {
+      "reason": "risk_of_bias",
+      "note": "maker sells the kits"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0007",
+   "statement": "Hatchery International (Hill, 19 June 2020), air stones: 'All stones should be serviced and sanded yearly'; clogged diffusers 'should be brushed regularly'; sand 'lightly, only enough to clean out the tops of the pores'; 'Diffusers can be lightly acid washed with muriatic acid solution'; 'Cracked or chipped diffusers emitting irregular bubble patterns should be removed and replaced immediately' and 'Cracked stones should never be used again'; 'Multiple spare diffusers should be on hand'; do not let diffusers freeze. FAO TP 589: 'Biofouling will occur, and air stones should be cleaned regularly first with a chlorine solution', then mild acid, or replaced when bubble flow becomes inconsistent.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "fish hatcheries and aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "fish hatcheries and aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "hill_2020_hatchery_international_air_stones",
+    "source_type": "trade_magazine",
+    "source_tier": "tier_3",
+    "citation": "Hill R (2020). Hatchery tips: air stone choices and maintenance. Hatchery International, 19 June 2020. https://www.hatcheryinternational.com/hatchery-tips-air-stone-choices-and-maintenance/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "conditional",
+    "source_gate_reason": "Trade magazine column by a hatchery practitioner; FAO 589 (Tier 1) agrees on cleaning and replacement.",
+    "confidence_reason": "FAO 589 corroborates cleaning with chlorine then acid and replacement on uneven bubbles; the yearly interval comes from the trade column only.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "hill_2020_hatchery_international_air_stones",
+      "fao_tp589_somerville_2014"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "pumps-aeration"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "yearly interval from one practitioner"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0008",
+   "statement": "Hanna Instruments: 'With proper care and maintenance, pH electrodes typically last 1 to 2 years'; high temperatures shorten electrode life; rinse with deionised or distilled water before and after readings. Bluelab: pH 'Calibration is recommended once a month, or more frequently if the instrument is used heavily'; 'Store in KCl when not in use', with fresh KCl 'once per week'; 'Don't let the pH probe tip dry out'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "water testing"
+   },
+   "qualifiers": {
+    "system_type": "water testing"
+   },
+   "source_metadata": {
+    "source_id": "hanna_ph_electrode_life_kb",
+    "source_type": "manufacturer_knowledge_base",
+    "source_tier": "tier_3",
+    "citation": "Hanna Instruments knowledge base: How long will my pH electrode last? https://knowledge.hannainst.com/knowledge/ph-maintenance-troubleshooting-how-long-will-my-ph-electrode-last ; Bluelab: Care, calibration and maintenance, https://eu.bluelab.com/pages/care-calibration-maintenance"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "conditional",
+    "source_gate_reason": "Two meter makers (Tier 3); they sell replacement probes.",
+    "confidence_reason": "Two independent makers agree on the care routine; probe life 1-2 yr is one maker's statement. A Bluelab customer review reports 3 years (anecdote).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "hanna_ph_electrode_life_kb",
+      "bluelab_care_calibration_maintenance"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "farm-routines-records"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "note": "makers sell the probes"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0009",
+   "statement": "FAO TP 589 routine management, component tasks: daily, 'Check that the water and air pumps are working well, and clean their inlets from obstructions' and 'Remove solids from the clarifier and rinse any filters'; weekly, 'Clear fish waste from the bottom of fish tanks and in the biofilter' and 'Check that plant roots are not obstructing any pipes or water flow'; monthly, 'Clean out the biofilter, clarifier and all the filters' and 'Clean the bottom of the fish tank using fish nets'. The lists are guidelines, not exhaustive.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics",
+    "scale": "small-scale"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_somerville_2014",
+    "source_type": "technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/routine-management-practices/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "confidence_reason": "The UVI commercial system cleans more often (clarifier three times a day, filter netting once or twice a week: MNT_0010); OSU says check all parts for clogging 'periodically'. Context split by scale. Overlaps FFP_0002 (whole routine); this truth keeps the component tasks.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "srac_454_rakocy_masser_losordo_aquaponics",
+      "osu_aquaponics_fact_sheet"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "farm-routines-records"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "household-scale units"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0010",
+   "statement": "SRAC 454 (UVI commercial system): 'Solids are removed from the clarifier three times daily'; 'The orchard netting is cleaned once or twice each week', and 'The frequency of cleaning the netting regulates the degree of denitrification'; without tilapia in the system 'the 4-inch drain lines would have to be manually cleaned nearly every day'; clarifier fish are replaced with 50 g fingerlings about once every 4 months; 'The hydroponic beds should be cultivated (stirred up) between crops' (gravel beds).",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "UVI commercial raft aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "UVI commercial raft aquaponics",
+    "scale": "commercial"
+   },
+   "source_metadata": {
+    "source_id": "srac_454_rakocy_masser_losordo_aquaponics",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Rakocy JE, Masser MP, Losordo TM (2006). Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture. SRAC Publication 454. https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "SRAC fact sheet by the UVI system designers.",
+    "confidence_reason": "Fits FAO 589 (daily clarifier, monthly filters) as a commercial-scale context split; UVI design numbers already in canon (CD truths) come from the same team.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "srac_454_rakocy_masser_losordo_aquaponics",
+      "fao_tp589_somerville_2014"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "farm-routines-records"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "one tropical commercial system"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0011",
+   "statement": "SRAC 454 on raft-tank liners: a 20-mil polyethylene liner has 'an expected life of 12 to 15 years'; 'Nylon-reinforced, neoprene rubber liners are not recommended either'; with steel-walled tanks 'the steel walls gradually rust'.",
+   "domain": "operations",
+   "type": "range",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "UVI commercial raft aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "UVI commercial raft aquaponics",
+    "scale": "commercial"
+   },
+   "source_metadata": {
+    "source_id": "srac_454_rakocy_masser_losordo_aquaponics",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Rakocy JE, Masser MP, Losordo TM (2006). SRAC Publication 454. https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "SRAC fact sheet by the UVI system designers.",
+    "confidence_reason": "The catalog uses UVI Table 7 (Heidemann and Bailey 2015) 10-year depreciation life for liners; 12-15 years is an expected life from the same team, so the two fit as depreciation life vs expected life. No independent liner durability test was read.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "srac_454_rakocy_masser_losordo_aquaponics",
+      "heidemann_bailey_2015_uvi_economics"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "costs-economics"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "capital-costs"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "one material (20-mil PE) in one climate"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0012",
+   "statement": "FAO TP 589 on DWC canals and rafts: canals 'can be made out of any strong inert material that can hold water'; larger canals of wood or concrete blocks are 'lined with food-grade waterproof sheeting'; 'If using concrete, make sure it is sealed with non-toxic, waterproof sealer' 'to avoid potential toxic minerals leaching from the concrete into the system water'; 'After harvest the rafts should be cleaned but not left to dry' (to keep the nitrifying bacteria on them), and the whole plant, roots and dead leaves, is removed from the canal at harvest.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "DWC aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "DWC aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_somerville_2014",
+    "source_type": "technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/deep-water-culture-technique/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "confidence_reason": "NECAFS (UVM Extension) also cleans rafts between crops but adds sanitising with a labelled sanitiser for food safety (MNT_0013): a context split between biofilter care and food safety, not a contradiction. OSU also warns against uncoated concrete.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "necafs_cleaning_sanitizing_ponics",
+      "osu_aquaponics_fact_sheet"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "no cleaning method or interval given"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0013",
+   "statement": "NECAFS (UVM Extension, Produce Safety in Hydroponic and Aquaponic Operations): Styrofoam rafts give 'an opportunity for cleaning and sanitizing of the raft surfaces' 'when rafts are removed after harvest and before a new crop is planted'; sanitisers named are 'chlorine-based products (sodium hypochlorite, calcium hypochlorite, chlorine dioxide)' and 'peroxyacetic acid products', used only if 'labeled for its intended use' and 'in accordance with the label directions'; cleaning filters or fish tanks 'must be done in a way that does not cross-contaminate food contact surfaces or produce'; the FSMA Produce Safety Rule does not set a cleaning frequency. Virginia Tech SPES-464 (2023, DWC): 'some insulation boards will shed small flakes of material from the cut edge'; protect the pond liner from punctures, which 'could create small leaks in the pond that are difficult to find during production'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "DWC aquaponics and hydroponics"
+   },
+   "qualifiers": {
+    "system_type": "DWC aquaponics and hydroponics"
+   },
+   "source_metadata": {
+    "source_id": "necafs_cleaning_sanitizing_ponics",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Northeast Center to Advance Food Safety (NECAFS), UVM Extension. Cleaning and Sanitizing: Produce Safety in Hydroponic and Aquaponic Operations (USDA NIFA grant 2018-70020-28878). https://www.uvm.edu/d10-files/documents/2024-06/Cleaning_Sanitizing_Produce_Safety_Hydroponic_Aquaponic_Operations.pdf ; Mullins C et al. (2023). Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems. Virginia Cooperative Extension SPES-464."
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "Two university extension publications.",
+    "confidence_reason": "FAO 589 agrees that rafts are cleaned between crops but says do not let them dry (MNT_0012). No source says how to sanitise a raft without harming the biofilm or fish; keep sanitiser out of the fish water.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "necafs_cleaning_sanitizing_ponics",
+      "vt_spes_464_dwc_2023",
+      "fao_tp589_somerville_2014"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "food-safety rule written for US farms"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0014",
+   "statement": "FAO TP 589 on media beds: 'Limestone is not recommended as a growing medium, though it is commonly used'; it 'is less desirable than other media because it has a lower surface area to volume ratio, is heavy and is not inert' and 'will increase the KH of the water, which will also increase the pH'; 'It is important to wash the medium thoroughly before placing it into the beds' (volcanic gravel dust can clog the system and harm fish gills); when beds clog 'the medium needs to be washed, which is labour-intensive'; timer-flooded beds are flushed 'once every week'; most media have a 'Long' lifespan, coconut fibre 'Short'.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "media-bed aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "media-bed aquaponics",
+    "scale": "small-scale"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_somerville_2014",
+    "source_type": "technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/the-media-bed-technique/"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "confidence_reason": "SRAC 454 also stirs gravel beds between crops (MNT_0010); OSU rules out media with soil, wood chips or peat. Lifespans are qualitative only.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "srac_454_rakocy_masser_losordo_aquaponics",
+      "osu_aquaponics_fact_sheet"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "no media life in years"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  },
+  {
+   "fact_id": "MNT_0015",
+   "statement": "University of Maryland Extension EM-2023-0698 (Franchini, Izursa and Little, updated 23 October 2024) costs a low-cost IBC media-bed unit at 2023 US prices: food-grade repurposed 275-gallon IBC USD 65, air pump USD 74.60, air stone USD 6, grow media four 50 L bags USD 149.44, biofilter kit USD 75.67, total stated USD 405.35 (the line items sum to USD 409.35); about 10 percent of the water is lost to evaporation each week; dechlorinate top-up water for about 24 hours with an air bubbler; 'Cleaning the tank ensures there are no trace materials from the previous cargo that can harm the fish'; the filled tank weighs 'up to 2,330 lbs'.",
+   "domain": "operations",
+   "type": "cost_reference",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small IBC media-bed aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "small IBC media-bed aquaponics",
+    "scale": "household",
+    "location": "US"
+   },
+   "source_metadata": {
+    "source_id": "umd_em_2023_0698_low_cost_aquaponics",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Franchini A, Izursa JL, Little N (2024). How to Build a Low-Cost, Small-Scale Aquaponic System. University of Maryland Extension EM-2023-0698. https://extension.umd.edu/resource/how-build-low-cost-small-scale-aquaponic-system-em-2023-0698"
+   },
+   "review_metadata": {
+    "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
+    "read_date_local": "2026-12-05",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension build guide.",
+    "confidence_reason": "The IBC price matches the repo inventory row (USD 65, same source) and NL used-IBC range EUR 59-369; the stated total has a USD 4 arithmetic slip, recorded as found. US prices are a cross-check only, not a test-market price.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "umd_em_2023_0698_low_cost_aquaponics"
+     ]
+    },
+    "research_report": "data/sources/research_reports/markdown/Setup and maintenance parts and practice.md"
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "costs-economics"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "capital-costs"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (setup and maintenance thread), 2026-12-05"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "US household-scale build, 2023 prices"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 044)"
+   },
+   "added_date_local": "2026-12-05",
+   "approval_batch": "batch_044"
+  }
+ ]
+}

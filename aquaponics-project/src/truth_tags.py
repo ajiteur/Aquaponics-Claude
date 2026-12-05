@@ -89,6 +89,7 @@ CONCEPTS = {
     "system-sizing": ("System Sizing Ratios", "components-design"),
     "pumps-aeration": ("Pumps and Aeration", "components-design"),
     "greenhouse-structures": ("Greenhouse Structures", "components-design"),
+    "maintenance-materials": ("Maintenance and Safe Materials", "components-design"),
     "validation-datasets": ("Validation Datasets", "published-systems"),
     "aquaponics-principles": ("Aquaponics Principles", "system-basics"),
     "growing-methods": ("Growing Methods Compared", "system-basics"),
@@ -136,6 +137,7 @@ TOPIC_BY_PREFIX = {
     "NUR": "plants-light",
     "FST": "fish-growth-feed",
     "FFP": "fish-growth-feed",
+    "MNT": "components-design",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),
