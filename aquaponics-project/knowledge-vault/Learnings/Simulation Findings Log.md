@@ -4,6 +4,23 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-05: Game starter unit with staggered tanks and the feeding plan (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce
+
+[[Project/Approvals/Approval Batch 041|Approval Batch 041]] C1, C3 and C4 are now built. The daily engine can hold one fish cohort per tank (`fish_batch.cohorts`); each tank is fed and grown on its own, harvested at 500 g and restocked with 50 g fish. The game's starter units now feed by the plan and have a 4,700 L fish tank split into 4 staggered tanks of 47 fish.
+
+| Start (200 days, 28 °C) | Fish harvests | kg per harvest | TAN at day 200 mg/L | Nitrate-N at day 200 mg/L |
+|---|---:|---:|---:|---:|
+| Basil, coupled | 5 (every 39 days) | 23.7 | 1.6 | 33 |
+| Basil, decoupled | 5 | 23.7 | 1.6 | 54 (fish loop) |
+| Lettuce, coupled | 5 | 23.8 | 1.7 | 36 |
+
+- **The fullest tank reaches its density limit (20 kg/m³) on harvest day,** as the stocking rule intends. The snapshot now shows the fullest tank, not the average.
+- **The starter unit still shows "plants short of nitrate"** in coupled basil and lettuce (33-36 mg/L against 42-47). The larger water volume per m² lets the 1.5 %/day exchange remove more N.
+- **With the aerator off at night, DO needs one day longer to recover** after the aerator is switched back on, because the fish load is bigger.
+- One tank in the single-batch path gives the same result as before (test).
+
 ## 2026-12-05: Nitrogen balance over a year, 1 % feed against the feeding plan (scenario estimate, not validated)
 
 Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india
