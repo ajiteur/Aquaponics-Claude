@@ -11,7 +11,7 @@ Answer note, 2026-12-05. Thread "Add fish deaths to the model". [[Project/Approv
 3. **Whole fish.** The model removes whole fish and carries the fraction to the next day. Dead fish leave at the average weight.
 4. **Three cases.** Low, mid and high deaths. Run all three as a range.
 
-Code: `src/fish_mortality.py`, model `data/knowledge/models/fish_mortality_models.json`. The daily engine uses it when the scenario has a `fish_mortality` block. The year run (`src/nitrogen_balance.py`) uses the mid case by default.
+Code: `src/fish_mortality.py`, model `data/knowledge/models/fish_mortality_models.json`. The daily engine uses it when the scenario has a `fish_mortality` block. The year run (`src/nitrogen_balance.py`) and the farm game use the mid case by default. Staggered tanks count deaths per tank and restock each tank to its stocking count.
 
 ## Values (candidates)
 
@@ -35,6 +35,8 @@ Code: `src/fish_mortality.py`, model `data/knowledge/models/fish_mortality_model
 - **Slow growth costs fish as well as time.** With the old 1 % feed, a 436-day cycle loses about 14 % of the fish. The feeding plan's 156-day cycle loses about 5 %.
 - **Feed per kg of fish rises,** because dead fish ate feed: from 1.85 to 1.99 (1 % feed) and from 1.63 to 1.68 (plan), mid case.
 - **The starter unit sees no lethal event** at its held pH, DO and temperature. Events matter in the game, where DO and temperature change.
+- **Sensitivity:** grow-out deaths across their range move feed + fingerlings per kg fish by 5.6 % (second after the ration) and cost per kg plant by less than 5 % ([[Learnings/Sensitivity Ranking|Sensitivity Ranking]]).
+- **Game:** deaths are on in every start (mid case). The fish tank card shows deaths today and in total. A "Fish are dying" card opens when a reading passes a lethal limit. With the pump and aerator off at night, DO falls to 0 and about 16 % of the fish die each night.
 
 ## Gaps
 
