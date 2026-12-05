@@ -1,0 +1,981 @@
+{
+  "description": "Atomic facts on fish deaths and survival (2026-12-05): cycle survival per phase in tanks, RAS and aquaponics, and lethal limits for free ammonia, low oxygen and temperature, for Nile tilapia and common carp. Sources include general aquaculture, not only aquaponics. All candidates pending Ajit's review (Approval Batch 043). Reliability recorded per AGENTS.md 6A. Used by data/knowledge/models/fish_mortality_models.json.",
+  "facts": [
+    {
+      "fact_id": "FMORT_0001",
+      "statement": "In the UVI aquaponic system, Nile tilapia stocked at 77 fish/m3 had 98.3 percent survival (the conclusions print 98.4 percent), while red tilapia stocked at 154 fish/m3 had 89.9 percent survival and FCR 1.8; the authors call red tilapia 'a weaker fish'.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "UVI commercial-scale aquaponics, 7.8 m3 rearing tanks, 24-week grow-out"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "aquaponics_raft"
+      },
+      "source_metadata": {
+        "source_id": "uvi_ista6_rakocy_2004",
+        "source_type": "conference_proceedings",
+        "source_tier": "tier_2",
+        "citation": "Rakocy JE, Bailey DS, Shultz RC, Thoman ES. Update on tilapia and vegetable production in the UVI aquaponic system. Proceedings of ISTA 6 (2004), https://cales.arizona.edu/azaqua/ista/ista6/ista6web/pdf/676.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "System operator's own production records, quoted.",
+        "confidence_reason": "Nile tilapia value matches FISH_0006 (same source) and is the high end of tank survival; NFDB plans 90 percent (FST_0008). The red tilapia value mixes strain and double density, so the model leaves it out.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "uvi_ista6_rakocy_2004",
+            "nfdb_ras_recent_trends"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one tropical research system"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0002",
+      "statement": "In two outdoor tank trials with a suspended bacterial (biofloc-type) treatment process, tilapia survival was 78.9 percent (20 fish/m3, 175 days) and 81.0 percent (25 fish/m3, 201 days); the authors attribute the low survival to heron predation early in the cycle and call for bird protection.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "outdoor tank culture, suspended bacterial treatment, St Croix"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "tank_biofloc"
+      },
+      "source_metadata": {
+        "source_id": "rakocy_ista6_tank_biofloc",
+        "source_type": "conference_proceedings",
+        "source_tier": "tier_2",
+        "citation": "Rakocy JE, Bailey DS, Thoman ES, Shultz RC. Intensive tank culture of tilapia with a suspended, bacterial-based treatment process. Proceedings of ISTA 6 (2004), https://cales.arizona.edu/azaqua/ista/ista6/ista6web/pdf/584.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "System operator's trial records, quoted.",
+        "confidence_reason": "Measured, but the losses came from birds, a cause that a covered tank removes; it shows what open tanks can lose, not a background rate.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "rakocy_ista6_tank_biofloc"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "predation, not tank biology"
+          },
+          {
+            "reason": "imprecision",
+            "note": "two trials"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0003",
+      "statement": "FAO's Nile tilapia fact sheet gives lower and upper lethal temperatures of 11-12 C and 42 C, and reports that in floating cages in Colombia (30 g fingerlings grown to 150-300 g in 6-8 months) streptococcal infections are a problem and survival averages 65 percent.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "general culture; cage example from Colombia"
+      },
+      "qualifiers": {
+        "species": "tilapia"
+      },
+      "source_metadata": {
+        "source_id": "fao_nile_tilapia_fact_sheet_rakocy",
+        "source_type": "official_species_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "FAO Cultured Aquatic Species Information Programme: Oreochromis niloticus (Rakocy), https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official species fact sheet, quoted.",
+        "confidence_reason": "The 42 C upper limit is a single fact-sheet value with no exposure time; the 65 percent cage survival matches the ASC floor (FFP_0005) and is a disease case, not a tank background rate.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_nile_tilapia_fact_sheet_rakocy"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "no exposure time for the lethal limit"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0004",
+      "statement": "Tilapia fingerlings of 2-3 cm reared 42 days at 50 fish per small circular tank had 92 percent survival with a current-generating design, 86.5 percent with a second design and 52 percent in the still-water control.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "nursery, 30 cm circular tanks (reused buckets), Indonesia"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "fingerling"
+      },
+      "source_metadata": {
+        "source_id": "suryadi_2019_wnofns_27_85",
+        "source_type": "journal_article",
+        "source_tier": "tier_3",
+        "citation": "Suryadi IBB, Fadylah MI, Iskandar, Yustiati A (2019). The productivity of using current generating circular tanks for tilapia fingerling (Oreochromis niloticus) production. World News of Natural Sciences 27: 85-95, https://bibliotekanauki.pl/articles/1076625.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Small trial in a low-impact journal; the text gives both 42 and 45 days.",
+        "confidence_reason": "The only tank nursery survival found for tilapia; tiny tanks and one site. Common carp RAS nursery survival of 80 percent (CARP_0004) is of the same order but another species.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "suryadi_2019_wnofns_27_85"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one small trial"
+          },
+          {
+            "reason": "indirectness",
+            "note": "bucket-size tanks"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "duration printed two ways"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0005",
+      "statement": "FAO's tilapia seed production text reports that only about half of the fry survived a 28-29 day hormone sex-reversal treatment in Israel (losses from crowding and ectoparasites), that mortality in first-stage fry ponds in Cote d'Ivoire was at least 50 percent (cannibalism and frogs), and that fingerlings (about 14 g) held in cages for one year had 12.93 percent mortality.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hatchery and fry/fingerling rearing, ponds, tanks and cages"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "fry"
+      },
+      "source_metadata": {
+        "source_id": "fao_ac182e_tilapia_seed_production",
+        "source_type": "official_technical_document",
+        "source_tier": "tier_1",
+        "citation": "FAO. Tilapia farming, section 2 'Mass production of tilapia fry' (document AC182E), https://www.fao.org/4/ac182e/AC182E02.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical text; author and year are not printed on the page.",
+        "confidence_reason": "Case reports from the 1980s-90s; shows that fry losses are far higher than grow-out losses, which is why the model starts its nursery at 1 g.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_ac182e_tilapia_seed_production"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "ponds and cages, old cases"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0006",
+      "statement": "In the Hungarian three-phase carp RAS model, the nursery (post-rearing) phase took fish from 1.05 g to 120 g in 90 days with 20 percent mortality, and the grow-out phase took fish from 120 g to 3 kg in 215 days (table; the text says 35 weeks) with 97 percent survival.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "three-phase carp RAS"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "ras"
+      },
+      "source_metadata": {
+        "source_id": "mihaly_karnai_2025_carp_ras_hungary",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mihaly-Karnai L, Feher M, Barsony P, Szucs I, Mihaly T, Frona D, Szollosi L (2025). Sustainability in intensive aquaculture: profitability of common carp (Cyprinus carpio) production in recirculating aquaculture systems based on a Hungarian case study. Animals 15:1055. doi:10.3390/ani15071055, https://pmc.ncbi.nlm.nih.gov/articles/PMC11987920/"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed; phase durations read from the article text and table.",
+        "confidence_reason": "Adds phase lengths to CARP_0004 (same source). Grow-out survival matches the 3 percent loss in carp aquaponics (CARP_0005); the grow-out length is printed two ways.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "mihaly_karnai_2025_carp_ras_hungary",
+            "maucieri_2019_carp_aquaponics_plos_one"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "grow-out length printed two ways"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0007",
+      "statement": "FAO's common carp fact sheet gives 40-50 percent survival when 50,000-70,000 nursed fry/ha are grown to large fingerlings in semi-intensive warm-climate ponds, and 25-30 percent when ponds are stocked with 400,000 small (15 mm) nursed fry.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "semi-intensive ponds"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "fingerling"
+      },
+      "source_metadata": {
+        "source_id": "fao_casip_common_carp",
+        "source_type": "official_species_profile",
+        "source_tier": "tier_1",
+        "citation": "FAO Cultured Aquatic Species Information Programme: Cyprinus carpio (Linnaeus, 1758), https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_commoncarp.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official species fact sheet, quoted.",
+        "confidence_reason": "Pond values; tanks without predators keep far more fish (80 percent in the RAS nursery, FMORT_0006), so the model does not use them.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_casip_common_carp"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "ponds, not tanks"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0008",
+      "statement": "Boyd (2013) lists a 96-hour LC50 of 2.88 mg/L NH3-N for tilapia and states that NH3-N LC50s are typically 1.0-3.0 mg/L for warmwater species; safe long-term levels are often taken as 0.05-0.1 times the 96-hour LC50 (0.050-0.150 mg/L NH3-N for warmwater fish at 0.05).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "acute toxicity tests, review"
+      },
+      "qualifiers": {
+        "species": "tilapia"
+      },
+      "source_metadata": {
+        "source_id": "boyd_2013_gsa_ammonia_toxicity",
+        "source_type": "trade_article_by_researcher",
+        "source_tier": "tier_2",
+        "citation": "Boyd CE (2013). Ammonia toxicity degrades animal health, growth. Global Aquaculture Advocate, Nov/Dec 2013, https://www.globalseafood.org/advocate/ammonia-toxicity-degrades-animal-health-growth/"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Expert review in a trade magazine; the tilapia value is a table entry without the test conditions.",
+        "confidence_reason": "The tilapia LC50 sits inside the warmwater band; a recent juvenile test found 0.86 mg/L ammonia-N (FMORT_0009), so the value is uncertain by about 3 times.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "boyd_2013_gsa_ammonia_toxicity",
+            "motamedi_tehrani_2025_sci_rep_15_559"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "ammonia-toxicity",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "no test conditions printed"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "FMORT_0009 is about 3 times lower"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0009",
+      "statement": "In a 96-hour static test (ammonium chloride) on Nile tilapia juveniles of 57.3 +/- 16.7 g, the LC50 of ammonia-N was 1.42, 1.365, 1.187 and 0.86 mg/L at 24, 48, 72 and 96 hours; the paper does not say whether the value is total ammonia or un-ionised ammonia.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "laboratory acute toxicity test"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "juvenile"
+      },
+      "source_metadata": {
+        "source_id": "motamedi_tehrani_2025_sci_rep_15_559",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Motamedi-Tehrani J, Peyghan R, Shahriari A, et al. (2025). The influence of ammonia-N and salinity levels on oxidative stress markers, hepatic enzymes, and acid phosphatase activity in Nile tilapia (Oreochromis niloticus). Scientific Reports 15: 559, https://www.nature.com/articles/s41598-024-84136-2"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, but the ammonia form and the test pH and temperature are not in the text read.",
+        "confidence_reason": "If the value is total ammonia-N, the NH3-N LC50 is much lower than 0.86; the model uses 0.86 as the high-deaths end with this warning.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "motamedi_tehrani_2025_sci_rep_15_559",
+            "boyd_2013_gsa_ammonia_toxicity"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "ammonia-toxicity",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "ammonia form not stated"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "FMORT_0008 is about 3 times higher"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0010",
+      "statement": "For fertilised eggs and newly hatched larvae of Nile tilapia, the lethal dose of un-ionised ammonia ranged from 0.06 to 1.5 mg/L NH3-N and the 96-hour LC50 was 0.8 mg/L.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hatchery, eggs and larvae"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "larva"
+      },
+      "source_metadata": {
+        "source_id": "el_greisy_2016_ejar_42_215",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "El-Greisy ZA, Elgamal AE, Ahmed NAM (2016). Effect of prolonged ammonia toxicity on fertilized eggs, hatchability and size of newly hatched larvae of Nile tilapia, Oreochromis niloticus. Egyptian Journal of Aquatic Research 42(2): 215-222, https://doaj.org/article/f4c1dca0cf5143fabbc3a0cbab5694fa"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed; abstract read only.",
+        "confidence_reason": "Larval stage only; the engine starts fish at 1 g, so this value is kept as context, not used.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "el_greisy_2016_ejar_42_215"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "ammonia-toxicity"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "eggs and larvae"
+          },
+          {
+            "reason": "imprecision",
+            "note": "abstract only"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0011",
+      "statement": "Common carp fingerlings of 3.1 +/- 0.4 g exposed to total ammonia of 1.25-6.25 mg/L had a 96-hour median lethal concentration of 1.17 mg/L un-ionised ammonia; first deaths came 16 hours after exposure in the highest group, and the maximum sub-lethal concentration was 0.12 mg/L NH3.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "laboratory acute toxicity test, aquaria"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "fingerling"
+      },
+      "source_metadata": {
+        "source_id": "gau_japu_article_4030_carp_nh3",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_3",
+        "citation": "Short time exposure to lethal concentrations of unionized ammonia in common carp (Cyprinus carpio) fingerling. Journal of Aquaculture Development (Gorgan University), article 4030, https://japu.gau.ac.ir/article_4030.html?lang=en"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "University journal; authors, year, pH and temperature are not on the English abstract page.",
+        "confidence_reason": "Within Boyd's 1.0-3.0 mg/L warmwater band (FMORT_0008) after conversion to NH3-N (1.17 x 14/17 = 0.96).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "gau_japu_article_4030_carp_nh3",
+            "boyd_2013_gsa_ammonia_toxicity"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "ammonia-toxicity",
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one test, abstract only"
+          },
+          {
+            "reason": "indirectness",
+            "note": "unit form inferred"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0012",
+      "statement": "Common carp early fingerlings (about 0.8 g) had a critical thermal maximum of 39.7, 40.6 and 42.9 C and a critical thermal minimum of 8.4, 8.6 and 10.2 C after acclimation to 25, 30 and 35 C.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "laboratory thermal tolerance test"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "fingerling",
+        "temperature_c": "25-35 acclimation"
+      },
+      "source_metadata": {
+        "source_id": "chatterjee_2004_j_therm_biol_29_265",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Chatterjee N, Pal AK, Manush SM, Das T, Mukherjee SC (2004). Thermal tolerance and oxygen consumption of Labeo rohita and Cyprinus carpio early fingerlings acclimated to three different temperatures. Journal of Thermal Biology 29: 265-270, https://rnlkwc.ac.in/pdf/publication/Thermal-tolerance-and-oxygen-consumption-of-Labeorohita-and-Cyprinuscarpio-early-fingerlings-acclimated-to-three-different-temperatures.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed table, read from the PDF.",
+        "confidence_reason": "Critical thermal limits are reached by a steady ramp and end at loss of balance, not death; warm-acclimated carp only (cold-acclimated carp survive near freezing, FAO 'can survive cold winter periods').",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "chatterjee_2004_j_therm_biol_29_265"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "CT limits, not lethal exposure; small fish"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0013",
+      "statement": "Nile tilapia held at 27 C in severe hypoxia of 2.1 kPa O2 (10 percent air saturation) for 2 to 24 hours survived by lowering their metabolism; loss of equilibrium did not occur until conditions became near-anoxic.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "laboratory respirometry"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "temperature_c": "27"
+      },
+      "source_metadata": {
+        "source_id": "bergstedt_2021_cbp_a_257_110956",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Bergstedt JH, Pfalzgraff T, Skov PV (2021). Hypoxia tolerance and metabolic coping strategies in Oreochromis niloticus. Comparative Biochemistry and Physiology A 257: 110956, https://orbit.dtu.dk/en/publications/hypoxia-tolerance-and-metabolic-coping-strategies-in-oreochromis-/"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed; abstract read.",
+        "confidence_reason": "Agrees with SRAC 282 that tilapia survive short spells near 0.8 mg/L (OWQ_0001); gives no lethal concentration or death share, so the model keeps 0.8 mg/L.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "bergstedt_2021_cbp_a_257_110956",
+            "srac_282"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "laboratory hypoxia, no death count"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0014",
+      "statement": "PeerJ (2023) cites a semi-lethal low temperature of 9.39-10.13 C for Nile tilapia and 7.82-8.44 C for blue tilapia (Oreochromis aureus), and says tilapia are damaged below 15 C.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "review citation in a laboratory cold-stress study"
+      },
+      "qualifiers": {
+        "species": "tilapia"
+      },
+      "source_metadata": {
+        "source_id": "yang_2023_peerj_11_e15599",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Yang C, Fan H, Ge L, Ma Q, Jiang M, Wen H (2023). Comparative analysis of quantitative phosphoproteomics between two tilapias (Oreochromis niloticus and Oreochromis aureus) under low-temperature stress. PeerJ 11: e15599, https://pmc.ncbi.nlm.nih.gov/articles/PMC10340112"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Secondary citation of earlier studies; fish size and acclimation not given.",
+        "confidence_reason": "Agrees with the 10-12 C lethal range in OWQ_0034 (FAO, SRAC 282, a cold-tolerance trial).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "yang_2023_peerj_11_e15599",
+            "fao_nile_tilapia_fact_sheet_rakocy",
+            "srac_282"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "water-temperature-limits",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "secondary citation"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    },
+    {
+      "fact_id": "FMORT_0015",
+      "statement": "SRAC 282: tank farms apply 'assumptions about mortality rate' to set the stocking number; live tilapia 'can be transported by truck for 18 hours or more with little mortality' with good preparation; handling the fish fewer times between tank and live-haul tank 'will significantly improve their survival'; and DO should be kept at 4.0 mg/L or more while the tank is drained and the fish crowded.",
+      "domain": "operations",
+      "type": "requirement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tank culture, harvest and live transport"
+      },
+      "qualifiers": {
+        "species": "tilapia"
+      },
+      "source_metadata": {
+        "source_id": "srac_282_tank_culture_tilapia_2009",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "DeLong DP, Losordo TM, Rakocy JE (2009). Tank culture of tilapia. SRAC Publication No. 282, https://blogs.ifas.ufl.edu/santarosaco/files/2013/06/Tilapia-Tank-Culture-SRAC.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish deaths thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Extension fact sheet, quoted.",
+        "confidence_reason": "Qualitative: it gives no loss rate after stocking or handling, which stays a gap.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-survival",
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish deaths thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "no numbers for handling losses"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_043"
+    }
+  ]
+}

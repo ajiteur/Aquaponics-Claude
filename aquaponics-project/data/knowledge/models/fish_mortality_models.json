@@ -1,0 +1,245 @@
+{
+  "version": "0.1",
+  "status": "candidate_pending_user_review",
+  "approval_batch": "batch_043",
+  "approval_status": "pending",
+  "description": "Fish deaths model (candidate, Approval Batch 043): a daily background death rate per phase from sourced cycle survival, plus event deaths when free ammonia, dissolved oxygen or water temperature pass a sourced lethal limit. Used by src/fish_mortality.py, the daily engine (opt-in scenario block fish_mortality) and the year run (src/nitrogen_balance.py). Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety.",
+  "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
+  "code": "src/fish_mortality.py",
+  "added_date_local": "2026-12-05",
+  "model_id": "fish_mortality_v0",
+  "cases": {
+    "text": "Each value has a low-deaths and a high-deaths end. Case 'low' uses the low-deaths end of every value, case 'high' the high-deaths end, case 'mid' the midpoint of the two. Run all three as a range.",
+    "default_case": "mid"
+  },
+  "background_rule": {
+    "text": "Daily death rate = 1 - S^(1/days), where S is the sourced survival over a phase that lasted 'days'. This spreads the cycle's deaths evenly over the days. Real deaths come in clusters (after stocking, during disease), so a daily rate is an average, not a forecast.",
+    "basis": "arithmetic on the cited survival and duration"
+  },
+  "event_rule": {
+    "text": "On a day when a reading is at or past a lethal limit, an extra share of the fish die: 1 - 0.5^(24 / test_hours). For a 96 h LC50 this is about 15.9 percent a day, so half the fish die in 4 days, which is what an LC50 means. The same convention is used for the oxygen and temperature limits, which are not LC50 tests (Batch 043 C1).",
+    "test_hours": 96,
+    "convention_status": "ammonia: from the LC50 definition; oxygen and temperature: modelling convention pending Ajit (Approval Batch 043 C1)",
+    "combine": "survival today = (1 - background rate) x product over events of (1 - event share)"
+  },
+  "count_rule": "Deaths are whole fish. The fractional part of the expected deaths is carried to the next day, so the long-run count matches the rate.",
+  "species": {
+    "tilapia": {
+      "common_name": "Nile tilapia",
+      "phase_boundary_g": {
+        "value": 50.0,
+        "text": "nursery below 50 g, grow-out from 50 g (the smallest grow-out stocking size)",
+        "fact_ids": [
+          "FST_0005",
+          "FST_0006"
+        ]
+      },
+      "background": {
+        "nursery": {
+          "low_deaths": {
+            "survival": 0.92,
+            "days": 42,
+            "fact_ids": [
+              "FMORT_0004"
+            ],
+            "daily_rate": 0.0019833
+          },
+          "high_deaths": {
+            "survival": 0.865,
+            "days": 42,
+            "fact_ids": [
+              "FMORT_0004"
+            ],
+            "daily_rate": 0.003447
+          },
+          "note": "One small trial (2-3 cm fingerlings in 30 cm circular tanks with a current). The still-water control had 52 percent survival and is left out as a tank design fault. Gap: a commercial tilapia nursery tank survival."
+        },
+        "growout": {
+          "low_deaths": {
+            "survival": 0.983,
+            "days": 168,
+            "fact_ids": [
+              "FISH_0006",
+              "FMORT_0001"
+            ],
+            "daily_rate": 0.0001021
+          },
+          "high_deaths": {
+            "survival": 0.9,
+            "days": 180,
+            "fact_ids": [
+              "FST_0008"
+            ],
+            "daily_rate": 0.0005852
+          },
+          "note": "Tank and RAS grow-out of Nile tilapia. Left out of the range: red tilapia 89.9 percent at double density (FMORT_0001), 79-81 percent in open outdoor tanks with heron predation (FMORT_0002), 65 percent in cages with streptococcosis (FMORT_0003), and the ASC certification floor of 65 percent (FFP_0005)."
+        }
+      },
+      "events": {
+        "ammonia": {
+          "reading": "nh3_n_mg_l",
+          "compare": "at_or_above",
+          "unit": "mg/L NH3-N",
+          "low_deaths": 2.88,
+          "high_deaths": 0.86,
+          "test_hours": 96,
+          "kind": "96 h LC50",
+          "fact_ids": [
+            "FMORT_0008",
+            "FMORT_0009"
+          ],
+          "note": "FMORT_0009 reports 'ammonia-N' without saying TAN or NH3-N; if it is TAN the true NH3-N LC50 is lower. Larvae are more sensitive (FMORT_0010) but the engine has no larval stage."
+        },
+        "low_oxygen": {
+          "reading": "do_min_mg_l",
+          "compare": "below",
+          "unit": "mg/L",
+          "low_deaths": 0.8,
+          "high_deaths": 0.8,
+          "test_hours": 96,
+          "kind": "survival under 10 minutes at 0.8 mg/L (not an LC50)",
+          "fact_ids": [
+            "OWQ_0001",
+            "FMORT_0013"
+          ],
+          "note": "Tilapia can hold out at 10 percent saturation for hours (FMORT_0013), so the limit uses the extension value only."
+        },
+        "cold": {
+          "reading": "temp_c",
+          "compare": "below",
+          "unit": "C",
+          "low_deaths": 10.0,
+          "high_deaths": 12.0,
+          "test_hours": 96,
+          "kind": "lethal low temperature (not an LC50)",
+          "fact_ids": [
+            "OWQ_0034"
+          ]
+        },
+        "heat": {
+          "reading": "temp_c",
+          "compare": "above",
+          "unit": "C",
+          "low_deaths": 42.0,
+          "high_deaths": 42.0,
+          "test_hours": 96,
+          "kind": "upper lethal temperature (not an LC50)",
+          "fact_ids": [
+            "FMORT_0003"
+          ]
+        }
+      }
+    },
+    "common_carp": {
+      "common_name": "Common carp",
+      "phase_boundary_g": {
+        "value": 120.0,
+        "text": "nursery below 120 g, grow-out from 120 g (end weight of the RAS nursery phase)",
+        "fact_ids": [
+          "FMORT_0006"
+        ]
+      },
+      "background": {
+        "nursery": {
+          "low_deaths": {
+            "survival": 0.8,
+            "days": 90,
+            "fact_ids": [
+              "CARP_0004",
+              "FMORT_0006"
+            ],
+            "daily_rate": 0.0024763
+          },
+          "high_deaths": {
+            "survival": 0.8,
+            "days": 90,
+            "fact_ids": [
+              "CARP_0004",
+              "FMORT_0006"
+            ],
+            "daily_rate": 0.0024763
+          },
+          "note": "One RAS farm model (1.05 to 120 g in 90 days). Pond nursery survival is far lower (FST_0012, FMORT_0007) and is left out: ponds have predators that tanks do not."
+        },
+        "growout": {
+          "low_deaths": {
+            "survival": 0.97,
+            "days": 215,
+            "fact_ids": [
+              "CARP_0004",
+              "FMORT_0006"
+            ],
+            "daily_rate": 0.0001417
+          },
+          "high_deaths": {
+            "survival": 0.97,
+            "days": 133,
+            "fact_ids": [
+              "CARP_0005"
+            ],
+            "daily_rate": 0.000229
+          },
+          "note": "Same 97 percent survival over a long RAS grow-out (215 days in the table; the text says 35 weeks) and a short aquaponic trial (133 days)."
+        }
+      },
+      "events": {
+        "ammonia": {
+          "reading": "nh3_n_mg_l",
+          "compare": "at_or_above",
+          "unit": "mg/L NH3-N",
+          "low_deaths": 0.96,
+          "high_deaths": 0.96,
+          "test_hours": 96,
+          "kind": "96 h LC50 (1.17 mg/L NH3 x 14/17)",
+          "fact_ids": [
+            "FMORT_0011",
+            "FMORT_0008"
+          ]
+        },
+        "low_oxygen": {
+          "reading": "do_min_mg_l",
+          "compare": "below",
+          "unit": "mg/L",
+          "low_deaths": 0.3,
+          "high_deaths": 0.3,
+          "test_hours": 96,
+          "kind": "low end of the survival range 0.3-0.5 mg/L (not an LC50)",
+          "fact_ids": [
+            "CARP_0001"
+          ]
+        },
+        "cold": {
+          "reading": "temp_c",
+          "compare": "below",
+          "unit": "C",
+          "low_deaths": 8.4,
+          "high_deaths": 10.2,
+          "test_hours": 96,
+          "kind": "critical thermal minimum of 0.8 g fingerlings acclimated to 25-35 C (not an LC50)",
+          "fact_ids": [
+            "FMORT_0012"
+          ],
+          "note": "Cold-acclimated carp tolerate much colder water; this limit fits warm water only."
+        },
+        "heat": {
+          "reading": "temp_c",
+          "compare": "above",
+          "unit": "C",
+          "low_deaths": 42.9,
+          "high_deaths": 39.7,
+          "test_hours": 96,
+          "kind": "critical thermal maximum of 0.8 g fingerlings acclimated to 25-35 C (not an LC50)",
+          "fact_ids": [
+            "FMORT_0012"
+          ]
+        }
+      }
+    }
+  },
+  "gaps": [
+    "Deaths in the first days after stocking or handling: no sourced rate (SRAC 282 says farms add an expected loss to the stocking number, FMORT_0015).",
+    "A commercial tilapia nursery tank survival (only one small trial).",
+    "Event loss fractions for low oxygen and temperature (Batch 043 C1).",
+    "Disease outbreaks: no daily rate; the model has no disease state."
+  ]
+}

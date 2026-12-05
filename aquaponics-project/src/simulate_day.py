@@ -6,6 +6,7 @@ from datetime import datetime, UTC
 import decoupled_loop
 import feeding_schedule
 import fish_growth
+import fish_mortality
 import motor_control
 import nitrate_sinks
 import nitrification_model
@@ -639,6 +640,25 @@ def step_day(scenario: dict) -> dict:
     # over the day and sets the pump and aerator watts and hours used below. Off when not in the scenario.
     motor_summary = motor_control.step_day(scenario, daily_feed_kg) if scenario.get("motor_control") else None
 
+    # Fish deaths (candidate fish_mortality_v0, Batch 043). Off unless the scenario has a fish_mortality block.
+    # Dead fish leave at the average weight, so the average weight does not change.
+    mortality_summary = None
+    mortality_cfg = scenario.get("fish_mortality") or {}
+    if mortality_cfg.get("model") == fish_mortality.MODEL_ID:
+        case = mortality_cfg.get("case", "mid")
+        fm = fish_mortality.day_deaths(
+            fish_batch["species_id"], fish_batch["count"], fish_batch["average_weight_g"], case,
+            carry=fish_batch.get("mortality_carry", 0.0), nh3_n_mg_l=water["unionized_nh3_n_mg_L"],
+            do_min_mg_l=water.get("dissolved_oxygen_min_mg_L") if motor_summary else water.get("dissolved_oxygen_mg_L"),
+            temp_c=water_temp_c)
+        if fm["deaths"]:
+            fish_batch["total_biomass_kg"] = round(
+                max(0.0, fish_batch["total_biomass_kg"] - fm["deaths"] * fish_batch["average_weight_g"] / 1000.0), 3)
+            fish_batch["count"] -= fm["deaths"]
+        fish_batch["mortality_count"] = fish_batch.get("mortality_count", 0) + fm["deaths"]
+        fish_batch["mortality_carry"] = fm["carry"]
+        mortality_summary = {"case": case, **fm}
+
     # Energy / cost
     daily_energy_kwh = (
         (equipment["pump_power_w"] * equipment["pump_hours_per_day"]) +
@@ -665,6 +685,7 @@ def step_day(scenario: dict) -> dict:
         "ph_swing": ph_swing_summary,
         "plant_loop": plant_loop_summary,
         "motors": motor_summary,
+        "fish_mortality": mortality_summary,
         "nitrate_availability_score": round(nitrate_availability_score, 3),
         "fish_growth_score": fish_score,
         "plant_growth_score": plant_score,
