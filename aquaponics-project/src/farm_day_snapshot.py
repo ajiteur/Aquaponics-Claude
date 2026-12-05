@@ -295,6 +295,11 @@ def fish_stage_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
                 for name, unit in FISH_STAGE_READINGS}
     basis = FISH_STAGE_BASIS.format(context=context, facts=", ".join(limit["fact_ids"]))
     density = round(biomass / (tank_l / 1000.0), 2) if biomass is not None and tank_l else None
+    cohorts = get_path(state, "fish_batch.cohorts")
+    if cohorts:
+        # Staggered tanks (Batch 041): the fullest tank sets the density.
+        density = round(max(c["total_biomass_kg"] / (c["tank_volume_l"] / 1000.0) for c in cohorts), 2)
+        basis += "; fullest of the staggered tanks"
     o2 = fish_stages.oxygen_kg_per_day(species, weight, temp, biomass, model) if None not in (weight, temp, biomass) else None
     values = {
         "life_stage": fish_stages.stage_for_weight(species, weight, model) if weight is not None else None,

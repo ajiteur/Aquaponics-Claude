@@ -11,6 +11,8 @@
      "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json",
      "note": "No pH buffer in this scenario: pH and alkalinity are placeholders, so base dosing has no modelled effect."}
   ],
+  "starter_unit": {"feed": "plan", "fish_tank_volume_l": 4700, "fish_tanks": 4,
+    "_basis": "Approval Batch 041, approved by Ajit 2026-12-05: C1 feed by the feeding plan (the Normal option stays the scenario's 1 % rate), C3 four staggered fish tanks harvested in turn, C4 fish tank about 4,700 L for the 11.25 m2 raft (the plan's mean feed then meets the UVI design band, runs/nitrogen_balance_year.json). The added tank volume is added to the system water. Tank count per tank, stock and market size and the stagger come from src/nitrogen_balance.staggered_cohorts. Design choices, not evidence."},
   "locked": {
     "common_carp": "Daily model not yet: no carp growth and feed model in data/simulation/species (build card only).",
     "coriander": "Daily model not yet: no coriander crop-cycle profile in data/simulation/species (build card only).",

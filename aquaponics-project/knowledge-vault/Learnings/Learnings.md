@@ -16,6 +16,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Nitrification Model Findings|Nitrification Model Findings]]: the nitrification and nitrate fixes in detail
 - [[Learnings/Nitrogen Balance|Nitrogen Balance]]: fish feed against plant uptake over a year, old 1 % feed against the feeding plan, one batch against staggered tanks
 - [[Learnings/Fish Deaths|Fish Deaths]]: daily fish deaths per stage and lethal limits for ammonia, oxygen and temperature; what deaths do to the year run
+- [[Learnings/Sensitivity Ranking|Sensitivity Ranking]]: which open values move cost per kg and fish cycles per year most (year run and cost view)
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
 - [[Learnings/Farm Viability Inputs|Farm Viability Inputs]]: inputs for the shelved go/no-go, kept for history
 

@@ -203,6 +203,7 @@ function stepDay() {
   for (const el of $("toast").querySelectorAll(".prob[data-rule]")) el.remove();
   for (const p of out.problems.filter(p => !dismissed.has(p.rule_id)).slice(0, 3)) toast(p, out.new_problems.includes(p.rule_id));
   if (out.harvest) toast({severity:"info", title:`Harvest day: ${num(out.harvest.harvested_mass_kg, 1)} kg cut (harvested mass, not saleable mass)`, countermeasures:[], value:null});
+  if (out.fish_harvest) toast({severity:"info", title:`Fish harvest: tank ${out.fish_harvest.tanks.map(t => t.tank).join(", ")}, ${num(out.fish_harvest.harvested_kg, 1)} kg; restocked with fingerlings`, countermeasures:[], value:null});
   renderPanel();
 }
 const AT_RISK = {fish_survival: "Fish survival", water_chemistry: "Water chemistry", fish_growth: "Fish growth", crop_stress: "Crop stress", cost: "Cost"};
@@ -320,7 +321,8 @@ function renderPanel() {
     ${tab === "nursery" ? nurseryHtml() + condHtml() : ""}
     ${tab === "fish_tank" ? feedHtml() : ""}
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
-      <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
+      <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>
+      <h3>Fish harvests</h3><p class="mute">${hist.filter(h => h.fish_harvest).map(h => `Day ${h.fish_harvest.day}: ${num(h.fish_harvest.harvested_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
     ${tab === "motors" ? motorsHtml() : ""}
     ${actionsHtml(tab)}
     ${guideHtml(tab)}`;
