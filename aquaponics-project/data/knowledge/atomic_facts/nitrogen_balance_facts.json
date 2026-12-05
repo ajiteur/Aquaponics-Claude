@@ -51,7 +51,8 @@
           {"reason": "indirectness", "note": "hydroponic transplant-to-harvest trial, not cut-and-regrow aquaponic basil"},
           {"reason": "imprecision", "note": "curve read from text, no coefficients"}
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 041)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 041)",
+        "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-05", "scope": "Approval Batch 041 A4: GRADE certainty as recorded", "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"}
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_041"
@@ -62,8 +63,7 @@
       "domain": "biology",
       "type": "observation",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "field soil, commercial and strip trials",
         "location": "Salinas Valley, California"
@@ -89,7 +89,8 @@
           "status": "corroborated",
           "source_ids": ["bottoms_smith_cahn_hartz_2012_hortscience", "cdfa_frep_lettuce_n_guidelines"]
         },
-        "research_report": "knowledge-vault/Learnings/Nitrogen Balance.md"
+        "research_report": "knowledge-vault/Learnings/Nitrogen Balance.md",
+        "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-05", "scope": "Approval Batch 041 A2: accept NBAL_0002", "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"}
       },
       "contributes_to": {
         "topics": ["nitrogen-cycle"],
@@ -104,7 +105,8 @@
         "downgrades": [
           {"reason": "indirectness", "note": "field soil lettuce, not raft aquaponics; time scaled to the raft cycle"}
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 041)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 041)",
+        "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-05", "scope": "Approval Batch 041 A4: GRADE certainty as recorded", "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"}
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_041"
@@ -158,7 +160,8 @@
         "downgrades": [
           {"reason": "indirectness", "note": "field soil lettuce, not raft aquaponics"}
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 041)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 041)",
+        "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-05", "scope": "Approval Batch 041 A4: GRADE certainty as recorded", "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"}
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_041"

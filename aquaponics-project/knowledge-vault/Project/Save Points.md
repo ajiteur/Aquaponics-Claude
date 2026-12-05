@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-027 (2026-12-05)
+
+- **Commit:** the merge of the Batch 041 records PR on `main`, after PR #125 (nitrogen balance, PR #124 folded in).
+- **What it holds:** a year-long nitrogen balance: fish harvest and restock, plant replant, daily TAN, nitrate and plant uptake, one fish batch against staggered tanks, the 1 % feed against the feeding plan (Batch 041, approved for scenario use). Two new problem cards. 204 truths accepted, 224 candidates. 566 tests.
+- **Checks:** on the records PR head: 566 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** build the Batch 041 choices: the feeding plan as the game's default feed (C1), staggered fish tanks (C3) and a 4,700 L starter fish tank (C4); and the open items listed under save-point-026.
+
 ### save-point-026 (2026-12-05)
 
 - **Commit:** the merge of the Batch 039-040 records PR on `main`, after PR #120.

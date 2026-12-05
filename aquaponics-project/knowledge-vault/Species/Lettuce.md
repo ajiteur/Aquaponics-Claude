@@ -33,7 +33,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
 - [[Truths/Nitrogen Cycle/LET_0003 Butterhead lettuce shoots had a dry-to-fresh weight ratio of 0.039 to|LET_0003 Butterhead lettuce shoots had a dry-to-fresh weight ratio of 0.039 to]] (provisional)
-- [[Truths/Nitrogen Cycle/NBAL_0002 Bottoms et al. (2012) in California field lettuce, 'lettuce N uptake|NBAL_0002 Bottoms et al. (2012) in California field lettuce, 'lettuce N uptake]] (provisional)
+- [[Truths/Nitrogen Cycle/NBAL_0002 Bottoms et al. (2012) in California field lettuce, 'lettuce N uptake|NBAL_0002 Bottoms et al. (2012) in California field lettuce, 'lettuce N uptake]] (accepted, approved)
 - [[Truths/Nitrogen Cycle/NBAL_0003 California Crop Fertilization Guidelines (CDFA FREP), lettuce 'Early|NBAL_0003 California Crop Fertilization Guidelines (CDFA FREP), lettuce 'Early]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2|NITR_0016 In a lettuce raft study, surface nitrification was 0.83 g TAN per m2]] (provisional)

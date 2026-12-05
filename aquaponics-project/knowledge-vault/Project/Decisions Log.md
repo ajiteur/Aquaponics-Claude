@@ -2,6 +2,14 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-05: Approval Batch 041 approved
+
+- **Approve Batch 041 as recommended.** Decided by Ajit ("Merged and Approve 041", project chat, 2026-12-05 04:54 Europe/Amsterdam), after he merged PR #125. NBAL_0002 is accepted; the nitrogen balance model and its two problem cards are approved for scenario use.
+- **The feeding plan becomes the game's default feed** (C1). This replaces Batch 039 C3, which kept 1 % before the year run existed. Why: 2.3 fish cycles a year against 0.8, and less feed per kg of fish.
+- **Plant uptake stays even by default; size-driven uptake is a sensitivity case** (C2). Why: the size-driven curve is low confidence and moves results by about 1 %.
+- **Starter units use staggered fish tanks** (C3), and **the starter fish tank grows to about 4,700 L for the 11.25 m² raft** (C4). Why: staggering keeps feed inside the UVI band and removes the TAN peak; the bigger tank feeds the raft that is already there.
+- **C1, C3 and C4 are decisions, not yet built.** The game and starter unit still use 1 %, one tank and 2,000 L until a later PR changes them.
+
 ## 2026-12-05: Approval Batches 039 and 040 approved
 
 - **Approve Batches 039 and 040 as recommended.** Decided by Ajit ("Merged and approve batches as recommended", project chat, 2026-12-05 04:32 Europe/Amsterdam), after he merged PR #120. Nineteen truths are accepted (12 from Batch 039, 7 from Batch 040). See [[Project/Approvals/Approval Batches 039 and 040 (one reply)|Approval Batches 039 and 040 (one reply)]].

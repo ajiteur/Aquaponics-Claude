@@ -1,6 +1,6 @@
 # Approval Batch 041
 
-Status: open. Opened 2026-12-05 in the thread "Balance fish ammonia with plant uptake". Ajit asked whether the plants can use the ammonia the growing fish make, and whether the feeding plan beats the old 1 % default over a full year. Ajit approved the plan (option A+B: one batch and staggered) on 2026-12-05. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved. Approved as recommended by Ajit on 2026-12-05 (04:54 Europe/Amsterdam, "Merged and Approve 041"), after he merged PR #125. NBAL_0002 is accepted; NBAL_0001 and NBAL_0003 stay candidates. Opened 2026-12-05 in the thread "Balance fish ammonia with plant uptake". Ajit asked whether the plants can use the ammonia the growing fish make, and whether the feeding plan beats the old 1 % default over a full year. Ajit approved the plan (option A+B: one batch and staggered) on 2026-12-05. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/nitrogen_balance_facts.json`. Model: `data/knowledge/models/nitrogen_balance_models.json`, `src/nitrogen_balance.py`, `scripts/nitrogen_balance_year.py`, run file `runs/nitrogen_balance_year.json`. Answer note: [[Learnings/Nitrogen Balance|Nitrogen Balance]].
 

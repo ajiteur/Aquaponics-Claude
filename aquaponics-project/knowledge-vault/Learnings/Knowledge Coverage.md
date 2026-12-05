@@ -13,7 +13,7 @@ Where the 398 truths sit, so you can see which areas are growing and which are t
 
 | Topic | Main topic of | Tagged | Accepted | Single source |
 |---|---|---|---|---|
-| [[Truths/Nitrogen Cycle/Nitrogen Cycle\|Nitrogen Cycle]] | 49 | 68 | 32 | 26 |
+| [[Truths/Nitrogen Cycle/Nitrogen Cycle\|Nitrogen Cycle]] | 49 | 68 | 33 | 26 |
 | [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 36 | 47 | 27 | 12 |
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 29 | 75 | 27 | 24 |
 | [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 82 | 106 | 50 | 18 |
@@ -57,7 +57,7 @@ Where the 398 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Oxygen Demand and Saturation\|Oxygen Demand and Saturation]] | Oxygen and Water Quality | 12 | 7 |
 | [[Concepts/pH Operating Range\|pH Operating Range]] | pH and Alkalinity | 12 | 3 |
 | [[Concepts/Fish Life Stages and Tank Moves\|Fish Life Stages and Tank Moves]] | Fish Growth and Feed | 13 | 7 |
-| [[Concepts/Plant Nitrogen Uptake\|Plant Nitrogen Uptake]] | Nitrogen Cycle | 13 | 1 |
+| [[Concepts/Plant Nitrogen Uptake\|Plant Nitrogen Uptake]] | Nitrogen Cycle | 13 | 2 |
 | [[Concepts/Planting Density\|Planting Density]] | Plants and Light | 14 | 11 |
 | [[Concepts/Pumps and Aeration\|Pumps and Aeration]] | Components and Design | 14 | 4 |
 | [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 16 | 5 |
