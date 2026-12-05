@@ -1,8 +1,9 @@
 {
   "version": "0.1",
-  "status": "candidate_pending_user_review",
+  "status": "approved_for_scenario_use",
   "approval_batch": "batch_041",
-  "description": "Year-long nitrogen balance (candidate, Approval Batch 041): fish feed (TAN made) against raft biofilter capacity and plant N uptake, with fish harvest and restock and plant cut and replant, as one batch or staggered. Used by src/nitrogen_balance.py and scripts/nitrogen_balance_year.py. It reuses the engine's TAN, nitrification, nitrate-sink, fish-growth, feeding-plan and plant-uptake parts; this file holds only the new choices. Scenario estimate, not validated. Not fish safety.",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-05", "scope": "Approval Batch 041 B1: nitrogen balance model approved for scenario use; C2 even uptake as default", "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"},
+  "description": "Year-long nitrogen balance (approved for scenario use, Approval Batch 041): fish feed (TAN made) against raft biofilter capacity and plant N uptake, with fish harvest and restock and plant cut and replant, as one batch or staggered. Used by src/nitrogen_balance.py and scripts/nitrogen_balance_year.py. It reuses the engine's TAN, nitrification, nitrate-sink, fish-growth, feeding-plan and plant-uptake parts; this file holds only the new choices. Scenario estimate, not validated. Not fish safety.",
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
   "code": "src/nitrogen_balance.py",
   "added_date_local": "2026-12-05",
@@ -17,7 +18,7 @@
     "equation_text": "cumulative share of one cycle's cut-mass gain at age t = (t / growing period)^k; daily N uptake = that day's gain x shoot dry matter x tissue N",
     "even_case": "k = 1: the same gain every day of the cycle. This is the daily engine (src/simulate_day.py) and the default.",
     "size_driven_case": "k from the crop entry below: small plants take up little, big plants a lot. A sensitivity case, low confidence.",
-    "choice_status": "candidate choice for Ajit (Approval Batch 041, C2): keep 'even' as the default and show 'size_driven' as a sensitivity case.",
+    "choice_status": "approved by Ajit (Approval Batch 041 C2): keep 'even' as the default and show 'size_driven' as a sensitivity case.",
     "crops": {
       "basil": {
         "exponent_k": {"value": 2.0, "confidence": "low"},

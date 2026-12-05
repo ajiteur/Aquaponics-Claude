@@ -7,6 +7,12 @@
   "scope": "Approval Batch 039 B5: problem guide approved as game and guide content",
   "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
  },
+ "approval_041": {
+  "approved_by": "Ajit",
+  "approved_date_local": "2026-12-05",
+  "scope": "Approval Batch 041 B2: two nitrogen balance problem cards approved",
+  "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"
+ },
  "_how_to_edit": "Game content, not canon. 'basis' names truth ids in data/knowledge/atomic_facts or a model file. 'action' (optional) is a game action the player can apply. 'game_rules' names problem cards in data/game/farm_game_v0.json that fire on the same issue.",
  "terms": {
   "short": "today, within hours (0-24 h)",
