@@ -299,6 +299,64 @@
   },
   {
    "gaps": [],
+   "problem_id": "fish_and_plants_out_of_step",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "One fish batch: ammonia peaks before harvest",
+   "signs": "Feed and ammonia climb as the batch grows; TAN rises in the last weeks before harvest; after restock the plants get little nitrogen.",
+   "causes": "All fish are the same age, so the daily feed swings about 6-10 times over a cycle while the plants' need stays about the same.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Cut the ration on high-TAN days and test TAN every day near harvest.",
+     "basis": "model: src/nitrogen_balance.py (Batch 041); FEED_0002",
+     "action": {"feed": 0.5}
+    },
+    {
+     "term": "medium",
+     "text": "Harvest part of the batch early to lower the feed.",
+     "basis": "model: src/nitrogen_balance.py (Batch 041)"
+    },
+    {
+     "term": "long",
+     "text": "Split the fish into 3-4 tanks stocked an equal part of a cycle apart, and harvest them in turn.",
+     "basis": "model: src/nitrogen_balance.py (Batch 041); staggered cohorts FFP_0008; UVI four tanks FISH_0006"
+    }
+   ],
+   "game_rules": ["nh3_warning"]
+  },
+  {
+   "gaps": [],
+   "problem_id": "too_few_fish_for_plants",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Too few fish for the plant area",
+   "signs": "Nitrate stays below the crop's level; plants grow slowly although the fish are fine.",
+   "causes": "The daily feed per m2 of plants is below the design band of 60-100 g/m2/day, or the fish are fed below their ration.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Feed the plan ration, not a fixed low percentage.",
+     "basis": "FEED_0002; model: src/feeding_schedule.py",
+     "action": {"feed": "plan"}
+    },
+    {
+     "term": "medium",
+     "text": "Add tank volume or aeration, so you can stock more fish.",
+     "basis": "fish_stage_models.json density limits (FST_0002, FST_0004)"
+    },
+    {
+     "term": "long",
+     "text": "Size the plant area to the feed: area = mean daily feed / 60-100 g per m2.",
+     "basis": "species_sizing_v0.json feeding_rate_ratio_g_per_m2_day (UVI, SRAC 454)"
+    }
+   ],
+   "game_rules": ["nitrate_short"]
+  },
+  {
+   "gaps": [],
    "problem_id": "pump_undersized",
    "area": "pumps_aeration",
    "station": "motors",

@@ -1,0 +1,167 @@
+{
+  "description": "Atomic facts for the year-long nitrogen balance (how plant N uptake changes with plant size and age), added 2026-12-05 (Approval Batch 041, candidates). Model: data/knowledge/models/nitrogen_balance_models.json. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "NBAL_0001",
+      "statement": "Solis-Toapanta, Fisher and Gomez (2020) grew basil in small hydroponic systems for 8 weeks; greenhouse shoot growth over time fitted a quadratic curve (indoor growth a linear one), and after week 4 the greenhouse plants took up all the N supplied every two weeks (about 1400 mg per system), while indoor plants took up less than 50 percent of it.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale DWC hydroponics, 4 plants per 7.6 L system",
+        "climate": "greenhouse 29/24 C day/night, DLI about 26 mol/m2/day; indoors 21 C, DLI 9"
+      },
+      "qualifiers": {
+        "species": "basil",
+        "life_stage": "transplant to 8 weeks",
+        "system_type": "hydroponic DWC"
+      },
+      "source_metadata": {
+        "source_id": "solis_toapanta_fisher_gomez_2020_hortscience",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Solis-Toapanta E, Fisher PR, Gomez C (2020). Growth Rate and Nutrient Uptake of Basil in Small-scale Hydroponics. HortScience 55(4):507-514, doi 10.21273/HORTSCI14727-19, https://journals.ashs.org/downloadpdf/view/journals/hortsci/55/4/article-p507.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "nitrogen balance thread (web read of the journal PDF, 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal with DOI; read from the publisher PDF.",
+        "confidence_reason": "The paper prints the growth and uptake curves only as figures, with no coefficients, so the curve shape (quadratic) is taken from the text and the model's k = 2 is our simplification. Hydroponic, not aquaponic; small systems grown from transplant, while UVI basil is cut and regrown.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": ["solis_toapanta_fisher_gomez_2020_hortscience"],
+          "note": "Same direction as field lettuce (NBAL_0002): uptake is small while plants are small and large near harvest."
+        },
+        "research_report": "knowledge-vault/Learnings/Nitrogen Balance.md"
+      },
+      "contributes_to": {
+        "topics": ["nitrogen-cycle"],
+        "concepts": ["plant-nitrogen-uptake"],
+        "species": ["basil"],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (nitrogen balance thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {"reason": "indirectness", "note": "hydroponic transplant-to-harvest trial, not cut-and-regrow aquaponic basil"},
+          {"reason": "imprecision", "note": "curve read from text, no coefficients"}
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 041)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_041"
+    },
+    {
+      "fact_id": "NBAL_0002",
+      "statement": "Bottoms et al. (2012): in California field lettuce, 'lettuce N uptake was slow in the first 4 weeks after planting, averaging less than 0.5 kg·ha−1·d−1'; uptake then rose to about 4 kg·ha−1·d−1 and 'increased linearly until harvest (≈9 weeks after planting)'.",
+      "domain": "biology",
+      "type": "observation",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "field soil, commercial and strip trials",
+        "location": "Salinas Valley, California"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "life_stage": "planting to harvest, about 9 weeks",
+        "system_type": "field soil"
+      },
+      "source_metadata": {
+        "source_id": "bottoms_smith_cahn_hartz_2012_hortscience",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Bottoms TG, Smith RF, Cahn MD, Hartz TK (2012). Nitrogen Requirements and N Status Determination of Lettuce. HortScience 47(12):1768-1774, doi 10.21273/HORTSCI.47.12.1768 (abstract read via https://www.sciencegate.app/document/10.21273/hortsci.47.12.1768)"
+      },
+      "review_metadata": {
+        "reviewed_from": "nitrogen balance thread (web read of the abstract, 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal with DOI; abstract read through an index page.",
+        "confidence_reason": "Peer-reviewed field trials with printed rates, and a state guideline repeats the pattern (NBAL_0003). Field soil, direct-seeded or transplanted, over about 9 weeks; the model scales this shape in time to the 26-day raft cycle, which is an assumption.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": ["bottoms_smith_cahn_hartz_2012_hortscience", "cdfa_frep_lettuce_n_guidelines"]
+        },
+        "research_report": "knowledge-vault/Learnings/Nitrogen Balance.md"
+      },
+      "contributes_to": {
+        "topics": ["nitrogen-cycle"],
+        "concepts": ["plant-nitrogen-uptake"],
+        "species": ["lettuce"],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (nitrogen balance thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {"reason": "indirectness", "note": "field soil lettuce, not raft aquaponics; time scaled to the raft cycle"}
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 041)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_041"
+    },
+    {
+      "fact_id": "NBAL_0003",
+      "statement": "California Crop Fertilization Guidelines (CDFA FREP), lettuce: 'Early in the season, lettuce N uptake was low. Between heading and harvest, however, N demand of lettuce was high.' 'During this period, which is generally the last month before harvest, 70-80% of total N was taken up.'",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "field soil",
+        "location": "California"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "life_stage": "heading to harvest",
+        "system_type": "field soil"
+      },
+      "source_metadata": {
+        "source_id": "cdfa_frep_lettuce_n_guidelines",
+        "source_type": "government_guideline",
+        "source_tier": "tier_1",
+        "citation": "California Department of Food and Agriculture, Fertilizer Research and Education Program, California Crop Fertilization Guidelines: Lettuce, Nitrogen, https://www.cdfa.ca.gov/is/ffldrs/frep/FertilizationGuidelines/N_Lettuce.html (cites Bottoms et al. 2012)"
+      },
+      "review_metadata": {
+        "reviewed_from": "nitrogen balance thread (web read, 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "State agency guideline page, quoted word for word.",
+        "confidence_reason": "Official guideline, but it rests on the same study as NBAL_0002, so it is not independent evidence. Field soil, not raft.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": ["cdfa_frep_lettuce_n_guidelines", "bottoms_smith_cahn_hartz_2012_hortscience"],
+          "note": "The guideline cites Bottoms et al. 2012; both describe one data set."
+        },
+        "research_report": "knowledge-vault/Learnings/Nitrogen Balance.md"
+      },
+      "contributes_to": {
+        "topics": ["nitrogen-cycle"],
+        "concepts": ["plant-nitrogen-uptake"],
+        "species": ["lettuce"],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (nitrogen balance thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {"reason": "indirectness", "note": "field soil lettuce, not raft aquaponics"}
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 041)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_041"
+    }
+  ]
+}
