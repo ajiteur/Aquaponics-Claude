@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_x6709e_ch16"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_farm_practice_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - concept/fish-feeding-ration
@@ -25,8 +25,6 @@ tags:
 # FFP_0001
 
 > An FAO fish-farm management manual tells farmers to check their fish stock monthly when inputs are low-cost, or every two weeks when feed costs are high, to sample "at least 1 to 2 percent of the total number of fish present", to record total sample weight and count all fish, to examine 10 to 15 fish for disease or parasites, and to weigh each size group or species separately in a mixed stock.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 040 A1: accept FFP_0001
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "ncrac_114_riche_garling_2003"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/fish-feeding-ration
@@ -25,8 +25,6 @@ tags:
 # FEED_0002
 
 > NCRAC Fact Sheet 114: 'Dissolved oxygen levels should be maintained above 5.0 ppm for best growth'; 'At dissolved oxygen levels between 3.0-5.0 ppm feeding should be reduced' and 'feeding should be stopped at dissolved oxygen levels below 3.0 ppm'; 'When ammonia concentrations remain elevated, or fish show signs of stress, feeding should be reduced or stopped'; 'Fish should be fed less when water temperature decreases.' The sheet gives no amount for the reduction.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A2: accept FEED_0002
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

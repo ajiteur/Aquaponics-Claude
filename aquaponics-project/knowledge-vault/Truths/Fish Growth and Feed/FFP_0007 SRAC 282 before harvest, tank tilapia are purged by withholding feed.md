@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_282_tank_culture_tilapia_2009"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_farm_practice_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # FFP_0007
 
 > SRAC 282: before harvest, tank tilapia are purged by withholding feed for 3 to 5 days while water is exchanged and cooled to about 22 C (72 F); dissolved oxygen should stay at 4.0 mg/L or higher while tanks are drained and fish crowded, and live haulers add about 6.5 lb of non-iodised salt per 100 gallons (about 7.8 ppt).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 040 A7: accept FFP_0007
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

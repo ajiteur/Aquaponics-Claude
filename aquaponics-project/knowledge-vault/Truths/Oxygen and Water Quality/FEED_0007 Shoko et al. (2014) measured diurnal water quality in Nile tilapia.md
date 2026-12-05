@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Oxygen and Water Quality"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "shoko_2014_int_aquat_res_6_56"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - concept/dissolved-oxygen-needs
@@ -25,8 +25,6 @@ tags:
 # FEED_0007
 
 > Shoko et al. (2014) measured diurnal water quality in Nile tilapia earthen ponds (monoculture and polyculture with African catfish): dissolved oxygen was lowest around midnight and before dawn, at levels the authors call dangerous for the fish; the fish were fed twice a day, 'in the morning between 0900 and 1000 hours and evening between 1500 and 1600 hours', at 5 percent of body weight.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A7: accept FEED_0007
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

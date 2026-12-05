@@ -59,7 +59,13 @@
             "note": "read through a reproduction, not the FAO PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -121,7 +127,13 @@
             "note": "read through a reproduction, not the FAO PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -187,7 +199,13 @@
             "note": "rules of thumb"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -249,7 +267,13 @@
             "note": "read through a reproduction, not the FAO PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -311,7 +335,13 @@
             "note": "read through a reproduction, not the FAO PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -322,8 +352,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "tank culture"
       },
@@ -349,7 +378,13 @@
             "fao_tp589_somerville_2014_farmhub"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A26: accept PRB_0006",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -373,7 +408,13 @@
             "note": "no failure rates or response times given"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -434,7 +475,13 @@
             "note": "anecdotes"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"

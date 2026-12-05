@@ -60,7 +60,13 @@
             "note": "seed company guide"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -71,8 +77,7 @@
       "domain": "plants",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse hydroponics"
       },
@@ -100,7 +105,13 @@
             "fao_2014_somerville_small_scale_aquaponics"
           ]
         },
-        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A14: accept NCD_0002",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -126,7 +137,13 @@
             "note": "no crop-specific seedling values"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -137,8 +154,7 @@
       "domain": "plants",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "growth room then greenhouse NFT/DFT"
       },
@@ -167,7 +183,13 @@
             "uky_hydroponic_lettuce"
           ]
         },
-        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A15: accept NCD_0003",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -191,7 +213,13 @@
             "note": "growth room, not a greenhouse nursery"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -202,8 +230,7 @@
       "domain": "plants",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "growth chamber then greenhouse DFT"
       },
@@ -232,7 +259,13 @@
             "cornell_mattson_2016_gpn_leafy_greens"
           ]
         },
-        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A16: accept NCD_0004",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -257,7 +290,13 @@
             "note": "one cultivar, growth chamber"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -320,7 +359,13 @@
             "note": "plant factory method, not a tested optimum"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -383,7 +428,13 @@
             "note": "seed company guide"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -447,7 +498,13 @@
             "note": "trade summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -458,8 +515,7 @@
       "domain": "plants",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse propagation"
       },
@@ -486,7 +542,13 @@
             "johnnys_cilantro_production_8306"
           ]
         },
-        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A20: accept NCD_0008",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -508,7 +570,13 @@
             "note": "soil and mix propagation, not aquaponic plugs"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
