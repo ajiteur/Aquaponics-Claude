@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-05: Research set-up parts, maintenance and what to avoid; record only
+
+- **Research the set-up parts and costs of the nursery, fish tanks and grow units, the maintenance timing, the maintenance parts, and what to avoid, with reasons.** Asked by Ajit (project chat, 2026-12-05 05:02 Europe/Amsterdam).
+- **Fill only the gaps the repo audit found.** Plan approved by Ajit on the plan card (05:06).
+- **Record the results as candidates only; do not add them to cost per kg yet.** Decided by Ajit on the same card ("Research and record only"). Why: the values are candidates until [[Project/Approvals/Approval Batch 044|Approval Batch 044]] is approved, and the cost tool stays clean meanwhile. Wiring is Batch 044 C3.
+
 ## 2026-12-05: Approval Batch 041 approved
 
 - **Approve Batch 041 as recommended.** Decided by Ajit ("Merged and Approve 041", project chat, 2026-12-05 04:54 Europe/Amsterdam), after he merged PR #125. NBAL_0002 is accepted; the nitrogen balance model and its two problem cards are approved for scenario use.

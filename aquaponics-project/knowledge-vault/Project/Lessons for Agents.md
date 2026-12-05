@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-05: Read official GST rates from the GST Council press release
+
+- **What happened:** the West Bengal consolidated GST rate chart could not be read. The web-fetch tool hit a robots.txt error, and curl got a proxy 403.
+- **Why:** the state tax site blocks automated access.
+- **Fix:** for India GST rates, read the GST Council or PIB press release first (gstcouncil.gov.in). Use a Tier 3 rate list only for rates the press release does not change, and label it Tier 3.
+- **Check:** each GST rate in the catalog names its source id and tier.
+
 ## 2026-12-05: Use the browser pane for NFDB and Vikaspedia pages
 
 - **What happened:** the web-fetch tool could not read the NFDB carp Package of Practices PDF (robots.txt error) or the Vikaspedia carp page (it returned only the page metadata, not the body). The carp tank practice stayed a gap.

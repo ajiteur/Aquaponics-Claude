@@ -37,7 +37,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (21 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (17 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (13 truths)
-- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (11 truths)
+- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (14 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
@@ -61,14 +61,15 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Labour|Labour]] (5 truths)
 - [[Concepts/Market Prices|Market Prices]] (34 truths)
-- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (5 truths)
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (7 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (6 truths)
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (6 truths)
-- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (14 truths)
+- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (16 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
+- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (15 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
 

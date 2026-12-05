@@ -1,0 +1,55 @@
+---
+fact_id: "MNT_0005"
+domain: "operations"
+topic: "Components and Design"
+type: "guidance"
+confidence: "medium"
+status: "provisional"
+source_id: "fao_tp589_somerville_2014"
+source_tier: "tier_1"
+source_gate: "trusted"
+source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
+approved_by: null
+approved_date: null
+tags:
+  - truth
+  - operations
+  - candidate
+  - topic/components-design
+  - concept/maintenance-materials
+---
+
+# MNT_0005
+
+> FAO TP 589 on pumps: 'High-quality water pumps should preferably be used in order to guarantee a long life span and energy efficiency' (they keep their capacity for at least 1-2 years); 'the internal filter will need cleaning every 2-3 weeks'; place the submersible pump 'in an accessible location because periodic cleaning is necessary' and lift it off the tank bottom 'so that the tank can never be pumped dry'; 'Air pumps generally have a longer life than submersible water pumps'; a combined AC/DC air pump is 'preferable' for power cuts. OASE (Aquamax Eco Twin manual): 'Clean the pump as required but at least twice a year' (housing, impeller and seal, with a brush); 'Never use aggressive cleaning agents or chemical solutions'.
+
+**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
+
+## Context
+
+- system: small-scale aquaponics
+
+## Source
+
+- Source ID: `fao_tp589_somerville_2014`
+- Section: `unknown`
+- Source type: `technical_manual`
+
+## Reliability
+
+- Source tier: tier_1
+- Source gate: trusted (FAO technical paper; OASE is a maker's manual (Tier 3) for one pump series.)
+- Confidence: medium. Reason: Two sources give two different intervals for two different tasks (inlet filter every 2-3 weeks; full clean at least twice a year). Kept as a context split by task. 'Never run dry' is already PRB_0003.
+- Corroboration: corroborated; `fao_tp589_somerville_2014`, `oase_aquamax_eco_twin_manual`
+- Certainty (GRADE): moderate; downgraded for imprecision (pump life 1-2 yr is a quality statement, not a test)
+- Rank: not recorded
+- Qualifiers: system type small-scale aquaponics
+
+## Approval
+
+- Not yet approved.
+
+## Contributes to
+
+- [[Truths/Components and Design/Components and Design|Components and Design]]
+- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]]
