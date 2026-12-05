@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (50)
+## Truths (51)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -30,6 +30,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Nitrogen Cycle/HYN_0001 In small recirculating deep-water-culture basil systems fed a|HYN_0001 In small recirculating deep-water-culture basil systems fed a]] (provisional)
 - [[Truths/Nitrogen Cycle/HYN_0002 Penn State Extension gives a Modified Sonneveld nutrient solution for|HYN_0002 Penn State Extension gives a Modified Sonneveld nutrient solution for]] (provisional)
+- [[Truths/Nitrogen Cycle/NBAL_0001 Solis-Toapanta, Fisher and Gomez (2020) grew basil in small|NBAL_0001 Solis-Toapanta, Fisher and Gomez (2020) grew basil in small]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]

@@ -4,6 +4,27 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-05: Nitrogen balance over a year, 1 % feed against the feeding plan (scenario estimate, not validated)
+
+Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india
+
+New candidate year run `src/nitrogen_balance.py` and `scripts/nitrogen_balance_year.py` ([[Project/Approvals/Approval Batch 041|Approval Batch 041]]). It joins the engine's feed-to-TAN, raft nitrification, nitrate sinks, fish growth, feeding plan and plant uptake, with fish harvest and restock and plant replant. Day 60 matches the daily engine exactly (fish 109 g and 180 g). Answer note: [[Learnings/Nitrogen Balance|Nitrogen Balance]].
+
+| Basil, 28 °C, pH 6.9 | Fish days 50-500 g | Fish kg/yr | Basil kg/yr | Feed g/m²/day | Max TAN mg/L |
+|---|---:|---:|---:|---|---:|
+| Starter unit, 1 %, one batch | 436 | 34 | 51 | 4-35 | 0.9 |
+| Starter unit, plan, staggered | 156 | 94 | 117 | 26-42 | 1.0 |
+| Balanced unit, plan, one batch | 156 | 223 | 230 | 29-188 | 9.8 |
+| Balanced unit, plan, staggered | 156 | 222 | 222 | 62-100 | 2.5 |
+
+- **The plan beats 1 %:** 2.3 fish cycles a year against 0.8, and 1.63 against 1.85 kg feed per kg fish gain. Feed and fingerlings cost ₹74-77 against ₹83-86 per kg fish in Karnataka.
+- **The starter unit is short of nitrogen** with both rules: the feed per m² stays below the UVI band of 60-100 g.
+- **One batch in a balanced unit overloads the raft before harvest** (up to 1.16 times capacity). At pH 7.5, free NH3 reaches 0.12 mg/L against the 0.08 warning. Four staggered tanks hold the feed inside the UVI band.
+- **Plant size changes little:** the size-driven uptake curve moves output by about 1 %. The fish cycle, not the plant cycle, drives the swing.
+- **Plants take 10-19 % of the TAN made,** inside the published 9-17 % (NITR_0012).
+
+**Model limits:** pH, DO and temperature held; no mortality; restock the same day; residual N loss calibrated at UVI water per m²; money counts only feed, fingerlings and sale value.
+
 ## 2026-12-05: Feeding plan against the scenario ration (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce

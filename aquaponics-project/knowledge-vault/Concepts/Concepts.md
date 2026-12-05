@@ -11,7 +11,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (19 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
-- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (10 truths)
+- [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (13 truths)
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
