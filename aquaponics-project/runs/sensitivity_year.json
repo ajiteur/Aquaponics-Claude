@@ -28,6 +28,8 @@
        "path": "ration_response.maintenance_temperature_scaling.s_per_c", "meta_path": "ration_response.maintenance_temperature_scaling"},
       {"id": "stages.tilapia_stocking_g", "label": "tilapia stocking size into grow-out (g)", "model": "fish_stages",
        "kind": "pin", "path": "species.tilapia.min_growout_stocking_g"},
+      {"id": "mortality.tilapia_growout_daily_rate", "label": "tilapia grow-out deaths (share per day; base is the mid case)", "model": "fish_mortality",
+       "kind": "pin", "path": "species.tilapia.background.growout.daily_rate_range", "meta_path": "species.tilapia.background.growout.low_deaths"},
       {"id": "stages.tilapia_market_g", "label": "tilapia market size, small-scale aquaponics (g)", "model": "fish_stages",
        "kind": "pin", "path": "species.tilapia.market_size_g_by_channel.small_scale_aquaponics"},
       {"id": "stages.tilapia_density_limit", "label": "tilapia density limit, small-scale aquaponics (kg/m3)", "model": "fish_stages",

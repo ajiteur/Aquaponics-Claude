@@ -148,7 +148,7 @@ def staggered_cohorts(scenario: dict, feeding: dict, tanks: int, model: dict | N
         w += fish_growth.fish_day(feed, w, temp, gm, do_mg_l=do)["gain_g"]
     return [{"tank": i + 1, "tank_volume_l": round(tank_l, 1), "count": count, "age_days": a,
              "average_weight_g": round(weights[a], 2), "total_biomass_kg": round(count * weights[a] / 1000.0, 4),
-             "restock_weight_g": stock_g, "market_weight_g": market_g} for i, a in enumerate(ages)]
+             "restock_weight_g": stock_g, "market_weight_g": market_g, "stock_count": count} for i, a in enumerate(ages)]
 
 
 def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_shape: str = "even",

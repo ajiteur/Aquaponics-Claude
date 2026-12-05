@@ -49,6 +49,7 @@ sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 import feeding_schedule  # noqa: E402
 import fish_growth  # noqa: E402
+import fish_mortality  # noqa: E402
 import fish_stages  # noqa: E402
 import nitrate_sinks  # noqa: E402
 import nitrification_model  # noqa: E402
@@ -80,7 +81,7 @@ PROBE = 1.1
 
 # Year-run models the tool can change in memory: name -> the module whose load_model() the year run calls.
 MODEL_MODULES = {"fish_growth": fish_growth, "feeding_schedule": feeding_schedule, "fish_stages": fish_stages,
-                 "nitrification": nitrification_model, "nitrate_sinks": nitrate_sinks}
+                 "nitrification": nitrification_model, "nitrate_sinks": nitrate_sinks, "fish_mortality": fish_mortality}
 
 
 # --- paths into nested JSON -------------------------------------------------

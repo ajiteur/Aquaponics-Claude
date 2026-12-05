@@ -25,6 +25,10 @@
     "default_region": "netherlands",
     "block": {"pump_mode": "continuous", "aerator_mode": "continuous", "night_hours": [20, 6]}
   },
+  "fish_mortality": {
+    "_note": "Fish deaths are on in every playable start (Ajit, 2026-12-05, Batch 043 plan): a daily background rate per phase plus lethal-limit events (src/fish_mortality.py, candidate fish_mortality_v0). The case is the mid case.",
+    "block": {"model": "fish_mortality_v0", "case": "mid"}
+  },
   "actions": [
     {"action_id": "feed", "label": "Feed ration", "station": "fish_tank",
      "options": [{"value": 0, "label": "Skip"}, {"value": 0.5, "label": "Half"}, {"value": 1, "label": "Normal"}, {"value": 2, "label": "Double"}, {"value": "plan", "label": "Plan"}],
@@ -87,6 +91,15 @@
        {"term": "short", "text": "Keep the pump on at night, so the fish tank shares the oxygen of the whole system.", "action": {"pump_mode": "continuous"}, "basis": "model mechanism: mixed volume (src/motor_control.py)"},
        {"term": "medium", "text": "Fit a DO probe and a controller, so the aerator runs when DO is low and saves power when it is high.", "basis": "motor_control_models.json motor_on_off_rules do_band"},
        {"term": "long", "text": "Keep a backup air pump or power supply: restore aeration within about 20 minutes.", "basis": "OWQ_0018 (SRAC 453)"}
+     ]},
+    {"rule_id": "fish_deaths_event", "at_risk": "fish_survival", "title": "Fish are dying: a reading is at a lethal limit", "severity": "high",
+     "reading": "fish.lethal_events_today", "compare": "above", "threshold_value": 0,
+     "threshold_basis": "model definition: count of lethal-limit events today (free NH3, low DO, cold, heat); about 16 % of the fish die each day the reading stays past the limit (src/fish_mortality.py; FMORT_0008, FMORT_0009, OWQ_0001, OWQ_0034; candidates, Batch 043)",
+     "countermeasures": [
+       {"term": "short", "text": "Find which reading hit its limit (see the fish tank card), then fix it today: run the aerator 24 h for low DO, skip feeding for ammonia.", "action": {"aerator_mode": "continuous", "feed": 0}, "basis": "OWQ_0001; model mechanism: src/motor_control.py, TAN from feed"},
+       {"term": "short", "text": "Remove dead fish every day and record the number.", "basis": "FFP_0005 (ASC daily disposal records), FFP_0004"},
+       {"term": "medium", "text": "Fit a DO probe with an alarm and keep a backup air pump or power supply.", "basis": "PRB_0006, OWQ_0018 (SRAC 282, SRAC 453)"},
+       {"term": "long", "text": "Keep the water in the fish's range all year: heat or shade the tanks, or pick a fish for the climate.", "basis": "OWQ_0034, FMORT_0003, FMORT_0012"}
      ]},
     {"rule_id": "do_critical", "at_risk": "fish_survival", "title": "Dissolved oxygen at a level fish survive only minutes", "severity": "high",
      "reading": "water.dissolved_oxygen_min_mg_L", "compare": "below", "threshold_value": 0.8,

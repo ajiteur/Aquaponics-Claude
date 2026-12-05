@@ -55,7 +55,7 @@ def background_rate(species: str, weight_g: float, case: str = "mid", model: dic
     if weight_g <= 0:
         raise ValueError("weight_g must be above 0")
     ph = species_entry(species, model)["background"][phase(species, weight_g, model)]
-    return _pick(ph["low_deaths"]["daily_rate"], ph["high_deaths"]["daily_rate"], case)
+    return _pick(ph["daily_rate_range"]["low"], ph["daily_rate_range"]["high"], case)
 
 
 def events(species: str, case: str = "mid", *, nh3_n_mg_l: float | None = None, do_min_mg_l: float | None = None,

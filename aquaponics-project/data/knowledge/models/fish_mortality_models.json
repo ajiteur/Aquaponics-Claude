@@ -52,7 +52,13 @@
             ],
             "daily_rate": 0.003447
           },
-          "note": "One small trial (2-3 cm fingerlings in 30 cm circular tanks with a current). The still-water control had 52 percent survival and is left out as a tank design fault. Gap: a commercial tilapia nursery tank survival."
+          "note": "One small trial (2-3 cm fingerlings in 30 cm circular tanks with a current). The still-water control had 52 percent survival and is left out as a tank design fault. Gap: a commercial tilapia nursery tank survival.",
+          "daily_rate_range": {
+            "low": 0.0019833,
+            "high": 0.003447,
+            "unit": "share of fish per day",
+            "text": "low = low-deaths end, high = high-deaths end; the code reads this block"
+          }
         },
         "growout": {
           "low_deaths": {
@@ -72,7 +78,13 @@
             ],
             "daily_rate": 0.0005852
           },
-          "note": "Tank and RAS grow-out of Nile tilapia. Left out of the range: red tilapia 89.9 percent at double density (FMORT_0001), 79-81 percent in open outdoor tanks with heron predation (FMORT_0002), 65 percent in cages with streptococcosis (FMORT_0003), and the ASC certification floor of 65 percent (FFP_0005)."
+          "note": "Tank and RAS grow-out of Nile tilapia. Left out of the range: red tilapia 89.9 percent at double density (FMORT_0001), 79-81 percent in open outdoor tanks with heron predation (FMORT_0002), 65 percent in cages with streptococcosis (FMORT_0003), and the ASC certification floor of 65 percent (FFP_0005).",
+          "daily_rate_range": {
+            "low": 0.0001021,
+            "high": 0.0005852,
+            "unit": "share of fish per day",
+            "text": "low = low-deaths end, high = high-deaths end; the code reads this block"
+          }
         }
       },
       "events": {
@@ -159,7 +171,13 @@
             ],
             "daily_rate": 0.0024763
           },
-          "note": "One RAS farm model (1.05 to 120 g in 90 days). Pond nursery survival is far lower (FST_0012, FMORT_0007) and is left out: ponds have predators that tanks do not."
+          "note": "One RAS farm model (1.05 to 120 g in 90 days). Pond nursery survival is far lower (FST_0012, FMORT_0007) and is left out: ponds have predators that tanks do not.",
+          "daily_rate_range": {
+            "low": 0.0024763,
+            "high": 0.0024763,
+            "unit": "share of fish per day",
+            "text": "low = low-deaths end, high = high-deaths end; the code reads this block"
+          }
         },
         "growout": {
           "low_deaths": {
@@ -179,7 +197,13 @@
             ],
             "daily_rate": 0.000229
           },
-          "note": "Same 97 percent survival over a long RAS grow-out (215 days in the table; the text says 35 weeks) and a short aquaponic trial (133 days)."
+          "note": "Same 97 percent survival over a long RAS grow-out (215 days in the table; the text says 35 weeks) and a short aquaponic trial (133 days).",
+          "daily_rate_range": {
+            "low": 0.0001417,
+            "high": 0.000229,
+            "unit": "share of fish per day",
+            "text": "low = low-deaths end, high = high-deaths end; the code reads this block"
+          }
         }
       },
       "events": {

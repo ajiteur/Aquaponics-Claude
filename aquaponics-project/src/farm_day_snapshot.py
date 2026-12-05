@@ -391,6 +391,8 @@ def mortality_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
         "mortality_count": {"value": get_path(state, "fish_batch.mortality_count"), "unit": "fish",
                             "status": "modelled", "basis": basis},
         "deaths_today": {"value": summary["deaths"], "unit": "fish", "status": "modelled", "basis": basis},
+        "lethal_events_today": {"value": len(summary["events"]), "unit": "events", "status": "modelled",
+                                "basis": basis + "; events: " + (", ".join(e["event"] for e in summary["events"]) or "none")},
     }
 
 
