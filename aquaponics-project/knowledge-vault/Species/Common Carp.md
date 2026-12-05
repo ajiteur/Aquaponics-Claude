@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (14)
+## Truths (18)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -27,6 +27,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CARP_0004 In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20%|CARP_0004 In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20%]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/CARP_0005 In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay|CARP_0005 In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/CARP_0006 Common carp reach 0.6-1.0 kg in one season in subtropical and|CARP_0006 Common carp reach 0.6-1.0 kg in one season in subtropical and]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FEED_0008 An FAO feeding-tables appendix gives an 'Experimental Feeding Guide|FEED_0008 An FAO feeding-tables appendix gives an 'Experimental Feeding Guide]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0009 FAO AFFRIS common carp profile 'Common carp is active in feeding when|FEED_0009 FAO AFFRIS common carp profile 'Common carp is active in feeding when]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a|FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0011 Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at|FEED_0011 Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0012 FAO (common carp) fry are nursed for 3 to 4 weeks at 100-400 fry per|FST_0012 FAO (common carp) fry are nursed for 3 to 4 weeks at 100-400 fry per]] (provisional)
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]

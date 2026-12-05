@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (103)
+## Truths (109)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -48,6 +48,11 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';|FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained|FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured|FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the|FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's|FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20|FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0003 Tilapia stop feeding below about 17 C (63 F)|FISH_0003 Tilapia stop feeding below about 17 C (63 F)]] (accepted, approved)
@@ -109,6 +114,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
+- [[Truths/Oxygen and Water Quality/FEED_0007 Shoko et al. (2014) measured diurnal water quality in Nile tilapia|FEED_0007 Shoko et al. (2014) measured diurnal water quality in Nile tilapia]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at|FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a|FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a]] (provisional)
 - [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to]] (provisional)
