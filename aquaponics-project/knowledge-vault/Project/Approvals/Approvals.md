@@ -46,6 +46,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 036|Approval Batch 036]]: open, fish life stages: stage sizes, market size by channel, tank density limits and moves, O2 use by fish size (FST_0001-0015)
 - [[Project/Approvals/Approval Batch 037|Approval Batch 037]]: open, pump and aerator sizing, on/off rules and hourly DO balance (candidate model motor_control_v0)
 - [[Project/Approvals/Approval Batch 038|Approval Batch 038]]: open, seedling nursery: days from sowing to transplant, readiness checks, tray density (NUR_0001-0009)
+- [[Project/Approvals/Approval Batch 040|Approval Batch 040]]: open, fish farm practice: sampling, routines, water tests, records, purge, staggered harvest, quarantine (FFP_0001-0011)
 
 ## Related Notes
 

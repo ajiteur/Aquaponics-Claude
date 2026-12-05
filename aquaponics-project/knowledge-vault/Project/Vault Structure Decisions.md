@@ -37,6 +37,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 **Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
 
+## 2026-12-05: Farm Routines and Records concept
+
+**What was done:** new concept `farm-routines-records` (Farm Routines and Records, home topic Fish Growth and Feed) in `src/truth_tags.py`, and fact-id prefix `FFP` → Fish Growth and Feed. Truths FFP_0001-0011 in `data/knowledge/atomic_facts/fish_farm_practice_facts.json`. Hand-written [[Learnings/Fish Farm Practice|Fish Farm Practice]] with the routine table, the records checklist and the copy list.
+
+**Why:** eleven truths answer one question: what does a working fish farm check, record and do, and how often. That passes the concept rule (three or more truths).
+
+**Alternatives rejected:** folding them into Fish Life Stages and Tank Moves (that concept is about sizes and moves, not daily routine and records); a new "farm operations" topic (the topic list stays at ten).
+
+**Mistakes made:** none found before the commit.
+
+**Future suggestions:** when plant-side routines (bed checks, harvest records) get truths, decide whether this concept moves to System Basics. Trigger: three or more plant routine truths.
+
+**Sources consulted:** this note's earlier entries; the Decisions Log.
+
 ## 2026-12-04: Fish Life Stages and Tank Moves concept and a hand-written answer note
 
 **What was done:** new concept `fish-life-stages` (Fish Life Stages and Tank Moves, home topic Fish Growth and Feed) in `src/truth_tags.py`, and fact-id prefix `FST` → Fish Growth and Feed. Truths FST_0001-0015 in `data/knowledge/atomic_facts/fish_stage_facts.json`. Hand-written [[Learnings/Fish Life Stages|Fish Life Stages]] with the stage, density and oxygen tables.

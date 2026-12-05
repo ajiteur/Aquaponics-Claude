@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-05: Use the browser pane for NFDB and Vikaspedia pages
+
+- **What happened:** the web-fetch tool could not read the NFDB carp Package of Practices PDF (robots.txt error) or the Vikaspedia carp page (it returned only the page metadata, not the body). The carp tank practice stayed a gap.
+- **Why:** these sites block or script-load content for automated fetchers.
+- **Fix:** read `nfdb.gov.in` and `vikaspedia.in` pages through the user's built-in browser pane, as for the NFDB price PDFs. Do not report a page as empty when only its metadata came back.
+- **Check:** the source entry in the research report names the method used to read it.
+
 ## 2026-12-04: Drive the farm game test through its buttons
 
 - **What happened:** a Playwright check of the farm game set `tab` and `pending` with `page.evaluate`. Nothing changed, and then `pending` was "not defined".

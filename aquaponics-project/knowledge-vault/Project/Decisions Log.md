@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-05: Research what real fish farms do, from aquaculture too
+
+- **Research what working fish farms measure, record and do in grow-out, and copy the practice.** Asked by Ajit ("Can we not do deep research from fish growth to see what they suggest or do so we can copy the same?", 2026-12-05 02:03 Europe/Amsterdam). He approved the plan (option A) at 02:06.
+- **Sources may come from general aquaculture, not only aquaponics.** Decided by Ajit (02:06). Why: aquaculture farms record the same fish data, and far more of it is published.
+- **The copy list is a backlog, not a build.** Decided by Claude in the plan Ajit approved. Model and game changes wait for [[Project/Approvals/Approval Batch 040|Approval Batch 040]] (B2).
+- **Next direction:** once many problems are settled, populate the model across many crop (seed) and fish options. Stated by Ajit (02:06).
+
 ## 2026-12-04: Nursery, motors and fish stages run in parallel
 
 - **Run three workstreams at once: seedling nursery, pump and aerator on/off control, fish life stages.** Decided by Ajit ("All 3 we can run simultaneously", project chat, 2026-12-04 23:35 Europe/Amsterdam). Why: Ajit asked for all three in one message (23:33) and the work touches mostly different files.
