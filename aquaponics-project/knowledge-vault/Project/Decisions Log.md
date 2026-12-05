@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-05: Rank open values by their effect on cost and fish cycles
+
+- **Do sensitivity ranking (step 1) and fish deaths (step 3) next; farm-visit questions (step 2) much later.** Decided by Ajit (project chat, 2026-12-05 04:59 Europe/Amsterdam).
+- **Build one standing tool over the year run and the cost view (option B).** Decided by Ajit (2026-12-05 05:02 Europe/Amsterdam). Why: the old cost tool (2026-11-30) could not see fish growth, the feeding plan or plant uptake, and gave no fish cycles per year. Rejected: option A, re-run the old tool only.
+- **Year-run values are swept in memory only; their ranges are read from canon.** Why: the run must not change canon or another thread's files, and no range is typed by hand.
+
 ## 2026-12-05: Approval Batch 041 approved
 
 - **Approve Batch 041 as recommended.** Decided by Ajit ("Merged and Approve 041", project chat, 2026-12-05 04:54 Europe/Amsterdam), after he merged PR #125. NBAL_0002 is accepted; the nitrogen balance model and its two problem cards are approved for scenario use.

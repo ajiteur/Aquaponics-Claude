@@ -4,6 +4,28 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-05: Which open values move cost per kg and fish cycles most (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands
+
+New standing tool `scripts/sensitivity_year.py` (`run.bat sensitivity_year`). It moves each open value across its own sourced range, one at a time, through the year run (Batch 041 balanced unit, feeding plan, 4 staggered tanks) and the cost view. Year-run changes reach cost per kg through the plant yield and FCR ratios. Answer note: [[Learnings/Sensitivity Ranking|Sensitivity Ranking]].
+
+| Value | Range | Swing in cost per kg | Swing in fish cycles |
+|---|---|---:|---:|
+| Lettuce yield (kg/m²/yr, conflicting) | 23.6-71.2 | 134 % | 0 |
+| Tilapia density limit (kg/m³), tank held fixed | 10-20 | 104 % | 0 |
+| Plan ration within the SRAC 282 band | low-high end | 55-70 % | 50-70 % |
+| Feed design ratio (g/m²/day) | 60-100 | 21-30 % | 0 |
+| Tilapia stocking size (g) | 50-79 | 5-6 % | 15 % |
+| Tilapia upkeep feed (g/kg^0.8/day) | 1.1-1.7 | 1 % | 4 % |
+
+- **Farm choices lead, not open facts.** Density and ration are what a farm decides; they set how much N reaches the plants.
+- **Open biology values (upkeep, marginal FCR, dry matter, tissue N) move cost by less than 5 %.**
+- **Prices at the top:** NL fingerlings 9-10 %, feed 5 %, gas 4-5 %; Karnataka KOH 5 %, tariff 4 %.
+- **Feed + fingerlings per kg fish move by 6 % or less** (Karnataka ₹71-79/kg fish).
+
+**Model limits:** one at a time; water held at 28 °C in both markets; no fish deaths; plant growth follows the nitrate score in a straight line; most year-run values have no recorded range (10 % probe only). Counted cost only: transport, own labour, land and packaging are not included.
+
 ## 2026-12-05: Nitrogen balance over a year, 1 % feed against the feeding plan (scenario estimate, not validated)
 
 Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india
