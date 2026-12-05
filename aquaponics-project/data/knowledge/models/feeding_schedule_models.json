@@ -2,6 +2,13 @@
   "version": "0.1",
   "status": "candidate_pending_user_review",
   "approval_batch": "batch_039",
+  "approval_status": "approved_for_scenario_use",
+  "approval": {
+    "approved_by": "Ajit",
+    "approved_date_local": "2026-12-05",
+    "scope": "Approval Batch 039 B1-B3: tilapia ration, carp ration (low confidence, UQ-025), meals and pellet size by fish size, for scenario use",
+    "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+  },
   "description": "Fish feeding schedule (candidate, Approval Batch 039): how much feed per day from fish size, count and water temperature, how many meals and at what clock times, the pellet size, and when to cut or stop feeding. Used by src/feeding_schedule.py, the daily engine (scenario feeding.feed_rate_source = 'feeding_schedule') and the farm game feed station. Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety.",
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
   "code": "src/feeding_schedule.py",
@@ -10,7 +17,7 @@
   "feeding_window_h": {
     "start": 8.0,
     "end": 18.0,
-    "choice_status": "candidate choice for Ajit (Approval Batch 039, C1): the sources give a daytime window, not exact clock hours. 08:00 to 18:00 is a 10 h window inside the published examples.",
+    "choice_status": "approved by Ajit (Approval Batch 039 C1): 08:00 to 18:00, a 10 h window inside the published daytime examples; a scenario input, so a farm can change it",
     "basis": "SRAC 282 spreads the daily ration over 10 to 12 hours or longer (FEED_0004); FAO TP 589 divides feeding into morning and afternoon rations (FEED_0005); pond DO is lowest around midnight and before dawn, and those fish were fed 09:00-10:00 and 15:00-16:00 (FEED_0007); a carp RAS trial fed at 09:00, 14:00 and 18:00 (FEED_0010).",
     "fact_ids": [
       "FEED_0004",
@@ -18,7 +25,13 @@
       "FEED_0007",
       "FEED_0010"
     ],
-    "override": "scenario feeding.feeding_window_h [start, end] (clock hours)"
+    "override": "scenario feeding.feeding_window_h [start, end] (clock hours)",
+    "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-05",
+      "scope": "Approval Batch 039 C1: feeding window 08:00-18:00",
+      "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+    }
   },
   "meal_spacing_rule": "Meals are spread evenly from the window start to the window end (first meal at the start, last at the end). One meal goes at the window start.",
   "meal_length_min": {
@@ -108,8 +121,14 @@
             ]
           }
         ],
-        "choice_status": "candidate choice for Ajit (C2): the default picks 3 meals for juveniles (FAO TP 589 adds a lunch-time meal) and 2 for fish over 100 g (FAO morning and afternoon rations). UVI fed grow-out fish 3 times a day.",
-        "note": "NCRAC 114 gives 'at least four' for fingerlings and an optimal interval of 4-5 h (FEED_0001)."
+        "choice_status": "approved by Ajit (Approval Batch 039 C2): the default picks 3 meals for juveniles (FAO TP 589 adds a lunch-time meal) and 2 for fish over 100 g (FAO morning and afternoon rations). UVI fed grow-out fish 3 times a day.",
+        "note": "NCRAC 114 gives 'at least four' for fingerlings and an optimal interval of 4-5 h (FEED_0001).",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 C2: meal default 3 for 20-100 g tilapia, 2 above 100 g",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "pellet_by_weight": {
         "bands": [

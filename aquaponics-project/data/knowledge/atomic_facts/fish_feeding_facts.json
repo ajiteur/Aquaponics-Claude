@@ -7,8 +7,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "intensive recirculating tanks"
       },
@@ -37,7 +36,13 @@
             "fao_tp589_somerville_2014_farmhub"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A1: accept FEED_0001",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -61,7 +66,13 @@
             "note": "counts are guidance, not a trial result"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -72,8 +83,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "intensive recirculating tanks"
       },
@@ -101,7 +111,13 @@
             "srac_282_tank_culture_tilapia_2009"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A2: accept FEED_0002",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -127,7 +143,13 @@
             "note": "the reduction between 3 and 5 ppm has no amount"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -138,8 +160,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "intensive recirculating tanks"
       },
@@ -168,7 +189,13 @@
             "fao_affris_tilapia_table_28"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A3: accept FEED_0003",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -192,7 +219,13 @@
             "note": "pellet size codes differ between sources"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -203,8 +236,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "tank culture"
       },
@@ -232,7 +264,13 @@
             "fao_tp589_somerville_2014_farmhub"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A4: accept FEED_0004",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -256,7 +294,13 @@
             "note": "window length is a suggestion with no trial data"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -320,7 +364,13 @@
             "note": "read through a reproduction, not the FAO PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -380,7 +430,13 @@
             "note": "read through a reproduction, not the FAO PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -391,8 +447,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "earthen ponds"
       },
@@ -419,7 +474,13 @@
             "fao_tp589_somerville_2014_farmhub"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A7: accept FEED_0007",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -445,7 +506,13 @@
             "note": "ponds, not tanks"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -512,7 +579,13 @@
             "note": "conflicts with a RAS ration trial"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -523,8 +596,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "pond culture"
       },
@@ -550,7 +622,13 @@
             "fao_casip_common_carp"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A9: accept FEED_0009",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -575,7 +653,13 @@
             "note": "pond culture"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -641,7 +725,13 @@
             "note": "one size class, one temperature"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -704,7 +794,13 @@
             "note": "abstract only, one size class"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
@@ -715,8 +811,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "fish transport"
       },
@@ -742,7 +837,13 @@
             "srac_282_tank_culture_tilapia_2009"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A12: accept FEED_0012",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -764,7 +865,13 @@
             "note": "a minimum, not a tested duration"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
+          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"

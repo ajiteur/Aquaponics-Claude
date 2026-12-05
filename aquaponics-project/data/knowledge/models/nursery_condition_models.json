@@ -2,6 +2,13 @@
   "version": "0.1",
   "status": "candidate_pending_user_review",
   "approval_batch": "batch_039",
+  "approval_status": "approved_for_scenario_use",
+  "approval": {
+    "approved_by": "Ajit",
+    "approved_date_local": "2026-12-05",
+    "scope": "Approval Batch 039 B4: nursery growing conditions per crop, for scenario use",
+    "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
+  },
   "description": "Seedling nursery growing conditions per crop (candidate, Approval Batch 039): germination and seedling temperature, humidity, light, media, watering and feed strength, EC and pH. Used by the farm game nursery station and the Seedling Nursery Guide. Every value points to a truth. Ranges keep each source's context; they are targets from published practice, not a tested optimum for aquaponics.",
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
   "added_date_local": "2026-12-05",
