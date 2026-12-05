@@ -10,6 +10,12 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **The farm game keeps "Normal" (1 % of body weight) as the default feed; "Plan" stays an option** (Batch 039 C3).
 - **The fish farm copy list is the backlog for model and game work; next research is a sourced daily mortality rate** (Batch 040 B2, B3).
 
+## 2026-12-05: Check the nitrogen balance over a full year, one batch and staggered
+
+- **Compare the old 1 % feed with the feeding plan over a full year, with fish and plant cycles and the nitrogen balance.** Asked by Ajit (thread "Balance fish ammonia with plant uptake", 2026-12-05 04:32 Europe/Amsterdam): "dont we need to see the ammonium produced as growth of fishes increases and see if we are able to use that much when the plants grow a certain size".
+- **Scope A+B: run one fish batch and 4 staggered tanks.** Decided by Ajit on the plan card (04:33). Why: staggering is the main fix for an ammonia peak, so the comparison is only fair with it.
+- **Model choices wait for Ajit** in [[Project/Approvals/Approval Batch 041|Approval Batch 041]] (C1-C4): plan as game default, uptake shape, staggered layout, starter unit size.
+
 ## 2026-12-05: Approval Batches 036, 037 and 038 approved
 
 - **Approve Batches 036, 037 and 038 as recommended.** Decided by Ajit ("Merged 119. Approve batches", project chat, 2026-12-05 01:56 Europe/Amsterdam), after he merged the combined PR #119. Thirteen truths are accepted (8 fish stage, 5 nursery). See [[Project/Approvals/Approval Batches 036, 037 and 038 (one reply)|Approval Batches 036, 037 and 038 (one reply)]].
