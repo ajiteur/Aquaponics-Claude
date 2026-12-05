@@ -25,8 +25,8 @@
   },
   "actions": [
     {"action_id": "feed", "label": "Feed ration", "station": "fish_tank",
-     "options": [{"value": 0, "label": "Skip"}, {"value": 0.5, "label": "Half"}, {"value": 1, "label": "Normal"}, {"value": 2, "label": "Double"}],
-     "applies": "feeding.feed_rate_percent_body_weight_per_day = the scenario's own rate x the option. The options are player choices, not evidence. Uneaten feed still adds ammonia in the model."},
+     "options": [{"value": 0, "label": "Skip"}, {"value": 0.5, "label": "Half"}, {"value": 1, "label": "Normal"}, {"value": 2, "label": "Double"}, {"value": "plan", "label": "Plan"}],
+     "applies": "feeding.feed_rate_percent_body_weight_per_day = the scenario's own rate x the option. The options are player choices, not evidence. Uneaten feed still adds ammonia in the model. Plan feeds the feeding plan's ration instead: the size table times the fish's appetite today (water temperature, DO, ammonia), in the meals and at the times shown (src/feeding_schedule.py, candidate, Batch 039)."},
     {"action_id": "base_dosing", "label": "Base dosing", "station": "sump",
      "options": [{"value": true, "label": "On"}, {"value": false, "label": "Off"}],
      "applies": "operations_policy.base_dosing_enabled. With the pH buffer model the doser holds the target pH (Ca(OH)2 and KOH, OPG_0001)."},
@@ -92,6 +92,15 @@
      "countermeasures": [
        {"term": "short", "text": "Run the aerator 24 h now.", "action": {"aerator_mode": "continuous"}, "basis": "OWQ_0001; model mechanism: src/motor_control.py"},
        {"term": "short", "text": "Skip feeding today: less feed uses less oxygen.", "action": {"feed": 0}, "basis": "OWQ_0009 feed-based oxygen budget"}
+     ]},
+    {"rule_id": "fish_appetite_low", "at_risk": "fish_growth", "title": "Fish appetite is below a full ration", "severity": "info",
+     "reading": "fish.appetite_share", "compare": "below", "threshold_value": 1.0,
+     "threshold_basis": "model definition: the plan's ration today / the full size-table ration (src/feeding_schedule.py; candidates, Batch 039)",
+     "countermeasures": [
+       {"term": "short", "text": "Feed the plan ration: it cuts the feed to what the fish eat today.", "action": {"feed": "plan"}, "basis": "FEED_0002, FEED_0005; model: src/feeding_schedule.py"},
+       {"term": "short", "text": "Remove uneaten feed after 30 minutes and cut the next meal.", "basis": "FEED_0005, FEED_0006"},
+       {"term": "medium", "text": "Find the cause: test DO, ammonia, nitrite and pH before you feed.", "basis": "PRB_0002, PRB_0005"},
+       {"term": "long", "text": "Keep the water in the fish's growth range: heat or shade it, or pick a fish for the climate.", "basis": "OWQ_0036, OWQ_0037"}
      ]},
     {"rule_id": "fish_water_cool", "at_risk": "fish_growth", "title": "Water below the fish's preferred temperature", "severity": "info",
      "reading": "water.water_temperature_c", "compare": "below", "profile": "fish", "threshold_path": "environment.preferred_temp_c.min",

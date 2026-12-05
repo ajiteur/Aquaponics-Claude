@@ -27,6 +27,7 @@ import simulate_day
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = PROJECT_ROOT / "data" / "game" / "farm_game_v0.json"
 SPECIES_SIZING_PATH = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
+NURSERY_CONDITIONS_PATH = PROJECT_ROOT / "data" / "knowledge" / "models" / "nursery_condition_models.json"
 
 
 def load_config(path: Path = CONFIG_PATH) -> dict[str, Any]:
@@ -135,6 +136,22 @@ def prioritise(problems: list[dict], config: dict) -> list[dict]:
     return ordered
 
 
+def nursery_conditions(key: str, air_c: float | None) -> dict[str, Any] | None:
+    """The crop's nursery targets (data/knowledge/models/nursery_condition_models.json, candidate, Batch 039),
+    and whether today's air temperature is inside the germination range."""
+    model = json.loads(NURSERY_CONDITIONS_PATH.read_text(encoding="utf-8"))
+    crop = model["crops"].get(key)
+    if crop is None:
+        return None
+    germ = crop["germination_temp_c"]
+    check = None
+    if isinstance(air_c, (int, float)):
+        check = "too_cool" if air_c < germ["low"] else ("too_warm" if air_c > germ["high"] else "in_range")
+    return {"targets": crop, "common": model["common"], "air_temperature_c": air_c, "germination_air_check": check,
+            "note": "Nursery targets from published hydroponic and greenhouse practice (candidates, Batch 039). The "
+                    "check compares the site air with the germination range; a heat mat, shade or a cool room changes it."}
+
+
 def nursery_status(scenario: dict) -> dict[str, Any] | None:
     """The nursery tray for the next replant: when to sow it and the transplant checks (src/nursery.py).
 
@@ -167,14 +184,21 @@ def apply_actions(scenario: dict, actions: dict | None) -> None:
     game = scenario["game"]
     for key, value in (actions or {}).items():
         if key == "feed":
-            game["feed"] = float(value)
+            game["feed"] = value if value == "plan" else float(value)
         elif key == "base_dosing":
             scenario["operations_policy"]["base_dosing_enabled"] = bool(value)
         elif key in ("pump_mode", "aerator_mode") and "motor_control" in scenario:
             scenario["motor_control"][key] = str(value)
         else:
             raise ValueError(f"unknown action: {key}")
-    scenario["feeding"]["feed_rate_percent_body_weight_per_day"] = game["base_feed_rate_percent"] * game["feed"]
+    feeding = scenario["feeding"]
+    if game["feed"] == "plan":
+        # Feed the feeding plan's ration (src/feeding_schedule.py, candidate, Batch 039).
+        feeding["feed_rate_source"] = "feeding_schedule"
+    else:
+        if feeding.get("feed_rate_source") == "feeding_schedule":
+            del feeding["feed_rate_source"]
+        feeding["feed_rate_percent_body_weight_per_day"] = game["base_feed_rate_percent"] * game["feed"]
 
 
 def play_day(scenario: dict, actions: dict | None = None, config: dict | None = None) -> dict[str, Any]:
@@ -196,6 +220,8 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
         "new_problems": [p["rule_id"] for p in problems if p["rule_id"] not in before],
         "harvest": copy.deepcopy(harvest),
         "nursery": nursery_status(scenario),
+        "nursery_conditions": nursery_conditions(scenario["plant_crop"]["species_id"].removeprefix("plant_"),
+                                                 ((snapshot["layers"].get("site") or {}).get("air_temperature_c") or {}).get("value")),
         "motors": copy.deepcopy((scenario.get("derived") or {}).get("motors")),
         "settings": {"feed": scenario["game"]["feed"],
                      "base_dosing": scenario["operations_policy"].get("base_dosing_enabled"),

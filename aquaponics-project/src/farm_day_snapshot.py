@@ -31,6 +31,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
+import feeding_schedule
 import fish_stages
 import water_balance
 
@@ -309,6 +310,45 @@ def fish_stage_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return out
 
 
+# Feeding plan readings (src/feeding_schedule.py, candidate model, Approval Batch 039): (name, plan key, unit).
+FEEDING_READINGS = (
+    ("feed_plan_kg_per_day", "feed_kg_per_day", "kg/d"),
+    ("feed_plan_ration_pct_bw", "ration_pct_bw", "%BW/d"),
+    ("appetite_share", "appetite_share", "0-1"),
+    ("meals_per_day", "meals_per_day", "meals/d"),
+    ("meal_times", "meal_times", None),
+    ("pellet_size", "pellet", None),
+    ("feeding_status", "status", None),
+)
+
+
+def feeding_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """The feeding plan: the day's plan when the engine fed by it, else the plan for the fish as they are now."""
+    plan = get_path(state, "derived.feeding_plan")
+    note = "the plan the engine fed today"
+    if not plan:
+        fish = state.get("fish_batch") or {}
+        water = state.get("water_state") or {}
+        try:
+            plan = feeding_schedule.daily_plan(
+                fish.get("species_id") or "", fish["average_weight_g"], fish["count"], water["water_temperature_c"],
+                water.get("dissolved_oxygen_mg_L"), water.get("unionized_nh3_n_mg_L"),
+                (state.get("feeding") or {}).get("feeding_window_h"))
+        except (KeyError, TypeError) as err:
+            return {name: {"value": None, "unit": unit, "status": "not_modelled", "basis": f"feeding plan: {err}"}
+                    for name, _, unit in FEEDING_READINGS}
+        note = "plan for the fish as they are now; the engine fed the scenario ration"
+    basis = f"{plan['basis']}; {note}; confidence {plan['confidence']}"
+    out = {}
+    for name, key, unit in FEEDING_READINGS:
+        value = plan.get(key)
+        if isinstance(value, list):
+            value = ", ".join(value) or "none"
+        out[name] = ({"value": None, "unit": unit, "status": "not_modelled", "basis": "no sourced value (gap)"}
+                     if value is None else {"value": value, "unit": unit, "status": "modelled", "basis": basis})
+    return out
+
+
 MOTOR_BASIS = "motor_control_v0 (candidate): hourly DO balance with the pump and aerator on/off rules (src/motor_control.py)"
 MOTOR_READINGS = (
     # (layer, name, key in derived.motors, unit)
@@ -343,6 +383,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     layers["water"].update(plant_loop_readings(state))
     layers["water"].update(water_use_readings(state))
     layers["fish"].update(fish_stage_readings(state))
+    layers["fish"].update(feeding_readings(state))
     hourly_do = motor_readings(state, layers)
 
     counts = {s: 0 for s in STATUSES}
