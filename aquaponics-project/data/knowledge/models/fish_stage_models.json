@@ -1,7 +1,14 @@
 {
   "version": "0.1",
   "status": "candidate_pending_user_review",
-  "approval_batch": "batch_036",
+  "approval_batch": "batch_036_approved",
+  "approval_status": "approved_for_scenario_use",
+  "approval": {
+    "approved_by": "Ajit",
+    "approved_date_local": "2026-12-05",
+    "scope": "Approval Batch 036 B1: fish stage model (stages, phases, market size by channel, density limits, move rule) approved for scenario use",
+    "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+  },
   "description": "Fish life-stage model (candidate, Approval Batch 036): stage names by weight, nursery and grow-out phases, smallest grow-out stocking size, market size by sales channel, tank density limit by system context, a move-and-grade rule, and fish oxygen use by size and temperature. Used by src/fish_stages.py. Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety, aeration adequacy or total oxygen demand.",
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
   "code": "src/fish_stages.py",
@@ -18,8 +25,14 @@
   },
   "density_context_choice": {
     "default_context": "small_scale_aquaponics",
-    "choice_status": "candidate choice for Ajit (Approval Batch 036): the starter units have 1-2 m3 fish tanks, which is the FAO TP 589 scale",
-    "override": "scenario system.fish_density_context"
+    "choice_status": "approved by Ajit (Approval Batch 036 B2): small-scale aquaponics, 20 kg/m3 (FAO TP 589), for the starter units with 1-2 m3 fish tanks",
+    "override": "scenario system.fish_density_context",
+    "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-05",
+      "scope": "Approval Batch 036 B2: default density context small-scale aquaponics",
+      "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+    }
   },
   "species": {
     "tilapia": {
@@ -209,7 +222,15 @@
           ]
         ],
         "method": "Interpolate linearly in log(weight) and linearly in temperature between table points. Outside 4-400 g or 20-30 C, hold the nearest table edge and flag the result as outside the measured range (no extrapolation).",
-        "limits": "Routine consumption, feeding state not stated; daytime is higher than night-time. Fish respiration only: no biofilter or plant-root oxygen. Not total oxygen demand."
+        "limits": "Routine consumption, feeding state not stated; daytime is higher than night-time. Fish respiration only: no biofilter or plant-root oxygen. Not total oxygen demand.",
+        "approval_status": "approved_for_scenario_use",
+        "confidence": "low",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 B3: tilapia O2 use by size and temperature (FST_0009) for scenario use, low confidence",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       }
     },
     "common_carp": {
@@ -335,7 +356,13 @@
           "FST_0013",
           "FST_0014"
         ],
-        "gap": "No carp oxygen consumption table by size and temperature was found. Context only: fed 806 g carp at 12 C about 80 and unfed carp at 20 C about 50 mg O2/kg/h (second-hand, FST_0013); Q10 1.53 for 0.8 g fingerlings at 25-35 C (FST_0014). Use the per-feed oxygen path (src/oxygen_aeration.py) for carp until a table is found."
+        "gap": "No carp oxygen consumption table by size and temperature was found. Context only: fed 806 g carp at 12 C about 80 and unfed carp at 20 C about 50 mg O2/kg/h (second-hand, FST_0013); Q10 1.53 for 0.8 g fingerlings at 25-35 C (FST_0014). Use the per-feed oxygen path (src/oxygen_aeration.py) for carp until a table is found.",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 B4: carp O2 use by size stays a gap; carp uses the per-feed oxygen path",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       }
     }
   }

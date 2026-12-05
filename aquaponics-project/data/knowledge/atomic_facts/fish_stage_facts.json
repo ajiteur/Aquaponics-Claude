@@ -7,8 +7,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "recirculating tank culture of tilapia"
       },
@@ -36,7 +35,13 @@
             "uvi_aes_tilapia_nursery_page"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A1: accept FST_0001",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -60,7 +65,13 @@
             "note": "tank culture guidance, not aquaponics-specific"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -125,7 +136,13 @@
             "note": "UVI aquaponics exceeded the aerated limit (context split)"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -136,8 +153,7 @@
       "domain": "market",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "United States live tilapia market"
       },
@@ -165,7 +181,13 @@
             "nfdb_ras_recent_trends"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A3: accept FST_0003",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -191,7 +213,13 @@
             "note": "one country's live market"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -202,8 +230,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics, about 1 m3 fish tank"
       },
@@ -230,7 +257,13 @@
             "srac_282_tank_culture_tilapia_2009"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A4: accept FST_0004",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -254,7 +287,13 @@
             "note": "general guidance for several fish species"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -265,8 +304,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -296,7 +334,13 @@
             "nfdb_ras_recent_trends"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A5: accept FST_0005",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -320,7 +364,13 @@
             "note": "round planning figures"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -388,7 +438,13 @@
             "note": "single source"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -399,8 +455,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "intensive cages, tanks and ponds"
       },
@@ -427,7 +482,13 @@
             "srac_282_tank_culture_tilapia_2009"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A7: accept FST_0007",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -452,7 +513,13 @@
             "note": "table layout read through a text extract"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -523,7 +590,13 @@
             "note": "planning model, not a measured farm"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -594,7 +667,13 @@
             "note": "one study gives the size-by-temperature table"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -605,8 +684,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "laboratory respirometry"
       },
@@ -633,7 +711,13 @@
             "kim_jo_1999_j_aquaculture_korea_12_247"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A10: accept FST_0010",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -658,7 +742,13 @@
             "note": "abstract only, body mass not checked"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -669,8 +759,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "general aquaculture review"
       },
@@ -696,7 +785,13 @@
             "kim_jo_1999_j_aquaculture_korea_12_247"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A11: accept FST_0011",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -723,7 +818,13 @@
             "note": "secondary summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -734,8 +835,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "pond and tank nursing, general culture"
       },
@@ -762,7 +862,13 @@
             "kvafsu_fric_hebbal_2020"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md"
+        "research_report": "knowledge-vault/Learnings/Fish Life Stages.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A12: accept FST_0012",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -786,7 +892,13 @@
             "note": "pond culture, not aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -857,7 +969,13 @@
             "note": "cool water only"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -923,7 +1041,13 @@
             "note": "rates only in a figure"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
@@ -992,7 +1116,13 @@
             "note": "secondary summary"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 036)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 036)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 036 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
