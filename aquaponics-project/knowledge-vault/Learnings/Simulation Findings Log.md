@@ -4,6 +4,64 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-04: Fish life stages and tank moves (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #species/tilapia #species/common_carp
+
+New candidate model `fish_stage_models.json` and `src/fish_stages.py` ([[Project/Approvals/Approval Batch 036|Approval Batch 036]]). It names the stage by weight, checks tank density against a limit, finds the move day, and gives fish O2 use by size and temperature. The daily snapshot now shows life stage, density, density limit and fish respiration; the game has a density problem card. Answer note: [[Learnings/Fish Life Stages|Fish Life Stages]].
+
+| Run (tilapia, 28 °C, size-table feed, mid) | Model | Published |
+|---|---:|---:|
+| UVI grow-out 79 g to 814 g | 171 days, 62.9 kg/m³ | 168 days, 61.5 kg/m³ (FISH_0006) |
+| UVI nursery 1 g to 50 g | 90 days | 84 days (FST_0006) |
+| 50 g to 500 g | 156 days | 6-8 months at 25 °C (FST_0005) |
+
+- **100 fish in a 2,000 L tank reach the 20 kg/m³ limit on day 140 at about 404 g.** A 500 g harvest needs about 2,500 L at that limit, so split or harvest first.
+- **Fish respiration sits at or below the low end of the feed-based fish O2 share.** 50 g: about 10 g O2/kg fish/day against 10-20 g from feed; 500 g: 4.5 g against 5.6-11.3 g. The feed path also counts bacteria, so it stays the sizing path for aeration.
+- **Carp has stages but no growth or O2 table,** so the model gives no move day or respiration for carp.
+
+**Model limits:** fish count held (no mortality by stage); O2 above 400 g and above 30 °C holds the table edge; nursery density is per m² of floor only.
+
+## 2026-12-04: Pumps and aerators on and off (scenario estimate, not validated)
+
+Tags: #topic/oxygen-water-quality #topic/energy-climate #topic/components-design #species/tilapia #species/basil #market/india #market/netherlands
+
+The daily engine can now size a water pump and an air pump or blower from the component catalog, run them by a schedule or a DO band, and step dissolved oxygen (DO) hour by hour. Model: candidate `motor_control_v0`, [[Project/Approvals/Approval Batch 037|Approval Batch 037]]. Run: coupled basil + tilapia (8 kg fish, 0.08 kg feed/day, 6,000 L, 28 °C), day 3. Motor watts are rated part power, not measured.
+
+| Site parts, aerator rule | DO min, mid demand | DO min, high demand | Aerator hours | Pump + aerator kWh/day |
+|---|---:|---:|---:|---:|
+| NL (75 W pump, 175 W air pump), on 24 h | 7.6 | 6.8 | 24 | 6.0 |
+| NL, DO control 5.0-5.5 mg/L | 5.0 | 4.9 | 0.9 | 2.0 |
+| NL, off 20:00-06:00 | 3.0 | 0.5 | 14 | 4.3 |
+| India (373 W pump, 1.5 kW blower), on 24 h | 7.6 | 7.2 | 24 | 45.0 |
+| India, DO control 5.0-5.5 mg/L | 5.0 | 4.9 | 0.4 | 9.6 |
+| India, off 20:00-06:00 | 3.1 | 0.9 | 14 | 30.0 |
+
+- **Aerator off at night: DO falls below the tilapia floor (5.0 mg/L) for about 4.3 h each night.** At the high demand end it falls to 0.5-0.9 mg/L, near the 0.8 mg/L level where SRAC 282 says fish survive under 10 minutes. Night-off saves power but is the riskiest rule.
+- **DO control saves most of the aerator power in a lightly stocked unit.** The catalog parts are far larger than this unit needs: the 1.5 kW Indian blower can deliver about 31 times the peak O2 rate (0.17 against 0.0056 kg O2/h). The parts, not the fish, set the power bill.
+- **The Indian parts use about 7 times the Dutch power on 24 h** (45 against 6 kWh/day). The old fixture (80 W + 60 W, 24 h) was 3.4 kWh/day. A smaller blower or air pump for India is a cost lever; the catalog has none yet.
+- **Pump off at night is worse than aerator off alone in the model.** The fish tank then holds the oxygen of 2,000 L, not 6,000 L.
+
+**Model limits:**
+
+- No surface re-aeration: with the aerator off, an open tank gains some oxygen from the air, so the real fall is slower.
+- O2 use is spread evenly over 24 h from the feed. Fish O2 use by size and temperature (OWQ_0011) waits for the fish-stages work.
+- Pump flow is rated at zero head (no pump curves in the catalog).
+## 2026-12-04: Seedling nursery stage (scenario estimate, not validated)
+
+Tags: #topic/plants-light #species/basil #species/lettuce #species/coriander #market/india
+
+Ajit asked how long seedlings take to be ready for the beds, and how to measure it. The crop models started on transplant day. A nursery stage now sits before it (`src/nursery.py`, values in [[Project/Approvals/Approval Batch 038|Approval Batch 038]]). Procedure: [[Project/Seedling Nursery Guide|Seedling Nursery Guide]].
+
+- **Days from sowing to transplant:** basil 14-21, lettuce 11-21, coriander 11-19. Seedling light explains most of the lettuce spread (Cornell: 11 days at full light, about 22 at half).
+- **The nursery does not change yield per year.** It overlaps the bed cycle, so the bed is replanted on harvest day. Seed to first harvest gets longer: basil about 46 days, lettuce 42, coriander 36 (mid).
+- **Seeding straight into the bed would cost bed cycles.** Mid case: lettuce 14.0 to 8.7 cycles a year (-38 %), coriander 17.8 to 10.3 (-42 %), basil 13.0 to 11.3 cuts (-14 %, because one planting gives 4 cuts). This is the value of a nursery.
+- **Nursery tray area is small** for a 100 m² Karnataka raft unit (mid): basil 0.2 m² staggered / 1.1 m² one batch; lettuce 0.9 / 2.2 m²; coriander 3.2 / 5.4 m². Aisles not counted. Lettuce holds 42 % of a bed's plants in the nursery; Alabama Extension's rule of thumb is 50 %.
+- **Basil trade-off:** large cells (32 per tray) gave about twice the plant mass of small cells (162) in Doty 2020, but need 5 times the tray area.
+- **Context splits, not contradictions:** Ball's 4-6 week plug times are for retail plugs; FAO's basil at 4-5 true leaves is older than the raft trial's 2-3.
+- **Gaps:** no sourced transplant height for any of the three crops; no true-leaf count for coriander; the FAO manual was read from a mirror; nursery cost (trays, light, heat mat) and nursery labour are not costed.
+- **Farm game:** a Nursery spot shows when to sow the next tray and the readiness checks for the current one.
+
 ## 2026-12-04: Farm game v1: what play shows (scenario estimate, not validated)
 
 Tags: #topic/ph-alkalinity #topic/nitrogen-cycle #topic/fish-growth-feed #topic/components-design #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands

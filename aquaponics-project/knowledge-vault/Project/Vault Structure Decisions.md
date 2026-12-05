@@ -23,6 +23,34 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-04: Seedling Nursery concept and a hand-written guide
+
+**What was done:** new concept `seedling-nursery` (Seedling Nursery and Transplant Readiness, home topic Plants and Light) and fact-id prefix `NUR` → Plants and Light, in `src/truth_tags.py`. Truths NUR_0001-0009 in `data/knowledge/atomic_facts/nursery_facts.json`. Hand-written [[Project/Seedling Nursery Guide|Seedling Nursery Guide]] with the days and the checks as a procedure.
+
+**Why:** nine truths answer one question ("when is a seedling ready to transplant, and how do I check it"), which is the concept rule.
+
+**Alternatives rejected:** folding them into Planting Density (that concept is about plants per m² in the bed, not the stage before it); one truth per crop with all values (the sources each cover one or two crops, so atomic truths stay per source).
+
+**Mistakes made:** none found.
+
+**Future suggestions:** link the coriander truths CORI_0001-0003 to this concept when their tags are next reviewed (they give the coriander sowing days). Trigger: the next coriander pass. Add a nursery component (trays, light, heat mat) to the catalog when nursery cost is built.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
+
+## 2026-12-04: Fish Life Stages and Tank Moves concept and a hand-written answer note
+
+**What was done:** new concept `fish-life-stages` (Fish Life Stages and Tank Moves, home topic Fish Growth and Feed) in `src/truth_tags.py`, and fact-id prefix `FST` → Fish Growth and Feed. Truths FST_0001-0015 in `data/knowledge/atomic_facts/fish_stage_facts.json`. Hand-written [[Learnings/Fish Life Stages|Fish Life Stages]] with the stage, density and oxygen tables.
+
+**Why:** Ajit asked when to move fish, how big they must be, and how much tank and oxygen each stage needs. Twelve truths answer this one question, which is the concept rule.
+
+**Alternatives rejected:** folding the truths into Fish Production per Tank Volume (that concept is about yearly output per m³, not stage sizes and moves); a "fish stages" topic (the topic list stays at ten).
+
+**Mistakes made:** two corroboration source ids were first typed from memory (`kvafsu_hebbal_rate_list_2020`, `uvi_aquaponic_system_design`) instead of the ids the cited truths use. Both were corrected before the commit. See [[Project/Lessons for Agents|Lessons for Agents]].
+
+**Future suggestions:** when a carp growth model or a carp oxygen table exists, link it from the concept note. Trigger: a carp daily growth thread starts.
+
+**Sources consulted:** this note's earlier entries; the Decisions Log.
+
 ## 2026-12-04: Species tags and hub notes come from the species catalog
 
 **What was done:** `src/truth_tags.py` and `src/export_hubs_to_vault.py` read the species list from `data/catalog/species_sizing_v0.json` (new fields `vault_name` and `tag_keywords`; schema updated). New species `coriander` and `common_carp`, with hub notes `Species/Coriander.md` and `Species/Common Carp.md`. New fact-id prefixes `CARP` (Fish Growth and Feed) and `CORI` (Plants and Light).

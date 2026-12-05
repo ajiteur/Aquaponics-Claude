@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-024 (2026-12-04)
+
+- **Commit:** `aead6fc` on `main`, the merge of PR #115.
+- **What it holds:** farm game v1: the daily engine runs in memory (`simulate_day.step_day`) and in the browser through Pyodide, with pick cards, a build card for every site, structure, crop, fish and unit type, a yard with a day/night clock, feed and base-dosing actions, and problem cards with a ranked recommended fix. Playable starts: tilapia with basil (coupled and decoupled) and tilapia with lettuce (coupled). No canon change and no approval batch. 512 tests.
+- **Checks:** on the PR #115 head: 512 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers. The dashboard and the farm game were republished from the tag.
+- **Open at this point:** the game labels no countermeasure that cites a candidate truth (OPG_0007, OPG_0009) as a candidate; carp, coriander, no-fish and decoupled lettuce are build cards only; water temperature and dissolved oxygen are held in the game; and the open items listed under save-point-023.
+
 ### save-point-023 (2026-12-04)
 
 - **Commit:** the merge of the Batch 035 records PR on `main`, after PRs #112 and #113.

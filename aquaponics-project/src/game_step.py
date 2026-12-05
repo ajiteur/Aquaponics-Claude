@@ -21,10 +21,12 @@ from pathlib import Path
 from typing import Any
 
 import farm_day_snapshot as fds
+import nursery
 import simulate_day
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = PROJECT_ROOT / "data" / "game" / "farm_game_v0.json"
+SPECIES_SIZING_PATH = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
 
 
 def load_config(path: Path = CONFIG_PATH) -> dict[str, Any]:
@@ -39,7 +41,8 @@ def get_path(data: Any, dotted: str) -> Any:
     return data
 
 
-def start(start_id: str, config: dict | None = None) -> dict[str, Any]:
+def start(start_id: str, config: dict | None = None, site: str | None = None) -> dict[str, Any]:
+    """The start scenario. site (for example karnataka) picks the catalog region for the pump and aerator."""
     config = config or load_config()
     entry = next((s for s in config["starts"] if s["start_id"] == start_id), None)
     if entry is None:
@@ -48,8 +51,12 @@ def start(start_id: str, config: dict | None = None) -> dict[str, Any]:
     scenario["game"] = {
         "start_id": start_id, "unit": entry["unit"], "scenario": entry["scenario"],
         "base_feed_rate_percent": scenario["feeding"]["feed_rate_percent_body_weight_per_day"],
-        "feed": 1, "active_problems": [], "harvests": [],
+        "feed": 1, "active_problems": [], "harvests": [], "site": site,
     }
+    motors = config.get("motor_control")
+    if motors:
+        region = motors["site_regions"].get(site, motors["default_region"])
+        scenario["motor_control"] = {**copy.deepcopy(motors["block"]), "region": region}
     return scenario
 
 
@@ -128,6 +135,34 @@ def prioritise(problems: list[dict], config: dict) -> list[dict]:
     return ordered
 
 
+def nursery_status(scenario: dict) -> dict[str, Any] | None:
+    """The nursery tray for the next replant: when to sow it and the transplant checks (src/nursery.py).
+
+    The batch is taken as sown on time, so the next replant day finds it at the mid nursery days. Plug age is
+    the only check the game can measure; leaf count and roots are shown as targets to check by eye."""
+    crop = scenario["plant_crop"]
+    key = crop["species_id"].removeprefix("plant_")
+    sizing = json.loads(SPECIES_SIZING_PATH.read_text(encoding="utf-8"))
+    entry = next((p["sizing"] for p in sizing["plants"] if p["species_key"] == key), None)
+    period = (crop.get("harvest_calibration") or {}).get("growing_period_days")
+    sow = (entry or {}).get("sow_to_transplant_days")
+    if entry is None or sow is None or not period:
+        return None
+    mid = (sow["low"] + sow["high"]) / 2
+    days_to_replant = period - crop["days_since_transplant"]
+    plug_age = mid - days_to_replant
+    return {
+        "species_key": key,
+        "sow_to_transplant_days": {"low": sow["low"], "high": sow["high"]},
+        "days_to_replant": days_to_replant,
+        "sow_in_days": max(0.0, -plug_age),
+        "plug_age_days": max(0.0, plug_age) if plug_age >= 0 else None,
+        "checks": nursery.readiness(entry.get("transplant_readiness"), sow, max(0.0, plug_age)) if plug_age >= 0 else [],
+        "note": "Nursery days from data/catalog/species_sizing_v0.json (candidate, Batch 038). The bed is replanted "
+                "on harvest day, so the nursery does not change bed cycles. Scenario estimate, not validated.",
+    }
+
+
 def apply_actions(scenario: dict, actions: dict | None) -> None:
     game = scenario["game"]
     for key, value in (actions or {}).items():
@@ -135,6 +170,8 @@ def apply_actions(scenario: dict, actions: dict | None) -> None:
             game["feed"] = float(value)
         elif key == "base_dosing":
             scenario["operations_policy"]["base_dosing_enabled"] = bool(value)
+        elif key in ("pump_mode", "aerator_mode") and "motor_control" in scenario:
+            scenario["motor_control"][key] = str(value)
         else:
             raise ValueError(f"unknown action: {key}")
     scenario["feeding"]["feed_rate_percent_body_weight_per_day"] = game["base_feed_rate_percent"] * game["feed"]
@@ -158,6 +195,9 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
         "problems": problems,
         "new_problems": [p["rule_id"] for p in problems if p["rule_id"] not in before],
         "harvest": copy.deepcopy(harvest),
+        "nursery": nursery_status(scenario),
+        "motors": copy.deepcopy((scenario.get("derived") or {}).get("motors")),
         "settings": {"feed": scenario["game"]["feed"],
-                     "base_dosing": scenario["operations_policy"].get("base_dosing_enabled")},
+                     "base_dosing": scenario["operations_policy"].get("base_dosing_enabled"),
+                     **{k: (scenario.get("motor_control") or {}).get(k) for k in ("pump_mode", "aerator_mode")}},
     }
