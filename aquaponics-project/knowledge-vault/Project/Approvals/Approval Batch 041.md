@@ -24,7 +24,7 @@ Evidence: `data/knowledge/atomic_facts/nitrogen_balance_facts.json`. Model: `dat
 
 | # | Choice | Options | Recommendation |
 |---|---|---|---|
-| C1 | Make the feeding plan the game's default feed | Plan / keep 1 % | **Plan**: 2.3 fish cycles a year against 0.8, and less feed per kg of fish (Batch 039 C3 asks the same) |
+| C1 | Make the feeding plan the game's default feed | Plan / keep 1 % | **Plan**: 2.3 fish cycles a year against 0.8, and less feed per kg of fish (Batch 039 C3 (approved 2026-12-05) kept 1 % as the default before this year run existed; this asks again with the new result) |
 | C2 | Plant uptake shape | Even (the daily engine) as default, size-driven as a sensitivity case / size-driven as default | **Even as default**: the size-driven curve is low confidence and moves results by about 1 % |
 | C3 | Fish layout in the starter units and the configurator | Staggered tanks (3-4, harvested in turn) / one batch | **Staggered**: it keeps the feed inside the UVI band and removes the TAN peak (UVI uses four tanks, FISH_0006, FFP_0008) |
 | C4 | Starter unit size | Grow the fish tank to about 4,700 L for the 11.25 m² raft / shrink the raft to about 4.7 m² / keep as is | **Grow the fish tank** (or use aeration for a higher density limit): it keeps the plant output and raises fish output |
