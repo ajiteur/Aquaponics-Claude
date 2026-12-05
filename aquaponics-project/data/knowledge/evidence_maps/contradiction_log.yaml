@@ -84,3 +84,11 @@ contradictions:
       - "data/sources/research_reports/markdown/Greenhouse climate control and disease-trigger variables.md"
       - "data/sources/research_reports/raw/Greenhouse climate control and disease-trigger variables_Corroboration report for Aquaponics Layer 1.pdf"
     recommended_handling: context_split
+  - ticket_id: UQ-025
+    topic: common_carp_tank_ration_conflict
+    conflicting_anchors:
+      - "FAO experimental carp feeding guide: 8-10 % body weight/day for 5-50 g carp at 23-26 C (FEED_0008)"
+      - "carp RAS trial, 11-21 g at 23.3 C: 3 % body weight/day best; 3.9-6 % worse FCR (FEED_0010)"
+    source_files:
+      - "data/knowledge/atomic_facts/fish_feeding_facts.json"
+    recommended_handling: review_needed
