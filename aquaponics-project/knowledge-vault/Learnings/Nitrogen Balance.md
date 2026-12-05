@@ -1,6 +1,6 @@
 # Nitrogen Balance: Fish Feed Against Plant Uptake
 
-Scenario estimate, not validated. Not fish safety. Built 2026-12-05 (candidate, [[Project/Approvals/Approval Batch 041|Approval Batch 041]]).
+Scenario estimate, not validated. Not fish safety. Built 2026-12-05 (approved for scenario use 2026-12-05, [[Project/Approvals/Approval Batch 041|Approval Batch 041]]).
 
 ## 1. Question
 
