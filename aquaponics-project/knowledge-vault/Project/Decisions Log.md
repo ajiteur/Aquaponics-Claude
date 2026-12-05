@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-05: Add fish deaths to the model
+
+- **Research a daily death rate per stage and add it to the model.** Asked by Ajit (project chat, 2026-12-05, "let us do 1 and 3"): step 3 of the coordinator's plan, because fish counts never fell.
+- **Plan and both defaults approved by Ajit** (2026-12-05 05:02 Europe/Amsterdam, "Approve both"): deaths are on by default in the year run and the game, and off in older scenarios so old results do not move; the game card waits for the Batch 041 game PR, because both edit the game file.
+- **Model choices wait for Ajit** in [[Project/Approvals/Approval Batch 043|Approval Batch 043]] (C1 event share for oxygen and temperature, C2 stocking allowance).
+
 ## 2026-12-05: Rank open values by their effect on cost and fish cycles
 
 - **Do sensitivity ranking (step 1) and fish deaths (step 3) next; farm-visit questions (step 2) much later.** Decided by Ajit (project chat, 2026-12-05 04:59 Europe/Amsterdam).

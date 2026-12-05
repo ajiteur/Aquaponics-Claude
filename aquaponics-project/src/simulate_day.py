@@ -6,6 +6,7 @@ from datetime import datetime, UTC
 import decoupled_loop
 import feeding_schedule
 import fish_growth
+import fish_mortality
 import motor_control
 import nitrate_sinks
 import nitrification_model
@@ -436,6 +437,8 @@ def step_day(scenario: dict) -> dict:
                 harvested.append({"tank": c.get("tank", i + 1), "count": c["count"],
                                   "harvested_kg": round(c["total_biomass_kg"], 3), "days_in_tank": c["age_days"]})
                 c["average_weight_g"] = c["restock_weight_g"]
+                c["count"] = c.get("stock_count", c["count"])  # restock to the stocking count after deaths
+                c["mortality_carry"] = 0.0
                 c["total_biomass_kg"] = round(c["count"] * c["restock_weight_g"] / 1000.0, 4)
                 c["age_days"] = 0
         if harvested:
@@ -696,6 +699,36 @@ def step_day(scenario: dict) -> dict:
     # over the day and sets the pump and aerator watts and hours used below. Off when not in the scenario.
     motor_summary = motor_control.step_day(scenario, daily_feed_kg) if scenario.get("motor_control") else None
 
+    # Fish deaths (candidate fish_mortality_v0, Batch 043). Off unless the scenario has a fish_mortality block.
+    # Dead fish leave at the average weight, so the average weight does not change. Staggered tanks: per tank.
+    mortality_summary = None
+    mortality_cfg = scenario.get("fish_mortality") or {}
+    if mortality_cfg.get("model") == fish_mortality.MODEL_ID:
+        case = mortality_cfg.get("case", "mid")
+        do_min = water.get("dissolved_oxygen_min_mg_L") if motor_summary else water.get("dissolved_oxygen_mg_L")
+        units = fish_batch.get("cohorts") or [fish_batch]
+        results = []
+        for u in units:
+            fm = fish_mortality.day_deaths(
+                fish_batch["species_id"], u["count"], u["average_weight_g"], case,
+                carry=u.get("mortality_carry", 0.0), nh3_n_mg_l=water["unionized_nh3_n_mg_L"],
+                do_min_mg_l=do_min, temp_c=water_temp_c)
+            if fm["deaths"]:
+                u["total_biomass_kg"] = round(
+                    max(0.0, u["total_biomass_kg"] - fm["deaths"] * u["average_weight_g"] / 1000.0), 4)
+                u["count"] -= fm["deaths"]
+            u["mortality_carry"] = fm["carry"]
+            results.append(fm)
+        deaths = sum(r["deaths"] for r in results)
+        if fish_batch.get("cohorts"):
+            fish_batch["count"] = sum(c["count"] for c in units)
+            fish_batch["total_biomass_kg"] = round(sum(c["total_biomass_kg"] for c in units), 3)
+            fish_batch["average_weight_g"] = round(fish_batch["total_biomass_kg"] * 1000.0 / max(fish_batch["count"], 1), 2)
+        fish_batch["mortality_count"] = fish_batch.get("mortality_count", 0) + deaths
+        events = {e["event"]: e for r in results for e in r["events"]}
+        mortality_summary = {"case": case, "deaths": deaths, "events": list(events.values()),
+                             "tank_deaths": [r["deaths"] for r in results] if fish_batch.get("cohorts") else None}
+
     # Energy / cost
     daily_energy_kwh = (
         (equipment["pump_power_w"] * equipment["pump_hours_per_day"]) +
@@ -722,6 +755,7 @@ def step_day(scenario: dict) -> dict:
         "ph_swing": ph_swing_summary,
         "plant_loop": plant_loop_summary,
         "motors": motor_summary,
+        "fish_mortality": mortality_summary,
         "nitrate_availability_score": round(nitrate_availability_score, 3),
         "fish_growth_score": fish_score,
         "plant_growth_score": plant_score,

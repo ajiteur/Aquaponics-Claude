@@ -65,6 +65,7 @@ class YearTests(unittest.TestCase):
         s = scenario()
         cls.old = nb.run(copy.deepcopy(s), OLD)
         cls.plan = nb.run(copy.deepcopy(s), PLAN)
+        cls.old_no_deaths = nb.run(copy.deepcopy(s), OLD, mortality=None)
         big = copy.deepcopy(s)
         big["system"]["fish_tank_volume_l"] = 4730.0
         big["system"]["water_volume_l"] += 2730.0
@@ -93,7 +94,23 @@ class YearTests(unittest.TestCase):
             self.assertTrue(0.09 <= res["plant_uptake_share_of_tan"] <= 0.17, res["plant_uptake_share_of_tan"])
 
     def test_restocked_fish_are_not_counted_as_growth(self):
-        self.assertAlmostEqual(self.old["fish"]["feed_per_kg_gain"], 1.85, delta=0.03)
+        self.assertAlmostEqual(self.old_no_deaths["fish"]["feed_per_kg_gain"], 1.85, delta=0.03)
+
+    def test_deaths_are_on_by_default_and_cost_feed(self):
+        # Fish deaths (candidate, Batch 043): mid case by default; dead fish ate feed but are not harvested.
+        fish = self.old["fish"]
+        self.assertEqual(fish["mortality_case"], "mid")
+        self.assertGreater(fish["deaths_per_year"], 0)
+        self.assertEqual(self.old_no_deaths["fish"]["deaths_per_year"], 0)
+        self.assertGreater(fish["feed_per_kg_gain"], self.old_no_deaths["fish"]["feed_per_kg_gain"])
+        self.assertLess(fish["harvest_kg_per_year"], self.old_no_deaths["fish"]["harvest_kg_per_year"])
+
+    def test_cycle_survival_is_in_the_sourced_band(self):
+        # FISH_0006 98.3 % in 168 d, FST_0008 90 % in 180 d: no lethal events at these steady conditions.
+        fish = self.plan["fish"]
+        survival = fish["harvested_fish_per_year"] / (fish["harvested_fish_per_year"] + fish["deaths_per_year"])
+        self.assertTrue(0.90 <= survival <= 0.983, survival)
+        self.assertEqual(fish["lethal_event_tank_days"], 0)
 
 
 class StaggeredTanksTests(unittest.TestCase):

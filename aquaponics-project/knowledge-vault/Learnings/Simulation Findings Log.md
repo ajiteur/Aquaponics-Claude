@@ -4,6 +4,29 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-05: Fish deaths in the daily engine and the year run (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #topic/nitrogen-cycle #species/tilapia #species/common_carp #species/basil
+
+New candidate fish deaths model `src/fish_mortality.py` ([[Project/Approvals/Approval Batch 043|Approval Batch 043]]). Background deaths per phase from sourced cycle survival, plus event deaths past lethal limits. Answer note: [[Learnings/Fish Deaths|Fish Deaths]].
+
+| Run (mid case unless named) | Without deaths | With deaths | Change |
+|---|---:|---:|---:|
+| UVI grow-out tank yield, 168 d, kg/m³ (published 61.5) | 62.7 | 59.2 | -3.8 % vs published |
+| UVI basil run, 28 d, fish biomass kg | 105.7 | 104.8 | -0.9 % |
+| Starter unit, plan, fish kg/yr | 94.4 | 89.7 | -5.0 % |
+| Starter unit, 1 % feed, fish kg/yr | 33.5 | 28.9 | -13.7 % |
+| Starter unit, plan, feed per kg fish | 1.63 | 1.68 | +3 % |
+
+- **UVI stays within 5 %** at the mid case. The low case reproduces UVI's 98.3 % survival; the high case is -7.6 %.
+- **Slow growth costs fish.** The 1 % feed's 436-day cycle loses 14 % of the fish; the plan's 156-day cycle loses 5 %. This adds to the case for the feeding plan (Batch 041 C1).
+- **No lethal event** in the year run: pH, DO and temperature are held, and NH3-N stays far below the 0.86-2.88 mg/L LC50.
+
+- **Sensitivity:** grow-out deaths across their range move feed + fingerlings per kg fish by 5.6 % (second after the ration); cost per kg plant by under 5 %.
+- **Game:** pump and aerator off at night drop DO to 0; about 16 % of the fish die each night and the "Fish are dying" card opens.
+
+**Model limits:** deaths are spread evenly; no stocking or handling losses; no disease; event share for oxygen and temperature is a convention (Batch 043 C1).
+
 ## 2026-12-05: Game starter unit with staggered tanks and the feeding plan (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce
@@ -41,7 +64,7 @@ New standing tool `scripts/sensitivity_year.py` (`run.bat sensitivity_year`). It
 - **Prices at the top:** NL fingerlings 9-10 %, feed 5 %, gas 4-5 %; Karnataka KOH 5 %, tariff 4 %.
 - **Feed + fingerlings per kg fish move by 6 % or less** (Karnataka ₹71-79/kg fish).
 
-**Model limits:** one at a time; water held at 28 °C in both markets; no fish deaths; plant growth follows the nitrate score in a straight line; most year-run values have no recorded range (10 % probe only). Counted cost only: transport, own labour, land and packaging are not included.
+**Model limits:** one at a time; water held at 28 °C in both markets; fish deaths added later the same day (see the fish deaths entry); plant growth follows the nitrate score in a straight line; most year-run values have no recorded range (10 % probe only). Counted cost only: transport, own labour, land and packaging are not included.
 
 ## 2026-12-05: Nitrogen balance over a year, 1 % feed against the feeding plan (scenario estimate, not validated)
 

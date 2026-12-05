@@ -37,6 +37,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 **Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
 
+## 2026-12-05: Fish Survival and Deaths concept
+
+**What was done:** new concept `fish-survival` (Fish Survival and Deaths, home topic Fish Growth and Feed) in `src/truth_tags.py`. Truths FMORT_0001-0015 in `data/knowledge/atomic_facts/fish_mortality_facts.json`; the fact-id prefix needs no new folder rule, because each truth's first topic picks its folder. Hand-written [[Learnings/Fish Deaths|Fish Deaths]].
+
+**Why:** fifteen new truths and several older ones (FISH_0006, FST_0008, CARP_0004, FFP_0005) answer one question: how many fish die, and what kills them. That passes the concept rule (three or more truths).
+
+**Alternatives rejected:** folding the truths into Fish Life Stages and Tank Moves (that concept is about sizes and moves); putting the lethal limits only under Water Temperature Limits and Ammonia Toxicity (they stay there too, as second concepts, but the deaths question needs one home).
+
+**Mistakes made:** none found before the commit.
+
+**Future suggestions:** when disease truths arrive, decide whether disease gets its own concept. Trigger: three or more disease outbreak truths.
+
+**Sources consulted:** this note's earlier entries; the Decisions Log.
+
 ## 2026-12-05: Farm Routines and Records concept
 
 **What was done:** new concept `farm-routines-records` (Farm Routines and Records, home topic Fish Growth and Feed) in `src/truth_tags.py`, and fact-id prefix `FFP` → Fish Growth and Feed. Truths FFP_0001-0011 in `data/knowledge/atomic_facts/fish_farm_practice_facts.json`. Hand-written [[Learnings/Fish Farm Practice|Fish Farm Practice]] with the routine table, the records checklist and the copy list.

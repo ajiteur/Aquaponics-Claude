@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (19)
+## Truths (23)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -32,10 +32,17 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a|FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a]] (provisional)
 - [[Truths/Fish Growth and Feed/FEED_0011 Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at|FEED_0011 Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at]] (provisional)
 - [[Truths/Fish Growth and Feed/FFP_0001 An FAO fish-farm management manual tells farmers to check their fish|FFP_0001 An FAO fish-farm management manual tells farmers to check their fish]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FMORT_0006 In the Hungarian three-phase carp RAS model, the nursery|FMORT_0006 In the Hungarian three-phase carp RAS model, the nursery]] (provisional)
+- [[Truths/Fish Growth and Feed/FMORT_0007 FAO's common carp fact sheet gives 40-50 percent survival when|FMORT_0007 FAO's common carp fact sheet gives 40-50 percent survival when]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0012 FAO (common carp) fry are nursed for 3 to 4 weeks at 100-400 fry per|FST_0012 FAO (common carp) fry are nursed for 3 to 4 weeks at 100-400 fry per]] (accepted, approved)
+
+### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
+
+- [[Truths/Nitrogen Cycle/FMORT_0011 Common carp fingerlings of 3.1 + per - 0.4 g exposed to total ammonia|FMORT_0011 Common carp fingerlings of 3.1 + per - 0.4 g exposed to total ammonia]] (provisional)
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
+- [[Truths/Oxygen and Water Quality/FMORT_0012 Common carp early fingerlings (about 0.8 g) had a critical thermal|FMORT_0012 Common carp early fingerlings (about 0.8 g) had a critical thermal]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as|FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C|FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C]] (provisional)
 

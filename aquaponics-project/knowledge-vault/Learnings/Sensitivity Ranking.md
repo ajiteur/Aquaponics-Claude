@@ -25,8 +25,8 @@ Each value is moved across its own sourced range, one at a time. Swing = |cost a
 | # | Value | Range | Swing | Set | Case | Reliability |
 |---:|---|---|---:|---|---|---|
 | 1 | Lettuce yield (kg/m²/yr) | 23.6-71.2 | 134 % | cost view | lettuce, Karnataka | Tier 1, low, conflicting |
-| 2 | Tilapia density limit, small-scale aquaponics (kg/m³) | 10-20 | 104 % | year run | lettuce, Karnataka | Tier 1, medium |
-| 3 | Plan ration within the SRAC 282 size band | low-high end | 70 % | year run | basil, Karnataka | Tier 1, high |
+| 2 | Tilapia density limit, small-scale aquaponics (kg/m³) | 10-20 | 102 % | year run | lettuce, Karnataka | Tier 1, medium |
+| 3 | Plan ration within the SRAC 282 size band | low-high end | 74 % | year run | basil, Karnataka | Tier 1, high |
 | 4 | Lettuce feed design ratio (g/m²/day) | 60-100 | 30 % | cost view | lettuce, Karnataka | design rule |
 | 5 | Basil feed design ratio (g/m²/day) | 60-100 | 30 % | cost view | basil, Karnataka | design rule |
 | 6 | Fingerling price each (EUR) | 0.5-1.5 | 10 % | cost view | lettuce, NL | single source |
@@ -52,10 +52,10 @@ Only four year-run values have a sourced range that moves fish cycles. Feed and 
 
 | Case | Cost per kg plant | Fish cycles/yr | Feed + fingerlings per kg fish | Plants kg/m²/yr (year run) |
 |---|---:|---:|---:|---:|
-| Basil, Karnataka | ₹147 | 2.34 | ₹76 | 19.7 |
-| Lettuce, Karnataka | ₹75 | 2.35 | ₹75 | 52.6 |
-| Basil, Netherlands | €36.0 | 2.34 | €6.8 | 19.7 |
-| Lettuce, Netherlands | €8.3 | 2.35 | €6.8 | 52.6 |
+| Basil, Karnataka | ₹147 | 2.34 | ₹77 | 19.2 |
+| Lettuce, Karnataka | ₹75 | 2.35 | ₹77 | 51.2 |
+| Basil, Netherlands | €36.0 | 2.34 | €7.0 | 19.2 |
+| Lettuce, Netherlands | €8.3 | 2.35 | €7.0 | 51.2 |
 
 ## 6. How it works
 
@@ -70,7 +70,7 @@ Only four year-run values have a sourced range that moves fish cycles. Feed and 
 
 - One at a time: interactions are ignored. A swing is not a probability range.
 - Water is held at 28 °C, with the scenario pH and DO, in both markets. Cool-water growth is not swept here.
-- Fish deaths are not in the year run yet. A separate thread adds them; add their values to the run file when they land.
+- Fish deaths are in the year run since 2026-12-05 (mid case, [[Learnings/Fish Deaths|Fish Deaths]]; base cases above include them). Grow-out deaths (0.010-0.059 % a day) are second in feed + fingerlings per kg fish (5.6 %) and move cost per kg plant by less than 5 %.
 - Plant growth follows the nitrate score in a straight line, so a nitrogen-short unit loses yield in proportion.
 - Most year-run values have no recorded range: market size, water exchange, raft capacity, upkeep temperature scaling, TAN per g feed (a scenario placeholder).
 

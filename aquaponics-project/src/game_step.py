@@ -69,6 +69,9 @@ def start(start_id: str, config: dict | None = None, site: str | None = None) ->
         fb["average_weight_g"] = round(fb["total_biomass_kg"] * 1000.0 / fb["count"], 2)
         scenario["game"]["feed"] = unit["feed"]
         apply_actions(scenario, None)
+    mortality = config.get("fish_mortality")
+    if mortality:
+        scenario["fish_mortality"] = copy.deepcopy(mortality["block"])  # candidate, Batch 043
     motors = config.get("motor_control")
     if motors:
         region = motors["site_regions"].get(site, motors["default_region"])

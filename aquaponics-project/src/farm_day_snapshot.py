@@ -47,7 +47,9 @@ LABEL = "Scenario estimate, not validated."
 NITRITE_BASIS = "nitrite step not modelled: TAN goes straight to nitrate; value fixed at the scenario start"
 DO_BASIS = "held at the scenario value; the oxygen balance (src/oxygen_aeration.py) is report-only"
 TEMPERATURE_BASIS = "held at the scenario value; the heat model gives demand, not a daily water temperature"
-MORTALITY_BASIS = "mortality not modelled; count stays at the scenario value"
+MORTALITY_BASIS = "mortality not modelled (no fish_mortality block in the scenario); count stays at the scenario value"
+MORTALITY_MODEL_BASIS = ("fish_mortality_v0_candidate ({case} case): daily background rate from cycle survival plus "
+                         "lethal-limit events (src/fish_mortality.py, Batch 043)")
 STANDING_BIOMASS_BASIS = "fixed 4 g per plant per day placeholder; only harvestable mass is calibrated"
 EQUIPMENT_BASIS = "fixture equipment block (power x hours), not the component catalog"
 MONEY_BASIS = (
@@ -378,6 +380,22 @@ def motor_readings(state: dict[str, Any], layers: dict[str, dict[str, Any]]) -> 
     return motors["mid"]["hourly_do_mg_L"]
 
 
+def mortality_readings(state: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """Fish count and deaths when the fish deaths model ran today (candidate, Batch 043); else no change."""
+    summary = get_path(state, "derived.fish_mortality")
+    if not summary:
+        return {}
+    basis = MORTALITY_MODEL_BASIS.format(case=summary["case"])
+    return {
+        "count": {"value": get_path(state, "fish_batch.count"), "unit": "fish", "status": "modelled", "basis": basis},
+        "mortality_count": {"value": get_path(state, "fish_batch.mortality_count"), "unit": "fish",
+                            "status": "modelled", "basis": basis},
+        "deaths_today": {"value": summary["deaths"], "unit": "fish", "status": "modelled", "basis": basis},
+        "lethal_events_today": {"value": len(summary["events"]), "unit": "events", "status": "modelled",
+                                "basis": basis + "; events: " + (", ".join(e["event"] for e in summary["events"]) or "none")},
+    }
+
+
 def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     """Turn one day state from simulate_day.py into a farm snapshot."""
     layers: dict[str, dict[str, Any]] = {name: {} for name in LAYERS}
@@ -389,6 +407,7 @@ def build_snapshot(state: dict[str, Any]) -> dict[str, Any]:
     layers["water"].update(water_use_readings(state))
     layers["fish"].update(fish_stage_readings(state))
     layers["fish"].update(feeding_readings(state))
+    layers["fish"].update(mortality_readings(state))
     hourly_do = motor_readings(state, layers)
 
     counts = {s: 0 for s in STATUSES}

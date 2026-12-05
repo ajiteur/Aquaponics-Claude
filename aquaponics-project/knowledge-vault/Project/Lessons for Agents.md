@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-05: Paste the commit attribution lines, do not retype them
+
+- **What happened:** the first fish deaths commit carried a wrong Claude-Session URL. The id was retyped from memory and mixed with the coordinator's session id. It was amended before the push.
+- **Why:** the attribution lines were typed by hand, not copied from the system note.
+- **Fix:** copy the Co-Authored-By and Claude-Session lines exactly from the attribution note. Check the commit message before you push.
+- **Check:** `git log -1 --format=%B | tail -2` shows the session URL from the note.
+
 ## 2026-12-05: Check which end of a range the code reads before you sweep it
 
 - **What happened:** the first sensitivity run showed the density limit (10-20 kg/m³) as a 104 % cost swing. The year run reads the high end (20) and the stocking size reads the low end (50 g), so the base sat at one end and the whole swing went one way.
