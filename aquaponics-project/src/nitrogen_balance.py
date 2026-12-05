@@ -5,6 +5,8 @@ fish harvest and restock and plant cut and replant:
 
     fish      tilapia growth model (src/fish_growth.py), fed either a fixed % of body weight or the feeding
               plan (src/feeding_schedule.py); harvested at market size and restocked the same day
+    deaths    daily background rate plus lethal-limit events (src/fish_mortality.py, candidate Batch 043),
+              mid case by default; mortality=None turns deaths off
     TAN       feed x TAN per g feed (src/nitrification_model.py), removed by the raft biofilm (same module)
     nitrate   nitrified N - plant uptake - calibrated residual loss - water exchange (src/nitrate_sinks.py)
     plants    calibrated cut-mass gain (src/simulate_day.py), scaled by nitrate / anchor nitrate, times shoot
@@ -31,6 +33,7 @@ from typing import Any
 
 import feeding_schedule
 import fish_growth
+import fish_mortality
 import fish_stages
 import nitrate_sinks
 import nitrification_model
@@ -119,14 +122,45 @@ def cycle_days(feeding: dict, stock_g: float, market_g: float, temp_for_day, do:
     return None
 
 
+def staggered_cohorts(scenario: dict, feeding: dict, tanks: int, model: dict | None = None) -> list[dict]:
+    """Fish cohorts for the daily engine (scenario fish_batch.cohorts): `tanks` tanks of equal volume, each stocked
+    to reach the density limit at market size, at ages an equal part of one stock-to-market cycle apart (the
+    stagger rule), with their weights read off one fish grown at the scenario's water temperature, DO and clean
+    water. Tank 1 is the newest."""
+    model = model or load_model()
+    gm, fmodel, smodel = fish_growth.load_model(), feeding_schedule.load_model(), fish_stages.load_model()
+    tilapia = smodel["species"]["tilapia"]
+    stock_g = tilapia["min_growout_stocking_g"]["low"]
+    market_g = tilapia["market_size_g_by_channel"][model["defaults"]["market_channel"]]["low"]
+    limit = fish_stages.density_limit("tilapia", fish_stages.density_context(scenario, smodel), smodel)["high"]
+    water = scenario["water_state"]
+    temp, do = water.get("water_temperature_c", water.get("temperature_c")), water["dissolved_oxygen_mg_L"]
+    tank_l = scenario["system"]["fish_tank_volume_l"] / tanks
+    count = max(1, math.floor(limit * tank_l / 1000.0 * 1000.0 / market_g))
+    cyc = cycle_days(feeding, stock_g, market_g, lambda d: temp, do, gm, fmodel)
+    if cyc is None:
+        raise ValueError("fish do not reach market size at the scenario conditions")
+    ages = [round(i * cyc / tanks) for i in range(tanks)]
+    weights, w = {}, stock_g
+    for d in range(max(ages) + 1):
+        weights[d] = w
+        feed = w * ration_pct(feeding, w, temp, do, 0.0, fmodel, gm) / 100.0
+        w += fish_growth.fish_day(feed, w, temp, gm, do_mg_l=do)["gain_g"]
+    return [{"tank": i + 1, "tank_volume_l": round(tank_l, 1), "count": count, "age_days": a,
+             "average_weight_g": round(weights[a], 2), "total_biomass_kg": round(count * weights[a] / 1000.0, 4),
+             "restock_weight_g": stock_g, "market_weight_g": market_g, "stock_count": count} for i, a in enumerate(ages)]
+
+
 def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_shape: str = "even",
         days: int | None = None, warmup_days: int | None = None, water_temp: Any = None, stock_g: float | None = None,
         market_g: float | None = None, density_context: str | None = None, fish_count_total: int | None = None,
-        start_from_scenario: bool = False, model: dict | None = None) -> dict:
+        start_from_scenario: bool = False, model: dict | None = None,
+        mortality: str | None = fish_mortality.load_model()["cases"]["default_case"]) -> dict:
     """Run the balance. Report `days` days after a warm-up (default: one fish cycle, so staggered tanks are all
     running). days=None reports a whole number of fish cycles of at least 365 days, so a one-batch tank is not cut
     mid-cycle; yearly totals are scaled to 365 days. start_from_scenario=True uses the scenario's own fish batch, TAN and nitrate, no warm-up,
-    one tank and one bed (the check against the daily engine)."""
+    one tank and one bed (the check against the daily engine), and the scenario's own fish_mortality block.
+    mortality is the fish deaths case ("low", "mid", "high") or None for no deaths."""
     model = model or load_model()
     gm = fish_growth.load_model()
     fmodel = feeding_schedule.load_model()
@@ -153,6 +187,9 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
     limit_kg_m3 = fish_stages.density_limit("tilapia", context, smodel)["high"]
     if start_from_scenario:
         tanks, beds = 1, 1
+        mcfg = scenario.get("fish_mortality") or {}
+        mortality = mcfg.get("case", "mid") if mcfg.get("model") == fish_mortality.MODEL_ID else None
+    mmodel = fish_mortality.load_model() if mortality else None
     per_tank_l = tank_l / tanks
     if fish_count_total:
         per_tank_count = max(1, round(fish_count_total / tanks))
@@ -193,7 +230,8 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
     nh3_n = nitrification_model.unionized_nh3(tan, ph, temp_for_day(0))["nh3_n_mg_L"]
     nh3 = 0.0
     tot = {k2: 0.0 for k2 in ("feed_g", "tan_g", "nitrified_g", "uptake_g", "residual_g", "exchange_g",
-                               "fish_harvest_kg", "plant_harvest_kg", "fingerlings", "stocked_kg")}
+                               "fish_harvest_kg", "plant_harvest_kg", "fingerlings", "stocked_kg",
+                               "deaths", "dead_kg", "harvested_fish", "event_days")}
     fish_harvests, plant_harvests, daily = [], [], []
     biomass_start = None
     for d in range(warmup + days):
@@ -215,16 +253,26 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
             per_fish = c["w"] * pct / 100.0
             feed_g += per_fish * c["count"]
             c["w"] += fish_growth.fish_day(per_fish, c["w"], t, gm, do_mg_l=do, nh3_n_mg_l=nh3_n)["gain_g"]
+            if mortality:
+                fm = fish_mortality.day_deaths("tilapia", c["count"], c["w"], mortality, carry=c.get("carry", 0.0),
+                                               nh3_n_mg_l=nh3_n, do_min_mg_l=do, temp_c=t, model=mmodel)
+                c["count"] -= fm["deaths"]
+                c["carry"] = fm["carry"]
+                if report:
+                    tot["deaths"] += fm["deaths"]
+                    tot["dead_kg"] += fm["deaths"] * c["w"] / 1000.0
+                    tot["event_days"] += 1 if fm["events"] else 0
             density_share = max(density_share, c["count"] * c["w"] / 1000.0 / (per_tank_l / 1000.0) / limit_kg_m3)
             if c["w"] >= market_g and not start_from_scenario:
                 kg = c["count"] * c["w"] / 1000.0
                 if report:
                     fish_harvests.append({"day": d - warmup + 1, "tank": i + 1, "kg": round(kg, 2),
-                                          "days_in_tank": d - c["stocked"] + 1})
+                                          "fish": c["count"], "days_in_tank": d - c["stocked"] + 1})
                     tot["fish_harvest_kg"] += kg
-                    tot["fingerlings"] += c["count"]
-                    tot["stocked_kg"] += c["count"] * stock_g / 1000.0
-                c.update(w=stock_g, stocked=d + 1)
+                    tot["harvested_fish"] += c["count"]
+                    tot["fingerlings"] += per_tank_count
+                    tot["stocked_kg"] += per_tank_count * stock_g / 1000.0
+                c.update(w=stock_g, stocked=d + 1, count=per_tank_count, carry=0.0)
 
         # Plants: gain from yesterday's nitrate, as in the daily engine.
         n_score = 1.0 if not anchor else max(0.0, min(1.0, nitrate / anchor))
@@ -305,6 +353,11 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
             "feed_kg_per_year": round(tot["feed_g"] / 1000.0 * per_year, 1),
             "feed_per_kg_gain": round(tot["feed_g"] / 1000.0 / fish_gain_kg, 2) if fish_gain_kg > 0 else None,
             "fingerlings_per_year": round(tot["fingerlings"] * per_year, 1),
+            "mortality_case": mortality,
+            "deaths_per_year": round(tot["deaths"] * per_year, 1),
+            "dead_kg_per_year": round(tot["dead_kg"] * per_year, 2),
+            "lethal_event_tank_days": int(tot["event_days"]),
+            "harvested_fish_per_year": round(tot["harvested_fish"] * per_year, 1),
             "max_density_share_of_limit": max((x["density_share_of_limit"] for x in daily), default=None),
         },
         "plants": {

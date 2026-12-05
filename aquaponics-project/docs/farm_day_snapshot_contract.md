@@ -65,6 +65,7 @@ value with a model basis in the state, a basis that contains `placeholder` gives
 - **water, plant loop (decoupled only):** `plant_loop_nitrate_mg_L`, `plant_loop_pH`, `plant_loop_fish_water_in_l`, `plant_loop_fish_water_n_g`, `plant_loop_salts_n_g`, `plant_loop_fish_water_share_of_n`, `plant_loop_acid_demand_g_CaCO3_eq`. In a decoupled scenario the other water readings are the fish loop.
 - **water, water use (src/water_balance.py):** `water_makeup_l` (total), `water_transpiration_l`, `water_evaporation_l`, `water_sludge_l`, `water_flush_l`, `water_exchange_l`, all in L/d at the catalog mid values. Flush is counted only for a decoupled plant loop. Litres per kg are reported by `scripts/configure_system.py`, not per day.
 - **fish:** `species_id`, `count`, `mortality_count`, `age_days`, `average_weight_g`, `total_biomass_kg`, `daily_biomass_gain_kg`, `daily_feed_kg`, `fcr_used`, `temperature_factor`, `oxygen_factor`, `ammonia_factor`
+- **fish, deaths (scenario block `fish_mortality`, candidate, Batch 043):** `deaths_today`. With the block, `count` and `mortality_count` are `modelled` (src/fish_mortality.py); without it they keep the scenario value.
 - **plants:** `species_id`, `plant_count`, `days_since_transplant`, `harvestable_cut_mass_g_per_plant`, `average_biomass_g`, `plant_growth_score`, `nitrate_availability_score`, `density_factor`, `light_factor`
 - **equipment:** `daily_energy_kwh`
 - **money:** `daily_operating_cost`

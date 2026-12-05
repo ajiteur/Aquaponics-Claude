@@ -136,6 +136,17 @@ class PriorityTests(unittest.TestCase):
         for rule in self.config["problems"]:
             self.assertIn(rule["at_risk"], self.config["priority"]["at_risk_order"], rule["rule_id"])
 
+    def test_lethal_low_oxygen_kills_fish_and_shows_the_card(self):
+        # Fish deaths (candidate, Batch 043): pump and aerator off at night drop DO to a lethal level.
+        s = game_step.start("tilapia_basil_coupled", self.config, site="karnataka")
+        self.assertEqual(s["fish_mortality"]["model"], "fish_mortality_v0")
+        count = s["fish_batch"]["count"]
+        r = game_step.play_day(s, {"aerator_mode": "off_at_night", "pump_mode": "off_at_night"}, self.config)
+        fish = r["snapshot"]["layers"]["fish"]
+        self.assertIn("fish_deaths_event", r["new_problems"])
+        self.assertGreater(fish["deaths_today"]["value"], 0)
+        self.assertEqual(fish["count"]["value"], count - fish["deaths_today"]["value"])
+
     def test_play_day_problems_carry_a_fix(self):
         s = game_step.start("tilapia_lettuce_coupled", self.config)
         out = game_step.play_day(s, None, self.config)

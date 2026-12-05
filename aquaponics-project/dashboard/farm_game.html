@@ -203,6 +203,7 @@ function stepDay() {
   for (const el of $("toast").querySelectorAll(".prob[data-rule]")) el.remove();
   for (const p of out.problems.filter(p => !dismissed.has(p.rule_id)).slice(0, 3)) toast(p, out.new_problems.includes(p.rule_id));
   if (out.harvest) toast({severity:"info", title:`Harvest day: ${num(out.harvest.harvested_mass_kg, 1)} kg cut (harvested mass, not saleable mass)`, countermeasures:[], value:null});
+  if (out.fish_harvest) toast({severity:"info", title:`Fish harvest: tank ${out.fish_harvest.tanks.map(t => t.tank).join(", ")}, ${num(out.fish_harvest.harvested_kg, 1)} kg; restocked with fingerlings`, countermeasures:[], value:null});
   renderPanel();
 }
 const AT_RISK = {fish_survival: "Fish survival", water_chemistry: "Water chemistry", fish_growth: "Fish growth", crop_stress: "Crop stress", cost: "Cost"};
@@ -229,7 +230,7 @@ $("toast").addEventListener("click", e => {
 
 /* ---------- notebook panel ---------- */
 const VIEWS = {
-  fish_tank: ["Fish tank", [["fish","count"],["fish","average_weight_g"],["fish","life_stage"],["fish","total_biomass_kg"],["fish","stocking_density_kg_m3"],["fish","density_limit_kg_m3"],["fish","respiration_o2_kg_per_day"],["fish","daily_feed_kg"],["fish","feed_plan_kg_per_day"],["fish","feed_plan_ration_pct_bw"],["fish","appetite_share"],["fish","meals_per_day"],["fish","meal_times"],["fish","pellet_size"],["fish","feeding_status"],["fish","daily_biomass_gain_kg"],["fish","temperature_factor"],["fish","ammonia_factor"],["water","water_temperature_c"],["water","dissolved_oxygen_mg_L"]]],
+  fish_tank: ["Fish tank", [["fish","count"],["fish","deaths_today"],["fish","mortality_count"],["fish","average_weight_g"],["fish","life_stage"],["fish","total_biomass_kg"],["fish","stocking_density_kg_m3"],["fish","density_limit_kg_m3"],["fish","respiration_o2_kg_per_day"],["fish","daily_feed_kg"],["fish","feed_plan_kg_per_day"],["fish","feed_plan_ration_pct_bw"],["fish","appetite_share"],["fish","meals_per_day"],["fish","meal_times"],["fish","pellet_size"],["fish","feeding_status"],["fish","daily_biomass_gain_kg"],["fish","temperature_factor"],["fish","ammonia_factor"],["water","water_temperature_c"],["water","dissolved_oxygen_mg_L"]]],
   sump: ["Sump and biofilter", [["water","pH"],["water","alkalinity_mg_L_as_CaCO3"],["water","tan_mg_L"],["water","unionized_nh3_mg_L"],["water","nitrate_mg_L"],["water","nitrite_mg_L"],["water","base_dose_g_total"],["water","water_makeup_l"]]],
   beds: ["Raft beds", [["plants","plant_count"],["plants","days_since_transplant"],["plants","harvestable_cut_mass_g_per_plant"],["plants","plant_growth_score"],["plants","nitrate_availability_score"],["plants","light_factor"],["site","air_temperature_c"]]],
   motors: ["Pump and aerator", [["water","dissolved_oxygen_mg_L"],["water","dissolved_oxygen_min_mg_L"],["water","dissolved_oxygen_min_high_demand_mg_L"],["water","hours_below_fish_do_floor"],["equipment","pump_on_hours"],["equipment","aerator_on_hours"],["equipment","pump_kwh"],["equipment","aerator_kwh"]]],
@@ -320,7 +321,8 @@ function renderPanel() {
     ${tab === "nursery" ? nurseryHtml() + condHtml() : ""}
     ${tab === "fish_tank" ? feedHtml() : ""}
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
-      <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
+      <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>
+      <h3>Fish harvests</h3><p class="mute">${hist.filter(h => h.fish_harvest).map(h => `Day ${h.fish_harvest.day}: ${num(h.fish_harvest.harvested_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
     ${tab === "motors" ? motorsHtml() : ""}
     ${actionsHtml(tab)}
     ${guideHtml(tab)}`;
