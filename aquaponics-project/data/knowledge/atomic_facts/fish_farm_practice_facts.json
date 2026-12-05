@@ -1,0 +1,719 @@
+{
+  "description": "Atomic facts on what working fish farms measure, record and do in grow-out (2026-12-05): sampling, routines, water tests, records, certification limits, grading, purging, staggered harvest, quarantine, mortality risk factors and Indian carp practice. Sources include general aquaculture, not only aquaponics (Ajit, 2026-12-05). All candidates pending Ajit's review (Approval Batch 040). Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "FFP_0001",
+      "statement": "An FAO fish-farm management manual tells farmers to check their fish stock monthly when inputs are low-cost, or every two weeks when feed costs are high, to sample \"at least 1 to 2 percent of the total number of fish present\", to record total sample weight and count all fish, to examine 10 to 15 fish for disease or parasites, and to weigh each size group or species separately in a mixed stock.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "freshwater fish farms"
+      },
+      "qualifiers": {
+        "system_type": "pond and tank culture"
+      },
+      "source_metadata": {
+        "source_id": "fao_x6709e_ch16",
+        "source_type": "training_manual",
+        "source_tier": "tier_1",
+        "citation": "FAO training manual 'Management for freshwater fish culture', chapter 16 'Monitoring, record keeping, accounting and marketing' (document x6709e; year and series number not read), https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6709e/x6709e16.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO training manual for freshwater fish farms, read in full text.",
+        "confidence_reason": "FAO TP 589 also weighs a fish sample and checks it for disease monthly, and NCRAC 114 revises tilapia rations weekly (5-30 g) or every two weeks (above 30 g), so the two-to-four-week cycle is corroborated; the 1-2 percent sample size is from this one source and written for ponds.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_x6709e_ch16",
+            "fao_tp589_somerville_2014",
+            "ncrac_114"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia",
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond-farm manual; tank and aquaponics sampling may differ"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0002",
+      "statement": "FAO TP 589 gives an aquaponics routine: daily, check pumps, water flow, water level, leaks and water temperature, check fish behaviour and appearance at each feeding, remove dead fish and clear the clarifier; weekly, test pH, ammonia, nitrite and nitrate before feeding and harvest fish if required; monthly, stock new fish if required, clean filters and tank bottoms, and \"weigh a sample of fish and check thoroughly for any disease\".",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics",
+        "scale": "small-scale"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, chapter 8, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical paper on small-scale aquaponics; read through a mirror that reproduces it with permission.",
+        "confidence_reason": "SRAC 282 lists the same checks for commercial tank tilapia but tests water daily, and UVI checks pH daily; the weekly water test fits small units, the daily test fits commercial units (context split, not a conflict).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "srac_282_tank_culture_tilapia_2009",
+            "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "small-scale household units; commercial farms test more often"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0003",
+      "statement": "SRAC 282: the minimum water tests for tank tilapia are dissolved oxygen, temperature, pH, ammonia, nitrite, alkalinity, chloride and calcium hardness, and \"water quality should be tested daily\" so that day-to-day changes can be compared; targets given include chloride 100-300 mg/L, calcium hardness 50-100 mg/L, alkalinity 100-250 mg/L and carbon dioxide below 40 mg/L.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "recirculating tank culture of tilapia"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "recirculating tank culture"
+      },
+      "source_metadata": {
+        "source_id": "srac_282_tank_culture_tilapia_2009",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "DeLong DP, Losordo TM, Rakocy JE (2009). Tank Culture of Tilapia. Southern Regional Aquaculture Center Publication 282 (revised), https://www.srac.msstate.edu/pdfs/Fact%20Sheets/282%20Tank%20Culture%20of%20Tilapia.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional extension fact sheet by RAS and aquaponics researchers.",
+        "confidence_reason": "UVI checks pH daily and FAO TP 589 tests the nitrogen forms weekly; no second source was read for the chloride and hardness targets in tanks.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_282_tank_culture_tilapia_2009",
+            "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher",
+            "fao_tp589_somerville_2014"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "oxygen-demand"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "recirculating tank culture, not aquaponics-specific"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0004",
+      "statement": "The FAO fish-farm management manual gives three production record forms: a stock record per pond (stocking date, species, number, total and average weight, harvest data, production, cycle length, production rate, average daily growth in g/day and survival in percent), a feed and fertiliser record (feed type, daily feeding rate in percent of biomass, daily ration, feeding days, total feed and FCR as feed divided by fish production), and a water quality record (temperature, Secchi transparency, dissolved oxygen, pH, total alkalinity, plankton and remarks such as weather and actions), checked early morning every 7-15 days; commercial farms also keep daily accounts, a labour register and weekly feed stock records.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "freshwater fish farms"
+      },
+      "qualifiers": {
+        "system_type": "pond culture"
+      },
+      "source_metadata": {
+        "source_id": "fao_x6709e_ch16",
+        "source_type": "training_manual",
+        "source_tier": "tier_1",
+        "citation": "FAO training manual 'Management for freshwater fish culture', chapter 16 'Monitoring, record keeping, accounting and marketing' (document x6709e; year and series number not read), https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6709e/x6709e16.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO training manual; the record forms are printed in it.",
+        "confidence_reason": "Connecticut Sea Grant (Pomeroy) lists the same daily input, labour and per-harvest sales records, and the ASC Tilapia Standard requires feed, survival, mortality and treatment records; three independent sources agree on what is recorded.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_x6709e_ch16",
+            "pomeroy_ctsg_03_15",
+            "asc_tilapia_standard_v1_2"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "feed-conversion"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "written for pond farms; the Secchi and plankton fields do not apply to clear-water tanks"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0005",
+      "statement": "The ASC Tilapia Standard v1.2 requires a certified farm to record survival of stocked fish after they reach 100 g, with a limit of at least 65 percent per production cycle (6.1.1), to keep records that dead fish are disposed of every day (6.3.1), to keep health records for every therapeutic treatment (6.2.4), to use no more than 3 antibiotic treatments in the last production cycle (6.2.7), to have at least 95 percent male or sterile fish in each production unit (4.1.5), and to add no more than 27 kg phosphorus per tonne of fish a year (3.1.1).",
+      "domain": "operations",
+      "type": "requirement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "certified tilapia farms (ponds, cages, tanks)"
+      },
+      "qualifiers": {
+        "species": "tilapia"
+      },
+      "source_metadata": {
+        "source_id": "asc_tilapia_standard_v1_2",
+        "source_type": "certification_standard",
+        "source_tier": "tier_2",
+        "citation": "Aquaculture Stewardship Council. ASC Tilapia Standard v1.2, https://asc-aqua.org/wp-content/uploads/sites/7/2023/02/3.-ASC-Tilapia-Standard_v1.2_Final_ID.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Industry certification standard: the limits are audit thresholds, not biology.",
+        "confidence_reason": "Quoted from the standard itself; the 65 percent survival is a floor for certification, not a typical result (UVI reported 98 percent in FISH_0006, NFDB plans 90 percent in FST_0008).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "asc_tilapia_standard_v1_2"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "audit floors, not farm performance"
+          },
+          {
+            "reason": "imprecision",
+            "note": "one standard"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0006",
+      "statement": "In two Auburn aquarium trials, grading 30-day-old Nile tilapia fry by size did not help the small fish: graded small fish still grew more slowly (0.65 against 1.00 g/day, ending at 61.3 against 95.0 g after 13 weeks), did not catch up after four months, and the large group held more males (81.4 against 37.7 percent); the authors advise hatcheries to grade 30-day fry and discard the smallest third.",
+      "domain": "operations",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hatchery fry"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "fry",
+        "system_type": "aquarium trial"
+      },
+      "source_metadata": {
+        "source_id": "saoud_davis_roy_2003_gaa",
+        "source_type": "trade_article_on_university_trials",
+        "source_tier": "tier_2",
+        "citation": "Saoud IP, Davis DA, Roy LA (2003). Size grading experiments yield strong advice for tilapia hatcheries. Global Aquaculture Advocate, December 2003, https://www.globalseafood.org/advocate/size-grading-experiments-yield-strong-advice-for-tilapia-hatcheries/"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade-magazine summary by the university researchers of their own small trials.",
+        "confidence_reason": "SRAC 282 also says to identify and remove genetic runts as early as possible, which agrees in direction; the numbers come from small aquarium trials and the summary's table headers are partly duplicated.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "saoud_davis_roy_2003_gaa",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "fish-life-stages"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "aquarium trials of fry, not grow-out tanks"
+          },
+          {
+            "reason": "imprecision",
+            "note": "three replicates, one summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0007",
+      "statement": "SRAC 282: before harvest, tank tilapia are purged by withholding feed for 3 to 5 days while water is exchanged and cooled to about 22 C (72 F); dissolved oxygen should stay at 4.0 mg/L or higher while tanks are drained and fish crowded, and live haulers add about 6.5 lb of non-iodised salt per 100 gallons (about 7.8 ppt).",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "recirculating tank culture of tilapia"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "market size"
+      },
+      "source_metadata": {
+        "source_id": "srac_282_tank_culture_tilapia_2009",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "DeLong DP, Losordo TM, Rakocy JE (2009). Tank Culture of Tilapia. Southern Regional Aquaculture Center Publication 282 (revised), https://www.srac.msstate.edu/pdfs/Fact%20Sheets/282%20Tank%20Culture%20of%20Tilapia.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional extension fact sheet, quoted.",
+        "confidence_reason": "Jamaica's fisheries division also holds tilapia without feed before transport, but for 24 hours (transport, not off-flavour purging); the durations differ by purpose, so this is a context split.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_282_tank_culture_tilapia_2009",
+            "jamaica_moa_healthy_tilapia"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "US live-market practice"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0008",
+      "statement": "Working aquaponic farms stagger fish cohorts to harvest at a steady rhythm: the UVI commercial-scale system runs four 7.8 m3 rearing tanks on a 24-week cycle and harvests one tank every 6 weeks (about 580 kg a harvest, about 5 t a year), and the commercial Lily Pad Farms stocked 1,450 fingerlings every 37 days in a floating crib and by year 3 harvested about 1,000 fish a month for 11 months.",
+      "domain": "operations",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "commercial aquaponics"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "commercial aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher",
+        "source_type": "research_station_report",
+        "source_tier": "tier_2",
+        "citation": "Rakocy J, Bailey D, Shultz C, Danaher J. A Commercial-Scale Aquaponic System Developed at the University of the Virgin Islands (ISTA 9; year not printed), https://cales.arizona.edu/azaqua/ista/ISTA9/PDF's/RakocyAquaponicSystem.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Research-station report of a long-running commercial-scale system; the second farm is a university case study.",
+        "confidence_reason": "FAO TP 589 also keeps three staggered cohorts per tank; the Lily Pad numbers come from the owners' memory (Tier 3), so the cadence is corroborated but the farm figures are weak.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher",
+            "heidemann_2015_lily_pad_farms_case",
+            "fao_tp589_somerville_2014"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "fish-production-density"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "two farms; one reports from memory"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0009",
+      "statement": "UF/IFAS FA213 advises quarantining imported tilapia for one month (30 days) at 25 C in a separate building with its own equipment, with daily checks for loss of appetite, lethargy, less schooling, bulging eyes, darkened skin and skin ulcers; Tilapia Lake Virus causes disease at 15-30 C, is most associated with spread at 25 C, and outbreaks have killed 10-90 percent of fish.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tilapia farms and importers"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "temperature_c": "15-30"
+      },
+      "source_metadata": {
+        "source_id": "ufifas_fa213_tilv",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Al-Hussinee L, Subramaniam K, Surachetpong W, et al. Tilapia Lake Virus (TiLV): a Globally Emerging Threat to Tilapia Aquaculture. UF/IFAS Extension FA213 (year not printed), https://ask.ifas.ufl.edu/publication/FA213"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension fact sheet by fish-health specialists.",
+        "confidence_reason": "The Egypt farm survey (Ali 2020) links unusual mortality with little quarantine of new stock; the 30-day period itself is from this one source.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ufifas_fa213_tilv",
+            "ali_2020_aquaculture_527_via_gsa"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "advice for imported stock in Florida"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0010",
+      "statement": "A survey of 113 Egyptian tilapia farms (Ali 2020) found unusual summer mortality was associated with untreated irrigation or surface water, stocking wild-caught mullet that were not tested (present on all farms that reported unusual mortality), little quarantine or disinfection of new stock, and sharing equipment; stocking density showed no clear link. Earlier 2015 surveys in three governorates found summer mortality on 37 percent of farms, at an average 9.2 percent mortality, starting in July.",
+      "domain": "operations",
+      "type": "finding",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "Egyptian tilapia pond farms"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "earthen ponds",
+        "location": "Egypt"
+      },
+      "source_metadata": {
+        "source_id": "ali_2020_aquaculture_527_via_gsa",
+        "source_type": "trade_summary_of_peer_reviewed_survey",
+        "source_tier": "tier_2",
+        "citation": "Ali SE, Jansen MD, Mohan CV, Delamare-Deboutteville J, Charo-Karisa H (2020). Key risk factors, farming practices and economic losses associated with tilapia mortality in Egypt. Aquaculture 527; read as the Global Seafood Alliance Advocate summary (1 Feb 2021), https://www.globalseafood.org/advocate/key-risk-factors-farming-practices-and-economic-losses-associated-with-tilapia-mortality-in-egypt/"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed survey read through a trade summary; pond farms, not tanks.",
+        "confidence_reason": "UF/IFAS FA213 gives the same biosecurity advice (quarantine, no shared equipment, restrict movement); the mortality numbers come from earlier surveys cited in the summary and were not read in the original.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ali_2020_aquaculture_527_via_gsa",
+            "ufifas_fa213_tilv"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "earthen pond farms"
+          },
+          {
+            "reason": "risk_of_bias",
+            "note": "convenience sample of farms; read through a summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    },
+    {
+      "fact_id": "FFP_0011",
+      "statement": "An FAO survey of 106 Indian major carp farmers in Andhra Pradesh (2009-2010) found grow-out ponds fed once a day with mash by the bag (rope and pole) method, with mash FCR 2.3-4.1 in typical culture, rohu harvested at 1-2 kg and catla at 2-3 kg; \"the majority of the farmers maintained basic farm input and production records over a given production cycle\", but monthly production data were often missing, and intermittent electricity can cause oxygen crashes and crop losses.",
+      "domain": "operations",
+      "type": "finding",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "Indian major carp pond farms"
+      },
+      "qualifiers": {
+        "system_type": "earthen ponds",
+        "location": "Andhra Pradesh, India"
+      },
+      "source_metadata": {
+        "source_id": "ramakrishna_shipton_hasan_2013_fao_i3146e",
+        "source_type": "fao_technical_paper",
+        "source_tier": "tier_1",
+        "citation": "Ramakrishna R, Shipton TA, Hasan MR (2013). Feeding and feed management of Indian major carps in Andhra Pradesh, India. FAO (document i3146e), https://fao.org/4/i3146e/i3146e.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish farm practice thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical study based on a farmer survey.",
+        "confidence_reason": "Single survey; it is the only source read on what Indian carp farmers record. Its own sections disagree on some stocking numbers, so those are not taken.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "ramakrishna_shipton_hasan_2013_fao_i3146e"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish farm practice and records.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "feed-conversion"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish farm practice thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Indian major carps in ponds, not common carp in tanks"
+          },
+          {
+            "reason": "imprecision",
+            "note": "one survey"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 040)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_040"
+    }
+  ]
+}

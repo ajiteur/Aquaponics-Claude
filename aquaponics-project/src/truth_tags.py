@@ -70,6 +70,7 @@ CONCEPTS = {
     "fish-temperature-response": ("Fish Growth and Temperature", "fish-growth-feed"),
     "fish-production-density": ("Fish Production per Tank Volume", "fish-growth-feed"),
     "fish-life-stages": ("Fish Life Stages and Tank Moves", "fish-growth-feed"),
+    "farm-routines-records": ("Farm Routines and Records", "fish-growth-feed"),
     "basil-yield-harvest": ("Basil Yield and Harvest", "plants-light"),
     "planting-density": ("Planting Density", "plants-light"),
     "seedling-nursery": ("Seedling Nursery and Transplant Readiness", "plants-light"),
@@ -134,6 +135,7 @@ TOPIC_BY_PREFIX = {
     "CORI": "plants-light",
     "NUR": "plants-light",
     "FST": "fish-growth-feed",
+    "FFP": "fish-growth-feed",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),

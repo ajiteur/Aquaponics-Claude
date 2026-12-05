@@ -285,6 +285,15 @@
       "progress_2026_12_04": "Price drivers research (Batch 034, candidates): India bulk farm-gate Rs 60-154/kg and live direct sale Rs 194-250/kg (PRC_0001, PRC_0002, PRC_0005); the price depends on channel, live vs chilled (+26%) and size. Netherlands: still no whole-fish price; import floor EUR 3.10-3.45/kg frozen (PRC_0009) and retail fillet EUR 19-25/kg (PRC_0011). NFDB weekly price PDFs could not be read from the cloud environment. Report: data/sources/research_reports/markdown/Crop and fish price drivers.md.",
       "priority": "high",
       "status": "open"
+    },
+    {
+      "ticket_id": "UQ-025",
+      "topic": "common_carp_tank_ration_conflict",
+      "issue": "The FAO 'Experimental Feeding Guide For Carp' (A. Coche, pers. comm.; FEED_0008) gives 8-10 % of body weight a day for 5-50 g carp at 23-26 C. A pilot carp RAS trial at 23.3 C (Cordeli et al. 2021; FEED_0010) found 3 % best for 11-21 g fish (FCR 1.05) and 3.9-6 % worse (FCR 1.83-2.82). A frequency trial fed 4 % at about 23 g (FEED_0011). The feeding plan uses the FAO table as an upper bound of appetite, labelled low confidence.",
+      "why_unresolved": "Only one RAS ration trial at one size and temperature; the FAO table has no stated culture context and is marked experimental.",
+      "evidence_still_needed": "A carp ration-response trial in tanks or RAS over several sizes and temperatures, or a feed manufacturer's carp RAS feeding table (Aller Aqua, Coppens) read in full.",
+      "source_section": "Fish feeding schedule, 2026-12-05 (Approval Batch 039)",
+      "recommended_handling": "context_split_pending_evidence"
     }
   ]
 }

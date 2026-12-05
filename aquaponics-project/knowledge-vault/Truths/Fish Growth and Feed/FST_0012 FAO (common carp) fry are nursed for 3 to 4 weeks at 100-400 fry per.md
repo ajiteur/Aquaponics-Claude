@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_casip_common_carp"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_stage_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-life-stages
   - species/common_carp
@@ -23,8 +23,6 @@ tags:
 # FST_0012
 
 > FAO (common carp): fry are nursed for 3 to 4 weeks at 100-400 fry/m2 in ponds to a final weight of 0.2-0.5 g with 40-70 percent survival (tanks of 5-100 m2 nurse fry to 1-2 cm at a few hundred per m2); nursed fry are grown on to fingerlings of 30-100 g; in temperate zones one-summer fish of 20-100 g are reared to 250-400 g in the second year.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 036 A12: accept FST_0012
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -61,7 +61,13 @@
             "note": "plug trade, not hydroponic propagation"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -72,8 +78,7 @@
       "domain": "biology",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "hydroponic greenhouse (NFT, DWC) lettuce transplant production"
       },
@@ -102,7 +107,13 @@
             "fao_2014_somerville_small_scale_aquaponics"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A2: accept NUR_0002",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -126,7 +137,13 @@
             "note": "hydroponic, not aquaponic"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -137,8 +154,7 @@
       "domain": "biology",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "hydroponic greenhouse lettuce, rockwool or foam cubes"
       },
@@ -166,7 +182,13 @@
             "cornell_mattson_2016_gpn_leafy_greens"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A3: accept NUR_0003",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -191,7 +213,13 @@
             "note": "hydroponic, not aquaponic"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -202,8 +230,7 @@
       "domain": "biology",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse hydroponic leafy greens (DWC, NFT)"
       },
@@ -231,7 +258,13 @@
             "aces_anr2954_transplant_production"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A4: accept NUR_0004",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -256,7 +289,13 @@
             "note": "hydroponic, not aquaponic"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -267,8 +306,7 @@
       "domain": "biology",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "controlled-environment hydroponic lettuce (DWC, NFT)"
       },
@@ -297,7 +335,13 @@
             "aces_anr2954_transplant_production"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A5: accept NUR_0005",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -321,7 +365,13 @@
             "note": "hydroponic, not aquaponic"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -385,7 +435,13 @@
             "note": "read from a mirror, not the FAO original"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -396,8 +452,7 @@
       "domain": "biology",
       "type": "observation",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "hydroponic NFT basil, greenhouse, fixed 35-day harvest from sowing"
       },
@@ -424,7 +479,13 @@
             "johnnys_hydroponic_basil_guide"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')"
+        "research_report": "knowledge-vault/Learnings/Simulation Findings Log.md (2026-12-04 entry 'Seedling nursery stage')",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A7: accept NUR_0007",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -449,7 +510,13 @@
             "note": "hydroponic NFT, fixed harvest date from sowing"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -512,7 +579,13 @@
             "note": "leaf stage differs from FAO"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"
@@ -575,7 +648,13 @@
             "note": "seller guidance"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 038)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 038)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-05",
+          "scope": "Approval Batch 038 A10: GRADE certainty as recorded",
+          "record": "Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_038"

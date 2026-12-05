@@ -1,0 +1,51 @@
+# Fish Feeding Schedule
+
+How much feed to give each day, how many meals, at what times, and when to cut or stop feeding. Hand-written answer note, built 2026-12-05 in [[Project/Approvals/Approval Batch 039|Approval Batch 039]]. All values are candidates until Ajit approves them. Results are **scenario estimates, not validated**. Not fish safety.
+
+Model: `data/knowledge/models/feeding_schedule_models.json`, code `src/feeding_schedule.py`. Truths: [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (FEED_0001-0012).
+
+## How much (tilapia)
+
+1. Find the size-table ration for the fish weight (SRAC 282 midpoint; for example 2.25 % of body weight a day for 75-150 g fish).
+2. Find what the fish can eat today: the size-table high band times the temperature, oxygen and ammonia factors of the growth model.
+3. Feed the smaller of the two. Feed per day = ration x fish count x weight.
+4. Stop feeding below 3 mg/L DO (NCRAC 114, FEED_0002). Tilapia do not feed at or below about 17 C (OWQ_0036).
+
+Example: 100 fish of 80 g at 28 °C and 5.5 mg/L DO get 180 g a day in 3 meals of 60 g, pellet 3 mm.
+
+## How much (common carp)
+
+- The plan uses the FAO experimental carp table by weight and temperature (FEED_0008), and no feed below 8 °C (FEED_0009).
+- **Low confidence.** A carp RAS trial found 3 % best for 11-21 g fish at 23 °C, while the table gives 8-10 % (FEED_0010). The table is an upper bound of appetite. Ticket: UQ-025.
+- No DO feeding rule and no pellet size for carp (gaps).
+
+## When (meals and times)
+
+| Tilapia weight | Meals a day (range) | Plan | Basis |
+|---|---|---|---|
+| 0-1 g | 8-10 | 8 | FEED_0001, FST_0007 |
+| 1-20 g | 4 | 4 | FEED_0001, FST_0007 |
+| 20-100 g | 2-3 | 3 | FST_0007, FEED_0005 |
+| over 100 g | 2-3 | 2 | FEED_0005, FEED_0001 |
+| Carp, all sizes | 3 | 3 | FEED_0010, FEED_0011 (evidence for 11-23 g only) |
+
+- Meals are spread evenly from 08:00 to 18:00. Example: 3 meals at 08:00, 13:00 and 18:00.
+- Why daytime: SRAC 282 spreads the ration over 10-12 h (FEED_0004), FAO TP 589 feeds morning and afternoon (FEED_0005), and DO is lowest at night and before dawn (FEED_0007).
+- Remove feed that is left after 30 minutes. Cut the next meal if feed was left; raise it if none was left (FEED_0005).
+- Do not feed for 3-5 days before harvest (off-flavour purge, FFP_0007) or for at least 1 day before moving fish (FEED_0012).
+
+## Results (scenario estimate, not validated)
+
+- UVI tilapia, 79 g for 168 days: the plan gives the same end weight as the size-table run (within 0.1 % at 28 °C and with UVI seasons). The plan only caps the ration at appetite.
+- Farm game starts (100 fish of 80 g): the scenario ration is 1 % of body weight, while the plan gives 2.25 %. Over 60 days the plan feeds about 3 times more feed. The fish reach about 180 g instead of 109 g, nitrate rises from about 10 to 19 mg/L, and basil harvest rises about 15 %. Free ammonia stays below the warning level. See the [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-05).
+
+## Gaps
+
+- No sourced rule for how long to wait before feeding after stocking or handling.
+- The motor model spreads oxygen use evenly over the day; the peak after each meal is not modelled.
+- NCRAC 114 says "reduce" between 3 and 5 mg/L DO but gives no amount. The plan uses the measured intake response instead.
+
+## Related Notes
+
+- [[Learnings/Fish Life Stages|Fish Life Stages]]
+- [[Learnings/Setup and Operation Problems|Setup and Operation Problems]]

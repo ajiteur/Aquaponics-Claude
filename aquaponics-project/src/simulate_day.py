@@ -4,6 +4,7 @@ import sys
 from datetime import datetime, UTC
 
 import decoupled_loop
+import feeding_schedule
 import fish_growth
 import motor_control
 import nitrate_sinks
@@ -336,11 +337,21 @@ def step_day(scenario: dict) -> dict:
 
     # Feeding and fish growth
     total_biomass_kg = fish_batch["total_biomass_kg"]
+    feeding_plan = None
     growth_model = fish_profile.get("growth_feed_model") if feeding.get("growth_model") == fish_growth.MODEL_ID else None
     if feeding.get("fixed_feed_kg_per_day") is not None:
         # Fixed daily ration (published trials that feed a set amount, not % body weight).
         feed_rate_pct = 100.0 * feeding["fixed_feed_kg_per_day"] / max(total_biomass_kg, 1e-9)
         feed_rate_basis = "scenario_fixed_daily_ration"
+    elif feeding.get("feed_rate_source") == "feeding_schedule":
+        # Candidate (Batch 039): the day's ration from the feeding schedule (size table x appetite factors),
+        # times an optional player multiplier. src/feeding_schedule.py
+        feeding_plan = feeding_schedule.daily_plan(
+            fish_batch["species_id"], fish_batch["average_weight_g"], fish_batch["count"], water_temp_c,
+            water.get("dissolved_oxygen_mg_L"), water.get("unionized_nh3_n_mg_L"), feeding.get("feeding_window_h"),
+            growth_model=fish_profile.get("growth_feed_model"))
+        feed_rate_pct = feeding_plan["ration_pct_bw"] * feeding.get("ration_multiplier", 1.0)
+        feed_rate_basis = "feeding_schedule_v0_candidate"
     elif growth_model and feeding.get("feed_rate_source") == "profile_size_table":
         feed_rate_pct = fish_growth.feeding_rate_pct(fish_batch["average_weight_g"], growth_model)
         feed_rate_basis = "srac_282_size_table_midpoint_candidate"
@@ -662,6 +673,7 @@ def step_day(scenario: dict) -> dict:
         "fish_growth_basis": fish_growth_basis,
         "fish_feed_rate_basis": feed_rate_basis,
         "fish_feed_rate_percent_body_weight": round(feed_rate_pct, 3),
+        "feeding_plan": feeding_plan,
         "fish_temperature_factor": None if fish_temperature_factor is None else round(fish_temperature_factor, 3),
         "fish_oxygen_factor": None if fish_oxygen_factor is None else round(fish_oxygen_factor, 3),
         "fish_ammonia_factor": None if fish_ammonia_factor is None else round(fish_ammonia_factor, 3),

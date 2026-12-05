@@ -1,0 +1,812 @@
+{
+ "guide_version": "problem_guide_v0",
+ "label": "Common setup and operating problems with countermeasures, for fish stages and feeding, pumps and aerators, and the seedling nursery. Candidate guidance (Approval Batch 039). Each countermeasure names its truths. Issues plus countermeasures, not model penalties.",
+ "_how_to_edit": "Game content, not canon. 'basis' names truth ids in data/knowledge/atomic_facts or a model file. 'action' (optional) is a game action the player can apply. 'game_rules' names problem cards in data/game/farm_game_v0.json that fire on the same issue.",
+ "terms": {
+  "short": "today, within hours (0-24 h)",
+  "medium": "this week to this month (1-4 weeks)",
+  "long": "next build or season (1-6 months)",
+  "_note": "Time frames are a planning convention for the guide, not evidence."
+ },
+ "areas": {
+  "fish_feeding": "Fish stages and feeding",
+  "pumps_aeration": "Pumps and aerators",
+  "nursery": "Seedling nursery"
+ },
+ "problems": [
+  {
+   "gaps": [],
+   "problem_id": "fish_stocked_before_cycling",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Fish stocked before the biofilter is ready",
+   "signs": "Ammonia and nitrite rise in the first weeks; fish stressed.",
+   "causes": "The bacteria need 3-6 weeks to establish (cycling).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Feed lightly or skip a meal. Change water if ammonia is above 4 mg/L.",
+     "basis": "PRB_0004; FEED_0002"
+    },
+    {
+     "term": "medium",
+     "text": "Test ammonia, nitrite and nitrate every 3-5 days until nitrate rises and ammonia and nitrite are near zero.",
+     "basis": "PRB_0004"
+    },
+    {
+     "term": "long",
+     "text": "Next build: cycle the unit first, then stock (or stock fewer fish).",
+     "basis": "PRB_0004"
+    }
+   ],
+   "game_rules": [
+    "nh3_warning",
+    "nh3_critical"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "stocking_shock",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Stocking shock and disease from new fish",
+   "signs": "Fish hide, do not eat or die in the first days.",
+   "causes": "Temperature or pH differs from the transport water; sick fingerlings; handling stress.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Match the temperature and pH and acclimatize the fish slowly. Withhold feed at least one day before moving fish.",
+     "basis": "PRB_0004; FEED_0012"
+    },
+    {
+     "term": "medium",
+     "text": "Keep a new batch apart from the other fish and check it for disease.",
+     "basis": "PRB_0006; PRB_0004"
+    },
+    {
+     "term": "long",
+     "text": "Buy from a hatchery whose fingerlings you can check before you buy.",
+     "basis": "PRB_0004"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "mixed_sizes_cannibalism",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Big and small tilapia in one tank",
+   "signs": "Small fish disappear; uneven growth.",
+   "causes": "Adult tilapia eat their smaller siblings.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Move the small fish into a floating frame or another tank.",
+     "basis": "PRB_0004"
+    },
+    {
+     "term": "medium",
+     "text": "Grade the fish by size at each move.",
+     "basis": "FST_0001"
+    },
+    {
+     "term": "long",
+     "text": "Use phased tanks: nursery first, then grow-out.",
+     "basis": "FST_0001; FST_0006"
+    }
+   ],
+   "game_rules": [
+    "fish_density_high"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "overfeeding",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Too much feed",
+   "signs": "Feed left after 30 minutes; ammonia rises; DO falls.",
+   "causes": "Ration not cut to appetite; ration not updated as fish grow.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove uneaten feed after 30 minutes and cut the next meal.",
+     "basis": "FEED_0005; FEED_0006",
+     "action": {
+      "feed": "plan"
+     }
+    },
+    {
+     "term": "medium",
+     "text": "Update the ration to fish size: weekly from 5 to 30 g, every two weeks above 30 g.",
+     "basis": "FEED_0003"
+    },
+    {
+     "term": "long",
+     "text": "Spread the ration over the day (10-12 h) with more meals or a timed feeder.",
+     "basis": "FEED_0004"
+    }
+   ],
+   "game_rules": [
+    "nh3_warning",
+    "fish_appetite_low"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "feeding_at_low_oxygen",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Feeding when oxygen is low",
+   "signs": "Fish gasp at the surface or ignore feed; DO below 5 mg/L.",
+   "causes": "DO is lowest at night and before dawn; feeding raises oxygen use.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Stop feeding below 3 mg/L DO. Feed less between 3 and 5 mg/L.",
+     "basis": "FEED_0002",
+     "action": {
+      "feed": 0
+     }
+    },
+    {
+     "term": "medium",
+     "text": "Feed in daylight, after the morning DO has recovered.",
+     "basis": "FEED_0007; FEED_0005"
+    },
+    {
+     "term": "long",
+     "text": "Size the aerator for the peak and keep it on at night.",
+     "basis": "OWQ_0001; model: src/motor_control.py"
+    }
+   ],
+   "game_rules": [
+    "do_low",
+    "do_critical"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "fish_not_eating",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Fish stop eating",
+   "signs": "Feed is left over; fish are slow.",
+   "causes": "Low DO, high ammonia or nitrite, wrong pH, cold water or disease.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Stop feeding and test DO, ammonia, nitrite and pH.",
+     "basis": "PRB_0002; FEED_0005",
+     "action": {
+      "feed": 0
+     }
+    },
+    {
+     "term": "medium",
+     "text": "Fix the stressor, then feed the plan ration again.",
+     "basis": "PRB_0002; FEED_0002"
+    },
+    {
+     "term": "long",
+     "text": "Keep the water in the fish's growth range.",
+     "basis": "OWQ_0036; OWQ_0037"
+    }
+   ],
+   "game_rules": [
+    "fish_appetite_low"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "cold_water_appetite",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Cold water cuts appetite",
+   "signs": "Fish eat less; growth slows.",
+   "causes": "Tilapia eat less below about 22 C and stop at about 17 C; carp feed less below 15-16 C and stop below about 8 C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Feed the plan ration: it follows the water temperature.",
+     "basis": "OWQ_0036; FEED_0009",
+     "action": {
+      "feed": "plan"
+     }
+    },
+    {
+     "term": "medium",
+     "text": "Cover or shade tanks and insulate pipes to hold the water temperature.",
+     "basis": "PRB_0002"
+    },
+    {
+     "term": "long",
+     "text": "Heat the water or pick a fish for the climate.",
+     "basis": "OWQ_0036; FEED_0009"
+    }
+   ],
+   "game_rules": [
+    "fish_water_cool",
+    "fish_appetite_low"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "spoiled_feed",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Feed spoils in storage",
+   "signs": "Feed smells, is damp or mouldy.",
+   "causes": "Warm, wet or long storage.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Throw away spoiled feed. Never feed it.",
+     "basis": "FEED_0006"
+    },
+    {
+     "term": "medium",
+     "text": "Store feed dark, dry, cool and secure.",
+     "basis": "FEED_0006"
+    },
+    {
+     "term": "long",
+     "text": "Buy smaller lots and use them fresh.",
+     "basis": "FEED_0006"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "off_flavour",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Off-flavour at harvest",
+   "signs": "Fish taste muddy.",
+   "causes": "Common in recirculating systems.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Withhold feed for 3-5 days before harvest (purge).",
+     "basis": "FFP_0007"
+    },
+    {
+     "term": "medium",
+     "text": "Plan harvest dates so the purge days are free of feed.",
+     "basis": "FFP_0007"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "pump_undersized",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "setup",
+   "title": "Pump gives too little flow",
+   "signs": "Slow tank turnover; weak flow to beds.",
+   "causes": "Pump too small for the head; many fittings; narrow pipe.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove fittings you do not need: each can lose up to 5 % of the flow.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Use wider pipe: 30 mm carries twice the flow of 20 mm.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "long",
+     "text": "Size the pump for the turnover at the real head, and buy a quality pump.",
+     "basis": "PRB_0003; model: src/motor_control.py"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "pump_dry_or_tank_drained",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "setup",
+   "title": "Pump runs dry or drains the fish tank",
+   "signs": "Pump noise or failure; fish tank level falls.",
+   "causes": "Pump on the tank floor; no standpipe; pump outside a sump.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Never run a submersible pump dry. Lift a fish-tank pump off the bottom.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Fit a standpipe that holds a minimum fish-tank level.",
+     "basis": "PRB_0003; PRB_0002"
+    },
+    {
+     "term": "long",
+     "text": "Put the pump in a sump of 1/4 to 1/3 of the fish tank volume.",
+     "basis": "PRB_0003"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "single_air_source",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "setup",
+   "title": "One air stone and no backup",
+   "signs": "Any air failure leaves the fish with no aeration.",
+   "causes": "No redundancy in the air supply.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Fit at least two air lines with air stones in the fish tank.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Add a venturi or a combined AC/DC air pump as a backup.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "long",
+     "text": "Add alarms and a generator or battery backup.",
+     "basis": "PRB_0006"
+    }
+   ],
+   "game_rules": [
+    "do_low"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "power_cut",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "operation",
+   "title": "Power cut",
+   "signs": "Pump and aerator stop; DO falls; fish can die within hours.",
+   "causes": "Mains failure.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Pour sump water into the fish tank by hand every 1-2 hours until power returns. Stop feeding.",
+     "basis": "PRB_0001; FEED_0002",
+     "action": {
+      "feed": 0
+     }
+    },
+    {
+     "term": "medium",
+     "text": "Install a DC or battery backup for the air pump, and test the battery.",
+     "basis": "PRB_0001; PRB_0003; PRB_0007"
+    },
+    {
+     "term": "long",
+     "text": "Add a generator, alarms and a fast response plan.",
+     "basis": "PRB_0006; PRB_0007"
+    }
+   ],
+   "game_rules": [
+    "do_critical"
+   ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "pump_clogged",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "operation",
+   "title": "Pump on but no flow",
+   "signs": "Power is on, flow is weak or zero.",
+   "causes": "Clogged pre-filter, intake or pipes; worn pump.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Clear the pre-filter, intake and pipes. Swap a faulty pump at once.",
+     "basis": "PRB_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Check and clean pump inlets every day; clean the internal filter every 2-3 weeks.",
+     "basis": "PRB_0005; PRB_0003"
+    },
+    {
+     "term": "long",
+     "text": "Remove solids before the pump, and place the pump where you can reach it.",
+     "basis": "PRB_0003; PRB_0007"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "air_stones_clogged",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "operation",
+   "title": "Air stones give uneven bubbles",
+   "signs": "Few or large bubbles; DO lower than usual.",
+   "causes": "Fouled or worn air stones.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Clean the stones with chlorine solution, then mild acid.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Replace stones when the bubble flow stays uneven.",
+     "basis": "PRB_0003"
+    },
+    {
+     "term": "long",
+     "text": "Place stones so they do not stir up settled solids.",
+     "basis": "PRB_0003"
+    }
+   ],
+   "game_rules": [
+    "do_low"
+   ]
+  },
+  {
+   "gaps": [
+    "no sourced medium-term countermeasure"
+   ],
+   "problem_id": "accidental_unplugging",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "operation",
+   "title": "Pump or aerator unplugged by mistake",
+   "signs": "Motor off with power on; fish dead by morning in grower reports.",
+   "causes": "Shared sockets; no alarm.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Check every day that the water and air pumps run.",
+     "basis": "PRB_0005; PRB_0007"
+    },
+    {
+     "term": "long",
+     "text": "Add alarms so a stopped motor is noticed quickly.",
+     "basis": "PRB_0006; PRB_0007"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "leak",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "operation",
+   "title": "Leak",
+   "signs": "Pooled water; low water level.",
+   "causes": "Cracked tank, loose fitting.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Repair the leak and top up the water.",
+     "basis": "PRB_0002"
+    },
+    {
+     "term": "medium",
+     "text": "Check for leaks every day.",
+     "basis": "PRB_0005"
+    },
+    {
+     "term": "long",
+     "text": "Keep the pump in the sump and a standpipe in the fish tank, so a leak cannot drain the fish tank.",
+     "basis": "PRB_0003"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "roots_block_pipes",
+   "area": "pumps_aeration",
+   "station": "motors",
+   "phase": "operation",
+   "title": "Roots block pipes",
+   "signs": "Beds overflow or drain slowly.",
+   "causes": "Plant roots grow into pipes.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Clear the roots from the pipe.",
+     "basis": "PRB_0005"
+    },
+    {
+     "term": "medium",
+     "text": "Check every week that roots do not block pipes or flow.",
+     "basis": "PRB_0005"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "wrong_germination_temperature",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "setup",
+   "title": "Germination area too warm or too cool",
+   "signs": "Slow or uneven germination; seedlings rot.",
+   "causes": "The crop's germination range is not held (lettuce and coriander like it cooler than basil).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Move the tray to a place inside the crop's germination range, or use a heat mat for basil.",
+     "basis": "NCD_0001; NCD_0002; NUR_0006"
+    },
+    {
+     "term": "medium",
+     "text": "Hold a stable temperature day and night (about 20 C for salads).",
+     "basis": "NCD_0002"
+    },
+    {
+     "term": "long",
+     "text": "Build a germination area with temperature control.",
+     "basis": "NCD_0002; NCD_0003"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "humidity_cover",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "setup",
+   "title": "Humidity cover handled wrong",
+   "signs": "Seeds dry out, or seedlings stretch and rot under the cover.",
+   "causes": "No cover at germination, or the cover is left on after germination.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Cover the tray until the seeds germinate, then remove the cover.",
+     "basis": "NCD_0001; NCD_0003; NUR_0005"
+    },
+    {
+     "term": "medium",
+     "text": "Keep humidity about 88-95 % for germination only.",
+     "basis": "NUR_0005; NCD_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "full_strength_feed_on_seed",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "setup",
+   "title": "Seeds watered with full-strength nutrients",
+   "signs": "Poor germination; burnt roots.",
+   "causes": "Production nutrient solution used on seeds.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Use plain water until the seeds emerge.",
+     "basis": "NCD_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Then feed a dilute solution, about half of the production feed, until roots mature.",
+     "basis": "NCD_0001; NCD_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced medium-term countermeasure"
+   ],
+   "problem_id": "coriander_transplant",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "setup",
+   "title": "Coriander does not transplant well",
+   "signs": "Seedlings wilt or stall after transplant.",
+   "causes": "Coriander has a tap root.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Transplant young plugs with the root ball intact.",
+     "basis": "NCD_0005; NUR_0002"
+    },
+    {
+     "term": "long",
+     "text": "Sow coriander direct, or in cubes that go into the bed.",
+     "basis": "NCD_0006; NUR_0001; NCD_0005"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "damping_off",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Damping-off",
+   "signs": "Seeds rot before they come up, or seedlings collapse at the stem.",
+   "causes": "Pythium, Fusarium or Rhizoctonia; wet media, misting, cool media before germination, warm media after emergence, crowded trays.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove the affected seedlings and stop overhead misting.",
+     "basis": "NCD_0008"
+    },
+    {
+     "term": "medium",
+     "text": "Use clean media and trays, even moisture, bottom heat of 22-24 C, and space the trays.",
+     "basis": "NCD_0008"
+    },
+    {
+     "term": "long",
+     "text": "Clean the equipment with a biocide between cycles and keep stress low.",
+     "basis": "NCD_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "leggy_seedlings",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Stretched (leggy) seedlings",
+   "signs": "Long thin stems; slow growth after transplant.",
+   "causes": "Too little light; still air.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Move air over the seedlings for stockier stems.",
+     "basis": "NCD_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Give at least DLI 12 and 14 h of light; lettuce reaches transplant in about 11 days at DLI 22.",
+     "basis": "NCD_0001; NUR_0004"
+    },
+    {
+     "term": "long",
+     "text": "Add nursery lights: basil seedlings raised under more light gave up to 80 % more yield.",
+     "basis": "NCD_0004"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "overgrown_seedlings",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Seedlings kept too long",
+   "signs": "Roots circle the cell; plants yellow.",
+   "causes": "Transplant is late.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Transplant at 2-3 true leaves (lettuce) or 4-5 (basil) with an intact root ball.",
+     "basis": "NUR_0002; NUR_0006"
+    },
+    {
+     "term": "medium",
+     "text": "Sow by the replant calendar so plugs are ready on harvest day.",
+     "basis": "NUR_0007; model: src/nursery.py"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "transplant_shock",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Transplant shock",
+   "signs": "Plants wilt or stall after they go into the beds.",
+   "causes": "Jump from weak seedling feed to strong production water.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Shade and check the plants for the first days.",
+     "basis": "NCD_0002"
+    },
+    {
+     "term": "medium",
+     "text": "Raise the seedling feed toward the production feed before transplant.",
+     "basis": "NCD_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "coriander_bolting",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Coriander bolts (flowers) early",
+   "signs": "Flower stalks; few leaves.",
+   "causes": "Heat and long days.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Harvest early when it starts to bolt.",
+     "basis": "NCD_0006"
+    },
+    {
+     "term": "medium",
+     "text": "Keep days at 12 h or less where you control the light.",
+     "basis": "NCD_0007"
+    },
+    {
+     "term": "long",
+     "text": "Grow bolt-resistant varieties and keep coriander cool.",
+     "basis": "NCD_0002; NCD_0006"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "no sourced long-term countermeasure"
+   ],
+   "problem_id": "algae_gnats",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Algae and fungus gnats on plugs",
+   "signs": "Green film on media; small flies.",
+   "causes": "Wet, lit media surface.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Check the pH: algae can push it up.",
+     "basis": "NCD_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Control insects: gnats can carry disease between trays.",
+     "basis": "NCD_0002"
+    }
+   ],
+   "game_rules": []
+  }
+ ]
+}

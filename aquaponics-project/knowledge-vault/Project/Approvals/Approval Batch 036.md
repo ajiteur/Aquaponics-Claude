@@ -1,6 +1,6 @@
 # Approval Batch 036
 
-Status: open. Opened 2026-12-04 in the thread "Add fish life stages and tank moves". Ajit asked for the smallest fingerling size, the market size, tank size per stage, when to move fish, and oxygen use. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates; approve sourced and labelled values for scenario use only. Results are scenario estimates, not validated.
+Status: approved as recommended by Ajit on 2026-12-05 ("Merged 119. Approve batches", project chat 01:56 Europe/Amsterdam), after he merged PR #119. See [[Project/Approvals/Approval Batches 036, 037 and 038 (one reply)|the one-reply note]]. Opened 2026-12-04 in the thread "Add fish life stages and tank moves". Ajit asked for the smallest fingerling size, the market size, tank size per stage, when to move fish, and oxygen use. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates; approve sourced and labelled values for scenario use only. Results are scenario estimates, not validated.
 
 Evidence: `data/knowledge/atomic_facts/fish_stage_facts.json`. Model: `data/knowledge/models/fish_stage_models.json`, `src/fish_stages.py`. Answer note: [[Learnings/Fish Life Stages|Fish Life Stages]]. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-04 entry "Fish life stages and tank moves").
 

@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (54)
+## Truths (57)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -50,11 +50,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/LET_0002 In the same trial, aquaponic butterhead lettuce at pH 6.95 averaged|LET_0002 In the same trial, aquaponic butterhead lettuce at pH 6.95 averaged]] (accepted, approved)
 - [[Truths/Plants and Light/LET_0004 SRAC 454 design examples for the UVI raft system grow Bibb lettuce at|LET_0004 SRAC 454 design examples for the UVI raft system grow Bibb lettuce at]] (accepted, approved)
 - [[Truths/Plants and Light/LET_0005 Romaine lettuce (cv. Integral) in summer tilapia aquaponic floating|LET_0005 Romaine lettuce (cv. Integral) in summer tilapia aquaponic floating]] (provisional)
+- [[Truths/Plants and Light/NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the|NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the]] (provisional)
+- [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (provisional)
+- [[Truths/Plants and Light/NCD_0003 A.J. Both (Rutgers), 'Ten Years of Hydroponic Lettuce Research'|NCD_0003 A.J. Both (Rutgers), 'Ten Years of Hydroponic Lettuce Research']] (provisional)
 - [[Truths/Plants and Light/NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug|NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug]] (provisional)
-- [[Truths/Plants and Light/NUR_0002 Alabama Extension (ANR-2954) states for hydroponic greenhouse|NUR_0002 Alabama Extension (ANR-2954) states for hydroponic greenhouse]] (provisional)
-- [[Truths/Plants and Light/NUR_0003 Alabama Extension (ANR-2903, greenhouse lettuce) states that|NUR_0003 Alabama Extension (ANR-2903, greenhouse lettuce) states that]] (provisional)
-- [[Truths/Plants and Light/NUR_0004 Cornell CEA (Mattson, GPN October 2016) describes hydroponic lettuce|NUR_0004 Cornell CEA (Mattson, GPN October 2016) describes hydroponic lettuce]] (provisional)
-- [[Truths/Plants and Light/NUR_0005 University of Kentucky (hydroponic lettuce production) recommends|NUR_0005 University of Kentucky (hydroponic lettuce production) recommends]] (provisional)
+- [[Truths/Plants and Light/NUR_0002 Alabama Extension (ANR-2954) states for hydroponic greenhouse|NUR_0002 Alabama Extension (ANR-2954) states for hydroponic greenhouse]] (accepted, approved)
+- [[Truths/Plants and Light/NUR_0003 Alabama Extension (ANR-2903, greenhouse lettuce) states that|NUR_0003 Alabama Extension (ANR-2903, greenhouse lettuce) states that]] (accepted, approved)
+- [[Truths/Plants and Light/NUR_0004 Cornell CEA (Mattson, GPN October 2016) describes hydroponic lettuce|NUR_0004 Cornell CEA (Mattson, GPN October 2016) describes hydroponic lettuce]] (accepted, approved)
+- [[Truths/Plants and Light/NUR_0005 University of Kentucky (hydroponic lettuce production) recommends|NUR_0005 University of Kentucky (hydroponic lettuce production) recommends]] (accepted, approved)
 - [[Truths/Plants and Light/NUR_0006 The FAO small-scale aquaponics manual gives for lettuce 'Germination|NUR_0006 The FAO small-scale aquaponics manual gives for lettuce 'Germination]] (provisional)
 - [[Truths/Plants and Light/OPG_0005 In hot conditions, lettuce seed should be germinated cool, below|OPG_0005 In hot conditions, lettuce seed should be germinated cool, below]] (accepted, approved)
 - [[Truths/Plants and Light/OPG_0006 For lettuce in a hot season, pick bolting-resistant cultivars in a|OPG_0006 For lettuce in a hot season, pick bolting-resistant cultivars in a]] (provisional)

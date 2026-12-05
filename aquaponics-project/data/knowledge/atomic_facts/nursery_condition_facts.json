@@ -1,0 +1,517 @@
+{
+  "description": "Atomic facts for seedling nursery growing conditions (temperature, humidity, light, media, EC/pH, watering) and seedling problems for basil, lettuce and coriander, added 2026-12-05 (Approval Batch 039, candidates). Model: data/knowledge/models/nursery_condition_models.json. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "NCD_0001",
+      "statement": "Johnny's Selected Seeds' hydroponic seed-starting guide: 'Remove the humidity dome as soon as seeds germinate'; keep seeds moist with plain water ('We do not recommend full-strength hydroponic nutrients be used during the germination period'); 'Once the plants have emerged, water with a dilute hydroponic nutrient solution'; for seedlings 'an ideal temperature range for many crops is 75°F (24°C) in the daytime and 60–65°F (16–18°C) at night'; a photoperiod of at least 14 hours and a DLI of at least 12 mol/m2/d; pH 5.8-6.2 (slightly higher in aquaponics); air movement gives thicker stems and stockier seedlings; mature-crop EC 0.8-1.4 mS/cm for lettuce and 1.0-1.4 for basil.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic seed starting"
+      },
+      "qualifiers": {
+        "system_type": "hydroponic propagation"
+      },
+      "source_metadata": {
+        "source_id": "johnnys_hydroponic_seed_starting_variables",
+        "source_type": "seed_company_guide",
+        "source_tier": "tier_3",
+        "citation": "Johnny's Selected Seeds, Hydroponic seed starting: environmental variables (growers' library), https://www.johnnyseeds.com/growers-library/methods-tools-supplies/hydroponics/hydroponic-seed-starting-environmental-variables.html"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Seed company grower guide (grey literature); practical, not peer-reviewed.",
+        "confidence_reason": "Tier 3 grey literature; the day temperature matches Rutgers (24 C, NCD_0003) and Cornell (75/66 F, NUR_0004); the DLI floor is below Cornell's 22 for lettuce (NUR_0004).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "johnnys_hydroponic_seed_starting_variables",
+            "both_rutgers_lettuce_research",
+            "cornell_mattson_2016_gpn_leafy_greens"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "lettuce",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "seed company guide"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0002",
+      "statement": "CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs: 'Much more even and higher germination rates will be achieved if a stable temperature (~20oC) can be maintained over 24hrs'; humidity 'around 95% RH' during germination; seedlings started in peat or coir (rockwool conditioned in 'mildly acidified water (no less than pH 5.5)'); seedlings fed at about 50 percent of the main production feed until roots mature, and 'Failure to let the seedling adjust to the stronger feed can lead to transplant shock'; Pythium 'will generally only attack a plant if it is under stress' (treat equipment with a biocide between cycles; keep oxygen above 5 ppm); fungus gnats feeding on algae can carry disease; coriander 'will bolt (flower) in summer' (use bolt-resistant varieties); 'Basil is a light demanding crop'.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse hydroponics"
+      },
+      "qualifiers": {
+        "system_type": "hydroponic propagation",
+        "location": "Northern Ireland"
+      },
+      "source_metadata": {
+        "source_id": "cafre_hydroponic_leafy_salads_herbs",
+        "source_type": "government_college_guide",
+        "source_tier": "tier_2",
+        "citation": "Huey M, CAFRE Greenmount Campus (DAERA, Northern Ireland). Hydroponic production of leafy salads and herbs (year not printed; hosted 2020), https://www.cafre.ac.uk/wp-content/uploads/2020/12/Hydroponic-production-of-leafy-salads-and-herbs.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Government agricultural college technical guide.",
+        "confidence_reason": "Tier 2; germination temperature agrees with Kentucky (20 C, NUR_0005) and FAO (13-21 C lettuce, NUR_0006); humidity agrees with Kentucky (above 88 percent).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "cafre_hydroponic_leafy_salads_herbs",
+            "uky_hydroponic_lettuce",
+            "fao_2014_somerville_small_scale_aquaponics"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "lettuce",
+          "basil",
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "no crop-specific seedling values"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0003",
+      "statement": "A.J. Both (Rutgers), 'Ten Years of Hydroponic Lettuce Research': lettuce seed germinated in plug trays of peat-vermiculite (1:1) in a growth room 'maintained at a constant 24°C' under about 200 µmol/m2/s; 'For two days, the seedlings were covered with a transparent plastic cover to raise the humidity level'; seedlings stayed 11 days in the growth room and were transplanted at 11 days after seeding; at six days 'At least 80% of the seedlings were normally found to be uniform enough'; the production solution was pH 5.6-6.0 and EC 1150-1250 µS/cm.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "growth room then greenhouse NFT/DFT"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "temperature_c": "24",
+        "system_type": "hydroponic propagation"
+      },
+      "source_metadata": {
+        "source_id": "both_rutgers_lettuce_research",
+        "source_type": "university_research_summary",
+        "source_tier": "tier_2",
+        "citation": "Both AJ. Ten Years of Hydroponic Lettuce Research (Rutgers University; work 1991-2001), https://www.haifa-group.com/sites/default/files/2024-03/AJBothTenYearsofHydroponicLettuceResearch2003.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "University research summary by the author of the Cornell CEA lettuce handbook.",
+        "confidence_reason": "Agrees with Cornell (day 11 transplant at full light, NUR_0004) and Kentucky (dome off after about two days, NUR_0005). Photoperiod not stated in the read text.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "both_rutgers_lettuce_research",
+            "cornell_mattson_2016_gpn_leafy_greens",
+            "uky_hydroponic_lettuce"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "growth room, not a greenhouse nursery"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0004",
+      "statement": "Walters and Lopez (2022) grew sweet basil 'Nufar' seedlings for 14 days under LEDs at 100, 200, 400 or 600 µmol/m2/s for 16 h (DLI 6, 12, 23 or 35 mol/m2/d), air about 23 C, then 3 weeks in a common greenhouse (EC 1.56 mS/cm, pH 6.0). Seedling fresh mass rose about 284 percent from 100 to 600 µmol/m2/s, and at harvest plants from 600 µmol/m2/s seedlings had 56 percent more branches and 80 percent more fresh mass than those from 100 µmol/m2/s; CO2 (500 or 1,000 µmol/mol) had no clear effect.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "growth chamber then greenhouse DFT"
+      },
+      "qualifiers": {
+        "species": "basil",
+        "temperature_c": "about 23",
+        "system_type": "hydroponic propagation"
+      },
+      "source_metadata": {
+        "source_id": "walters_lopez_2022_plos_one_17_e0273562",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Walters KJ, Lopez RG (2022). Basil seedling production environment influences subsequent yield and flavor compound concentration during greenhouse production. PLoS ONE 17(8): e0273562, https://pmc.ncbi.nlm.nih.gov/articles/PMC9409542"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access trial.",
+        "confidence_reason": "Controlled trial; a trade summary (Produce Grower 2019) reports the same design and numbers; agrees in direction with Cornell's lettuce result that half light doubles seedling time (NUR_0004).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "walters_lopez_2022_plos_one_17_e0273562",
+            "produce_grower_2019_lighting_basil_seedlings",
+            "cornell_mattson_2016_gpn_leafy_greens"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery",
+          "supplemental-lighting"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one cultivar, growth chamber"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0005",
+      "statement": "Nguyen et al. (2019) raised coriander seedlings in sponge cubes (2.3 x 2.3 x 2.8 cm) under 150 µmol/m2/s for 16 h (DLI about 8.6 mol/m2/d, our arithmetic), air 25/22 C (light/dark), 60-80 percent relative humidity and 400 ppm CO2; nutrient solution (Otsuka formulation, EC 0.6 dS/m, pH 6.0) from 10 days after sowing; transplant to hydroponics at 18 days after sowing.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "plant factory"
+      },
+      "qualifiers": {
+        "species": "coriander",
+        "temperature_c": "25/22",
+        "system_type": "plant factory propagation"
+      },
+      "source_metadata": {
+        "source_id": "nguyen_2019_agronomy_9_224",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Nguyen DTP, Lu N, Kagawa N, Takagaki M (2019). Optimization of photosynthetic photon flux density and root-zone temperature for enhancing secondary metabolite accumulation and production of coriander in plant factory. Agronomy 9(5):224, https://mdpi.com/2073-4395/9/5/224"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed; seedling conditions are the method, not a tested treatment.",
+        "confidence_reason": "Method values from one plant-factory lab; the same lab used the same seedling set-up in 2020 (Agronomy 10:413). Day 18 transplant agrees with the 11-19 day coriander range in the species sizing catalog.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nguyen_2019_agronomy_9_224"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "plant factory method, not a tested optimum"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0006",
+      "statement": "Johnny's Selected Seeds cilantro production guide: germination temperature 'of 65–70°F (18–21°C) is ideal', germination 'normally in 7–10 days'; 'Direct seeding is recommended, as cilantro has a tap root and does not transplant well'; plants 'are likely to bolt in the heat of midsummer'; for microgreens 'seeds need darkness to germinate'; aphids can be a problem indoors (release ladybugs or lacewings early); powdery mildew, Fusarium wilt and Pythium root rot occur, Pythium 'is most prevalent in the greenhouse' (better air circulation, no overhead watering).",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "field and greenhouse"
+      },
+      "qualifiers": {
+        "species": "coriander"
+      },
+      "source_metadata": {
+        "source_id": "johnnys_cilantro_production_8306",
+        "source_type": "seed_company_guide",
+        "source_tier": "tier_3",
+        "citation": "Johnny's Selected Seeds. Cilantro production (tech sheet 8306), https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd4559419/assets/information/8306-cilantro-production.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Seed company grower guide (grey literature); practical, not peer-reviewed.",
+        "confidence_reason": "Tier 3; germination temperature agrees with Ball Seed's 20-21 C for cilantro (NUR_0001); bolting in heat agrees with CAFRE (NCD_0002).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "johnnys_cilantro_production_8306",
+            "ball_seed_vegetable_herb_plug_chart",
+            "cafre_hydroponic_leafy_salads_herbs"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "seed company guide"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0007",
+      "statement": "Lopez and Garcia (Produce Grower, February 2021), from Purdue trials of culinary herbs in 128-cell plug trays: they advise growing coriander 'Santo' and Thai and sweet basil under short days of 12 hours or less to prevent or delay flowering, and holy and lemon basil under DLIs of 7 to 15 mol/m2/d to delay flowering; basil was grown at an average daily air temperature of 24 C, other herbs (including coriander) at 20 C (68 F) and DLI 10.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse plug trays"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse"
+      },
+      "source_metadata": {
+        "source_id": "lopez_garcia_2021_produce_grower_flowering_herbs",
+        "source_type": "trade_article_by_researchers",
+        "source_tier": "tier_2",
+        "citation": "Lopez RG, Garcia C (2021). To flower or not to flower? Produce Grower, February 2021, pp. 20-24 (copy at https://www.canr.msu.edu/floriculture/uploads/files/herbs article 3.pdf)"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade article written by the university researchers who ran the trials.",
+        "confidence_reason": "Researcher-written summary of trials; agrees with CAFRE that coriander bolts in summer (NCD_0002). Not read in the underlying paper.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "lopez_garcia_2021_produce_grower_flowering_herbs",
+            "cafre_hydroponic_leafy_salads_herbs"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery",
+          "daylight-dli"
+        ],
+        "species": [
+          "coriander",
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "trade summary"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "NCD_0008",
+      "statement": "Penn State Extension (Moorman, updated 27 November 2023), damping-off: 'The fungi most often causing this disease belong to the genus Pythium'; Fusarium and Rhizoctonia also cause it; favoured by 'Excessive soil moisture and excessive overhead misting', 'Low soil temperatures before germination (below 20°C or 68°F)', 'High soil temperatures after emergence (above 25°C or 77°F)' and 'Overcrowded flats or seedbeds'; prevention: start seeds in pasteurized soil or a soilless mix in sterile flats, keep tools clean, give bottom heat to keep the medium at 70-75 F (22-24 C), and keep moisture even.",
+      "domain": "plants",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse propagation"
+      },
+      "qualifiers": {
+        "system_type": "greenhouse propagation"
+      },
+      "source_metadata": {
+        "source_id": "psu_extension_damping_off_2023",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Moorman GW (2023). Damping Off. Penn State Extension, https://extension.psu.edu/damping-off"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension plant pathology fact sheet.",
+        "confidence_reason": "Standard plant pathology guidance; agrees with CAFRE on Pythium as a stress pathogen (NCD_0002) and Johnny's on Pythium in greenhouses (NCD_0006).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "psu_extension_damping_off_2023",
+            "cafre_hydroponic_leafy_salads_herbs",
+            "johnnys_cilantro_production_8306"
+          ]
+        },
+        "research_report": "knowledge-vault/Project/Seedling Nursery Guide.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "soil and mix propagation, not aquaponic plugs"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    }
+  ]
+}

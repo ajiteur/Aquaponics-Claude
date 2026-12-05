@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-025 (2026-12-05)
+
+- **Commit:** the merge of PR #120 on `main` (Batch 036-038 records, with PRs #121 and #122 folded in), after PR #119.
+- **What it holds:** pumps and aerators sized from catalog parts, run 24 h or by a DO band, with an hourly DO balance and motor electricity from rated watts x on-hours (Batch 037); fish life stages with stage sizes, a 20 kg/m³ default density limit, a move rule and tilapia O2 use by size (Batch 036); a seedling nursery with days from sowing to transplant, tray area and readiness checks (Batch 038). Fish farm practice research from working fish farms: sampling, routines, water tests, records, purge, cohorts and quarantine (FFP_0001-0011, candidates in Batch 040, PR #121). A fish feeding plan (ration by size, meals a day, no feed at low DO), nursery growing conditions and a guide to setup and operating problems, in the daily engine and the farm game (candidates in Batch 039, PR #122). The farm game shows the pump and aerator station, the nursery and the fish stage readings. 184 truths accepted, 241 candidates. 556 tests.
+- **Checks:** on the records PR head: 542 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers. On PR #119: the farm game started its engine and ran days in the artifact viewer with no errors.
+- **Open at this point:** wire tilapia O2 use by size into the motors model; carp O2 use by size; pump curves for the catalog pumps; surface re-aeration in the hourly DO balance; nursery cost (trays, light, heat mat); Ajit's approval of Batches 039 and 040; UQ-025 (carp ration table against a RAS trial); and the open items listed under save-point-024.
+
 ### save-point-024 (2026-12-04)
 
 - **Commit:** `aead6fc` on `main`, the merge of PR #115.

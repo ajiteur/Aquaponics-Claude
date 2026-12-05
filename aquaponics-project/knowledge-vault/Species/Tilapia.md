@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (103)
+## Truths (117)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -48,6 +48,19 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';|FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained|FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured|FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the|FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0001 An FAO fish-farm management manual tells farmers to check their fish|FFP_0001 An FAO fish-farm management manual tells farmers to check their fish]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved|FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record|FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0006 In two Auburn aquarium trials, grading 30-day-old Nile tilapia fry by|FFP_0006 In two Auburn aquarium trials, grading 30-day-old Nile tilapia fry by]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0007 SRAC 282 before harvest, tank tilapia are purged by withholding feed|FFP_0007 SRAC 282 before harvest, tank tilapia are purged by withholding feed]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0008 Working aquaponic farms stagger fish cohorts to harvest at a steady|FFP_0008 Working aquaponic farms stagger fish cohorts to harvest at a steady]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0009 UF per IFAS FA213 advises quarantining imported tilapia for one month|FFP_0009 UF per IFAS FA213 advises quarantining imported tilapia for one month]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0010 A survey of 113 Egyptian tilapia farms (Ali 2020) found unusual|FFP_0010 A survey of 113 Egyptian tilapia farms (Ali 2020) found unusual]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's|FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20|FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0003 Tilapia stop feeding below about 17 C (63 F)|FISH_0003 Tilapia stop feeding below about 17 C (63 F)]] (accepted, approved)
@@ -78,12 +91,12 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0028 In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg|FISH_0028 In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to|FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56|FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56]] (provisional)
-- [[Truths/Fish Growth and Feed/FST_0001 SRAC 282 recommends a phased tank approach fry or fingerlings are|FST_0001 SRAC 282 recommends a phased tank approach fry or fingerlings are]] (provisional)
+- [[Truths/Fish Growth and Feed/FST_0001 SRAC 282 recommends a phased tank approach fry or fingerlings are|FST_0001 SRAC 282 recommends a phased tank approach fry or fingerlings are]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FST_0002 SRAC 282 highly aerated tilapia tanks in which fish are fed for good|FST_0002 SRAC 282 highly aerated tilapia tanks in which fish are fed for good]] (provisional)
-- [[Truths/Fish Growth and Feed/FST_0003 SRAC 282 The generally accepted size for the live tilapia market is|FST_0003 SRAC 282 The generally accepted size for the live tilapia market is]] (provisional)
-- [[Truths/Fish Growth and Feed/FST_0005 FAO TP 589 newly stocked fingerling-sized fish weigh about 50 g; for|FST_0005 FAO TP 589 newly stocked fingerling-sized fish weigh about 50 g; for]] (provisional)
+- [[Truths/Fish Growth and Feed/FST_0003 SRAC 282 The generally accepted size for the live tilapia market is|FST_0003 SRAC 282 The generally accepted size for the live tilapia market is]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FST_0005 FAO TP 589 newly stocked fingerling-sized fish weigh about 50 g; for|FST_0005 FAO TP 589 newly stocked fingerling-sized fish weigh about 50 g; for]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FST_0006 The UVI tilapia nursery (12 rearing tanks, filter tanks, a|FST_0006 The UVI tilapia nursery (12 rearing tanks, filter tanks, a]] (provisional)
-- [[Truths/Fish Growth and Feed/FST_0007 FAO AFFRIS Table 28 names tilapia stages by weight for intensive|FST_0007 FAO AFFRIS Table 28 names tilapia stages by weight for intensive]] (provisional)
+- [[Truths/Fish Growth and Feed/FST_0007 FAO AFFRIS Table 28 names tilapia stages by weight for intensive|FST_0007 FAO AFFRIS Table 28 names tilapia stages by weight for intensive]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3|FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per|FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per]] (provisional)
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
@@ -109,8 +122,9 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
+- [[Truths/Oxygen and Water Quality/FEED_0007 Shoko et al. (2014) measured diurnal water quality in Nile tilapia|FEED_0007 Shoko et al. (2014) measured diurnal water quality in Nile tilapia]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at|FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at]] (provisional)
-- [[Truths/Oxygen and Water Quality/FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a|FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a]] (provisional)
+- [[Truths/Oxygen and Water Quality/FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a|FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an]] (accepted, approved)

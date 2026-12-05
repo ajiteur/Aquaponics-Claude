@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "aces_anr2954_transplant_production"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # NUR_0002
 
 > Alabama Extension (ANR-2954) states for hydroponic greenhouse transplants: 'Transplant seedlings when they are 2 weeks old and have two to three true leaves' (lettuce); lettuce germinates in 3-4 days and is finished in 2 weeks; 'Avoid using overgrown seedlings in cube media'; 'A quality transplant will dislodge from its cell with an intact root ball'; 'Lettuce production requires a constant supply of seedlings; therefore, a dedicated nursery area is required for most operations' and 'the nursery area should allow for 50 percent of the transplants needed for the growout area.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 038 A2: accept NUR_0002
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 

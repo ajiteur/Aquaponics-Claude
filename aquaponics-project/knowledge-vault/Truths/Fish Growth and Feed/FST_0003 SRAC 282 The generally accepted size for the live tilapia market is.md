@@ -4,17 +4,17 @@ domain: "market"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_282_tank_culture_tilapia_2009"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_stage_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - market
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/costs-economics
   - concept/fish-life-stages
@@ -25,8 +25,6 @@ tags:
 # FST_0003
 
 > SRAC 282: "The generally accepted size for the live tilapia market is approximately 1.5 pounds (680 g)", while fish of 0.75 pound (340 g) to 2.0 pounds (908 g) find acceptance in some areas.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 036 A3: accept FST_0003
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 

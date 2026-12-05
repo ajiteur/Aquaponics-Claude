@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Oxygen and Water Quality"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "boyd_2011_gsa_advocate_do_respiration"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/fish_stage_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - concept/oxygen-demand
   - concept/fish-life-stages
@@ -23,8 +23,6 @@ tags:
 # FST_0011
 
 > Boyd (2011): average oxygen consumption of adult fish is usually 200-500 mg O2/kg/h; 10 g channel catfish used 1,050 and 500 g fish 480 mg O2/kg/h; one hour after feeding channel catfish used 680 mg O2/kg/h against 380 after an overnight fast; within the tolerated range the rate roughly doubles with a 10 C rise.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 036 A11: accept FST_0011
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 

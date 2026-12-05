@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Plants and Light"
 type: "observation"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "doty_2020_horttech_basil_transplant_size"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - concept/basil-yield-harvest
@@ -24,8 +24,6 @@ tags:
 # NUR_0007
 
 > Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in trays of 32, 50, 72, 105 and 162 cells (root volume per plant 98.1, 50.2, 38.5, 19.6 and 16.3 cm3), transplanted them to NFT at 14, 21 and 28 days after sowing and harvested at 35 days. Final shoot fresh and dry weight per plant rose with seedling root volume, from 72.8 and 5.5 g (162-cell tray) to 148.5 and 12.2 g (32-cell tray), and 'Transplanting seedlings at later dates decreased yield across tray size and root volume treatments.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 038 A7: accept NUR_0007
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 
