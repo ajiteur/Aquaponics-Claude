@@ -1,0 +1,53 @@
+{
+  "label": "Sensitivity over the year run and the cost view: which open values move cost per kg and fish cycles per year most. Basil and lettuce with tilapia, Karnataka and the Netherlands",
+  "_how_to_edit": "cases: one per crop, fish and test market. Each case names its market in runs/break_even_view.json (that gives the configurator build and the prices) and a daily-engine scenario for the year run. year_inputs: the year-run values to sweep. Each one gives the model it lives in (fish_growth, feeding_schedule, fish_stages, nitrification, nitrate_sinks, plant_profile, scenario), the path to the value and range_paths to its sourced range (a {low, high} or {min, max} block, or a values_found list). kind 'pin' sweeps a {low, high} block as one value; kind 'size_table_ration' moves the plan ration from the low to the high end of each SRAC 282 size band. A value with no range gets a 10 % probe and is listed apart. Never type a range here: point to the one in canon. Configurator values are found automatically (scripts/cost_sensitivity.py).",
+  "sensitivity_year": {
+    "top": 10,
+    "break_even_view": "runs/break_even_view.json",
+    "cases": [
+      {"id": "basil_karnataka", "market": "karnataka", "crop": "basil", "fish": "tilapia",
+       "unit": {"scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true, "tanks": 4, "beds": 4}},
+      {"id": "lettuce_karnataka", "market": "karnataka", "crop": "lettuce", "fish": "tilapia",
+       "unit": {"scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json", "balance_to_design_ratio": true, "tanks": 4, "beds": 4}},
+      {"id": "basil_netherlands", "market": "netherlands", "crop": "basil", "fish": "tilapia",
+       "unit": {"scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true, "tanks": 4, "beds": 4}},
+      {"id": "lettuce_netherlands", "market": "netherlands", "crop": "lettuce", "fish": "tilapia",
+       "unit": {"scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json", "balance_to_design_ratio": true, "tanks": 4, "beds": 4}}
+    ],
+    "_cases": "The year-run unit is the Batch 041 balanced raft unit (fish tank resized to the UVI design feed ratio), feeding plan, 4 staggered tanks and beds (Batch 041 C1 and C3). Water is held at the scenario's 28 C, pH and DO in both markets.",
+    "year_inputs": [
+      {"id": "growth.size_table_ration", "label": "plan ration within the SRAC 282 size band (low to high end)", "model": "fish_growth",
+       "kind": "size_table_ration", "path": "feeding_rate_pct_body_weight_by_size.bands", "meta_path": "feeding_rate_pct_body_weight_by_size"},
+      {"id": "growth.maintenance_feed", "label": "tilapia upkeep feed (g per kg^0.8 per day)", "model": "fish_growth",
+       "path": "ration_response.maintenance_feed.simulation_default_g_per_kg08_day",
+       "range_paths": ["ration_response.maintenance_feed.range_g_per_kg08_day"], "meta_path": "ration_response.maintenance_feed"},
+      {"id": "growth.marginal_fcr", "label": "tilapia marginal FCR (feed per g gain above upkeep)", "model": "fish_growth",
+       "path": "ration_response.marginal_fcr.simulation_default", "range_paths": ["ration_response.marginal_fcr.values_found"],
+       "meta_path": "ration_response.marginal_fcr"},
+      {"id": "growth.upkeep_temperature_s", "label": "upkeep temperature scaling s (per C)", "model": "fish_growth",
+       "path": "ration_response.maintenance_temperature_scaling.s_per_c", "meta_path": "ration_response.maintenance_temperature_scaling"},
+      {"id": "stages.tilapia_stocking_g", "label": "tilapia stocking size into grow-out (g)", "model": "fish_stages",
+       "kind": "pin", "path": "species.tilapia.min_growout_stocking_g"},
+      {"id": "stages.tilapia_market_g", "label": "tilapia market size, small-scale aquaponics (g)", "model": "fish_stages",
+       "kind": "pin", "path": "species.tilapia.market_size_g_by_channel.small_scale_aquaponics"},
+      {"id": "stages.tilapia_density_limit", "label": "tilapia density limit, small-scale aquaponics (kg/m3)", "model": "fish_stages",
+       "kind": "pin", "path": "species.tilapia.density_limit_kg_m3_by_context.small_scale_aquaponics"},
+      {"id": "nitrification.raft_capacity", "label": "raft waste treatment capacity (g feed/m2/day)", "model": "nitrification",
+       "path": "capacity_anchors.0.value", "meta_path": "capacity_anchors.0"},
+      {"id": "sinks.water_exchange", "label": "water exchange (share of system volume per day)", "model": "nitrate_sinks",
+       "path": "water_exchange.fraction_of_system_volume_per_day", "meta_path": "water_exchange"},
+      {"id": "plant.shoot_dry_matter", "label": "plant shoot dry matter fraction", "model": "plant_profile",
+       "path": "nutrient_response.shoot_n_uptake_model.shoot_dry_matter_fraction.simulation_default",
+       "range_paths": ["nutrient_response.shoot_n_uptake_model.shoot_dry_matter_fraction.range"],
+       "meta_path": "nutrient_response.shoot_n_uptake_model.shoot_dry_matter_fraction"},
+      {"id": "plant.tissue_n", "label": "plant tissue N fraction of dry mass", "model": "plant_profile",
+       "path": "nutrient_response.shoot_n_uptake_model.tissue_n_fraction_of_dry_mass.simulation_default",
+       "range_paths": ["nutrient_response.shoot_n_uptake_model.tissue_n_fraction_of_dry_mass.range",
+                       "nutrient_response.shoot_n_uptake_model.tissue_n_fraction_of_dry_mass.sufficiency_survey_range"],
+       "meta_path": "nutrient_response.shoot_n_uptake_model.tissue_n_fraction_of_dry_mass"},
+      {"id": "scenario.tan_per_g_feed", "label": "TAN made per g feed (scenario placeholder, mg)", "model": "scenario",
+       "path": "nitrogen_model.tan_generation_mg_per_g_feed", "meta_path": "nitrogen_model",
+       "basis": "Scenario placeholder 30 mg/g; the canonical protein formula is used only when feed protein is set."}
+    ]
+  }
+}
