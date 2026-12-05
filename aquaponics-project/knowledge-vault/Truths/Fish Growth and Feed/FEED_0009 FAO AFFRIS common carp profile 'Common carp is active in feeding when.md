@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_affris_common_carp_feeding_habits"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-temperature-response
   - concept/fish-feeding-ration
@@ -24,8 +24,6 @@ tags:
 # FEED_0009
 
 > FAO AFFRIS common carp profile: 'Common carp is active in feeding when the water temperature is over 18-20 oC'; the optimum temperature of growing is between 20 and 25 C; feeding becomes less intensive at about 15-16 C; 'Feeding practically stops if the water temperature sinks under about 8 oC'; under about 5 C carp hibernate.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A9: accept FEED_0009
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

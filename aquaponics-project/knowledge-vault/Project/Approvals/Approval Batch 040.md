@@ -1,6 +1,6 @@
 # Approval Batch 040
 
-Status: open. Opened 2026-12-05 in the thread "Copy what real fish farms measure and do". Ajit asked what real fish farms suggest or do, so that we can copy it; general aquaculture sources count. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved. Approved as recommended by Ajit on 2026-12-05 (04:32 Europe/Amsterdam), after he merged PR #120. See [[Project/Approvals/Approval Batches 039 and 040 (one reply)|Approval Batches 039 and 040 (one reply)]]. Opened 2026-12-05 in the thread "Copy what real fish farms measure and do". Ajit asked what real fish farms suggest or do, so that we can copy it; general aquaculture sources count. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/fish_farm_practice_facts.json`. Report: `data/sources/research_reports/markdown/Fish farm practice and records.md`. Answer note: [[Learnings/Fish Farm Practice|Fish Farm Practice]].
 

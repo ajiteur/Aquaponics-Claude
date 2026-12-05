@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "wsu_vetextension_fish_transport"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
 ---
@@ -22,8 +22,6 @@ tags:
 # FEED_0012
 
 > A Washington State University veterinary extension page on fish transport says 'Feed should be withheld at least one day prior to moving', and longer if possible, to reduce ammonia build-up during hauling; it notes that many species and life stages tolerate much longer periods without feed.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A12: accept FEED_0012
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

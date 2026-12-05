@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_farm_practice_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
 ---
@@ -22,8 +22,6 @@ tags:
 # FFP_0002
 
 > FAO TP 589 gives an aquaponics routine: daily, check pumps, water flow, water level, leaks and water temperature, check fish behaviour and appearance at each feeding, remove dead fish and clear the clarifier; weekly, test pH, ammonia, nitrite and nitrate before feeding and harvest fish if required; monthly, stock new fish if required, clean filters and tank bottoms, and "weigh a sample of fish and check thoroughly for any disease".
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 040 A2: accept FFP_0002
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

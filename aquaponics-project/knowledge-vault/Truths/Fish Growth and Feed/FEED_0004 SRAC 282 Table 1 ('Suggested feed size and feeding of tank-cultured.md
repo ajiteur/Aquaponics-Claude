@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_282_tank_culture_tilapia_2009"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # FEED_0004
 
 > SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured tilapia') pairs fish size with feed size: post-hatch to 0.5 g #00, #0 or #1 crumble; 0.5-5 g #2 crumble; 5-18 g #3 crumble; 18-75 g #4 crumble (1 mm); 75-150 g 1/8 inch (3 mm); 150 g to market 3/16 inch (5 mm). The text suggests 'feeding a daily ration over a period of 10 to 12 hours or longer', notes that 'Some researchers have reported that better feed conversion will result if tilapia are not fed continuously', and says that 'As feeding slows, feed application can be decreased or stopped to reduce the amount of uneaten feed.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A4: accept FEED_0004
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

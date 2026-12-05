@@ -28,7 +28,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CORI_0003 In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m|CORI_0003 In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m]] (provisional)
 - [[Truths/Plants and Light/CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body|CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body]] (provisional)
 - [[Truths/Plants and Light/CORI_0006 The thousand-seed weight of coriander was 8.72-9.71 g (rising with|CORI_0006 The thousand-seed weight of coriander was 8.72-9.71 g (rising with]] (accepted, approved)
-- [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (provisional)
+- [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (accepted, approved)
 - [[Truths/Plants and Light/NCD_0005 Nguyen et al. (2019) raised coriander seedlings in sponge cubes (2.3|NCD_0005 Nguyen et al. (2019) raised coriander seedlings in sponge cubes (2.3]] (provisional)
 - [[Truths/Plants and Light/NCD_0006 Johnny's Selected Seeds cilantro production guide germination|NCD_0006 Johnny's Selected Seeds cilantro production guide germination]] (provisional)
 - [[Truths/Plants and Light/NCD_0007 Lopez and Garcia (Produce Grower, February 2021), from Purdue trials|NCD_0007 Lopez and Garcia (Produce Grower, February 2021), from Purdue trials]] (provisional)

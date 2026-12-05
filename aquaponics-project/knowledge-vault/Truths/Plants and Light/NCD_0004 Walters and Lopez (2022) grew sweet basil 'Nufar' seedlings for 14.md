@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "walters_lopez_2022_plos_one_17_e0273562"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_condition_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - concept/supplemental-lighting
@@ -24,8 +24,6 @@ tags:
 # NCD_0004
 
 > Walters and Lopez (2022) grew sweet basil 'Nufar' seedlings for 14 days under LEDs at 100, 200, 400 or 600 µmol/m2/s for 16 h (DLI 6, 12, 23 or 35 mol/m2/d), air about 23 C, then 3 weeks in a common greenhouse (EC 1.56 mS/cm, pH 6.0). Seedling fresh mass rose about 284 percent from 100 to 600 µmol/m2/s, and at harvest plants from 600 µmol/m2/s seedlings had 56 percent more branches and 80 percent more fresh mass than those from 100 µmol/m2/s; CO2 (500 or 1,000 µmol/mol) had no clear effect.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A16: accept NCD_0004
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

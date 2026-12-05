@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_282_tank_culture_tilapia_2009"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_farm_practice_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - concept/oxygen-demand
@@ -24,8 +24,6 @@ tags:
 # FFP_0003
 
 > SRAC 282: the minimum water tests for tank tilapia are dissolved oxygen, temperature, pH, ammonia, nitrite, alkalinity, chloride and calcium hardness, and "water quality should be tested daily" so that day-to-day changes can be compared; targets given include chloride 100-300 mg/L, calcium hardness 50-100 mg/L, alkalinity 100-250 mg/L and carbon dioxide below 40 mg/L.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 040 A3: accept FFP_0003
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

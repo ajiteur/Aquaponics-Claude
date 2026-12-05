@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "fao_x6709e_ch16"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_farm_practice_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - concept/feed-conversion
@@ -23,8 +23,6 @@ tags:
 # FFP_0004
 
 > The FAO fish-farm management manual gives three production record forms: a stock record per pond (stocking date, species, number, total and average weight, harvest data, production, cycle length, production rate, average daily growth in g/day and survival in percent), a feed and fertiliser record (feed type, daily feeding rate in percent of biomass, daily ration, feeding days, total feed and FCR as feed divided by fish production), and a water quality record (temperature, Secchi transparency, dissolved oxygen, pH, total alkalinity, plankton and remarks such as weather and actions), checked early morning every 7-15 days; commercial farms also keep daily accounts, a labour register and weekly feed stock records.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 040 A4: accept FFP_0004
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 
