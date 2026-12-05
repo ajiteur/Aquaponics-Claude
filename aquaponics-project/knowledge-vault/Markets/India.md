@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (33)
+## Truths (34)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -53,6 +53,7 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
+- [[Truths/Fish Growth and Feed/FFP_0011 An FAO survey of 106 Indian major carp farmers in Andhra Pradesh|FFP_0011 An FAO survey of 106 Indian major carp farmers in Andhra Pradesh]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3|FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per|FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per]] (provisional)
 

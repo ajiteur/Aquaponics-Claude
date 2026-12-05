@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (103)
+## Truths (111)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -48,6 +48,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0001 An FAO fish-farm management manual tells farmers to check their fish|FFP_0001 An FAO fish-farm management manual tells farmers to check their fish]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved|FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record|FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0006 In two Auburn aquarium trials, grading 30-day-old Nile tilapia fry by|FFP_0006 In two Auburn aquarium trials, grading 30-day-old Nile tilapia fry by]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0007 SRAC 282 before harvest, tank tilapia are purged by withholding feed|FFP_0007 SRAC 282 before harvest, tank tilapia are purged by withholding feed]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0008 Working aquaponic farms stagger fish cohorts to harvest at a steady|FFP_0008 Working aquaponic farms stagger fish cohorts to harvest at a steady]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0009 UF per IFAS FA213 advises quarantining imported tilapia for one month|FFP_0009 UF per IFAS FA213 advises quarantining imported tilapia for one month]] (provisional)
+- [[Truths/Fish Growth and Feed/FFP_0010 A survey of 113 Egyptian tilapia farms (Ali 2020) found unusual|FFP_0010 A survey of 113 Egyptian tilapia farms (Ali 2020) found unusual]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's|FISH_0001 Tilapia feed conversion ratios of 1.4 to 1.8 are common; UVI's]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20|FISH_0002 Suggested tank-culture feeding rates for tilapia fall from 15-20]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0003 Tilapia stop feeding below about 17 C (63 F)|FISH_0003 Tilapia stop feeding below about 17 C (63 F)]] (accepted, approved)
