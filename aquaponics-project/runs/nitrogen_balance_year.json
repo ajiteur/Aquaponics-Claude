@@ -1,0 +1,30 @@
+{
+  "label": "Nitrogen balance over a year: old feeding default (1 % body weight) against the feeding plan, one batch and staggered, in the game's starter units and in a fish-to-plant balanced unit",
+  "_how_to_edit": "Units point to daily-engine scenarios (edit those, not this file). balance_to_design_ratio resizes the fish tank so the plan's mean feed per m2 meets the middle of the UVI design band. Layouts set how many fish tanks and plant beds are staggered. uptake_shapes: 'even' (daily engine) and 'size_driven' (sensitivity, data/knowledge/models/nitrogen_balance_models.json). Money uses the configurator build and the sale prices of the named market in runs/break_even_view.json; no price is typed here.",
+  "nitrogen_balance_year": {
+    "units": [
+      {"id": "game_basil", "label": "Farm game starter unit: 2,000 L fish tank, 11.25 m2 basil raft", "crop": "basil",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json"},
+      {"id": "balanced_basil", "label": "Same raft, fish tank resized to the UVI design feed ratio", "crop": "basil",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true},
+      {"id": "balanced_basil_ph7_5", "label": "Balanced basil unit held at pH 7.5 (top of the UVI controlled range, basil profile)", "crop": "basil",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
+       "scenario_overrides": {"water_state.pH": 7.5}, "_pH": "More of the TAN is free NH3 at higher pH; nitrification runs at full rate from pH 7.0 (NITR_0004)."},
+      {"id": "game_lettuce", "label": "Farm game starter unit: 2,000 L fish tank, 11.25 m2 lettuce raft", "crop": "lettuce",
+       "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json"},
+      {"id": "balanced_lettuce", "label": "Same raft, fish tank resized to the UVI design feed ratio", "crop": "lettuce",
+       "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json", "balance_to_design_ratio": true}
+    ],
+    "feeding_rules": [
+      {"id": "old_1pct", "source": "fixed_pct", "pct_body_weight": 1.0,
+       "_basis": "The game scenarios' own feed_rate_percent_body_weight_per_day (the old default)."},
+      {"id": "plan", "source": "feeding_schedule", "_basis": "src/feeding_schedule.py (Batch 039)."}
+    ],
+    "layouts": [
+      {"id": "one_batch", "tanks": 1, "beds": 1},
+      {"id": "staggered", "tanks": 4, "beds": 4, "_basis": "UVI runs 4 rearing tanks harvested in turn (design choice, Batch 041 C3)."}
+    ],
+    "uptake_shapes": ["even", "size_driven"],
+    "money": {"market": "karnataka", "break_even_view": "runs/break_even_view.json"}
+  }
+}
