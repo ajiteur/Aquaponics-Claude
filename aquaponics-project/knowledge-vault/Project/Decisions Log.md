@@ -8,6 +8,14 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Scope A+B: run one fish batch and 4 staggered tanks.** Decided by Ajit on the plan card (04:33). Why: staggering is the main fix for an ammonia peak, so the comparison is only fair with it.
 - **Model choices wait for Ajit** in [[Project/Approvals/Approval Batch 041|Approval Batch 041]] (C1-C4): plan as game default, uptake shape, staggered layout, starter unit size.
 
+## 2026-12-05: Approval Batches 039 and 040 approved
+
+- **Approve Batches 039 and 040 as recommended.** Decided by Ajit ("Merged and approve batches as recommended", project chat, 2026-12-05 04:32 Europe/Amsterdam), after he merged PR #120. Nineteen truths are accepted (12 from Batch 039, 7 from Batch 040). See [[Project/Approvals/Approval Batches 039 and 040 (one reply)|Approval Batches 039 and 040 (one reply)]].
+- **The feeding plan, the nursery conditions and the problem guide are approved for scenario use** (Batch 039 B1-B5). Carp rations stay low confidence (UQ-025).
+- **The feeding window is 08:00-18:00 and the meal default is 3 for 20-100 g tilapia, 2 above 100 g** (Batch 039 C1, C2). The window is a scenario input, not evidence.
+- **The farm game keeps "Normal" (1 % of body weight) as the default feed; "Plan" stays an option** (Batch 039 C3).
+- **The fish farm copy list is the backlog for model and game work; next research is a sourced daily mortality rate** (Batch 040 B2, B3).
+
 ## 2026-12-05: Approval Batches 036, 037 and 038 approved
 
 - **Approve Batches 036, 037 and 038 as recommended.** Decided by Ajit ("Merged 119. Approve batches", project chat, 2026-12-05 01:56 Europe/Amsterdam), after he merged the combined PR #119. Thirteen truths are accepted (8 fish stage, 5 nursery). See [[Project/Approvals/Approval Batches 036, 037 and 038 (one reply)|Approval Batches 036, 037 and 038 (one reply)]].

@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-026 (2026-12-05)
+
+- **Commit:** the merge of the Batch 039-040 records PR on `main`, after PR #120.
+- **What it holds:** the content of save-point-025, with Batches 039 and 040 approved: the fish feeding plan, the nursery growing conditions and the problem guide are approved for scenario use; the fish farm copy list is the backlog. 203 truths accepted, 222 candidates. 556 tests.
+- **Checks:** on the records PR head: 556 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** a sourced daily mortality rate for tilapia and carp (Batch 040 B3); the copy-list backlog; read the FAO TP 589 PDF to firm up the FEED, PRB and OPG candidates that cite it; UQ-025; and the open items listed under save-point-025, except the 039 and 040 approvals.
+
 ### save-point-025 (2026-12-05)
 
 - **Commit:** the merge of PR #120 on `main` (Batch 036-038 records, with PRs #121 and #122 folded in), after PR #119.

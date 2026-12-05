@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_farm_practice_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - concept/fish-production-density
@@ -24,8 +24,6 @@ tags:
 # FFP_0008
 
 > Working aquaponic farms stagger fish cohorts to harvest at a steady rhythm: the UVI commercial-scale system runs four 7.8 m3 rearing tanks on a 24-week cycle and harvests one tank every 6 weeks (about 580 kg a harvest, about 5 t a year), and the commercial Lily Pad Farms stocked 1,450 fingerlings every 37 days in a floating crib and by year 3 harvested about 1,000 fish a month for 11 months.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 040 A8: accept FFP_0008
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 

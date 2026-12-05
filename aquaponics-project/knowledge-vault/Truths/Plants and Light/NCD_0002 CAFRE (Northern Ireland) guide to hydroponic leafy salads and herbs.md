@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "cafre_hydroponic_leafy_salads_herbs"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_condition_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - species/lettuce
@@ -25,8 +25,6 @@ tags:
 # NCD_0002
 
 > CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs: 'Much more even and higher germination rates will be achieved if a stable temperature (~20oC) can be maintained over 24hrs'; humidity 'around 95% RH' during germination; seedlings started in peat or coir (rockwool conditioned in 'mildly acidified water (no less than pH 5.5)'); seedlings fed at about 50 percent of the main production feed until roots mature, and 'Failure to let the seedling adjust to the stronger feed can lead to transplant shock'; Pythium 'will generally only attack a plant if it is under stress' (treat equipment with a biocide between cycles; keep oxygen above 5 ppm); fungus gnats feeding on algae can carry disease; coriander 'will bolt (flower) in summer' (use bolt-resistant varieties); 'Basil is a light demanding crop'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 039 A14: accept NCD_0002
+- Record: Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)
 
 ## Contributes to
 
