@@ -34,7 +34,8 @@ Evidence: `data/knowledge/atomic_facts/fish_feeding_facts.json` (FEED), `nursery
 | A24 | PRB_0004: FAO TP 589: start-up checks, cycling 3-6 weeks, stocking and acclimation | Tier 1, medium, corroborated | **Keep as candidate** until read in the FAO PDF |
 | A25 | PRB_0005: FAO TP 589: daily, weekly and monthly routine | Tier 1, medium, corroborated | **Keep as candidate** until read in the FAO PDF |
 | A26 | PRB_0006: SRAC 282: power and equipment failure risk; alarms, generators; isolate new fish | Tier 1, medium, corroborated | **Accept** |
-| A27 | PRB_0007: OSU + grower reports: power or pump loss, unplugging, clogged screen, flat backup battery | Tier 2, low, corroborated | **Keep as candidate** || A28 | GRADE certainty for the 27 as recorded | | **Approve** |
+| A27 | PRB_0007: OSU + grower reports: power or pump loss, unplugging, clogged screen, flat backup battery | Tier 2, low, corroborated | **Keep as candidate** |
+| A28 | GRADE certainty for the 27 as recorded | | **Approve** |
 
 ## B. Models (scenario use)
 
