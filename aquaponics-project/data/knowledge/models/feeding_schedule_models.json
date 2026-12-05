@@ -1,0 +1,319 @@
+{
+  "version": "0.1",
+  "status": "candidate_pending_user_review",
+  "approval_batch": "batch_039",
+  "description": "Fish feeding schedule (candidate, Approval Batch 039): how much feed per day from fish size, count and water temperature, how many meals and at what clock times, the pellet size, and when to cut or stop feeding. Used by src/feeding_schedule.py, the daily engine (scenario feeding.feed_rate_source = 'feeding_schedule') and the farm game feed station. Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety.",
+  "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
+  "code": "src/feeding_schedule.py",
+  "added_date_local": "2026-12-05",
+  "range_convention": "{low, high} are the ends of the sourced range; default is the value the plan uses.",
+  "feeding_window_h": {
+    "start": 8.0,
+    "end": 18.0,
+    "choice_status": "candidate choice for Ajit (Approval Batch 039, C1): the sources give a daytime window, not exact clock hours. 08:00 to 18:00 is a 10 h window inside the published examples.",
+    "basis": "SRAC 282 spreads the daily ration over 10 to 12 hours or longer (FEED_0004); FAO TP 589 divides feeding into morning and afternoon rations (FEED_0005); pond DO is lowest around midnight and before dawn, and those fish were fed 09:00-10:00 and 15:00-16:00 (FEED_0007); a carp RAS trial fed at 09:00, 14:00 and 18:00 (FEED_0010).",
+    "fact_ids": [
+      "FEED_0004",
+      "FEED_0005",
+      "FEED_0007",
+      "FEED_0010"
+    ],
+    "override": "scenario feeding.feeding_window_h [start, end] (clock hours)"
+  },
+  "meal_spacing_rule": "Meals are spread evenly from the window start to the window end (first meal at the start, last at the end). One meal goes at the window start.",
+  "meal_length_min": {
+    "value": 30,
+    "rule": "Fish eat what they need in about 30 minutes; remove uneaten feed then and adjust the next ration.",
+    "fact_ids": [
+      "FEED_0005",
+      "FEED_0006"
+    ]
+  },
+  "withhold_feed": {
+    "before_harvest_days": {
+      "low": 3,
+      "high": 5,
+      "purpose": "purge off-flavour in recirculating systems",
+      "fact_ids": [
+        "FFP_0007"
+      ]
+    },
+    "before_moving_days": {
+      "low": 1,
+      "high": null,
+      "purpose": "less ammonia during transport",
+      "fact_ids": [
+        "FEED_0012"
+      ]
+    },
+    "use": "advice in the plan; the daily engine does not model harvest purging"
+  },
+  "species": {
+    "tilapia": {
+      "ration": {
+        "method": "size_table_capped_at_appetite",
+        "equation_text": "Ration (% body weight/day) = min(SRAC 282 size-table midpoint, intake capacity); intake capacity = size-table high band x f_T(water temperature) x f_DO(DO, weight) x f_NH3(NH3-N) (the tilapia growth model's own capacity); 0 when DO is below the stop level. The plan offers no more than the fish can eat, so it leaves no uneaten feed in the model.",
+        "size_table": "data/simulation/species/fish/tilapia.json growth_feed_model.feeding_rate_pct_body_weight_by_size (SRAC 282, corroborated by FEED_0003 and FST_0007)",
+        "appetite_factors": "fish_growth.intake_capacity_g (candidates, Batches 003, 017, 021)",
+        "fact_ids": [
+          "FEED_0002",
+          "FEED_0003",
+          "FST_0007"
+        ]
+      },
+      "meals_per_day": {
+        "bands": [
+          {
+            "min_g": 0.0,
+            "max_g": 1.0,
+            "low": 8,
+            "high": 10,
+            "default": 8,
+            "fact_ids": [
+              "FEED_0001",
+              "FST_0007"
+            ]
+          },
+          {
+            "min_g": 1.0,
+            "max_g": 20.0,
+            "low": 4,
+            "high": 4,
+            "default": 4,
+            "fact_ids": [
+              "FEED_0001",
+              "FST_0007"
+            ]
+          },
+          {
+            "min_g": 20.0,
+            "max_g": 100.0,
+            "low": 2,
+            "high": 3,
+            "default": 3,
+            "fact_ids": [
+              "FST_0007",
+              "FEED_0005"
+            ]
+          },
+          {
+            "min_g": 100.0,
+            "max_g": null,
+            "low": 2,
+            "high": 3,
+            "default": 2,
+            "fact_ids": [
+              "FEED_0005",
+              "FEED_0001"
+            ]
+          }
+        ],
+        "choice_status": "candidate choice for Ajit (C2): the default picks 3 meals for juveniles (FAO TP 589 adds a lunch-time meal) and 2 for fish over 100 g (FAO morning and afternoon rations). UVI fed grow-out fish 3 times a day.",
+        "note": "NCRAC 114 gives 'at least four' for fingerlings and an optimal interval of 4-5 h (FEED_0001)."
+      },
+      "pellet_by_weight": {
+        "bands": [
+          {
+            "min_g": 0.0,
+            "max_g": 0.5,
+            "pellet": "#00, #0 or #1 crumble"
+          },
+          {
+            "min_g": 0.5,
+            "max_g": 5.0,
+            "pellet": "#2 crumble"
+          },
+          {
+            "min_g": 5.0,
+            "max_g": 18.0,
+            "pellet": "#3 crumble"
+          },
+          {
+            "min_g": 18.0,
+            "max_g": 75.0,
+            "pellet": "#4 crumble (1 mm)"
+          },
+          {
+            "min_g": 75.0,
+            "max_g": 150.0,
+            "pellet": "1/8 inch (3 mm)"
+          },
+          {
+            "min_g": 150.0,
+            "max_g": null,
+            "pellet": "3/16 inch (5 mm)"
+          }
+        ],
+        "fact_ids": [
+          "FEED_0004"
+        ],
+        "note": "NCRAC 114 uses other size codes (FEED_0003)."
+      },
+      "stop_rules": {
+        "do_stop_below_mg_L": {
+          "value": 3.0,
+          "fact_ids": [
+            "FEED_0002"
+          ]
+        },
+        "do_reduce_below_mg_L": {
+          "value": 5.0,
+          "rule": "between the stop level and 5.0 mg/L the plan applies f_DO; NCRAC gives no amount for the cut",
+          "fact_ids": [
+            "FEED_0002"
+          ]
+        },
+        "temperature": {
+          "rule": "f_T: no feed at or below 17 C, less in cool water",
+          "fact_ids": [
+            "OWQ_0036"
+          ]
+        },
+        "ammonia": {
+          "rule": "f_NH3 on appetite (low confidence); NCRAC 114: reduce or stop feeding when ammonia stays high",
+          "fact_ids": [
+            "FEED_0002"
+          ]
+        }
+      }
+    },
+    "common_carp": {
+      "ration": {
+        "method": "weight_temperature_table",
+        "status_note": "upper bound of appetite, low confidence: a carp RAS trial at 23 C found 3 % better than 3.9-6 % for 11-21 g fish (FEED_0010), while this table gives 8-10 % there. See contradiction ticket UQ-025.",
+        "weight_bands_g": [
+          [
+            0.0,
+            5.0
+          ],
+          [
+            5.0,
+            20.0
+          ],
+          [
+            20.0,
+            50.0
+          ],
+          [
+            50.0,
+            100.0
+          ],
+          [
+            100.0,
+            300.0
+          ],
+          [
+            300.0,
+            1000.0
+          ]
+        ],
+        "temperature_bands_c": [
+          [
+            null,
+            17.0
+          ],
+          [
+            17.0,
+            20.0
+          ],
+          [
+            20.0,
+            23.0
+          ],
+          [
+            23.0,
+            26.0
+          ],
+          [
+            26.0,
+            null
+          ]
+        ],
+        "pct_body_weight": [
+          [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1.5
+          ],
+          [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2
+          ],
+          [
+            9,
+            7,
+            6,
+            5,
+            4,
+            3
+          ],
+          [
+            12,
+            10,
+            8,
+            6,
+            5,
+            4
+          ],
+          [
+            19,
+            12,
+            11,
+            8,
+            6,
+            5
+          ]
+        ],
+        "rows": "one row per temperature band, one column per weight band",
+        "above_1000_g": "gap: the table stops at 1,000 g; the plan holds the last column",
+        "fact_ids": [
+          "FEED_0008"
+        ]
+      },
+      "meals_per_day": {
+        "bands": [
+          {
+            "min_g": 0.0,
+            "max_g": null,
+            "low": 3,
+            "high": 3,
+            "default": 3,
+            "fact_ids": [
+              "FEED_0010",
+              "FEED_0011"
+            ]
+          }
+        ],
+        "note": "evidence only for 11-23 g fish in tanks (3 meals); other sizes are a gap and use the same 3 meals. Context split: Andhra Pradesh pond grow-out farms feed mash once a day by the bag method (FFP_0011, Batch 040)."
+      },
+      "pellet_by_weight": {
+        "bands": [],
+        "gap": "the FAO table lists 1.5-5 mm pellets, but the pairing with weight classes was not readable"
+      },
+      "stop_rules": {
+        "temperature_stop_below_c": {
+          "value": 8.0,
+          "fact_ids": [
+            "FEED_0009"
+          ]
+        },
+        "do": {
+          "gap": "no carp-specific DO feeding rule found; the plan does not cut carp feed for DO"
+        }
+      }
+    }
+  },
+  "gaps": [
+    "Feeding after stocking or handling: no sourced rule for how long to wait.",
+    "Carp: no tank ration curve; the FAO table conflicts with a RAS trial (UQ-025). No DO feeding rule. Pellet size by weight not read.",
+    "Oxygen use after meals: the motor model spreads oxygen use evenly over the day; a peak after each meal (FST_0011) is not modelled.",
+    "Amount of the cut between 3 and 5 mg/L DO: NCRAC gives none; the plan uses the measured intake response f_DO."
+  ]
+}

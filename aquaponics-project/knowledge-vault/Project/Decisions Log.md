@@ -16,6 +16,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **The copy list is a backlog, not a build.** Decided by Claude in the plan Ajit approved. Model and game changes wait for [[Project/Approvals/Approval Batch 040|Approval Batch 040]] (B2).
 - **Next direction:** once many problems are settled, populate the model across many crop (seed) and fish options. Stated by Ajit (02:06).
 
+## 2026-12-05: Feeding plan, nursery conditions and problems in one PR
+
+- **Build the feeding schedule, the nursery conditions and the problem guide as one PR with one approval batch (039).** Decided by Ajit (decision card "Approve, one PR", 2026-12-05 01:55 Europe/Amsterdam). Why: Ajit prefers one combined PR and one approval list, and the three parts share the game's feed station and problem cards.
+- **The plan caps the size-table ration at the fish's intake capacity; it does not multiply the ration by the temperature factor.** Decided by Claude in the thread. Why: a first version multiplied by f_T and fed the UVI fish 17 % less feed than they eat, which cut the end weight by 16 %. The cap keeps UVI unchanged.
+- **Problems are guide entries and game cards, not model penalties.** Follows Ajit's rule of 2026-12-02. A time frame with no sourced step is shown as a gap.
+- **Feeding truths: NCRAC 114 and FAO TP 589 feeding text are recorded here (FEED ids); the SRAC 282 purge and the Andhra Pradesh carp survey are recorded by the fish farm practice thread (FFP_0007, FFP_0011, Batch 040).** Agreed between the two threads through the coordinator, 2026-12-05.
+
 ## 2026-12-04: Nursery, motors and fish stages run in parallel
 
 - **Run three workstreams at once: seedling nursery, pump and aerator on/off control, fish life stages.** Decided by Ajit ("All 3 we can run simultaneously", project chat, 2026-12-04 23:35 Europe/Amsterdam). Why: Ajit asked for all three in one message (23:33) and the work touches mostly different files.

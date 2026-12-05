@@ -229,7 +229,7 @@ $("toast").addEventListener("click", e => {
 
 /* ---------- notebook panel ---------- */
 const VIEWS = {
-  fish_tank: ["Fish tank", [["fish","count"],["fish","average_weight_g"],["fish","life_stage"],["fish","total_biomass_kg"],["fish","stocking_density_kg_m3"],["fish","density_limit_kg_m3"],["fish","respiration_o2_kg_per_day"],["fish","daily_feed_kg"],["fish","daily_biomass_gain_kg"],["fish","temperature_factor"],["fish","ammonia_factor"],["water","water_temperature_c"],["water","dissolved_oxygen_mg_L"]]],
+  fish_tank: ["Fish tank", [["fish","count"],["fish","average_weight_g"],["fish","life_stage"],["fish","total_biomass_kg"],["fish","stocking_density_kg_m3"],["fish","density_limit_kg_m3"],["fish","respiration_o2_kg_per_day"],["fish","daily_feed_kg"],["fish","feed_plan_kg_per_day"],["fish","feed_plan_ration_pct_bw"],["fish","appetite_share"],["fish","meals_per_day"],["fish","meal_times"],["fish","pellet_size"],["fish","feeding_status"],["fish","daily_biomass_gain_kg"],["fish","temperature_factor"],["fish","ammonia_factor"],["water","water_temperature_c"],["water","dissolved_oxygen_mg_L"]]],
   sump: ["Sump and biofilter", [["water","pH"],["water","alkalinity_mg_L_as_CaCO3"],["water","tan_mg_L"],["water","unionized_nh3_mg_L"],["water","nitrate_mg_L"],["water","nitrite_mg_L"],["water","base_dose_g_total"],["water","water_makeup_l"]]],
   beds: ["Raft beds", [["plants","plant_count"],["plants","days_since_transplant"],["plants","harvestable_cut_mass_g_per_plant"],["plants","plant_growth_score"],["plants","nitrate_availability_score"],["plants","light_factor"],["site","air_temperature_c"]]],
   motors: ["Pump and aerator", [["water","dissolved_oxygen_mg_L"],["water","dissolved_oxygen_min_mg_L"],["water","dissolved_oxygen_min_high_demand_mg_L"],["water","hours_below_fish_do_floor"],["equipment","pump_on_hours"],["equipment","aerator_on_hours"],["equipment","pump_kwh"],["equipment","aerator_kwh"]]],
@@ -272,6 +272,33 @@ function probsHtml() {
     ${p.held_back.length ? `<div class="mute">Held back: ${p.held_back.map(h => `${esc(h.text)} (would undo the fix for #${problems.find(q => q.rule_id === h.conflicts_with)?.priority ?? "?"})`).join("; ")}</div>` : ""}
     <details><summary class="mute">All countermeasures (${p.countermeasures.length})</summary><ul>${p.countermeasures.map(c => `<li><b>${esc(c.term)}:</b> ${esc(c.text)} <span class="mute">(${esc(c.basis)})</span></li>`).join("")}</ul></details></div>`).join("");
 }
+function guideHtml(id) {
+  let g; try { g = JSON.parse(pack.files["data/game/problem_guide_v0.json"] || "null"); } catch (e) { g = null; }
+  const list = (g?.problems || []).filter(p => p.station === id);
+  if (!list.length) return "";
+  const block = phase => list.filter(p => p.phase === phase).map(p => `<details><summary>${esc(p.title)}</summary><div class="mute">Signs: ${esc(p.signs)} Causes: ${esc(p.causes)}</div><ul>${p.countermeasures.map(c => `<li><b>${esc(c.term)}</b> (${esc(g.terms[c.term] || "")}): ${esc(c.text)} <span class="mute">(${esc(c.basis)})</span></li>`).join("")}</ul></details>`).join("");
+  return `<h3>Common problems: ${esc(g.areas[list[0].area] || "")}</h3><p class="mute">${esc(g.label)}</p><h3>At setup</h3>${block("setup") || '<p class="mute">None listed.</p>'}<h3>During operation</h3>${block("operation") || '<p class="mute">None listed.</p>'}`;
+}
+function feedHtml() {
+  const s = reading("fish", "feeding_status");
+  if (!s || s.status !== "modelled") return "";
+  return `<p>Feeding plan: <b>${fmtVal(reading("fish", "feed_plan_kg_per_day").value)} kg</b> a day in ${fmtVal(reading("fish", "meals_per_day").value)} meals at ${esc(reading("fish", "meal_times").value)}; pellet ${esc(reading("fish", "pellet_size").value || "not sourced")}. Remove feed left after 30 minutes.</p><p class="mute">${esc(s.basis)}</p>`;
+}
+function condHtml() {
+  const c = day?.nursery_conditions;
+  if (!c) return "";
+  const t = c.targets, r = (x, u) => x ? `${num(x.low, 1)} to ${num(x.high, 1)}${u}` : "gap";
+  const CHK = {in_range: "inside the germination range", too_warm: "warmer than the germination range", too_cool: "cooler than the germination range"};
+  return `<h3>Nursery conditions</h3><table>
+    <tr><td>Germination temperature</td><td>${r(t.germination_temp_c, " C")}</td></tr>
+    <tr><td>Germination humidity</td><td>${r(t.germination_rh_pct, " %")}</td></tr>
+    <tr><td>Seedling air, day / night</td><td>${r(t.seedling_air_temp_c?.day, " C")} / ${r(t.seedling_air_temp_c?.night, " C")}</td></tr>
+    <tr><td>Light (DLI, mol/m2/d)</td><td>${r(t.light?.dli_mol_m2_d, "")}${t.light?.photoperiod_h_min ? `, at least ${num(t.light.photoperiod_h_min, 0)} h` : ""}</td></tr>
+    <tr><td>Media</td><td>${esc(t.media?.text || "gap")}</td></tr>
+    <tr><td>pH</td><td>${r(t.ph, "")}</td></tr>
+    <tr><td>Watering</td><td>${esc(c.common.watering.germination)}; then ${esc(c.common.watering.after_emergence)}</td></tr></table>
+    ${c.germination_air_check ? `<p>Site air today ${num(c.air_temperature_c, 1)} C: ${esc(CHK[c.germination_air_check])}.</p>` : ""}<p class="mute">${esc(c.note)}</p>`;
+}
 function nurseryHtml() {
   const n = day?.nursery;
   if (!n) return `<p class="mute">No nursery data for this crop.</p>`;
@@ -290,11 +317,13 @@ function renderPanel() {
   $("panel").innerHTML = `<h2>${esc(title)} · day ${day.day}</h2>
     <table>${rows.map(([l, k]) => { const x = reading(l, k); return `<tr><td><span class="dot st-${esc(x?.status)}" title="${esc(x?.status)}: ${esc(x?.basis)}"></span>${esc(k)}</td><td class="n">${x ? fmtVal(x.value) : "n/a"} ${x && x.value != null && !(typeof x.value === "object" && !Object.keys(x.value).length) ? esc(x.unit || "") : ""}</td></tr>`; }).join("")}</table>
     ${sp ? spark(sp[0], sp[1]) : ""}
-    ${tab === "nursery" ? nurseryHtml() : ""}
+    ${tab === "nursery" ? nurseryHtml() + condHtml() : ""}
+    ${tab === "fish_tank" ? feedHtml() : ""}
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
       <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
     ${tab === "motors" ? motorsHtml() : ""}
-    ${actionsHtml(tab)}`;
+    ${actionsHtml(tab)}
+    ${guideHtml(tab)}`;
 }
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; renderPanel(); } });
 $("panel").addEventListener("click", e => {

@@ -1,0 +1,260 @@
+{
+  "version": "0.1",
+  "status": "candidate_pending_user_review",
+  "approval_batch": "batch_039",
+  "description": "Seedling nursery growing conditions per crop (candidate, Approval Batch 039): germination and seedling temperature, humidity, light, media, watering and feed strength, EC and pH. Used by the farm game nursery station and the Seedling Nursery Guide. Every value points to a truth. Ranges keep each source's context; they are targets from published practice, not a tested optimum for aquaponics.",
+  "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
+  "added_date_local": "2026-12-05",
+  "range_convention": "{low, high} are the ends of the values the sources give.",
+  "common": {
+    "watering": {
+      "germination": "plain water, keep media evenly moist",
+      "after_emergence": "dilute nutrient solution, about half of the production feed, until roots mature; then raise it to the production feed",
+      "fact_ids": [
+        "NCD_0001",
+        "NCD_0002"
+      ]
+    },
+    "humidity_dome": {
+      "rule": "cover the tray to keep humidity high until the seeds germinate, then remove the cover (about 2 days for lettuce)",
+      "fact_ids": [
+        "NCD_0001",
+        "NCD_0003",
+        "NUR_0005"
+      ]
+    },
+    "damping_off_risk": {
+      "rule": "risk rises with wet media, overhead misting, medium below 20 C before germination, above 25 C after emergence, and crowded trays",
+      "medium_temp_c_bottom_heat": {
+        "low": 22.0,
+        "high": 24.0
+      },
+      "fact_ids": [
+        "NCD_0008"
+      ]
+    },
+    "air_movement": {
+      "rule": "moving air gives thicker stems and stockier seedlings",
+      "fact_ids": [
+        "NCD_0001"
+      ]
+    }
+  },
+  "crops": {
+    "lettuce": {
+      "germination_temp_c": {
+        "low": 13.0,
+        "high": 24.0,
+        "fact_ids": [
+          "NUR_0006",
+          "NUR_0005",
+          "NCD_0002",
+          "NCD_0003",
+          "NUR_0001"
+        ],
+        "note": "FAO 13-21 C; Kentucky 20 C; CAFRE stable ~20 C; Rutgers constant 24 C; Ball 18-21 C medium"
+      },
+      "germination_rh_pct": {
+        "low": 88.0,
+        "high": 95.0,
+        "fact_ids": [
+          "NUR_0005",
+          "NCD_0002"
+        ]
+      },
+      "seedling_air_temp_c": {
+        "day": {
+          "low": 24.0,
+          "high": 24.0
+        },
+        "night": {
+          "low": 16.0,
+          "high": 19.0
+        },
+        "fact_ids": [
+          "NUR_0004",
+          "NCD_0001"
+        ]
+      },
+      "light": {
+        "dli_mol_m2_d": {
+          "low": 12.0,
+          "high": 22.0
+        },
+        "photoperiod_h_min": 14.0,
+        "fact_ids": [
+          "NCD_0001",
+          "NUR_0004"
+        ],
+        "note": "Cornell: at half of DLI 22, seedlings take about 22 days instead of 11"
+      },
+      "media": {
+        "text": "1-inch plugs of rockwool, oasis, coco or peat; peat-vermiculite plug trays",
+        "fact_ids": [
+          "NUR_0004",
+          "NUR_0005",
+          "NCD_0003"
+        ]
+      },
+      "production_ec_ms_cm": {
+        "low": 0.8,
+        "high": 1.4,
+        "fact_ids": [
+          "NCD_0001",
+          "NCD_0003"
+        ]
+      },
+      "ph": {
+        "low": 5.6,
+        "high": 6.2,
+        "fact_ids": [
+          "NCD_0001",
+          "NCD_0003"
+        ]
+      }
+    },
+    "basil": {
+      "germination_temp_c": {
+        "low": 18.0,
+        "high": 25.0,
+        "fact_ids": [
+          "NUR_0001",
+          "NUR_0006"
+        ],
+        "note": "Ball 18-21 C medium; FAO 20-25 C"
+      },
+      "germination_rh_pct": {
+        "low": 95.0,
+        "high": 95.0,
+        "fact_ids": [
+          "NCD_0002"
+        ],
+        "note": "general value for leafy salads and herbs"
+      },
+      "seedling_air_temp_c": {
+        "day": {
+          "low": 23.0,
+          "high": 24.0
+        },
+        "night": {
+          "low": 16.0,
+          "high": 18.0
+        },
+        "fact_ids": [
+          "NCD_0004",
+          "NCD_0007",
+          "NCD_0001"
+        ]
+      },
+      "light": {
+        "dli_mol_m2_d": {
+          "low": 12.0,
+          "high": 35.0
+        },
+        "photoperiod_h_min": 14.0,
+        "fact_ids": [
+          "NCD_0001",
+          "NCD_0004"
+        ],
+        "note": "Walters and Lopez: seedlings at DLI 35 (16 h) gave 80 % more fresh mass at harvest than at DLI 6"
+      },
+      "media": {
+        "text": "plug trays; bigger cells (more root volume) gave bigger plants",
+        "fact_ids": [
+          "NUR_0007",
+          "NUR_0009"
+        ]
+      },
+      "production_ec_ms_cm": {
+        "low": 1.0,
+        "high": 1.56,
+        "fact_ids": [
+          "NCD_0001",
+          "NCD_0004"
+        ]
+      },
+      "ph": {
+        "low": 5.8,
+        "high": 6.2,
+        "fact_ids": [
+          "NCD_0001",
+          "NCD_0004"
+        ]
+      }
+    },
+    "coriander": {
+      "germination_temp_c": {
+        "low": 18.0,
+        "high": 21.0,
+        "fact_ids": [
+          "NCD_0006",
+          "NUR_0001"
+        ]
+      },
+      "germination_rh_pct": {
+        "low": 60.0,
+        "high": 95.0,
+        "fact_ids": [
+          "NCD_0005",
+          "NCD_0002"
+        ],
+        "note": "plant factory 60-80 % (NCD_0005); general germination value 95 % (NCD_0002)"
+      },
+      "seedling_air_temp_c": {
+        "day": {
+          "low": 20.0,
+          "high": 25.0
+        },
+        "night": {
+          "low": 22.0,
+          "high": 22.0
+        },
+        "fact_ids": [
+          "NCD_0005",
+          "NCD_0007"
+        ],
+        "note": "night value from one plant-factory method"
+      },
+      "light": {
+        "dli_mol_m2_d": {
+          "low": 8.6,
+          "high": 10.0
+        },
+        "photoperiod_h_min": null,
+        "fact_ids": [
+          "NCD_0005",
+          "NCD_0007"
+        ],
+        "note": "16 h in the plant factory; days of 12 h or less delay flowering"
+      },
+      "media": {
+        "text": "sponge cubes; or sow direct, because the tap root does not transplant well",
+        "fact_ids": [
+          "NCD_0005",
+          "NCD_0006",
+          "NUR_0001"
+        ]
+      },
+      "seedling_ec_ms_cm": {
+        "low": 0.6,
+        "high": 0.6,
+        "from_day": 10,
+        "fact_ids": [
+          "NCD_0005"
+        ]
+      },
+      "ph": {
+        "low": 6.0,
+        "high": 6.0,
+        "fact_ids": [
+          "NCD_0005"
+        ]
+      }
+    }
+  },
+  "gaps": [
+    "Seedling EC for lettuce and basil: sources give only the production EC and 'about half'.",
+    "Coriander light: one plant-factory method and one greenhouse trial.",
+    "No aquaponic-specific nursery trial: all values come from hydroponic or greenhouse propagation."
+  ]
+}

@@ -4,6 +4,25 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-05: Feeding plan against the scenario ration (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce
+
+New candidate feeding plan `src/feeding_schedule.py` ([[Project/Approvals/Approval Batch 039|Approval Batch 039]]). Tilapia ration = SRAC 282 size-table midpoint, capped at the growth model's intake capacity. Answer note: [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]].
+
+- **UVI check: no change.** UVI 79 g for 168 days ends at 786 g at 28 °C and 793 g with UVI seasons, with the plan and with the size table alike (difference under 0.1 %; published 814 g). The plan cuts the ration only when appetite is lower than the table.
+- **The game starts underfeed the fish against the plan.** Farm game, 100 tilapia of 80 g, 60 days, coupled units, Karnataka and Netherlands sites give the same numbers:
+
+| Start, feed | Feed in 60 days | Fish weight day 60 | Nitrate day 60 | Harvest in 60 days | Free NH3 day 60 |
+|---|---:|---:|---:|---:|---:|
+| Basil, Normal (1 % body weight) | 5.6 kg | 109 g | 10.8 mg/L | 24.6 kg | 0.002 mg/L |
+| Basil, Plan (2.25 % at 80 g) | 16.5 kg | 180 g | 18.5 mg/L | 28.2 kg | 0.006 mg/L |
+| Lettuce, Normal | 5.6 kg | 110 g | 9.7 mg/L | 54.7 kg | 0.001 mg/L |
+| Lettuce, Plan | 16.6 kg | 181 g | 18.5 mg/L | 63.4 kg | 0.005 mg/L |
+
+- Plan feeding gives about 3 times more feed, about 65 % more fish weight and about 15 % more plant harvest in 60 days. No new problem card fires, and the "plants short of nitrate" card stays on in all runs.
+- Limits: the motor model spreads oxygen use evenly over the day (no peak after meals), and the pump and aerator are sized on the first day's feed. Feed cost rises with the feed; cost per kg was not rerun.
+
 ## 2026-12-04: Fish life stages and tank moves (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #species/tilapia #species/common_carp

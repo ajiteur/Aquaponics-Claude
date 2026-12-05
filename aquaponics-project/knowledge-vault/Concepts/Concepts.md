@@ -8,7 +8,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
 - [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (17 truths)
-- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (18 truths)
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (19 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (10 truths)
@@ -24,7 +24,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
-- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (15 truths)
+- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (20 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (12 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (5 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
@@ -32,9 +32,9 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (20 truths)
-- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (16 truths)
-- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (19 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (33 truths)
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (17 truths)
+- [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (21 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (17 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (13 truths)
 - [[Concepts/Farm Routines and Records|Farm Routines and Records]] (11 truths)
@@ -44,9 +44,9 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (11 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (11 truths)
 - [[Concepts/Planting Density|Planting Density]] (14 truths)
-- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (9 truths)
-- [[Concepts/Daylight and DLI|Daylight and DLI]] (6 truths)
-- [[Concepts/Supplemental Lighting|Supplemental Lighting]] (3 truths)
+- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (17 truths)
+- [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
+- [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (3 truths)
 
 ## [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
@@ -66,8 +66,8 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
-- [[Concepts/System Sizing Ratios|System Sizing Ratios]] (5 truths)
-- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (9 truths)
+- [[Concepts/System Sizing Ratios|System Sizing Ratios]] (6 truths)
+- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (14 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
@@ -76,7 +76,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Concepts/Aquaponics Principles|Aquaponics Principles]] (7 truths)
+- [[Concepts/Aquaponics Principles|Aquaponics Principles]] (9 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (26 truths)
 - [[Concepts/Water Use per kg|Water Use per kg]] (26 truths)
 

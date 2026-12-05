@@ -1,0 +1,443 @@
+{
+  "description": "Atomic facts for common setup and operating problems (fish and feeding, pumps and aerators) and their remedies, added 2026-12-05 (Approval Batch 039, candidates). Guide: data/game/problem_guide_v0.json. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "PRB_0001",
+      "statement": "FAO TP 589 troubleshooting table: when the pump stops because the power is off, oxygen drops; options are a DC backup system where mains power is unreliable, pouring sump water into the fish tank by hand every 1-2 hours until power returns, or an elevated 200-litre container that slowly releases water to make bubbles. When the pump stops with the power on, it is broken, faulty or clogged: 'Check and clear any obstructions on pre-filter or in pipes', and swap a faulty pump quickly.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Troubleshooting for common problems in aquaponic systems', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/troubleshooting-for-common-problems-in-aquaponic-systems/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "FAO manual; power or pump loss as the main failure is corroborated by Oklahoma State extension and grower reports (equipment inventory research notes, PRB_0007).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "osu_media_bed_maintenance",
+            "ecofilms_battery_backup"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "PRB_0002",
+      "statement": "FAO TP 589 troubleshooting table: fish gasping at the surface means oxygen is too low; check power, the pump, the bell siphon and the air pumps, cover tanks to limit temperature rise, and add aeration. Low dissolved oxygen, including from accidental leaks, is called 'the number one killer in aquaponic units'. Fish not eating: possible causes are low oxygen, high ammonia or nitrite, abnormal pH or disease; test ammonia, pH, nitrite and nitrate, then find and fix the stressor. Pooled water or a low water level means a leak: repair it, use a standpipe so the fish tank cannot drain, and top up.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Troubleshooting for common problems in aquaponic systems', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/troubleshooting-for-common-problems-in-aquaponic-systems/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "FAO manual; the appetite-as-warning sign agrees with NCRAC 114 (FEED_0002) and FAO's own fish management section (FEED_0005).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "ncrac_114_riche_garling_2003"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-feeding-ration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "PRB_0003",
+      "statement": "FAO TP 589 (essential components): 'Submersible water pumps will break if they are run without water; never run a pump dry'; without water movement 'fish can suffer and die within a few hours'; with the pump in the fish tank, lift it off the bottom 'so that the tank can never be pumped dry' and use a standpipe to keep a minimum level; the recommended layout puts the pump in a sump of one-fourth to one-third of the fish tank volume, so leaks do not drain the fish tank; place the pump where it can be reached, and clean its internal filter every 2-3 weeks; 'up to 5 percent of the total flow rate can be lost at each pipe connection'; 'A 30 mm pipe has twice the flow of a 20 mm pipe'; use at least two air stones, clean them with chlorine solution and then mild acid, and replace them 'when the flow of bubbles is inconsistent'; 'a combination AC/DC air pump' keeps air running in a power cut; a venturi can back up the air pump.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Essential components of an aquaponic unit', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "FAO manual design guidance; dry-running and power-loss risks are corroborated by SRAC 282 (PRB_0006) and grower reports (PRB_0007). The flow-loss figures are rules of thumb.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "srac_282_tank_culture_tilapia_2009",
+            "ecofilms_battery_backup"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "components-design"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "system-sizing"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          },
+          {
+            "reason": "imprecision",
+            "note": "rules of thumb"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "PRB_0004",
+      "statement": "FAO TP 589 (new aquaponic systems and initial management): before stocking, check that the water pump, air pump and heaters work and fix leaks; 'cycle the water for at least two days in order to let any chlorine dissipate'; after 2-3 days with no problems start cycling, 'Normally, this is a 3-6 week process'; test ammonia, nitrite and nitrate every 3-5 days; change water if ammonia exceeds 4 mg/litre; cycling is complete 'when nitrate levels begin to rise and ammonia and nitrite levels fall close to zero'. From the fish management section: wait to stock 'until the initial cycling process is totally completed' (or stock fewer fish), 'match the temperature and pH, and always acclimatize the fish slowly', check fingerlings from a hatchery for disease, and keep small fish apart because 'adult tilapia, catfish and trout will predate their smaller siblings'.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'New aquaponic systems and initial management; Management practices for fish', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/new-aquaponic-systems-and-initial-management/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "FAO manual start-up procedure; the stock-after-cycling rule agrees with the SRAC 282 advice to isolate new cohorts (PRB_0006).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "nitrogen-cycle",
+          "system-basics"
+        ],
+        "concepts": [
+          "nitrification",
+          "aquaponics-principles"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "PRB_0005",
+      "statement": "FAO TP 589 routine management, daily: 'Check that the water and air pumps are working well, and clean their inlets from obstructions'; check water flow, water level, leaks and temperature; 'Feed the fish (2-3 times a day if possible)'; remove dead fish; 'Remove solids from the clarifier and rinse any filters'. Weekly: test pH, ammonia, nitrite and nitrate 'before feeding the fish'; 'Check that plant roots are not obstructing any pipes or water flow'. Monthly: clean the biofilter, clarifier and all filters; weigh a sample of fish and check for disease.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Routine management practices', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/routine-management-practices/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "FAO manual routine list; agrees with the Oklahoma State maintenance list in the equipment inventory notes.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "osu_media_bed_maintenance"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics",
+          "components-design"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "aquaponics-principles"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "PRB_0006",
+      "statement": "SRAC 282: the high densities needed for profit 'create a vulnerability to disaster if power outages or equipment failure occur'; a system relying on pumping, aeration or oxygenation 'is at risk of mechanical or electrical failure and major fish mortality'; 'Automated alarms, oxygen storage, backup generators and quick response can be critical in saving a crop of fish'; confinement can 'increase the risk of disease outbreaks, especially when water quality deteriorates'; 'Newly introduced cohorts of fry or fingerlings can be isolated from other populations'.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tank culture"
+      },
+      "qualifiers": {
+        "system_type": "tank culture"
+      },
+      "source_metadata": {
+        "source_id": "srac_282_tank_culture_tilapia_2009",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "DeLong DP, Losordo TM, Rakocy JE (2009). Tank Culture of Tilapia. SRAC Publication No. 282, read from the copy at https://blogs.ifas.ufl.edu/santarosaco/files/2013/06/Tilapia-Tank-Culture-SRAC.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "SRAC extension fact sheet (copy hosted by UF/IFAS); already a source in canon (FISH and FST truths).",
+        "confidence_reason": "Tier 1 extension; agrees with FAO TP 589 on power-loss risk (PRB_0001, PRB_0003).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_282_tank_culture_tilapia_2009",
+            "fao_tp589_somerville_2014_farmhub"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "no failure rates or response times given"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "PRB_0007",
+      "statement": "Grower and extension reports collected in the equipment inventory research (read 2026-11-25): Oklahoma State extension lists power or pump failure as making dissolved oxygen fall, and leaks as draining the water, 'stressing and killing the fish and plants'; an Australian grower blog recounts a main pump unplugged by a child ('the fish were all dead by the next morning') and an aerator unplugged for a power tool and forgotten, a pump that failed because its filter screen was never cleaned, and a 12 V car-battery backup that lasted only about 2 h, with the warnings that batteries self-discharge and an untested backup may be flat.",
+      "domain": "operations",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics, grower reports"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "osu_media_bed_maintenance",
+        "source_type": "extension_fact_sheet_and_grower_reports",
+        "source_tier": "tier_2",
+        "citation": "Oklahoma State University Extension, Nitrification and maintenance in media bed aquaponics, https://extension.okstate.edu/fact-sheets/nitrification-and-maintenance-in-media-bed-aquaponics.html; ecofilms.com.au, Battery backup in aquaponics, https://www.ecofilms.com.au/?p=3803 and Aquaponics when growbeds get old, https://www.ecofilms.com.au/aquaponics-when-growbeds-get-old-sht-happens/ (as summarised in data/sources/research_reports/notes/Equipment inventory/research-notes/grower_alternatives_failures.md)"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Tier 2 extension plus Tier 3 single-site grower anecdotes, read in an earlier thread.",
+        "confidence_reason": "The failure mode is corroborated (OSU, FAO TP 589, SRAC 282); the anecdotes and the 2 h battery runtime are single-source.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "osu_media_bed_maintenance",
+            "ecofilms_battery_backup",
+            "fao_tp589_somerville_2014_farmhub"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "components-design"
+        ],
+        "concepts": [
+          "pumps-aeration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "anecdotes"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "description": "Atomic facts for the fish feeding schedule (how much, how often, when, and when to cut or stop feeding) for tilapia and common carp, added 2026-12-05 (Approval Batch 039, candidates). Model: data/knowledge/models/feeding_schedule_models.json. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "FEED_0001",
+      "statement": "NCRAC Fact Sheet 114: 'Fry should be fed as many as 8-10 times a day'; 'Fingerlings also grow fast and should be fed at least four times a day'; the fact sheet says the optimal interval between feedings is 4-5 hours, depending on the energy and composition of the diet.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "intensive recirculating tanks"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "fry and fingerlings",
+        "system_type": "recirculating aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "ncrac_114_riche_garling_2003",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Riche M, Garling D (2003). Feeding Tilapia in Intensive Recirculating Systems. North Central Regional Aquaculture Center Fact Sheet Series #114, https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/NCRAC-Fact-Sheet-Series-No.-114-Feeding-Tilapia-in-Intensive-Recirculating-Systems.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional aquaculture center extension fact sheet; values read from the PDF text.",
+        "confidence_reason": "Tier 1 extension guidance; the counts agree with FAO AFFRIS Table 28 (8 feeds for early fry, 4 for fry, 2 for juveniles, FST_0007) and FAO TP 589 (two or three meals for bigger fish, FEED_0005). It gives no count for fish above fingerling size.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ncrac_114_riche_garling_2003",
+            "fao_affris_tilapia_table_28",
+            "fao_tp589_somerville_2014_farmhub"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "counts are guidance, not a trial result"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0002",
+      "statement": "NCRAC Fact Sheet 114: 'Dissolved oxygen levels should be maintained above 5.0 ppm for best growth'; 'At dissolved oxygen levels between 3.0-5.0 ppm feeding should be reduced' and 'feeding should be stopped at dissolved oxygen levels below 3.0 ppm'; 'When ammonia concentrations remain elevated, or fish show signs of stress, feeding should be reduced or stopped'; 'Fish should be fed less when water temperature decreases.' The sheet gives no amount for the reduction.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "intensive recirculating tanks"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "recirculating aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "ncrac_114_riche_garling_2003",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Riche M, Garling D (2003). Feeding Tilapia in Intensive Recirculating Systems. North Central Regional Aquaculture Center Fact Sheet Series #114, https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/NCRAC-Fact-Sheet-Series-No.-114-Feeding-Tilapia-in-Intensive-Recirculating-Systems.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional aquaculture center extension fact sheet; values read from the PDF text.",
+        "confidence_reason": "Tier 1 extension rule; agrees in direction with the measured intake response to DO (Tran-Duy 2012, growth_feed_model.oxygen_response) and with SRAC 282 operating DO 5.0-7.5 mg/L (OWQ_0001). The 3 mg/L stop point is a rule of thumb, not a measured threshold.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ncrac_114_riche_garling_2003",
+            "tran_duy_2012_aquac_res",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "the reduction between 3 and 5 ppm has no amount"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0003",
+      "statement": "NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia): 0-3 g #00 or #0, 3-10 g #1, 10-25 g #2, 25-40 g #3, 40-100 g 3/32 inch, over 100 g 1/8 inch; 'Fish larger than 40 grams should be fed pellets'; 'Daily feed rations should be adjusted weekly between the range of 5-30 grams, and once every two weeks beyond 30 grams.' Table 2 (NRC 1993, 28 C) gives daily feed as percent of body weight: 0-1 g 30-10, 1-5 g 10-6, 5-20 g 6-4, 20-100 g 4-3, over 100 g 3-1.5.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "intensive recirculating tanks"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "temperature_c": "28 (Table 2)",
+        "system_type": "recirculating aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "ncrac_114_riche_garling_2003",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Riche M, Garling D (2003). Feeding Tilapia in Intensive Recirculating Systems. North Central Regional Aquaculture Center Fact Sheet Series #114, https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/NCRAC-Fact-Sheet-Series-No.-114-Feeding-Tilapia-in-Intensive-Recirculating-Systems.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional aquaculture center extension fact sheet; values read from the PDF text.",
+        "confidence_reason": "Tier 1; the ration table matches FAO AFFRIS Table 28 (FST_0007) and is close to SRAC 282 Table 1 (in the tilapia profile). Pellet-size steps differ from SRAC 282 (FEED_0004): manufacturers use different size codes.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ncrac_114_riche_garling_2003",
+            "srac_282_tank_culture_tilapia_2009",
+            "fao_affris_tilapia_table_28"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "inconsistency",
+            "note": "pellet size codes differ between sources"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0004",
+      "statement": "SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured tilapia') pairs fish size with feed size: post-hatch to 0.5 g #00, #0 or #1 crumble; 0.5-5 g #2 crumble; 5-18 g #3 crumble; 18-75 g #4 crumble (1 mm); 75-150 g 1/8 inch (3 mm); 150 g to market 3/16 inch (5 mm). The text suggests 'feeding a daily ration over a period of 10 to 12 hours or longer', notes that 'Some researchers have reported that better feed conversion will result if tilapia are not fed continuously', and says that 'As feeding slows, feed application can be decreased or stopped to reduce the amount of uneaten feed.'",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tank culture"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "tank culture"
+      },
+      "source_metadata": {
+        "source_id": "srac_282_tank_culture_tilapia_2009",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "DeLong DP, Losordo TM, Rakocy JE (2009). Tank Culture of Tilapia. SRAC Publication No. 282, read from the copy at https://blogs.ifas.ufl.edu/santarosaco/files/2013/06/Tilapia-Tank-Culture-SRAC.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "SRAC extension fact sheet (copy hosted by UF/IFAS); already a source in canon (FISH and FST truths).",
+        "confidence_reason": "Tier 1; the feeding window agrees with FAO TP 589 morning and afternoon rations (FEED_0005) and the 4-5 h interval of NCRAC 114 (FEED_0001). Pellet steps differ from NCRAC 114 (FEED_0003).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_282_tank_culture_tilapia_2009",
+            "ncrac_114_riche_garling_2003",
+            "fao_tp589_somerville_2014_farmhub"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "window length is a suggestion with no trial data"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0005",
+      "statement": "FAO TP 589 (management practices for fish): 'Make sure to divide the feeding into morning and afternoon rations'; 'juvenile fish benefit from an additional lunch-time feeding'; 'Always remove any uneaten fish food after 30 minutes, and adjust the next feeding ration accordingly'; 'If there is no food left after 30 minutes, increase the ration; if there is a lot left, decrease the ration'; 'If their appetite declines, or if they stop feeding altogether, this is a major sign that something is wrong with the unit'; feeding should be adjusted 'or even' stopped 'during colder winter months'. The routine list says: 'Feed the fish (2-3 times a day if possible), remove uneaten feed and adjust feeding rates' and 'At each feeding, check the behaviour and appearance of the fish.'",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics",
+        "scale": "backyard to small commercial"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Management practices for fish; Routine management practices', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/management-practices-for-fish/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "Official FAO manual for small-scale aquaponics, the closest context to our units; read through a reproduction. Meal counts agree with NCRAC 114 and UVI (three meals a day, FISH_0007 context in the tilapia profile).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "ncrac_114_riche_garling_2003",
+            "rakocy_2004_tilapia_basil"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0006",
+      "statement": "FAO TP 589 (fish feed and nutrition): most cultured fish at grow-out eat '1-2 percent of their body weight per day'; 'fish eat all they need to eat in a 30 minute period. After this length of time, remove any food'; 'Feed should be stored in dark, dry, cool and secure conditions'; 'Warm wet fish feed can rot'; feed 'should not be stored for too long and should be purchased fresh and used immediately'; 'spoiled feed should never be fed to fish'.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014_farmhub",
+        "source_type": "official_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Fish feed and nutrition', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/7-fish-in-aquaponics/fish-feed-and-nutrition/"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "confidence_reason": "Official FAO manual; the 1-2 percent agrees with SRAC 282 for market-size fish ('usually 1.0 to 1.5 percent of the biomass'). No shelf life in days is given.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014_farmhub",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read through a reproduction, not the FAO PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0007",
+      "statement": "Shoko et al. (2014) measured diurnal water quality in Nile tilapia earthen ponds (monoculture and polyculture with African catfish): dissolved oxygen was lowest around midnight and before dawn, at levels the authors call dangerous for the fish; the fish were fed twice a day, 'in the morning between 0900 and 1000 hours and evening between 1500 and 1600 hours', at 5 percent of body weight.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "earthen ponds"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "earthen pond"
+      },
+      "source_metadata": {
+        "source_id": "shoko_2014_int_aquat_res_6_56",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Shoko AP, Limbu SM, Mrosso HDJ, Mgaya YD (2014). A comparison of diurnal dynamics of water quality parameters in Nile tilapia monoculture and polyculture with African sharp tooth catfish in earthen ponds. International Aquatic Research 6:56, doi 10.1007/s40071-014-0056-8"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed field study; read from the publisher abstract page and methods summary.",
+        "confidence_reason": "Measured diel DO pattern in ponds; agrees with the motor model's night DO dip (motor_control_v0) and with the FAO TP 589 morning-afternoon feeding pattern. Pond, not tank: indirect for aquaponics.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "shoko_2014_int_aquat_res_6_56",
+            "fao_tp589_somerville_2014_farmhub"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "ponds, not tanks"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0008",
+      "statement": "An FAO feeding-tables appendix gives an 'Experimental Feeding Guide For Carp' (A. Coche, pers. comm.) as percent of body weight per day by fish weight (g) and water temperature: below 17 C: 6, 5, 4, 3, 2, 1.5; 17-20 C: 7, 6, 5, 4, 3, 2; 20-23 C: 9, 7, 6, 5, 4, 3; 23-26 C: 12, 10, 8, 6, 5, 4; above 26 C: 19, 12, 11, 8, 6, 5, for weight classes read as '>5' (taken as under 5 g), 5-20, 20-50, 50-100, 100-300 and 300-1,000 g. The table also lists pellet sizes of 1.5 to 5 mm.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "carp culture, context not stated"
+      },
+      "qualifiers": {
+        "species": "common_carp"
+      },
+      "source_metadata": {
+        "source_id": "fao_s4314e_feeding_tables_carp_t12",
+        "source_type": "official_reference_table",
+        "source_tier": "tier_1",
+        "citation": "FAO, document S4314E, appendix of feeding tables, Common carp Table 12 'Experimental Feeding Guide For Carp' (source A. Coche, pers. comm.), https://www.fao.org/3/s4314e/s4314e0s.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO document, but the table's own source is a personal communication marked 'experimental'; the first weight class label is read as a typo for under 5 g.",
+        "confidence_reason": "Single table; it conflicts with a carp RAS trial at 23 C where 3 percent beat 3.9-6 percent (FEED_0010) while the table gives 8-10 percent at that size and temperature. Used as an upper bound of appetite, not as an offered ration.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "fao_s4314e_feeding_tables_carp_t12",
+            "cordeli_2021_sci_papers_animal_sci_64_2"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "personal communication, marked experimental"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "conflicts with a RAS ration trial"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0009",
+      "statement": "FAO AFFRIS common carp profile: 'Common carp is active in feeding when the water temperature is over 18-20 oC'; the optimum temperature of growing is between 20 and 25 C; feeding becomes less intensive at about 15-16 C; 'Feeding practically stops if the water temperature sinks under about 8 oC'; under about 5 C carp hibernate.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pond culture"
+      },
+      "qualifiers": {
+        "species": "common_carp"
+      },
+      "source_metadata": {
+        "source_id": "fao_affris_common_carp_feeding_habits",
+        "source_type": "official_species_profile",
+        "source_tier": "tier_1",
+        "citation": "FAO Aquaculture Feed and Fertilizer Resources Information System, Common carp: natural food and feeding habits, https://fao.org/fishery/affris/species-profiles/common-carp/natural-food-and-feeding-habits/en"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO species profile, quoted.",
+        "confidence_reason": "Official profile; the optimum agrees with FAO CASIP 23-30 C best growth (CARP_0001) in direction. Pond-based context.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_affris_common_carp_feeding_habits",
+            "fao_casip_common_carp"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond culture"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0010",
+      "statement": "Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a pilot RAS (0.132 m3 units, about 23.3 C) at 3, 3.9, 4.9 and 6 percent of body weight per day in three meals (09:00, 14:00 and 18:00). The 3 percent group grew best (final 21.4 g, FCR 1.05, SGR 2.05 percent a day) against 18.7-18.9 g and FCR 1.83-2.82 for the higher rations; the authors conclude 'the optimum feeding rate for Cyprinus carpio (with the individual weight ranging from 11 g to 21 g)' 'was around 3% BW day-1'.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pilot recirculating aquaculture"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "23.3",
+        "life_stage": "juvenile 11-21 g",
+        "system_type": "recirculating aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "cordeli_2021_sci_papers_animal_sci_64_2",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Cordeli (Savescu) AN, Oprea L, Cretu M, Mocanu M (2021). Effects of feeding level on growth performance and body composition of common carp (Cyprinus carpio) in recirculating aquaculture systems rearing. Scientific Papers, Series D, Animal Science LXIV(2), https://www.animalsciencejournal.usamv.ro/pdf/2021/issue_2/Art60.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed university journal; small pilot RAS, one size class, 720 fish in triplicate.",
+        "confidence_reason": "One trial at one size and temperature; conflicts with the FAO experimental guide (FEED_0008). Hama Amin et al. 2018 fed 4 percent at about 23 g (FEED_0011), between the two.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "cordeli_2021_sci_papers_animal_sci_64_2",
+            "fao_s4314e_feeding_tables_carp_t12"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "feed-conversion"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one size class, one temperature"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0011",
+      "statement": "Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at 4 percent of body weight per day in one, two or three meals: three meals a day gave the highest final weight, specific growth rate and survival, and the best FCR (not significantly different from two meals).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "tanks (details not in abstract)"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "fingerling about 23 g"
+      },
+      "source_metadata": {
+        "source_id": "hama_amin_2018_iraqi_j_vet_sci_32_1",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Hama Amin SA, Abdulrahman NM, Ahmed VM, Ibrahim PB, Ismail RR, Ahmed MB, HamaGareeb NM (2018). Effects of feeding frequency on common carp (Cyprinus carpio L.) growth rate. Iraqi Journal of Veterinary Sciences 32(1):1-4 (abstract read via FAO AGRIS record 675add650ce2cede71d3854c)"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed regional journal; abstract only.",
+        "confidence_reason": "Abstract only, one size class; agrees with the three-meal schedule used by Cordeli et al. 2021 (FEED_0010).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "hama_amin_2018_iraqi_j_vet_sci_32_1",
+            "cordeli_2021_sci_papers_animal_sci_64_2"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "abstract only, one size class"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0012",
+      "statement": "A Washington State University veterinary extension page on fish transport says 'Feed should be withheld at least one day prior to moving', and longer if possible, to reduce ammonia build-up during hauling; it notes that many species and life stages tolerate much longer periods without feed.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "fish transport"
+      },
+      "qualifiers": {
+        "system_type": "fish transport"
+      },
+      "source_metadata": {
+        "source_id": "wsu_vetextension_fish_transport",
+        "source_type": "extension_web_page",
+        "source_tier": "tier_2",
+        "citation": "Washington State University Veterinary Medicine Extension, Fish transport: basic considerations, https://vetextension.wsu.edu/?p=5943 (no author or date on the page)"
+      },
+      "review_metadata": {
+        "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
+        "read_date_local": "2026-12-05",
+        "source_gate": "conditional",
+        "source_gate_reason": "University extension page without author or date.",
+        "confidence_reason": "Standard handling practice; agrees with the SRAC 282 practice of withholding feed before harvest (FFP_0007, fish farm practice thread, Batch 040).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "wsu_vetextension_fish_transport",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (feeding, nursery and problems thread), 2026-12-05"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "a minimum, not a tested duration"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 039)"
+      },
+      "added_date_local": "2026-12-05",
+      "approval_batch": "batch_039"
+    }
+  ]
+}

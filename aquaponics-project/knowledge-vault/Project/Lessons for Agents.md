@@ -24,6 +24,13 @@ Each lesson has four lines:
 - **Fix:** read `nfdb.gov.in` and `vikaspedia.in` pages through the user's built-in browser pane, as for the NFDB price PDFs. Do not report a page as empty when only its metadata came back.
 - **Check:** the source entry in the research report names the method used to read it.
 
+## 2026-12-05: Edit hand-formatted JSON as text, not with json.dumps
+
+- **What happened:** a script loaded `data/game/farm_game_v0.json`, added one option and one card, and wrote the file back with `json.dumps`. The diff showed 465 changed lines for an 11-line change.
+- **Why:** the file is formatted by hand (one item per line). `json.dumps` rewrites every line in its own layout.
+- **Fix:** for a hand-formatted JSON file, insert the new text with a string replace at a unique anchor. Then load the file with `json.loads` to check that it still parses.
+- **Check:** `git diff --stat` shows only the lines you meant to add.
+
 ## 2026-12-04: Drive the farm game test through its buttons
 
 - **What happened:** a Playwright check of the farm game set `tab` and `pending` with `page.evaluate`. Nothing changed, and then `pending` was "not defined".
