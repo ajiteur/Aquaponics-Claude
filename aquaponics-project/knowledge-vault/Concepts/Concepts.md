@@ -7,7 +7,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
-- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (17 truths)
+- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (21 truths)
 - [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (19 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
@@ -24,10 +24,10 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
-- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (20 truths)
+- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (21 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (12 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (5 truths)
-- [[Concepts/Water Temperature Limits|Water Temperature Limits]] (16 truths)
+- [[Concepts/Water Temperature Limits|Water Temperature Limits]] (19 truths)
 - [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (11 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
@@ -37,7 +37,8 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (21 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (17 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (13 truths)
-- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (11 truths)
+- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (12 truths)
+- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (14 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 

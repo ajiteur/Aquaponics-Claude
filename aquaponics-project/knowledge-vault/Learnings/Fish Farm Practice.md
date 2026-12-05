@@ -42,7 +42,7 @@ Proposal only. Each item needs Ajit's approval before it is built.
 | # | Practice | Where it goes | Status in the repo |
 |---|---|---|---|
 | 1 | Sample every 2-4 weeks: the game shows the "true" average weight only after a sample action; between samples the player sees the last sampled weight | New game action `sample_fish` (fish tank station); `src/game_step.py` | New |
-| 2 | Daily dead-fish count and a mortality record | `src/farm_day_snapshot.py` has `mortality_count` as a placeholder ("mortality not modelled") | Gap: no sourced daily mortality rate yet (see Gaps) |
+| 2 | Daily dead-fish count and a mortality record | Modelled since 2026-12-05 when the scenario has a `fish_mortality` block: `count`, `mortality_count` and `deaths_today` in the snapshot | Candidate rates in [[Learnings/Fish Deaths\|Fish Deaths]] (Batch 043) |
 | 3 | Water test cadence by scale (daily for commercial, weekly for small) | Game: test action reveals readings; a missed test hides a problem card until it is serious | New |
 | 4 | Staggered cohorts with a fixed harvest rhythm (UVI: 4 tanks, every 6 weeks) | `src/fish_stages.py` (stages and moves exist); add a cohort schedule | Extends Batch 036 |
 | 5 | Purge 3-5 days before harvest | Harvest step in the fish stage model; game harvest action | New; feeding thread cites FFP_0007 |

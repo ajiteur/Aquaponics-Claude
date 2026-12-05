@@ -50,6 +50,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 039|Approval Batch 039]]: approved as recommended by Ajit on 2026-12-05, fish feeding schedule (FEED_0001-0012), nursery growing conditions (NCD_0001-0008), setup and operation problems (PRB_0001-0007); ticket UQ-025
 - [[Project/Approvals/Approval Batch 040|Approval Batch 040]]: approved as recommended by Ajit on 2026-12-05, fish farm practice: sampling, routines, water tests, records, purge, staggered harvest, quarantine (FFP_0001-0011)
 - [[Project/Approvals/Approval Batch 041|Approval Batch 041]]: approved as recommended by Ajit on 2026-12-05, nitrogen balance over a year: fish feed against plant uptake, 1 % feed against the feeding plan, staggered tanks (NBAL_0001-0003)
+- [[Project/Approvals/Approval Batch 043|Approval Batch 043]]: open, fish deaths: survival per phase, lethal limits for ammonia, oxygen and temperature (FMORT_0001-0015)
 
 ## Related Notes
 
