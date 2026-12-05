@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "aces_anr2903_greenhouse_lettuce"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - concept/planting-density
@@ -24,8 +24,6 @@ tags:
 # NUR_0003
 
 > Alabama Extension (ANR-2903, greenhouse lettuce) states that seedlings in 1-inch cube media are ready to transplant when they 'are approximately 2 weeks old' and have '2 to 3 true leaves'; 'A typical 11- by 22-inch nursery flat can easily hold 288 seedlings'; and an 'average 30-day crop cycle from transplant to harvest.' 288 seedlings on an 11 x 22 in (0.156 m2) flat is about 1,845 seedlings per m2 of flat (our arithmetic).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 038 A3: accept NUR_0003
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -1,6 +1,6 @@
 # Approval Batch 037
 
-Status: open, awaiting Ajit. Opened 2026-12-04 in the thread "Add pump and aerator on-off control". Ajit approved step B (motors) on 2026-12-04, to run in parallel with fish stages (Batch 036) and the nursery (Batch 038). Rule used: approve a candidate model for scenario use only when every number in it comes from canon, an OWQ truth, the component catalog or the scenario. Results are scenario estimates, not validated.
+Status: approved as recommended by Ajit on 2026-12-05 ("Merged 119. Approve batches", project chat 01:56 Europe/Amsterdam), after he merged PR #119. See [[Project/Approvals/Approval Batches 036, 037 and 038 (one reply)|the one-reply note]]. Opened 2026-12-04 in the thread "Add pump and aerator on-off control". Ajit approved step B (motors) on 2026-12-04, to run in parallel with fish stages (Batch 036) and the nursery (Batch 038). Rule used: approve a candidate model for scenario use only when every number in it comes from canon, an OWQ truth, the component catalog or the scenario. Results are scenario estimates, not validated.
 
 This batch has no new truth and no new price. It asks for one candidate model and two default settings.
 

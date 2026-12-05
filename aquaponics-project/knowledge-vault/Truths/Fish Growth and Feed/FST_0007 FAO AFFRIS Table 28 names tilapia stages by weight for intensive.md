@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_affris_tilapia_table_28"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_stage_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-life-stages
   - concept/fish-feeding-ration
@@ -24,8 +24,6 @@ tags:
 # FST_0007
 
 > FAO AFFRIS Table 28 names tilapia stages by weight for intensive farming: early fry 0-1 g (30-10 percent of body weight a day, 8 feeds), fry 1-5 g (10-6 percent, 4 feeds), fingerling 5-20 g (6-4 percent), juvenile 20-100 g (4-3 percent, 2 feeds), grower 100-250 g (3-2 percent) and grower over 250 g (2-1.5 percent); broodstock 150-300 g.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 036 A7: accept FST_0007
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 

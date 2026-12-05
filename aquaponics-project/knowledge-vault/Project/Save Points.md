@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-025 (2026-12-05)
+
+- **Commit:** the merge of the Batch 036-038 records PR on `main`, after PR #119.
+- **What it holds:** pumps and aerators sized from catalog parts, run 24 h or by a DO band, with an hourly DO balance and motor electricity from rated watts x on-hours (Batch 037); fish life stages with stage sizes, a 20 kg/m³ default density limit, a move rule and tilapia O2 use by size (Batch 036); a seedling nursery with days from sowing to transplant, tray area and readiness checks (Batch 038). The farm game shows the pump and aerator station, the nursery and the fish stage readings. 184 truths accepted, 203 candidates. 542 tests.
+- **Checks:** on the records PR head: 542 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers. On PR #119: the farm game started its engine and ran days in the artifact viewer with no errors.
+- **Open at this point:** wire tilapia O2 use by size into the motors model; carp O2 use by size; pump curves for the catalog pumps; surface re-aeration in the hourly DO balance; nursery cost (trays, light, heat mat); fish feeding schedule and setup problems (Batch 039, in progress); and the open items listed under save-point-024.
+
 ### save-point-024 (2026-12-04)
 
 - **Commit:** `aead6fc` on `main`, the merge of PR #115.

@@ -55,7 +55,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;|NITR_0008 Basil shoot tissue N sufficiency is about 4 to 6 percent of dry mass;]] (provisional)
 - [[Truths/Plants and Light/NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug|NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug]] (provisional)
 - [[Truths/Plants and Light/NUR_0006 The FAO small-scale aquaponics manual gives for lettuce 'Germination|NUR_0006 The FAO small-scale aquaponics manual gives for lettuce 'Germination]] (provisional)
-- [[Truths/Plants and Light/NUR_0007 Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in|NUR_0007 Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in]] (provisional)
+- [[Truths/Plants and Light/NUR_0007 Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in|NUR_0007 Doty, Dickson and Evans (2020) grew 'Genovese' basil seedlings in]] (accepted, approved)
 - [[Truths/Plants and Light/NUR_0008 Ciriello et al. (2023) transplanted six basil types into a floating|NUR_0008 Ciriello et al. (2023) transplanted six basil types into a floating]] (provisional)
 - [[Truths/Plants and Light/NUR_0009 Johnny's Selected Seeds' hydroponic container basil guide says to sow|NUR_0009 Johnny's Selected Seeds' hydroponic container basil guide says to sow]] (provisional)
 - [[Truths/Plants and Light/OPG_0009 Extension advice is not to expose basil to temperatures below about|OPG_0009 Extension advice is not to expose basil to temperatures below about]] (provisional)

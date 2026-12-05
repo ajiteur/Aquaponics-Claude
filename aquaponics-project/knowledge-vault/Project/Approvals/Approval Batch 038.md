@@ -1,6 +1,6 @@
 # Approval Batch 038
 
-Status: open, waiting for Ajit. Opened 2026-12-04 in the thread "Add seedling nursery stage". Ajit asked for the time from sowing to transplant and for a way to measure when a seedling is ready (project chat, 2026-12-04 23:33 Europe/Amsterdam). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates; approve sourced and labelled values for scenario use only. Results are scenario estimates, not validated.
+Status: approved as recommended by Ajit on 2026-12-05 ("Merged 119. Approve batches", project chat 01:56 Europe/Amsterdam), after he merged PR #119. See [[Project/Approvals/Approval Batches 036, 037 and 038 (one reply)|the one-reply note]]. Opened 2026-12-04 in the thread "Add seedling nursery stage". Ajit asked for the time from sowing to transplant and for a way to measure when a seedling is ready (project chat, 2026-12-04 23:33 Europe/Amsterdam). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates; approve sourced and labelled values for scenario use only. Results are scenario estimates, not validated.
 
 Evidence: `data/knowledge/atomic_facts/nursery_facts.json`. Sizing: `data/catalog/species_sizing_v0.json` (keys `sow_to_transplant_days`, `nursery_cell_density_per_m2`, `transplant_readiness`). Model: `src/nursery.py`. Guide: [[Project/Seedling Nursery Guide|Seedling Nursery Guide]]. Findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]] (2026-12-04 entry "Seedling nursery stage").
 

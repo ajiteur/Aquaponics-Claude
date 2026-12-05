@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-05: Approval Batches 036, 037 and 038 approved
+
+- **Approve Batches 036, 037 and 038 as recommended.** Decided by Ajit ("Merged 119. Approve batches", project chat, 2026-12-05 01:56 Europe/Amsterdam), after he merged the combined PR #119. Thirteen truths are accepted (8 fish stage, 5 nursery). See [[Project/Approvals/Approval Batches 036, 037 and 038 (one reply)|Approval Batches 036, 037 and 038 (one reply)]].
+- **Fish tanks in the starter units default to 20 kg/m³** (small-scale aquaponics, FAO TP 589; Batch 036 B2). Why: the starter fish tanks are 1-2 m³. The aerated-tank limit of 30 kg/m³ (SRAC 282) stays a choice.
+- **Pump and aerator run 24 h by default; "DO control" switches the aerator on below 5.0 and off above 5.5 mg/L** (Batch 037 C1, C2). The band is an operating choice, not evidence.
+- **The nursery overlaps the bed cycle** (Batch 038 C1): it adds days from sowing to first harvest and needs tray area, but does not change yield per year.
+
 ## 2026-12-04: Nursery, motors and fish stages run in parallel
 
 - **Run three workstreams at once: seedling nursery, pump and aerator on/off control, fish life stages.** Decided by Ajit ("All 3 we can run simultaneously", project chat, 2026-12-04 23:35 Europe/Amsterdam). Why: Ajit asked for all three in one message (23:33) and the work touches mostly different files.

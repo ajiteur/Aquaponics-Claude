@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "srac_282_tank_culture_tilapia_2009"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_stage_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-05"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-life-stages
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # FST_0001
 
 > SRAC 282 recommends a phased tank approach: fry or fingerlings are first stocked into smaller nursery tanks and later moved to a tank or tanks with greater volume; stocking fry or fingerlings as a batch directly into the final growout tank is "usually not recommended", and "Fish transfers are opportunities to grade the fish and split the population according to average size."
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-05.
+- Scope: Approval Batch 036 A1: accept FST_0001
+- Record: Approval Batches 036, 037 and 038, approved as recommended (project chat 2026-12-05 01:56 Europe/Amsterdam)
 
 ## Contributes to
 
