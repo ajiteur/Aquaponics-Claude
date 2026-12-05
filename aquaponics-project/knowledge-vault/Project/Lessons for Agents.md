@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-05: Check which end of a range the code reads before you sweep it
+
+- **What happened:** the first sensitivity run showed the density limit (10-20 kg/m³) as a 104 % cost swing. The year run reads the high end (20) and the stocking size reads the low end (50 g), so the base sat at one end and the whole swing went one way.
+- **Why:** a `{low, high}` block in canon is not always used at its middle. Each reader picks the end it needs.
+- **Fix:** before you sweep a `{low, high}` block, find the line that reads it (`grep -rn "<key>" src scripts`). Say in the result which end the base case uses.
+- **Check:** the Sensitivity Ranking note states the base end for each top value that is a `{low, high}` block.
+
 ## 2026-12-05: Use the browser pane for NFDB and Vikaspedia pages
 
 - **What happened:** the web-fetch tool could not read the NFDB carp Package of Practices PDF (robots.txt error) or the Vikaspedia carp page (it returned only the page metadata, not the body). The carp tank practice stayed a gap.
