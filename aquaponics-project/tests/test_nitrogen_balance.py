@@ -96,6 +96,52 @@ class YearTests(unittest.TestCase):
         self.assertAlmostEqual(self.old["fish"]["feed_per_kg_gain"], 1.85, delta=0.03)
 
 
+class StaggeredTanksTests(unittest.TestCase):
+    """Fish cohorts in the daily engine and the game's starter unit (Batch 041 C1, C3, C4)."""
+
+    def test_one_cohort_matches_the_single_batch(self):
+        single, multi = scenario(), scenario()
+        fb = multi["fish_batch"]
+        fb["cohorts"] = [{"tank": 1, "tank_volume_l": 2000.0, "count": fb["count"], "age_days": 0,
+                          "average_weight_g": fb["average_weight_g"], "total_biomass_kg": fb["total_biomass_kg"],
+                          "restock_weight_g": 50.0, "market_weight_g": 500.0}]
+        for _ in range(30):
+            for s in (single, multi):
+                simulate_day.step_day(s)
+                s["time"]["day"] += 1
+        self.assertAlmostEqual(single["fish_batch"]["total_biomass_kg"], multi["fish_batch"]["total_biomass_kg"], delta=0.01)
+        self.assertAlmostEqual(single["water_state"]["tan_mg_L"], multi["water_state"]["tan_mg_L"], delta=0.005)
+
+    def test_cohort_is_harvested_and_restocked(self):
+        s = scenario()
+        fb = s["fish_batch"]
+        fb["cohorts"] = [{"tank": 1, "tank_volume_l": 2000.0, "count": 10, "age_days": 150, "average_weight_g": 499.0,
+                          "total_biomass_kg": 4.99, "restock_weight_g": 50.0, "market_weight_g": 500.0}]
+        simulate_day.step_day(s)
+        h = s["derived"]["fish_harvest_today"]
+        self.assertEqual(h["tanks"][0]["count"], 10)
+        self.assertGreaterEqual(h["harvested_kg"], 5.0)
+        self.assertEqual(fb["cohorts"][0]["average_weight_g"], 50.0)
+        self.assertEqual(fb["total_biomass_kg"], 0.5)
+
+    def test_game_starter_unit(self):
+        import game_step
+        s = game_step.start("tilapia_basil_coupled", site="karnataka")
+        cohorts = s["fish_batch"]["cohorts"]
+        self.assertEqual(len(cohorts), 4)
+        self.assertEqual(s["system"]["fish_tank_volume_l"], 4700)
+        self.assertEqual(s["game"]["feed"], "plan")
+        self.assertEqual(s["feeding"]["feed_rate_source"], "feeding_schedule")
+        self.assertEqual(len({c["average_weight_g"] for c in cohorts}), 4)
+        harvests = []
+        for _ in range(80):
+            out = game_step.play_day(s)
+            if out["fish_harvest"]:
+                harvests.append(out["fish_harvest"])
+        self.assertEqual(len(harvests), 2)  # one tank about every 39 days
+        self.assertLessEqual(out["snapshot"]["layers"]["fish"]["density_share_of_limit"]["value"], 1.0)
+
+
 class ScriptTests(unittest.TestCase):
     def test_run_file_prices_come_from_canon(self):
         text = RUN_FILE.read_text(encoding="utf-8")

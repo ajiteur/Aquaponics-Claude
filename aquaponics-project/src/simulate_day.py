@@ -272,6 +272,66 @@ def update_harvestable_mass(
     return event
 
 
+def fish_unit_day(unit: dict, species_id: str, feeding: dict, growth_model: dict | None, fish_profile: dict,
+                  water: dict, water_temp_c: float, fish_score: float) -> dict:
+    """One fish batch (or one tank's cohort) for one day: ration, feed and growth. Does not change unit."""
+    total_biomass_kg = unit["total_biomass_kg"]
+    feeding_plan = None
+    if feeding.get("fixed_feed_kg_per_day") is not None:
+        # Fixed daily ration (published trials that feed a set amount, not % body weight).
+        feed_rate_pct = 100.0 * feeding["fixed_feed_kg_per_day"] / max(total_biomass_kg, 1e-9)
+        feed_rate_basis = "scenario_fixed_daily_ration"
+    elif feeding.get("feed_rate_source") == "feeding_schedule":
+        # Candidate (Batch 039): the day's ration from the feeding schedule (size table x appetite factors),
+        # times an optional player multiplier. src/feeding_schedule.py
+        feeding_plan = feeding_schedule.daily_plan(
+            species_id, unit["average_weight_g"], unit["count"], water_temp_c,
+            water.get("dissolved_oxygen_mg_L"), water.get("unionized_nh3_n_mg_L"), feeding.get("feeding_window_h"),
+            growth_model=fish_profile.get("growth_feed_model"))
+        feed_rate_pct = feeding_plan["ration_pct_bw"] * feeding.get("ration_multiplier", 1.0)
+        feed_rate_basis = "feeding_schedule_v0_candidate"
+    elif growth_model and feeding.get("feed_rate_source") == "profile_size_table":
+        feed_rate_pct = fish_growth.feeding_rate_pct(unit["average_weight_g"], growth_model)
+        feed_rate_basis = "srac_282_size_table_midpoint_candidate"
+    else:
+        feed_rate_pct = feeding["feed_rate_percent_body_weight_per_day"]
+        feed_rate_basis = "scenario_direct_input"
+    daily_feed_kg = total_biomass_kg * (feed_rate_pct / 100.0)
+
+    if growth_model:
+        # Candidate: default structure is intake-limited with upkeep (2026-12-01, UQ-017/UQ-020);
+        # the Batch 003 rule (gain = feed x f_T / FCR) stays available as "fcr_over_temperature".
+        # Low DO lowers intake capacity when the profile has an oxygen_response block (candidate,
+        # 2026-12-02, UQ-022). Un-ionised ammonia (yesterday's end-of-day NH3-N) lowers intake capacity
+        # when the profile has an ammonia_response block (candidate, 2026-12-03, UQ-023); nitrite is not applied.
+        # Uneaten feed still counts in the N load below.
+        fcr = growth_model["feed_conversion_ratio"]["simulation_default"]
+        fish_temperature_factor = fish_growth.temperature_factor(water_temp_c, growth_model)
+        batch = fish_growth.batch_gain_kg(daily_feed_kg, unit["count"], unit["average_weight_g"],
+                                          water_temp_c, growth_model, do_mg_l=water.get("dissolved_oxygen_mg_L"),
+                                          nh3_n_mg_l=water.get("unionized_nh3_n_mg_L"))
+        fish_biomass_gain_kg = batch["gain_kg"]
+        fish_feed_uneaten_kg = batch["uneaten_kg"]
+        fish_growth_basis = f"tilapia_{batch['structure']}_candidate"
+        fish_oxygen_factor = batch.get("oxygen_factor")
+        fish_ammonia_factor = batch.get("ammonia_factor")
+        if batch["structure"] == "intake_limited_maintenance":
+            fcr = growth_model["ration_response"]["marginal_fcr"]["simulation_default"]  # marginal, after upkeep
+    else:
+        fcr = feeding.get("feed_conversion_ratio") or 1.5
+        fish_growth_efficiency = 0.8
+        fish_temperature_factor = None
+        fish_oxygen_factor = None
+        fish_ammonia_factor = None
+        fish_biomass_gain_kg = (daily_feed_kg / fcr) * fish_score * fish_growth_efficiency
+        fish_feed_uneaten_kg = None
+        fish_growth_basis = "placeholder_fcr_x_fish_score_x_0.8"
+    return {"feed_kg": daily_feed_kg, "feed_rate_pct": feed_rate_pct, "feed_rate_basis": feed_rate_basis, "plan": feeding_plan, "fcr": fcr,
+            "gain_kg": fish_biomass_gain_kg, "uneaten_kg": fish_feed_uneaten_kg, "fish_growth_basis": fish_growth_basis,
+            "temperature_factor": fish_temperature_factor, "oxygen_factor": fish_oxygen_factor,
+            "ammonia_factor": fish_ammonia_factor}
+
+
 def step_day(scenario: dict) -> dict:
     """Advance the scenario one day in memory and return the overlap assessment.
 
@@ -335,61 +395,58 @@ def step_day(scenario: dict) -> dict:
     nitrification_score = overlap["nitrification_assessment"]["score"]
     system_score = overlap["overall_system_score"]
 
-    # Feeding and fish growth
-    total_biomass_kg = fish_batch["total_biomass_kg"]
-    feeding_plan = None
+    # Feeding and fish growth. Staggered tanks (candidate, Batch 041): fish_batch.cohorts holds one cohort per
+    # tank; each is fed and grown on its own, harvested at its market size and restocked, then summed into fish_batch.
     growth_model = fish_profile.get("growth_feed_model") if feeding.get("growth_model") == fish_growth.MODEL_ID else None
-    if feeding.get("fixed_feed_kg_per_day") is not None:
-        # Fixed daily ration (published trials that feed a set amount, not % body weight).
-        feed_rate_pct = 100.0 * feeding["fixed_feed_kg_per_day"] / max(total_biomass_kg, 1e-9)
-        feed_rate_basis = "scenario_fixed_daily_ration"
-    elif feeding.get("feed_rate_source") == "feeding_schedule":
-        # Candidate (Batch 039): the day's ration from the feeding schedule (size table x appetite factors),
-        # times an optional player multiplier. src/feeding_schedule.py
-        feeding_plan = feeding_schedule.daily_plan(
-            fish_batch["species_id"], fish_batch["average_weight_g"], fish_batch["count"], water_temp_c,
-            water.get("dissolved_oxygen_mg_L"), water.get("unionized_nh3_n_mg_L"), feeding.get("feeding_window_h"),
-            growth_model=fish_profile.get("growth_feed_model"))
-        feed_rate_pct = feeding_plan["ration_pct_bw"] * feeding.get("ration_multiplier", 1.0)
-        feed_rate_basis = "feeding_schedule_v0_candidate"
-    elif growth_model and feeding.get("feed_rate_source") == "profile_size_table":
-        feed_rate_pct = fish_growth.feeding_rate_pct(fish_batch["average_weight_g"], growth_model)
-        feed_rate_basis = "srac_282_size_table_midpoint_candidate"
-    else:
-        feed_rate_pct = feeding["feed_rate_percent_body_weight_per_day"]
-        feed_rate_basis = "scenario_direct_input"
-    daily_feed_kg = total_biomass_kg * (feed_rate_pct / 100.0)
+    cohorts = fish_batch.get("cohorts")
+    days = [fish_unit_day(c, fish_batch["species_id"], feeding, growth_model, fish_profile, water, water_temp_c, fish_score)
+            for c in (cohorts or [fish_batch])]
+    first = days[0]
+    feed_rate_basis, fish_growth_basis, fcr = first["feed_rate_basis"], first["fish_growth_basis"], first["fcr"]
+    fish_temperature_factor = first["temperature_factor"]
+    total_biomass_kg = sum(c["total_biomass_kg"] for c in (cohorts or [fish_batch]))
+    daily_feed_kg = sum(d["feed_kg"] for d in days)
+    feed_rate_pct = 100.0 * daily_feed_kg / max(total_biomass_kg, 1e-9) if cohorts else first["feed_rate_pct"]
+    fish_biomass_gain_kg = sum(d["gain_kg"] for d in days)
+    fish_feed_uneaten_kg = None if first["uneaten_kg"] is None else sum(d["uneaten_kg"] for d in days)
+    weights = [max(c["total_biomass_kg"], 1e-9) for c in (cohorts or [fish_batch])]
 
-    if growth_model:
-        # Candidate: default structure is intake-limited with upkeep (2026-12-01, UQ-017/UQ-020);
-        # the Batch 003 rule (gain = feed x f_T / FCR) stays available as "fcr_over_temperature".
-        # Low DO lowers intake capacity when the profile has an oxygen_response block (candidate,
-        # 2026-12-02, UQ-022). Un-ionised ammonia (yesterday's end-of-day NH3-N) lowers intake capacity
-        # when the profile has an ammonia_response block (candidate, 2026-12-03, UQ-023); nitrite is not applied.
-        # Uneaten feed still counts in the N load below.
-        fcr = growth_model["feed_conversion_ratio"]["simulation_default"]
-        fish_temperature_factor = fish_growth.temperature_factor(water_temp_c, growth_model)
-        batch = fish_growth.batch_gain_kg(daily_feed_kg, fish_batch["count"], fish_batch["average_weight_g"],
-                                          water_temp_c, growth_model, do_mg_l=water.get("dissolved_oxygen_mg_L"),
-                                          nh3_n_mg_l=water.get("unionized_nh3_n_mg_L"))
-        fish_biomass_gain_kg = batch["gain_kg"]
-        fish_feed_uneaten_kg = batch["uneaten_kg"]
-        fish_growth_basis = f"tilapia_{batch['structure']}_candidate"
-        fish_oxygen_factor = batch.get("oxygen_factor")
-        fish_ammonia_factor = batch.get("ammonia_factor")
-        if batch["structure"] == "intake_limited_maintenance":
-            fcr = growth_model["ration_response"]["marginal_fcr"]["simulation_default"]  # marginal, after upkeep
-    else:
-        fcr = feeding.get("feed_conversion_ratio") or 1.5
-        fish_growth_efficiency = 0.8
-        fish_temperature_factor = None
-        fish_oxygen_factor = None
-        fish_ammonia_factor = None
-        fish_biomass_gain_kg = (daily_feed_kg / fcr) * fish_score * fish_growth_efficiency
-        fish_feed_uneaten_kg = None
-        fish_growth_basis = "placeholder_fcr_x_fish_score_x_0.8"
+    def weighted(key):
+        vals = [d[key] for d in days]
+        return None if vals[0] is None else sum(v * w for v, w in zip(vals, weights)) / sum(weights)
+    fish_oxygen_factor, fish_ammonia_factor = weighted("oxygen_factor"), weighted("ammonia_factor")
+    feeding_plan = first["plan"]
+    if cohorts and feeding_plan:
+        biggest = max(range(len(days)), key=lambda i: cohorts[i]["total_biomass_kg"])
+        feeding_plan = {**days[biggest]["plan"], "feed_kg_per_day": round(daily_feed_kg, 4),
+                        "ration_pct_bw": round(feed_rate_pct, 4),
+                        "appetite_share": min((d["plan"]["appetite_share"] for d in days
+                                               if d["plan"]["appetite_share"] is not None), default=None),
+                        "cohort_feed_kg_per_day": [d["plan"]["feed_kg_per_day"] for d in days],
+                        "note": "summed over the tanks; meals, times and pellet are those of the biggest tank"}
 
-    fish_batch["total_biomass_kg"] = round(fish_batch["total_biomass_kg"] + fish_biomass_gain_kg, 3)
+    fish_harvest_today = None
+    if cohorts:
+        harvested = []
+        for i, (c, d) in enumerate(zip(cohorts, days)):
+            c["total_biomass_kg"] = round(c["total_biomass_kg"] + d["gain_kg"], 4)
+            c["average_weight_g"] = round(c["total_biomass_kg"] * 1000.0 / max(c["count"], 1), 2)
+            c["age_days"] = c.get("age_days", 0) + 1
+            if c.get("market_weight_g") and c["average_weight_g"] >= c["market_weight_g"]:
+                harvested.append({"tank": c.get("tank", i + 1), "count": c["count"],
+                                  "harvested_kg": round(c["total_biomass_kg"], 3), "days_in_tank": c["age_days"]})
+                c["average_weight_g"] = c["restock_weight_g"]
+                c["total_biomass_kg"] = round(c["count"] * c["restock_weight_g"] / 1000.0, 4)
+                c["age_days"] = 0
+        if harvested:
+            fish_harvest_today = {"day": scenario["time"]["day"] + 1, "tanks": harvested,
+                                  "harvested_kg": round(sum(h["harvested_kg"] for h in harvested), 3),
+                                  "estimate_status": "scenario_estimate"}
+            scenario.setdefault("fish_harvest_events", []).append(fish_harvest_today)
+        fish_batch["count"] = sum(c["count"] for c in cohorts)
+        fish_batch["total_biomass_kg"] = round(sum(c["total_biomass_kg"] for c in cohorts), 3)
+    else:
+        fish_batch["total_biomass_kg"] = round(fish_batch["total_biomass_kg"] + fish_biomass_gain_kg, 3)
     fish_batch["average_weight_g"] = round(
         (fish_batch["total_biomass_kg"] * 1000.0) / max(fish_batch["count"], 1), 2
     )
@@ -683,6 +740,7 @@ def step_day(scenario: dict) -> dict:
         "plant_score_relative_to_anchor": round(relative_plant_score, 3),
         "harvestable_cut_mass_g_per_plant": plant_crop.get("harvestable_cut_mass_g_per_plant"),
         "harvest_event_today": harvest_event,
+        "fish_harvest_today": fish_harvest_today,
         "daily_operating_cost": total_daily_operating_cost
     }
 

@@ -119,6 +119,35 @@ def cycle_days(feeding: dict, stock_g: float, market_g: float, temp_for_day, do:
     return None
 
 
+def staggered_cohorts(scenario: dict, feeding: dict, tanks: int, model: dict | None = None) -> list[dict]:
+    """Fish cohorts for the daily engine (scenario fish_batch.cohorts): `tanks` tanks of equal volume, each stocked
+    to reach the density limit at market size, at ages an equal part of one stock-to-market cycle apart (the
+    stagger rule), with their weights read off one fish grown at the scenario's water temperature, DO and clean
+    water. Tank 1 is the newest."""
+    model = model or load_model()
+    gm, fmodel, smodel = fish_growth.load_model(), feeding_schedule.load_model(), fish_stages.load_model()
+    tilapia = smodel["species"]["tilapia"]
+    stock_g = tilapia["min_growout_stocking_g"]["low"]
+    market_g = tilapia["market_size_g_by_channel"][model["defaults"]["market_channel"]]["low"]
+    limit = fish_stages.density_limit("tilapia", fish_stages.density_context(scenario, smodel), smodel)["high"]
+    water = scenario["water_state"]
+    temp, do = water.get("water_temperature_c", water.get("temperature_c")), water["dissolved_oxygen_mg_L"]
+    tank_l = scenario["system"]["fish_tank_volume_l"] / tanks
+    count = max(1, math.floor(limit * tank_l / 1000.0 * 1000.0 / market_g))
+    cyc = cycle_days(feeding, stock_g, market_g, lambda d: temp, do, gm, fmodel)
+    if cyc is None:
+        raise ValueError("fish do not reach market size at the scenario conditions")
+    ages = [round(i * cyc / tanks) for i in range(tanks)]
+    weights, w = {}, stock_g
+    for d in range(max(ages) + 1):
+        weights[d] = w
+        feed = w * ration_pct(feeding, w, temp, do, 0.0, fmodel, gm) / 100.0
+        w += fish_growth.fish_day(feed, w, temp, gm, do_mg_l=do)["gain_g"]
+    return [{"tank": i + 1, "tank_volume_l": round(tank_l, 1), "count": count, "age_days": a,
+             "average_weight_g": round(weights[a], 2), "total_biomass_kg": round(count * weights[a] / 1000.0, 4),
+             "restock_weight_g": stock_g, "market_weight_g": market_g} for i, a in enumerate(ages)]
+
+
 def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_shape: str = "even",
         days: int | None = None, warmup_days: int | None = None, water_temp: Any = None, stock_g: float | None = None,
         market_g: float | None = None, density_context: str | None = None, fish_count_total: int | None = None,

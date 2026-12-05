@@ -95,10 +95,13 @@ class EngineAndGameTests(unittest.TestCase):
 
     def test_game_plan_option_and_back(self):
         sc = game_step.start("tilapia_basil_coupled", site="karnataka")
+        # Starter unit (Batch 041): staggered tanks; the plan's meals are those of the biggest tank.
+        biggest = max(sc["fish_batch"]["cohorts"], key=lambda c: c["total_biomass_kg"])
+        expected = fsch.daily_plan("fish_tilapia", biggest["average_weight_g"], biggest["count"], 28.0)["meal_times"]
         day = game_step.play_day(sc, {"feed": "plan"})
         self.assertEqual(day["settings"]["feed"], "plan")
         self.assertEqual(sc["derived"]["fish_feed_rate_basis"], "feeding_schedule_v0_candidate")
-        self.assertEqual(day["snapshot"]["layers"]["fish"]["meal_times"]["value"], "08:00, 13:00, 18:00")
+        self.assertEqual(day["snapshot"]["layers"]["fish"]["meal_times"]["value"], ", ".join(expected))
         game_step.play_day(sc, {"feed": 1})
         self.assertEqual(sc["derived"]["fish_feed_rate_basis"], "scenario_direct_input")
 
