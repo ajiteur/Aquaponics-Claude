@@ -158,7 +158,12 @@ class DataTests(unittest.TestCase):
     def test_new_truths_are_candidates_of_batch_043(self):
         doc = json.loads((FACTS_DIR / "fish_mortality_facts.json").read_text(encoding="utf-8"))
         for f in doc["facts"]:
-            self.assertEqual(f["status"], "provisional")
+            # Approval Batch 043 (2026-12-06) accepted FMORT_0001, 0006 and 0013; the rest stay candidates.
+            if f["fact_id"] in ("FMORT_0001", "FMORT_0006", "FMORT_0013"):
+                self.assertEqual(f["status"], "accepted")
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
+            else:
+                self.assertEqual(f["status"], "provisional")
             self.assertEqual(f["approval_batch"], "batch_043")
             self.assertIn("Batch 043", f["certainty"]["basis"])
 

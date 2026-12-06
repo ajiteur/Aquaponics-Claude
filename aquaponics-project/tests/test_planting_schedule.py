@@ -54,7 +54,7 @@ class TestRules(unittest.TestCase):
     def test_model_file(self):
         m = ps.load_model()
         self.assertEqual(m["approval_batch"], "batch_045")
-        self.assertEqual(m["status"], "candidate")
+        self.assertEqual(m["status"], "approved_for_scenario_use")  # Approval Batch 045 B1, 2026-12-06
         for crop in ("basil", "lettuce", "coriander"):
             s = ps.sizing("plants", crop)
             for key in ("sow_to_transplant_days", "cycle_days", "planting_density_plants_per_m2",
