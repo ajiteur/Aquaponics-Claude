@@ -33,7 +33,7 @@ is found or Ajit closes it.
 | [[#UQ-022]] | resolved | medium | tilapia growth ignores stocking density and low do |
 | [[#UQ-023]] | open | medium | tilapia growth loss in small units not explained by water chemistry |
 | [[#UQ-024]] | open | high | tilapia farm gate sale price unknown |
-| [[#UQ-025]] | not recorded | not recorded | common carp tank ration conflict |
+| [[#UQ-025]] | model_changed_candidate | not recorded | common carp tank ration conflict |
 
 ## Questions
 
@@ -256,7 +256,7 @@ is found or Ajit closes it.
 ### UQ-025
 
 - Topic: common carp tank ration conflict
-- Status: not recorded; priority: not recorded
+- Status: model_changed_candidate; priority: not recorded
 - Issue: The FAO 'Experimental Feeding Guide For Carp' (A. Coche, pers. comm.; FEED_0008) gives 8-10 % of body weight a day for 5-50 g carp at 23-26 C. A pilot carp RAS trial at 23.3 C (Cordeli et al. 2021; FEED_0010) found 3 % best for 11-21 g fish (FCR 1.05) and 3.9-6 % worse (FCR 1.83-2.82). A frequency trial fed 4 % at about 23 g (FEED_0011). The feeding plan uses the FAO table as an upper bound of appetite, labelled low confidence.
 - Why unresolved: Only one RAS ration trial at one size and temperature; the FAO table has no stated culture context and is marked experimental.
 - Evidence still needed: A carp ration-response trial in tanks or RAS over several sizes and temperatures, or a feed manufacturer's carp RAS feeding table (Aller Aqua, Coppens) read in full.

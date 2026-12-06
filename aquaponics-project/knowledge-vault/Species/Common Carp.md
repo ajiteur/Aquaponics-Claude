@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (23)
+## Truths (32)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -31,6 +31,15 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FEED_0009 FAO AFFRIS common carp profile 'Common carp is active in feeding when|FEED_0009 FAO AFFRIS common carp profile 'Common carp is active in feeding when]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a|FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a]] (provisional)
 - [[Truths/Fish Growth and Feed/FEED_0011 Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at|FEED_0011 Hama Amin et al. (2018) fed common carp fingerlings (about 22.9 g) at]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0013 Huisman (1974) grew common carp in running-water tanks and gives the|FEED_0013 Huisman (1974) grew common carp in running-water tanks and gives the]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0014 Huisman (1974) defines a 'geometrisch optimale voedergift' (geometric|FEED_0014 Huisman (1974) defines a 'geometrisch optimale voedergift' (geometric]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0015 In Huisman's (1974) carp growth trials 'Het voeder werd per dag in|FEED_0015 In Huisman's (1974) carp growth trials 'Het voeder werd per dag in]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0016 Huisman (1974) lists 'Trouvit' pellet sizes nr. 000 = 0.5 mm, nr. 00|FEED_0016 Huisman (1974) lists 'Trouvit' pellet sizes nr. 000 = 0.5 mm, nr. 00]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0017 FAO AFFRIS Table 7 lists commercial common carp feeds with fish|FEED_0017 FAO AFFRIS Table 7 lists commercial common carp feeds with fish]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0018 Roy and Mraz (2025), a certified Czech carp pond feeding method, say|FEED_0018 Roy and Mraz (2025), a certified Czech carp pond feeding method, say]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0019 Roy and Mraz (2025) feed 300-1,500 g pond carp 'at 2-3% of body|FEED_0019 Roy and Mraz (2025) feed 300-1,500 g pond carp 'at 2-3% of body]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0020 FAO AFFRIS Table 8.1 (after Hepher 1988), a feeding chart for common|FEED_0020 FAO AFFRIS Table 8.1 (after Hepher 1988), a feeding chart for common]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0021 In a low-tech carp aquaponic system (Maucieri et al. 2019), feed was|FEED_0021 In a low-tech carp aquaponic system (Maucieri et al. 2019), feed was]] (provisional)
 - [[Truths/Fish Growth and Feed/FFP_0001 An FAO fish-farm management manual tells farmers to check their fish|FFP_0001 An FAO fish-farm management manual tells farmers to check their fish]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FMORT_0006 In the Hungarian three-phase carp RAS model, the nursery|FMORT_0006 In the Hungarian three-phase carp RAS model, the nursery]] (provisional)
 - [[Truths/Fish Growth and Feed/FMORT_0007 FAO's common carp fact sheet gives 40-50 percent survival when|FMORT_0007 FAO's common carp fact sheet gives 40-50 percent survival when]] (provisional)
