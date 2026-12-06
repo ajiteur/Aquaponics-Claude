@@ -53,6 +53,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 043|Approval Batch 043]]: open, fish deaths: survival per phase, lethal limits for ammonia, oxygen and temperature (FMORT_0001-0015)
 - [[Project/Approvals/Approval Batch 044|Approval Batch 044]]: waiting for Ajit, set-up parts and costs (nursery, tanks, grow units), maintenance schedule and spares, materials to avoid (MNT_0001-0015)
 - [[Project/Approvals/Approval Batch 046|Approval Batch 046]]: waiting for Ajit, fish oxygen by size in the pump and aerator model, meal-peak check (FST_0016-0018)
+- [[Project/Approvals/Approval Batch 047|Approval Batch 047]]: open, common carp feeding: production against feed-efficient ration, meals, DO rule, pellet size (FEED_0013-0021); ticket UQ-025
 
 ## Related Notes
 
