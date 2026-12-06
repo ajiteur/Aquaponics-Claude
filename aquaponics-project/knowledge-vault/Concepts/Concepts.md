@@ -44,7 +44,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (11 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (11 truths)
-- [[Concepts/Planting Density|Planting Density]] (14 truths)
+- [[Concepts/Planting Density|Planting Density]] (16 truths)
 - [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (22 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)
@@ -62,15 +62,15 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Labour|Labour]] (5 truths)
 - [[Concepts/Market Prices|Market Prices]] (34 truths)
-- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (7 truths)
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (8 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (6 truths)
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
-- [[Concepts/System Sizing Ratios|System Sizing Ratios]] (7 truths)
+- [[Concepts/System Sizing Ratios|System Sizing Ratios]] (8 truths)
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]] (16 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
-- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (15 truths)
+- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (26 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
 

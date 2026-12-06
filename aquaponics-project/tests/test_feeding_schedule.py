@@ -131,7 +131,7 @@ class EvidenceLinkTests(unittest.TestCase):
 
     def test_guide_entries(self):
         guide = json.loads(GUIDE.read_text(encoding="utf-8"))
-        stations = {a["station"] for a in game_step.load_config()["actions"]} | {"nursery"}
+        stations = {a["station"] for a in game_step.load_config()["actions"]} | {"nursery", "beds"}
         rules = {r["rule_id"] for r in game_step.load_config()["problems"]}
         for p in guide["problems"]:
             terms = [c["term"] for c in p["countermeasures"]]
@@ -145,7 +145,7 @@ class EvidenceLinkTests(unittest.TestCase):
             for c in p["countermeasures"]:
                 self.assertTrue(c["basis"], p["problem_id"])
                 self.check_ids(c["basis"], p["problem_id"])
-        for area in ("fish_feeding", "pumps_aeration", "nursery"):
+        for area in ("fish_feeding", "pumps_aeration", "nursery", "raft_beds"):
             phases = {p["phase"] for p in guide["problems"] if p["area"] == area}
             self.assertEqual(phases, {"setup", "operation"}, area)
 

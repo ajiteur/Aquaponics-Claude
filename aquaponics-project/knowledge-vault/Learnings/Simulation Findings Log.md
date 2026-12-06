@@ -4,6 +4,27 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-06: Raft beds, lift and handling weight (scenario estimate, not validated)
+
+Tags: #topic/components-design #topic/plants-light #species/basil #species/lettuce #species/coriander
+
+New candidate model `src/raft_bed.py` ([[Project/Approvals/Approval Batch 049|Approval Batch 049]]). Answer note: [[Learnings/Raft Beds|Raft Beds]]. Bed area 10.84 m² (planting schedule middle area for the starter unit), 1.22 m trough, 2 x 4 ft rafts.
+
+| Item | Basil | Lettuce | Coriander |
+|---|---:|---:|---:|
+| Rafts (2 x 4 ft) | 15 | 15 | 15 |
+| Holes per raft | 6 | 22 | 36 |
+| Harvest load (kg/m²) | 1.8-1.9 | 4.5-5.1 | 1.2-2.4 |
+| 40 mm EPS sinks (wet case, mm) | 5.1 | 8.3 | 5.6 |
+| One raft at harvest (kg) | 3.8 | 6.2 | 4.2 |
+| One 4 x 8 ft raft at harvest (kg) | 14.8 | 24.1 | 16.3 |
+
+- **Lift is not the limit.** A 40 mm board lifts 40 kg/m²; even waterlogged home-cut EPS sinks only about a fifth of its thickness under lettuce.
+- **Strength and handling are the limits.** A 2 x 4 ft lettuce raft at harvest (about 6 kg) is near the 5.9 kg at which home-cut EPS broke in the USDA-NIFA test (raft size not stated, so context only).
+- **The cleaning route sets the spare rafts.** Rinse wet needs none; sanitise and dry 48 h needs one planting group (5 rafts for lettuce).
+
+**Model limits:** pot, plug and root mass are not in the load; raft life in years and trough clean-out interval are gaps.
+
 ## 2026-12-06: Common carp ration, production against feed-efficient (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/common_carp

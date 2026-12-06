@@ -9,11 +9,13 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (133)
+## Truths (135)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Truths/Components and Design/CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a|CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a]] (accepted, approved)
+- [[Truths/Components and Design/RAFT_0002 SRAC 454 on raft pests 'If tilapia fry gain access to the hydroponic|RAFT_0002 SRAC 454 on raft pests 'If tilapia fry gain access to the hydroponic]] (provisional)
+- [[Truths/Components and Design/RAFT_0004 FAO TP 589 (DWC technique, read from a reproduction) 'The recommended|RAFT_0004 FAO TP 589 (DWC technique, read from a reproduction) 'The recommended]] (provisional)
 - [[Truths/Components and Design/WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg|WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg]] (provisional)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
