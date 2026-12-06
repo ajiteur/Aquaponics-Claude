@@ -215,7 +215,7 @@ def summary_lines(result: dict) -> list[str]:
             smf = m.get("sales_minus_feed_and_fingerlings")
             lines.append(
                 f"  {r['feeding']:<7} {r['layout']:<10} {r['uptake_shape']:<11} fish {f['cycle_days_stock_to_market']} d/cycle, "
-                f"{f['harvest_kg_per_year']} kg/yr, FCR {f['feed_per_kg_gain']} | plants {pl['harvest_kg_per_year']} kg/yr "
+                f"{f['harvest_kg_per_year']} kg/yr, FCR {f['feed_per_kg_gain']}, deaths {f['deaths_per_year']}/yr | plants {pl['harvest_kg_per_year']} kg/yr "
                 f"(N score {pl['mean_nitrate_score']}) | feed {fr['min_g_m2_day']}-{fr['max_g_m2_day']} g/m2/d | "
                 f"TAN max {w['max_tan_mg_L']}, NH3 max {w['max_nh3_mg_L']}, NO3-N {w['min_nitrate_n_mg_L']}-"
                 f"{w['max_nitrate_n_mg_L']} | load max {w['max_load_to_capacity']}"

@@ -21,6 +21,7 @@ from pathlib import Path
 from typing import Any
 
 import farm_day_snapshot as fds
+import nitrogen_balance
 import nursery
 import simulate_day
 
@@ -52,8 +53,25 @@ def start(start_id: str, config: dict | None = None, site: str | None = None) ->
     scenario["game"] = {
         "start_id": start_id, "unit": entry["unit"], "scenario": entry["scenario"],
         "base_feed_rate_percent": scenario["feeding"]["feed_rate_percent_body_weight_per_day"],
-        "feed": 1, "active_problems": [], "harvests": [], "site": site,
+        "feed": 1, "active_problems": [], "harvests": [], "fish_harvests": [], "site": site,
     }
+    unit = config.get("starter_unit")
+    if unit:
+        # Approval Batch 041 C1, C3, C4: feed by the plan, a bigger fish tank split into staggered tanks.
+        system, fb = scenario["system"], scenario["fish_batch"]
+        system["water_volume_l"] += unit["fish_tank_volume_l"] - system["fish_tank_volume_l"]
+        system["fish_tank_volume_l"] = unit["fish_tank_volume_l"]
+        rule = ({"source": "feeding_schedule"} if unit["feed"] == "plan" else
+                {"source": "fixed_pct", "pct_body_weight": scenario["game"]["base_feed_rate_percent"] * unit["feed"]})
+        fb["cohorts"] = nitrogen_balance.staggered_cohorts(scenario, rule, unit["fish_tanks"])
+        fb["count"] = sum(c["count"] for c in fb["cohorts"])
+        fb["total_biomass_kg"] = round(sum(c["total_biomass_kg"] for c in fb["cohorts"]), 3)
+        fb["average_weight_g"] = round(fb["total_biomass_kg"] * 1000.0 / fb["count"], 2)
+        scenario["game"]["feed"] = unit["feed"]
+        apply_actions(scenario, None)
+    mortality = config.get("fish_mortality")
+    if mortality:
+        scenario["fish_mortality"] = copy.deepcopy(mortality["block"])  # candidate, Batch 043
     motors = config.get("motor_control")
     if motors:
         region = motors["site_regions"].get(site, motors["default_region"])
@@ -213,12 +231,16 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
     harvest = (scenario.get("derived") or {}).get("harvest_event_today")
     if harvest:
         scenario["game"]["harvests"].append({k: harvest.get(k) for k in ("day", "crop_cycle_number", "harvested_mass_kg")})
+    fish_harvest = (scenario.get("derived") or {}).get("fish_harvest_today")
+    if fish_harvest:
+        scenario["game"].setdefault("fish_harvests", []).append(copy.deepcopy(fish_harvest))
     return {
         "day": scenario["time"]["day"],
         "snapshot": snapshot,
         "problems": problems,
         "new_problems": [p["rule_id"] for p in problems if p["rule_id"] not in before],
         "harvest": copy.deepcopy(harvest),
+        "fish_harvest": copy.deepcopy(fish_harvest),
         "nursery": nursery_status(scenario),
         "nursery_conditions": nursery_conditions(scenario["plant_crop"]["species_id"].removeprefix("plant_"),
                                                  ((snapshot["layers"].get("site") or {}).get("air_temperature_c") or {}).get("value")),

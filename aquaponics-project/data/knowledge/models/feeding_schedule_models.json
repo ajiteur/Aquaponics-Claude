@@ -199,7 +199,7 @@
     "common_carp": {
       "ration": {
         "method": "weight_temperature_table",
-        "status_note": "upper bound of appetite, low confidence: a carp RAS trial at 23 C found 3 % better than 3.9-6 % for 11-21 g fish (FEED_0010), while this table gives 8-10 % there. See contradiction ticket UQ-025.",
+        "status_note": "Production-optimal ration (fast growth with fair feed conversion). The FAO experimental table (FEED_0008) agrees within 2 points with Huisman's tank trials at 23 C (10, 8, 5 and 4 % for 1.5-7.5, 7.5-17, 30-100 and 100-1,000 g; 3 % at 17 C for 30-100 g; FEED_0013) and with pond guides for 300-1,000 g (FEED_0019, FEED_0020). Best feed conversion lies lower: about 3 % at 23 C and 2 % at 17 C for 11-30 g fish (FEED_0014, FEED_0010); see efficient_points. UQ-025 is a context split: production-optimal vs feed-efficient ration.",
         "weight_bands_g": [
           [
             0.0,
@@ -293,28 +293,120 @@
         "rows": "one row per temperature band, one column per weight band",
         "above_1000_g": "gap: the table stops at 1,000 g; the plan holds the last column",
         "fact_ids": [
-          "FEED_0008"
-        ]
+          "FEED_0008",
+          "FEED_0013",
+          "FEED_0019",
+          "FEED_0020"
+        ],
+        "confidence": "low",
+        "confidence_candidate": {
+          "value": "medium",
+          "scope": "17-26 C, 1.5-1,000 g (tank evidence); outside it stays low",
+          "approval": "pending Approval Batch 047 B1"
+        },
+        "efficient_points": {
+          "use": "low case (feed-efficient ration) where sourced; elsewhere a gap (null). Not the default.",
+          "points": [
+            {
+              "min_g": 11.0,
+              "max_g": 30.0,
+              "min_c": 22.0,
+              "max_c": 25.0,
+              "pct": 3.0,
+              "fact_ids": [
+                "FEED_0010",
+                "FEED_0014"
+              ]
+            },
+            {
+              "min_g": 25.0,
+              "max_g": 35.0,
+              "min_c": 16.0,
+              "max_c": 18.0,
+              "pct": 2.0,
+              "fact_ids": [
+                "FEED_0014"
+              ]
+            }
+          ],
+          "context": "Carp aquaponics practice fed 2 %, then 1 % and 0.5 % as water cooled, once a day (FEED_0021)."
+        }
       },
       "meals_per_day": {
         "bands": [
           {
             "min_g": 0.0,
-            "max_g": null,
+            "max_g": 100.0,
             "low": 3,
-            "high": 3,
-            "default": 3,
+            "high": 10,
+            "default": 5,
             "fact_ids": [
+              "FEED_0015",
               "FEED_0010",
               "FEED_0011"
             ]
+          },
+          {
+            "min_g": 100.0,
+            "max_g": null,
+            "low": 1,
+            "high": 3,
+            "default": 3,
+            "fact_ids": [
+              "FEED_0011",
+              "FEED_0021"
+            ]
           }
         ],
-        "note": "evidence only for 11-23 g fish in tanks (3 meals); other sizes are a gap and use the same 3 meals. Context split: Andhra Pradesh pond grow-out farms feed mash once a day by the bag method (FFP_0011, Batch 040)."
+        "choice_status": "candidate, Approval Batch 047 C1: 5 meals for carp under 100 g, because Huisman fed production rations in 5-10 equal portions over 10-12 h (FEED_0015), and in a RAS trial with 3 meals rations above 3 % wasted feed (FEED_0010). 3 meals from 100 g keeps the Batch 039 default.",
+        "few_meals_warning": {
+          "max_meals": 3,
+          "above_pct": 3.0,
+          "rule": "with 3 meals or fewer, rations above 3 % gave worse feed conversion in a carp RAS trial (FEED_0010); the plan warns but does not cut the ration",
+          "fact_ids": [
+            "FEED_0010"
+          ]
+        },
+        "note": "Context split: Andhra Pradesh pond grow-out farms feed mash once a day by the bag method (FFP_0011, Batch 040); a carp aquaponic trial fed once a day (FEED_0021). Larvae on live food (Artemia) are outside the plan (FEED_0016)."
       },
       "pellet_by_weight": {
-        "bands": [],
-        "gap": "the FAO table lists 1.5-5 mm pellets, but the pairing with weight classes was not readable"
+        "bands": [
+          {
+            "min_g": 0.0,
+            "max_g": 1.0,
+            "pellet": "0.5-1.0 mm starter crumble"
+          },
+          {
+            "min_g": 1.0,
+            "max_g": 3.0,
+            "pellet": "0.9-1.6 mm starter"
+          },
+          {
+            "min_g": 3.0,
+            "max_g": 15.0,
+            "pellet": "1.0-2.0 mm micro pellet"
+          },
+          {
+            "min_g": 15.0,
+            "max_g": 50.0,
+            "pellet": "2 mm pellet"
+          },
+          {
+            "min_g": 50.0,
+            "max_g": 300.0,
+            "pellet": "3-4 mm pellet"
+          },
+          {
+            "min_g": 300.0,
+            "max_g": null,
+            "pellet": "4-6 mm pellet"
+          }
+        ],
+        "fact_ids": [
+          "FEED_0016",
+          "FEED_0017"
+        ],
+        "note": "Band edges are read from overlapping commercial product ranges for tank/cage feeds (Aller Aqua, Coppens) and Huisman's pellet use; a reading, not a tested rule."
       },
       "stop_rules": {
         "temperature_stop_below_c": {
@@ -323,16 +415,31 @@
             "FEED_0009"
           ]
         },
-        "do": {
-          "gap": "no carp-specific DO feeding rule found; the plan does not cut carp feed for DO"
-        }
+        "temperature_note": "Context split: a Czech pond method gives no feed below 10 C or above 29 C and stops in heat waves (surface >=28 C) with low DO (FEED_0018). FAO gives best growth at 23-30 C (CARP_0001). The plan does not stop for heat in tanks with aeration.",
+        "do_stop_at_or_below_mg_L": {
+          "value": 2.0,
+          "fact_ids": [
+            "FEED_0018"
+          ]
+        },
+        "do_reduce_below_mg_L": {
+          "value": 3.0,
+          "cap_pct_bw": 1.0,
+          "rule": "between the stop level and 3.0 mg/L the plan caps the ration at 1 % of body weight (Roy and Mraz, pond fish near 12 C; low confidence). Huisman kept tank outflow DO above about 3.0 mg/L (FEED_0015).",
+          "fact_ids": [
+            "FEED_0018",
+            "FEED_0015"
+          ]
+        },
+        "choice_status": "candidate, Approval Batch 047 B3"
       }
     }
   },
   "gaps": [
     "Feeding after stocking or handling: no sourced rule for how long to wait.",
-    "Carp: no tank ration curve; the FAO table conflicts with a RAS trial (UQ-025). No DO feeding rule. Pellet size by weight not read.",
     "Oxygen use after meals: the motor model spreads oxygen use evenly over the day; a peak after each meal (FST_0011) is not modelled.",
-    "Amount of the cut between 3 and 5 mg/L DO: NCRAC gives none; the plan uses the measured intake response f_DO."
+    "Amount of the cut between 3 and 5 mg/L DO: NCRAC gives none; the plan uses the measured intake response f_DO.",
+    "Carp: feed-efficient ration only at 11-35 g and 17 or 23 C (FEED_0014, FEED_0010); no tank trial above 26 C; no carp growth model, so a year run with carp cannot test the ration.",
+    "Carp DO rule comes from one pond method with two DO levels in its text (FEED_0018)."
   ]
 }

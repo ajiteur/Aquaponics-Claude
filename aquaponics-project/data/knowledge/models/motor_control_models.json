@@ -96,7 +96,7 @@
       },
       "not_included": [
         "Surface re-aeration of tanks and rafts with no aerator running (model gives a faster DO fall than a real open tank).",
-        "Fish respiration by size and temperature (OWQ_0011): the fish-stage work can replace the even feed-based spread later.",
+        "Fish respiration by size and temperature: now added by the candidate record fish_o2_by_size (2026-12-06) for species with a table (tilapia); species without one (carp) keep the even feed-based spread.",
         "Plant root respiration and algae photosynthesis.",
         "A higher oxygen use in the hours after feeding (the 1.5 peak factor is used for sizing only)."
       ],
@@ -192,6 +192,62 @@
           "source_ids": [
             "srac_282",
             "tran_duy_2011_aquac_res_43_730"
+          ]
+        }
+      }
+    },
+    {
+      "model_id": "fish_o2_by_size",
+      "name": "Fish oxygen use by size and temperature, and aerator sizing on the harvest load",
+      "kind": "equation",
+      "status": "candidate_pending_user_review",
+      "approval_status": "pending_user_review",
+      "plan_approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-06",
+        "scope": "Plan A (decision card in the thread 'Wire fish oxygen need by size into aerators'): build only; the model itself stays a candidate until an approval batch."
+      },
+      "equation_text": "Fish O2 (kg/day) = sum over cohorts of rate(weight, T) (mg O2/kg/h) x cohort biomass (kg) x 24 / 1e6, with rate from the fish stage model table (interpolated in log weight, then temperature; the nearest table edge is held outside 4-400 g and 20-30 C). This replaces the feed-based fish term (0.25-0.5 kg O2/kg feed) in the hourly DO balance and in aerator sizing; the nitrifier and heterotroph terms stay per kg feed. Design point for aerator sizing = all fish at the design weight, biomass capped at density limit (high end) x fish tank volume; design feed = design biomass x feed rate band midpoint at the design weight (species profile); design temperature = today's water temperature unless design_water_temp_c is given. Species with no table keep the feed-based fish term.",
+      "inputs": {
+        "rate_table": "fish_stage_models.json species.<species>.oxygen_consumption_mg_per_kg_h (tilapia: FST_0009; carp: gap, Batch 036 B4)",
+        "design_weight_g": "scenario motor_control.design_weight_g, else fish_stage_models.json market_size_g_by_channel[motor_control.market_channel] (typical, else high; default channel small_scale_aquaponics = 500 g, FST_0005)",
+        "density_cap": "fish_stage_models.json density_limit_kg_m3_by_context, high end, for the scenario's density context (move rule: split the tank at the limit)",
+        "design_feed": "species profile growth_feed_model feeding_rate_pct_body_weight_by_size (SRAC 282 band midpoint); motor_control.design_feed_kg_day overrides it",
+        "peak_factor": "aerator_sizing_from_demand peak_factor (1.5, OWQ_0018), unchanged",
+        "meal_peak_check": {
+          "use": "Report only (Ajit, 2026-12-06: check the day and meal cycle). Fish O2 at the meal peak = daily mean fish O2 x (max / mean) for the listed feeding frequency at or just below the scenario's meals per day; compared with the aerator capacity at the DO target. The hourly DO balance stays even over 24 h.",
+          "by_meals_per_day": [
+            {"meals_per_day": 1, "mean_mg_per_kg_h": 79.9, "max_mg_per_kg_h": 161.2},
+            {"meals_per_day": 2, "mean_mg_per_kg_h": 81.3, "max_mg_per_kg_h": 123.4},
+            {"meals_per_day": 5, "mean_mg_per_kg_h": 84.2, "max_mg_per_kg_h": 111.1},
+            {"meals_per_day": 9, "mean_mg_per_kg_h": 98.9, "max_mg_per_kg_h": 111.1}
+          ],
+          "peak_after_meal_min": {"low": 30, "high": 50},
+          "fact_ids": ["FST_0016"],
+          "context_fact_ids": ["FST_0017", "FST_0018"],
+          "note": "About 400 g tilapia in a farm RAS tank, water temperature not given. The ratio, not the absolute rate, is used."
+        }
+      },
+      "gaps": [
+        "FST_0009 does not state the feeding state; Boyd (FST_0011) shows fed fish use about 1.8x fasted fish, so the table may be low or high for fed fish.",
+        "Day versus night respiration: FST_0009 and FST_0017 say light-phase use is higher, but the sources read give no light and dark values; use stays even over 24 h.",
+        "After-meal peak shape: FST_0016 gives the peak (30-50 min after a meal) and the daily mean, not the hourly curve, so the peak is a report-only check; a lab meal peaks after 12 h and lasts 64 h (FST_0018, context split).",
+        "Fed versus unfed: unfed tilapia use about half of fed fish (FST_0016, FST_0017); the model does not lower fish O2 on a no-feed day.",
+        "The table stops at 400 g and 30 C; market fish (500 g) and warmer water hold the edge value.",
+        "No carp table: carp keeps the feed-based fish term.",
+        "For staggered tanks the design point puts all fish at the design weight, so the aerator count can be high."
+      ],
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Reuses the Batch 036 fish stage table (FST_0009, Tier 1, abstract and table only) and the Batch 037 sizing rule; the harvest design point is a model choice.",
+        "confidence": "low",
+        "confidence_reason": "One respirometry study for the table (FST_0009 is low confidence); the direction of the size and temperature effects agrees with Boyd 2011 (FST_0011) and Leonard and Skov 2022 (FST_0010).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kim_jo_1999_j_aquaculture_korea_12_247",
+            "boyd_2011_gsa_advocate_do_respiration",
+            "leonard_skov_2022_j_therm_biol_105_103206"
           ]
         }
       }

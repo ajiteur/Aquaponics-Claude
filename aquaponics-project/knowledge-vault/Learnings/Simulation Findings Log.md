@@ -4,6 +4,128 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-06: Common carp ration, production against feed-efficient (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/common_carp
+
+Carp feeding plan update ([[Project/Approvals/Approval Batch 047|Approval Batch 047]], UQ-025). Feed per day for 100 carp from `src/feeding_schedule.py`. Answer note: [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]].
+
+| 100 carp | Production ration | Feed per day | Feed-efficient ration | Feed per day |
+|---|---:|---:|---:|---:|
+| 15 g, 23 °C | 10 % | 150 g | 3 % | 45 g |
+| 30 g, 17 °C | 5 % | 150 g | 2 % | 60 g |
+
+- **The production ration feeds 2.5-3.3 times more** than the feed-efficient ration for small carp. The fish make about that much more TAN, so the plant area per fish changes with the choice.
+- **Cool water costs feed.** At 17 °C Huisman measured FCR 3.45 at 5 % against 2.12 at 3 % (FEED_0014).
+- **Low DO now cuts carp feed:** 60 g carp at 24 °C and 2.5 mg/L get 1 % instead of 6 %; at 2 mg/L they get none.
+
+**Model limits:** no carp growth model, so days to market and FCR over a cycle cannot be computed yet.
+
+## 2026-12-06: Planting cycles matched to staggered fish tanks (scenario estimate, not validated)
+
+Tags: #topic/plants-light #topic/nitrogen-cycle #topic/system-basics #species/tilapia #species/common_carp #species/basil #species/lettuce #species/coriander
+
+New candidate model `src/planting_schedule.py` ([[Project/Approvals/Approval Batch 045|Approval Batch 045]]). Answer note: [[Learnings/Planting Schedule|Planting Schedule]]. Unit: starter unit, feeding plan, 4,700 L in 4 staggered tanks, water 27-29 °C.
+
+| Item | Basil | Lettuce | Coriander |
+|---|---|---|---|
+| Grow bed by UVI feed ratio (m²) | 8.7-14.5 | 8.7-14.5 | 8.7-14.5 |
+| Planting groups (weekly) | 4 (4 cuts each) | 3-5 | 3-4 |
+| Sow before planting (days) | 14-21 | 11-21 | 11-19 |
+| Nitrogen window, 1.5 % of volume exchange (m²) | 5.4-5.9 | 5.4-6.2 | no profile |
+| Nitrogen window, UVI 7.8 L/m²/day exchange (m²) | 5.4-11.5 | 5.4-11.0 | no profile |
+
+- **Staggered fish keep the feed level** (686-1,088 g a day): a fixed area with weekly planting matches them. Planting dates need not follow the 39-day fish harvests.
+- **Water exchange rule decides the nitrogen match.** At 800 L per m² (UVI 520), 1.5 % of volume a day holds nitrate at 75 % of the anchor and basil yield about 22 % lower. Exchange per m² of grow bed makes the two methods agree.
+- **Cooler water (22 °C):** fish harvests every 43.5 days, area 7.8-12.9 m².
+- **Carp (catalog):** 10.0-16.7 m² for the same tank.
+
+**Model limits:** plant cycle days do not change with temperature; coriander and carp get method A only; mixes are checked by area only.
+
+## 2026-12-06: Fish oxygen by size in the pump and aerator model (scenario estimate, not validated)
+
+Tags: #topic/oxygen-water-quality #topic/fish-growth-feed #species/tilapia
+
+Fish oxygen now comes from the size-by-temperature table, and the aerator is sized for the harvest load ([[Project/Approvals/Approval Batch 046|Approval Batch 046]]). Answer note: [[Learnings/Fish Oxygen Use by Size and Meal|Fish Oxygen Use by Size and Meal]]. Run: basil raft scenario (100 tilapia, 80 g start, 2,000 L fish tank, 28 C, 1 % feed), 300 days, aerator energy only.
+
+| Run | Before | After |
+|---|---:|---:|
+| Design O2 rate for sizing, kg/h | 0.0056 | 0.046 |
+| NL aerators (175 W air pump) | 1 | 3 |
+| NL aerator kWh/day, on 24 h | 4.2 | 12.6 |
+| NL aerator kWh/day, DO control | 0.38 | 0.55 |
+| India aerators (1.5 kW blower) | 1 | 1 |
+| India aerator kWh/day, DO control | 1.81 | 2.16 |
+| Lowest DO, DO control, mg/L | 4.79 | 4.77 |
+
+- **Day 1 sizing was 8 times too small for the harvest load.** The first-day feed of 80 g fish set the aerator size.
+- **At a 1 % ration the old feed rule halved fish oxygen.** Day 1: table 0.063 kg O2/day vs feed rule 0.03. Fish breathe even when fed little.
+- **The new sizing is cautious.** It stacks the high demand end, the 1.5 peak factor, the low-efficiency transfer end and the band-midpoint feed (2.25 %). One NL air pump still held DO above 7 mg/L on 24 h at 1 % feed. With a 0.4 kg/day design feed, NL needs 2 air pumps, not 3.
+- **One meal a day peaks at 2.0x the mean** (FST_0016), above the 1.5 sizing factor. Two or more meals stay at or below 1.5x. In this run the meal peak stayed within aerator capacity in both markets.
+- **India's blower is oversized either way.** The cost lever is a smaller air pump (none in the catalog yet).
+
+## 2026-12-05: Fish deaths in the daily engine and the year run (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #topic/nitrogen-cycle #species/tilapia #species/common_carp #species/basil
+
+New candidate fish deaths model `src/fish_mortality.py` ([[Project/Approvals/Approval Batch 043|Approval Batch 043]]). Background deaths per phase from sourced cycle survival, plus event deaths past lethal limits. Answer note: [[Learnings/Fish Deaths|Fish Deaths]].
+
+| Run (mid case unless named) | Without deaths | With deaths | Change |
+|---|---:|---:|---:|
+| UVI grow-out tank yield, 168 d, kg/m³ (published 61.5) | 62.7 | 59.2 | -3.8 % vs published |
+| UVI basil run, 28 d, fish biomass kg | 105.7 | 104.8 | -0.9 % |
+| Starter unit, plan, fish kg/yr | 94.4 | 89.7 | -5.0 % |
+| Starter unit, 1 % feed, fish kg/yr | 33.5 | 28.9 | -13.7 % |
+| Starter unit, plan, feed per kg fish | 1.63 | 1.68 | +3 % |
+
+- **UVI stays within 5 %** at the mid case. The low case reproduces UVI's 98.3 % survival; the high case is -7.6 %.
+- **Slow growth costs fish.** The 1 % feed's 436-day cycle loses 14 % of the fish; the plan's 156-day cycle loses 5 %. This adds to the case for the feeding plan (Batch 041 C1).
+- **No lethal event** in the year run: pH, DO and temperature are held, and NH3-N stays far below the 0.86-2.88 mg/L LC50.
+
+- **Sensitivity:** grow-out deaths across their range move feed + fingerlings per kg fish by 5.6 % (second after the ration); cost per kg plant by under 5 %.
+- **Game:** pump and aerator off at night drop DO to 0; about 16 % of the fish die each night and the "Fish are dying" card opens.
+
+**Model limits:** deaths are spread evenly; no stocking or handling losses; no disease; event share for oxygen and temperature is a convention (Batch 043 C1).
+
+## 2026-12-05: Game starter unit with staggered tanks and the feeding plan (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce
+
+[[Project/Approvals/Approval Batch 041|Approval Batch 041]] C1, C3 and C4 are now built. The daily engine can hold one fish cohort per tank (`fish_batch.cohorts`); each tank is fed and grown on its own, harvested at 500 g and restocked with 50 g fish. The game's starter units now feed by the plan and have a 4,700 L fish tank split into 4 staggered tanks of 47 fish.
+
+| Start (200 days, 28 °C) | Fish harvests | kg per harvest | TAN at day 200 mg/L | Nitrate-N at day 200 mg/L |
+|---|---:|---:|---:|---:|
+| Basil, coupled | 5 (every 39 days) | 23.7 | 1.6 | 33 |
+| Basil, decoupled | 5 | 23.7 | 1.6 | 54 (fish loop) |
+| Lettuce, coupled | 5 | 23.8 | 1.7 | 36 |
+
+- **The fullest tank reaches its density limit (20 kg/m³) on harvest day,** as the stocking rule intends. The snapshot now shows the fullest tank, not the average.
+- **The starter unit still shows "plants short of nitrate"** in coupled basil and lettuce (33-36 mg/L against 42-47). The larger water volume per m² lets the 1.5 %/day exchange remove more N.
+- **With the aerator off at night, DO needs one day longer to recover** after the aerator is switched back on, because the fish load is bigger.
+- One tank in the single-batch path gives the same result as before (test).
+
+## 2026-12-05: Which open values move cost per kg and fish cycles most (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce #market/india #market/netherlands
+
+New standing tool `scripts/sensitivity_year.py` (`run.bat sensitivity_year`). It moves each open value across its own sourced range, one at a time, through the year run (Batch 041 balanced unit, feeding plan, 4 staggered tanks) and the cost view. Year-run changes reach cost per kg through the plant yield and FCR ratios. Answer note: [[Learnings/Sensitivity Ranking|Sensitivity Ranking]].
+
+| Value | Range | Swing in cost per kg | Swing in fish cycles |
+|---|---|---:|---:|
+| Lettuce yield (kg/m²/yr, conflicting) | 23.6-71.2 | 134 % | 0 |
+| Tilapia density limit (kg/m³), tank held fixed | 10-20 | 104 % | 0 |
+| Plan ration within the SRAC 282 band | low-high end | 55-70 % | 50-70 % |
+| Feed design ratio (g/m²/day) | 60-100 | 21-30 % | 0 |
+| Tilapia stocking size (g) | 50-79 | 5-6 % | 15 % |
+| Tilapia upkeep feed (g/kg^0.8/day) | 1.1-1.7 | 1 % | 4 % |
+
+- **Farm choices lead, not open facts.** Density and ration are what a farm decides; they set how much N reaches the plants.
+- **Open biology values (upkeep, marginal FCR, dry matter, tissue N) move cost by less than 5 %.**
+- **Prices at the top:** NL fingerlings 9-10 %, feed 5 %, gas 4-5 %; Karnataka KOH 5 %, tariff 4 %.
+- **Feed + fingerlings per kg fish move by 6 % or less** (Karnataka ₹71-79/kg fish).
+
+**Model limits:** one at a time; water held at 28 °C in both markets; fish deaths added later the same day (see the fish deaths entry); plant growth follows the nitrate score in a straight line; most year-run values have no recorded range (10 % probe only). Counted cost only: transport, own labour, land and packaging are not included.
+
 ## 2026-12-05: Nitrogen balance over a year, 1 % feed against the feeding plan (scenario estimate, not validated)
 
 Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/costs-economics #species/tilapia #species/basil #species/lettuce #market/india

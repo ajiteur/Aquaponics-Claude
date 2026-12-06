@@ -123,7 +123,10 @@ class GameTests(unittest.TestCase):
         self.assertEqual(out["settings"]["aerator_mode"], "off_at_night")
         low = next(p for p in out["problems"] if p["rule_id"] == "do_low")
         self.assertEqual(low["fix"]["action"], {"aerator_mode": "continuous"})
-        out = game_step.play_day(s, low["fix"]["action"], config)
+        game_step.play_day(s, low["fix"]["action"], config)
+        # The fix day starts from the night's low DO; with the starter unit's fish load (Batch 041) DO recovers
+        # by the next day.
+        out = game_step.play_day(s, None, config)
         self.assertNotIn("do_low", [p["rule_id"] for p in out["problems"]])
 
     def test_site_picks_region(self):

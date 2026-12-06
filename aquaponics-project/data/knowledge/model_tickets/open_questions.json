@@ -293,7 +293,9 @@
       "why_unresolved": "Only one RAS ration trial at one size and temperature; the FAO table has no stated culture context and is marked experimental.",
       "evidence_still_needed": "A carp ration-response trial in tanks or RAS over several sizes and temperatures, or a feed manufacturer's carp RAS feeding table (Aller Aqua, Coppens) read in full.",
       "source_section": "Fish feeding schedule, 2026-12-05 (Approval Batch 039)",
-      "recommended_handling": "context_split_pending_evidence"
+      "recommended_handling": "context_split_pending_evidence",
+      "status": "model_changed_candidate",
+      "resolution_note": "2026-12-06 (carp feeding thread, Approval Batch 047, candidate): context split, not a contradiction. Huisman's 1974 tank trials (FEED_0013) give production-optimal rations of 10, 8, 5 and 4 % at 23 C for 1.5-7.5, 7.5-17, 30-100 and 100-1,000 g and 3 % at 17 C for 30-100 g; the FAO experimental table (FEED_0008) is within 2 points of these. The best feed conversion lies lower: 3 % at 23 C and 2 % at 17 C for about 30 g (Huisman geometric optimum, FEED_0014), which matches the RAS trial (3 % for 11-21 g, FEED_0010). The plan keeps the table as the default (production-optimal) and reports the feed-efficient ration where sourced. Added: carp DO stop at 2 mg/L and a 1 % cap below 3 mg/L (FEED_0018, low), 5 meals under 100 g (FEED_0015), pellet size by weight (FEED_0016, FEED_0017). Open: no tank trial above 26 C; feed-efficient ration only at 11-35 g; no carp growth model to test the ration over a year."
     }
   ]
 }

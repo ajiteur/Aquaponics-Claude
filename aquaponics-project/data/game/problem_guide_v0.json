@@ -877,6 +877,146 @@
     }
    ],
    "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "seedlings_short_on_transplant_day",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Too few seedlings ready on planting day",
+   "signs": "A bed group stands empty, or gets small or uneven plugs, on its planting day.",
+   "causes": "Seed sown too late for the nursery lead time, or fewer seedlings came up even than were needed.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Transplant the most even plugs; fill the empty holes from next week's sowing.",
+     "basis": "NCD_0003; model: src/planting_schedule.py"
+    },
+    {
+     "term": "medium",
+     "text": "Sow each group one lead time before its planting day (lettuce 11-21 d, basil 14-21 d, coriander 11-19 d), with about 25 % spare seed for lettuce.",
+     "basis": "NCD_0003; NUR_0002; model: src/planting_schedule.py"
+    },
+    {
+     "term": "long",
+     "text": "Size the nursery for a constant supply: room for about half of the grow-bed transplants.",
+     "basis": "NUR_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "old_seed_low_germination",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "setup",
+   "title": "Old or badly stored seed",
+   "signs": "Few seeds come up, even at the right temperature and moisture.",
+   "causes": "Seed kept warm or damp loses life.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Test each seed lot: 10 seeds on a damp paper towel. 10 up: sow as normal. 7-9 up: sow more. 6 or fewer: buy new seed.",
+     "basis": "NPRB_0004"
+    },
+    {
+     "term": "medium",
+     "text": "Store seed sealed, dry and cool, below 15 C.",
+     "basis": "NPRB_0004; NPRB_0005"
+    },
+    {
+     "term": "long",
+     "text": "Keep a dry seed store: seed held at 15 % air humidity dries to about 6 % moisture and keeps several years.",
+     "basis": "NPRB_0005"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "lettuce_seed_heat",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "setup",
+   "title": "Lettuce seed does not germinate in warm weather",
+   "signs": "Lettuce trays come up patchy or not at all in a warm nursery, while basil comes up well.",
+   "causes": "Heat-sensitive lettuce seed stops germinating above about 25 C (96 % at 20 C, 40 % at 25 C, 0 % at 30 C).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Germinate lettuce in the coolest place, below about 20-22 C.",
+     "basis": "OPG_0005; OWQ_0054"
+    },
+    {
+     "term": "medium",
+     "text": "Soak the seed 16 hours at 20 C before you sow it.",
+     "basis": "OWQ_0054"
+    },
+    {
+     "term": "long",
+     "text": "Use primed seed, or build a cool germination area.",
+     "basis": "OWQ_0054; NCD_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "root_rot_warm_water",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Roots turn brown after transplant (Pythium)",
+   "signs": "Brown, soft roots; plants wilt in the afternoon and stop growing.",
+   "causes": "Pythium root rot. A warm root zone (about 23-27 C and above) and low oxygen favour it; tilapia water is held at 27-29 C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove and discard plants with symptoms at once. Check the dissolved oxygen in the beds.",
+     "basis": "NPRB_0002; NPRB_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Keep oxygen high in the beds, toward saturation. Wash and disinfect rafts, tools and the seeding area between crops.",
+     "basis": "NPRB_0002; NCD_0002"
+    },
+    {
+     "term": "long",
+     "text": "Control the root-zone temperature: lettuce and spinach grow best in water at 20-22 C, cooler than the tilapia loop.",
+     "basis": "NPRB_0002; NPRB_0001"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "pests_on_seedlings",
+   "area": "nursery",
+   "station": "nursery",
+   "phase": "operation",
+   "title": "Aphids, thrips or whitefly on seedlings",
+   "signs": "Insects under the leaves; curled or sticky leaves; small flying insects.",
+   "causes": "Pests come in through vents and doors and spread from tray to tray. Chemical sprays are not possible in a unit with fish.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove infested leaves or plants by hand or with a strong water jet. Do not use chemical pesticides: they can kill the fish and the bacteria.",
+     "basis": "NPRB_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Hang blue sticky cards for thrips and yellow cards for whitefly. Check the plants often. Release lacewings early.",
+     "basis": "NPRB_0003; NCD_0006"
+    },
+    {
+     "term": "long",
+     "text": "Put insect screens on vents and doors.",
+     "basis": "NPRB_0003"
+    }
+   ],
+   "game_rules": []
   }
  ]
 }

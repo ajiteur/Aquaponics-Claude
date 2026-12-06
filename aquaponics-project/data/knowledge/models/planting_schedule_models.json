@@ -1,0 +1,49 @@
+{
+  "model_id": "planting_schedule_v0",
+  "status": "candidate",
+  "approval_status": "pending_user_review",
+  "approval_batch": "batch_045",
+  "label": "Planting schedule matched to the fish: grow-bed area per crop from the fish feed, staggered planting groups, sowing dates from the nursery lead time, and a nitrogen check. Scenario estimate, not validated.",
+  "_how_to_edit": "Rules and design choices for src/planting_schedule.py. Crop values (nursery days, cycle days, plant density, cuts per planting, nursery cell density, feed ratio band) come from data/catalog/species_sizing_v0.json, not from here. A new crop needs only its catalog entry.",
+  "planting_interval_days": {
+    "value": 7,
+    "kind": "design_choice",
+    "basis": "Weekly staggered planting and harvest, as in the UVI commercial raft system (27 cases of lettuce a week with staggered planting, LET_0006). Weekly also fits the weekly routine tasks in FAO TP 589 (FFP and MNT routine truths). A user input: any whole number of days works.",
+    "truths": ["LET_0006"]
+  },
+  "area_rule": {
+    "method_a": "grow-bed area = mean daily fish feed / feeding rate ratio (g feed / m2 / day). The ratio band is per crop in the catalog (UVI design band 60-100 for leafy greens and herbs). The high ratio gives the smallest area.",
+    "method_b": "the largest grow-bed area at which the year-long nitrogen balance (src/nitrogen_balance.py) keeps the mean nitrate score at or above nitrate_score_floor. More plants take up more nitrate, so the score falls as the area grows.",
+    "nitrate_score_floor": {
+      "value": 0.9,
+      "kind": "design_choice",
+      "basis": "The same floor as the nitrate_short problem rule in scripts/nitrogen_balance_year.py (Approval Batch 041). Score = nitrate / the crop profile's anchor nitrate, capped at 1."
+    },
+    "agreement_check": "Method A (middle of the band) and method B agree when they differ by 20 % or less. A larger gap is reported as a finding, not forced."
+  },
+  "groups_rule": "planting groups = ceil(cycle days / planting interval). One group is harvested (or cut) each interval. Each group holds its bed for groups x interval days; days beyond the crop cycle are reported as idle or late-harvest days. A cut-and-regrow crop is replanted after its cuts per planting, so a group is sown every interval x cuts per planting days.",
+  "nursery_rule": {
+    "lead_time": "sow day = transplant day - sow_to_transplant_days (catalog). The seedlings for a group are sown one lead time before the group's bed is cleared.",
+    "seedlings_in_nursery_at_once": "seedlings per sowing x ceil(sow_to_transplant_days / sowing interval). Tray area = that count / nursery cell density (catalog low and high). Tray area only, no aisles.",
+    "nursery_share_check": {
+      "value": 0.5,
+      "basis": "Alabama Extension ANR-2954: 'the nursery area should allow for 50 percent of the transplants needed for the growout area' (NUR_0002). Reported as a check against the schedule's own seedling count, not used to size the trays.",
+      "truths": ["NUR_0002"]
+    },
+    "spare_seedlings": {
+      "lettuce": {
+        "sow_factor": 1.25,
+        "basis": "Rutgers lettuce research: 'At least 80% of the seedlings were normally found to be uniform enough' at six days (NCD_0003); 1 / 0.8 = 1.25 seeds sown per transplant. Low confidence: one research nursery.",
+        "truths": ["NCD_0003"]
+      },
+      "_other_crops": "No sourced uniformity or germination share for basil or coriander: the spare is reported as a gap and the seedling count is the net transplant count. Run a 10-seed germination test on each seed lot (NPRB_0004) and set the spare from it."
+    }
+  },
+  "carp_rule": "The daily engine has no carp growth model (game locked note). For carp the mean feed is read from the catalog: annual production (kg / m3 rearing tank / year) x FCR x tank volume / 365. Method A only; no nitrogen check.",
+  "limits": [
+    "Plant cycle days are catalog ranges (low and high cases). No sourced plant growth response to temperature is in the planting model, so water temperature changes the fish cycle only.",
+    "Method B needs a crop-cycle profile: basil and lettuce only. Coriander and carp get method A only.",
+    "Mixed crops share one area by the user's split; the nitrogen check runs one crop at a time.",
+    "Cost figures are not part of this model."
+  ]
+}

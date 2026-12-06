@@ -62,7 +62,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006]]: CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices of EUR 7.50 (Kenya), 8.00 (Ethiopia) and 9.25 (Israel) per kg box, dated March 2020.
 - [[Truths/Costs and Economics/UE_0008 Flemish VBT auction weekly realised producer prices for lettuce|UE_0008]]: Flemish VBT auction weekly realised producer prices for lettuce ('Sla') ranged from about EUR 0.19 (week 24, 2025) to EUR 0.72 (week 24, 2024) per unit, probably per head.
 
-## Also relevant here (11)
+## Also relevant here (13)
 
 Filed under another topic, but tagged with this one too.
 
@@ -77,6 +77,8 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Fish Growth and Feed/FST_0003 SRAC 282 The generally accepted size for the live tilapia market is|FST_0003]]: SRAC 282: "The generally accepted size for the live tilapia market is approximately 1.5 pounds (680 g)", while fish of 0.75 pound (340 g) to 2.0 pounds (908 g) find acceptance in some areas.
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010]]: In tilapia feeding trials, replacing 25-75% of fishmeal protein with black soldier fly larvae meal (26 weeks, cages, Kenya) and replacing up to 75% of a commercial feed with BSF larvae meal (42 days, tanks, Sri Lanka) gave no significant difference in growth from the control, while 100% replacement of the commercial feed reduced growth; the Sri Lanka study calculated a feed cost saving of LKR 150 per kg at 75% substitution (commercial feed LKR 600/kg, BSF meal LKR 400/kg).
 - [[Truths/Nitrogen Cycle/HYN_0001 In small recirculating deep-water-culture basil systems fed a|HYN_0001]]: In small recirculating deep-water-culture basil systems fed a 10N-3.4P-13.3K water-soluble fertiliser at 178 mg/L N every two weeks, greenhouse plants took up all the N supplied after week 4, while plants grown indoors took up less than 50% of the N provided (Solis-Toapanta, Fisher & Gomez 2020).
+- [[Truths/Components and Design/MNT_0011 SRAC 454 on raft-tank liners a 20-mil polyethylene liner has 'an|MNT_0011]]: SRAC 454 on raft-tank liners: a 20-mil polyethylene liner has 'an expected life of 12 to 15 years'; 'Nylon-reinforced, neoprene rubber liners are not recommended either'; with steel-walled tanks 'the steel walls gradually rust'.
+- [[Truths/Components and Design/MNT_0015 University of Maryland Extension EM-2023-0698 (Franchini, Izursa and|MNT_0015]]: University of Maryland Extension EM-2023-0698 (Franchini, Izursa and Little, updated 23 October 2024) costs a low-cost IBC media-bed unit at 2023 US prices: food-grade repurposed 275-gallon IBC USD 65, air pump USD 74.60, air stone USD 6, grow media four 50 L bags USD 149.44, biofilter kit USD 75.67, total stated USD 405.35 (the line items sum to USD 409.35); about 10 percent of the water is lost to evaporation each week; dechlorinate top-up water for about 24 hours with an air bubbler; 'Cleaning the tank ensures there are no trace materials from the previous cargo that can harm the fish'; the filled tank weighs 'up to 2,330 lbs'.
 
 ## Related Notes
 

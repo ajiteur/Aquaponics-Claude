@@ -10,8 +10,8 @@ Every number comes from that file, which points to the truths behind it.
                                              report when each phase ends, when the tank reaches its
                                              density limit (move or split day), and oxygen use then
 
-Mortality is not modelled: the fish count stays fixed. Oxygen use is fish respiration only (no
-biofilter or plant roots). Scenario estimate, not validated. Not fish safety, aeration adequacy or
+The stage plan holds the fish count fixed; deaths are in src/fish_mortality.py (Batch 043).
+Oxygen use is fish respiration only (no biofilter or plant roots). Scenario estimate, not validated. Not fish safety, aeration adequacy or
 total oxygen demand.
 
 Usage (from the aquaponics-project folder):
@@ -144,7 +144,7 @@ def stage_plan(species: str, start_g: float, target_g: float, fish_count: int, t
         "move_rule": model["move_rule"]["text"],
         "harvest": harvest,
         "tank_volume_needed_at_harvest_l": (round(harvest["biomass_kg"] / limit["high"] * 1000.0) if harvest else None),
-        "mortality": "not modelled: fish count held",
+        "mortality": "not applied in the stage plan: fish count held (deaths: src/fish_mortality.py)",
         "estimate_status": "scenario_estimate",
         "label": LABEL,
     }

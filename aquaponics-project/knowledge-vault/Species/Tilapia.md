@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (117)
+## Truths (131)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -91,6 +91,11 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FISH_0028 In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg|FISH_0028 In clean water (96 L aquaria, 50 percent daily exchange, DO 6 to 7 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to|FISH_0029 In a tilapia and lettuce NFT aquaponic trial (800 L fish tanks, 28 to]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56|FISH_0030 In a monosex Nile tilapia and lettuce aquaponic trial (Kenya, 56]] (provisional)
+- [[Truths/Fish Growth and Feed/FMORT_0001 In the UVI aquaponic system, Nile tilapia stocked at 77 fish per m3|FMORT_0001 In the UVI aquaponic system, Nile tilapia stocked at 77 fish per m3]] (provisional)
+- [[Truths/Fish Growth and Feed/FMORT_0002 In two outdoor tank trials with a suspended bacterial (biofloc-type)|FMORT_0002 In two outdoor tank trials with a suspended bacterial (biofloc-type)]] (provisional)
+- [[Truths/Fish Growth and Feed/FMORT_0004 Tilapia fingerlings of 2-3 cm reared 42 days at 50 fish per small|FMORT_0004 Tilapia fingerlings of 2-3 cm reared 42 days at 50 fish per small]] (provisional)
+- [[Truths/Fish Growth and Feed/FMORT_0005 FAO's tilapia seed production text reports that only about half of|FMORT_0005 FAO's tilapia seed production text reports that only about half of]] (provisional)
+- [[Truths/Fish Growth and Feed/FMORT_0015 SRAC 282 tank farms apply 'assumptions about mortality rate' to set|FMORT_0015 SRAC 282 tank farms apply 'assumptions about mortality rate' to set]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0001 SRAC 282 recommends a phased tank approach fry or fingerlings are|FST_0001 SRAC 282 recommends a phased tank approach fry or fingerlings are]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FST_0002 SRAC 282 highly aerated tilapia tanks in which fish are fed for good|FST_0002 SRAC 282 highly aerated tilapia tanks in which fish are fed for good]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0003 SRAC 282 The generally accepted size for the live tilapia market is|FST_0003 SRAC 282 The generally accepted size for the live tilapia market is]] (accepted, approved)
@@ -114,6 +119,9 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour]] (accepted, approved)
 - [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L]] (provisional)
+- [[Truths/Nitrogen Cycle/FMORT_0008 Boyd (2013) lists a 96-hour LC50 of 2.88 mg per L NH3-N for tilapia|FMORT_0008 Boyd (2013) lists a 96-hour LC50 of 2.88 mg per L NH3-N for tilapia]] (provisional)
+- [[Truths/Nitrogen Cycle/FMORT_0009 In a 96-hour static test (ammonium chloride) on Nile tilapia|FMORT_0009 In a 96-hour static test (ammonium chloride) on Nile tilapia]] (provisional)
+- [[Truths/Nitrogen Cycle/FMORT_0010 For fertilised eggs and newly hatched larvae of Nile tilapia, the|FMORT_0010 For fertilised eggs and newly hatched larvae of Nile tilapia, the]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L|OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to|OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to]] (provisional)
@@ -123,8 +131,14 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Truths/Oxygen and Water Quality/FEED_0007 Shoko et al. (2014) measured diurnal water quality in Nile tilapia|FEED_0007 Shoko et al. (2014) measured diurnal water quality in Nile tilapia]] (accepted, approved)
+- [[Truths/Oxygen and Water Quality/FMORT_0003 FAO's Nile tilapia fact sheet gives lower and upper lethal|FMORT_0003 FAO's Nile tilapia fact sheet gives lower and upper lethal]] (provisional)
+- [[Truths/Oxygen and Water Quality/FMORT_0013 Nile tilapia held at 27 C in severe hypoxia of 2.1 kPa O2 (10 percent|FMORT_0013 Nile tilapia held at 27 C in severe hypoxia of 2.1 kPa O2 (10 percent]] (provisional)
+- [[Truths/Oxygen and Water Quality/FMORT_0014 PeerJ (2023) cites a semi-lethal low temperature of 9.39-10.13 C for|FMORT_0014 PeerJ (2023) cites a semi-lethal low temperature of 9.39-10.13 C for]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at|FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a|FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a]] (accepted, approved)
+- [[Truths/Oxygen and Water Quality/FST_0016 Kim & Jo (1999b) in a commercial-scale recirculating tank (390 kg of|FST_0016 Kim & Jo (1999b) in a commercial-scale recirculating tank (390 kg of]] (provisional)
+- [[Truths/Oxygen and Water Quality/FST_0017 Biswas & Takeuchi (2002) adult Nile tilapia (102-107 g) at 28 C in a|FST_0017 Biswas & Takeuchi (2002) adult Nile tilapia (102-107 g) at 28 C in a]] (provisional)
+- [[Truths/Oxygen and Water Quality/FST_0018 Moffatt et al. (2022) juvenile Nile tilapia (19.5 g) at 26 C fed a 2%|FST_0018 Moffatt et al. (2022) juvenile Nile tilapia (19.5 g) at 26 C fed a 2%]] (provisional)
 - [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an]] (accepted, approved)

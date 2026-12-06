@@ -37,6 +37,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 **Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
 
+## 2026-12-05: Fish Survival and Deaths concept
+
+**What was done:** new concept `fish-survival` (Fish Survival and Deaths, home topic Fish Growth and Feed) in `src/truth_tags.py`. Truths FMORT_0001-0015 in `data/knowledge/atomic_facts/fish_mortality_facts.json`; the fact-id prefix needs no new folder rule, because each truth's first topic picks its folder. Hand-written [[Learnings/Fish Deaths|Fish Deaths]].
+
+**Why:** fifteen new truths and several older ones (FISH_0006, FST_0008, CARP_0004, FFP_0005) answer one question: how many fish die, and what kills them. That passes the concept rule (three or more truths).
+
+**Alternatives rejected:** folding the truths into Fish Life Stages and Tank Moves (that concept is about sizes and moves); putting the lethal limits only under Water Temperature Limits and Ammonia Toxicity (they stay there too, as second concepts, but the deaths question needs one home).
+
+**Mistakes made:** none found before the commit.
+
+**Future suggestions:** when disease truths arrive, decide whether disease gets its own concept. Trigger: three or more disease outbreak truths.
+
+**Sources consulted:** this note's earlier entries; the Decisions Log.
+
 ## 2026-12-05: Farm Routines and Records concept
 
 **What was done:** new concept `farm-routines-records` (Farm Routines and Records, home topic Fish Growth and Feed) in `src/truth_tags.py`, and fact-id prefix `FFP` → Fish Growth and Feed. Truths FFP_0001-0011 in `data/knowledge/atomic_facts/fish_farm_practice_facts.json`. Hand-written [[Learnings/Fish Farm Practice|Fish Farm Practice]] with the routine table, the records checklist and the copy list.
@@ -48,6 +62,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 **Mistakes made:** none found before the commit.
 
 **Future suggestions:** when plant-side routines (bed checks, harvest records) get truths, decide whether this concept moves to System Basics. Trigger: three or more plant routine truths.
+
+## 2026-12-05: Maintenance and Safe Materials concept
+
+**What was done:** new concept `maintenance-materials` (Maintenance and Safe Materials, home topic Components and Design) in `src/truth_tags.py`, and fact-id prefix `MNT` → Components and Design. Truths MNT_0001-0015 in `data/knowledge/atomic_facts/maintenance_materials_facts.json`. Hand-written [[Learnings/Setup and Maintenance Guide|Setup and Maintenance Guide]] with set-up parts, the maintenance schedule, spares and the avoid list.
+
+**Why:** fifteen truths answer one question: which materials are safe, and when and how is each part cleaned or replaced. That passes the concept rule (three or more truths).
+
+**Alternatives rejected:** folding them into Pumps and Aeration (only three of the fifteen are about pumps or air); folding them into Farm Routines and Records (that concept is about fish checks and records, not parts); a new topic (the topic list stays at ten).
+
+**Mistakes made:** none found before the commit.
+
+**Future suggestions:** if the concept passes about 25 truths, split it into "safe materials" and "maintenance intervals". Trigger: the next maintenance research pass. Wire the yearly spares into the catalog as running inputs when Batch 044 C3 is built.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
 
 **Sources consulted:** this note's earlier entries; the Decisions Log.
 

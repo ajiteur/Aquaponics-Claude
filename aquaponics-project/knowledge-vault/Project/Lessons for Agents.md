@@ -17,6 +17,48 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Try the web-fetch tool when curl is blocked
+
+- **What happened:** `curl` could not download the Huisman carp thesis from `edepot.wur.nl`: the proxy refused the host. The web-fetch tool read the same PDF.
+- **Why:** the container proxy and the web-fetch tool use different network paths.
+- **Fix:** when the proxy refuses a host, read the page with the web-fetch tool before you call the source a gap. Record the method in the research report.
+- **Check:** the source table in the report names the method for each source.
+
+## 2026-12-06: Probe a model's response before you define a search rule on it
+
+- **What happened:** the plan defined the nitrogen check as "the largest area where the mean nitrate score stays at 0.9". The first run found no such area. The raft is also the biofilter, so a small area made ammonia build up, and the score did not rise as the area fell.
+- **Why:** the search rule was written from the plan, before the score was run over a range of areas.
+- **Fix:** before you build a solver or a bisection on a model output, run the output over 5-7 input values. Check that it moves in one direction. If it does not, search for a window between two limits.
+- **Check:** the run file or test shows the probe values next to the rule (planting schedule thread: areas 4-30 m², nitrate score and TAN).
+
+## 2026-12-06: Use the browser pane for J-Stage and KoreaScience PDFs
+
+- **What happened:** the full texts of two tilapia oxygen papers could not be read. J-Stage blocked the web-fetch tool (robots.txt), and the proxy refused koreascience.or.kr. The day and night oxygen values stayed a gap.
+- **Why:** these hosts block automated readers.
+- **Fix:** read `jstage.jst.go.jp` and `koreascience.or.kr` PDFs through the user's built-in browser pane. Until then, use the abstract and label the truth "read from abstract only".
+- **Check:** the truth's `source_gate_reason` names how the source was read.
+
+## 2026-12-05: Paste the commit attribution lines, do not retype them
+
+- **What happened:** the first fish deaths commit carried a wrong Claude-Session URL. The id was retyped from memory and mixed with the coordinator's session id. It was amended before the push.
+- **Why:** the attribution lines were typed by hand, not copied from the system note.
+- **Fix:** copy the Co-Authored-By and Claude-Session lines exactly from the attribution note. Check the commit message before you push.
+- **Check:** `git log -1 --format=%B | tail -2` shows the session URL from the note.
+
+## 2026-12-05: Check which end of a range the code reads before you sweep it
+
+- **What happened:** the first sensitivity run showed the density limit (10-20 kg/m³) as a 104 % cost swing. The year run reads the high end (20) and the stocking size reads the low end (50 g), so the base sat at one end and the whole swing went one way.
+- **Why:** a `{low, high}` block in canon is not always used at its middle. Each reader picks the end it needs.
+- **Fix:** before you sweep a `{low, high}` block, find the line that reads it (`grep -rn "<key>" src scripts`). Say in the result which end the base case uses.
+- **Check:** the Sensitivity Ranking note states the base end for each top value that is a `{low, high}` block.
+
+## 2026-12-05: Read official GST rates from the GST Council press release
+
+- **What happened:** the West Bengal consolidated GST rate chart could not be read. The web-fetch tool hit a robots.txt error, and curl got a proxy 403.
+- **Why:** the state tax site blocks automated access.
+- **Fix:** for India GST rates, read the GST Council or PIB press release first (gstcouncil.gov.in). Use a Tier 3 rate list only for rates the press release does not change, and label it Tier 3.
+- **Check:** each GST rate in the catalog names its source id and tier.
+
 ## 2026-12-05: Use the browser pane for NFDB and Vikaspedia pages
 
 - **What happened:** the web-fetch tool could not read the NFDB carp Package of Practices PDF (robots.txt error) or the Vikaspedia carp page (it returned only the page metadata, not the body). The carp tank practice stayed a gap.
