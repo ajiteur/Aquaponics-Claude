@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Use the browser pane for J-Stage and KoreaScience PDFs
+
+- **What happened:** the full texts of two tilapia oxygen papers could not be read. J-Stage blocked the web-fetch tool (robots.txt), and the proxy refused koreascience.or.kr. The day and night oxygen values stayed a gap.
+- **Why:** these hosts block automated readers.
+- **Fix:** read `jstage.jst.go.jp` and `koreascience.or.kr` PDFs through the user's built-in browser pane. Until then, use the abstract and label the truth "read from abstract only".
+- **Check:** the truth's `source_gate_reason` names how the source was read.
+
 ## 2026-12-05: Paste the commit attribution lines, do not retype them
 
 - **What happened:** the first fish deaths commit carried a wrong Claude-Session URL. The id was retyped from memory and mixed with the coordinator's session id. It was amended before the push.

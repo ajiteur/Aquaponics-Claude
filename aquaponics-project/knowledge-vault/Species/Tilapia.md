@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (128)
+## Truths (131)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -136,6 +136,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/FMORT_0014 PeerJ (2023) cites a semi-lethal low temperature of 9.39-10.13 C for|FMORT_0014 PeerJ (2023) cites a semi-lethal low temperature of 9.39-10.13 C for]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at|FST_0009 Nile tilapia oxygen consumption (mg O2 per kg fish per h) measured at]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a|FST_0010 Nile tilapia acclimated to six temperatures from 18 to 38 C had a]] (accepted, approved)
+- [[Truths/Oxygen and Water Quality/FST_0016 Kim & Jo (1999b) in a commercial-scale recirculating tank (390 kg of|FST_0016 Kim & Jo (1999b) in a commercial-scale recirculating tank (390 kg of]] (provisional)
+- [[Truths/Oxygen and Water Quality/FST_0017 Biswas & Takeuchi (2002) adult Nile tilapia (102-107 g) at 28 C in a|FST_0017 Biswas & Takeuchi (2002) adult Nile tilapia (102-107 g) at 28 C in a]] (provisional)
+- [[Truths/Oxygen and Water Quality/FST_0018 Moffatt et al. (2022) juvenile Nile tilapia (19.5 g) at 26 C fed a 2%|FST_0018 Moffatt et al. (2022) juvenile Nile tilapia (19.5 g) at 26 C fed a 2%]] (provisional)
 - [[Truths/Oxygen and Water Quality/OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to|OPG_0004 Fish-culture guidance protects fish against nitrite by adding salt to]] (provisional)
 - [[Truths/Oxygen and Water Quality/OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating|OWQ_0001 Extension guidance for tank-cultured Nile tilapia gives an operating]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an|OWQ_0002 Nile tilapia feed intake keeps rising with dissolved oxygen up to an]] (accepted, approved)

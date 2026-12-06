@@ -4,6 +4,28 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-06: Fish oxygen by size in the pump and aerator model (scenario estimate, not validated)
+
+Tags: #topic/oxygen-water-quality #topic/fish-growth-feed #species/tilapia
+
+Fish oxygen now comes from the size-by-temperature table, and the aerator is sized for the harvest load ([[Project/Approvals/Approval Batch 046|Approval Batch 046]]). Answer note: [[Learnings/Fish Oxygen Use by Size and Meal|Fish Oxygen Use by Size and Meal]]. Run: basil raft scenario (100 tilapia, 80 g start, 2,000 L fish tank, 28 C, 1 % feed), 300 days, aerator energy only.
+
+| Run | Before | After |
+|---|---:|---:|
+| Design O2 rate for sizing, kg/h | 0.0056 | 0.046 |
+| NL aerators (175 W air pump) | 1 | 3 |
+| NL aerator kWh/day, on 24 h | 4.2 | 12.6 |
+| NL aerator kWh/day, DO control | 0.38 | 0.55 |
+| India aerators (1.5 kW blower) | 1 | 1 |
+| India aerator kWh/day, DO control | 1.81 | 2.16 |
+| Lowest DO, DO control, mg/L | 4.79 | 4.77 |
+
+- **Day 1 sizing was 8 times too small for the harvest load.** The first-day feed of 80 g fish set the aerator size.
+- **At a 1 % ration the old feed rule halved fish oxygen.** Day 1: table 0.063 kg O2/day vs feed rule 0.03. Fish breathe even when fed little.
+- **The new sizing is cautious.** It stacks the high demand end, the 1.5 peak factor, the low-efficiency transfer end and the band-midpoint feed (2.25 %). One NL air pump still held DO above 7 mg/L on 24 h at 1 % feed. With a 0.4 kg/day design feed, NL needs 2 air pumps, not 3.
+- **One meal a day peaks at 2.0x the mean** (FST_0016), above the 1.5 sizing factor. Two or more meals stay at or below 1.5x. In this run the meal peak stayed within aerator capacity in both markets.
+- **India's blower is oversized either way.** The cost lever is a smaller air pump (none in the catalog yet).
+
 ## 2026-12-05: Fish deaths in the daily engine and the year run (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/oxygen-water-quality #topic/nitrogen-cycle #species/tilapia #species/common_carp #species/basil

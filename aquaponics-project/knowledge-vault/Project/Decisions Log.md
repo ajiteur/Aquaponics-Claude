@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Size the aerator on fish size and the harvest load
+
+- **Use the fish size table for fish oxygen, and size the aerator for the harvest load (plan A).** Decided by Ajit (decision card in the thread "Wire fish oxygen need by size into aerators", 2026-12-06). Reason: it closes the open gap with approved data and adds no new numbers. Option B (daily only) left the aerator too small for big fish.
+- **Also check the fish day/night and meal cycle.** Asked by Ajit (project chat, 2026-12-06). Done as a report-only meal-peak check with three candidate truths (FST_0016-0018). Day and night values stay a gap.
+- **Model choices wait for Ajit** in [[Project/Approvals/Approval Batch 046|Approval Batch 046]].
+
 ## 2026-12-05: Add fish deaths to the model
 
 - **Research a daily death rate per stage and add it to the model.** Asked by Ajit (project chat, 2026-12-05, "let us do 1 and 3"): step 3 of the coordinator's plan, because fish counts never fell.
