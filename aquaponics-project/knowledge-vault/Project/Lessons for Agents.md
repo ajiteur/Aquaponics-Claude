@@ -17,6 +17,12 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Probe a model's response before you define a search rule on it
+
+- **What happened:** the plan defined the nitrogen check as "the largest area where the mean nitrate score stays at 0.9". The first run found no such area. The raft is also the biofilter, so a small area made ammonia build up, and the score did not rise as the area fell.
+- **Why:** the search rule was written from the plan, before the score was run over a range of areas.
+- **Fix:** before you build a solver or a bisection on a model output, run the output over 5-7 input values. Check that it moves in one direction. If it does not, search for a window between two limits.
+- **Check:** the run file or test shows the probe values next to the rule (planting schedule thread: areas 4-30 m², nitrate score and TAN).
 ## 2026-12-06: Use the browser pane for J-Stage and KoreaScience PDFs
 
 - **What happened:** the full texts of two tilapia oxygen papers could not be read. J-Stage blocked the web-fetch tool (robots.txt), and the proxy refused koreascience.or.kr. The day and night oxygen values stayed a gap.

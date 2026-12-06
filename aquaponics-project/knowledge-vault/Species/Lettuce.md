@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (59)
+## Truths (61)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -55,6 +55,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the|NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the]] (provisional)
 - [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (accepted, approved)
 - [[Truths/Plants and Light/NCD_0003 A.J. Both (Rutgers), 'Ten Years of Hydroponic Lettuce Research'|NCD_0003 A.J. Both (Rutgers), 'Ten Years of Hydroponic Lettuce Research']] (accepted, approved)
+- [[Truths/Plants and Light/NPRB_0001 Sutton et al. (2006), review of Pythium root rot in hydroponic crops|NPRB_0001 Sutton et al. (2006), review of Pythium root rot in hydroponic crops]] (provisional)
+- [[Truths/Plants and Light/NPRB_0002 e-GRO Alert 7(6), 'Root disease management in hydroponic systems'|NPRB_0002 e-GRO Alert 7(6), 'Root disease management in hydroponic systems']] (provisional)
 - [[Truths/Plants and Light/NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug|NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug]] (provisional)
 - [[Truths/Plants and Light/NUR_0002 Alabama Extension (ANR-2954) states for hydroponic greenhouse|NUR_0002 Alabama Extension (ANR-2954) states for hydroponic greenhouse]] (accepted, approved)
 - [[Truths/Plants and Light/NUR_0003 Alabama Extension (ANR-2903, greenhouse lettuce) states that|NUR_0003 Alabama Extension (ANR-2903, greenhouse lettuce) states that]] (accepted, approved)

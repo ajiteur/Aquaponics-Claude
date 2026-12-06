@@ -4,6 +4,26 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-06: Planting cycles matched to staggered fish tanks (scenario estimate, not validated)
+
+Tags: #topic/plants-light #topic/nitrogen-cycle #topic/system-basics #species/tilapia #species/common_carp #species/basil #species/lettuce #species/coriander
+
+New candidate model `src/planting_schedule.py` ([[Project/Approvals/Approval Batch 045|Approval Batch 045]]). Answer note: [[Learnings/Planting Schedule|Planting Schedule]]. Unit: starter unit, feeding plan, 4,700 L in 4 staggered tanks, water 27-29 °C.
+
+| Item | Basil | Lettuce | Coriander |
+|---|---|---|---|
+| Grow bed by UVI feed ratio (m²) | 8.7-14.5 | 8.7-14.5 | 8.7-14.5 |
+| Planting groups (weekly) | 4 (4 cuts each) | 3-5 | 3-4 |
+| Sow before planting (days) | 14-21 | 11-21 | 11-19 |
+| Nitrogen window, 1.5 % of volume exchange (m²) | 5.4-5.9 | 5.4-6.2 | no profile |
+| Nitrogen window, UVI 7.8 L/m²/day exchange (m²) | 5.4-11.5 | 5.4-11.0 | no profile |
+
+- **Staggered fish keep the feed level** (686-1,088 g a day): a fixed area with weekly planting matches them. Planting dates need not follow the 39-day fish harvests.
+- **Water exchange rule decides the nitrogen match.** At 800 L per m² (UVI 520), 1.5 % of volume a day holds nitrate at 75 % of the anchor and basil yield about 22 % lower. Exchange per m² of grow bed makes the two methods agree.
+- **Cooler water (22 °C):** fish harvests every 43.5 days, area 7.8-12.9 m².
+- **Carp (catalog):** 10.0-16.7 m² for the same tank.
+
+**Model limits:** plant cycle days do not change with temperature; coriander and carp get method A only; mixes are checked by area only.
 ## 2026-12-06: Fish oxygen by size in the pump and aerator model (scenario estimate, not validated)
 
 Tags: #topic/oxygen-water-quality #topic/fish-growth-feed #species/tilapia
