@@ -120,7 +120,7 @@
     },
     {
       "fact_id": "NPRB_0003",
-      "statement": "FAO small-scale aquaponics manual, plant health section (as reproduced with permission by FarmHub): 'Any strong chemical pesticide could be fatal for fish as well as the beneficial bacteria living in system'; 'it is possible to reduce pest prevalence by adding physical barriers'; 'Screens do not suppress or eradicate pests, they only exclude most of them'; 'plants should be inspected regularly for early signs of infection or pest presence'; 'Blue sticky cards trap adult stages of thrips while yellow sticky cards trap whiteflies and microlepidoptera'; removal of heavily infested leaves or plants 'either by hand or using a high-pressured stream of water'; 'Beneficial or predator insects such as lacewings are introduced into the plant growing space'.",
+      "statement": "FAO small-scale aquaponics manual (TP 589), plant health section: 'Any strong chemical pesticide could be fatal for fish as well as the beneficial bacteria living in system'; 'it is possible to reduce pest prevalence by adding physical barriers'; 'Screens do not suppress or eradicate pests, they only exclude most of them'; 'plants should be inspected regularly for early signs of infection or pest presence'; 'Blue sticky cards trap adult stages of thrips while yellow sticky cards trap whiteflies and microlepidoptera'; removal of heavily infested leaves or plants 'either by hand or using a high-pressured stream of water'; 'Beneficial or predator insects such as lacewings are introduced into the plant growing space'.",
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
@@ -131,26 +131,39 @@
       },
       "qualifiers": {},
       "source_metadata": {
-        "source_id": "fao_2014_somerville_small_scale_aquaponics",
-        "source_type": "intergovernmental_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C., Cohen M., Pantanella E., Stankus A., Lovatelli A. (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 6.5. Read via https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/6-plants-in-aquaponics/plant-health-pest-and-disease-control/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 6.4 'Plant health, pest and disease control' (pp. 94-100)"
       },
       "review_metadata": {
         "reviewed_from": "planting schedule and nursery problems thread (web reads 2026-12-06)",
         "read_date_local": "2026-12-06",
         "read_method": "web page read 2026-12-06 (FarmHub reproduction of FAO TP 589 section 6.5)",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO is Tier 1, but the text was read on a third-party reproduction; the FAO PDF body (pp. 93-101) did not load.",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on pp. 94-100.",
         "confidence_reason": "Johnny's cilantro guide (NCD_0006) agrees on aphids indoors and early release of lacewings. Read from a mirror, so medium not high.",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_2014_somerville_small_scale_aquaponics",
+            "fao_tp589_somerville_2014",
             "johnnys_cilantro_production_8306"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "94",
+            "95",
+            "96",
+            "98",
+            "100"
+          ],
+          "result": "All quotes match the FAO PDF word for word."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -165,7 +178,8 @@
         "reviewed_by": "Claude (planting schedule thread), 2026-12-06"
       },
       "added_date_local": "2026-12-06",
-      "approval_batch": "batch_045"
+      "approval_batch": "batch_045",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "NPRB_0004",

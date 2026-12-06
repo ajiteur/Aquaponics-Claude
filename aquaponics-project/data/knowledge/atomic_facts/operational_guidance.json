@@ -162,11 +162,27 @@
           "source_ids": [
             "abd_el_hack_2022_ijb",
             "srac_282",
-            "tran_duy_2012_aquac_res"
+            "tran_duy_2012_aquac_res",
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Tilapia growth in cool, low-oxygen and crowded water.md",
-        "cross_check_note": "Checked against canon OWQ_0001 (SRAC 282 operating DO 5.0-7.5 mg/L, accepted), OWQ_0002 (intake rises to about 5.5 mg/L in big fish, accepted) and FISH_0013 (intake falls at low DO). Not a claim of fish safety or aeration adequacy."
+        "cross_check_note": "Checked against canon OWQ_0001 (SRAC 282 operating DO 5.0-7.5 mg/L, accepted), OWQ_0002 (intake rises to about 5.5 mg/L in big fish, accepted) and FISH_0013 (intake falls at low DO). Not a claim of fish safety or aeration adequacy.",
+        "fao_cross_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "source": "Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589, https://www.fao.org/4/i4021e/i4021e.pdf",
+          "pages": [
+            "108",
+            "109",
+            "138",
+            "187"
+          ],
+          "finding": "FAO TP 589 does not give the 3 mg/L feeding stop. It says 'most fish require 4-5 mg/litre' (p. 108), lists DO >4 mg/litre for Nile tilapia (Table 7.1, p. 109), and for hypoxia advises to 'reduce feed' (Appendix 3, p. 187).",
+          "effect": "Supports the direction of the rule (feed less when DO is low); the thresholds still rest on SRAC 282 and the other sources. Corroboration status unchanged.",
+          "corroboration_status_before": "corroborated",
+          "approval_batch": "batch_048"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -221,17 +237,31 @@
         "reviewed_from": "research reports already in the repo (no new web reads)",
         "source_gate": "trusted",
         "source_gate_reason": "Tier 1 extension sources, but they disagree with each other on the basis of the ratio.",
-        "confidence_reason": "Chloride protection is shown in tilapia (Yanbo 2006), but the dose ratio conflicts between sources and SRAC 452 contradicts itself; salt also adds sodium, which aquaponics guidance keeps below about 50 mg/L (OPG_0002), so the rule may not carry over to a plant loop.",
+        "confidence_reason": "Chloride protection is shown in tilapia (Yanbo 2006), but the dose ratio conflicts between sources and SRAC 452 contradicts itself; salt also adds sodium, which aquaponics guidance keeps below about 50 mg/L (OPG_0002), so the rule may not carry over to a plant loop. FAO TP 589 adds a third basis, 1 g salt per litre then a full water change over 2 weeks (Table 8.4, p. 138).",
         "corroboration": {
           "status": "conflicting",
           "source_ids": [
             "srac_452",
             "uf_ifas_vm86",
-            "yanbo_2006_fpb_32_49"
+            "yanbo_2006_fpb_32_49",
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics oxygen and water quality.md",
-        "cross_check_note": "Same evidence as candidate OWQ_0027, which already carries the conflict; no new contradiction ticket opened. Conflict with the sodium rule in OPG_0002 is a reasoned caution, not a sourced finding."
+        "cross_check_note": "Same evidence as candidate OWQ_0027, which already carries the conflict; no new contradiction ticket opened. Conflict with the sodium rule in OPG_0002 is a reasoned caution, not a sourced finding.",
+        "fao_cross_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "source": "Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589, https://www.fao.org/4/i4021e/i4021e.pdf",
+          "pages": [
+            "138",
+            "187"
+          ],
+          "finding": "FAO TP 589 gives a third basis: 'If nitrite is high, add 1 g of salt for every litre to immediately neutralize the toxic water quality threat. Afterwards, change the entire water volume over a period of 2 weeks' (Table 8.4, p. 138); Appendix 3 lists a 'low Cl:NO2 ratio' as a cause and 'add chloride' as a remedy for nitrite poisoning (p. 187).",
+          "effect": "Stays conflicting: FAO doses salt per litre, not per unit of nitrite. 1 g NaCl per litre is about 600 mg/L chloride (our arithmetic from the NaCl formula), far above the SRAC 452 and UF/IFAS ratio doses at typical nitrite levels. Salt also adds sodium, which aquaponics guidance keeps low for plants (OPG_0002).",
+          "corroboration_status_before": "conflicting",
+          "approval_batch": "batch_048"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -352,15 +382,28 @@
         "reviewed_from": "research reports already in the repo (no new web reads)",
         "source_gate": "trusted",
         "source_gate_reason": "Tier 2 peer-reviewed proceedings from a university extension team.",
-        "confidence_reason": "One site and one summer, with 50 percent shade and a chiller in place; cultivar availability in India and the Netherlands was not checked.",
+        "confidence_reason": "One site and one summer, with 50 percent shade and a chiller in place; cultivar availability in India and the Netherlands was not checked. FAO TP 589 gives the same practice without naming cultivars (Appendix 1, p. 172).",
         "corroboration": {
-          "status": "single_source",
+          "status": "corroborated",
           "source_ids": [
-            "hochmuth_2017_proc_fshs_130_94"
+            "hochmuth_2017_proc_fshs_130_94",
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics warm water lettuce and temperature logging.md",
-        "cross_check_note": "Operating form of candidate OWQ_0053. Bolting at 26 C and above is in OWQ_0043 (FAO)."
+        "cross_check_note": "Operating form of candidate OWQ_0053. Bolting at 26 C and above is in OWQ_0043 (FAO).",
+        "fao_cross_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "source": "Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589, https://www.fao.org/4/i4021e/i4021e.pdf",
+          "pages": [
+            "172"
+          ],
+          "finding": "FAO TP 589 (Appendix 1, lettuce): 'When air and water temperatures increase during the season, use bolt-resistant (summer) varieties'; 'Water temperature > 26 °C may also favour bolting and leaf bitterness' (p. 172).",
+          "effect": "Corroborates the practice (pick bolting-resistant cultivars in hot seasons). The named cultivar results stay single-source (Hochmuth 2017), so confidence stays low.",
+          "corroboration_status_before": "single_source",
+          "approval_batch": "batch_048"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
@@ -552,11 +595,25 @@
           "status": "corroborated",
           "source_ids": [
             "cafre_hydroponic_leafy_salads_herbs",
-            "walters_2016_greenhouse_grower_basil"
+            "walters_2016_greenhouse_grower_basil",
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "data/sources/research_reports/markdown/Aquaponics water temperature ranges.md",
-        "cross_check_note": "Operating form of candidate OWQ_0045. Relevant to Dutch winter greenhouses and to Bengaluru record lows below 10 C (HEAT_0003)."
+        "cross_check_note": "Operating form of candidate OWQ_0045. Relevant to Dutch winter greenhouses and to Bengaluru record lows below 10 C (HEAT_0003).",
+        "fao_cross_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "source": "Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589, https://www.fao.org/4/i4021e/i4021e.pdf",
+          "pages": [
+            "169",
+            "170"
+          ],
+          "finding": "FAO TP 589 (Appendix 1, basil): temperature '18-30 °C, optimal 20-25 °C'; 'water temperatures higher than 21 °C, day and night, help to reduce plant stress and incidence of diseases' (pp. 169-170). It gives no cold-damage limit.",
+          "effect": "Consistent with keeping basil above about 12 °C; FAO's lower growing limit (18 °C) is higher than the cold-damage limit. Corroboration status unchanged.",
+          "corroboration_status_before": "corroborated",
+          "approval_batch": "batch_048"
+        }
       },
       "added_date_local": "2026-12-03",
       "contributes_to": {
