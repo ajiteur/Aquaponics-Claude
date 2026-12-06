@@ -7,8 +7,10 @@ Candidate model, pending review (Approval Batch 039). Data: data/knowledge/model
 Tilapia: ration = SRAC 282 size-table midpoint, capped at the fish's intake capacity (the high band x f_T x f_DO
 x f_NH3 of the tilapia growth model), and 0 below the DO stop level (NCRAC 114). The plan offers no more than
 the fish can eat.
-Common carp: ration from the FAO experimental table by weight and temperature (an upper bound, low
-confidence, UQ-025), and 0 below the stop temperature. Meals are spread evenly over a daytime window.
+Common carp: production-optimal ration from the FAO experimental table by weight and temperature (corroborated by
+Huisman's tank trials, candidate Batch 047), a feed-efficient low case where sourced, 0 below the stop temperature
+or at low DO, and at most 1 % of body weight between the DO stop and cut levels. Meals are spread evenly over a
+daytime window.
 
 Scenario estimate, not validated. Not fish safety.
 
@@ -67,6 +69,12 @@ def carp_table_pct(weight_g: float, temp_c: float, ration: dict) -> float:
     return float(ration["pct_body_weight"][row][col])
 
 
+def carp_efficient_pct(weight_g: float, temp_c: float, ration: dict) -> float | None:
+    """Feed-efficient carp ration (% body weight a day) where a source gives one, else None."""
+    return next((p["pct"] for p in ration["efficient_points"]["points"]
+                 if p["min_g"] <= weight_g < p["max_g"] and p["min_c"] <= temp_c < p["max_c"]), None)
+
+
 def ration(species: str, weight_g: float, temp_c: float, do_mg_l: float | None, nh3_n_mg_l: float | None,
            model: dict, growth_model: dict | None = None) -> dict:
     """Today's ration (% body weight), the full ration at good conditions, and why they differ."""
@@ -96,15 +104,28 @@ def ration(species: str, weight_g: float, temp_c: float, do_mg_l: float | None, 
     table = entry["ration"]
     full = max(carp_table_pct(weight_g, t, table) for t in (30.0, 24.0, 21.0, 18.0, 10.0))
     today = carp_table_pct(weight_g, temp_c, table)
-    stop = entry["stop_rules"]["temperature_stop_below_c"]["value"]
+    rules = entry["stop_rules"]
+    stop = rules["temperature_stop_below_c"]["value"]
+    do_stop, do_cut = rules["do_stop_at_or_below_mg_L"]["value"], rules["do_reduce_below_mg_L"]
     if temp_c < stop:
         today = 0.0
         reasons.append(f"water {temp_c:g} C is below {stop:g} C: carp stop feeding (FEED_0009)")
     elif today < full:
-        reasons.append(f"water {temp_c:g} C: the table ration is lower than in warm water (FEED_0008)")
-    reasons.append("carp ration is an upper bound, low confidence (UQ-025)")
-    return {"full_pct": full, "today_pct": today, "reasons": reasons, "confidence": "low",
-            "basis": "FAO experimental carp table (upper bound; UQ-025)"}
+        reasons.append(f"water {temp_c:g} C: the table ration is lower than in warm water (FEED_0008, FEED_0013)")
+    if do_mg_l is not None and do_mg_l <= do_stop:
+        today = 0.0
+        reasons.append(f"DO {do_mg_l:g} mg/L is at or below {do_stop:g}: stop feeding carp (FEED_0018, low confidence)")
+    elif do_mg_l is not None and do_mg_l < do_cut["value"] and today > do_cut["cap_pct_bw"]:
+        today = do_cut["cap_pct_bw"]
+        reasons.append(f"DO {do_mg_l:g} mg/L is below {do_cut['value']:g}: ration capped at {do_cut['cap_pct_bw']:g} % "
+                       f"of body weight (FEED_0018, low confidence)")
+    efficient = carp_efficient_pct(weight_g, temp_c, table)
+    reasons.append("carp ration is production-optimal (UQ-025 context split); "
+                   + (f"the feed-efficient ration here is {efficient:g} % (FEED_0014)" if efficient is not None
+                      else "no sourced feed-efficient ration for this size and temperature"))
+    return {"full_pct": full, "today_pct": today, "reasons": reasons, "confidence": table.get("confidence", "low"),
+            "efficient_pct": efficient,
+            "basis": "FAO experimental carp table, corroborated by Huisman 1974 tank trials (production-optimal; UQ-025)"}
 
 
 def daily_plan(species_id: str, weight_g: float, count: int, water_temp_c: float, do_mg_l: float | None = None,
@@ -120,6 +141,10 @@ def daily_plan(species_id: str, weight_g: float, count: int, water_temp_c: float
     feed_kg = biomass_kg * r["today_pct"] / 100.0
     meals = meals_per_day(species, weight_g, model)
     n = meals["default"] if feed_kg > 0 else 0
+    warn = model["species"][species]["meals_per_day"].get("few_meals_warning")
+    if warn and 0 < n <= warn["max_meals"] and r["today_pct"] > warn["above_pct"]:
+        r["reasons"].append(f"{n} meals of a {r['today_pct']:g} % ration: with {warn['max_meals']} meals or fewer, rations above "
+                            f"{warn['above_pct']:g} % wasted feed in a carp trial (FEED_0010)")
     win = tuple(window) if window else (model["feeding_window_h"]["start"], model["feeding_window_h"]["end"])
     share = r["today_pct"] / r["full_pct"] if r["full_pct"] else None
     status = "stopped" if feed_kg <= 0 else ("reduced" if share is not None and share < 1.0 else "full")
@@ -138,6 +163,7 @@ def daily_plan(species_id: str, weight_g: float, count: int, water_temp_c: float
         "status": status,
         "reasons": r["reasons"],
         "confidence": r["confidence"],
+        "efficient_ration_pct_bw": r.get("efficient_pct"),
         "basis": f"{BASIS}: {r['basis']}; meals {', '.join(meals['fact_ids'])}",
     }
 
