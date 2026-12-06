@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Try the web-fetch tool when curl is blocked
+
+- **What happened:** `curl` could not download the Huisman carp thesis from `edepot.wur.nl`: the proxy refused the host. The web-fetch tool read the same PDF.
+- **Why:** the container proxy and the web-fetch tool use different network paths.
+- **Fix:** when the proxy refuses a host, read the page with the web-fetch tool before you call the source a gap. Record the method in the research report.
+- **Check:** the source table in the report names the method for each source.
+
 ## 2026-12-05: Use the browser pane for NFDB and Vikaspedia pages
 
 - **What happened:** the web-fetch tool could not read the NFDB carp Package of Practices PDF (robots.txt error) or the Vikaspedia carp page (it returned only the page metadata, not the body). The carp tank practice stayed a gap.

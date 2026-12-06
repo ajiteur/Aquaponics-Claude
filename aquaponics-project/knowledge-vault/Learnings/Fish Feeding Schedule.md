@@ -15,9 +15,19 @@ Example: 100 fish of 80 g at 28 °C and 5.5 mg/L DO get 180 g a day in 3 meals o
 
 ## How much (common carp)
 
-- The plan uses the FAO experimental carp table by weight and temperature (FEED_0008), and no feed below 8 °C (FEED_0009).
-- **Low confidence.** A carp RAS trial found 3 % best for 11-21 g fish at 23 °C, while the table gives 8-10 % (FEED_0010). The table is an upper bound of appetite. Ticket: UQ-025.
-- No DO feeding rule and no pellet size for carp (gaps).
+Updated 2026-12-06 in [[Project/Approvals/Approval Batch 047|Approval Batch 047]] (candidates). UQ-025 is a context split, not a contradiction. Report: `data/sources/research_reports/markdown/Common carp feeding.md`.
+
+- **Default: production-optimal ration.** The plan uses the FAO carp table by weight and temperature (FEED_0008). Huisman's tank trials agree within 2 points: 10, 8, 5 and 4 % at 23 °C for 1.5-7.5, 7.5-17, 30-100 and 100-1,000 g, and 3 % at 17 °C for 30-100 g (FEED_0013).
+- **Low case: feed-efficient ration.** Best feed conversion is near 3 % at 23 °C and 2 % at 17 °C for 11-35 g fish (FEED_0014, FEED_0010). The plan shows it as `efficient_ration_pct_bw` where a source gives it.
+- **DO rule (low confidence):** stop at or below 2 mg/L; at most 1 % of body weight below 3 mg/L (FEED_0018).
+- **Cold water:** no feed below 8 °C (FEED_0009).
+- **Pellet size:** 0.5-1 mm under 1 g, 0.9-1.6 mm for 1-3 g, 1-2 mm for 3-15 g, 2 mm for 15-50 g, 3-4 mm for 50-300 g, 4-6 mm above (FEED_0016, FEED_0017).
+
+| Carp, 23 °C | Production ration | Feed-efficient ration | FCR measured |
+|---|---:|---:|---|
+| 15 g | 10 % | 3 % | 1.05 at 3 %; 1.83-2.82 at 3.9-6 % with 3 meals (FEED_0010) |
+| 30 g | 8 % | 3 % | 1.18-1.38 at about 5 % (FEED_0014) |
+| 30 g, 17 °C | 5 % | 2 % | 2.12 at 3 %; 3.45 at 5 % (FEED_0014) |
 
 ## When (meals and times)
 
@@ -27,7 +37,8 @@ Example: 100 fish of 80 g at 28 °C and 5.5 mg/L DO get 180 g a day in 3 meals o
 | 1-20 g | 4 | 4 | FEED_0001, FST_0007 |
 | 20-100 g | 2-3 | 3 | FST_0007, FEED_0005 |
 | over 100 g | 2-3 | 2 | FEED_0005, FEED_0001 |
-| Carp, all sizes | 3 | 3 | FEED_0010, FEED_0011 (evidence for 11-23 g only) |
+| Carp, under 100 g | 3-10 | 5 | FEED_0015, FEED_0010, FEED_0011 (Batch 047 C1) |
+| Carp, 100 g and over | 1-3 | 3 | FEED_0011, FEED_0021 |
 
 - Meals are spread evenly from 08:00 to 18:00. Example: 3 meals at 08:00, 13:00 and 18:00.
 - Why daytime: SRAC 282 spreads the ration over 10-12 h (FEED_0004), FAO TP 589 feeds morning and afternoon (FEED_0005), and DO is lowest at night and before dawn (FEED_0007).
@@ -41,6 +52,7 @@ Example: 100 fish of 80 g at 28 °C and 5.5 mg/L DO get 180 g a day in 3 meals o
 
 ## Gaps
 
+- Carp: no tank ration trial above 26 °C; no carp growth model, so a year run cannot test the carp ration.
 - No sourced rule for how long to wait before feeding after stocking or handling.
 - The motor model spreads oxygen use evenly over the day; the peak after each meal is not modelled.
 - NCRAC 114 says "reduce" between 3 and 5 mg/L DO but gives no amount. The plan uses the measured intake response instead.
