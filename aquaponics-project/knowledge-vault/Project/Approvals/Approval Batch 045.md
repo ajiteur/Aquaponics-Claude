@@ -10,7 +10,7 @@ Evidence: `data/knowledge/atomic_facts/nursery_problem_facts.json`. Model: `data
 |---|---|---|---|
 | A1 | NPRB_0001: Sutton et al. 2006: Pythium root rot severe at root zone 23-27 °C and above; dissolved oxygen is critical; oxygenation, temperature control and microbes help | Tier 1, medium, corroborated | **Accept** |
 | A2 | NPRB_0002: e-GRO 2022: lettuce and spinach best in water at 68-72 °F (20-22 °C); aerate toward 8 ppm O2; discard sick plants; disinfect rafts and seeding areas | Tier 2, medium, corroborated | **Accept** |
-| A3 | NPRB_0003: FAO TP 589 pests: no chemical pesticides with fish; screens; blue and yellow sticky cards; manual removal; lacewings | Tier 1 (read from a reproduction), medium, corroborated | **Accept** |
+| A3 | NPRB_0003: FAO TP 589 pests: no chemical pesticides with fish; screens; blue and yellow sticky cards; manual removal; lacewings | Tier 1 (read from a reproduction), medium, corroborated | **Keep as candidate** until read in the FAO PDF (Batch 048), the same rule as Batch 039 for FAO TP 589 reproductions |
 | A4 | NPRB_0004: Illinois Extension: store seed sealed, dry, below 15 °C; 10-seed germination test (10 up: sow; 7-9: sow more; 6 or fewer: new seed) | Tier 2, medium, corroborated | **Accept** |
 | A5 | NPRB_0005: Colorado State Extension: store seed below 40 °F and below 8 % moisture; at 15 % RH seed dries to about 6 % | Tier 2, medium, corroborated | **Accept** |
 | A6 | Seed-life years are left out: Illinois and Colorado State give different lettuce figures | | **Approve** (no number used) |
