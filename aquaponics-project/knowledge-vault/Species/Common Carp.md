@@ -9,7 +9,11 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (32)
+## Truths (33)
+
+### [[Truths/Components and Design/Components and Design|Components and Design]]
+
+- [[Truths/Components and Design/RAFT_0004 FAO TP 589 (DWC technique, read from a reproduction) 'The recommended|RAFT_0004 FAO TP 589 (DWC technique, read from a reproduction) 'The recommended]] (provisional)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 

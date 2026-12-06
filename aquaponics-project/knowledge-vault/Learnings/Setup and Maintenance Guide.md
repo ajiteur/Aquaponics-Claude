@@ -40,7 +40,7 @@ Parts already in the catalog (IBC tanks, FRP and tarpaulin tanks, liners, rafts,
 | Every 2-3 weeks | Submersible pump inlet filter | Clean. | MNT_0005 (FAO) |
 | Every month | Biofilter, clarifier, all filters, tank bottom | Clean out. | MNT_0009 |
 | Every month | pH probe | Calibrate. Store in KCl; refresh the KCl each week. | MNT_0008 |
-| After each harvest | Rafts | Clean off dirt and roots. Do not let them dry. If you sanitise, use a labelled sanitiser and keep it out of the fish water. | MNT_0012, MNT_0013 |
+| After each harvest | Rafts | Clean off dirt and roots. Do not let them dry. If you sanitise, use a labelled sanitiser and keep it out of the fish water. | MNT_0012, MNT_0013; full raft and trough schedule in [[Learnings/Raft Beds|Raft Beds]] |
 | Between crops | Gravel media beds | Stir up the media. | MNT_0010 |
 | At least twice a year | Submersible pump | Clean the housing, impeller and seal with a brush. No aggressive cleaners. | MNT_0005 (OASE) |
 | Every year | Air stones | Service: brush, sand lightly, light acid wash. | MNT_0007 |

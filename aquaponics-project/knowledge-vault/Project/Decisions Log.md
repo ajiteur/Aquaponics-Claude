@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Design and maintain the raft beds
+
+- **Research the raft bed size, raft material, weight over time and cleaning, and fill only the gaps.** Asked by Ajit (project chat, 2026-12-06): "what would be the size of the float bed that we need for the plants and how will it sustain that weight over a period of time and how do I clean it?"
+- **Option A approved by Ajit** (2026-12-06, "Continue everything now", relayed by the coordinator): research plus a raft bed calculator, problem cards and price candidates, one PR on the PR #129 head.
+- **Model choices wait for Ajit** in [[Project/Approvals/Approval Batch 049|Approval Batch 049]] (raft size, cleaning route, wet case, low-freeboard flag, raft life).
+
 ## 2026-12-06: Match planting cycles to the fish batches
 
 - **Work out the planting cycles from the fish numbers and intervals.** Asked by Ajit (project chat, 2026-12-06): "If we know how many fishes we can grow and at what intervals, can we also figure out what should be the plantation cycles as well to match?" He added nursery lead times and common nursery problems with countermeasures.

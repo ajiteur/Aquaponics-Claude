@@ -9,7 +9,15 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (61)
+## Truths (66)
+
+### [[Truths/Components and Design/Components and Design|Components and Design]]
+
+- [[Truths/Components and Design/RAFT_0001 SRAC 454 (UVI raft system) channels 'are lined with low-density|RAFT_0001 SRAC 454 (UVI raft system) channels 'are lined with low-density]] (provisional)
+- [[Truths/Components and Design/RAFT_0003 Virginia Tech SPES-464 (DWC) 'Commercially available rafts are made|RAFT_0003 Virginia Tech SPES-464 (DWC) 'Commercially available rafts are made]] (provisional)
+- [[Truths/Components and Design/RAFT_0005 USDA NIFA project 1012572 (Hawaii Fish Company, 2017-2020) 'The|RAFT_0005 USDA NIFA project 1012572 (Hawaii Fish Company, 2017-2020) 'The]] (provisional)
+- [[Truths/Components and Design/RAFT_0007 Bootstrap Farmer 'Deep Water Greens Raft' product page (read|RAFT_0007 Bootstrap Farmer 'Deep Water Greens Raft' product page (read]] (provisional)
+- [[Truths/Components and Design/RAFT_0008 Singapore Food Agency best-practice note on algae and biofilm (April|RAFT_0008 Singapore Food Agency best-practice note on algae and biofilm (April]] (provisional)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 

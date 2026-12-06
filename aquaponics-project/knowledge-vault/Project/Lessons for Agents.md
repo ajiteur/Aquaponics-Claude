@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Quote a file path with spaces in a shell redirect
+
+- **What happened:** `cat > /mnt/project-files/raft-beds/Raft bed plan.md` wrote an empty file named `Raft` in the shared folder. The shell split the path at the spaces.
+- **Why:** the path in the redirect was not in quotes.
+- **Fix:** put every path that has spaces in double quotes. For a new file in the shared folder, use the Write tool instead of a heredoc.
+- **Check:** `ls` the folder after the write. Only the file you meant to write is there.
+
 ## 2026-12-06: Try the web-fetch tool when curl is blocked
 
 - **What happened:** `curl` could not download the Huisman carp thesis from `edepot.wur.nl`: the proxy refused the host. The web-fetch tool read the same PDF.
