@@ -49,6 +49,7 @@ GRID_SCRIPT = PROJECT_ROOT / "scripts" / "configurator_grid.py"
 N_BALANCE_SCRIPT = PROJECT_ROOT / "scripts" / "nitrogen_balance_year.py"
 SENS_YEAR_SCRIPT = PROJECT_ROOT / "scripts" / "sensitivity_year.py"
 PLANTING_SCRIPT = PROJECT_ROOT / "scripts" / "planting_schedule.py"
+RAFT_BED_SCRIPT = PROJECT_ROOT / "scripts" / "raft_bed.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -481,6 +482,14 @@ def run_planting_schedule(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, pls.summary_lines(result)
 
 
+def run_raft_bed(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Raft beds: troughs, rafts, holes, lift, spares and cleaning (scripts/raft_bed.py)."""
+    rbs = load_module(RAFT_BED_SCRIPT, "raft_bed_run")
+    result = rbs.run_spec({"raft_bed": spec})
+    (out_dir / "raft_bed.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result, rbs.summary_lines(result)
+
+
 def run_sensitivity_year(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     """Rank open values by swing in cost per kg and fish cycles per year (scripts/sensitivity_year.py)."""
     sy = load_module(SENS_YEAR_SCRIPT, "sensitivity_year")
@@ -558,14 +567,17 @@ def run(run_file: Path) -> int:
     if spec.get("planting_schedule") is not None:
         _, ps_lines = run_planting_schedule(spec["planting_schedule"], out_dir)
         lines += ps_lines + [""]
+    if spec.get("raft_bed") is not None:
+        _, rb_lines = run_raft_bed(spec["raft_bed"], out_dir)
+        lines += rb_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
                                          "lighting_sweep", "levers_run", "fish_loop_check", "decoupled_loop_check",
                                          "decoupled_daily_check", "break_even_view", "configurator_grid",
-                                         "nitrogen_balance_year", "sensitivity_year", "planting_schedule")):
+                                         "nitrogen_balance_year", "sensitivity_year", "planting_schedule", "raft_bed")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
                        "'lighting_sweep', 'levers_run', 'fish_loop_check', 'decoupled_loop_check', "
                        "'decoupled_daily_check', 'break_even_view', 'configurator_grid', 'nitrogen_balance_year', "
-                       "'sensitivity_year' or 'planting_schedule' block.")
+                       "'sensitivity_year', 'planting_schedule' or 'raft_bed' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

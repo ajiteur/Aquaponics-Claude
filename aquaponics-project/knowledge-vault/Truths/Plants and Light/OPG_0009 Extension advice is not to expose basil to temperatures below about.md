@@ -38,7 +38,7 @@ tags:
 - Source tier: tier_2
 - Source gate: trusted (Extension guide (CAFRE) and a trade article by the researcher.)
 - Confidence: low. Reason: Two sources agree, but the growth-chamber study was read only as a trade summary and both refer to air temperature, not water.
-- Corroboration: corroborated; `cafre_hydroponic_leafy_salads_herbs`, `walters_2016_greenhouse_grower_basil`
+- Corroboration: corroborated; `cafre_hydroponic_leafy_salads_herbs`, `walters_2016_greenhouse_grower_basil`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): low; downgraded for indirectness (guidance or extension advice, not a measured trial result (see confidence_reason))
 - Rank: not recorded
 - Qualifiers: not recorded

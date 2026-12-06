@@ -31,12 +31,12 @@ tags:
 
 - Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `technical_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: trusted (FAO technical paper on small-scale aquaponics.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 56, 57, 58, 63.)
 - Confidence: medium. Reason: SRAC 454 also stirs gravel beds between crops (MNT_0010); OSU rules out media with soil, wood chips or peat. Lifespans are qualitative only.
 - Corroboration: corroborated; `fao_tp589_somerville_2014`, `srac_454_rakocy_masser_losordo_aquaponics`, `osu_aquaponics_fact_sheet`
 - Certainty (GRADE): moderate; downgraded for imprecision (no media life in years)

@@ -36,8 +36,8 @@ tags:
 
 - Source tier: tier_2
 - Source gate: trusted (Tier 2 peer-reviewed proceedings from a university extension team.)
-- Confidence: low. Reason: One site and one summer, with 50 percent shade and a chiller in place; cultivar availability in India and the Netherlands was not checked.
-- Corroboration: single_source; `hochmuth_2017_proc_fshs_130_94`
+- Confidence: low. Reason: One site and one summer, with 50 percent shade and a chiller in place; cultivar availability in India and the Netherlands was not checked. FAO TP 589 gives the same practice without naming cultivars (Appendix 1, p. 172).
+- Corroboration: corroborated; `hochmuth_2017_proc_fshs_130_94`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): low; downgraded for inconsistency (single source, consistency not checkable)
 - Rank: not recorded
 - Qualifiers: not recorded

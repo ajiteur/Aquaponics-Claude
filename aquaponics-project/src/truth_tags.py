@@ -139,6 +139,7 @@ TOPIC_BY_PREFIX = {
     "FST": "fish-growth-feed",
     "FFP": "fish-growth-feed",
     "MNT": "components-design",
+    "RAFT": "components-design",
 }
 TOPIC_KEYWORDS = [
     ("ph-alkalinity", r"\bph\b|alkalin|acid|\bbases?\b|carbonate|hydrogen ion|buffer"),

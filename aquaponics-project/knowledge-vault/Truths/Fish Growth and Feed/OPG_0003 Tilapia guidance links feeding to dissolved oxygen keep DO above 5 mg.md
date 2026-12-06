@@ -39,7 +39,7 @@ tags:
 - Source tier: tier_3
 - Source gate: conditional (The rule is read second-hand through a review (Tier 3 via review); the underlying SRAC 282 is Tier 1.)
 - Confidence: low. Reason: The direction is corroborated by SRAC 282 read directly (chronic DO below 3.5 mg/L cuts growth and conversion) and by satiation trials (intake falls at low DO), but the 3 and 5 mg/L feeding cut-offs themselves were only read through the review.
-- Corroboration: corroborated; `abd_el_hack_2022_ijb`, `srac_282`, `tran_duy_2012_aquac_res`
+- Corroboration: corroborated; `abd_el_hack_2022_ijb`, `srac_282`, `tran_duy_2012_aquac_res`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): low; downgraded for risk_of_bias (Tier 3 source)
 - Rank: not recorded
 - Qualifiers: not recorded

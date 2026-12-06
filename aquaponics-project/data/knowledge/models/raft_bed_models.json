@@ -1,0 +1,75 @@
+{
+  "model_id": "raft_bed_v0",
+  "status": "candidate",
+  "approval_status": "pending_user_review",
+  "approval_batch": "batch_049",
+  "label": "DWC floating raft bed: troughs, rafts, holes per crop, a lift and water-uptake check, spare rafts and a cleaning schedule. Scenario estimate, not validated.",
+  "_how_to_edit": "Rules and design values for src/raft_bed.py. Crop density, cycle and yield come from data/catalog/species_sizing_v0.json; the bed area comes from the planting schedule (src/planting_schedule.py) or the run file. A new raft material or raft size is one entry here. Sources are the RAFT_ and MNT_ truths.",
+  "raft_sizes": {
+    "small_2x4ft": {"length_m": 1.22, "width_m": 0.61, "basis": "'Raft size is usually 2' by 4'' (VT SPES-464, RAFT_0003); USDA-NIFA and Bootstrap Farmer rafts are also 2 x 4 ft (RAFT_0005, RAFT_0007).", "truths": ["RAFT_0003", "RAFT_0007"]},
+    "large_4x8ft": {"length_m": 2.44, "width_m": 1.22, "basis": "UVI sheets 8 ft x 4 ft x 1.5 in (SRAC 454, RAFT_0001). Hard to lift with mature plants (VT: 'heavy and awkward to move').", "truths": ["RAFT_0001", "RAFT_0003"]}
+  },
+  "materials": {
+    "eps_board": {
+      "name": "EPS insulation board, cut by the grower",
+      "density_kg_m3": {"low": 18.0, "high": 20.0},
+      "water_uptake_vol_fraction": {"low": 0.05, "high": 0.05, "basis": "WL(T)5: at most 5 % by volume after 28 days' immersion (Isover EPS 100, RAFT_0006)."},
+      "wet_case_mass_gain_of_dry": 3.0,
+      "wet_case_basis": "USDA-NIFA: home-made EPS rafts increased 'over 300% in weight' after one simulated cycle (RAFT_0005). The wet case adds 3 x the dry raft mass as water.",
+      "food_contact": "not rated; flame retardant present (RAFT_0006); cut edges shed flakes (MNT_0013)",
+      "truths": ["RAFT_0005", "RAFT_0006", "MNT_0013"]
+    },
+    "xps_board": {
+      "name": "XPS insulation board, cut by the grower",
+      "density_kg_m3": {"low": 33.0, "high": 33.0},
+      "water_uptake_vol_fraction": {"low": 0.015, "high": 0.015, "basis": "WL(T)1.5 (Dow STYROFOAM LBH-X-P, RAFT_0006)."},
+      "wet_case_mass_gain_of_dry": null,
+      "wet_case_basis": "USDA-NIFA: 'much lower water absorption' than EPS; no number given (RAFT_0005).",
+      "food_contact": "not rated; USDA-NIFA: 'mandatory fire retardants' make XPS 'not suitable' for raft manufacture (RAFT_0005)",
+      "truths": ["RAFT_0005", "RAFT_0006"]
+    },
+    "coated_eps_raft": {
+      "name": "Purpose-made EPS raft with polyurea coating (NSF 61)",
+      "density_kg_m3": {"low": 96.6, "high": 96.6},
+      "density_basis": "4.02 lb (1.823 kg) / (1.219 x 0.610 x 0.0254 m = 0.01888 m3) = 96.6 kg/m3 effective, coat included (RAFT_0007, our arithmetic).",
+      "water_uptake_vol_fraction": {"low": null, "high": null, "basis": "Not stated by the seller (gap)."},
+      "wet_case_mass_gain_of_dry": null,
+      "food_contact": "seller states 'Food-safe', NSF 61 (RAFT_0007)",
+      "truths": ["RAFT_0007"]
+    }
+  },
+  "load_rule": {
+    "text": "Load on the raft at harvest = harvested fresh mass per m2. For one-harvest crops (heads_per_m2_yr in the catalog) = plants per m2 x (yield per year / heads per year). For cut-and-regrow crops = yield per year x cycle days / 365. Pots, plugs, stems below the cut and roots are not counted: roots hang in water and pot and plug mass is a gap.",
+    "kind": "design_choice"
+  },
+  "lift_rule": {
+    "text": "Lift of a fully sunk raft = thickness x 1000 kg/m3 per m2. Mass carried = raft dry mass + absorbed water + plant load. Draft = mass / 1000 kg/m3; freeboard = thickness - draft. The raft floats while freeboard > 0. Lift is rarely the limit: strength and water uptake are (RAFT_0005).",
+    "min_freeboard_share": {"value": 0.5, "kind": "design_choice", "basis": "Flag a raft that sinks more than half its thickness: wet plant crowns and net pots that sit deeper than 'just touch the water surface' (RAFT_0001). Not a sourced limit."}
+  },
+  "strength_context": {
+    "home_eps_break_load_kg": 5.9,
+    "basis": "USDA-NIFA: home-made EPS raft broke at 5.9 kg after one simulated cycle; raft size and test method not stated (RAFT_0005). Shown next to the harvest mass per raft as context, not as a pass or fail."
+  },
+  "spare_rule": {
+    "text": "Spare raft sets = ceil(hold days / planting interval days). A harvested raft set is held out of the water for the hold days; the next planting group needs a clean set the same day.",
+    "hold_days": {
+      "rinse_wet": {"value": 0, "basis": "FAO: clean rafts after harvest with water and 'do not let them dry', to keep the nitrifying biofilm (MNT_0012, RAFT_0004). The raft goes back the same day."},
+      "sanitise_and_dry": {"value": 2, "basis": "USDA-NIFA: 'a chlorine rinse and 48-hour desiccation' cleared E. coli and lowered coliforms (RAFT_0005). Food-safety route; it loses the biofilm on that raft."}
+    },
+    "breakage_reserve": {"value": null, "basis": "Gap: no source gives a raft breakage or loss rate."}
+  },
+  "maintenance_tasks": [
+    {"task": "Check roots for zooplankton, snails, tadpoles and fish fry; check water movement and air stones", "every_days": 7, "kind": "design_choice", "basis": "Weekly routine, as in the planting interval; pests and the agitation fix from SRAC 454.", "truths": ["RAFT_0002", "RAFT_0004"]},
+    {"task": "Lift the harvested rafts, remove whole plants, roots and dead leaves, wash rafts with water", "every": "each harvest", "truths": ["MNT_0012", "RAFT_0004", "RAFT_0010"]},
+    {"task": "Optional food-safety step: clean, then sanitise rafts away from the fish water with a labelled sanitiser; rinse to no chlorine (fish limit about 0.011-0.019 mg/L) or dry 48 h", "every": "each harvest (if the food-safety plan asks for it)", "truths": ["MNT_0013", "RAFT_0005", "RAFT_0008", "RAFT_0009"]},
+    {"task": "Inspect raft edges and holes for flaking, cracks and water uptake (heavy, low-floating rafts); seal or replace", "every": "each harvest", "truths": ["MNT_0013", "RAFT_0005", "RAFT_0010"]},
+    {"task": "Remove sludge and root debris from the trough floor", "every": null, "basis": "Gap: no source gives a frequency for troughs fed after solids removal. FAO and SRAC say solids in canals lower DO; one grower lets 4 in build over 4-6 years in a design without a solids filter (context split, RAFT_0011).", "truths": ["RAFT_0002", "RAFT_0004", "RAFT_0011"]},
+    {"task": "Check the liner for punctures and leaks when a trough is empty", "every": "when a trough is drained", "truths": ["RAFT_0003", "MNT_0011"]}
+  ],
+  "limits": [
+    "Raft life in years: no durability test gives years. UVI accounts use 10 years (depreciation); home-cut EPS took up >300 % water in one cycle.",
+    "Pot and plug mass, root mass and stems below the cut are not in the load.",
+    "Trough sludge cleaning frequency is a gap for solids-filtered units.",
+    "No tilapia chlorine LC50 was read; the EPA criterion is for all freshwater life."
+  ]
+}

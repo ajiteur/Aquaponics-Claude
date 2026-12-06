@@ -17,15 +17,15 @@
    },
    "source_metadata": {
     "source_id": "fao_tp589_somerville_2014",
-    "source_type": "technical_manual",
+    "source_type": "official_technical_manual",
     "source_tier": "tier_1",
-    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 4.1 'Essential components', fish tank (pp. 42-43)"
    },
    "review_metadata": {
     "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
     "read_date_local": "2026-12-05",
     "source_gate": "trusted",
-    "source_gate_reason": "FAO technical paper on small-scale aquaponics, read through a mirror that reproduces it.",
+    "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 42, 43.",
     "confidence_reason": "Aqu@teach (EU university course) also names PE and inert plastics and warns on porous plastics; UMD Extension EM-2023-0698 asks for a food-grade IBC cleaned of previous cargo; SRAC 5007 prefers circular tanks (inventory report).",
     "corroboration": {
      "status": "corroborated",
@@ -41,6 +41,16 @@
      "approved_date_local": "2026-12-06",
      "scope": "Approval Batch 044: accept MNT_0001",
      "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+    },
+    "pdf_check": {
+     "checked_date_local": "2026-12-06",
+     "checked_by": "Claude (FAO TP 589 thread)",
+     "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+     "pages": [
+      "42",
+      "43"
+     ],
+     "result": "FAO quotes match the FAO PDF word for word."
     }
    },
    "contributes_to": {
@@ -67,7 +77,8 @@
     }
    },
    "added_date_local": "2026-12-05",
-   "approval_batch": "batch_044"
+   "approval_batch": "batch_044",
+   "fao_pdf_check_batch": "batch_048"
   },
   {
    "fact_id": "MNT_0002",
@@ -229,15 +240,15 @@
    },
    "source_metadata": {
     "source_id": "fao_tp589_somerville_2014",
-    "source_type": "technical_manual",
+    "source_type": "official_technical_manual",
     "source_tier": "tier_1",
-    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 4.1, plumbing (pp. 50 and 53)"
    },
    "review_metadata": {
     "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
     "read_date_local": "2026-12-05",
     "source_gate": "trusted",
-    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 50, 53.",
     "confidence_reason": "OSU fact sheet: PVC and CPVC 'common and safe to use', HDPE an alternative, avoid 'plastics or metal plumbing that can be toxic'. Pipe-size rule is qualitative.",
     "corroboration": {
      "status": "corroborated",
@@ -252,6 +263,16 @@
      "approved_date_local": "2026-12-06",
      "scope": "Approval Batch 044: accept MNT_0004",
      "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+    },
+    "pdf_check": {
+     "checked_date_local": "2026-12-06",
+     "checked_by": "Claude (FAO TP 589 thread)",
+     "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+     "pages": [
+      "50",
+      "53"
+     ],
+     "result": "FAO quotes match the FAO PDF word for word."
     }
    },
    "contributes_to": {
@@ -283,7 +304,8 @@
     }
    },
    "added_date_local": "2026-12-05",
-   "approval_batch": "batch_044"
+   "approval_batch": "batch_044",
+   "fao_pdf_check_batch": "batch_048"
   },
   {
    "fact_id": "MNT_0005",
@@ -300,15 +322,15 @@
    },
    "source_metadata": {
     "source_id": "fao_tp589_somerville_2014",
-    "source_type": "technical_manual",
+    "source_type": "official_technical_manual",
     "source_tier": "tier_1",
-    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 4.1, water pumps and air pumps (pp. 44 and 50)"
    },
    "review_metadata": {
     "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
     "read_date_local": "2026-12-05",
     "source_gate": "trusted",
-    "source_gate_reason": "FAO technical paper; OASE is a maker's manual (Tier 3) for one pump series.",
+    "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 44, 50.",
     "confidence_reason": "Two sources give two different intervals for two different tasks (inlet filter every 2-3 weeks; full clean at least twice a year). Kept as a context split by task. 'Never run dry' is already PRB_0003.",
     "corroboration": {
      "status": "corroborated",
@@ -323,6 +345,16 @@
      "approved_date_local": "2026-12-06",
      "scope": "Approval Batch 044: accept MNT_0005",
      "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+    },
+    "pdf_check": {
+     "checked_date_local": "2026-12-06",
+     "checked_by": "Claude (FAO TP 589 thread)",
+     "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+     "pages": [
+      "44",
+      "50"
+     ],
+     "result": "FAO quotes match the FAO PDF word for word. The OASE quotes come from the OASE manual and were not part of this check."
     }
    },
    "contributes_to": {
@@ -354,7 +386,8 @@
     }
    },
    "added_date_local": "2026-12-05",
-   "approval_batch": "batch_044"
+   "approval_batch": "batch_044",
+   "fao_pdf_check_batch": "batch_048"
   },
   {
    "fact_id": "MNT_0006",
@@ -576,15 +609,15 @@
    },
    "source_metadata": {
     "source_id": "fao_tp589_somerville_2014",
-    "source_type": "technical_manual",
+    "source_type": "official_technical_manual",
     "source_tier": "tier_1",
-    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/routine-management-practices/"
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 8.5 'Routine management practices' (p. 136)"
    },
    "review_metadata": {
     "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
     "read_date_local": "2026-12-05",
     "source_gate": "trusted",
-    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 136.",
     "confidence_reason": "The UVI commercial system cleans more often (clarifier three times a day, filter netting once or twice a week: MNT_0010); OSU says check all parts for clogging 'periodically'. Context split by scale. Overlaps FFP_0002 (whole routine); this truth keeps the component tasks.",
     "corroboration": {
      "status": "corroborated",
@@ -600,6 +633,15 @@
      "approved_date_local": "2026-12-06",
      "scope": "Approval Batch 044: accept MNT_0009",
      "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+    },
+    "pdf_check": {
+     "checked_date_local": "2026-12-06",
+     "checked_by": "Claude (FAO TP 589 thread)",
+     "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+     "pages": [
+      "136"
+     ],
+     "result": "FAO quotes match the FAO PDF word for word."
     }
    },
    "contributes_to": {
@@ -632,7 +674,8 @@
     }
    },
    "added_date_local": "2026-12-05",
-   "approval_batch": "batch_044"
+   "approval_batch": "batch_044",
+   "fao_pdf_check_batch": "batch_048"
   },
   {
    "fact_id": "MNT_0010",
@@ -796,15 +839,15 @@
    },
    "source_metadata": {
     "source_id": "fao_tp589_somerville_2014",
-    "source_type": "technical_manual",
+    "source_type": "official_technical_manual",
     "source_tier": "tier_1",
-    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/deep-water-culture-technique/"
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 4.4 'Deep water culture', canals and rafts (pp. 69-70)"
    },
    "review_metadata": {
     "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
     "read_date_local": "2026-12-05",
     "source_gate": "trusted",
-    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 69, 70.",
     "confidence_reason": "NECAFS (UVM Extension) also cleans rafts between crops but adds sanitising with a labelled sanitiser for food safety (MNT_0013): a context split between biofilter care and food safety, not a contradiction. OSU also warns against uncoated concrete.",
     "corroboration": {
      "status": "corroborated",
@@ -820,6 +863,16 @@
      "approved_date_local": "2026-12-06",
      "scope": "Approval Batch 044: accept MNT_0012",
      "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+    },
+    "pdf_check": {
+     "checked_date_local": "2026-12-06",
+     "checked_by": "Claude (FAO TP 589 thread)",
+     "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+     "pages": [
+      "69",
+      "70"
+     ],
+     "result": "FAO quotes match the FAO PDF word for word."
     }
    },
    "contributes_to": {
@@ -851,7 +904,8 @@
     }
    },
    "added_date_local": "2026-12-05",
-   "approval_batch": "batch_044"
+   "approval_batch": "batch_044",
+   "fao_pdf_check_batch": "batch_048"
   },
   {
    "fact_id": "MNT_0013",
@@ -941,15 +995,15 @@
    },
    "source_metadata": {
     "source_id": "fao_tp589_somerville_2014",
-    "source_type": "technical_manual",
+    "source_type": "official_technical_manual",
     "source_tier": "tier_1",
-    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, read via the FarmHub mirror: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/the-media-bed-technique/"
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 4.2 'Media bed technique', growing media (pp. 56-58 and 63)"
    },
    "review_metadata": {
     "reviewed_from": "setup and maintenance thread (web reads 2026-12-05)",
     "read_date_local": "2026-12-05",
     "source_gate": "trusted",
-    "source_gate_reason": "FAO technical paper on small-scale aquaponics.",
+    "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 56, 57, 58, 63.",
     "confidence_reason": "SRAC 454 also stirs gravel beds between crops (MNT_0010); OSU rules out media with soil, wood chips or peat. Lifespans are qualitative only.",
     "corroboration": {
      "status": "corroborated",
@@ -965,6 +1019,18 @@
      "approved_date_local": "2026-12-06",
      "scope": "Approval Batch 044: accept MNT_0014",
      "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+    },
+    "pdf_check": {
+     "checked_date_local": "2026-12-06",
+     "checked_by": "Claude (FAO TP 589 thread)",
+     "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+     "pages": [
+      "56",
+      "57",
+      "58",
+      "63"
+     ],
+     "result": "FAO quotes match the FAO PDF word for word."
     }
    },
    "contributes_to": {
@@ -996,7 +1062,8 @@
     }
    },
    "added_date_local": "2026-12-05",
-   "approval_batch": "batch_044"
+   "approval_batch": "batch_044",
+   "fao_pdf_check_batch": "batch_048"
   },
   {
    "fact_id": "MNT_0015",

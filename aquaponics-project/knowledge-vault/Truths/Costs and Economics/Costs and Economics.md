@@ -62,7 +62,7 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006]]: CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices of EUR 7.50 (Kenya), 8.00 (Ethiopia) and 9.25 (Israel) per kg box, dated March 2020.
 - [[Truths/Costs and Economics/UE_0008 Flemish VBT auction weekly realised producer prices for lettuce|UE_0008]]: Flemish VBT auction weekly realised producer prices for lettuce ('Sla') ranged from about EUR 0.19 (week 24, 2025) to EUR 0.72 (week 24, 2024) per unit, probably per head.
 
-## Also relevant here (13)
+## Also relevant here (14)
 
 Filed under another topic, but tagged with this one too.
 
@@ -79,6 +79,7 @@ Filed under another topic, but tagged with this one too.
 - [[Truths/Nitrogen Cycle/HYN_0001 In small recirculating deep-water-culture basil systems fed a|HYN_0001]]: In small recirculating deep-water-culture basil systems fed a 10N-3.4P-13.3K water-soluble fertiliser at 178 mg/L N every two weeks, greenhouse plants took up all the N supplied after week 4, while plants grown indoors took up less than 50% of the N provided (Solis-Toapanta, Fisher & Gomez 2020).
 - [[Truths/Components and Design/MNT_0011 SRAC 454 on raft-tank liners a 20-mil polyethylene liner has 'an|MNT_0011]]: SRAC 454 on raft-tank liners: a 20-mil polyethylene liner has 'an expected life of 12 to 15 years'; 'Nylon-reinforced, neoprene rubber liners are not recommended either'; with steel-walled tanks 'the steel walls gradually rust'.
 - [[Truths/Components and Design/MNT_0015 University of Maryland Extension EM-2023-0698 (Franchini, Izursa and|MNT_0015]]: University of Maryland Extension EM-2023-0698 (Franchini, Izursa and Little, updated 23 October 2024) costs a low-cost IBC media-bed unit at 2023 US prices: food-grade repurposed 275-gallon IBC USD 65, air pump USD 74.60, air stone USD 6, grow media four 50 L bags USD 149.44, biofilter kit USD 75.67, total stated USD 405.35 (the line items sum to USD 409.35); about 10 percent of the water is lost to evaporation each week; dechlorinate top-up water for about 24 hours with an air bubbler; 'Cleaning the tank ensures there are no trace materials from the previous cargo that can harm the fish'; the filled tank weighs 'up to 2,330 lbs'.
+- [[Truths/Components and Design/RAFT_0007 Bootstrap Farmer 'Deep Water Greens Raft' product page (read|RAFT_0007]]: Bootstrap Farmer 'Deep Water Greens Raft' product page (read 2026-12-06): 'Rafts are expanded polystyrene core (EPS) with polyurea coating'; 'Food-safe', 'UL-certified ANS/NSF 61'; '48" x 24" x 1"'; 18 square holes '1" x 1" x 1" deep'; 'fully planted density of 2.25 plants per square foot'; raft weight 4.02 lb; 'Can be pressure-washed', 'Sterilizable'; USD 149.00 for one raft (USD 74.50 each in one listed option); warranty stated as both '2 Year' and '1-year' on the same page.
 
 ## Related Notes
 

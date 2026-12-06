@@ -33,7 +33,7 @@
           "source_ids": [
             "ncrac_114_riche_garling_2003",
             "fao_affris_tilapia_table_28",
-            "fao_tp589_somerville_2014_farmhub"
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
@@ -261,7 +261,7 @@
           "source_ids": [
             "srac_282_tank_culture_tilapia_2009",
             "ncrac_114_riche_garling_2003",
-            "fao_tp589_somerville_2014_farmhub"
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
@@ -321,26 +321,37 @@
         "scale": "backyard to small commercial"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Management practices for fish; Routine management practices', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/management-practices-for-fish/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 8.4.1 'Fish feeding and growth rates' (pp. 133-134) and section 8.5.1 'Daily activities' (p. 136)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
-        "confidence_reason": "Official FAO manual for small-scale aquaponics, the closest context to our units; read through a reproduction. Meal counts agree with NCRAC 114 and UVI (three meals a day, FISH_0007 context in the tilapia profile).",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on pp. 133-134 and 136.",
+        "confidence_reason": "Official FAO manual for small-scale aquaponics, the closest context to our units; checked in the FAO PDF. Meal counts agree with NCRAC 114 and UVI (three meals a day, FISH_0007 context in the tilapia profile).",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "ncrac_114_riche_garling_2003",
             "rakocy_2004_tilapia_basil"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "133",
+            "134",
+            "136"
+          ],
+          "result": "All quotes match the FAO PDF word for word."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -358,26 +369,16 @@
       },
       "certainty": {
         "level": "moderate",
-        "downgrades": [
-          {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          }
-        ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "FEED_0006",
-      "statement": "FAO TP 589 (fish feed and nutrition): most cultured fish at grow-out eat '1-2 percent of their body weight per day'; 'fish eat all they need to eat in a 30 minute period. After this length of time, remove any food'; 'Feed should be stored in dark, dry, cool and secure conditions'; 'Warm wet fish feed can rot'; feed 'should not be stored for too long and should be purchased fresh and used immediately'; 'spoiled feed should never be fed to fish'.",
+      "statement": "FAO TP 589 (fish feed and nutrition): at the grow-out stage 'the feeding rate for most cultured fish (as discussed in this publication) is 1-2 percent of their body weight per day'; 'In general, fish eat all they need to eat in a 30 minute period. After this length of time, remove any food'; 'Feed should be stored in dark, dry, cool and secure conditions'; 'Warm wet fish feed can rot'; feed 'should not be stored for too long and should be purchased fresh and used immediately'; 'spoiled feed should never be fed to fish'.",
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
@@ -390,25 +391,36 @@
         "system_type": "small-scale aquaponics"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Fish feed and nutrition', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/7-fish-in-aquaponics/fish-feed-and-nutrition/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 7.2.2 'Pelletized fish feed' (p. 106), box 'Avoid overfeeding' (p. 107) and section 7.2.3 'Feed conversion ratio for fish and feeding rate' (pp. 107-108)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
-        "confidence_reason": "Official FAO manual; the 1-2 percent agrees with SRAC 282 for market-size fish ('usually 1.0 to 1.5 percent of the biomass'). No shelf life in days is given.",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on pp. 106-108.",
+        "confidence_reason": "Official FAO manual, checked in the FAO PDF; the 1-2 percent agrees with SRAC 282 for market-size fish ('usually 1.0 to 1.5 percent of the biomass'). No shelf life in days is given.",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "srac_282_tank_culture_tilapia_2009"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "106",
+            "107",
+            "108"
+          ],
+          "result": "All quotes match the FAO PDF. Wording made fuller: the 1-2 percent applies to 'most cultured fish (as discussed in this publication)' at grow-out (p. 108)."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -424,22 +436,12 @@
       },
       "certainty": {
         "level": "moderate",
-        "downgrades": [
-          {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          }
-        ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "FEED_0007",
@@ -471,7 +473,7 @@
           "status": "corroborated",
           "source_ids": [
             "shoko_2014_int_aquat_res_6_56",
-            "fao_tp589_somerville_2014_farmhub"
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
@@ -1562,6 +1564,296 @@
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0022",
+      "statement": "FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in a 1 000 litre tank): 'newly stocked fingerling-sized fish weigh about 50 grams. Juvenile fish can be fed about 3 percent of their body weight per day'; 40 fingerlings 'would weigh 2 000 g, and together they would eat approximately 60 g of fish feed per day'; after 2-3 months the fish weigh 80-100 g each (3 200-4 000 g) and 'should be able to eat 80-100 g of feed per day' (about 2.5 percent, our arithmetic); at 500 g each (20 000 g) they 'eat 200 g of fish feed per day' (1 percent, our arithmetic). 'Continue to feed the fish as much as they will eat, but increase the ration slowly to prevent wasted food.' 'For tilapia grown in good water quality at 25 °C, it takes 6-8 months to grow from as stocking size of 50 g to a harvest size of 500 g.'",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "fingerling to harvest (50-500 g)",
+        "system_type": "small-scale aquaponics",
+        "temperature_c": "25"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 8.4.1 'Fish feeding and growth rates' (p. 133)"
+      },
+      "review_metadata": {
+        "reviewed_from": "FAO TP 589 PDF check thread (2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; quotes checked word for word.",
+        "confidence_reason": "Official FAO manual for small-scale aquaponics. Context split with SRAC 282 tank culture (FEED_0004 and the model size table): FAO's 3 percent for 50 g juveniles is the low end of the SRAC 18-75 g band (3-5 percent), and FAO's 1 percent at 500 g sits below the SRAC band above 150 g (1.5-3 percent) but matches its text for market-size fish ('usually 1.0 to 1.5 percent of the biomass'). FAO gives a worked example, not a trial; FAO rations are a cautious small-unit case.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/FAO TP 589 PDF check.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "133"
+          ],
+          "result": "New truth read in the FAO PDF."
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (FAO TP 589 thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "worked example, not a measured trial"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_048"
+    },
+    {
+      "fact_id": "FEED_0023",
+      "statement": "FAO TP 589 on tilapia and temperature: 'Although tilapias briefly tolerate water temperatures extremes of 14 and 36 °C, they do not feed or grow below 17 °C, and they die below 12 °C. The ideal range is 27-30 °C' (p. 110). Table 7.1 gives Nile tilapia a vital range of 14-36 °C, an optimal range of 27-30 °C, dissolved oxygen >4 mg/litre, crude protein in feed 28-32 percent and growth to '600 grams in 6-8 months' (p. 109). Fish appetite 'is directly related to water temperature, particularly for tropical fish such as tilapia, so remember to adjust or even stop feeding during colder winter months' (p. 134). The troubleshooting table lists water temperature 'too high (>33 °C) or too low (<15 °C)': when too high, fish 'will stop eating'; when too low, 'some fish may not eat'; in winter, insulate and heat the tanks and 'reduce the amount of fish food' (p. 139).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 7.4.1 'Tilapia' (p. 110), Table 7.1 (p. 109), section 8.4.1 (p. 134) and Table 8.4 (p. 139)"
+      },
+      "review_metadata": {
+        "reviewed_from": "FAO TP 589 PDF check thread (2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; quotes checked word for word.",
+        "confidence_reason": "Official FAO manual. The 17 °C feeding stop agrees with SRAC 283 ('below 63 F', 17.2 °C, FISH_0003) and the model already uses it; the 12 °C death limit agrees with the FAO Nile tilapia fact sheet (11-12 °C, FMORT_0003). The table rows are design guidance, not measured limits.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "srac_283",
+            "fao_nile_tilapia_fact_sheet_rakocy"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/FAO TP 589 PDF check.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "109",
+            "110",
+            "134",
+            "139"
+          ],
+          "result": "New truth read in the FAO PDF."
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "fish-temperature-response",
+          "fish-feeding-ration",
+          "water-temperature-limits"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (FAO TP 589 thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_048"
+    },
+    {
+      "fact_id": "FEED_0024",
+      "statement": "FAO TP 589 Box 3 'Simple steps for weighing fish': fill a 10 litre bucket with system water, weigh it (tare), 'Scoop 5 average size fish with a landing-net', weigh again, subtract the tare and divide by 5; 'Try to measure 10-20 percent of the fish (preferably no duplicates) for an accurate average'. 'As with all fish handling, weighing is easier in darkness to avoid stressing the fish.' FCR is 'Total feed / Total growth' over a period, with total growth as the average growth rate times the number of fish stocked (pp. 107-108). The monthly routine says 'Weigh a sample of fish and check thoroughly for any disease' (p. 136).",
+      "domain": "biology",
+      "type": "rule",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics",
+        "scale": "about 1 000 litre fish tank"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 7.2.3 and Box 3 (pp. 107-108) and section 8.5.3 'Monthly activities' (p. 136)"
+      },
+      "review_metadata": {
+        "reviewed_from": "FAO TP 589 PDF check thread (2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; quotes checked word for word.",
+        "confidence_reason": "Official FAO manual. Context split with the FAO fish-farm manual (FFP_0001): it samples 'at least 1 to 2 percent' of the fish on farms with many fish; FAO TP 589 asks 10-20 percent in a small tank of about 40 fish (4-8 fish). Both weigh a sample every month.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "fao_x6709e_ch16"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/FAO TP 589 PDF check.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "107",
+            "108",
+            "136"
+          ],
+          "result": "New truth read in the FAO PDF."
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records",
+          "feed-conversion"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (FAO TP 589 thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_048"
+    },
+    {
+      "fact_id": "FEED_0025",
+      "statement": "FAO TP 589 feed rate ratio (sections 2.4.2 and 8.1.1): 'for leafy green vegetables: 40-50 grams of feed per square metre per day'; 'for fruiting vegetables: 50-80 grams of feed per square metre per day'. The ratios assume 'an industry standard fish feed with 32 percent protein' and 'adequate biofiltration'; the ratio 'is only a guide', and 'fruiting vegetables require about one-third more nutrients than leafy greens'. Planting densities given with it are 20-25 leafy green plants or 4-8 fruiting plants per square metre (pp. 17-18, 123).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics (media bed, NFT, DWC)"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 2.4.2 'Feed rate ratio' (pp. 17-18) and section 8.1.1 (p. 123)"
+      },
+      "review_metadata": {
+        "reviewed_from": "FAO TP 589 PDF check thread (2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; quotes checked word for word.",
+        "confidence_reason": "Official FAO manual. Context split, not a contradiction: the UVI commercial raft design band is 60-100 g/m2/day for leafy greens and herbs (species catalog, SRAC 454), above the FAO 40-50 for small units. With the same feed, the FAO band needs 1.2-2.5 times the UVI grow area (our arithmetic: 60/50 to 100/40). Kept as a separate small-unit band; the model is not changed.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "uvi_aquaponic_system_design",
+            "srac_454_rakocy_masser_losordo"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/FAO TP 589 PDF check.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "17",
+            "18",
+            "123"
+          ],
+          "result": "New truth read in the FAO PDF."
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "nitrogen-cycle"
+        ],
+        "concepts": [
+          "feed-to-plant-ratio",
+          "system-sizing"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (FAO TP 589 thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "rule of thumb for small units, not a measured nutrient balance"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_048"
     }
   ]
 }

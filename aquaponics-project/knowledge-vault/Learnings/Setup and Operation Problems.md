@@ -74,7 +74,7 @@ Truths: PRB_0001-0007 (FAO TP 589 troubleshooting, components, start-up and rout
 
 ## Limits
 
-- FAO TP 589 was read through the FarmHub reproduction, because the FAO host is blocked from the cloud container. Those truths stay candidates until someone checks the FAO PDF.
+- FAO TP 589 was first read through the FarmHub reproduction. On 2026-12-06 the FAO PDF was checked: every quote in PRB_0001-0005 matches, and three wordings were corrected (piping fish, air lines per tank, the 4 mg/L ammonia limit for bacteria). See [[Project/Approvals/Approval Batch 048|Approval Batch 048]], which waits for Ajit.
 - Grower reports (PRB_0007) are anecdotes. They show that a failure happens, not how often.
 - No source gives failure rates or repair times for pumps or air pumps.
 

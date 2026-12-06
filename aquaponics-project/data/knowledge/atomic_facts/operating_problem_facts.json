@@ -16,26 +16,35 @@
         "system_type": "small-scale aquaponics"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Troubleshooting for common problems in aquaponic systems', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/troubleshooting-for-common-problems-in-aquaponic-systems/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 8.7 'Troubleshooting', Table 8.4 (p. 138)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
-        "confidence_reason": "FAO manual; power or pump loss as the main failure is corroborated by Oklahoma State extension and grower reports (equipment inventory research notes, PRB_0007).",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on p. 138.",
+        "confidence_reason": "FAO manual, checked in the FAO PDF; power or pump loss as the main failure is corroborated by Oklahoma State extension and grower reports (equipment inventory research notes, PRB_0007).",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "osu_media_bed_maintenance",
             "ecofilms_battery_backup"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "138"
+          ],
+          "result": "All quotes and the three power-cut options match Table 8.4 (p. 138). The 200 litre container sits 'above the fish tank'."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -53,26 +62,16 @@
       },
       "certainty": {
         "level": "moderate",
-        "downgrades": [
-          {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          }
-        ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "PRB_0002",
-      "statement": "FAO TP 589 troubleshooting table: fish gasping at the surface means oxygen is too low; check power, the pump, the bell siphon and the air pumps, cover tanks to limit temperature rise, and add aeration. Low dissolved oxygen, including from accidental leaks, is called 'the number one killer in aquaponic units'. Fish not eating: possible causes are low oxygen, high ammonia or nitrite, abnormal pH or disease; test ammonia, pH, nitrite and nitrate, then find and fix the stressor. Pooled water or a low water level means a leak: repair it, use a standpipe so the fish tank cannot drain, and top up.",
+      "statement": "FAO TP 589: 'A clear sign for lack of oxygen is when fish are gasping for air at the surface. This behaviour, called piping, ... is an emergency situation that needs immediate attention' (p. 109). Table 8.4, fish piping at the water surface: oxygen is too low; make sure the electricity is on and the pump works, check the bell siphon and air pumps, cover the tanks to reduce temperature, and add supplemental aeration. 'Low DO levels, including accidental leaks, are the number one killer in aquaponic units' (p. 137). Fish not eating: possible causes are low DO, high ammonia or nitrite, pH too high or too low, or disease; test ammonia, pH, nitrite and nitrate, then find and fix the stressor. A pool of water under the system or a low water level means a leak: fix it at once, 'Use standpipe to prevent fish tank from losing water' and replenish water (p. 138).",
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
@@ -85,25 +84,36 @@
         "system_type": "small-scale aquaponics"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Troubleshooting for common problems in aquaponic systems', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/troubleshooting-for-common-problems-in-aquaponic-systems/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 7.3.3 'Dissolved oxygen' (p. 109), section 8.7 (p. 137) and Table 8.4 (p. 138)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
-        "confidence_reason": "FAO manual; the appetite-as-warning sign agrees with NCRAC 114 (FEED_0002) and FAO's own fish management section (FEED_0005).",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on pp. 109 and 137-138.",
+        "confidence_reason": "FAO manual, checked in the FAO PDF; the appetite-as-warning sign agrees with NCRAC 114 (FEED_0002) and FAO's own fish management section (FEED_0005).",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "ncrac_114_riche_garling_2003"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "109",
+            "137",
+            "138"
+          ],
+          "result": "Quotes match. Wording corrected: Table 8.4 calls the sign 'piping'; p. 109 defines piping as gasping for air at the surface."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -121,26 +131,16 @@
       },
       "certainty": {
         "level": "moderate",
-        "downgrades": [
-          {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          }
-        ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "PRB_0003",
-      "statement": "FAO TP 589 (essential components): 'Submersible water pumps will break if they are run without water; never run a pump dry'; without water movement 'fish can suffer and die within a few hours'; with the pump in the fish tank, lift it off the bottom 'so that the tank can never be pumped dry' and use a standpipe to keep a minimum level; the recommended layout puts the pump in a sump of one-fourth to one-third of the fish tank volume, so leaks do not drain the fish tank; place the pump where it can be reached, and clean its internal filter every 2-3 weeks; 'up to 5 percent of the total flow rate can be lost at each pipe connection'; 'A 30 mm pipe has twice the flow of a 20 mm pipe'; use at least two air stones, clean them with chlorine solution and then mild acid, and replace them 'when the flow of bubbles is inconsistent'; 'a combination AC/DC air pump' keeps air running in a power cut; a venturi can back up the air pump.",
+      "statement": "FAO TP 589 (essential components): 'Submersible water pumps will break if they are run without water; never run a pump dry'; without water movement 'fish can suffer and die within a few hours'; with the pump in the fish tank, lift it off the bottom 'so that the tank can never be pumped dry' and use a standpipe to keep a minimum level; the recommended layout puts the pump in a sump of 'between one-fourth and one-third of the volume of the fish tank', so leaks do not drain the fish tank; place the pump where it can be reached, and clean its internal filter every 2-3 weeks; 'up to 5 percent of the total flow rate can be lost at each pipe connection'; 'A 30 mm pipe has twice the flow of a 20 mm pipe'; for a 1 000 litre fish tank use 'at least two air lines, also called injectors, with air stones' in the fish tank and one in the biofilter; clean air stones first with a chlorine solution and then, if necessary, with a very mild acid, or replace them 'when the flow of bubbles is inconsistent'; 'a combination AC/DC air pump' keeps air running in a power cut; Venturi siphons 'can also serve as a redundancy for fish tank aeration if the air pump fails'.",
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
@@ -153,26 +153,40 @@
         "system_type": "small-scale aquaponics"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Essential components of an aquaponic unit', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/essential-components-of-an-aquaponic-unit/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, chapter 4 'Design of aquaponic units', sections on fish tanks, water and air pumps, plumbing and sump (pp. 44 and 49-53)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on pp. 44 and 49-53.",
         "confidence_reason": "FAO manual design guidance; dry-running and power-loss risks are corroborated by SRAC 282 (PRB_0006) and grower reports (PRB_0007). The flow-loss figures are rules of thumb.",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "srac_282_tank_culture_tilapia_2009",
             "ecofilms_battery_backup"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "44",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53"
+          ],
+          "result": "Quotes match. Wording corrected: FAO asks for at least two air lines with air stones in a 1 000 litre fish tank (p. 51), mild acid only 'if necessary', and gives the sump size as one-fourth to one-third of the fish tank volume (p. 53)."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -191,28 +205,19 @@
         "level": "moderate",
         "downgrades": [
           {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          },
-          {
             "reason": "imprecision",
             "note": "rules of thumb"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "PRB_0004",
-      "statement": "FAO TP 589 (new aquaponic systems and initial management): before stocking, check that the water pump, air pump and heaters work and fix leaks; 'cycle the water for at least two days in order to let any chlorine dissipate'; after 2-3 days with no problems start cycling, 'Normally, this is a 3-6 week process'; test ammonia, nitrite and nitrate every 3-5 days; change water if ammonia exceeds 4 mg/litre; cycling is complete 'when nitrate levels begin to rise and ammonia and nitrite levels fall close to zero'. From the fish management section: wait to stock 'until the initial cycling process is totally completed' (or stock fewer fish), 'match the temperature and pH, and always acclimatize the fish slowly', check fingerlings from a hatchery for disease, and keep small fish apart because 'adult tilapia, catfish and trout will predate their smaller siblings'.",
+      "statement": "FAO TP 589 (new aquaponic systems and initial management): before stocking, check that the water pump, air pump and heaters work and fix leaks; 'cycle the water for at least two days in order to let any chlorine dissipate'; after 2-3 days with no problems start cycling, 'Normally, this is a 3-6 week process'; test ammonia, nitrite and nitrate every 3-5 days; change water if ammonia becomes 'harmful for bacteria (> 4 mg/litre)'; cycling is complete 'when nitrate levels begin to rise and ammonia and nitrite levels fall close to zero'. From the fish management section: wait to stock 'until the initial cycling process is totally completed' (or stock fewer fish), 'match the temperature and pH, and always acclimatize the fish slowly', check fingerlings from a hatchery for disease, and keep small fish apart because 'adult tilapia, catfish and trout will predate their smaller siblings'.",
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
@@ -225,25 +230,37 @@
         "system_type": "small-scale aquaponics"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'New aquaponic systems and initial management; Management practices for fish', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/new-aquaponic-systems-and-initial-management/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 8.2 'New aquaponic systems and initial management' (pp. 126-127), section 8.4 (p. 133) and section 8.4.2 (p. 135)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on pp. 126-127, 133 and 135.",
         "confidence_reason": "FAO manual start-up procedure; the stock-after-cycling rule agrees with the SRAC 282 advice to isolate new cohorts (PRB_0006).",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "srac_282_tank_culture_tilapia_2009"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "126",
+            "127",
+            "133",
+            "135"
+          ],
+          "result": "Quotes match. Wording corrected: the 4 mg/litre ammonia limit is the level harmful for the nitrifying bacteria during cycling (p. 127)."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -261,22 +278,12 @@
       },
       "certainty": {
         "level": "moderate",
-        "downgrades": [
-          {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          }
-        ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "PRB_0005",
@@ -293,25 +300,34 @@
         "system_type": "small-scale aquaponics"
       },
       "source_metadata": {
-        "source_id": "fao_tp589_somerville_2014_farmhub",
-        "source_type": "official_manual",
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
         "source_tier": "tier_1",
-        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 'Routine management practices', read at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/routine-management-practices/"
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production: Integrated fish and plant farming. FAO Fisheries and Aquaculture Technical Paper 589. Rome, FAO. https://www.fao.org/4/i4021e/i4021e.pdf, section 8.5 'Routine management practices': daily, weekly and monthly activities (p. 136)"
       },
       "review_metadata": {
         "reviewed_from": "feeding, nursery and problems thread (web reads 2026-12-05)",
         "read_date_local": "2026-12-05",
-        "source_gate": "conditional",
-        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on p. 136.",
         "confidence_reason": "FAO manual routine list; agrees with the Oklahoma State maintenance list in the equipment inventory notes.",
         "corroboration": {
           "status": "corroborated",
           "source_ids": [
-            "fao_tp589_somerville_2014_farmhub",
+            "fao_tp589_somerville_2014",
             "osu_media_bed_maintenance"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"
+        "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
+        "pdf_check": {
+          "checked_date_local": "2026-12-06",
+          "checked_by": "Claude (FAO TP 589 thread)",
+          "method": "Read in the FAO PDF i4021e.pdf (288 pages, saved from fao.org by Ajit on 2026-12-06) with pdftotext; each quote matched word for word. Page numbers are the printed page numbers.",
+          "pages": [
+            "136"
+          ],
+          "result": "All quotes match the FAO PDF word for word."
+        }
       },
       "contributes_to": {
         "topics": [
@@ -329,22 +345,12 @@
       },
       "certainty": {
         "level": "moderate",
-        "downgrades": [
-          {
-            "reason": "risk_of_bias",
-            "note": "read through a reproduction, not the FAO PDF"
-          }
-        ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 039)",
-        "approval": {
-          "approved_by": "Ajit",
-          "approved_date_local": "2026-12-05",
-          "scope": "Approval Batch 039 A28: GRADE certainty as recorded",
-          "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
-        }
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
       },
       "added_date_local": "2026-12-05",
-      "approval_batch": "batch_039"
+      "approval_batch": "batch_039",
+      "fao_pdf_check_batch": "batch_048"
     },
     {
       "fact_id": "PRB_0006",
@@ -375,7 +381,7 @@
           "status": "corroborated",
           "source_ids": [
             "srac_282_tank_culture_tilapia_2009",
-            "fao_tp589_somerville_2014_farmhub"
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md",
@@ -450,7 +456,7 @@
           "source_ids": [
             "osu_media_bed_maintenance",
             "ecofilms_battery_backup",
-            "fao_tp589_somerville_2014_farmhub"
+            "fao_tp589_somerville_2014"
           ]
         },
         "research_report": "knowledge-vault/Learnings/Setup and Operation Problems.md"

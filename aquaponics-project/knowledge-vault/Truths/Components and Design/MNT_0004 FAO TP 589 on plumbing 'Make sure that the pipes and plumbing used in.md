@@ -31,12 +31,12 @@ tags:
 
 - Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `technical_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: trusted (FAO technical paper on small-scale aquaponics.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 50, 53.)
 - Confidence: medium. Reason: OSU fact sheet: PVC and CPVC 'common and safe to use', HDPE an alternative, avoid 'plastics or metal plumbing that can be toxic'. Pipe-size rule is qualitative.
 - Corroboration: corroborated; `fao_tp589_somerville_2014`, `osu_aquaponics_fact_sheet`
 - Certainty (GRADE): moderate; downgraded for imprecision (no pipe size or algae numbers given)

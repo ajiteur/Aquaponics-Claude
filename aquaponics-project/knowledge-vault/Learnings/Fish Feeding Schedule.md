@@ -45,6 +45,15 @@ Updated 2026-12-06 in [[Project/Approvals/Approval Batch 047|Approval Batch 047]
 - Remove feed that is left after 30 minutes. Cut the next meal if feed was left; raise it if none was left (FEED_0005).
 - Do not feed for 3-5 days before harvest (off-flavour purge, FFP_0007) or for at least 1 day before moving fish (FEED_0012).
 
+## FAO TP 589 check (2026-12-06)
+
+The FAO PDF was read on 2026-12-06 ([[Project/Approvals/Approval Batch 048|Approval Batch 048]], waits for Ajit). The FAO meal and feed rules in FEED_0005 and FEED_0006 match the PDF word for word.
+
+- FAO's worked example for tilapia in a 1 000 L tank feeds about 3 % at 50 g, about 2.5 % at 80-100 g and 1 % at 500 g (FEED_0022). This is at or below the SRAC 282 bands that the plan uses (4 % midpoint at 50 g, 2.25 % above 150 g). It is a cautious small-unit case, not a trial. The plan does not change.
+- FAO confirms the 17 °C feeding stop and gives 12 °C as the death limit and 27-30 °C as ideal (FEED_0023).
+- FAO weighs 10-20 % of the fish in a small tank, 5 fish at a time, every month (FEED_0024). Large farms sample 1-2 % (FFP_0001).
+- FAO's feed rate ratio is 40-50 g/m²/day for leafy greens (FEED_0025), below the UVI band of 60-100 that sizes the grow bed.
+
 ## Results (scenario estimate, not validated)
 
 - UVI tilapia, 79 g for 168 days: the plan gives the same end weight as the size-table run (within 0.1 % at 28 °C and with UVI seasons). The plan only caps the ration at appetite.

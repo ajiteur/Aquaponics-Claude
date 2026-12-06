@@ -31,12 +31,12 @@ tags:
 
 - Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `technical_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: trusted (FAO technical paper on small-scale aquaponics, read through a mirror that reproduces it.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 42, 43.)
 - Confidence: high. Reason: Aqu@teach (EU university course) also names PE and inert plastics and warns on porous plastics; UMD Extension EM-2023-0698 asks for a food-grade IBC cleaned of previous cargo; SRAC 5007 prefers circular tanks (inventory report).
 - Corroboration: corroborated; `fao_tp589_somerville_2014`, `aquateach_farmhub_fish_tank`, `umd_em_2023_0698_low_cost_aquaponics`
 - Certainty (GRADE): high

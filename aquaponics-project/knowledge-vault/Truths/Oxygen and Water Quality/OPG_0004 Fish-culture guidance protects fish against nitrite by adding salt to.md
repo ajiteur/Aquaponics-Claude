@@ -36,8 +36,8 @@ tags:
 
 - Source tier: tier_1
 - Source gate: trusted (Tier 1 extension sources, but they disagree with each other on the basis of the ratio.)
-- Confidence: low. Reason: Chloride protection is shown in tilapia (Yanbo 2006), but the dose ratio conflicts between sources and SRAC 452 contradicts itself; salt also adds sodium, which aquaponics guidance keeps below about 50 mg/L (OPG_0002), so the rule may not carry over to a plant loop.
-- Corroboration: conflicting; `srac_452`, `uf_ifas_vm86`, `yanbo_2006_fpb_32_49`
+- Confidence: low. Reason: Chloride protection is shown in tilapia (Yanbo 2006), but the dose ratio conflicts between sources and SRAC 452 contradicts itself; salt also adds sodium, which aquaponics guidance keeps below about 50 mg/L (OPG_0002), so the rule may not carry over to a plant loop. FAO TP 589 adds a third basis, 1 g salt per litre then a full water change over 2 weeks (Table 8.4, p. 138).
+- Corroboration: conflicting; `srac_452`, `uf_ifas_vm86`, `yanbo_2006_fpb_32_49`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): low; downgraded for inconsistency (sources conflict (see confidence_reason))
 - Rank: not recorded
 - Qualifiers: not recorded
