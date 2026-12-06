@@ -7,6 +7,8 @@ model has no market of its own.
 
     size_pump(...)       pumps = ceil(turnover volume / turnover time / rated flow)
     size_aerator(...)    units = ceil(peak O2 rate / transfer per unit at the DO target)
+    fish_o2_kg_day(...)  fish respiration from the size-by-temperature table (src/fish_stages.py)
+    design_point(...)    the harvest load the aerator is sized for
     simulate_do_day(...) DO step by step over 24 h with the on/off rules
     step_day(scenario, feed_kg_day)   the daily-engine hook (scenario["motor_control"])
 
@@ -20,12 +22,15 @@ import json
 import math
 from pathlib import Path
 
+import fish_growth
+import fish_stages
 import oxygen_aeration as oa
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MODEL_PATH = PROJECT_ROOT / "data" / "knowledge" / "models" / "motor_control_models.json"
 PUMP_MODEL_PATH = PROJECT_ROOT / "data" / "knowledge" / "models" / "pump_aeration_models.json"
 CATALOG_PATH = PROJECT_ROOT / "data" / "catalog" / "components_v0.json"
+SPECIES_DIR = PROJECT_ROOT / "data" / "simulation" / "species" / "fish"
 MODEL_ID = "motor_control_v0"
 LABEL = "Scenario estimate, not validated."
 STEP_H = 0.1
@@ -38,7 +43,8 @@ def _records(path: Path) -> dict[str, dict]:
 
 
 def load_models() -> dict[str, dict]:
-    return {"motor": _records(MODEL_PATH), "pump": _records(PUMP_MODEL_PATH), "oxygen": oa.load_models()}
+    return {"motor": _records(MODEL_PATH), "pump": _records(PUMP_MODEL_PATH), "oxygen": oa.load_models(),
+            "stages": fish_stages.load_model()}
 
 
 def load_catalog(path: Path = CATALOG_PATH) -> list[dict]:
@@ -108,12 +114,16 @@ def _transfer_kg_h_per_kw(t_c: float, do_mg_l: float, p_atm: float, case: str, m
 
 def size_aerator(feed_kg_day: float, water_temp_c: float, do_target_mg_l: float, pressure_atm: float,
                  region: str | None = None, component_id: str | None = None, protein_fraction: float | None = None,
-                 models: dict | None = None, catalog: list[dict] | None = None) -> dict:
-    """Pick the catalog air pump or blower with the lowest total rated watts that meets the peak O2 rate."""
+                 models: dict | None = None, catalog: list[dict] | None = None,
+                 fish_o2_kg_day: float | None = None) -> dict:
+    """Pick the catalog air pump or blower with the lowest total rated watts that meets the peak O2 rate.
+    With fish_o2_kg_day (size table), it replaces the feed-based fish term; bacteria stay per kg feed."""
     models, catalog = models or load_models(), catalog or load_catalog()
     peak = models["motor"]["aerator_sizing_from_demand"]["inputs"]["peak_factor"]["value"]
     demand = oa.oxygen_demand_kg_per_kg_feed(protein_fraction, models["oxygen"])
-    need = feed_kg_day * demand["high"] * peak / 24.0
+    fish = feed_kg_day * demand["split"]["fish"]["high"] if fish_o2_kg_day is None else fish_o2_kg_day
+    bacteria = feed_kg_day * (demand["high"] - demand["split"]["fish"]["high"])
+    need = (fish + bacteria) * peak / 24.0
     per_kw = _transfer_kg_h_per_kw(water_temp_c, do_target_mg_l, pressure_atm, "low_efficiency", models)
 
     def units(p):
@@ -127,6 +137,7 @@ def size_aerator(feed_kg_day: float, water_temp_c: float, do_target_mg_l: float,
     best = min(options, key=lambda pu: (_watts(pu[0]) * pu[1], pu[0]["component_id"]))
     row = _part_row(*best)
     return {"design_o2_kg_h": round(need, 5), "peak_factor": peak, "do_target_mg_l": do_target_mg_l,
+            "fish_o2_basis": "per kg feed (high end)" if fish_o2_kg_day is None else "fish size table",
             "transfer_kg_h_per_rated_kw_at_target": round(per_kw, 5),
             "capacity_kg_h_at_target": round(per_kw * row["rated_w_total"] / 1000.0, 5), "part": row}
 
@@ -142,8 +153,10 @@ def simulate_do_day(do_start: float, feed_kg_day: float, water_temp_c: float, pr
                     system_volume_l: float, fish_tank_volume_l: float, aerator_kw: float,
                     pump_mode: str = "continuous", aerator_mode: str = "continuous", night_hours: list | None = None,
                     band: tuple[float, float] | None = None, case: str = "mid", aerator_on: bool = True,
-                    protein_fraction: float | None = None, models: dict | None = None) -> dict:
-    """Step DO through one day (0-24 h). Returns hourly DO, on-hours and the end state."""
+                    protein_fraction: float | None = None, models: dict | None = None,
+                    fish_o2_kg_day: float | None = None) -> dict:
+    """Step DO through one day (0-24 h). Returns hourly DO, on-hours and the end state.
+    With fish_o2_kg_day (size table), it replaces the feed-based fish term in both cases."""
     models = models or load_models()
     if pump_mode not in PUMP_MODES or aerator_mode not in AERATOR_MODES:
         raise ValueError(f"unknown mode: pump {pump_mode!r}, aerator {aerator_mode!r}")
@@ -151,8 +164,8 @@ def simulate_do_day(do_start: float, feed_kg_day: float, water_temp_c: float, pr
         raise ValueError("off_at_night needs night_hours [start, end]")
     demand = oa.oxygen_demand_kg_per_kg_feed(protein_fraction, models["oxygen"])
     pick = (lambda r: (r["low"] + r["high"]) / 2) if case == "mid" else (lambda r: r["high"])
-    use_all = feed_kg_day * pick(demand) / 24.0
-    use_fish = feed_kg_day * pick(demand["split"]["fish"]) / 24.0
+    use_fish = (feed_kg_day * pick(demand["split"]["fish"]) if fish_o2_kg_day is None else fish_o2_kg_day) / 24.0
+    use_all = use_fish + feed_kg_day * (pick(demand) - pick(demand["split"]["fish"])) / 24.0
     sat = oa.do_saturation_mg_l(water_temp_c, pressure_atm, models["oxygen"])
     on_below, off_above = band or (None, None)
     do, on = min(max(do_start, 0.0), sat), aerator_on
@@ -191,6 +204,54 @@ def simulate_do_day(do_start: float, feed_kg_day: float, water_temp_c: float, pr
             "o2_use_kg_day_pump_on": round(use_all * 24, 5)}
 
 
+def fish_o2_kg_day(species: str, cohorts: list[dict], temp_c: float, models: dict | None = None) -> dict | None:
+    """Fish respiration (kg O2/day) summed over the cohorts, from the size-by-temperature table.
+    None when the species has no table (carp, Batch 036 B4): the caller keeps the per-feed fish term."""
+    models = models or load_models()
+    try:
+        rows = [(c, fish_stages.oxygen_use(species, float(c["average_weight_g"]), temp_c, models["stages"])) for c in cohorts]
+    except KeyError:
+        return None
+    if any(r["mg_per_kg_h"] is None for _, r in rows):
+        return None
+    kg = sum(r["mg_per_kg_h"] * float(c["total_biomass_kg"]) * 24.0 / 1e6 for c, r in rows)
+    return {"kg_day": round(kg, 5), "mg_per_kg_h": [r["mg_per_kg_h"] for _, r in rows],
+            "in_measured_range": all(r["in_measured_range"] for _, r in rows), "fact_ids": rows[0][1]["fact_ids"]}
+
+
+def design_point(scenario: dict, cfg: dict, models: dict) -> dict | None:
+    """The harvest load: all fish at the design weight, capped at the tank's density limit (the move rule
+    splits the tank there). Design weight = motor_control.design_weight_g, else the market size for
+    motor_control.market_channel (default small_scale_aquaponics). None when the species has no stage data."""
+    batch, stages = scenario["fish_batch"], models["stages"]
+    species = batch["species_id"]
+    cohorts = batch.get("cohorts") or [batch]
+    try:
+        spec = fish_stages.species_entry(species, stages)
+        limit = fish_stages.density_limit(species, fish_stages.density_context(scenario, stages), stages)
+    except KeyError:
+        return None
+    if cfg.get("design_weight_g"):
+        weight, basis = float(cfg["design_weight_g"]), "scenario design_weight_g"
+    else:
+        channel = cfg.get("market_channel", "small_scale_aquaponics")
+        size = spec["market_size_g_by_channel"][channel]
+        weight, basis = float(size.get("typical", size["high"])), f"market size, {channel}"
+    weight = max(weight, *(float(c["average_weight_g"]) for c in cohorts))
+    count = sum(int(c["count"]) for c in cohorts)
+    cap = float(limit["high"]) * float(scenario["system"]["fish_tank_volume_l"]) / 1000.0
+    biomass = min(count * weight / 1000.0, cap)
+    profile = SPECIES_DIR / (species.replace("fish_", "", 1) + ".json")
+    feed = None
+    if profile.exists():
+        growth = json.loads(profile.read_text(encoding="utf-8")).get("growth_feed_model")
+        if growth:
+            feed = round(biomass * fish_growth.feeding_rate_pct(weight, growth) / 100.0, 4)
+    return {"weight_g": weight, "weight_basis": basis, "fish_count": count, "biomass_kg": round(biomass, 3),
+            "density_cap_kg": round(cap, 3), "capped": count * weight / 1000.0 > cap, "feed_kg_day": feed,
+            "feed_basis": "SRAC 282 band midpoint at the design weight (species profile)" if feed is not None else None}
+
+
 def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, catalog: list[dict] | None = None) -> dict:
     """Daily-engine hook. Sizes the motors once, runs today's DO (mid and high demand), updates
     water_state DO (daily mean, used by fish growth tomorrow) and the equipment pump and aerator
@@ -206,24 +267,34 @@ def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, cat
             float(cfg.get("off_above_mg_L", rule["default_off_above_mg_L"]["value"])))
     if "sizing" not in state:
         # Size once, on the first day's feed: the farm buys its motors at the start.
+        # The aerator is sized for the harvest load (plan A, Ajit 2026-12-06), not for day 1.
         catalog = catalog or load_catalog()
-        size_feed = float(cfg.get("design_feed_kg_day") or feed_kg_day)
+        design = design_point(scenario, cfg, models)
+        design_t = float(cfg.get("design_water_temp_c") or t_c)
+        size_feed = float(cfg.get("design_feed_kg_day") or (design or {}).get("feed_kg_day") or feed_kg_day)
+        design_fish = (fish_o2_kg_day(scenario["fish_batch"]["species_id"],
+                                      [{"average_weight_g": design["weight_g"], "total_biomass_kg": design["biomass_kg"]}],
+                                      design_t, models) if design else None)
         state["sizing"] = {
             "pump": size_pump(float(system["fish_tank_volume_l"]), cfg.get("region"), cfg.get("pump_component_id"),
                               cfg.get("head_m"), models, catalog),
-            "aerator": size_aerator(size_feed, t_c, band[0], p_atm, cfg.get("region"), cfg.get("aerator_component_id"),
-                                    scenario["feeding"].get("feed_protein_fraction"), models, catalog),
-            "design_feed_kg_day": size_feed,
+            "aerator": size_aerator(size_feed, design_t, band[0], p_atm, cfg.get("region"), cfg.get("aerator_component_id"),
+                                    scenario["feeding"].get("feed_protein_fraction"), models, catalog,
+                                    fish_o2_kg_day=(design_fish or {}).get("kg_day")),
+            "design_feed_kg_day": size_feed, "design_point": design, "design_water_temp_c": design_t,
+            "design_fish_o2": design_fish,
         }
     sizing = state["sizing"]
     pump_part, aer_part = sizing["pump"]["part"], sizing["aerator"]["part"]
     do_start = float(state.get("do_mg_L", water["dissolved_oxygen_mg_L"]))
+    batch = scenario["fish_batch"]
+    fish = fish_o2_kg_day(batch["species_id"], batch.get("cohorts") or [batch], t_c, models)
     common = dict(feed_kg_day=feed_kg_day, water_temp_c=t_c, pressure_atm=p_atm,
                   system_volume_l=float(system["water_volume_l"]), fish_tank_volume_l=float(system["fish_tank_volume_l"]),
                   aerator_kw=aer_part["rated_w_total"] / 1000.0, pump_mode=cfg.get("pump_mode", "continuous"),
                   aerator_mode=cfg.get("aerator_mode", "continuous"), night_hours=cfg.get("night_hours"), band=band,
                   aerator_on=state.get("aerator_on", True), protein_fraction=scenario["feeding"].get("feed_protein_fraction"),
-                  models=models)
+                  models=models, fish_o2_kg_day=(fish or {}).get("kg_day"))
     mid = simulate_do_day(do_start, case="mid", **common)
     high = simulate_do_day(float(state.get("do_mg_L_high", do_start)), case="high", **common)
     state.update({"do_mg_L": mid["do_end_mg_L"], "do_mg_L_high": high["do_end_mg_L"], "aerator_on": mid["aerator_on_at_end"]})
@@ -240,6 +311,9 @@ def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, cat
         "label": LABEL, "pump_mode": common["pump_mode"], "aerator_mode": common["aerator_mode"],
         "night_hours": common["night_hours"], "do_band_mg_L": list(band) if common["aerator_mode"] == "do_band" else None,
         "sizing": sizing, "mid": mid,
+        "fish_o2": {**fish, "basis": "fish size table (FST_0009, Kim & Jo 1999)",
+                    "kg_per_kg_feed": round(fish["kg_day"] / feed_kg_day, 3) if feed_kg_day > 0 else None}
+        if fish else {"basis": "per kg feed (no size table for this species)"},
         "high_demand": {k: high[k] for k in ("do_min_mg_L", "do_mean_mg_L", "aerator_on_hours", "hours_below_mg_L")},
         "pump_kwh": round(pump_kwh, 3), "aerator_kwh": round(aer_kwh, 3), "motor_kwh": round(pump_kwh + aer_kwh, 3),
         "not_included": models["motor"]["hourly_do_balance"]["not_included"],
