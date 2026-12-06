@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Match planting cycles to the fish batches
+
+- **Work out the planting cycles from the fish numbers and intervals.** Asked by Ajit (project chat, 2026-12-06): "If we know how many fishes we can grow and at what intervals, can we also figure out what should be the plantation cycles as well to match?" He added nursery lead times and common nursery problems with countermeasures.
+- **Plan C approved by Ajit** (2026-12-06, decision card): size the grow bed by the UVI feed ratio (method A) and check it with the year-long nitrogen balance (method B); one PR, based on the open PR #129.
+- **Model choices wait for Ajit** in [[Project/Approvals/Approval Batch 045|Approval Batch 045]] (weekly planting, the nitrate floor, the lettuce seedling spare, the water exchange basis).
 ## 2026-12-06: Size the aerator on fish size and the harvest load
 
 - **Use the fish size table for fish oxygen, and size the aerator for the harvest load (plan A).** Decided by Ajit (decision card in the thread "Wire fish oxygen need by size into aerators", 2026-12-06). Reason: it closes the open gap with approved data and adds no new numbers. Option B (daily only) left the aerator too small for big fish.

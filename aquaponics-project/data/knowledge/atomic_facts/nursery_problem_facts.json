@@ -1,0 +1,259 @@
+{
+  "description": "Atomic facts for seedling and transplant problems not covered by Approval Batch 039: root rot in warm water, pests on seedlings, seed storage and germination tests. Added 2026-12-06 (Approval Batch 045, candidates) by the planting schedule thread. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "NPRB_0001",
+      "statement": "Sutton et al. (2006), review of Pythium root rot in hydroponic crops: 'Pythium aphanidermatum is widely known to cause severe symptoms of root rot in various crops when root zone temperature is moderate or high (e≥23-27ºC)'; 'Concentration of dissolved oxygen in the nutrient solution is a critical factor influencing root rot and crop productivity'; root rot generally increases at low oxygen, and solution oxygen can drop quickly at high temperature; oxygenation is 'one of the few practical measures available to growers when root rot is well advanced'; 'Extraordinary sanitation measures do not necessarily exclude or destroy the causal pathogens'; regulation of solution temperature, microbial agents and oxygenation are listed among the best available approaches.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic (NFT, DWC, rockwool), several crops"
+      },
+      "qualifiers": {
+        "species": "lettuce"
+      },
+      "source_metadata": {
+        "source_id": "sutton_2006_summa_phytopathol_pythium_hydroponic",
+        "source_type": "peer_reviewed_review",
+        "source_tier": "tier_1",
+        "citation": "Sutton J.C., Sopher C.R., Owen-Going T.N., Liu W., Grodzinski B., Hall J.C., Benchimol R.L. (2006). Etiology and epidemiology of Pythium root rot in hydroponic crops: current knowledge and perspectives. Summa Phytopathologica 32(4): 307-321. https://www.scielo.br/j/sp/a/cGCh3FGRRzGLVFJf577mypy/"
+      },
+      "review_metadata": {
+        "reviewed_from": "planting schedule and nursery problems thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "read_method": "web page read 2026-12-06 (scielo.br, open access)",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed review in an open-access journal; read in full (first 100,000 characters) through the scielo.br page.",
+        "confidence_reason": "Tier 1 review; the 23-27 C band is for P. aphanidermatum across crops, not aquaponic lettuce. Agrees with e-GRO 2022 (NPRB_0002) and CAFRE (NCD_0002) on oxygen and stress.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "sutton_2006_summa_phytopathol_pythium_hydroponic",
+            "egro_2022_williams_woodward_root_disease_hydroponics",
+            "cafre_hydroponic_leafy_salads_herbs"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (planting schedule thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_045"
+    },
+    {
+      "fact_id": "NPRB_0002",
+      "statement": "e-GRO Alert 7(6), 'Root disease management in hydroponic systems' (Williams-Woodward, University of Georgia, March 2022): Pythium 'infects root tips, especially those damaged by low oxygen and/or high EC levels'; 'Maintaining cooler water temperature (68-72°F) is optimal for spinach and lettuce production'; 'Low oxygen and warmer root zone temperatures will increase Pythium problems'; aerate to 'achieve saturated dissolved oxygen (8 ppm O2)'; 'High oxygen levels can reduce Pythium zoospore survival'; 'Discard infected plants as soon as any symptoms are seen'; 'Disinfect surfaces, tools, equipment especially in raft filling and seeding areas'; wash and disinfect rafts before reuse, add beneficial microbes, and keep algae and insect pests low.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "hydroponic DWC and NFT, greenhouse"
+      },
+      "qualifiers": {
+        "species": "lettuce"
+      },
+      "source_metadata": {
+        "source_id": "egro_2022_williams_woodward_root_disease_hydroponics",
+        "source_type": "extension_bulletin",
+        "source_tier": "tier_2",
+        "citation": "Williams-Woodward J. (2022). Root disease management in hydroponic systems. e-GRO Alert 7(6), March 2022. https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "planting schedule and nursery problems thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "read_method": "PDF read 2026-12-06 (redirect from greenhousehort.ca.uky.edu)",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension plant pathologist; read in full (PDF).",
+        "confidence_reason": "Tier 2 extension advice for hydroponic lettuce and spinach; agrees with Sutton et al. 2006 (NPRB_0001). The 20-22 C water is below the 27-29 C tilapia optimum, so coupled tilapia units run warmer than this advice.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "egro_2022_williams_woodward_root_disease_hydroponics",
+            "sutton_2006_summa_phytopathol_pythium_hydroponic"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (planting schedule thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_045"
+    },
+    {
+      "fact_id": "NPRB_0003",
+      "statement": "FAO small-scale aquaponics manual, plant health section (as reproduced with permission by FarmHub): 'Any strong chemical pesticide could be fatal for fish as well as the beneficial bacteria living in system'; 'it is possible to reduce pest prevalence by adding physical barriers'; 'Screens do not suppress or eradicate pests, they only exclude most of them'; 'plants should be inspected regularly for early signs of infection or pest presence'; 'Blue sticky cards trap adult stages of thrips while yellow sticky cards trap whiteflies and microlepidoptera'; removal of heavily infested leaves or plants 'either by hand or using a high-pressured stream of water'; 'Beneficial or predator insects such as lacewings are introduced into the plant growing space'.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "fao_2014_somerville_small_scale_aquaponics",
+        "source_type": "intergovernmental_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C., Cohen M., Pantanella E., Stankus A., Lovatelli A. (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 6.5. Read via https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/6-plants-in-aquaponics/plant-health-pest-and-disease-control/"
+      },
+      "review_metadata": {
+        "reviewed_from": "planting schedule and nursery problems thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "read_method": "web page read 2026-12-06 (FarmHub reproduction of FAO TP 589 section 6.5)",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO is Tier 1, but the text was read on a third-party reproduction; the FAO PDF body (pp. 93-101) did not load.",
+        "confidence_reason": "Johnny's cilantro guide (NCD_0006) agrees on aphids indoors and early release of lacewings. Read from a mirror, so medium not high.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_2014_somerville_small_scale_aquaponics",
+            "johnnys_cilantro_production_8306"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (planting schedule thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_045"
+    },
+    {
+      "fact_id": "NPRB_0004",
+      "statement": "University of Illinois Extension infosheet 'Will my seeds still grow?' (2021): moisture and temperature are the most important factors for seed life; store seed dry, in a sealed container, below 45 °F (15 °C), a refrigerator is recommended, and let refrigerated seed warm to room temperature before opening; germination test: place 10 seeds on a damp paper towel in a sealed bag for the germination days on the packet; if all 10 sprout plant as normal, if 7 to 9 sprout plant more seeds, and if 6 or fewer sprout buy new seed.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "seed storage, any production system"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "illinois_extension_seed_viability_infosheet",
+        "source_type": "extension_bulletin",
+        "source_tier": "tier_2",
+        "citation": "University of Illinois Extension (2021). Will my seeds still grow? Seed viability infosheet. https://extension.illinois.edu/sites/default/files/infosheet_seed_viability.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "planting schedule and nursery problems thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "read_method": "PDF read 2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension sheet; read in full.",
+        "confidence_reason": "Tier 2 home-garden guidance; storage advice agrees with Colorado State Extension (NPRB_0005). The test is a simple check, not a lab germination test. The sheet's seed-life years are not used: Colorado State gives a different lettuce figure, so that number stays out.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "illinois_extension_seed_viability_infosheet",
+            "csu_extension_storing_vegetable_flower_seeds"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (planting schedule thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_045"
+    },
+    {
+      "fact_id": "NPRB_0005",
+      "statement": "Colorado State University Extension, 'Storing Vegetable and Flower Seeds' (Ells, Bass and Whiting; 1992, reviewed August 2025): keep seed dry and cool, with the temperature kept low (below 40 degrees F) and seed moisture below 8 percent; seed not in moisture-proof containers takes up moisture from the air; at 15 percent relative humidity seed dries to about 6 percent moisture and stores safely for several years.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "seed storage, any production system"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "csu_extension_storing_vegetable_flower_seeds",
+        "source_type": "extension_bulletin",
+        "source_tier": "tier_2",
+        "citation": "Ells J.E., Bass L.N., Whiting D. (1992, reviewed 2025). Storing vegetable and flower seeds. Colorado State University Extension. https://extension.colostate.edu/resource/storing-vegetable-and-flower-seeds/"
+      },
+      "review_metadata": {
+        "reviewed_from": "planting schedule and nursery problems thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "read_method": "web page read 2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension fact sheet; read in full.",
+        "confidence_reason": "Tier 2; agrees with Illinois Extension (NPRB_0004) on cool, dry storage. Its seed-life table differs from Illinois for lettuce, so no seed-life year is taken from either.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "csu_extension_storing_vegetable_flower_seeds",
+            "illinois_extension_seed_viability_infosheet"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (planting schedule thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_045"
+    }
+  ]
+}
