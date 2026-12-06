@@ -1,0 +1,704 @@
+{
+ "description": "Atomic facts for DWC floating raft beds: raft material, sizes, holes and net pots, water uptake and strength, pests, cleaning and sanitising without harm to fish, added 2026-12-06 (Approval Batch 049, candidates). Model rules are in data/knowledge/models/raft_bed_models.json; prices in data/catalog/candidates_batch_049_v0.jsonl. Reliability recorded per AGENTS.md 6A.",
+ "facts": [
+  {
+   "fact_id": "RAFT_0001",
+   "statement": "SRAC 454 (UVI raft system): channels 'are lined with low-density polyethylene liners (20 mil thick)' and 'covered by expanded polystyrene sheets (rafts) that are 8 feet long by 4 feet wide by 1.5 inches thick'; hydroponic tanks are 100 ft long by 4 ft wide by 16 in deep with 12 in of water; 'Holes of the same size are cut into the polystyrene sheet'; 'Net pots are placed in holes in the raft and just touch the water surface'; 'Two-inch net pots are generally used for leafy green plants, while 3-inch net pots are used' for larger crops; 'A lip at the top of the net pot secures it'; 'Green leaf lettuce produces good results with plant spacing of 48 plants per sheet (16 per square meter)'; 'The sheets are easily moved along the channel to a harvesting point'.",
+   "domain": "operations",
+   "type": "design_reference",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "UVI commercial raft aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "UVI commercial raft aquaponics",
+    "scale": "commercial",
+    "location": "US Virgin Islands"
+   },
+   "source_metadata": {
+    "source_id": "srac_454_rakocy_masser_losordo",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Rakocy JE, Masser MP, Losordo TM (2006). Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture. SRAC Publication No. 454. https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Extension fact sheet written by the UVI system designers.",
+    "confidence_reason": "VT SPES-464 (RAFT_0003) also gives 2 x 4 ft polystyrene rafts and FAO TP 589 (RAFT_0004) a 30 cm canal depth, which agree with 12 in (30.5 cm) of water. 1.5 in = 38 mm, close to the 40 mm EPS already in the catalog.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "srac_454_rakocy_masser_losordo",
+      "vt_spes_464_dwc",
+      "fao_tp589_dwc_reproduction"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "planting-density"
+    ],
+    "species": [
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0002",
+   "statement": "SRAC 454 on raft pests: 'If tilapia fry gain access to the hydroponic tanks, they consume plant roots and severely stunt plant growth' (a fine mesh screen at the water entry keeps them out); 'blooms of zooplankton, especially ostracods, will consume root hairs and fine roots, retarding plant growth'; 'Other pests are tadpoles and snails, which consume roots and nitrifying bacteria'; 'These problems can be surmounted by increasing water agitation to prevent root colonization by zooplankton', and red ear sunfish control snails. 'Suspended solids entering the hydroponic component may accumulate on plant roots and create anaerobic zones.'",
+   "domain": "operations",
+   "type": "operating_guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "UVI commercial raft aquaponics"
+   },
+   "qualifiers": {
+    "system_type": "UVI commercial raft aquaponics",
+    "scale": "commercial"
+   },
+   "source_metadata": {
+    "source_id": "srac_454_rakocy_masser_losordo",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Rakocy JE, Masser MP, Losordo TM (2006). Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture. SRAC Publication No. 454. https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Extension fact sheet written by the UVI system designers.",
+    "confidence_reason": "Rakocy's ISTA 9 UVI paper lists the same root pests and 'use tetras to control zooplankton and red ear sunfish to control snails'; FAO TP 589 also warns against herbivorous fish in canals (RAFT_0004). Same research group for the first two, so medium.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "srac_454_rakocy_masser_losordo",
+      "rakocy_ista9_uvi_system",
+      "fao_tp589_dwc_reproduction"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "oxygen-water-quality"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0003",
+   "statement": "Virginia Tech SPES-464 (DWC): 'Commercially available rafts are made of heat-sealed polystyrene resins'; 'Raft size is usually 2' by 4' but can vary based on need'; 'Rafts can also be made by the grower from insulation boards purchased from a home improvement store'; 'as mature plants can cause a large raft to be heavy and awkward to move'; 'Usually lettuce rafts have plant spaces that are 8 inches apart'; 'Depth of the pond can vary between 4 to 12 inches'; ponds are built from about 2-inch nominal lumber and lined with polyethylene sheeting; insulation boards on the pond floor protect the liner from abrasive material; rockwool, foam and peat or coir plug media 'come as a cube that is sized to fit into NFT channels and floating rafts'.",
+   "domain": "operations",
+   "type": "design_reference",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "hydroponic DWC raft ponds"
+   },
+   "qualifiers": {
+    "system_type": "hydroponic DWC",
+    "scale": "small commercial",
+    "location": "US"
+   },
+   "source_metadata": {
+    "source_id": "vt_spes_464_dwc",
+    "source_type": "extension_publication",
+    "source_tier": "tier_1",
+    "citation": "Virginia Cooperative Extension SPES-464 (2023). Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems. https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension publication.",
+    "confidence_reason": "Hydroponic, not aquaponic; raft size agrees with the USDA-NIFA and Bootstrap Farmer 2 x 4 ft rafts. 8 in spacing = 20.3 cm, about 24 plants/m2 (our arithmetic), between SRAC 454's 16 (green leaf) and 29.3 (Bibb) plants/m2.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "vt_spes_464_dwc",
+      "srac_454_rakocy_masser_losordo",
+      "bootstrap_farmer_dwg_raft"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "planting-density"
+    ],
+    "species": [
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "hydroponic DWC guide, not aquaponics"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0004",
+   "statement": "FAO TP 589 (DWC technique, read from a reproduction): 'The recommended depth is 30 cm to allow for adequate plant root space'; canal width is 'generally recommended to be the standard width of a sheet of polystyrene'; 'the retention time for each canal in a unit is 1-4 hours'; 'The air stones should release about 4 liters of air per minute, and be arranged every 2-4 m2 of canal area'; 'Any decomposing solid waste present in the canal would exacerbate this problem, further diminishing DO'; 'Large scale units should clean the rafts with water to remove dirt and plant residues'; 'The remaining space in the net cup should be filled with hydroponic media' (volcanic gravel, rockwool or LECA); 'Do not add any fish into the canals that could eat the plant roots, e.g. herbivorous fish such as tilapia and carp'; small carnivorous fish 'can be used successfully to manage mosquito larvae'.",
+   "domain": "operations",
+   "type": "design_reference",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics DWC canals"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics DWC",
+    "scale": "household to small commercial"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_dwc_reproduction",
+    "source_type": "un_agency_technical_manual",
+    "source_tier": "tier_1",
+    "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589, section 4.3 Deep water culture technique, read from the FarmHub reproduction https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/4-design-of-aquaponic-units/deep-water-culture-technique/"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "FAO technical paper, read from a FarmHub reproduction, not the FAO PDF (blocked in the cloud). Keep as candidate until the FAO PDF is read (Batch 039/045 rule).",
+    "confidence_reason": "Depth agrees with SRAC 454 (12 in water); the root-eating fish warning agrees with SRAC 454 (RAFT_0002).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_dwc_reproduction",
+      "srac_454_rakocy_masser_losordo"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "oxygen-water-quality"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "system-sizing"
+    ],
+    "species": [
+     "tilapia",
+     "common_carp"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "read from a reproduction of the FAO text"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0005",
+   "statement": "USDA NIFA project 1012572 (Hawaii Fish Company, 2017-2020): 'The homemade rafts fabricated from expanded polystyrene (EPS) insulation boards' had 'the highest water absorption after a single simulated production cycle', 'increasing over 300% in weight and exhibiting a maximum loading rate of only 5.9 kg (13 lbs) before breaking'; 'Homemade extruded polystyrene (XPS) insulation board rafts had a much lower water absorption rate' and 'higher maximum load capacity' but 'due to the mandatory fire retardants, are not suitable for planned aquaponic raft manufacture'; 'Hot wire-cut EPS rafts exhibited decreasing water absorption with increasing density and thickness'; 'Molded EPS rafts of similar or higher density absorbed less water'; 'The linear low-density polyethylene (LLDPE) rafts absorbed no water but were heavier and more costly'; total coliforms and generic E. coli were on top and submerged raft surfaces before sanitation, and trials 'confirmed the effectiveness of a chlorine rinse and 48-hour desiccation for sanitation'; lettuce yield differed significantly with raft colour and with a mulch-covered raft.",
+   "domain": "operations",
+   "type": "test_result",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "aquaponic raft materials test"
+   },
+   "qualifiers": {
+    "system_type": "commercial aquaponics rafts",
+    "location": "Hawaii, US"
+   },
+   "source_metadata": {
+    "source_id": "usda_nifa_1012572_rafts",
+    "source_type": "institutional_report",
+    "source_tier": "tier_2",
+    "citation": "USDA NIFA CRIS project 1012572, Hawaii Fish Company: Innovative Manufactured Aquaponic Raft for Commercial Farms (2017-2020), project results page. https://portal.nifa.usda.gov/web/crisprojectpages/1012572-innovative-manufactured-aquaponic-raft-for-commercial-farms.html"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Government-funded SBIR project report (results summary), not peer reviewed; raft sizes and test method not given on the page.",
+    "confidence_reason": "Water uptake ranking agrees with the EPS and XPS data sheets (RAFT_0006: EPS WL(T) 5 %, XPS WL(T) 1.5 %). The 48-hour drying conflicts with FAO's 'do not let rafts dry' (MNT_0012): a context split, food safety versus keeping the nitrifying biofilm.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "usda_nifa_1012572_rafts",
+      "isover_eps_100_datasheet",
+      "dow_styrofoam_lbh_x_datasheet"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "summary page only; raft size and load test method not stated"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0006",
+   "statement": "Insulation board data sheets: Isover EPS 100 (October 2026) declares density '18-20' kg/m3 (indicative), long-term water absorption by total immersion 'WL(T)5', reaction to fire class E with 'a polymer-based flame retardant' (no HBCDD), maximum use temperature 80 C, and 'Do not store for prolonged periods in direct sunlight'. Dow STYROFOAM LBH-X-P (XPS, July 2015) declares typical density 33 kg/m3, long-term water absorption by total immersion EN 12087 'Class 1,5 WL(T)', Euroclass E, compressive strength 300 kPa at 10 % deformation, and temperature limits -50/+75 C.",
+   "domain": "operations",
+   "type": "material_property",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "building insulation boards used as rafts"
+   },
+   "qualifiers": {
+    "system_type": "insulation board",
+    "scale": "any"
+   },
+   "source_metadata": {
+    "source_id": "isover_eps_100_datasheet",
+    "source_type": "manufacturer_datasheet",
+    "source_tier": "tier_3",
+    "citation": "Isover (Saint-Gobain) technical data sheet, Isover EPS 100, 1 October 2026. https://www.isover.cz/dokumenty/technicke-listy/tl-isover-eps-100-en.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Manufacturer CE data sheets (Tier 3, commercial) declared under EN standards; values are for building use, not for rafts in moving water.",
+    "confidence_reason": "Two makers agree on the order: XPS takes up far less water than EPS, matching the USDA-NIFA raft test (RAFT_0005). WL(T)5 means at most 5 % by volume after 28 days' immersion; rafts sit in water for years, so real uptake can be higher (USDA-NIFA saw +300 % weight in home-cut EPS).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "isover_eps_100_datasheet",
+      "dow_styrofoam_lbh_x_datasheet",
+      "usda_nifa_1012572_rafts"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "building insulation test, not raft use"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0007",
+   "statement": "Bootstrap Farmer 'Deep Water Greens Raft' product page (read 2026-12-06): 'Rafts are expanded polystyrene core (EPS) with polyurea coating'; 'Food-safe', 'UL-certified ANS/NSF 61'; '48\" x 24\" x 1\"'; 18 square holes '1\" x 1\" x 1\" deep'; 'fully planted density of 2.25 plants per square foot'; raft weight 4.02 lb; 'Can be pressure-washed', 'Sterilizable'; USD 149.00 for one raft (USD 74.50 each in one listed option); warranty stated as both '2 Year' and '1-year' on the same page.",
+   "domain": "operations",
+   "type": "product_specification",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "purpose-made coated raft"
+   },
+   "qualifiers": {
+    "system_type": "hydroponic or aquaponic DWC",
+    "location": "US retail"
+   },
+   "source_metadata": {
+    "source_id": "bootstrap_farmer_dwg_raft",
+    "source_type": "retail_product_page",
+    "source_tier": "tier_3",
+    "citation": "Bootstrap Farmer, Deep Water Greens Raft product page (read 2026-12-06). https://bootstrapfarmer.com/products/deep-water-greens-raft"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Seller product page (Tier 3); claims not tested by a third party here.",
+    "confidence_reason": "The 2 x 4 ft size matches VT SPES-464 and the 18 holes per 0.74 m2 give 24.2 plants/m2, matching VT's 8 in lettuce spacing (our arithmetic). Warranty conflicts on the page itself; life in years is not stated.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "bootstrap_farmer_dwg_raft"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "costs-economics"
+    ],
+    "concepts": [
+     "maintenance-materials",
+     "capital-costs"
+    ],
+    "species": [
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "seller claims"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0008",
+   "statement": "Singapore Food Agency best-practice note on algae and biofilm (April 2025): drain the system and clean and rinse all parts before sanitising; use calcium hypochlorite (65-70 %) at 25 ppm for 30-60 min monthly to quarterly for routine cleaning, 250 ppm for 1-2 h half-yearly for moderate biofilm and algae, 500 ppm for 6 h as needed for heavy contamination, and 75 ppm for 5-10 min for equipment and surfaces monthly or after use; 'Use chlorine test strips to confirm that free chlorine levels are below 1 ppm before moving to the next step', then refill, run the pump 10-15 min and repeat the rinse twice; adding chlorine to a nutrient solution with ammonia-based fertiliser can produce chloramines and chlorine gas; lettuce exposed to residual chlorine of 10 and 40 mg/L showed stunted growth and leaf damage, against 0.2 mg/L and the control.",
+   "domain": "operations",
+   "type": "operating_guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "hydroponic farms, tropical"
+   },
+   "qualifiers": {
+    "system_type": "hydroponic (no fish)",
+    "location": "Singapore"
+   },
+   "source_metadata": {
+    "source_id": "sfa_algae_biofilm_newsletter_2025",
+    "source_type": "government_guidance_note",
+    "source_tier": "tier_1",
+    "citation": "Singapore Food Agency (April 2025). Best Practice Newsletter: Algae and biofilm management in hydroponic farms. https://sfa.gov.sg/docs/default-source/food-science-and-technology/bestpracticenewsletter_algaebiofilmmanagement_apr2025.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "National food agency guidance note.",
+    "confidence_reason": "Hydroponic, not aquaponic: the < 1 ppm rinse target protects plants, not fish. EPA chlorine criteria for fish are about 50 times lower (RAFT_0009), so in aquaponics clean and sanitise rafts away from the system water and rinse them to zero chlorine. NECAFS (MNT_0013) and Currey (RAFT_0010) agree on clean first, then sanitise.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "sfa_algae_biofilm_newsletter_2025",
+      "necafs_cleaning_sanitizing_2024",
+      "currey_2021_produce_grower_water_culture"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "oxygen-water-quality"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "hydroponic guidance without fish"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0009",
+   "statement": "US EPA chlorine criteria (EPA 440/5-84-030): freshwater aquatic life 'should not be unacceptably affected' if the 'four-day average concentration of total residual chlorine does not exceed 11 ug/L' and the 'one-hour average concentration does not exceed 19 ug/L' more than once every three years on average.",
+   "domain": "operations",
+   "type": "threshold",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "freshwater aquatic life"
+   },
+   "qualifiers": {
+    "system_type": "ambient freshwater",
+    "species": "all freshwater aquatic life"
+   },
+   "source_metadata": {
+    "source_id": "epa_440_5_84_030_chlorine",
+    "source_type": "official_reference_table",
+    "source_tier": "tier_1",
+    "citation": "US EPA (1985). Ambient Water Quality Criteria for Chlorine - 1984. EPA 440/5-84-030. https://www.epa.gov/sites/production/files/2019-03/documents/ambient-wqc-chlorine-1984.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "National water quality criteria document.",
+    "confidence_reason": "A protective criterion for all freshwater life, not a tilapia LC50; no tilapia chlorine LC50 was read in this pass (gap). FAO TP 589 also asks for chlorine to dissipate before fish go in (PRB_0004).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "epa_440_5_84_030_chlorine",
+      "fao_tp589_dwc_reproduction"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "oxygen-water-quality",
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "general freshwater criterion, not tilapia-specific"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0010",
+   "statement": "Currey (Iowa State University) in Produce Grower, December 2021: 'regular cleaning and maintenance of NFT channels and DWC rafts is essential'; 'In order to effectively sanitize rafts and channels, be sure to clean them first, then follow-up with a sanitizer'; 'Each harvest is an opportunity to clean channels and rafts'; 'Peracids, such as hydrogen peroxide products, are also effective for maintenance treatments'; 'dead root tissue and algae particles, can also build up and cause problems'; cracks in trays make them 'weaker and prone to breakage'; keep the nutrient tank shaded to limit algae.",
+   "domain": "operations",
+   "type": "operating_guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "hydroponic water culture"
+   },
+   "qualifiers": {
+    "system_type": "hydroponic NFT and DWC",
+    "location": "US"
+   },
+   "source_metadata": {
+    "source_id": "currey_2021_produce_grower_water_culture",
+    "source_type": "trade_article_by_researcher",
+    "source_tier": "tier_2",
+    "citation": "Currey CJ (December 2021). Maintaining water culture systems. Produce Grower. https://producegrower.com/article/maintaining-water-culture-systems"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Trade article by a university horticulture researcher (Tier 2).",
+    "confidence_reason": "Agrees with NECAFS (MNT_0013) on clean-then-sanitise at harvest and with FAO (MNT_0012) on cleaning rafts after harvest.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "currey_2021_produce_grower_water_culture",
+      "necafs_cleaning_sanitizing_2024",
+      "fao_tp589_dwc_reproduction"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "hydroponic, not aquaponic"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  },
+  {
+   "fact_id": "RAFT_0011",
+   "statement": "Friendly Aquaponics (Mann, 9 September 2015), on the mud at the bottom of raft troughs: 'You don't have to remove or \"clean\" the crud!'; 'The crud is part of a healthy system!'; 'you really don't need to do anything about it until it gets 4 inches deep in all your troughs (this usually takes from 4 to 6 years)'.",
+   "domain": "operations",
+   "type": "operating_practice",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "commercial raft aquaponics without a separate solids filter"
+   },
+   "qualifiers": {
+    "system_type": "raft aquaponics, troughs as settling zone",
+    "location": "Hawaii, US"
+   },
+   "source_metadata": {
+    "source_id": "friendly_aquaponics_2015_cleaning",
+    "source_type": "trade_article",
+    "source_tier": "tier_3",
+    "citation": "Mann T (9 September 2015). Cleaning Your System; Fish Tank And Troughs. Friendly Aquaponics blog. https://old.friendlyaquaponics.com/2015/09/09/2102/"
+   },
+   "review_metadata": {
+    "reviewed_from": "raft beds thread (web reads 2026-12-06)",
+    "read_date_local": "2026-12-06",
+    "research_report": "data/sources/research_reports/markdown/Raft beds material weight and cleaning.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Commercial grower blog (Tier 3); a design that lets solids settle in the troughs.",
+    "confidence_reason": "Conflicts with FAO TP 589 (decomposing solids in canals lower DO, RAFT_0004) and SRAC 454 (solids on roots make anaerobic zones, RAFT_0002). Treat as a context split by design: troughs as a settling and mineralisation zone versus troughs fed after solids removal (UVI, this model). Not used for the base schedule.",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "friendly_aquaponics_2015_cleaning",
+      "fao_tp589_dwc_reproduction",
+      "srac_454_rakocy_masser_losordo"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "oxygen-water-quality"
+    ],
+    "concepts": [
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (raft beds thread), 2026-12-06"
+   },
+   "certainty": {
+    "level": "very_low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "single grower's practice"
+     },
+     {
+      "reason": "inconsistency",
+      "note": "conflicts with FAO and SRAC"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+   },
+   "added_date_local": "2026-12-06",
+   "approval_batch": "batch_049"
+  }
+ ]
+}
