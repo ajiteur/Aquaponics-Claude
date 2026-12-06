@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Persona question tester
+
+- **Build a persona prompt that asks questions in Ajit's style, and judge each question with a fixed checklist.** Asked by Ajit (project chat, 2026-12-06): "I want a bot to read my messages and create a persona similar to me to ask similar styled questions and see if any of them are worth picking up. In case they aren't then what is wrong with the thinking?" Option "Review + reusable prompt" approved by Ajit (2026-12-06, "Continue everything now"). Why: a prompt runs in any thread without an API key or a script.
+- **First run: 4 of 15 questions are worth picking up** (biofilter start-up, time to low DO in a power cut, labour hours per task, fish and plant diseases), plus two narrowed (duckweed area and labour, a priced PV part). The rejects come from five patterns: not checking the repo first, price-first drift, a test market treated as the target, optimising before the base unit is firm, and "free" framing. See [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]]. None is started; Ajit picks. Proposed by Claude.
+
 ## 2026-12-06: Match planting cycles to the fish batches
 
 - **Work out the planting cycles from the fish numbers and intervals.** Asked by Ajit (project chat, 2026-12-06): "If we know how many fishes we can grow and at what intervals, can we also figure out what should be the plantation cycles as well to match?" He added nursery lead times and common nursery problems with countermeasures.
