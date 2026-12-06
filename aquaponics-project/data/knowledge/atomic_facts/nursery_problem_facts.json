@@ -7,8 +7,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "hydroponic (NFT, DWC, rockwool), several crops"
       },
@@ -36,7 +35,13 @@
             "cafre_hydroponic_leafy_salads_herbs"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 045: accept NPRB_0001",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -61,8 +66,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "hydroponic DWC and NFT, greenhouse"
       },
@@ -89,7 +93,13 @@
             "sutton_2006_summa_phytopathol_pythium_hydroponic"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 045: accept NPRB_0002",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -163,8 +173,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "seed storage, any production system"
       },
@@ -189,7 +198,13 @@
             "csu_extension_storing_vegetable_flower_seeds"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 045: accept NPRB_0004",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -212,8 +227,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "seed storage, any production system"
       },
@@ -238,7 +252,13 @@
             "illinois_extension_seed_viability_infosheet"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Planting Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Planting Schedule.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 045: accept NPRB_0005",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [

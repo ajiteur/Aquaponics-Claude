@@ -1,8 +1,9 @@
 {
   "model_id": "planting_schedule_v0",
-  "status": "candidate",
-  "approval_status": "pending_user_review",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved",
   "approval_batch": "batch_045",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-06", "scope": "Approval Batch 045 B1: planting schedule model approved for scenario use; C1 7-day planting interval, C2 nitrate floor 0.9, C3 25 % lettuce seedling spare (low confidence); C4 water exchange per m2 deferred to a later PR", "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"},
   "label": "Planting schedule matched to the fish: grow-bed area per crop from the fish feed, staggered planting groups, sowing dates from the nursery lead time, and a nitrogen check. Scenario estimate, not validated.",
   "_how_to_edit": "Rules and design choices for src/planting_schedule.py. Crop values (nursery days, cycle days, plant density, cuts per planting, nursery cell density, feed ratio band) come from data/catalog/species_sizing_v0.json, not from here. A new crop needs only its catalog entry.",
   "planting_interval_days": {

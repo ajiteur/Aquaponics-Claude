@@ -522,7 +522,7 @@
       "statement": "An FAO feeding-tables appendix gives an 'Experimental Feeding Guide For Carp' (A. Coche, pers. comm.) as percent of body weight per day by fish weight (g) and water temperature: below 17 C: 6, 5, 4, 3, 2, 1.5; 17-20 C: 7, 6, 5, 4, 3, 2; 20-23 C: 9, 7, 6, 5, 4, 3; 23-26 C: 12, 10, 8, 6, 5, 4; above 26 C: 19, 12, 11, 8, 6, 5, for weight classes read as '>5' (taken as under 5 g), 5-20, 20-50, 50-100, 100-300 and 300-1,000 g. The table also lists pellet sizes of 1.5 to 5 mm.",
       "domain": "biology",
       "type": "range",
-      "confidence": "low",
+      "confidence": "medium",
       "status": "provisional",
       "provisional_reason": "candidate_pending_user_review",
       "context": {
@@ -542,15 +542,22 @@
         "read_date_local": "2026-12-05",
         "source_gate": "conditional",
         "source_gate_reason": "FAO document, but the table's own source is a personal communication marked 'experimental'; the first weight class label is read as a typo for under 5 g.",
-        "confidence_reason": "Single table; it conflicts with a carp RAS trial at 23 C where 3 percent beat 3.9-6 percent (FEED_0010) while the table gives 8-10 percent at that size and temperature. Used as an upper bound of appetite, not as an offered ration.",
+        "confidence_reason": "Raised from low to medium by Approval Batch 047 A10: Huisman 1974 tank trials (FEED_0013) match the table as a production-optimal ration. The RAS trial (FEED_0010) gives the feed-efficient ration, a context split (UQ-025), not a conflict. Earlier reason: Single table; it conflicts with a carp RAS trial at 23 C where 3 percent beat 3.9-6 percent (FEED_0010) while the table gives 8-10 percent at that size and temperature. Used as an upper bound of appetite, not as an offered ration.",
         "corroboration": {
-          "status": "conflicting",
+          "status": "corroborated",
           "source_ids": [
             "fao_s4314e_feeding_tables_carp_t12",
-            "cordeli_2021_sci_papers_animal_sci_64_2"
+            "cordeli_2021_sci_papers_animal_sci_64_2",
+            "huisman_1974_carp_thesis_wageningen"
           ]
         },
-        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md"
+        "research_report": "knowledge-vault/Learnings/Fish Feeding Schedule.md",
+        "confidence_approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A10: raise FEED_0008 from low to medium confidence, corroborated by FEED_0013",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -882,8 +889,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "running-water tanks (aquaria), controlled temperature"
       },
@@ -912,7 +918,13 @@
             "fao_s4314e_feeding_tables_carp_t12"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0013",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -937,7 +949,13 @@
             "note": "1970s feed and flow-through aquaria, not aquaponics; two temperatures only"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -948,8 +966,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "running-water tanks (aquaria), controlled temperature"
       },
@@ -978,7 +995,13 @@
             "cordeli_2021_sci_papers_animal_sci_64_2"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0014",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -1003,7 +1026,13 @@
             "note": "geometric optimum measured for one size class (about 30 g)"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1014,8 +1043,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "running-water tanks (aquaria), controlled temperature"
       },
@@ -1044,7 +1072,13 @@
             "hama_amin_2018_iraqi_j_vet_sci_32_1"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0015",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -1069,7 +1103,13 @@
             "note": "trial method, not a tested meal-count or oxygen rule"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1080,8 +1120,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "running-water tanks (aquaria)"
       },
@@ -1109,7 +1148,13 @@
             "fao_affris_common_carp_table7_commercial_feeds"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0016",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -1134,7 +1179,13 @@
             "note": "1970s pellet brand"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1145,8 +1196,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "commercial carp feeds, tank/cage and pond"
       },
@@ -1173,7 +1223,13 @@
             "huisman_1974_carp_thesis_wageningen"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0017",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -1198,7 +1254,13 @@
             "note": "overlapping product weight ranges"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1266,7 +1328,13 @@
             "note": "two DO levels in one text"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1277,8 +1345,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "European carp ponds, supplementary feeding"
       },
@@ -1307,7 +1374,13 @@
             "fao_s4314e_feeding_tables_carp_t12"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0019",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -1332,7 +1405,13 @@
             "note": "pond fish with natural food"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1343,8 +1422,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "carp ponds, summer, supplementary feed"
       },
@@ -1373,7 +1451,13 @@
             "roy_mraz_2025_frov_methodics_211"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047: accept FEED_0020",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -1397,7 +1481,13 @@
             "note": "pond fish with natural food; low-protein feeds"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
@@ -1462,7 +1552,13 @@
             "note": "one system and season"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 047)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 047 A11: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_047"
