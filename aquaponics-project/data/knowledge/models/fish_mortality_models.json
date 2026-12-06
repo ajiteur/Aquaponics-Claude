@@ -1,9 +1,10 @@
 {
   "version": "0.1",
-  "status": "candidate_pending_user_review",
+  "status": "approved_for_scenario_use",
   "approval_batch": "batch_043",
-  "approval_status": "pending",
-  "description": "Fish deaths model (candidate, Approval Batch 043): a daily background death rate per phase from sourced cycle survival, plus event deaths when free ammonia, dissolved oxygen or water temperature pass a sourced lethal limit. Used by src/fish_mortality.py, the daily engine (opt-in scenario block fish_mortality) and the year run (src/nitrogen_balance.py). Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety.",
+  "approval_status": "approved",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-06", "scope": "Approval Batch 043 B1-B3: fish deaths model, event deaths and deaths in the engine and year run approved for scenario use; C1 LC50 convention for oxygen and temperature; C2 stock the density count only", "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"},
+  "description": "Fish deaths model (approved for scenario use, Approval Batch 043): a daily background death rate per phase from sourced cycle survival, plus event deaths when free ammonia, dissolved oxygen or water temperature pass a sourced lethal limit. Used by src/fish_mortality.py, the daily engine (opt-in scenario block fish_mortality) and the year run (src/nitrogen_balance.py). Every value points to a truth in data/knowledge/atomic_facts/. Scenario estimate, not validated. Not fish safety.",
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields are on the truths named in fact_ids (AGENTS.md 6A)",
   "code": "src/fish_mortality.py",
   "added_date_local": "2026-12-05",
@@ -19,7 +20,7 @@
   "event_rule": {
     "text": "On a day when a reading is at or past a lethal limit, an extra share of the fish die: 1 - 0.5^(24 / test_hours). For a 96 h LC50 this is about 15.9 percent a day, so half the fish die in 4 days, which is what an LC50 means. The same convention is used for the oxygen and temperature limits, which are not LC50 tests (Batch 043 C1).",
     "test_hours": 96,
-    "convention_status": "ammonia: from the LC50 definition; oxygen and temperature: modelling convention pending Ajit (Approval Batch 043 C1)",
+    "convention_status": "ammonia: from the LC50 definition; oxygen and temperature: modelling convention approved by Ajit (Approval Batch 043 C1)",
     "combine": "survival today = (1 - background rate) x product over events of (1 - event share)"
   },
   "count_rule": "Deaths are whole fish. The fractional part of the expected deaths is carried to the next day, so the long-run count matches the rate.",
@@ -263,7 +264,7 @@
   "gaps": [
     "Deaths in the first days after stocking or handling: no sourced rate (SRAC 282 says farms add an expected loss to the stocking number, FMORT_0015).",
     "A commercial tilapia nursery tank survival (only one small trial).",
-    "Event loss fractions for low oxygen and temperature (Batch 043 C1).",
+    "Event loss fractions for low oxygen and temperature: no source; the LC50 convention is a modelling choice (approved, Batch 043 C1).",
     "Disease outbreaks: no daily rate; the model has no disease state."
   ]
 }

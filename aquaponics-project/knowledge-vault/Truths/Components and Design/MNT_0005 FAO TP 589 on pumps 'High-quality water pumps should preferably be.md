@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0005
 
 > FAO TP 589 on pumps: 'High-quality water pumps should preferably be used in order to guarantee a long life span and energy efficiency' (they keep their capacity for at least 1-2 years); 'the internal filter will need cleaning every 2-3 weeks'; place the submersible pump 'in an accessible location because periodic cleaning is necessary' and lift it off the tank bottom 'so that the tank can never be pumped dry'; 'Air pumps generally have a longer life than submersible water pumps'; a combined AC/DC air pump is 'preferable' for power cuts. OASE (Aquamax Eco Twin manual): 'Clean the pump as required but at least twice a year' (housing, impeller and seal, with a brush); 'Never use aggressive cleaning agents or chemical solutions'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0005
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

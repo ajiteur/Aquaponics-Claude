@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
   - concept/farm-routines-records
@@ -23,8 +23,6 @@ tags:
 # MNT_0009
 
 > FAO TP 589 routine management, component tasks: daily, 'Check that the water and air pumps are working well, and clean their inlets from obstructions' and 'Remove solids from the clarifier and rinse any filters'; weekly, 'Clear fish waste from the bottom of fish tanks and in the biofilter' and 'Check that plant roots are not obstructing any pipes or water flow'; monthly, 'Clean out the biofilter, clarifier and all the filters' and 'Clean the bottom of the fish tank using fish nets'. The lists are guidelines, not exhaustive.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0009
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

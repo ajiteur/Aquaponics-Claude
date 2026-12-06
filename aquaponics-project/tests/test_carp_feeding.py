@@ -75,7 +75,12 @@ class CarpEvidenceTests(unittest.TestCase):
     def test_new_truths_are_candidates_with_reliability(self):
         for n in range(13, 22):
             f = FACTS[f"FEED_{n:04d}"]
-            self.assertEqual(f["status"], "provisional")
+            # Approval Batch 047 (2026-12-06) accepted 7 of the 9; the rest stay candidates.
+            if n in (13, 14, 15, 16, 17, 19, 20):
+                self.assertEqual(f["status"], "accepted")
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
+            else:
+                self.assertEqual(f["status"], "provisional")
             self.assertIn(f["source_metadata"]["source_tier"], ("tier_1", "tier_2", "tier_3"))
             self.assertIn(f["review_metadata"]["corroboration"]["status"], ("corroborated", "single_source", "conflicting"))
 

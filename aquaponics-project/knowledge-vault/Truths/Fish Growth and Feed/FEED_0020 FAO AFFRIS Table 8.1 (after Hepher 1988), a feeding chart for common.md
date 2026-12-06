@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_affris_common_carp_table8_1_pond_feeding_chart"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - species/common_carp
@@ -23,8 +23,6 @@ tags:
 # FEED_0020
 
 > FAO AFFRIS Table 8.1 (after Hepher 1988), a feeding chart for common carp in ponds in summer (water over 20 C), gives daily feed in grams per stocked fish by fish weight and stocking density (2,000-50,000 fish/ha): 20-50 g: 1-3 g; 50-100 g: 2-4 g; 100-200 g: 6-9 g; 200-300 g: 10-12 g; 500-600 g: 15-19 g; 900-1,000 g: 17-21 g; 1,100-1,200 g: 18-22 g per fish per day. Feed protein rises with density and size (12-30 %).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 047: accept FEED_0020
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

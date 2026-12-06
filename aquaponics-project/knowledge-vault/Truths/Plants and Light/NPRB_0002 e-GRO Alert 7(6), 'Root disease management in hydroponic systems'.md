@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "egro_2022_williams_woodward_root_disease_hydroponics"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # NPRB_0002
 
 > e-GRO Alert 7(6), 'Root disease management in hydroponic systems' (Williams-Woodward, University of Georgia, March 2022): Pythium 'infects root tips, especially those damaged by low oxygen and/or high EC levels'; 'Maintaining cooler water temperature (68-72°F) is optimal for spinach and lettuce production'; 'Low oxygen and warmer root zone temperatures will increase Pythium problems'; aerate to 'achieve saturated dissolved oxygen (8 ppm O2)'; 'High oxygen levels can reduce Pythium zoospore survival'; 'Discard infected plants as soon as any symptoms are seen'; 'Disinfect surfaces, tools, equipment especially in raft filling and seeding areas'; wash and disinfect rafts before reuse, add beneficial microbes, and keep algae and insect pests low.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 045: accept NPRB_0002
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Oxygen and Water Quality"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "biswas_takeuchi_2002_fish_sci_68_543"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_stage_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - concept/oxygen-demand
@@ -25,8 +25,6 @@ tags:
 # FST_0017
 
 > Biswas & Takeuchi (2002): adult Nile tilapia (102-107 g) at 28 C in a closed-tank respirometer had mean oxygen consumption of 262.2 mg O2/kg/h when fed and 130.3 mg O2/kg/h when unfed under 12L:12D (295.7 and 149.8 under 3L:3D; 238.3 and 120.4 under 24L:24D); a daily metabolic cycle was found in the routine state with higher metabolic rates during the light phase, and feeding with photoperiod acted as a strong synchroniser of the daily rhythm.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 046: accept FST_0017
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

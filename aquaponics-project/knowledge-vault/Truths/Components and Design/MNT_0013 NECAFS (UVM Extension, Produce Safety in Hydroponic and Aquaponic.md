@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "necafs_cleaning_sanitizing_ponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0013
 
 > NECAFS (UVM Extension, Produce Safety in Hydroponic and Aquaponic Operations): Styrofoam rafts give 'an opportunity for cleaning and sanitizing of the raft surfaces' 'when rafts are removed after harvest and before a new crop is planted'; sanitisers named are 'chlorine-based products (sodium hypochlorite, calcium hypochlorite, chlorine dioxide)' and 'peroxyacetic acid products', used only if 'labeled for its intended use' and 'in accordance with the label directions'; cleaning filters or fish tanks 'must be done in a way that does not cross-contaminate food contact surfaces or produce'; the FSMA Produce Safety Rule does not set a cleaning frequency. Virginia Tech SPES-464 (2023, DWC): 'some insulation boards will shed small flakes of material from the cut edge'; protect the pond liner from punctures, which 'could create small leaks in the pond that are difficult to find during production'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0013
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

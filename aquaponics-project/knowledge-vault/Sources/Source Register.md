@@ -214,7 +214,7 @@ graph. Search an id (for example with Ctrl+O) to open the truth.
 | `hammock_kopsell_sams_2023_basil_supplemental_light` | tier_2 | peer_reviewed_journal | `SLM_0004` |  |
 | `hargreaves_kucuk_2001_aquaculture` | tier_2 | peer_reviewed_journal | `FISH_0026` |  |
 | `hochmuth_2017_proc_fshs_130_94` | tier_2 | peer_reviewed_proceedings | `OPG_0006`, `OWQ_0053` |  |
-| `huisman_1974_carp_thesis_wageningen` | tier_2 | doctoral_thesis | `FEED_0013`, `FEED_0014`, `FEED_0015`, `FEED_0016` | `FEED_0017` |
+| `huisman_1974_carp_thesis_wageningen` | tier_2 | doctoral_thesis | `FEED_0013`, `FEED_0014`, `FEED_0015`, `FEED_0016` | `FEED_0008`, `FEED_0017` |
 | `illinois_extension_seed_viability_infosheet` | tier_2 | extension_bulletin | `NPRB_0004` | `NPRB_0005` |
 | `jimenez_ijar_44_131_whitewash` | tier_2 | peer_reviewed_journal | `HEAT_0014` |  |
 | `kema_2012_edepot_289335` | tier_2 | research_consultancy_report_for_sector_programme | `HEAT_0007` | `HEAT_0005` |
