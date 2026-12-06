@@ -13,6 +13,9 @@
   "scope": "Approval Batch 041 B2: two nitrogen balance problem cards approved",
   "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"
  },
+ "pending_049": {
+  "scope": "Seven raft bed cards (area raft_beds, station beds) are candidates for Approval Batch 049; not yet approved."
+ },
  "_how_to_edit": "Game content, not canon. 'basis' names truth ids in data/knowledge/atomic_facts or a model file. 'action' (optional) is a game action the player can apply. 'game_rules' names problem cards in data/game/farm_game_v0.json that fire on the same issue.",
  "terms": {
   "short": "today, within hours (0-24 h)",
@@ -23,7 +26,8 @@
  "areas": {
   "fish_feeding": "Fish stages and feeding",
   "pumps_aeration": "Pumps and aerators",
-  "nursery": "Seedling nursery"
+  "nursery": "Seedling nursery",
+  "raft_beds": "Raft beds"
  },
  "problems": [
   {
@@ -1014,6 +1018,196 @@
      "term": "long",
      "text": "Put insect screens on vents and doors.",
      "basis": "NPRB_0003"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "raft_board_soaks_or_breaks",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "setup",
+   "title": "Rafts take up water, flake or break",
+   "signs": "Rafts float lower and get heavy; they crack when lifted; white flakes in the water.",
+   "causes": "Home-cut, low-density EPS insulation board takes up water (over 300 % in weight in one test) and is weak; raw cut edges shed flakes.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Replace cracked or broken rafts. Remove flakes from the water.",
+     "basis": "RAFT_0005; MNT_0013; RAFT_0010"
+    },
+    {
+     "term": "medium",
+     "text": "Buy thicker, denser or moulded board. It takes up less water and carries more load.",
+     "basis": "RAFT_0005; RAFT_0006"
+    },
+    {
+     "term": "long",
+     "text": "Change to purpose-made, food-safe rafts (coated EPS or LLDPE) when the budget allows.",
+     "basis": "RAFT_0005; RAFT_0007"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "raft_too_heavy_to_lift",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "setup",
+   "title": "Rafts are too heavy to lift at harvest",
+   "signs": "Large rafts with mature plants are hard to lift; rafts bend or crack during the lift.",
+   "causes": "A 4 x 8 ft raft of lettuce can weigh about 24 kg at harvest (scenario estimate, raft bed model); VT: mature plants make a large raft 'heavy and awkward to move'.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Slide the raft along the trough to one harvest point. Lift it with two people onto supports at working height.",
+     "basis": "RAFT_0001; RAFT_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Cut rafts to 2 x 4 ft (0.61 x 1.22 m).",
+     "basis": "RAFT_0003; RAFT_0007"
+    },
+    {
+     "term": "long",
+     "text": "Build a harvest end on each trough, with supports at a comfortable working height.",
+     "basis": "RAFT_0001"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "trough_liner_leak",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "setup",
+   "title": "Trough liner leaks",
+   "signs": "The water level drops faster than usual; wet ground beside the trough.",
+   "causes": "The liner was punctured during the build, or a sharp object is under it.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Find and patch the hole. Check the daily make-up water.",
+     "basis": "RAFT_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Put insulation board or fine sand under the liner before you refill.",
+     "basis": "RAFT_0003; RAFT_0001"
+    },
+    {
+     "term": "long",
+     "text": "Use a 20-mil polyethylene liner; its expected life is 12-15 years.",
+     "basis": "MNT_0011; RAFT_0001"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "roots_eaten_in_beds",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Roots eaten in the raft beds",
+   "signs": "Short, stubby roots with no fine hairs; plants stunted; snails, tadpoles, small crustaceans or fish fry under the rafts.",
+   "causes": "Ostracods (zooplankton), snails and tadpoles eat roots; tilapia or carp fry that get into the beds eat roots.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove snails, tadpoles and fry. Put a fine mesh screen on the water inlet to the beds.",
+     "basis": "RAFT_0002"
+    },
+    {
+     "term": "medium",
+     "text": "Increase water movement and aeration in the beds, so zooplankton cannot settle on the roots.",
+     "basis": "RAFT_0002; RAFT_0004"
+    },
+    {
+     "term": "long",
+     "text": "Keep small predatory fish in the beds against snails and larvae. Never put tilapia or carp in the beds.",
+     "basis": "RAFT_0002; RAFT_0004"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "long: no source gives a trough clean-out interval for units with solids removal"
+   ],
+   "problem_id": "sludge_under_rafts",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Sludge builds up under the rafts",
+   "signs": "Dark mud on the trough floor; bad smell when a raft is lifted; roots coated; low oxygen in the beds.",
+   "causes": "Solids pass the clarifier and settle in the troughs. Decomposing solids use oxygen and make anaerobic zones on roots.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Check dissolved oxygen in the beds. Increase aeration. Remove sludge where it gathers.",
+     "basis": "RAFT_0004; RAFT_0002"
+    },
+    {
+     "term": "medium",
+     "text": "Improve solids removal before the beds: clean the clarifier and netting on schedule.",
+     "basis": "MNT_0010; RAFT_0002"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "rafts_dirty_after_harvest",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Rafts are dirty or slimy after harvest",
+   "signs": "Roots, dead leaves and slime on the rafts; a food-safety audit asks for clean rafts.",
+   "causes": "Plant residue and biofilm stay on the raft; E. coli and coliforms were found on raft surfaces before sanitation in one test.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Lift the rafts. Remove whole plants, roots and dead leaves. Wash the rafts with water. Do not let them dry if the beds are your biofilter.",
+     "basis": "MNT_0012; RAFT_0004; RAFT_0010"
+    },
+    {
+     "term": "medium",
+     "text": "If your food-safety plan asks for it: clean, then sanitise with a labelled product, away from the fish water. Rinse to no chlorine, or dry for 48 hours.",
+     "basis": "MNT_0013; RAFT_0005; RAFT_0008"
+    },
+    {
+     "term": "long",
+     "text": "Keep one spare set of rafts per planting group, so a sanitised set can dry while the next group is planted.",
+     "basis": "RAFT_0005; RAFT_0010"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "long: no source gives a tilapia chlorine limit; only the general EPA freshwater criterion was read"
+   ],
+   "problem_id": "sanitiser_reaches_fish_water",
+   "area": "raft_beds",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Sanitiser gets into the fish water",
+   "signs": "Fish gasp or die, or plants show leaf burn, soon after cleaned rafts go back.",
+   "causes": "Chlorine left on rafts. Fish are harmed at far lower chlorine (EPA criterion 0.011-0.019 mg/L) than the 1 ppm rinse target for hydroponic plants.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Take the rafts out. Rinse them again until a chlorine test shows none. Aerate the water.",
+     "basis": "RAFT_0008; RAFT_0009"
+    },
+    {
+     "term": "medium",
+     "text": "Sanitise rafts only in a separate wash area, never in the troughs or over the fish water.",
+     "basis": "MNT_0013; RAFT_0008"
     }
    ],
    "game_rules": []

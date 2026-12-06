@@ -1,0 +1,16 @@
+{
+  "label": "Raft beds for the starter unit: troughs, rafts, holes per crop, lift check, spare rafts and cleaning, for three raft choices",
+  "_how_to_edit": "area_m2 is the method A middle area of the planting schedule for the starter unit at 27 C (10.84 m2, Approval Batch 045, runs/planting_schedule.json); change it to your own bed. trough_width_m 1.22 m (4 ft) is the low end of the catalog raft_trough_width_m and the UVI trough width (SRAC 454). Leave trough_length_m out to get one trough. Raft choices: id, raft_size (small_2x4ft or large_4x8ft), material (eps_board, xps_board, coated_eps_raft), thickness_m, wash (rinse_wet or sanitise_and_dry). Rules: data/knowledge/models/raft_bed_models.json.",
+  "raft_bed": {
+    "area_m2": 10.84,
+    "trough_width_m": 1.22,
+    "planting_interval_days": 7,
+    "crops": ["basil", "lettuce", "coriander"],
+    "rafts": [
+      {"id": "eps_40mm_rinse", "raft_size": "small_2x4ft", "material": "eps_board", "thickness_m": 0.04, "wash": "rinse_wet"},
+      {"id": "xps_30mm_sanitise", "raft_size": "small_2x4ft", "material": "xps_board", "thickness_m": 0.03, "wash": "sanitise_and_dry"},
+      {"id": "coated_25mm_sanitise", "raft_size": "small_2x4ft", "material": "coated_eps_raft", "thickness_m": 0.0254, "wash": "sanitise_and_dry"},
+      {"id": "eps_38mm_uvi_4x8", "raft_size": "large_4x8ft", "material": "eps_board", "thickness_m": 0.038, "wash": "rinse_wet"}
+    ]
+  }
+}
