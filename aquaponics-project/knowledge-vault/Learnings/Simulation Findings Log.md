@@ -4,6 +4,23 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-06: Common carp ration, production against feed-efficient (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/common_carp
+
+Carp feeding plan update ([[Project/Approvals/Approval Batch 047|Approval Batch 047]], UQ-025). Feed per day for 100 carp from `src/feeding_schedule.py`. Answer note: [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]].
+
+| 100 carp | Production ration | Feed per day | Feed-efficient ration | Feed per day |
+|---|---:|---:|---:|---:|
+| 15 g, 23 °C | 10 % | 150 g | 3 % | 45 g |
+| 30 g, 17 °C | 5 % | 150 g | 2 % | 60 g |
+
+- **The production ration feeds 2.5-3.3 times more** than the feed-efficient ration for small carp. The fish make about that much more TAN, so the plant area per fish changes with the choice.
+- **Cool water costs feed.** At 17 °C Huisman measured FCR 3.45 at 5 % against 2.12 at 3 % (FEED_0014).
+- **Low DO now cuts carp feed:** 60 g carp at 24 °C and 2.5 mg/L get 1 % instead of 6 %; at 2 mg/L they get none.
+
+**Model limits:** no carp growth model, so days to market and FCR over a cycle cannot be computed yet.
+
 ## 2026-12-06: Planting cycles matched to staggered fish tanks (scenario estimate, not validated)
 
 Tags: #topic/plants-light #topic/nitrogen-cycle #topic/system-basics #species/tilapia #species/common_carp #species/basil #species/lettuce #species/coriander
@@ -24,22 +41,6 @@ New candidate model `src/planting_schedule.py` ([[Project/Approvals/Approval Bat
 - **Carp (catalog):** 10.0-16.7 m² for the same tank.
 
 **Model limits:** plant cycle days do not change with temperature; coriander and carp get method A only; mixes are checked by area only.
-## 2026-12-06: Common carp ration, production against feed-efficient (scenario estimate, not validated)
-
-Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/common_carp
-
-Carp feeding plan update ([[Project/Approvals/Approval Batch 047|Approval Batch 047]], UQ-025). Feed per day for 100 carp from `src/feeding_schedule.py`. Answer note: [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]].
-
-| 100 carp | Production ration | Feed per day | Feed-efficient ration | Feed per day |
-|---|---:|---:|---:|---:|
-| 15 g, 23 °C | 10 % | 150 g | 3 % | 45 g |
-| 30 g, 17 °C | 5 % | 150 g | 2 % | 60 g |
-
-- **The production ration feeds 2.5-3.3 times more** than the feed-efficient ration for small carp. The fish make about that much more TAN, so the plant area per fish changes with the choice.
-- **Cool water costs feed.** At 17 °C Huisman measured FCR 3.45 at 5 % against 2.12 at 3 % (FEED_0014).
-- **Low DO now cuts carp feed:** 60 g carp at 24 °C and 2.5 mg/L get 1 % instead of 6 %; at 2 mg/L they get none.
-
-**Model limits:** no carp growth model, so days to market and FCR over a cycle cannot be computed yet.
 
 ## 2026-12-06: Fish oxygen by size in the pump and aerator model (scenario estimate, not validated)
 
