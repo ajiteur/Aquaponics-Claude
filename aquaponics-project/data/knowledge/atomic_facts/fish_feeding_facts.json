@@ -1,5 +1,5 @@
 {
-  "description": "Atomic facts for the fish feeding schedule (how much, how often, when, and when to cut or stop feeding) for tilapia and common carp, added 2026-12-05 (Approval Batch 039, candidates). Model: data/knowledge/models/feeding_schedule_models.json. Reliability recorded per AGENTS.md 6A.",
+  "description": "Atomic facts for the fish feeding schedule (how much, how often, when, and when to cut or stop feeding) for tilapia and common carp, added 2026-12-05 (Approval Batch 039, candidates). Model: data/knowledge/models/feeding_schedule_models.json. FEED_0013-0021 added 2026-12-06 (Approval Batch 047, common carp, UQ-025). Reliability recorded per AGENTS.md 6A.",
   "facts": [
     {
       "fact_id": "FEED_0001",
@@ -875,6 +875,597 @@
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039"
+    },
+    {
+      "fact_id": "FEED_0013",
+      "statement": "Huisman (1974) grew common carp in running-water tanks and gives the feeding level 'voor visteelt optimale' (optimal for fish farming) at 23 C as: 1.5 to 7.5 g: 10 %; 7.5 to 17 g: 8 %; 30 to 100 g: 5 %; 100 to 1,000 g: 4 % of body weight per day (p. 45). For 30-100 g fish he concludes that 'een voedering van 5% van het lichaamsgewicht bij 23 C en van 3 % bij 17 C een voor visteelt optimale voedergift is' (p. 45).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "running-water tanks (aquaria), controlled temperature"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "17; 23",
+        "life_stage": "1.5-1,000 g",
+        "system_type": "flow-through tanks"
+      },
+      "source_metadata": {
+        "source_id": "huisman_1974_carp_thesis_wageningen",
+        "source_type": "doctoral_thesis",
+        "source_tier": "tier_2",
+        "citation": "Huisman EA (1974). Optimalisering van de groei bij de karper (Cyprinus carpio L.): een op de visteelt gericht onderzoek. Doctoral thesis, Landbouwhogeschool Wageningen, 95 pp. https://edepot.wur.nl/200285 (read through the web-fetch tool; page numbers from OCR page markers, may be off by one)"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Doctoral thesis from Wageningen Agricultural University with controlled tank trials; 1970s feed (Trouvit pellets) and running-water aquaria.",
+        "confidence_reason": "Controlled multi-size tank trials. At 23-26 C the FAO experimental table (FEED_0008) gives 12, 10, 8, 6, 5 and 4 % for the same size range, within 2 points of these levels; the 17 C level of 3 % for 30-100 g lies inside the FAO cool rows (3-5 %). No temperatures above 23 C were tested.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "huisman_1974_carp_thesis_wageningen",
+            "fao_s4314e_feeding_tables_carp_t12"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "1970s feed and flow-through aquaria, not aquaponics; two temperatures only"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0014",
+      "statement": "Huisman (1974) defines a 'geometrisch optimale voedergift' (geometric optimum, best gross conversion) and a maximum-growth level. For about 30 g carp he found 'bij 23 C ... een optimale voedergift van 3% ... en een maximale van 9%', and about 2 % (maximum 4 %) at 17 C (pp. 43-44). Feed conversion at about 5 % a day and 23 C was 1.18 to 1.38 g feed per g gain (Table X, p. 37); at 17 C it was 3.45 at 5 %, 2.12 at 3 % and 3.25 at 1 % (Table XII, p. 40).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "running-water tanks (aquaria), controlled temperature"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "17; 23",
+        "life_stage": "about 30 g",
+        "system_type": "flow-through tanks"
+      },
+      "source_metadata": {
+        "source_id": "huisman_1974_carp_thesis_wageningen",
+        "source_type": "doctoral_thesis",
+        "source_tier": "tier_2",
+        "citation": "Huisman EA (1974). Optimalisering van de groei bij de karper (Cyprinus carpio L.): een op de visteelt gericht onderzoek. Doctoral thesis, Landbouwhogeschool Wageningen, 95 pp. https://edepot.wur.nl/200285 (read through the web-fetch tool; page numbers from OCR page markers, may be off by one)"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Doctoral thesis from Wageningen Agricultural University with controlled tank trials; 1970s feed (Trouvit pellets) and running-water aquaria.",
+        "confidence_reason": "The 3 % best-conversion level at 23 C agrees with the carp RAS trial of Cordeli et al. 2021 (3 % best for 11-21 g at 23.3 C, FEED_0010). One size class for the geometric optimum.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "huisman_1974_carp_thesis_wageningen",
+            "cordeli_2021_sci_papers_animal_sci_64_2"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "feed-conversion"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "geometric optimum measured for one size class (about 30 g)"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0015",
+      "statement": "In Huisman's (1974) carp growth trials 'Het voeder werd per dag in een aantal gelijke porties verstrekt binnen een tijdsvak van 10 tot 12 uur' (p. 16); trial notation such as '10x1%' means 10 feedings a day of 1 % of body weight each, and trials used 5 to 10 feedings a day (Table X, p. 37). Inflow water was aerated to about 85-95 % of saturation (p. 14) and outflow oxygen was kept above 2.1 ml/l (pp. 37-40), which is about 3.0 mg/L.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "running-water tanks (aquaria), controlled temperature"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "17; 23",
+        "life_stage": "1.5-100 g",
+        "system_type": "flow-through tanks"
+      },
+      "source_metadata": {
+        "source_id": "huisman_1974_carp_thesis_wageningen",
+        "source_type": "doctoral_thesis",
+        "source_tier": "tier_2",
+        "citation": "Huisman EA (1974). Optimalisering van de groei bij de karper (Cyprinus carpio L.): een op de visteelt gericht onderzoek. Doctoral thesis, Landbouwhogeschool Wageningen, 95 pp. https://edepot.wur.nl/200285 (read through the web-fetch tool; page numbers from OCR page markers, may be off by one)"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Doctoral thesis from Wageningen Agricultural University with controlled tank trials; 1970s feed (Trouvit pellets) and running-water aquaria.",
+        "confidence_reason": "Methods text of a controlled study. Meal count is corroborated in direction by Hama Amin et al. 2018 (3 meals better than 1 or 2 at 4 %, FEED_0011). The ml/l to mg/L step (x 1.43) is our arithmetic.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "huisman_1974_carp_thesis_wageningen",
+            "hama_amin_2018_iraqi_j_vet_sci_32_1"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "trial method, not a tested meal-count or oxygen rule"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0016",
+      "statement": "Huisman (1974) lists 'Trouvit' pellet sizes nr. 000 = 0.5 mm, nr. 00 = 0.7 mm, nr. 0 = 0.9 mm, nr. 1 = 1.5 mm, nr. 2 = 2.7 mm, nr. 3 = 4.0 mm and nr. 4 = 5.0 mm (p. 15). Carp of about 1.5 g got nr. 1 (p. 38), about 30 g got nr. 2 (p. 37), and about 100 g got nr. 2 and then nr. 3 (p. 39); fry of 10-80 mg got Artemia nauplii and then nr. 000 (pp. 31-33).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "running-water tanks (aquaria)"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "fry to 100 g",
+        "system_type": "flow-through tanks"
+      },
+      "source_metadata": {
+        "source_id": "huisman_1974_carp_thesis_wageningen",
+        "source_type": "doctoral_thesis",
+        "source_tier": "tier_2",
+        "citation": "Huisman EA (1974). Optimalisering van de groei bij de karper (Cyprinus carpio L.): een op de visteelt gericht onderzoek. Doctoral thesis, Landbouwhogeschool Wageningen, 95 pp. https://edepot.wur.nl/200285 (read through the web-fetch tool; page numbers from OCR page markers, may be off by one)"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Doctoral thesis from Wageningen Agricultural University with controlled tank trials; 1970s feed (Trouvit pellets) and running-water aquaria.",
+        "confidence_reason": "Agrees with current commercial carp feed sizes by fish weight in the FAO AFFRIS table (FEED_0017): 1-1.6 mm for 1-15 g, 2-4 mm for 15-300 g.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "huisman_1974_carp_thesis_wageningen",
+            "fao_affris_common_carp_table7_commercial_feeds"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-life-stages"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "1970s pellet brand"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0017",
+      "statement": "FAO AFFRIS Table 7 lists commercial common carp feeds with fish weight and feed size. For tank or cage culture: Aller Aqua carp starter 1 g: 0.5-1 mm; 1-3 g: 0.9-1.6 mm; 2-20 g: 1.3-2 mm; carp grower 1, 15-300 g: 2-4 mm. Coppens CarpCo crumbles <0.2-10 g: 0.2-1.5 mm; Carpco Start Premium 2-15 g: 1-1.5 mm; Carpco Excellent 8-15 g: 1.5 mm; Carpco Grower EF1 15-50 g: 2 mm; Carpco grower and standard feeds 50-2,000 g: 3-6 mm. Pond feeds: Aller Aqua grower 3, 250-1,500 g: 5 mm; Haltap fingerling 3-50 g: 0.5-3 mm, grower 50-1,500 g: 0.5-5 mm.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "commercial carp feeds, tank/cage and pond"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "fry to 2,000 g"
+      },
+      "source_metadata": {
+        "source_id": "fao_affris_common_carp_table7_commercial_feeds",
+        "source_type": "official_reference_table",
+        "source_tier": "tier_1",
+        "citation": "FAO Aquaculture Feed and Fertilizer Resources Information System, Common carp, Table 7: Commonly used commercial feeds of common carp (Aller Aqua, Haltap Kft., Coppens International). https://fao.org/fileadmin/user_upload/affris/docs/NewCommonCarp/carpT7.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO reference table that compiles manufacturer product data.",
+        "confidence_reason": "Two manufacturers agree on the size steps; matches Huisman's pellet use by weight (FEED_0016). Product ranges overlap, so band edges are a reading, not a rule.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_affris_common_carp_table7_commercial_feeds",
+            "huisman_1974_carp_thesis_wageningen"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-life-stages"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "overlapping product weight ranges"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0018",
+      "statement": "Roy and Mraz (2025), a certified Czech carp pond feeding method, say to feed only 'At water temperatures >13 C, dissolved oxygen (DO) >3 mg.L-1' (300-1,500 g fish), to 'avoid supplementary feeding (i.e., 0% of BW) when water temperature extremes <10 C or >29 C' or when DO is at or below 2 mg/L (section 6.2), and to 'Stop feeding at low DO or heat wave episodes (surface water temperature >=28 C)'. Near 12 C and about 3 mg/L DO 'some caution is suggested' and feeding may drop to 1 % of body weight.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "European carp ponds, supplementary feeding"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "300-1,500 g",
+        "system_type": "earthen pond"
+      },
+      "source_metadata": {
+        "source_id": "roy_mraz_2025_frov_methodics_211",
+        "source_type": "certified_methodology",
+        "source_tier": "tier_2",
+        "citation": "Roy K, Mraz J (2025). Innovative methodology for carp supplementary feeding in ponds using assessment of the nutritional status of the pond ecosystem and selection of appropriate feed. Methodics No. 211, University of South Bohemia, FFPW, Vodnany. ISBN 978-80-7514-233-7. https://www.frov.jcu.cz/images/FROV/veda-a-vyzkum/metodiky/211_MET.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "conditional",
+        "source_gate_reason": "Certified methodology from a university fisheries faculty; pond context with natural food.",
+        "confidence_reason": "Only carp feeding rule with DO numbers found. Its DO levels differ inside the text (>3 mg/L to feed vs <=2 mg/L to stop). Huisman kept tank outflow DO above about 3.0 mg/L (FEED_0015), which supports the 3 mg/L level; the 1 % cut is tied to cold water.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "roy_mraz_2025_frov_methodics_211"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "dissolved-oxygen-needs"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond fish with natural food"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "two DO levels in one text"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0019",
+      "statement": "Roy and Mraz (2025) feed 300-1,500 g pond carp 'at 2-3% of body weight' when water is above 13 C and DO above 3 mg/L, and 'at upper limit (3%) when temperature is >19 C and body size is <1,200 g'; with high natural food they feed 0.8-1 % of body weight only 2-3 times a week. Their monthly corrected dry-matter intake is 1.6 % (April), 3 % (May-August), 2.5 % (September) and 1.6 % (October).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "European carp ponds, supplementary feeding"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "life_stage": "300-1,500 g",
+        "system_type": "earthen pond"
+      },
+      "source_metadata": {
+        "source_id": "roy_mraz_2025_frov_methodics_211",
+        "source_type": "certified_methodology",
+        "source_tier": "tier_2",
+        "citation": "Roy K, Mraz J (2025). Innovative methodology for carp supplementary feeding in ponds using assessment of the nutritional status of the pond ecosystem and selection of appropriate feed. Methodics No. 211, University of South Bohemia, FFPW, Vodnany. ISBN 978-80-7514-233-7. https://www.frov.jcu.cz/images/FROV/veda-a-vyzkum/metodiky/211_MET.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "conditional",
+        "source_gate_reason": "Certified methodology from a university fisheries faculty; pond context with natural food.",
+        "confidence_reason": "Agrees with the FAO pond chart (FEED_0020: about 2-3.5 % for 500-1,000 g fish above 20 C) and with the FAO experimental table for 300-1,000 g (3 % at 20-23 C, FEED_0008). Pond fish also eat natural food, so tank rations can be higher.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "roy_mraz_2025_frov_methodics_211",
+            "fao_affris_common_carp_table8_1_pond_feeding_chart",
+            "fao_s4314e_feeding_tables_carp_t12"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond fish with natural food"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0020",
+      "statement": "FAO AFFRIS Table 8.1 (after Hepher 1988), a feeding chart for common carp in ponds in summer (water over 20 C), gives daily feed in grams per stocked fish by fish weight and stocking density (2,000-50,000 fish/ha): 20-50 g: 1-3 g; 50-100 g: 2-4 g; 100-200 g: 6-9 g; 200-300 g: 10-12 g; 500-600 g: 15-19 g; 900-1,000 g: 17-21 g; 1,100-1,200 g: 18-22 g per fish per day. Feed protein rises with density and size (12-30 %).",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "carp ponds, summer, supplementary feed"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": ">20",
+        "life_stage": "20-1,200 g",
+        "system_type": "earthen pond"
+      },
+      "source_metadata": {
+        "source_id": "fao_affris_common_carp_table8_1_pond_feeding_chart",
+        "source_type": "official_reference_table",
+        "source_tier": "tier_1",
+        "citation": "FAO Aquaculture Feed and Fertilizer Resources Information System, Common carp, Table 8.1: Feeding chart for common carp cultured in ponds during summer (water temperature over 20 C), after Hepher (1988). https://www.fao.org/fileadmin/user_upload/affris/docs/NewCommonCarp/carpT8-1.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO reference table citing Hepher (1988).",
+        "confidence_reason": "Per fish this is about 4-6 % of body weight at 150 g, 2.7-3.5 % at 550 g and 1.8-2.2 % at 950 g (our arithmetic at band midpoints). Agrees with Roy and Mraz (FEED_0019).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_affris_common_carp_table8_1_pond_feeding_chart",
+            "roy_mraz_2025_frov_methodics_211"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond fish with natural food; low-protein feeds"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
+    },
+    {
+      "fact_id": "FEED_0021",
+      "statement": "In a low-tech carp aquaponic system (Maucieri et al. 2019), feed was 'calculated from biomass': '2% of biomass from the beginning of the experiment to September 18, 1% from September 19 to October 11, and 0.5% from October 12 to the end of the experiment, according to the temperature of water', with extruded pellets (40 % crude protein); fish were 'manually fed once a day'. Median DO was 5.6 mg/L in the high-density aquaponic tanks, where DO 'was sometimes lower than 2 mg L-1'.",
+      "domain": "biology",
+      "type": "range",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "low-tech aquaponics, 500 L fish tanks, expanded-clay beds"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "median 21.2",
+        "life_stage": "from 169 g",
+        "system_type": "aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "maucieri_2019_carp_aquaponics_plos_one",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_2",
+        "citation": "Maucieri C, Nicoletto C, Zanin G, Birolo M, Trocino A, Sambo P, Borin M, Xiccato G (2019). Effect of stocking density of fish on water quality and growth performance of European carp and leafy vegetables in a low-tech aquaponic system. PLOS ONE 14(5): e0217561. https://pmc.ncbi.nlm.nih.gov/articles/PMC6542511"
+      },
+      "review_metadata": {
+        "reviewed_from": "carp feeding thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (PLOS ONE); measured aquaponic system.",
+        "confidence_reason": "Only carp aquaponics feeding practice found; one system and season. It shows a feed-efficient practice well below the production-optimal tank levels (FEED_0013). FCR 1.55-1.86 is in CARP_0005.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "maucieri_2019_carp_aquaponics_plos_one"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Common carp feeding.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-feeding-ration",
+          "fish-temperature-response"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (carp feeding thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "one system and season"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 047)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_047"
     }
   ]
 }
