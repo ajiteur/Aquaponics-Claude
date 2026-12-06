@@ -1,0 +1,24 @@
+{
+  "label": "Planting cycles matched to the fish: grow-bed area, planting groups, sowing dates and nursery size for basil, lettuce and coriander, fed by 4 staggered tilapia tanks (and carp from the catalog)",
+  "_how_to_edit": "The unit is the farm game starter unit (Batch 041 C1, C3, C4): feeding plan, 4,700 L fish tank in 4 staggered tanks. Water temperature cases are inputs, not places: both test markets (Karnataka and the Netherlands) hold the water at the tilapia optimum 27-29 C in their configurator runs (runs/configure_basil_dwc_karnataka.json, runs/configure_basil_dwc_nl.json, SRAC 282). Crops without a scenario get method A only. Mixes split the method A middle area by the shares given. Rules: data/knowledge/models/planting_schedule_models.json.",
+  "planting_schedule": {
+    "unit": {"fish_tank_volume_l": 4700, "fish_tanks": 4, "feeding": {"source": "feeding_schedule"},
+             "_basis": "Approval Batch 041 C1, C3, C4 (data/game/farm_game_v0.json starter_unit)."},
+    "water_temp_cases": [
+      {"id": "water_27c", "water_temp_c": 27, "_basis": "Low end of the tilapia optimum both test markets hold (SRAC 282)."},
+      {"id": "water_29c", "water_temp_c": 29, "_basis": "High end of the same optimum."},
+      {"id": "water_22c", "water_temp_c": 22, "_basis": "Sensitivity, not a market: water not heated to the tilapia optimum, near the lettuce root-zone range 68-72 F (20-22 C) of NPRB_0002. Shows how a cooler unit changes the fish rhythm and the plant area."}
+    ],
+    "crops": [
+      {"crop": "basil", "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json"},
+      {"crop": "lettuce", "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json"},
+      {"crop": "coriander", "scenario": null, "_note": "No crop-cycle profile yet: fish feed read from the basil scenario's unit."}
+    ],
+    "mixes": [
+      {"id": "basil_lettuce_50_50", "shares": {"basil": 0.5, "lettuce": 0.5}},
+      {"id": "three_crops_equal", "shares": {"basil": 1, "lettuce": 1, "coriander": 1}}
+    ],
+    "carp": {"fish_tank_volume_l": 4700, "_basis": "Same tank volume; carp feed from the catalog (no daily carp model)."},
+    "calendar_days": 70
+  }
+}
