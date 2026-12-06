@@ -1126,6 +1126,213 @@
       },
       "added_date_local": "2026-12-04",
       "approval_batch": "batch_036"
+    },
+    {
+      "fact_id": "FST_0016",
+      "statement": "Kim & Jo (1999b): in a commercial-scale recirculating tank (390 kg of about 400 g Nile tilapia), fish fed 1, 2, 5 or 9 times a day between 09:00 and 19:00 (same daily ration split evenly) had daily mean oxygen consumption of 79.9, 81.3, 84.2 and 98.9 mg O2/kg/h and maximum consumption of 161.2, 123.4, 111.1 and 111.1 mg O2/kg/h; consumption peaked 30-50 minutes after feeding; the fasting (standard) rate after 3 days without feed was 39.31 mg O2/kg/h; daily means did not differ significantly between feeding frequencies.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "commercial-scale RAS tank, inflow-outflow DO logged every 50 s for 24 h; water temperature not given in the abstract"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "about 400 g",
+        "system_type": "recirculating aquaculture tank"
+      },
+      "source_metadata": {
+        "source_id": "kim_jo_1999_kjfas_32_144",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Kim Y, Jo J-Y (1999). Effects of feeding frequency on oxygen consumption of Nile tilapia, Oreochromis niloticus, in a recirculating aquaculture system. Korean Journal of Fisheries and Aquatic Sciences 32(2):144-148, https://koreascience.or.kr/article/JAKO199923607618455.page?lang=en"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish oxygen by size thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed journal (Tier 1), read from the English abstract only; the full text is in Korean and the host blocked the PDF.",
+        "confidence_reason": "Only tilapia study found that gives meal peaks by feeding frequency at farm scale; the fed/fasted ratio (about 2) agrees with Biswas & Takeuchi 2002 (FST_0017) and Boyd 2011 (FST_0011); temperature not given.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "kim_jo_1999_kjfas_32_144",
+            "biswas_takeuchi_2002_fish_sci_68_543",
+            "boyd_2011_gsa_advocate_do_respiration"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Oxygen Use by Size and Meal.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "oxygen-demand",
+          "fish-life-stages"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish oxygen by size thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "risk_of_bias",
+            "note": "read from abstract only"
+          },
+          {
+            "reason": "imprecision",
+            "note": "water temperature not given"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 046)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_046"
+    },
+    {
+      "fact_id": "FST_0017",
+      "statement": "Biswas & Takeuchi (2002): adult Nile tilapia (102-107 g) at 28 C in a closed-tank respirometer had mean oxygen consumption of 262.2 mg O2/kg/h when fed and 130.3 mg O2/kg/h when unfed under 12L:12D (295.7 and 149.8 under 3L:3D; 238.3 and 120.4 under 24L:24D); a daily metabolic cycle was found in the routine state with higher metabolic rates during the light phase, and feeding with photoperiod acted as a strong synchroniser of the daily rhythm.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "closed-tank computer-operated respirometer, four photoperiod cycles"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "temperature_c": "28",
+        "life_stage": "102-107 g"
+      },
+      "source_metadata": {
+        "source_id": "biswas_takeuchi_2002_fish_sci_68_543",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Biswas AK, Takeuchi T (2002). Effect of different photoperiod cycles on metabolic rate and energy loss of fed and unfed adult tilapia Oreochromis niloticus: Part II. Fisheries Science 68(3):543-553, doi:10.1046/j.1444-2906.2002.00460.x, https://www.jstage.jst.go.jp/article/fishsci1994/68/3/68_3_543/_article"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish oxygen by size thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed international journal (Tier 1), read from the abstract; light-phase and dark-phase values are only in the full text, which the host blocks for automated reads.",
+        "confidence_reason": "The fed value at 100 g and 28 C sits close to the FST_0009 table (about 290 mg O2/kg/h by interpolation) and the fed/unfed ratio (about 2.0) agrees with FST_0016 and FST_0011; the day/night split is given as a direction only.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "biswas_takeuchi_2002_fish_sci_68_543",
+            "kim_jo_1999_j_aquaculture_korea_12_247",
+            "kim_jo_1999_kjfas_32_144"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Oxygen Use by Size and Meal.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "oxygen-demand",
+          "fish-life-stages"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish oxygen by size thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "light and dark phase values not read"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 046)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_046"
+    },
+    {
+      "fact_id": "FST_0018",
+      "statement": "Moffatt et al. (2022): juvenile Nile tilapia (19.5 g) at 26 C fed a 2% body-mass meal showed a specific dynamic action (after-meal rise in oxygen uptake) that peaked 12.1 +/- 2.1 h after the meal at 248.2 against a standard metabolic rate of 129.2 (same units, about 1.9 times; our arithmetic) and lasted 63.8 +/- 3.8 h.",
+      "domain": "biology",
+      "type": "parameter",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "laboratory intermittent-flow respirometry, single meal, control group"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "temperature_c": "26",
+        "life_stage": "about 20 g juvenile"
+      },
+      "source_metadata": {
+        "source_id": "moffatt_2022_front_physiol_13_966447",
+        "source_type": "peer_reviewed_journal",
+        "source_tier": "tier_1",
+        "citation": "Moffatt K, Rossi M, Park E, Svendsen JC, Wilson JM (2022). Inhibition of gastric acid secretion with omeprazole affects fish specific dynamic action and growth rate: Implications for the development of phenotypic stomach loss. Frontiers in Physiology 13:966447, doi:10.3389/fphys.2022.966447"
+      },
+      "review_metadata": {
+        "reviewed_from": "fish oxygen by size thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access journal (Tier 1), full text read; the table does not state units, so only the ratio and the timing are used.",
+        "confidence_reason": "One laboratory meal in small fish; the slow peak (12 h) differs from the 30-50 min farm-tank peak in FST_0016, which likely includes feeding activity, so the two are a context split, not a conflict.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "moffatt_2022_front_physiol_13_966447"
+          ]
+        },
+        "research_report": "knowledge-vault/Learnings/Fish Oxygen Use by Size and Meal.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "oxygen-demand",
+          "fish-life-stages"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (fish oxygen by size thread), 2026-12-06"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "single laboratory meal, small fish"
+          },
+          {
+            "reason": "imprecision",
+            "note": "units not stated in the table"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 046)"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_046"
     }
   ]
 }

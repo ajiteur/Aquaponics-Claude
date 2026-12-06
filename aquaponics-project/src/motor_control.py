@@ -219,6 +219,17 @@ def fish_o2_kg_day(species: str, cohorts: list[dict], temp_c: float, models: dic
             "in_measured_range": all(r["in_measured_range"] for _, r in rows), "fact_ids": rows[0][1]["fact_ids"]}
 
 
+def meal_peak(fish_kg_day: float, meals_per_day: int, models: dict) -> dict:
+    """Fish O2 at the meal peak (kg/h) = daily mean x (max / mean) for the listed feeding frequency at
+    or just below meals_per_day (FST_0016). Report only: the hourly DO balance stays even."""
+    check = models["motor"]["fish_o2_by_size"]["inputs"]["meal_peak_check"]
+    rows = sorted(check["by_meals_per_day"], key=lambda r: r["meals_per_day"])
+    row = next((r for r in reversed(rows) if r["meals_per_day"] <= meals_per_day), rows[0])
+    ratio = row["max_mg_per_kg_h"] / row["mean_mg_per_kg_h"]
+    return {"meals_per_day": meals_per_day, "table_meals_per_day": row["meals_per_day"], "peak_to_mean": round(ratio, 3),
+            "fish_o2_peak_kg_h": round(fish_kg_day / 24.0 * ratio, 5), "fact_ids": check["fact_ids"]}
+
+
 def design_point(scenario: dict, cfg: dict, models: dict) -> dict | None:
     """The harvest load: all fish at the design weight, capped at the tank's density limit (the move rule
     splits the tank there). Design weight = motor_control.design_weight_g, else the market size for
@@ -250,6 +261,18 @@ def design_point(scenario: dict, cfg: dict, models: dict) -> dict | None:
     return {"weight_g": weight, "weight_basis": basis, "fish_count": count, "biomass_kg": round(biomass, 3),
             "density_cap_kg": round(cap, 3), "capped": count * weight / 1000.0 > cap, "feed_kg_day": feed,
             "feed_basis": "SRAC 282 band midpoint at the design weight (species profile)" if feed is not None else None}
+
+
+def _meal_peak_check(fish: dict, scenario: dict, mid: dict, sizing: dict, models: dict) -> dict:
+    """Today's O2 use at the meal peak against the aerator's capacity at the DO target (report only)."""
+    meals = int(scenario["feeding"].get("feedings_per_day") or 1)
+    peak = meal_peak(fish["kg_day"], meals, models)
+    bacteria_kg_h = mid["o2_use_kg_day_pump_on"] / 24.0 - fish["kg_day"] / 24.0
+    use = peak["fish_o2_peak_kg_h"] + bacteria_kg_h
+    capacity = sizing["aerator"]["capacity_kg_h_at_target"]
+    return {**peak, "o2_use_at_meal_peak_kg_h": round(use, 5), "aerator_capacity_kg_h_at_target": capacity,
+            "peak_within_capacity": use <= capacity,
+            "label": "Report only: the hourly DO balance spreads use evenly. Not aeration adequacy or fish safety."}
 
 
 def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, catalog: list[dict] | None = None) -> dict:
@@ -314,6 +337,7 @@ def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, cat
         "fish_o2": {**fish, "basis": "fish size table (FST_0009, Kim & Jo 1999)",
                     "kg_per_kg_feed": round(fish["kg_day"] / feed_kg_day, 3) if feed_kg_day > 0 else None}
         if fish else {"basis": "per kg feed (no size table for this species)"},
+        "meal_peak_check": _meal_peak_check(fish, scenario, mid, sizing, models) if fish else None,
         "high_demand": {k: high[k] for k in ("do_min_mg_L", "do_mean_mg_L", "aerator_on_hours", "hours_below_mg_L")},
         "pump_kwh": round(pump_kwh, 3), "aerator_kwh": round(aer_kwh, 3), "motor_kwh": round(pump_kwh + aer_kwh, 3),
         "not_included": models["motor"]["hourly_do_balance"]["not_included"],

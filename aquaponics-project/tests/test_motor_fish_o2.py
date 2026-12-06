@@ -86,5 +86,30 @@ class FishO2BySizeTests(unittest.TestCase):
         self.assertGreater(summary["fish_o2"]["kg_per_kg_feed"], 0)
 
 
+class MealPeakTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.models = mc.load_models()
+
+    def test_one_meal_peaks_about_twice_the_mean(self):
+        # FST_0016: 1 meal a day, mean 79.9 and max 161.2 mg O2/kg/h
+        peak = mc.meal_peak(0.24, 1, self.models)
+        self.assertAlmostEqual(peak["peak_to_mean"], 161.2 / 79.9, places=3)
+        self.assertAlmostEqual(peak["fish_o2_peak_kg_h"], 0.01 * 161.2 / 79.9, places=5)
+
+    def test_more_meals_flatten_the_peak_and_use_the_row_at_or_below(self):
+        three = mc.meal_peak(0.24, 3, self.models)
+        self.assertEqual(three["table_meals_per_day"], 2)
+        self.assertGreater(mc.meal_peak(0.24, 1, self.models)["peak_to_mean"], three["peak_to_mean"])
+        self.assertGreater(three["peak_to_mean"], mc.meal_peak(0.24, 9, self.models)["peak_to_mean"])
+
+    def test_day_summary_has_the_meal_peak_check(self):
+        s = scenario()
+        check = mc.step_day(s, 0.08)["meal_peak_check"]
+        self.assertEqual(check["fact_ids"], ["FST_0016"])
+        self.assertGreater(check["o2_use_at_meal_peak_kg_h"], 0)
+        self.assertIn("peak_within_capacity", check)
+
+
 if __name__ == "__main__":
     unittest.main()
