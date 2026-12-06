@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "aquateach_farmhub_fish_tank"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0002
 
 > Aqu@teach (The fish tank): 'galvanized materials should be avoided, because of zinc toxicity'; 'The wrong type of plastic can also be harmful to the fish'; 'Thermally weldable plastics (so called thermoplasts such as PE, PP or PVC) are the best option' but 'tend to be more expensive'; 'black PE is UV resistant'; 'PP is more porous than PE and therefore enables biofilms to grow'; 'PVC becomes brittle below 0°C'; 'PE is the material to choose for long-lasting installations in greenhouses or outdoors'; square tanks have 'Low self-cleaning (possible dead zones, concentration gradients of dissolved oxygen and ammonia emerge)'; 'every tank needs an option for overflow'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0002
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

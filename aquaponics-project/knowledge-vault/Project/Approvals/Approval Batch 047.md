@@ -1,6 +1,6 @@
 # Approval Batch 047
 
-Status: open, waits for Ajit. Opened 2026-12-06 in the thread "Settle common carp feeding" (ticket UQ-025). Ajit approved the plan (one PR) on 2026-12-06. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved. Approved as recommended by Ajit on 2026-12-06 (21:24 Europe/Amsterdam, "Merged and approve 043 to 047 as recommended"), after he merged PR #129. See [[Project/Approvals/Approval Batches 043 to 047 (one reply)|Approval Batches 043 to 047 (one reply)]]. Opened 2026-12-06 in the thread "Settle common carp feeding" (ticket UQ-025). Ajit approved the plan (one PR) on 2026-12-06. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/fish_feeding_facts.json` (FEED_0013-0021). Model: `common_carp` in `data/knowledge/models/feeding_schedule_models.json`, `src/feeding_schedule.py`, tests `tests/test_carp_feeding.py`. Report: `data/sources/research_reports/markdown/Common carp feeding.md`. Answer note: [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]].
 

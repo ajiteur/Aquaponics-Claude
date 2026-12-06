@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0004
 
 > FAO TP 589 on plumbing: 'Make sure that the pipes and plumbing used in the system have never previously been used to hold toxic substances'; plumbing should be 'of food-grade quality to prevent possible leeching of chemicals into the system water'; 'use pipes that are black and/or non-transparent to light, which will stop algae from growing'; PVC parts are joined permanently with PVC cement, silicone only where 'the plumbing is not permanent and the joints are not under high water pressure'; 'a larger pipe does not require any maintenance to remove the buildup of solids accumulating inside'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0004
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

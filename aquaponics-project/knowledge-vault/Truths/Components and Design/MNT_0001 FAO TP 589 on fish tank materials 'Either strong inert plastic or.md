@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0001
 
 > FAO TP 589 on fish tank materials: 'Either strong inert plastic or fibreglass is recommended because of their durability and long life span'; 'Metal is not possible because of rust'; plastic containers must be 'UV-resistant because direct sunlight can destroy plastic'; LDPE tanks 'are preferable because of their high resistance and food-grade characteristics'; for used containers (IBCs, barrels, bathtubs) 'make sure the container has not been used previously to store toxic material', because chemicals soaked into the plastic 'are impossible to remove with washing'. 'White or other light colours are strongly advised' (easier viewing; reflect sunlight and keep water cool); 'round tanks with flat bottoms are recommended', square tanks 'require more active solid-waste removal'; 'All fish tanks should be covered', with shade nets that block 80-90 percent of sunlight.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0001
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

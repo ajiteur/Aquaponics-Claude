@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "illinois_extension_seed_viability_infosheet"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
 ---
@@ -22,8 +22,6 @@ tags:
 # NPRB_0004
 
 > University of Illinois Extension infosheet 'Will my seeds still grow?' (2021): moisture and temperature are the most important factors for seed life; store seed dry, in a sealed container, below 45 °F (15 °C), a refrigerator is recommended, and let refrigerated seed warm to room temperature before opening; germination test: place 10 seeds on a damp paper towel in a sealed bag for the germination days on the packet; if all 10 sprout plant as normal, if 7 to 9 sprout plant more seeds, and if 6 or fewer sprout buy new seed.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 045: accept NPRB_0004
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

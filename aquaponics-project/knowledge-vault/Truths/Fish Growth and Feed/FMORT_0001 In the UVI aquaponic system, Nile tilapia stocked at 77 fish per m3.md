@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "uvi_ista6_rakocy_2004"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_mortality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-survival
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # FMORT_0001
 
 > In the UVI aquaponic system, Nile tilapia stocked at 77 fish/m3 had 98.3 percent survival (the conclusions print 98.4 percent), while red tilapia stocked at 154 fish/m3 had 89.9 percent survival and FCR 1.8; the authors call red tilapia 'a weaker fish'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 043: accept FMORT_0001
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

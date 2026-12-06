@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "huisman_1974_carp_thesis_wageningen"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - concept/fish-temperature-response
@@ -24,8 +24,6 @@ tags:
 # FEED_0013
 
 > Huisman (1974) grew common carp in running-water tanks and gives the feeding level 'voor visteelt optimale' (optimal for fish farming) at 23 C as: 1.5 to 7.5 g: 10 %; 7.5 to 17 g: 8 %; 30 to 100 g: 5 %; 100 to 1,000 g: 4 % of body weight per day (p. 45). For 30-100 g fish he concludes that 'een voedering van 5% van het lichaamsgewicht bij 23 C en van 3 % bij 17 C een voor visteelt optimale voedergift is' (p. 45).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 047: accept FEED_0013
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

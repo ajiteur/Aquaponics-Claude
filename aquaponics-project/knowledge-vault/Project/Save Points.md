@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-028 (2026-12-06)
+
+- **Commit:** the merge of the Batch 043-047 records PR on `main`, after PR #129 (which carried PRs #127, #128, #130, #131, #132, #133 and #135).
+- **What it holds:** staggered fish tanks in the daily engine and the game, with the feeding plan as the game default and a 4,700 L starter tank (Batch 041 build); a sensitivity ranking over the year run; fish deaths per life stage and past lethal limits (Batch 043); set-up parts, maintenance and materials to avoid, with 16 priced items and an India GST rule (Batch 044); planting cycles matched to the fish tanks, with nursery lead times and 5 nursery cards (Batch 045); fish oxygen by size in the aerator model (Batch 046); carp feeding as a context split (Batch 047). 230 truths accepted, 245 candidates. 632 tests.
+- **Checks:** on the records PR head: 632 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers. On PR #129: the farm game ran in the artifact viewer with no errors.
+- **Open at this point:** Batch 048 (read the FAO TP 589 PDF to firm up the candidates that cite it); build liner life 10/15 years (044 C2), set-up and spares in cost per kg (044 C3) and water exchange per m² (045 C4); and the open items listed under save-point-027.
+
 ### save-point-027 (2026-12-05)
 
 - **Commit:** the merge of the Batch 041 records PR on `main`, after PR #125 (nitrogen balance, PR #124 folded in).

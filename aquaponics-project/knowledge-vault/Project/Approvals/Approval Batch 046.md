@@ -1,6 +1,6 @@
 # Approval Batch 046
 
-Status: waiting for Ajit. Opened 2026-12-06 in the thread "Wire fish oxygen need by size into aerators". Ajit chose plan A (fish oxygen from the size table, aerator sized for the harvest load) and asked to check the fish day/night and meal cycle too. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved. Approved as recommended by Ajit on 2026-12-06 (21:24 Europe/Amsterdam, "Merged and approve 043 to 047 as recommended"), after he merged PR #129. See [[Project/Approvals/Approval Batches 043 to 047 (one reply)|Approval Batches 043 to 047 (one reply)]]. Opened 2026-12-06 in the thread "Wire fish oxygen need by size into aerators". Ajit chose plan A (fish oxygen from the size table, aerator sized for the harvest load) and asked to check the fish day/night and meal cycle too. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/fish_stage_facts.json` (FST_0016-0018). Model: record `fish_o2_by_size` in `data/knowledge/models/motor_control_models.json`, code `src/motor_control.py`. Answer note: [[Learnings/Fish Oxygen Use by Size and Meal|Fish Oxygen Use by Size and Meal]].
 
