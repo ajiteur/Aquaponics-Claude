@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Check the FAO TP 589 truths in the FAO PDF
+
+- **Read FAO TP 589 and firm up or correct the FEED, PRB and OPG candidates.** Approved by Ajit (project chat, 2026-12-06, "Do all 3").
+- **Plan approved by Ajit** (decision card, 2026-12-06): check the FAO quotes word for word, cross-check four OPG truths, add new tilapia feeding truths only where canon has none, change the model only on a conflict, one PR. Carp feeding stays with the carp thread.
+- **Read the PDF from Ajit's PC.** The cloud container cannot reach fao.org, and the browser pane gave no PDF text. Ajit saved `i4021e.pdf` in `data/sources/research_reports/raw/` (2026-12-06). The PDF is not committed, because it is 58.8 MB; canon cites the FAO link and page numbers.
+- **No model change.** FAO's tilapia rations are at or below the SRAC 282 bands, so they are a context split. Batch 048 D1 and D2 ask Ajit whether to add them as low or small-unit cases. Choices wait in [[Project/Approvals/Approval Batch 048|Approval Batch 048]].
+
 ## 2026-12-06: Approval Batches 043 to 047 approved
 
 - **Approve Batches 043, 044, 045, 046 and 047 as recommended.** Decided by Ajit ("Merged and approve 043 to 047 as recommended", project chat, 2026-12-06 21:24 Europe/Amsterdam), after he merged the combined PR #129. Twenty-six truths are accepted. See [[Project/Approvals/Approval Batches 043 to 047 (one reply)|Approval Batches 043 to 047 (one reply)]].

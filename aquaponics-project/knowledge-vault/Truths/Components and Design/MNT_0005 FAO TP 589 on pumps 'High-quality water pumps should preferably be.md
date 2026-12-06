@@ -31,12 +31,12 @@ tags:
 
 - Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `technical_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: trusted (FAO technical paper; OASE is a maker's manual (Tier 3) for one pump series.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 44, 50.)
 - Confidence: medium. Reason: Two sources give two different intervals for two different tasks (inlet filter every 2-3 weeks; full clean at least twice a year). Kept as a context split by task. 'Never run dry' is already PRB_0003.
 - Corroboration: corroborated; `fao_tp589_somerville_2014`, `oase_aquamax_eco_twin_manual`
 - Certainty (GRADE): moderate; downgraded for imprecision (pump life 1-2 yr is a quality statement, not a test)

@@ -31,12 +31,12 @@ tags:
 
 - Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `technical_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: trusted (FAO technical paper on small-scale aquaponics.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 69, 70.)
 - Confidence: medium. Reason: NECAFS (UVM Extension) also cleans rafts between crops but adds sanitising with a labelled sanitiser for food safety (MNT_0013): a context split between biofilter care and food safety, not a contradiction. OSU also warns against uncoated concrete.
 - Corroboration: corroborated; `fao_tp589_somerville_2014`, `necafs_cleaning_sanitizing_ponics`, `osu_aquaponics_fact_sheet`
 - Certainty (GRADE): moderate; downgraded for imprecision (no cleaning method or interval given)

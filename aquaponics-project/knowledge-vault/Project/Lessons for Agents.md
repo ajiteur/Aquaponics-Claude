@@ -17,6 +17,20 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Ask the user to save a blocked PDF in an approved folder
+
+- **What happened:** the FAO TP 589 PDF was blocked from the cloud container. In the browser pane it opened, but the pane gave no text, did not change pages by URL, and would not take clicks. Loading pdf.js from a CDN into the page was refused by the safety classifier.
+- **Why:** the browser pane shows PDFs in a built-in viewer with no text layer for the tools. Running remote code in a page is treated as a risk.
+- **Fix:** ask the user to save the PDF in an approved folder (for example `data/sources/research_reports/raw/`). Then stage it with the device file tools and read it with `pdftotext`. Do not commit a large PDF; cite its link and page numbers.
+- **Check:** each checked truth has a `pdf_check` block with the pages, and the report names the method.
+
+## 2026-12-06: Merge main before you open a PR when another PR merged
+
+- **What happened:** PR #137 merged Batches 043-047 while this branch was open. The merge gave conflicts in 10 files, mostly generated vault notes and one canon file.
+- **Why:** both branches edited the same truth files and regenerated the same notes.
+- **Fix:** keep your canon edits as a script. When main moves, restart the branch from main, run the script again, re-apply the hand-written note edits, and run the exporters. Do not hand-merge generated notes.
+- **Check:** `git diff origin/main --stat` shows only your own changes after the exporters run.
+
 ## 2026-12-06: Try the web-fetch tool when curl is blocked
 
 - **What happened:** `curl` could not download the Huisman carp thesis from `edepot.wur.nl`: the proxy refused the host. The web-fetch tool read the same PDF.

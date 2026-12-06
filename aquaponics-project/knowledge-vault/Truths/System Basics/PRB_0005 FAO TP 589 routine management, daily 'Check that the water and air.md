@@ -5,9 +5,9 @@ topic: "System Basics"
 type: "range"
 confidence: "medium"
 status: "provisional"
-source_id: "fao_tp589_somerville_2014_farmhub"
+source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
-source_gate: "conditional"
+source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operating_problem_facts.json"
 approved_by: null
 approved_date: null
@@ -33,17 +33,17 @@ tags:
 
 ## Source
 
-- Source ID: `fao_tp589_somerville_2014_farmhub`
+- Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `official_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: conditional (FAO Fisheries and Aquaculture Technical Paper 589 (Somerville et al. 2014), read through the FarmHub reproduction ('reproduced with permission') because the FAO host is blocked from the cloud container; wording not checked line by line against the FAO PDF.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; every quote checked word for word on p. 136.)
 - Confidence: medium. Reason: FAO manual routine list; agrees with the Oklahoma State maintenance list in the equipment inventory notes.
-- Corroboration: corroborated; `fao_tp589_somerville_2014_farmhub`, `osu_media_bed_maintenance`
-- Certainty (GRADE): moderate; downgraded for risk_of_bias (read through a reproduction, not the FAO PDF)
+- Corroboration: corroborated; `fao_tp589_somerville_2014`, `osu_media_bed_maintenance`
+- Certainty (GRADE): moderate
 - Rank: not recorded
 - Qualifiers: system type small-scale aquaponics
 

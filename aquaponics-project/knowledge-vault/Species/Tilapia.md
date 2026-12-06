@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (131)
+## Truths (133)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -53,6 +53,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured|FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the|FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0022 FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in|FEED_0022 FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0023 FAO TP 589 on tilapia and temperature 'Although tilapias briefly|FEED_0023 FAO TP 589 on tilapia and temperature 'Although tilapias briefly]] (provisional)
 - [[Truths/Fish Growth and Feed/FFP_0001 An FAO fish-farm management manual tells farmers to check their fish|FFP_0001 An FAO fish-farm management manual tells farmers to check their fish]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved|FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record|FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record]] (provisional)

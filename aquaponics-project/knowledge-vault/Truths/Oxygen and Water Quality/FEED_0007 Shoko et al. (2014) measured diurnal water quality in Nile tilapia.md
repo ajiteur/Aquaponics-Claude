@@ -41,7 +41,7 @@ tags:
 - Source tier: tier_2
 - Source gate: trusted (Peer-reviewed field study; read from the publisher abstract page and methods summary.)
 - Confidence: medium. Reason: Measured diel DO pattern in ponds; agrees with the motor model's night DO dip (motor_control_v0) and with the FAO TP 589 morning-afternoon feeding pattern. Pond, not tank: indirect for aquaponics.
-- Corroboration: corroborated; `shoko_2014_int_aquat_res_6_56`, `fao_tp589_somerville_2014_farmhub`
+- Corroboration: corroborated; `shoko_2014_int_aquat_res_6_56`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): moderate; downgraded for indirectness (ponds, not tanks)
 - Rank: not recorded
 - Qualifiers: species tilapia, system type earthen pond

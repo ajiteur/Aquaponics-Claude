@@ -32,12 +32,12 @@ tags:
 
 - Source ID: `fao_tp589_somerville_2014`
 - Section: `unknown`
-- Source type: `technical_manual`
+- Source type: `official_technical_manual`
 
 ## Reliability
 
 - Source tier: tier_1
-- Source gate: trusted (FAO technical paper on small-scale aquaponics.)
+- Source gate: trusted (FAO Fisheries and Aquaculture Technical Paper 589 (Tier 1), read in the FAO PDF; the FAO quotes checked word for word on pp. 136.)
 - Confidence: medium. Reason: The UVI commercial system cleans more often (clarifier three times a day, filter netting once or twice a week: MNT_0010); OSU says check all parts for clogging 'periodically'. Context split by scale. Overlaps FFP_0002 (whole routine); this truth keeps the component tasks.
 - Corroboration: corroborated; `fao_tp589_somerville_2014`, `srac_454_rakocy_masser_losordo_aquaponics`, `osu_aquaponics_fact_sheet`
 - Certainty (GRADE): moderate; downgraded for indirectness (household-scale units)

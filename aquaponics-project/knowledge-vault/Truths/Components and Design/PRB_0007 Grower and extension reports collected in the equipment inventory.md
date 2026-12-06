@@ -40,7 +40,7 @@ tags:
 - Source tier: tier_2
 - Source gate: conditional (Tier 2 extension plus Tier 3 single-site grower anecdotes, read in an earlier thread.)
 - Confidence: low. Reason: The failure mode is corroborated (OSU, FAO TP 589, SRAC 282); the anecdotes and the 2 h battery runtime are single-source.
-- Corroboration: corroborated; `osu_media_bed_maintenance`, `ecofilms_battery_backup`, `fao_tp589_somerville_2014_farmhub`
+- Corroboration: corroborated; `osu_media_bed_maintenance`, `ecofilms_battery_backup`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): low; downgraded for risk_of_bias (anecdotes)
 - Rank: not recorded
 - Qualifiers: system type small-scale aquaponics

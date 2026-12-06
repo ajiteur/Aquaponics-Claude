@@ -39,7 +39,7 @@ tags:
 - Source tier: tier_1
 - Source gate: trusted (Regional aquaculture center extension fact sheet; values read from the PDF text.)
 - Confidence: medium. Reason: Tier 1 extension guidance; the counts agree with FAO AFFRIS Table 28 (8 feeds for early fry, 4 for fry, 2 for juveniles, FST_0007) and FAO TP 589 (two or three meals for bigger fish, FEED_0005). It gives no count for fish above fingerling size.
-- Corroboration: corroborated; `ncrac_114_riche_garling_2003`, `fao_affris_tilapia_table_28`, `fao_tp589_somerville_2014_farmhub`
+- Corroboration: corroborated; `ncrac_114_riche_garling_2003`, `fao_affris_tilapia_table_28`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): moderate; downgraded for imprecision (counts are guidance, not a trial result)
 - Rank: not recorded
 - Qualifiers: species tilapia, life stage fry and fingerlings, system type recirculating aquaculture

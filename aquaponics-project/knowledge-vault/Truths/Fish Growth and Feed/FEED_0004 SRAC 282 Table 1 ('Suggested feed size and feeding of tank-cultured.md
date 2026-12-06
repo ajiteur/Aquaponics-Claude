@@ -39,7 +39,7 @@ tags:
 - Source tier: tier_1
 - Source gate: trusted (SRAC extension fact sheet (copy hosted by UF/IFAS); already a source in canon (FISH and FST truths).)
 - Confidence: medium. Reason: Tier 1; the feeding window agrees with FAO TP 589 morning and afternoon rations (FEED_0005) and the 4-5 h interval of NCRAC 114 (FEED_0001). Pellet steps differ from NCRAC 114 (FEED_0003).
-- Corroboration: corroborated; `srac_282_tank_culture_tilapia_2009`, `ncrac_114_riche_garling_2003`, `fao_tp589_somerville_2014_farmhub`
+- Corroboration: corroborated; `srac_282_tank_culture_tilapia_2009`, `ncrac_114_riche_garling_2003`, `fao_tp589_somerville_2014`
 - Certainty (GRADE): moderate; downgraded for imprecision (window length is a suggestion with no trial data)
 - Rank: not recorded
 - Qualifiers: species tilapia, system type tank culture
