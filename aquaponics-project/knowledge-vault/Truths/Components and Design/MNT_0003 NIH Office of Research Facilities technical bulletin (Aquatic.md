@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "nih_orf_tb_aquatic_facilities_water_2012"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0003
 
 > NIH Office of Research Facilities technical bulletin (Aquatic Facilities: Think Beyond 'The Guide' Part II: Water, June 2012) lists metal ions that leach from piping into fish water: 'Zinc from galvanized iron piping', 'Copper from copper piping and brass fittings if levels exceed 5μg/L', 'Cadmium from solder used in copper fittings'; 'Porous materials, organic materials and materials prone to delamination should be avoided'; materials should be chosen to 'prevent corrosion and galvanic reactions', because 'Slight variations in water quality may be toxic to the fish'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0003
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

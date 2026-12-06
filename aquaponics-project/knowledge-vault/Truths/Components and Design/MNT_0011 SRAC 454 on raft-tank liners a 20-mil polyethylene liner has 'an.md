@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454_rakocy_masser_losordo_aquaponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - topic/costs-economics
   - concept/maintenance-materials
@@ -24,8 +24,6 @@ tags:
 # MNT_0011
 
 > SRAC 454 on raft-tank liners: a 20-mil polyethylene liner has 'an expected life of 12 to 15 years'; 'Nylon-reinforced, neoprene rubber liners are not recommended either'; with steel-walled tanks 'the steel walls gradually rust'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0011
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

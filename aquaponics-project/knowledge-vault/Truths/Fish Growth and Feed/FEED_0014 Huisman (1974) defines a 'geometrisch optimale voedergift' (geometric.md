@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "huisman_1974_carp_thesis_wageningen"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - concept/feed-conversion
@@ -24,8 +24,6 @@ tags:
 # FEED_0014
 
 > Huisman (1974) defines a 'geometrisch optimale voedergift' (geometric optimum, best gross conversion) and a maximum-growth level. For about 30 g carp he found 'bij 23 C ... een optimale voedergift van 3% ... en een maximale van 9%', and about 2 % (maximum 4 %) at 17 C (pp. 43-44). Feed conversion at about 5 % a day and 23 C was 1.18 to 1.38 g feed per g gain (Table X, p. 37); at 17 C it was 3.45 at 5 %, 2.12 at 3 % and 3.25 at 1 % (Table XII, p. 40).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 047: accept FEED_0014
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

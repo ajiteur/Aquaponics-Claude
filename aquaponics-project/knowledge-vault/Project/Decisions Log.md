@@ -2,6 +2,19 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Approval Batches 043 to 047 approved
+
+- **Approve Batches 043, 044, 045, 046 and 047 as recommended.** Decided by Ajit ("Merged and approve 043 to 047 as recommended", project chat, 2026-12-06 21:24 Europe/Amsterdam), after he merged the combined PR #129. Twenty-six truths are accepted. See [[Project/Approvals/Approval Batches 043 to 047 (one reply)|Approval Batches 043 to 047 (one reply)]].
+- **Fish deaths past an oxygen or temperature limit use the LC50 convention** (Batch 043 C1). It is a modelling choice, not a source. **Stock the density count only** (C2), because no source gives an allowance.
+- **The aerator is sized on the harvest load at the feeding-plan rate** (Batch 046 C1). The meal peak stays a report-only check (C2).
+- **Carp default to the production ration; carp under 100 g get 5 meals** (Batch 047 B1, C1). UQ-025 is a context split, not a conflict.
+- **Decided but not built yet:** liner life 10 years base and 15 high in the catalog (Batch 044 C2); set-up parts and yearly spares in cost per kg (044 C3); water exchange per m² of grow bed (045 C4). Later PRs build them.
+
+## 2026-12-06: Persona question tester
+
+- **Build a persona prompt that asks questions in Ajit's style, and judge each question with a fixed checklist.** Asked by Ajit (project chat, 2026-12-06): "I want a bot to read my messages and create a persona similar to me to ask similar styled questions and see if any of them are worth picking up. In case they aren't then what is wrong with the thinking?" Option "Review + reusable prompt" approved by Ajit (2026-12-06, "Continue everything now"). Why: a prompt runs in any thread without an API key or a script.
+- **First run: 4 of 15 questions are worth picking up** (biofilter start-up, time to low DO in a power cut, labour hours per task, fish and plant diseases), plus two narrowed (duckweed area and labour, a priced PV part). The rejects come from five patterns: not checking the repo first, price-first drift, a test market treated as the target, optimising before the base unit is firm, and "free" framing. See [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]]. None is started; Ajit picks. Proposed by Claude.
+
 ## 2026-12-06: Match planting cycles to the fish batches
 
 - **Work out the planting cycles from the fish numbers and intervals.** Asked by Ajit (project chat, 2026-12-06): "If we know how many fishes we can grow and at what intervals, can we also figure out what should be the plantation cycles as well to match?" He added nursery lead times and common nursery problems with countermeasures.

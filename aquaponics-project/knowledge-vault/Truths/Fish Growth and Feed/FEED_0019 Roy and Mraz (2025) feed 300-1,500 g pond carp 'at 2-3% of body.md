@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "roy_mraz_2025_frov_methodics_211"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - concept/fish-temperature-response
@@ -24,8 +24,6 @@ tags:
 # FEED_0019
 
 > Roy and Mraz (2025) feed 300-1,500 g pond carp 'at 2-3% of body weight' when water is above 13 C and DO above 3 mg/L, and 'at upper limit (3%) when temperature is >19 C and body size is <1,200 g'; with high natural food they feed 0.8-1 % of body weight only 2-3 times a week. Their monthly corrected dry-matter intake is 1.6 % (April), 3 % (May-August), 2.5 % (September) and 1.6 % (October).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 047: accept FEED_0019
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

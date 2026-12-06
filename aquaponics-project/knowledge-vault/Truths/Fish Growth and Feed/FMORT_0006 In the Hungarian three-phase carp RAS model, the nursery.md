@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "mihaly_karnai_2025_carp_ras_hungary"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_mortality_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-survival
   - species/common_carp
@@ -23,8 +23,6 @@ tags:
 # FMORT_0006
 
 > In the Hungarian three-phase carp RAS model, the nursery (post-rearing) phase took fish from 1.05 g to 120 g in 90 days with 20 percent mortality, and the grow-out phase took fish from 120 g to 3 kg in 215 days (table; the text says 35 weeks) with 97 percent survival.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 043: accept FMORT_0006
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

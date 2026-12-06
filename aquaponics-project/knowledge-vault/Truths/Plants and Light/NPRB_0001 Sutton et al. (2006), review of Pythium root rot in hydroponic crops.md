@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "sutton_2006_summa_phytopathol_pythium_hydroponic"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/nursery_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # NPRB_0001
 
 > Sutton et al. (2006), review of Pythium root rot in hydroponic crops: 'Pythium aphanidermatum is widely known to cause severe symptoms of root rot in various crops when root zone temperature is moderate or high (e≥23-27ºC)'; 'Concentration of dissolved oxygen in the nutrient solution is a critical factor influencing root rot and crop productivity'; root rot generally increases at low oxygen, and solution oxygen can drop quickly at high temperature; oxygenation is 'one of the few practical measures available to growers when root rot is well advanced'; 'Extraordinary sanitation measures do not necessarily exclude or destroy the causal pathogens'; regulation of solution temperature, microbial agents and oxygenation are listed among the best available approaches.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 045: accept NPRB_0001
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -1,6 +1,6 @@
 # Approval Batch 045
 
-Status: waiting for Ajit. Opened 2026-12-06 in the thread "Match planting cycles to fish batches". Ajit asked how to plan the planting cycles from the fish numbers and intervals, with nursery lead times and common nursery problems. He approved plan C (feed-ratio area plus nitrogen check) on 2026-12-06. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved. Approved as recommended by Ajit on 2026-12-06 (21:24 Europe/Amsterdam, "Merged and approve 043 to 047 as recommended"), after he merged PR #129. See [[Project/Approvals/Approval Batches 043 to 047 (one reply)|Approval Batches 043 to 047 (one reply)]]. Opened 2026-12-06 in the thread "Match planting cycles to fish batches". Ajit asked how to plan the planting cycles from the fish numbers and intervals, with nursery lead times and common nursery problems. He approved plan C (feed-ratio area plus nitrogen check) on 2026-12-06. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/nursery_problem_facts.json`. Model: `data/knowledge/models/planting_schedule_models.json`, `src/planting_schedule.py`. Run: `runs/planting_schedule.json`. Answer note: [[Learnings/Planting Schedule|Planting Schedule]].
 

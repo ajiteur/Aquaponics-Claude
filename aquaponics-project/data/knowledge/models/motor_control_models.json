@@ -200,8 +200,9 @@
       "model_id": "fish_o2_by_size",
       "name": "Fish oxygen use by size and temperature, and aerator sizing on the harvest load",
       "kind": "equation",
-      "status": "candidate_pending_user_review",
-      "approval_status": "pending_user_review",
+      "status": "approved_for_scenario_use",
+      "approval_status": "approved",
+      "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-06", "scope": "Approval Batch 046 B1-B3: fish O2 by size, aerator sizing on the harvest load and the meal-peak check; C1 feed at the SRAC 282 band midpoint; C2 meal peak stays a check", "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"},
       "plan_approval": {
         "approved_by": "Ajit",
         "approved_date_local": "2026-12-06",

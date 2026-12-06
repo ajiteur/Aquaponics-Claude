@@ -1,6 +1,6 @@
 # Approval Batch 043
 
-Status: open. Opened 2026-12-05 in the thread "Add fish deaths to the model". Ajit approved the plan and its two defaults on 2026-12-05: deaths on by default in the year run and the game, off in older scenarios; the game card waits for the Batch 041 game PR. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved. Approved as recommended by Ajit on 2026-12-06 (21:24 Europe/Amsterdam, "Merged and approve 043 to 047 as recommended"), after he merged PR #129. See [[Project/Approvals/Approval Batches 043 to 047 (one reply)|Approval Batches 043 to 047 (one reply)]]. Opened 2026-12-05 in the thread "Add fish deaths to the model". Ajit approved the plan and its two defaults on 2026-12-05: deaths on by default in the year run and the game, off in older scenarios; the game card waits for the Batch 041 game PR. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/fish_mortality_facts.json`. Model: `data/knowledge/models/fish_mortality_models.json`, `src/fish_mortality.py`. Research report: `data/sources/research_reports/markdown/Fish deaths and survival.md`. Answer note: [[Learnings/Fish Deaths|Fish Deaths]].
 

@@ -7,8 +7,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "UVI commercial-scale aquaponics, 7.8 m3 rearing tanks, 24-week grow-out"
       },
@@ -35,7 +34,13 @@
             "nfdb_ras_recent_trends"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043: accept FMORT_0001",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -59,7 +64,13 @@
             "note": "one tropical research system"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -125,7 +136,13 @@
             "note": "two trials"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -188,7 +205,13 @@
             "note": "no exposure time for the lethal limit"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -258,7 +281,13 @@
             "note": "duration printed two ways"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -320,7 +349,13 @@
             "note": "ponds and cages, old cases"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -331,8 +366,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "three-phase carp RAS"
       },
@@ -359,7 +393,13 @@
             "maucieri_2019_carp_aquaponics_plos_one"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043: accept FMORT_0006",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -383,7 +423,13 @@
             "note": "grow-out length printed two ways"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -445,7 +491,13 @@
             "note": "ponds, not tanks"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -513,7 +565,13 @@
             "note": "FMORT_0009 is about 3 times lower"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -582,7 +640,13 @@
             "note": "FMORT_0008 is about 3 times higher"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -648,7 +712,13 @@
             "note": "abstract only"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -717,7 +787,13 @@
             "note": "unit form inferred"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -782,7 +858,13 @@
             "note": "CT limits, not lethal exposure; small fish"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -793,8 +875,7 @@
       "domain": "biology",
       "type": "parameter",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "laboratory respirometry"
       },
@@ -821,7 +902,13 @@
             "srac_282"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md"
+        "research_report": "data/sources/research_reports/markdown/Fish deaths and survival.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043: accept FMORT_0013",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -846,7 +933,13 @@
             "note": "laboratory hypoxia, no death count"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -910,7 +1003,13 @@
             "note": "secondary citation"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"
@@ -972,7 +1071,13 @@
             "note": "no numbers for handling losses"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 043)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 043)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-06",
+          "scope": "Approval Batch 043 A16: GRADE certainty as recorded",
+          "record": "Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_043"

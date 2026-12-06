@@ -302,7 +302,7 @@
         "confidence_candidate": {
           "value": "medium",
           "scope": "17-26 C, 1.5-1,000 g (tank evidence); outside it stays low",
-          "approval": "pending Approval Batch 047 B1"
+          "approval": "approved by Ajit 2026-12-06 (Approval Batch 047 B1)"
         },
         "efficient_points": {
           "use": "low case (feed-efficient ration) where sourced; elsewhere a gap (null). Not the default.",
@@ -358,7 +358,7 @@
             ]
           }
         ],
-        "choice_status": "candidate, Approval Batch 047 C1: 5 meals for carp under 100 g, because Huisman fed production rations in 5-10 equal portions over 10-12 h (FEED_0015), and in a RAS trial with 3 meals rations above 3 % wasted feed (FEED_0010). 3 meals from 100 g keeps the Batch 039 default.",
+        "choice_status": "approved by Ajit 2026-12-06 (Approval Batch 047 C1): 5 meals for carp under 100 g, because Huisman fed production rations in 5-10 equal portions over 10-12 h (FEED_0015), and in a RAS trial with 3 meals rations above 3 % wasted feed (FEED_0010). 3 meals from 100 g keeps the Batch 039 default.",
         "few_meals_warning": {
           "max_meals": 3,
           "above_pct": 3.0,
@@ -431,7 +431,7 @@
             "FEED_0015"
           ]
         },
-        "choice_status": "candidate, Approval Batch 047 B3"
+        "choice_status": "approved by Ajit 2026-12-06 (Approval Batch 047 B3)"
       }
     }
   },

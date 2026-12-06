@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/maintenance_materials_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-06"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
 ---
@@ -22,8 +22,6 @@ tags:
 # MNT_0012
 
 > FAO TP 589 on DWC canals and rafts: canals 'can be made out of any strong inert material that can hold water'; larger canals of wood or concrete blocks are 'lined with food-grade waterproof sheeting'; 'If using concrete, make sure it is sealed with non-toxic, waterproof sealer' 'to avoid potential toxic minerals leaching from the concrete into the system water'; 'After harvest the rafts should be cleaned but not left to dry' (to keep the nitrifying bacteria on them), and the whole plant, roots and dead leaves, is removed from the canal at harvest.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-06.
+- Scope: Approval Batch 044: accept MNT_0012
+- Record: Approval Batches 043 to 047, approved as recommended (project chat 2026-12-06 21:24 Europe/Amsterdam)
 
 ## Contributes to
 
