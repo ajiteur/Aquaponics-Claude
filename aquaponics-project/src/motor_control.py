@@ -154,9 +154,11 @@ def simulate_do_day(do_start: float, feed_kg_day: float, water_temp_c: float, pr
                     pump_mode: str = "continuous", aerator_mode: str = "continuous", night_hours: list | None = None,
                     band: tuple[float, float] | None = None, case: str = "mid", aerator_on: bool = True,
                     protein_fraction: float | None = None, models: dict | None = None,
-                    fish_o2_kg_day: float | None = None) -> dict:
+                    fish_o2_kg_day: float | None = None, cuts: list | None = None) -> dict:
     """Step DO through one day (0-24 h). Returns hourly DO, on-hours and the end state.
-    With fish_o2_kg_day (size table), it replaces the feed-based fish term in both cases."""
+    With fish_o2_kg_day (size table), it replaces the feed-based fish term in both cases.
+    cuts: power-cut windows [(start_h, end_h, backup_aerator_kw)]: the pump stops and the aerator runs at
+    backup_aerator_kw (0 = no air) inside the window (src/power_cut.py)."""
     models = models or load_models()
     if pump_mode not in PUMP_MODES or aerator_mode not in AERATOR_MODES:
         raise ValueError(f"unknown mode: pump {pump_mode!r}, aerator {aerator_mode!r}")
@@ -186,8 +188,12 @@ def simulate_do_day(do_start: float, feed_kg_day: float, water_temp_c: float, pr
                 on = True
             elif do > off_above:
                 on = False
+        cut = next((c for c in cuts or () if _in_night(hour, c[:2])), None)
+        kw = aerator_kw
+        if cut:
+            pump_on, on, kw = False, cut[2] > 0, cut[2]
         volume, use = (system_volume_l, use_all) if pump_on else (fish_tank_volume_l, use_fish)
-        add = aerator_kw * _transfer_kg_h_per_kw(water_temp_c, do, pressure_atm, case, models) if on else 0.0
+        add = kw * _transfer_kg_h_per_kw(water_temp_c, do, pressure_atm, case, models) if on else 0.0
         do = min(max(do + (add - use) * 1e6 / volume * STEP_H, 0.0), sat)
         pump_h += STEP_H if pump_on else 0.0
         aer_h += STEP_H if on else 0.0
@@ -275,6 +281,52 @@ def _meal_peak_check(fish: dict, scenario: dict, mid: dict, sizing: dict, models
             "label": "Report only: the hourly DO balance spreads use evenly. Not aeration adequacy or fish safety."}
 
 
+def _power_cut_windows(scenario: dict, sizing: dict, models: dict) -> dict | None:
+    """Tonight's power cut from motor_control.power_cut {hours, start_hour, backup}: the backup runs first,
+    then the air stops. backup: none | battery (one battery set) | generator. Start default: night start."""
+    cfg = scenario["motor_control"]
+    spec = cfg.get("power_cut") or {}
+    hours = float(spec.get("hours") or 0.0)
+    if hours <= 0:
+        return None
+    import power_cut  # power_cut imports this module
+    start = float(spec.get("start_hour", (cfg.get("night_hours") or [22.0])[0])) % 24
+    kind = spec.get("backup", "none")
+    plan = power_cut.backup_plan(scenario, sizing, models)
+    load = plan["backup_load_w"] if plan else sizing["aerator"]["part"]["rated_w_total"]
+    covered = min(hours, power_cut.backup_hours(kind, load, cfg.get("region") or "netherlands"))
+    if kind == "generator":
+        load = sizing["aerator"]["part"]["rated_w_total"]
+    dark = hours - covered
+    windows = []
+    if covered > 0:
+        windows.append([start, (start + covered) % 24, load / 1000.0])
+    if dark > 0:
+        windows.append([(start + covered) % 24, (start + hours) % 24, 0.0])
+    return {"hours": hours, "start_hour": start, "backup": kind, "backup_load_w": load, "backup_hours": round(covered, 2),
+            "hours_without_air": round(dark, 2), "windows": windows, "backup_plan": plan, "label": power_cut.LABEL}
+
+
+def _power_cut_tanks(scenario: dict, cut: dict, mid: dict, models: dict) -> dict:
+    """Each fish tank alone after the air stops (rest case: a night cut): DO at the start of the dark hours
+    from today's hourly DO, minutes to each flag and the lowest DO in the fullest tank."""
+    import power_cut
+    hourly = mid["hourly_do_mg_L"]
+    dark_start = int((cut["start_hour"] + cut["backup_hours"]) % 24)
+    do0 = hourly[dark_start - 1] if dark_start > 0 else mid["do_start_mg_L"]
+    unit = power_cut.unit_check(scenario, do0, models)
+    if unit is None:
+        return {"worst_tank": {"lowest_do_mg_L": mid["do_min_mg_L"], "basis": "no O2 table for this species"}}
+    worst = unit["tanks"][0]
+    rest = worst["cases"]["rest"]
+    lowest = power_cut.lowest_do(do0, rest["drop_mg_l_h"], cut["hours_without_air"])
+    return {"worst_tank": {"tank": worst["tank"], "weight_g": worst["weight_g"], "density_kg_m3": worst["density_kg_m3"],
+                           "do_start_mg_L": worst["do_start_mg_L"], "drop_mg_l_h": rest["drop_mg_l_h"],
+                           "minutes_to": rest["minutes_to"], "minutes_to_after_meal": worst["cases"]["after_meal"]["minutes_to"],
+                           "lowest_do_mg_L": lowest if cut["hours_without_air"] > 0 else worst["do_start_mg_L"]},
+            "tanks": unit["tanks"]}
+
+
 def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, catalog: list[dict] | None = None) -> dict:
     """Daily-engine hook. Sizes the motors once, runs today's DO (mid and high demand), updates
     water_state DO (daily mean, used by fish growth tomorrow) and the equipment pump and aerator
@@ -318,8 +370,14 @@ def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, cat
                   aerator_mode=cfg.get("aerator_mode", "continuous"), night_hours=cfg.get("night_hours"), band=band,
                   aerator_on=state.get("aerator_on", True), protein_fraction=scenario["feeding"].get("feed_protein_fraction"),
                   models=models, fish_o2_kg_day=(fish or {}).get("kg_day"))
+    cut = _power_cut_windows(scenario, sizing, models)
+    if cut:
+        common["cuts"] = cut["windows"]
     mid = simulate_do_day(do_start, case="mid", **common)
     high = simulate_do_day(float(state.get("do_mg_L_high", do_start)), case="high", **common)
+    if cut:
+        cut.update(_power_cut_tanks(scenario, cut, mid, models))
+        mid["do_min_mg_L"] = min(mid["do_min_mg_L"], cut["worst_tank"]["lowest_do_mg_L"])
     state.update({"do_mg_L": mid["do_end_mg_L"], "do_mg_L_high": high["do_end_mg_L"], "aerator_on": mid["aerator_on_at_end"]})
     water["dissolved_oxygen_mg_L"] = mid["do_mean_mg_L"]
     water["dissolved_oxygen_min_mg_L"] = mid["do_min_mg_L"]
@@ -339,6 +397,7 @@ def step_day(scenario: dict, feed_kg_day: float, models: dict | None = None, cat
         if fish else {"basis": "per kg feed (no size table for this species)"},
         "meal_peak_check": _meal_peak_check(fish, scenario, mid, sizing, models) if fish else None,
         "high_demand": {k: high[k] for k in ("do_min_mg_L", "do_mean_mg_L", "aerator_on_hours", "hours_below_mg_L")},
+        "power_cut": cut,
         "pump_kwh": round(pump_kwh, 3), "aerator_kwh": round(aer_kwh, 3), "motor_kwh": round(pump_kwh + aer_kwh, 3),
         "not_included": models["motor"]["hourly_do_balance"]["not_included"],
     }

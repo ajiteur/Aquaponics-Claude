@@ -458,7 +458,7 @@
    "station": "motors",
    "phase": "operation",
    "title": "Power cut",
-   "signs": "Pump and aerator stop; DO falls; fish can die within hours.",
+   "signs": "Pump and aerator stop; DO falls. A full warm tank (500 g fish, 20 kg/m3, 28 C) reaches 3.5 mg/L in about 35-70 min and 0.8 mg/L in about 55-110 min (power cut model, scenario estimate; after a meal the shorter time).",
    "causes": "Mains failure.",
    "countermeasures": [
     {
@@ -471,13 +471,16 @@
     },
     {
      "term": "medium",
-     "text": "Install a DC or battery backup for the air pump, and test the battery.",
-     "basis": "PRB_0001; PRB_0003; PRB_0007"
+     "text": "Install a battery and inverter for one small air pump (one 100 Ah LiFePO4 battery runs a 175 W air pump about 6 h), add a phone alarm, and test the battery.",
+     "basis": "PRB_0001; PRB_0003; PRB_0007; PWR_0001; PWR_0005; power_cut_models.json backup_air_supply",
+     "action": {
+      "backup_power": "battery"
+     }
     },
     {
      "term": "long",
-     "text": "Add a generator, alarms and a fast response plan.",
-     "basis": "PRB_0006; PRB_0007"
+     "text": "Add a generator with an automatic transfer switch, or an oxygen cylinder with a solenoid that opens when the air stops, and a fast response plan.",
+     "basis": "PRB_0006; PRB_0007; PWR_0001; PWR_0005"
     }
    ],
    "game_rules": [

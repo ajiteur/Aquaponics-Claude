@@ -53,6 +53,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}td{padding:5px 4px;bord
 .prob.high{border-color:var(--high)}.prob.info{border-color:var(--in);background:light-dark(#eef3fb,#162030)}
 .prob ul{margin:6px 0 0;padding-left:18px;font-size:14px}.fix{margin-top:6px;font-size:14px}.fix .go{min-height:36px;padding:4px 12px;margin-left:4px}.prob li{margin-bottom:4px}
 .toast{display:grid;gap:8px}.toast:empty{display:none}
+.bar{height:10px;border-radius:99px;background:var(--rule);overflow:hidden;margin-top:6px}.bar span{display:block;height:100%;background:var(--water)}
 .toast .prob.new{animation:pop .35s ease-out}
 @keyframes pop{from{transform:translateY(20px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.toast .prob.new{animation:none}}
@@ -203,6 +204,7 @@ function stepDay() {
   for (const el of $("toast").querySelectorAll(".prob[data-rule]")) el.remove();
   for (const p of out.problems.filter(p => !dismissed.has(p.rule_id)).slice(0, 3)) toast(p, out.new_problems.includes(p.rule_id));
   if (out.harvest) toast({severity:"info", title:`Harvest day: ${num(out.harvest.harvested_mass_kg, 1)} kg cut (harvested mass, not saleable mass)`, countermeasures:[], value:null});
+  if (out.motors?.power_cut) startCut(out.motors.power_cut);
   if (out.fish_harvest) toast({severity:"info", title:`Fish harvest: tank ${out.fish_harvest.tanks.map(t => t.tank).join(", ")}, ${num(out.fish_harvest.harvested_kg, 1)} kg; restocked with fingerlings`, countermeasures:[], value:null});
   renderPanel();
 }
@@ -257,6 +259,37 @@ function motorsHtml() {
     svg = `<div class="mute">DO by hour today (mg/L, 0 to ${num(hi, 1)}); dashed line: fish minimum 5.0</div><svg class="spark" viewBox="0 0 ${Wd} ${Hd}" preserveAspectRatio="none"><line x1="0" x2="${Wd}" y1="${y(5)}" y2="${y(5)}" stroke="var(--warn, #c0392b)" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/><polyline points="${hd.map((v, i) => `${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="var(--water)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`;
   }
   return `${svg}<p class="mute">${row("Pump", z.pump.part)}, for ${num(z.pump.required_flow_lph, 0)} L/h (tank turnover ${num(z.pump.turnover_time_h, 1)} h). ${row("Aerator", z.aerator.part)}, for a peak ${num(z.aerator.design_o2_kg_h * 1000, 1)} g O2/h. Rated watts, not measured; pump flow not derated for head.</p>`;
+}
+/* ---------- power cut countdown (src/power_cut.py, candidate, Batch 050) ---------- */
+const FLAG = {fish_operating_floor:["5.0 mg/L","fish operating floor"], fish_chronic_growth_limit:["3.5 mg/L","growth limit"], biofilter_minimum:["2.0 mg/L","biofilter minimum"], fish_short_survival:["0.8 mg/L","fish survive minutes"]};
+let cutTimer = null;
+function hhmm(h) { const m = Math.round(((h % 24) + 24) % 24 * 60); return `${String(Math.floor(m / 60) % 24).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; }
+function startCut(c) {
+  clearInterval(cutTimer);
+  const w = c.worst_tank || {}, end = c.hours_without_air * 60, el = document.createElement("div");
+  el.className = "prob high new"; el.id = "cutBox";
+  $("toast").prepend(el);
+  const draw = t => {
+    const doNow = Math.max(0, (w.do_start_mg_L ?? 0) - (w.drop_mg_l_h ?? 0) * t / 60);
+    const next = Object.entries(w.minutes_to || {}).find(([, m]) => m > t);
+    el.innerHTML = `<b>Power cut at ${hhmm(c.start_hour)} for ${num(c.hours, 0)} h</b>
+      <div class="mute">Backup: ${esc(c.backup)} · air on backup ${num(c.backup_hours, 1)} h · air off ${num(c.hours_without_air, 1)} h</div>
+      ${end > 0 ? `<div>Tank ${esc(w.tank)} (${num(w.weight_g, 0)} g, ${num(w.density_kg_m3, 1)} kg/m³): ${num(t, 0)} of ${num(end, 0)} min without air, DO <b>${num(doNow, 1)}</b> mg/L.
+      ${next ? `Next limit ${esc(FLAG[next[0]]?.[0])} (${esc(FLAG[next[0]]?.[1])}) in <b>${num(next[1] - t, 0)} min</b>.` : "No limit left: DO is at the lowest flag."}</div>
+      <div class="bar"><span style="width:${Math.min(100, doNow / Math.max(w.do_start_mg_L || 1, 1) * 100).toFixed(1)}%"></span></div>` : `<div>The backup kept the air on for the whole cut.</div>`}
+      <div class="mute">Night case, fish at rest; after a meal the times are about half. Scenario estimate, not validated. Not fish safety.</div>`;
+  };
+  if (end <= 0 || matchMedia("(prefers-reduced-motion: reduce)").matches) { draw(end); return; }
+  let t = 0; draw(0);
+  cutTimer = setInterval(() => { t = Math.min(end, t + 5); draw(t); if (t >= end) clearInterval(cutTimer); }, 100);
+}
+function cutHtml() {
+  const c = day?.motors?.power_cut, b = c?.backup_plan, w = c?.worst_tank;
+  if (!c) return `<p class="mute">Set "Power cut tonight" to test a cut. The countdown shows how long the fish have.</p>`;
+  const rows = Object.keys(FLAG).map(k => `<tr><td>${esc(FLAG[k][0])} (${esc(FLAG[k][1])})</td><td class="n">${num(w?.minutes_to?.[k], 0)} min</td><td class="n">${num(w?.minutes_to_after_meal?.[k], 0)} min</td></tr>`).join("");
+  const opts = (b?.options || []).map(o => `${esc(o.option_id)}: ${o.inverter_fits_load === false ? "too small for the load" : o.hours_per_battery ? `${num(o.hours_per_battery, 1)} h per battery${o.upper_bound ? " (upper bound)" : ""}` : esc(o.hours || "bridge only")}`).join(" · ");
+  return `<h3>Last power cut, tank ${esc(w?.tank)}</h3><table><tr><td>Air off until DO reaches</td><td class="n">at rest</td><td class="n">after a meal</td></tr>${rows}</table>
+    <p class="mute">Lowest DO in that tank: ${num(w?.lowest_do_mg_L, 2)} mg/L. ${b ? `Backup load: ${b.backup_units} × ${esc(b.aerator_part)} (${num(b.backup_load_w, 0)} W) for at least ${num(b.min_air_rated_w, 0)} W to hold ${num(b.hold_do_mg_L, 1)} mg/L. ${opts}.${b.at_min_air ? ` ${esc(b.at_min_air.note)}` : ""}` : ""}</p>`;
 }
 function actionsHtml(id) {
   const set = day?.settings || {};
@@ -323,7 +356,7 @@ function renderPanel() {
     ${tab === "shed" && r ? `<p class="mute">Build card: ${num(r.cost_per_kg_plant.mid, 0)} ${esc(r.currency_code)}/kg plant (mid), ${esc(r.score_label)}. Daily cost above is the scenario fixture (placeholder), not the build card.</p>
       <h3>Harvests</h3><p class="mute">${hist.filter(h => h.harvest).map(h => `Day ${h.harvest.day}: ${num(h.harvest.harvested_mass_kg, 1)} kg`).join(" · ") || "None yet."}</p>
       <h3>Fish harvests</h3><p class="mute">${hist.filter(h => h.fish_harvest).map(h => `Day ${h.fish_harvest.day}: ${num(h.fish_harvest.harvested_kg, 1)} kg`).join(" · ") || "None yet."}</p>` : ""}
-    ${tab === "motors" ? motorsHtml() : ""}
+    ${tab === "motors" ? motorsHtml() + cutHtml() : ""}
     ${actionsHtml(tab)}
     ${guideHtml(tab)}`;
 }

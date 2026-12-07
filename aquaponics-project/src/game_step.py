@@ -23,6 +23,7 @@ from typing import Any
 import farm_day_snapshot as fds
 import nitrogen_balance
 import nursery
+import power_cut  # noqa: F401  motor_control loads it on a power-cut night; imported here so the game pack ships it
 import simulate_day
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -207,6 +208,12 @@ def apply_actions(scenario: dict, actions: dict | None) -> None:
             scenario["operations_policy"]["base_dosing_enabled"] = bool(value)
         elif key in ("pump_mode", "aerator_mode") and "motor_control" in scenario:
             scenario["motor_control"][key] = str(value)
+        elif key == "power_cut" and "motor_control" in scenario:
+            # Tonight only: play_day clears it after the day (src/power_cut.py, candidate, Batch 050).
+            cut = scenario["motor_control"].setdefault("power_cut", {})
+            cut["hours"] = float(value)
+        elif key == "backup_power" and "motor_control" in scenario:
+            scenario["game"]["backup_power"] = str(value)
         else:
             raise ValueError(f"unknown action: {key}")
     feeding = scenario["feeding"]
@@ -223,7 +230,12 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
     """Advance one day in place. Returns the snapshot, the active problems and what is new today."""
     config = config or load_config()
     apply_actions(scenario, actions)
+    cut = (scenario.get("motor_control") or {}).get("power_cut")
+    if cut:
+        cut["backup"] = scenario["game"].get("backup_power", "none")
     simulate_day.step_day(scenario)
+    if cut:
+        scenario["motor_control"].pop("power_cut")
     snapshot = fds.build_snapshot(scenario)
     problems = prioritise(check_problems(scenario, snapshot, config), config)
     before = set(scenario["game"]["active_problems"])
@@ -247,5 +259,6 @@ def play_day(scenario: dict, actions: dict | None = None, config: dict | None = 
         "motors": copy.deepcopy((scenario.get("derived") or {}).get("motors")),
         "settings": {"feed": scenario["game"]["feed"],
                      "base_dosing": scenario["operations_policy"].get("base_dosing_enabled"),
-                     **{k: (scenario.get("motor_control") or {}).get(k) for k in ("pump_mode", "aerator_mode")}},
+                     **{k: (scenario.get("motor_control") or {}).get(k) for k in ("pump_mode", "aerator_mode")},
+                     "power_cut": 0, "backup_power": scenario["game"].get("backup_power", "none")},
     }

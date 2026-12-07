@@ -1,0 +1,90 @@
+{
+  "version": "power_cut_models_v0",
+  "status": "candidate",
+  "description": "Power cut model (candidate, Approval Batch 050): minutes from the start of a power cut until dissolved oxygen in a fish tank falls to each DO flag, by fish size, density and water temperature, and the backup that keeps the air running. Used by src/power_cut.py, the motor hook (scenario motor_control.power_cut) and the farm game. Every value points to a truth, a catalog part or a model choice. Scenario estimate, not validated. Not fish safety, not aeration adequacy.",
+  "source_basis": "Fish O2 by size and temperature: FST_0009 table (approved for scenario use, Batch 036/046). Meal peak ratio: FST_0016 (Batch 046). DO flags: motor_control_models.json do_flags_mg_L (OWQ_0001, OWQ_0007). Calibration check: PWR_0001 (SRAC 452). Backup parts: data/catalog/candidates_batch_002_v0.jsonl (Batch 002).",
+  "records": [
+    {
+      "model_id": "time_to_do_limit",
+      "name": "Minutes to each DO flag in a power cut",
+      "kind": "equation",
+      "status": "candidate_pending_user_review",
+      "approval_status": "pending_batch_050",
+      "equation_text": "With the pump and the aerator off, each fish tank stands alone. DO falls at a constant rate: drop (mg/L/h) = fish O2 use (mg/kg/h) x density (kg/m3) / 1000. Minutes to a flag = (DO at the start - flag) / drop x 60. DO at the start is capped at saturation. Fish O2 use = FST_0009 table at the fish size and water temperature, times the case factor.",
+      "inputs": {
+        "cases": {
+          "rest": {"factor": 1.0, "basis": "FST_0009 table rate (feeding state not stated; it is within 7 percent of fed fish in FST_0017, so it is a daily mean of fed fish). Used for a night cut. Fasted fish use about half (FST_0016, FST_0017), so a cut many hours after the last meal can last longer: not modelled."},
+          "after_meal": {"factor_source": "motor_control_models.json fish_o2_by_size meal_peak_check, 1 meal a day (max / mean)", "fact_ids": ["FST_0016"], "basis": "Fish O2 use at the meal peak, 30-50 min after a meal. Also stands in for stressed fish (PWR_0002 gives no factor)."}
+        },
+        "flags_source": "motor_control_models.json motor_on_off_rules do_flags_mg_L (5.0 operating floor, 3.5 chronic growth limit, 2.0 biofilter minimum, 0.8 fish survive under 10 minutes)",
+        "start_do_choices": {
+          "saturation": "DO at saturation for the water temperature and site pressure (best case)",
+          "do_band_low": "the DO control switch-on value, 5.0 mg/L (motor_on_off_rules do_band): a farm on DO control starts the cut here",
+          "current": "the scenario's DO today"
+        },
+        "outage_hours_sweep": {"values": [1, 2, 4, 8], "basis": "model choice: power-cut length is an input; power-cut frequency stays deferred (Decisions Log 2026-12-02)"}
+      },
+      "calibration_check": {
+        "fact_ids": ["PWR_0001"],
+        "text": "SRAC 452 worked example: 0.5 lb fish at 0.25 lb/gal (about 227 g at 30 kg/m3), 84 F (28.9 C), from saturation, reach 3 mg/L in 16 minutes; 1 lb fish at 1 lb/gal (about 454 g at 120 kg/m3) in under 6 minutes. The test tests/test_power_cut.py compares the model with both."
+      },
+      "not_included": [
+        "Surface re-aeration of still water (no source read; leaving it out makes the times shorter).",
+        "Biofilm and sludge O2 use in the fish tank (not separated in the sources; leaving it out makes the times longer).",
+        "Lower fish O2 use below the critical DO (FMORT_0013, PWR_0003): the time to 0.8 mg/L is a lower bound.",
+        "Carp: no O2 table by size (FST_0013, Batch 036 B4), so no minutes are given for carp."
+      ],
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Reuses the approved FST_0009 table (low confidence) and the FST_0016 meal ratio; the constant-rate drop is a model choice.",
+        "confidence": "low",
+        "confidence_reason": "One respirometry table. The after_meal case agrees with the SRAC 452 worked example within about 20 percent; the rest case gives about twice the SRAC time.",
+        "corroboration": {"status": "corroborated", "source_ids": ["srac_452", "bergheim_2022_fishfarmingexpert_ras_oxygen"]}
+      }
+    },
+    {
+      "model_id": "backup_air_supply",
+      "name": "Backup for the aerator in a power cut",
+      "kind": "sizing_rule",
+      "status": "candidate_pending_user_review",
+      "approval_status": "pending_batch_050",
+      "equation_text": "Only the aerator runs on backup (the pump stays off). Battery hours = battery Wh x inverter efficiency / (aerator rated W + inverter no-load W). Batteries needed for H hours = ceil(H x (aerator W + no-load W) / (battery Wh x efficiency)). A battery option works only if the inverter's continuous W covers the aerator's rated W. A generator covers any length while it has fuel. Minimum air = fish O2 use at rest / transfer per rated kW at the hold DO (src/motor_control.py transfer model, mid case): context for a smaller backup air pump.",
+      "inputs": {
+        "hold_do_mg_L": {"value": 3.5, "basis": "motor do_flags fish_chronic_growth_limit (OWQ_0001): a backup that holds DO here keeps the fish above the growth limit"},
+        "options": [
+          {"option_id": "nl_battery_inverter", "region": "netherlands", "kind": "battery_inverter", "currency_code": "EUR",
+           "battery_component_ids": ["nl_backup_lifepo4_12v8_100ah_landport", "nl_backup_lifepo4_12v8_100ah_wattuneed", "nl_backup_lifepo4_12v8_100ah_voltium", "nl_backup_lifepo4_12v8_100ah_victron_ng"],
+           "battery_wh": 1280, "battery_wh_basis": "12.8 V x 100 Ah, listing (candidates_batch_002)",
+           "inverter_component_id": "nl_backup_inverter_victron_phoenix_12_800", "inverter_continuous_w": 650,
+           "inverter_continuous_w_basis": "seller 650 W at 25 C conflicts with datasheet 800 W at 25 C / 650 W at 40 C: the lower value is used",
+           "inverter_efficiency": 0.9, "inverter_no_load_w": 8, "inverter_basis": "Victron datasheet extract: 90 % efficiency, 8 W no-load (equipment P1 research, Netherlands, 2026-11-25)",
+           "usable_fraction_note": "Full nameplate Wh is used; the Wattuneed listing gives cycle life at 100 % depth of discharge."},
+          {"option_id": "nl_ups", "region": "netherlands", "kind": "ups", "currency_code": "EUR", "component_id": "nl_backup_ups_apc_srv1ki_e",
+           "continuous_w": 900, "runtime_note": "about 3 minutes at 900 W; runtime at lower load not stated: a bridge to a generator, not a backup on its own"},
+          {"option_id": "nl_generator", "region": "netherlands", "kind": "generator", "currency_code": "EUR",
+           "component_ids": ["backup_generator_zipper_2800w_nl", "backup_generator_eurom_2600w_nl"], "continuous_w": 2600,
+           "note": "Covers any length with fuel. Needs a person or an automatic transfer switch to start (PWR_0001). Fuel not costed."},
+          {"option_id": "in_battery_inverter", "region": "india", "kind": "battery_inverter", "currency_code": "INR",
+           "combo_component_ids": ["inverter_luminous_zelio1100_rc18000", "inverter_luminous_icon1100_lm18075"],
+           "battery_wh": 1800, "battery_wh_basis": "12 V x 150 Ah tubular battery, nameplate (listing)",
+           "inverter_continuous_w": 756, "inverter_continuous_w_basis": "Zelio+ 1100 listing (756 W); the Icon 1100 is 900 VA, W not stated",
+           "inverter_efficiency": null, "inverter_no_load_w": null,
+           "usable_fraction_note": "Inverter efficiency and usable depth of the lead-acid battery are not sourced: hours use full nameplate Wh and are an upper bound."},
+          {"option_id": "in_generator", "region": "india", "kind": "generator", "currency_code": "INR", "component_ids": ["genset_kirloskar_5kva_1ph"],
+           "continuous_w": null, "note": "5 kVA diesel genset, one B2B listing outside the four states (low confidence). Fuel not costed."}
+        ],
+        "cheap_measures": {
+          "fact_ids": ["PWR_0005", "PWR_0001", "PRB_0001", "PRB_0006"],
+          "text": "Phone alarm (USD 100-500, 2010), emergency oxygen cylinder with a solenoid that opens when the air stops (about USD 250 plus USD 30 for the pressure switch, 2010), a combination AC/DC air pump, stop feeding, pour or splash water by hand. US 2010 prices are context only: no local price is read."
+        }
+      },
+      "review_metadata": {
+        "source_gate": "conditional",
+        "source_gate_reason": "Catalog parts are Tier 2-3 listings read 2026-11-25; the sizing rule is arithmetic.",
+        "confidence": "medium",
+        "confidence_reason": "Prices and capacities come from current listings; Indian battery hours are an upper bound (efficiency and usable depth not sourced).",
+        "corroboration": {"status": "single_source", "source_ids": ["retail_nl_hornbach_generators"]}
+      }
+    }
+  ]
+}
