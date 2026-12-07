@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-07: Keep the current tools until a trigger is met
+
+- **Keep the current stack** (GitHub repo, Python engine, Obsidian vault, Claude threads, artifacts). Asked by Ajit; trigger list written 2026-12-07. Reason: a new tool costs setup and learning time, so a review starts only when a trigger in [[Project/Tool Triggers|Tool Triggers]] is met. A met trigger starts a review, not a purchase.
+- **The Gatekeeper checks the triggers at each save point** with `python scripts/check_tool_triggers.py`. The thresholds are judgements by Ajit and Claude, not sourced values.
+- **The question persona is now called Glados.** Named by Ajit (2026-12-07). See [[Project/Glados Question Persona|Glados Question Persona]].
+
 ## 2026-12-07: Model the biofilter start-up weeks
 
 - **Model what happens before the biofilter is ready.** Asked by Ajit (project chat, 2026-12-06, "All 4 questions are worth starting"), question 15 of the [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]].

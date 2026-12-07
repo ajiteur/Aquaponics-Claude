@@ -17,6 +17,7 @@ Every line must hold on `main` before a save point is tagged.
 9. **Vault updated:** Status and Roadmap, Decisions Log, Simulation Findings Log, the [[Project/Feasibility Register|Feasibility Register]] and the [[Project/Simulation Progress Tracker|Simulation Progress Tracker]] reflect the merged work.
 10. **Logged and tagged:** an entry is added below, then an annotated tag `save-point-NNN` is pushed on the `main` commit.
 11. **Dashboard republished:** the [farm snapshot dashboard](https://claude.ai/artifact/9winETFYvRuTSquZjkkDxh) shows this save point. Follow the steps in "Republish the dashboard" below.
+12. **Tool triggers:** run `python scripts/check_tool_triggers.py` and answer its questions. Report met or near triggers to Ajit. See [[Project/Tool Triggers|Tool Triggers]].
 
 ## Republish the dashboard
 
