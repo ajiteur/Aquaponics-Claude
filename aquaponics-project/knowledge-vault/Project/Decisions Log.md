@@ -11,6 +11,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **A night power cut uses the rest case and the backup holds 3.5 mg/L** (Batch 050 C1, C2). Indian battery hours are nameplate, an upper bound (C3).
 - **Decided but not built yet:** wire the Batch 049 prices into cost per kg with the set-up and spares work (044 C3).
 
+## 2026-12-07: Spot and fix fish and plant diseases
+
+- **Answer persona question 9 with problem cards, not a model penalty.** Ajit chose option A on the plan (2026-12-07). Reason: no disease-loss rate for tank or aquaponic fish is sourced, so a penalty would be a guess.
+- **Do not repeat the nursery cards.** Damping-off, Pythium after transplant and seedling pests stay in the nursery area; the new cards cover grow-out and fish.
+- **Neem and pyrethrum are "not proven safe" in the guide** until UQ-026 is settled (proposed in [[Project/Approvals/Approval Batch 053|Approval Batch 053]] C1, waiting for Ajit). Bt on leaves and beneficial insects are the fixes all sources accept.
+- **Branch on PR #142's head**, because PR #142 owns the problem guide and the vault records. Batch number 053 from the coordinator's list (051 biofilter, 052 labour).
+
 ## 2026-12-06: Find fish survival time in a power cut
 
 - **Answer persona question 1: minutes to low DO in a power cut, backup size and cost, and a game power-cut timer.** Ajit chose option C on the plan card (2026-12-06). Ajit had picked the question from the persona review ("All 4 questions are worth starting").

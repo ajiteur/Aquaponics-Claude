@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (66)
+## Truths (68)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -54,6 +54,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
+- [[Truths/Plants and Light/DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and|DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and]] (provisional)
+- [[Truths/Plants and Light/DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,|DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,]] (provisional)
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
 - [[Truths/Plants and Light/LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)|LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)]] (accepted, approved)

@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (34)
+## Truths (37)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -31,6 +31,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CARP_0004 In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20%|CARP_0004 In the same carp RAS, losses were 40% in phase 1 (larvae to fry), 20%]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/CARP_0005 In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay|CARP_0005 In a low-tech carp aquaponic system (500 L fish tanks, expanded-clay]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/CARP_0006 Common carp reach 0.6-1.0 kg in one season in subtropical and|CARP_0006 Common carp reach 0.6-1.0 kg in one season in subtropical and]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/DIS_0008 WOAH Manual of Diagnostic Tests for Aquatic Animals, chapter 2.3.6,|DIS_0008 WOAH Manual of Diagnostic Tests for Aquatic Animals, chapter 2.3.6,]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0009 CFSPH (Spickler, 2007), Spring viremia of carp (SVC) clinical signs|DIS_0009 CFSPH (Spickler, 2007), Spring viremia of carp (SVC) clinical signs]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0010 Sahoo et al. (2013), Indian Journal of Fisheries 60(2), 'Estimation|DIS_0010 Sahoo et al. (2013), Indian Journal of Fisheries 60(2), 'Estimation]] (provisional)
 - [[Truths/Fish Growth and Feed/FEED_0008 An FAO feeding-tables appendix gives an 'Experimental Feeding Guide|FEED_0008 An FAO feeding-tables appendix gives an 'Experimental Feeding Guide]] (provisional)
 - [[Truths/Fish Growth and Feed/FEED_0009 FAO AFFRIS common carp profile 'Common carp is active in feeding when|FEED_0009 FAO AFFRIS common carp profile 'Common carp is active in feeding when]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a|FEED_0010 Cordeli et al. (2021) fed common carp juveniles (10.9 g start) in a]] (provisional)

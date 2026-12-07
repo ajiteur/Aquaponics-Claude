@@ -18,6 +18,7 @@ tags:
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/water-temperature-limits
+  - concept/fish-diseases
   - species/tilapia
 ---
 
@@ -56,4 +57,5 @@ tags:
 - [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 - [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]]
+- [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]]
 - [[Species/Tilapia|Tilapia]]

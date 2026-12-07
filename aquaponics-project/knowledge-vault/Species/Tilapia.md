@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (136)
+## Truths (139)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -50,6 +50,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),|DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,|DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,]] (provisional)
 - [[Truths/Fish Growth and Feed/FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';|FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained|FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (accepted, approved)
@@ -158,6 +160,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Truths/Plants and Light/CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body|CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body]] (provisional)
+- [[Truths/Plants and Light/DIS_0017 Rašković et al. (2022), Frontiers in Marine Science 91055560,|DIS_0017 Rašković et al. (2022), Frontiers in Marine Science 91055560,]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 

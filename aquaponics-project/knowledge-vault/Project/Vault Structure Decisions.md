@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-07: Fish Diseases and Parasites, and Plant Pests and Diseases concepts
+
+**What was done:** two new concepts in `src/truth_tags.py`: `fish-diseases` (Fish Diseases and Parasites, home topic Fish Growth and Feed) and `plant-pests-diseases` (Plant Pests and Diseases, home topic Plants and Light). Truths DIS_0001-0018 in `data/knowledge/atomic_facts/disease_facts.json`; no fact-id prefix rule, because DIS truths are fish or plant and each truth's first topic picks its folder. The concepts were also added to older truths that answer the same question (OWQ_0038, OWQ_0042, OWQ_0046, OWQ_0055, NPRB_0001-0003, NCD_0008). Hand-written [[Learnings/Fish and Plant Diseases|Fish and Plant Diseases]].
+
+**Why:** the trigger from the Fish Survival entry (three or more disease truths) is met: ten fish and eight plant truths, each side answering one question ("how do I spot it and what is a fish-safe fix").
+
+**Alternatives rejected:** one shared "diseases" concept (fish and plant questions have different fixes and home topics); folding fish disease into Fish Survival and Deaths (that concept is about death rates, and no disease rate is sourced); a prefix rule for DIS (it would put plant truths in the fish folder).
+
+**Mistakes made:** none found. FFP_0009 (quarantine) was not re-tagged, because its file does not round-trip through `json.dumps` and a hand edit was not worth a full-file diff.
+
+**Future suggestions:** tag FFP_0009 with `fish-diseases` when that file is next edited. Trigger: the next fish farm practice pass. If a disease-loss rate is sourced, link it from Fish Survival and Deaths too.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`.
+
 ## 2026-12-04: Seedling Nursery concept and a hand-written guide
 
 **What was done:** new concept `seedling-nursery` (Seedling Nursery and Transplant Readiness, home topic Plants and Light) and fact-id prefix `NUR` → Plants and Light, in `src/truth_tags.py`. Truths NUR_0001-0009 in `data/knowledge/atomic_facts/nursery_facts.json`. Hand-written [[Project/Seedling Nursery Guide|Seedling Nursery Guide]] with the days and the checks as a procedure.

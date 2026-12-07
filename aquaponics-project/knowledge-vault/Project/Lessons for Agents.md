@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-07: Use only real source ids in corroboration lists
+
+- **What happened:** the first draft of the disease truths listed made-up corroboration ids such as `owq_0038_sources` and `fao_tilapia_fact_sheet`. They were replaced with the real ids (`rodkhum_2011_thai_j_vet_med_41`, `fao_nile_tilapia_fact_sheet_rakocy`) before the commit.
+- **Why:** the ids were typed from memory of the truth, not read from the truth's `source_metadata.source_id`.
+- **Fix:** when an existing truth corroborates a new truth, copy that truth's `source_id` from canon. Look it up first (`grep -rn '"fact_id": "OWQ_0038"' -A30 data/knowledge/atomic_facts`).
+- **Check:** every id in `review_metadata.corroboration.source_ids` is the `source_id` of a truth in canon, or of a source named in the research report.
+
 ## 2026-12-06: Search the candidate catalog files for parts, not only components_v0.json
 
 - **What happened:** the power cut thread first found only four backup parts in `data/catalog/components_v0.json`, with no battery. The priced LiFePO4 batteries, the Victron inverter and the Luminous combos were in `data/catalog/candidates_batch_002_v0.jsonl`.
