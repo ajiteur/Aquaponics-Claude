@@ -57,6 +57,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 047|Approval Batch 047]]: approved as recommended by Ajit on 2026-12-06, common carp feeding: production against feed-efficient ration, meals, DO rule, pellet size (FEED_0013-0021); ticket UQ-025
 - [[Project/Approvals/Approval Batch 048|Approval Batch 048]]: waiting for Ajit, FAO TP 589 checked in the FAO PDF: feeding, problem and pest candidates, OPG cross-checks, new tilapia feeding truths (FEED_0022-0025)
 - [[Project/Approvals/Approval Batch 049|Approval Batch 049]]: waiting for Ajit, raft beds: size, raft material, weight over time, cleaning, seven problem cards (RAFT_0001-0011)
+- [[Project/Approvals/Approval Batch 051|Approval Batch 051]]: waits for Ajit, biofilter start-up weeks: cycling times, seeding, fish-in stocking, nitrite peak (BFS_0001-0014, model `biofilter_startup_v0`)
 
 ## Related Notes
 

@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (135)
+## Truths (137)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -121,6 +121,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
+- [[Truths/Nitrogen Cycle/BFS_0004 Colorado Aquaponics (J.D. Sawyer slides 'Aquaponics Growing Fish and|BFS_0004 Colorado Aquaponics (J.D. Sawyer slides 'Aquaponics Growing Fish and]] (provisional)
+- [[Truths/Nitrogen Cycle/BFS_0010 Grower guide quoting FAO TP 589, cycling with fish 'no more than|BFS_0010 Grower guide quoting FAO TP 589, cycling with fish 'no more than]] (provisional)
 - [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour]] (accepted, approved)
 - [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/FMORT_0008 Boyd (2013) lists a 96-hour LC50 of 2.88 mg per L NH3-N for tilapia|FMORT_0008 Boyd (2013) lists a 96-hour LC50 of 2.88 mg per L NH3-N for tilapia]] (provisional)

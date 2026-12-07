@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-07: Model the biofilter start-up weeks
+
+- **Model what happens before the biofilter is ready.** Asked by Ajit (project chat, 2026-12-06, "All 4 questions are worth starting"), question 15 of the [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]].
+- **Plan B approved by Ajit** (thread, 2026-12-07, "Execute plan B as recommended"): research plus a start-up model with a nitrite pool and a run over start methods, one PR. The farm game start-up waits for a later PR.
+- **The daily engine does not change.** The start-up is a separate run; `biofilter_maturity` stays 1.0. Model choices wait in [[Project/Approvals/Approval Batch 051|Approval Batch 051]].
+
 ## 2026-12-06: Check the FAO TP 589 truths in the FAO PDF
 
 - **Read FAO TP 589 and firm up or correct the FEED, PRB and OPG candidates.** Approved by Ajit (project chat, 2026-12-06, "Do all 3").
