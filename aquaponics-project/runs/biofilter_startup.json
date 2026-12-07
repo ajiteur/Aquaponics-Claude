@@ -1,0 +1,23 @@
+{
+  "label": "Biofilter start-up: the first 12 weeks of a new starter unit for five start methods, with and without the test-and-act rule, at three water temperatures and three bacteria growth cases",
+  "_how_to_edit": "The unit is the farm game starter unit (Batch 041 C1, C3, C4): 4,700 L fish tank in 4 staggered tanks, fed by the feeding plan, 11.25 m2 basil raft. The 2,700 L added to the fish tank is added to the system water. Water temperatures are inputs, not places: 28 C is the scenario (tilapia optimum both test markets hold), 24 and 20 C show an unheated or cool start. pH cases are inputs too. Methods: fishless, seeded, fish_in_fingerlings (all 4 tanks of 50 g fish on day 1), fish_in_stagger (one tank of fingerlings now, the next one each stagger interval), fish_in_light (1 kg/m3 first, the rest when the signs say ready). Rules: data/knowledge/models/biofilter_startup_models.json.",
+  "biofilter_startup": {
+    "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json",
+    "scenario_overrides": {"system.fish_tank_volume_l": 4700, "system.water_volume_l": 8700},
+    "tanks": 4,
+    "days": 84,
+    "methods": [
+      {"id": "fishless", "kind": "fishless"},
+      {"id": "seeded", "kind": "fishless", "seeded": true},
+      {"id": "fish_in_fingerlings", "kind": "fish_in_fingerlings"},
+      {"id": "fish_in_fingerlings_test_and_act", "kind": "fish_in_fingerlings", "test_and_act": true},
+      {"id": "fish_in_stagger", "kind": "fish_in_stagger"},
+      {"id": "fish_in_light", "kind": "fish_in_light"},
+      {"id": "fish_in_light_test_and_act", "kind": "fish_in_light", "test_and_act": true}
+    ],
+    "water_temp_cases_c": [28, 24, 20],
+    "ph_cases": [6.9, 7.6],
+    "_ph_cases": "6.9 is the scenario pH. 7.6 is inside the 7.2-7.8 band the FAO quotes for Nitrosomonas (BFS_0010) and the SRAC 4502 start-up advice of pH 6.8-7.2 is below it; at higher pH more of the TAN is free ammonia.",
+    "rate_cases": ["fast", "mid", "slow"]
+  }
+}

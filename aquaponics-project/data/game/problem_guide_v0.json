@@ -16,6 +16,9 @@
  "pending_049": {
   "scope": "Seven raft bed cards (area raft_beds, station beds) are candidates for Approval Batch 049; not yet approved."
  },
+ "pending_051": {
+  "scope": "Four biofilter start-up cards (area biofilter_startup, station fish_tank) are candidates for Approval Batch 051; not yet approved. Numbers in them come from runs/biofilter_startup.json (scenario estimate, not validated)."
+ },
  "_how_to_edit": "Game content, not canon. 'basis' names truth ids in data/knowledge/atomic_facts or a model file. 'action' (optional) is a game action the player can apply. 'game_rules' names problem cards in data/game/farm_game_v0.json that fire on the same issue.",
  "terms": {
   "short": "today, within hours (0-24 h)",
@@ -27,7 +30,8 @@
   "fish_feeding": "Fish stages and feeding",
   "pumps_aeration": "Pumps and aerators",
   "nursery": "Seedling nursery",
-  "raft_beds": "Raft beds"
+  "raft_beds": "Raft beds",
+  "biofilter_startup": "Biofilter start-up"
  },
  "problems": [
   {
@@ -52,14 +56,126 @@
     },
     {
      "term": "long",
-     "text": "Next build: cycle the unit first, then stock (or stock fewer fish).",
-     "basis": "PRB_0004"
+     "text": "Next build: cycle the unit first, then stock (or stock fewer fish: at most about 1 kg/m3, or one tank of the staggered plan).",
+     "basis": "PRB_0004; BFS_0010; biofilter_startup_models.json"
     }
    ],
    "game_rules": [
     "nh3_warning",
     "nh3_critical"
    ]
+  },
+  {
+   "gaps": [],
+   "problem_id": "nitrite_spike_new_unit",
+   "area": "biofilter_startup",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Nitrite spike in the first weeks with fish in",
+   "signs": "Nitrite above 1 mg/L in weeks 2-4, after ammonia has started to fall; fish gasp or stop eating.",
+   "causes": "The nitrite bacteria grow only after the ammonia bacteria make nitrite, so they lag 1-2 weeks. The model gives 7-37 mg/L nitrite at 28 C for fish-in starts without action (plants not counted).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Test ammonia and nitrite. If nitrite is above 1 mg/L: skip the day's meals and change water until nitrite is 1 mg/L. Add salt to keep chloride 6-10 times the nitrite-N.",
+     "basis": "BFS_0010; OPG_0004; OWQ_0027; biofilter_startup_models.json"
+    },
+    {
+     "term": "medium",
+     "text": "Test daily for the first 15 days, then every 3-5 days until nitrate rises and ammonia and nitrite are near zero.",
+     "basis": "BFS_0006; PRB_0004"
+    },
+    {
+     "term": "long",
+     "text": "Next build: cycle without fish first, or seed the filter with media from a working unit.",
+     "basis": "BFS_0002; BFS_0005; BFS_0010"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "cycling_slow_cool_water",
+   "area": "biofilter_startup",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Cycling takes much longer than 4-6 weeks",
+   "signs": "No nitrate after 4 weeks; ammonia or nitrite stays up.",
+   "causes": "Cool water, low pH or low alkalinity slows the bacteria. The model gives about 4 weeks at 28 C, 6 weeks at 24 C and 10 weeks at 20 C (mid case).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Check pH and alkalinity. Keep pH near 7 and raise alkalinity to about 150 mg/L with sodium bicarbonate.",
+     "basis": "BFS_0002; BFS_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Warm the water toward 25-30 C, but not more than 2-3 C above the fish culture temperature. Add media from a working unit.",
+     "basis": "BFS_0002; BFS_0005; BFS_0012"
+    },
+    {
+     "term": "long",
+     "text": "Start a new unit in the warm season or with a heater. Order fingerlings for the date the unit will be ready at your water temperature.",
+     "basis": "BFS_0001; BFS_0007; biofilter_startup_models.json"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "fishless_cycle_overdosed",
+   "area": "biofilter_startup",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "Fishless cycle stalls after too much ammonia",
+   "signs": "Ammonia above 4 mg/L, or nitrite stays high for weeks while ammonia is dosed.",
+   "causes": "High ammonia can crash the bacteria, and free ammonia above about 0.1 mg N/L slows the nitrite bacteria.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Stop dosing ammonia above 4 mg/L. Change part of the water if nitrite is off the test chart.",
+     "basis": "BFS_0006; BFS_0010"
+    },
+    {
+     "term": "medium",
+     "text": "Dose only to 1-3 mg/L TAN and dose again when it falls. Keep pH near 7, so less of the TAN is free ammonia.",
+     "basis": "BFS_0002; BFS_0010; BFS_0011"
+    },
+    {
+     "term": "long",
+     "text": "Seed the filter with media from a working unit. Bottled bacteria gave mixed results in tests.",
+     "basis": "BFS_0005; BFS_0012; BFS_0013; BFS_0014"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "big_stock_added_at_once",
+   "area": "biofilter_startup",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Many fish added at once to a running unit",
+   "signs": "Ammonia and nitrite rise again for a few days after a large stocking.",
+   "causes": "The bacteria grow only to the load they are fed. A large new load outruns them until they grow (a few days in warm water, longer in cool water).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Feed the new fish lightly for the first days and test ammonia and nitrite daily.",
+     "basis": "BFS_0004; BFS_0006"
+    },
+    {
+     "term": "medium",
+     "text": "Add fish in steps: one tank at a time, as in the staggered tank plan.",
+     "basis": "BFS_0004; BFS_0012; FFP_0008"
+    },
+    {
+     "term": "long",
+     "text": "Keep the staggered stocking plan, so the load grows in steps all year.",
+     "basis": "FFP_0008; FST_0005"
+    }
+   ],
+   "game_rules": []
   },
   {
    "gaps": [],
