@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "operating_guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454_rakocy_masser_losordo"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/raft_bed_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - topic/oxygen-water-quality
   - concept/maintenance-materials
@@ -24,8 +24,6 @@ tags:
 # RAFT_0002
 
 > SRAC 454 on raft pests: 'If tilapia fry gain access to the hydroponic tanks, they consume plant roots and severely stunt plant growth' (a fine mesh screen at the water entry keeps them out); 'blooms of zooplankton, especially ostracods, will consume root hairs and fine roots, retarding plant growth'; 'Other pests are tadpoles and snails, which consume roots and nitrifying bacteria'; 'These problems can be surmounted by increasing water agitation to prevent root colonization by zooplankton', and red ear sunfish control snails. 'Suspended solids entering the hydroponic component may accumulate on plant roots and create anaerobic zones.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 049 A2: accept RAFT_0002
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

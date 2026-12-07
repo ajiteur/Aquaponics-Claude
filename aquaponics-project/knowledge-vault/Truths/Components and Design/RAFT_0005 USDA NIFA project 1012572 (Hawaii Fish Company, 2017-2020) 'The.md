@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "test_result"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "usda_nifa_1012572_rafts"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/raft_bed_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # RAFT_0005
 
 > USDA NIFA project 1012572 (Hawaii Fish Company, 2017-2020): 'The homemade rafts fabricated from expanded polystyrene (EPS) insulation boards' had 'the highest water absorption after a single simulated production cycle', 'increasing over 300% in weight and exhibiting a maximum loading rate of only 5.9 kg (13 lbs) before breaking'; 'Homemade extruded polystyrene (XPS) insulation board rafts had a much lower water absorption rate' and 'higher maximum load capacity' but 'due to the mandatory fire retardants, are not suitable for planned aquaponic raft manufacture'; 'Hot wire-cut EPS rafts exhibited decreasing water absorption with increasing density and thickness'; 'Molded EPS rafts of similar or higher density absorbed less water'; 'The linear low-density polyethylene (LLDPE) rafts absorbed no water but were heavier and more costly'; total coliforms and generic E. coli were on top and submerged raft surfaces before sanitation, and trials 'confirmed the effectiveness of a chlorine rinse and 48-hour desiccation for sanitation'; lettuce yield differed significantly with raft colour and with a mulch-covered raft.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 049 A5: accept RAFT_0005
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "design_reference"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "vt_spes_464_dwc"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/raft_bed_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/maintenance-materials
   - concept/planting-density
@@ -24,8 +24,6 @@ tags:
 # RAFT_0003
 
 > Virginia Tech SPES-464 (DWC): 'Commercially available rafts are made of heat-sealed polystyrene resins'; 'Raft size is usually 2' by 4' but can vary based on need'; 'Rafts can also be made by the grower from insulation boards purchased from a home improvement store'; 'as mature plants can cause a large raft to be heavy and awkward to move'; 'Usually lettuce rafts have plant spaces that are 8 inches apart'; 'Depth of the pond can vary between 4 to 12 inches'; ponds are built from about 2-inch nominal lumber and lined with polyethylene sheeting; insulation boards on the pond floor protect the liner from abrasive material; rockwool, foam and peat or coir plug media 'come as a cube that is sized to fit into NFT channels and floating rafts'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 049 A3: accept RAFT_0003
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "operating_guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "sfa_algae_biofilm_newsletter_2025"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/raft_bed_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - topic/oxygen-water-quality
   - concept/maintenance-materials
@@ -24,8 +24,6 @@ tags:
 # RAFT_0008
 
 > Singapore Food Agency best-practice note on algae and biofilm (April 2025): drain the system and clean and rinse all parts before sanitising; use calcium hypochlorite (65-70 %) at 25 ppm for 30-60 min monthly to quarterly for routine cleaning, 250 ppm for 1-2 h half-yearly for moderate biofilm and algae, 500 ppm for 6 h as needed for heavy contamination, and 75 ppm for 5-10 min for equipment and surfaces monthly or after use; 'Use chlorine test strips to confirm that free chlorine levels are below 1 ppm before moving to the next step', then refill, run the pump 10-15 min and repeat the rinse twice; adding chlorine to a nutrient solution with ammonia-based fertiliser can produce chloramines and chlorine gas; lettuce exposed to residual chlorine of 10 and 40 mg/L showed stunted growth and leaf damage, against 0.2 mg/L and the control.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 049 A8: accept RAFT_0008
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

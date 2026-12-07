@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Oxygen and Water Quality"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operating_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - concept/dissolved-oxygen-needs
@@ -24,8 +24,6 @@ tags:
 # PRB_0002
 
 > FAO TP 589: 'A clear sign for lack of oxygen is when fish are gasping for air at the surface. This behaviour, called piping, ... is an emergency situation that needs immediate attention' (p. 109). Table 8.4, fish piping at the water surface: oxygen is too low; make sure the electricity is on and the pump works, check the bell siphon and air pumps, cover the tanks to reduce temperature, and add supplemental aeration. 'Low DO levels, including accidental leaks, are the number one killer in aquaponic units' (p. 137). Fish not eating: possible causes are low DO, high ammonia or nitrite, pH too high or too low, or disease; test ammonia, pH, nitrite and nitrate, then find and fix the stressor. A pool of water under the system or a low water level means a leak: fix it at once, 'Use standpipe to prevent fish tank from losing water' and replenish water (p. 138).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 A4: accept PRB_0002 (read in the FAO PDF)
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 
