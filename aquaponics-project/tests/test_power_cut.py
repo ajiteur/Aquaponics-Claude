@@ -97,11 +97,13 @@ class PowerCutTests(unittest.TestCase):
         self.assertNotIn("do_critical", ids)
         self.assertGreater(out["motors"]["power_cut"]["worst_tank"]["lowest_do_mg_L"], 3.5)
 
-    def test_model_file_is_candidate(self):
+    def test_model_file_is_approved(self):
+        # Approval Batch 050 B1-B2 (Ajit, 2026-12-07): approved for scenario use.
         doc = json.loads(pc.MODEL_PATH.read_text(encoding="utf-8"))
-        self.assertEqual(doc["status"], "candidate")
+        self.assertEqual(doc["status"], "approved_for_scenario_use")
+        self.assertEqual(doc["approval"]["approved_by"], "Ajit")
         for r in doc["records"]:
-            self.assertEqual(r["approval_status"], "pending_batch_050")
+            self.assertEqual(r["approval_status"], "approved_batch_050")
 
 
 if __name__ == "__main__":
