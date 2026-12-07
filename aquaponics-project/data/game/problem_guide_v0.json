@@ -7,6 +7,7 @@
   "scope": "Approval Batch 039 B5: problem guide approved as game and guide content",
   "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
  },
+ "approval_053": "Pending: fish_health and plant_health cards are candidates in Approval Batch 053 (2026-12-07).",
  "approval_041": {
   "approved_by": "Ajit",
   "approved_date_local": "2026-12-05",
@@ -27,7 +28,9 @@
   "fish_feeding": "Fish stages and feeding",
   "pumps_aeration": "Pumps and aerators",
   "nursery": "Seedling nursery",
-  "raft_beds": "Raft beds"
+  "raft_beds": "Raft beds",
+  "fish_health": "Fish diseases and parasites",
+  "plant_health": "Plant pests and diseases"
  },
  "problems": [
   {
@@ -1211,6 +1214,361 @@
      "term": "medium",
      "text": "Sanitise rafts only in a separate wash area, never in the troughs or over the fish water.",
      "basis": "MNT_0013; RAFT_0008"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "virus_from_new_fingerlings",
+   "area": "fish_health",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "New fingerlings bring a virus (TiLV in tilapia, KHV in carp)",
+   "signs": "In the weeks after stocking, many young fish stop eating, swim slowly and die. Tilapia can show popeye and dark skin. Carp can show pale gills and sunken eyes.",
+   "causes": "A virus from an infected hatchery. TiLV spreads at 15-30 °C (most at 25 °C) and killed about 90% of red tilapia fingerlings in one outbreak. KHV spreads at 16-25 °C and can kill 70-80% of carp. There is no cure and no common vaccine. Fish that survive can carry the virus.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Take out dead fish at once. Stop all fish moves into and out of the unit. Disinfect nets and buckets.",
+     "basis": "DIS_0007; DIS_0008; DIS_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Keep each new batch in a separate quarantine tank for at least 30 days at about 25 °C. Check it every day. FAO advises 45 days.",
+     "basis": "DIS_0007; DIS_0008; DIS_0001; FFP_0009"
+    },
+    {
+     "term": "long",
+     "text": "Buy fingerlings only from hatcheries that test for TiLV (tilapia) or KHV (carp).",
+     "basis": "DIS_0007; DIS_0008"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "strep_in_warm_water",
+   "area": "fish_health",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Tilapia spin or swim in circles in warm water (Streptococcus)",
+   "signs": "Fish swim in spirals or circles, lose balance, are slow and dark, and can have swollen eyes. Deaths rise in hot weeks.",
+   "causes": "Streptococcus bacteria. Outbreaks follow high water temperature, high density, handling and poor water. In challenge trials, most deaths were at 30-33 °C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove dead fish at once. Cut feed and stop handling. Check DO, ammonia, nitrite and temperature.",
+     "basis": "DIS_0002; DIS_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Move sick fish to a hospital tank. Get a vet diagnosis. Antibiotic feed needs a vet prescription. Never add antibiotics to the unit.",
+     "basis": "DIS_0002; DIS_0001"
+    },
+    {
+     "term": "long",
+     "text": "Keep the water below the warm peak with shade or cooling. Lower the stocking density. If outbreaks repeat, ask a vet about a vaccine.",
+     "basis": "DIS_0002; OWQ_0038"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "sores_and_white_patches",
+   "area": "fish_health",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Sores, red spots or white patches on fish (Aeromonas, columnaris)",
+   "signs": "Ulcers, lost scales, frayed fins or red spots on skin and fins; a swollen belly. Or a pale band around the body ('saddleback') and white growth in the mouth or on the gills.",
+   "causes": "Bacteria that attack stressed fish: after handling, a temperature shock, low DO, high ammonia or nitrite, or fights. Columnaris is most common at 25-32 °C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Fix the water first: check DO, ammonia and nitrite. Remove dead fish.",
+     "basis": "DIS_0003; DIS_0004; DIS_0001"
+    },
+    {
+     "term": "medium",
+     "text": "Move sick fish to a hospital tank for diagnosis and treatment. Do not put medicine in the unit.",
+     "basis": "DIS_0001; DIS_0003"
+    },
+    {
+     "term": "long",
+     "text": "Handle fish in cool hours with nets of the right size. Keep the density at the plan limit.",
+     "basis": "DIS_0003"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "white_spot_parasite",
+   "area": "fish_health",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "White spots on fish; fish rub on the tank (Ich)",
+   "signs": "Small white spots on the skin or fins. Fish rub against the tank walls ('flashing') and eat less.",
+   "causes": "The white spot parasite Ichthyophthirius, usually brought in with new fish. At 24-26 °C its life cycle takes about 3-6 days. Only the free-swimming stage can be treated.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Move all fish out of the unit into a treatment tank.",
+     "basis": "DIS_0001; DIS_0005"
+    },
+    {
+     "term": "medium",
+     "text": "Treat in the separate tank, for example with salt at 4-5 g/L for 7-10 days, or as a vet advises. Keep the unit without fish for at least a week so the free parasites die. Do not return salt water to the unit.",
+     "basis": "DIS_0005; DIS_0001"
+    },
+    {
+     "term": "long",
+     "text": "Quarantine all new fish for at least 30 days.",
+     "basis": "DIS_0005; FFP_0009"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "cotton_fungus_cold_water",
+   "area": "fish_health",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Cotton-like growth on fish after a cold spell (water mould)",
+   "signs": "Brownish, cottony patches on the skin, often where the fish was hurt.",
+   "causes": "Water mould (Saprolegnia) on injured or stressed fish. It is most common below 15 °C and after a sudden drop in temperature. Tilapia stop eating below about 17 °C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Move affected fish to a hospital tank. A short salt bath (FAO: 1 kg per 100 L for 20-30 minutes) is a fish-safe first step.",
+     "basis": "DIS_0001; DIS_0006"
+    },
+    {
+     "term": "medium",
+     "text": "Stop the cold: heat the water or insulate the tank.",
+     "basis": "DIS_0006; OWQ_0036"
+    },
+    {
+     "term": "long",
+     "text": "Size the heating so the water never falls below the tilapia range. Handle fish gently.",
+     "basis": "DIS_0006; OWQ_0036"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "carp_spring_virus",
+   "area": "fish_health",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Carp die with swollen bellies in cool water (spring viraemia)",
+   "signs": "Swollen belly, popeye, a red swollen vent and small bleeding spots on skin, gills and eyes. Young carp die most.",
+   "causes": "Spring viraemia of carp virus. Outbreaks happen at 17 °C or below (fry up to 22-23 °C). Up to 70% of young carp died in outbreaks. No vaccine is available.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Remove dead fish. Stop fish moves. Disinfect nets and equipment.",
+     "basis": "DIS_0009"
+    },
+    {
+     "term": "medium",
+     "text": "Lower the stocking density in the cool months.",
+     "basis": "DIS_0009"
+    },
+    {
+     "term": "long",
+     "text": "Buy carp only from stock that is free of the virus.",
+     "basis": "DIS_0009"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "long: no source says whether Fusarium spreads through recirculating raft water"
+   ],
+   "problem_id": "seed_brings_disease",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "setup",
+   "title": "Seed brings disease, or the variety has no resistance",
+   "signs": "Basil wilts, with brown streaks low on the stems and sudden leaf drop. Coriander gets water-soaked spots that turn tan or brown.",
+   "causes": "Fusarium wilt of basil and bacterial leaf spot of coriander can come in with the seed. Varieties differ in resistance to Fusarium and downy mildew.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Buy seed that is tested free of disease. For coriander, a hot-water seed treatment (50 °C, 25 minutes) cuts seedborne bacteria; test germination after it.",
+     "basis": "DIS_0015; DIS_0012"
+    },
+    {
+     "term": "medium",
+     "text": "Grow basil varieties resistant to Fusarium and downy mildew, for example Prospera or Rutgers Obsession DMR.",
+     "basis": "DIS_0012; DIS_0011"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "basil_downy_mildew",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Basil leaves turn yellow between the veins (downy mildew)",
+   "signs": "Yellow bands between the large veins. Dark, fuzzy spores under the leaves, sometimes before any yellowing.",
+   "causes": "Basil downy mildew. Spores infect leaves that stay wet for 4 hours or more. They form at night when humidity is above 85-95%, at about 10-25 °C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Check the undersides of the leaves on all basil today. Run fans so the leaves move and dry.",
+     "basis": "DIS_0011; OWQ_0046"
+    },
+    {
+     "term": "medium",
+     "text": "Keep canopy humidity below 85% with ventilation, heat or a dehumidifier. Light the plants at night to stop spore production.",
+     "basis": "DIS_0011"
+    },
+    {
+     "term": "long",
+     "text": "Grow resistant varieties (for example Rutgers Obsession DMR, Prospera, Amazel).",
+     "basis": "DIS_0011"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "lettuce_downy_mildew",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Lettuce gets yellow angular spots with white growth below (downy mildew)",
+   "signs": "Light green to yellow angular spots on top of the leaves, white growth under them; the spots later turn brown and dry.",
+   "causes": "Lettuce downy mildew. It needs damp, cool conditions and water on the leaves. The pathogen has many races, so resistance can break down.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Ventilate and run fans at night and early morning so the leaves dry.",
+     "basis": "DIS_0013; DIS_0011"
+    },
+    {
+     "term": "medium",
+     "text": "Do not wet the leaves when you water seedlings or clean the beds.",
+     "basis": "DIS_0013"
+    },
+    {
+     "term": "long",
+     "text": "Grow resistant cultivars. Change cultivar if a new race breaks the resistance.",
+     "basis": "DIS_0013"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "long: no aquaponics source links the calcium level of the water to tipburn"
+   ],
+   "problem_id": "lettuce_tipburn",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Brown, dead edges on the young inner lettuce leaves (tipburn)",
+   "signs": "The edges of the young leaves in the centre of the head turn brown and dry.",
+   "causes": "Not a disease: too little calcium reaches the young leaves. Calcium moves with transpiration, and the closed head stays humid. Fast growth makes it worse.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Increase airflow over the plants with fans.",
+     "basis": "DIS_0014"
+    },
+    {
+     "term": "medium",
+     "text": "Fit vertical airflow fans that blow down into the heads. In one trial they cut burnt leaves from 39% to 7% or less.",
+     "basis": "DIS_0014"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [
+    "long: no source gives a resistant coriander variety"
+   ],
+   "problem_id": "coriander_leaf_spot",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Coriander leaves get angular brown spots (bacterial leaf spot)",
+   "signs": "Water-soaked spots that turn tan or brown, usually angular between the veins; spots can join and blight the leaf.",
+   "causes": "Bacteria that are likely seedborne. Water splash and heavy dew spread them from leaf to leaf.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Pull out spotted plants. Keep the leaves dry: do not spray water on the canopy.",
+     "basis": "DIS_0015"
+    },
+    {
+     "term": "medium",
+     "text": "Use clean or hot-water treated seed for the next sowing.",
+     "basis": "DIS_0015"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "spider_mites",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Fine pale dots and webbing on leaves (spider mites)",
+   "signs": "Fine pale dots (stippling) on the leaves; webbing when there are many mites.",
+   "causes": "Twospotted spider mites. They breed fastest above 27 °C at low humidity (20-40%): egg to adult in about 7 days at 27 °C.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Wash the mites off with a strong water jet. Remove badly infested leaves.",
+     "basis": "NPRB_0003"
+    },
+    {
+     "term": "medium",
+     "text": "Release predatory mites: Phytoseiulus persimilis below 30 °C, Neoseiulus californicus when it is hotter or drier.",
+     "basis": "DIS_0016"
+    },
+    {
+     "term": "long",
+     "text": "Raise the humidity in hot, dry periods, but keep it below the downy mildew range. Put insect screens on vents.",
+     "basis": "DIS_0016; DIS_0011; NPRB_0003"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "pest_spray_harms_fish",
+   "area": "plant_health",
+   "station": "beds",
+   "phase": "operation",
+   "title": "Pests spread and a spray seems needed",
+   "signs": "Caterpillars or other insects spread in spite of screens, traps and hand removal.",
+   "causes": "Most pesticides can kill fish and the nitrifying bacteria, and none is approved for food fish. Sources disagree on neem and pyrethrum (UQ-026).",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "For caterpillars, spray Bacillus thuringiensis (Bt) on the leaves only. Keep all spray out of the water.",
+     "basis": "DIS_0018"
+    },
+    {
+     "term": "medium",
+     "text": "Use beneficial insects: lacewings, predatory mites, parasitic wasps.",
+     "basis": "DIS_0018; NPRB_0003; DIS_0016"
+    },
+    {
+     "term": "long",
+     "text": "Treat neem (azadirachtin) and pyrethrum as not proven safe until UQ-026 is settled. Never put fish medicines or plant sprays into the unit.",
+     "basis": "DIS_0017; DIS_0018; DIS_0001"
     }
    ],
    "game_rules": []
