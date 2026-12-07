@@ -19,6 +19,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Sensitivity Ranking|Sensitivity Ranking]]: which open values move cost per kg and fish cycles per year most (year run and cost view)
 - [[Learnings/Planting Schedule|Planting Schedule]]: grow-bed area, planting groups, sowing dates and nursery size matched to staggered fish tanks; five more nursery problems
 - [[Learnings/Raft Beds|Raft Beds]]: raft bed size, what the plants grow on, how the raft carries the weight, and how and when to clean rafts and troughs; seven raft bed problems
+- [[Learnings/Fish Survival in a Power Cut|Fish Survival in a Power Cut]]: minutes until DO is too low in a power cut, by fish size, density and temperature; backup size and cost; game countdown
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
 - [[Learnings/Farm Viability Inputs|Farm Viability Inputs]]: inputs for the shelved go/no-go, kept for history
 

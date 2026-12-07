@@ -24,7 +24,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
-- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (23 truths)
+- [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (27 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (15 truths)
 - [[Concepts/Suspended Solids|Suspended Solids]] (5 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (20 truths)
@@ -38,7 +38,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (17 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (18 truths)
 - [[Concepts/Farm Routines and Records|Farm Routines and Records]] (16 truths)
-- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (14 truths)
+- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (19 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
@@ -68,7 +68,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (8 truths)
-- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (16 truths)
+- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (18 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
 - [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (26 truths)
 

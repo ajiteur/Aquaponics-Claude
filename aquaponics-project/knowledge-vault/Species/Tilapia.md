@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (135)
+## Truths (136)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -153,6 +153,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,|OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C|OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C]] (provisional)
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about]] (provisional)
+- [[Truths/Oxygen and Water Quality/PWR_0003 Critical oxygen level (O2crit) of Nile tilapia (Oreochromis|PWR_0003 Critical oxygen level (O2crit) of Nile tilapia (Oreochromis]] (provisional)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 

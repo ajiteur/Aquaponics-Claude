@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-06: Search the candidate catalog files for parts, not only components_v0.json
+
+- **What happened:** the power cut thread first found only four backup parts in `data/catalog/components_v0.json`, with no battery. The priced LiFePO4 batteries, the Victron inverter and the Luminous combos were in `data/catalog/candidates_batch_002_v0.jsonl`.
+- **Why:** only part of each candidate batch is promoted to `components_v0.json`. The rest stays in the batch file with its price and source.
+- **Fix:** before you call a part a gap, search `data/catalog/*.jsonl` and `components_v0.json` by category or name (`grep -il battery data/catalog/*`). Read prices from the file that holds them; do not copy them.
+- **Check:** the model names the catalog file and component id for every price it uses (`power_cut_models.json` backup options).
+
 ## 2026-12-06: Ask the user to save a blocked PDF in an approved folder
 
 - **What happened:** the FAO TP 589 PDF was blocked from the cloud container. In the browser pane it opened, but the pane gave no text, did not change pages by URL, and would not take clicks. Loading pdf.js from a CDN into the page was refused by the safety classifier.

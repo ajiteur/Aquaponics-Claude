@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-06: Find fish survival time in a power cut
+
+- **Answer persona question 1: minutes to low DO in a power cut, backup size and cost, and a game power-cut timer.** Ajit chose option C on the plan card (2026-12-06). Ajit had picked the question from the persona review ("All 4 questions are worth starting").
+- **One location-agnostic model.** Fish size, density, temperature and cut length are inputs. Power-cut frequency stays deferred (2026-12-02).
+- **Size the backup for one small air pump, not the full aerator.** Reason: the fish alone need about 91 W at 3.5 mg/L, and a home battery inverter cannot carry the sized 1-1.5 kW aerators. Proposed in [[Project/Approvals/Approval Batch 050|Approval Batch 050]] C2, waiting for Ajit.
+- **Batch number 050** given by the coordinator (2026-12-07).
+
 ## 2026-12-06: Check the FAO TP 589 truths in the FAO PDF
 
 - **Read FAO TP 589 and firm up or correct the FEED, PRB and OPG candidates.** Approved by Ajit (project chat, 2026-12-06, "Do all 3").
