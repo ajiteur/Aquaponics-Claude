@@ -1,0 +1,39 @@
+# Runs the integrity check and the full test suite on every pull request
+# and on every push to main. The MVP path and the tests use only the Python
+# standard library, so no pip install step is needed.
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Cancel an older run on the same branch when a newer push arrives.
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Integrity check and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: aquaponics-project
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Integrity check (quick)
+        run: python scripts/check_mvp_integrity.py --quick
+
+      - name: Full test suite
+        run: python -m unittest discover -s tests
