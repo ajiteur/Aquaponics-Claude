@@ -9,10 +9,12 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (51)
+## Truths (53)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual|LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual]] (provisional)
+- [[Truths/Costs and Economics/LAB_0006 ZipGrow (vendor article), basil and chives in a 1,000 sq ft (20 x 48|LAB_0006 ZipGrow (vendor article), basil and chives in a 1,000 sq ft (20 x 48]] (provisional)
 - [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0018 Trade reports say European winter basil depends on air-freighted|PRC_0018 Trade reports say European winter basil depends on air-freighted]] (provisional)

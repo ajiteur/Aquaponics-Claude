@@ -183,7 +183,7 @@ rate or VAT is applied here. Missing values show as "not recorded".
 
 ## Known gaps
 
-- Labour by task (feeding, harvest, packing, cleaning): no sourced split; labour is a whole-system rate.
+- Labour by task: candidate task model (regime task_model_owner_uncosted, Batch 052); raft wash, fish harvest and nursery care minutes are gaps.
 - Seedling propagation (trays, media, germination losses), grow lights, back-up power, sensors and test kits, packaging and cold chain.
 - Water held in NFT and media-bed grow units; NFT channel layout per m2; NFT and media-bed yields.
 - Fish sale value and logistics/market costs (layered on later by design).

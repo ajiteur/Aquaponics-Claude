@@ -9,13 +9,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (14)
+## Truths (15)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/CORI_0007 Karnataka mandi prices for coriander leaves in May-September 2025|CORI_0007 Karnataka mandi prices for coriander leaves in May-September 2025]] (provisional)
 - [[Truths/Costs and Economics/CORI_0008 The French wholesale market news service (RNM) reported a September|CORI_0008 The French wholesale market news service (RNM) reported a September]] (provisional)
 - [[Truths/Costs and Economics/CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART|CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART]] (provisional)
+- [[Truths/Costs and Economics/LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual|LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 

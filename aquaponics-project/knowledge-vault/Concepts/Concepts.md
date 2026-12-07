@@ -60,7 +60,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Concepts/Labour|Labour]] (5 truths)
+- [[Concepts/Labour|Labour]] (14 truths)
 - [[Concepts/Market Prices|Market Prices]] (34 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (8 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (6 truths)

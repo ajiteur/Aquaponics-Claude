@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-07: Re-ask the web-fetch tool for a quote before you use a number from its summary
+
+- **What happened:** the first web-fetch summary of the Hawaii farm PDF gave a 0.4 lb lettuce head weight inside its own arithmetic, not as a quote. A second fetch was needed to confirm that the paper states it.
+- **Why:** the web-fetch tool answers through a small model. It can mix the source's numbers with its own sums.
+- **Fix:** before a number from a web-fetch summary goes into a truth, ask the tool for the exact sentence. Label every sum you make "our arithmetic".
+- **Check:** each truth statement quotes the source; derived values in the model `basis` say "our arithmetic".
+
 ## 2026-12-06: Ask the user to save a blocked PDF in an approved folder
 
 - **What happened:** the FAO TP 589 PDF was blocked from the cloud container. In the browser pane it opened, but the pane gave no text, did not change pages by URL, and would not take clicks. Loading pdf.js from a CDN into the page was refused by the safety classifier.

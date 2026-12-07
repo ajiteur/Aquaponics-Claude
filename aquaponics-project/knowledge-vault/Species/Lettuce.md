@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (66)
+## Truths (71)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -21,6 +21,11 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (provisional)
+- [[Truths/Costs and Economics/LAB_0002 Zappernick et al. (2022), techno-economic analysis of a|LAB_0002 Zappernick et al. (2022), techno-economic analysis of a]] (provisional)
+- [[Truths/Costs and Economics/LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual|LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual]] (provisional)
+- [[Truths/Costs and Economics/LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic|LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic]] (provisional)
+- [[Truths/Costs and Economics/LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a|LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a]] (provisional)
 - [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce|PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce]] (provisional)

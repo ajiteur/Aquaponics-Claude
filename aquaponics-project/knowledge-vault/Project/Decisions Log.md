@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-07: Count work hours per farm task
+
+- **Build a task model for labour hours.** Ajit picked the persona question on labour hours (project chat, 2026-12-06, "All 4 questions are worth starting").
+- **Option A approved by Ajit** (thread, 2026-12-07, "Go"): sourced minutes per task, scaled by plants, kg, fish batches and days; hours only; shown in the configurator as owner hours, not costed. Option B (split whole-farm hours by task shares) was not chosen, because it does not scale with the unit.
+- **Own labour stays uncosted** until the logistics layer (Ajit, 2026-12-02). Model choices wait in [[Project/Approvals/Approval Batch 052|Approval Batch 052]].
+
 ## 2026-12-06: Check the FAO TP 589 truths in the FAO PDF
 
 - **Read FAO TP 589 and firm up or correct the FEED, PRB and OPG candidates.** Approved by Ajit (project chat, 2026-12-06, "Do all 3").
