@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-07: Count work hours per farm task
+
+- **Build a task model for labour hours.** Ajit picked the persona question on labour hours (project chat, 2026-12-06, "All 4 questions are worth starting").
+- **Option A approved by Ajit** (thread, 2026-12-07, "Go"): sourced minutes per task, scaled by plants, kg, fish batches and days; hours only; shown in the configurator as owner hours, not costed. Option B (split whole-farm hours by task shares) was not chosen, because it does not scale with the unit.
+- **Own labour stays uncosted** until the logistics layer (Ajit, 2026-12-02). Model choices wait in [[Project/Approvals/Approval Batch 052|Approval Batch 052]].
+
 ## 2026-12-07: Approval Batches 048 to 050 approved
 
 - **Approve Batches 048, 049 and 050 as recommended.** Decided by Ajit ("All recommended", project chat, 2026-12-07 06:21 Europe/Amsterdam). Twenty truths are accepted. See [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]].

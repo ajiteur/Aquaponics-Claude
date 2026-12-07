@@ -4,6 +4,24 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-07: Work hours per task, starter unit (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/basil #species/lettuce #species/coriander #species/tilapia
+
+New candidate model `src/labour_hours.py` ([[Project/Approvals/Approval Batch 052|Approval Batch 052]]). Answer note: [[Learnings/Labour Hours per Task|Labour Hours per Task]]. Starter unit: 11.25 m² raft, 4 staggered tilapia tanks, one tank restocked every 38.8 days. Hours only, not costed.
+
+| Crop | h/week (low-high) | Mid min/day | h/m²/yr mid |
+|---|---:|---:|---:|
+| Basil | 3.2-6.6 | 42 | 22.8 |
+| Lettuce | 4.1-8.9 | 56 | 30.1 |
+| Coriander | 4.1-7.7 | 51 | 27.3 |
+
+- **Fixed care is most of the work.** Daily, weekly and monthly care is about 4.1 h a week mid, whatever the crop: 84 % of the basil hours.
+- **Small units cost more hours per m².** The starter unit needs 15-41 h/m²/yr against UVI 14.6 and Hawaii 2.0.
+- **Configurator, 100 m² basil:** 547 h/yr (Karnataka) and 401 h/yr (Netherlands) mid with the task model; cost per kg does not change.
+
+**Model limits:** raft wash, fish harvest and nursery care are gaps; routine care minutes come from one Tier 2 source; feeding is counted per unit, not per tank.
+
 ## 2026-12-06: Fish survival time in a power cut (scenario estimate, not validated)
 
 Tags: #topic/oxygen-water-quality #topic/components-design #species/tilapia #market/netherlands #market/india

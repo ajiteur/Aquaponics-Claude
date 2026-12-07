@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-07: Re-ask the web-fetch tool for a quote before you use a number from its summary
+
+- **What happened:** the first web-fetch summary of the Hawaii farm PDF gave a 0.4 lb lettuce head weight inside its own arithmetic, not as a quote. A second fetch was needed to confirm that the paper states it.
+- **Why:** the web-fetch tool answers through a small model. It can mix the source's numbers with its own sums.
+- **Fix:** before a number from a web-fetch summary goes into a truth, ask the tool for the exact sentence. Label every sum you make "our arithmetic".
+- **Check:** each truth statement quotes the source; derived values in the model `basis` say "our arithmetic".
+
 ## 2026-12-07: Use only real source ids in corroboration lists
 
 - **What happened:** the first draft of the disease truths listed made-up corroboration ids such as `owq_0038_sources` and `fao_tilapia_fact_sheet`. They were replaced with the real ids (`rodkhum_2011_thai_j_vet_med_41`, `fao_nile_tilapia_fact_sheet_rakocy`) before the commit.
