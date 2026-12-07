@@ -17,6 +17,7 @@ tags:
   - candidate
   - topic/plants-light
   - concept/seedling-nursery
+  - concept/plant-pests-diseases
 ---
 
 # NPRB_0003
@@ -53,3 +54,4 @@ tags:
 
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]]
+- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]]

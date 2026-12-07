@@ -18,6 +18,7 @@ tags:
   - topic/plants-light
   - topic/energy-climate
   - concept/water-temperature-limits
+  - concept/plant-pests-diseases
   - species/basil
 ---
 
@@ -56,4 +57,5 @@ tags:
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]]
+- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]]
 - [[Species/Basil|Basil]]

@@ -19,6 +19,7 @@ tags:
   - topic/oxygen-water-quality
   - concept/water-temperature-limits
   - concept/warm-water-lettuce
+  - concept/plant-pests-diseases
   - species/lettuce
   - species/basil
 ---
@@ -59,5 +60,6 @@ tags:
 - [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]]
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]]
+- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]]
 - [[Species/Lettuce|Lettuce]]
 - [[Species/Basil|Basil]]
