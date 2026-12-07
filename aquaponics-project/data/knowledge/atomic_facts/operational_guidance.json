@@ -181,7 +181,13 @@
           "finding": "FAO TP 589 does not give the 3 mg/L feeding stop. It says 'most fish require 4-5 mg/litre' (p. 108), lists DO >4 mg/litre for Nile tilapia (Table 7.1, p. 109), and for hypoxia advises to 'reduce feed' (Appendix 3, p. 187).",
           "effect": "Supports the direction of the rule (feed less when DO is low); the thresholds still rest on SRAC 282 and the other sources. Corroboration status unchanged.",
           "corroboration_status_before": "corroborated",
-          "approval_batch": "batch_048"
+          "approval_batch": "batch_048",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-07",
+            "scope": "Approval Batch 048 B1: FAO added as a supporting source; thresholds unchanged; stays candidate",
+            "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+          }
         }
       },
       "added_date_local": "2026-12-03",
@@ -260,7 +266,13 @@
           "finding": "FAO TP 589 gives a third basis: 'If nitrite is high, add 1 g of salt for every litre to immediately neutralize the toxic water quality threat. Afterwards, change the entire water volume over a period of 2 weeks' (Table 8.4, p. 138); Appendix 3 lists a 'low Cl:NO2 ratio' as a cause and 'add chloride' as a remedy for nitrite poisoning (p. 187).",
           "effect": "Stays conflicting: FAO doses salt per litre, not per unit of nitrite. 1 g NaCl per litre is about 600 mg/L chloride (our arithmetic from the NaCl formula), far above the SRAC 452 and UF/IFAS ratio doses at typical nitrite levels. Salt also adds sodium, which aquaponics guidance keeps low for plants (OPG_0002).",
           "corroboration_status_before": "conflicting",
-          "approval_batch": "batch_048"
+          "approval_batch": "batch_048",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-07",
+            "scope": "Approval Batch 048 B2: FAO 1 g salt per litre added as a third basis; stays conflicting and candidate",
+            "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+          }
         }
       },
       "added_date_local": "2026-12-03",
@@ -402,7 +414,13 @@
           "finding": "FAO TP 589 (Appendix 1, lettuce): 'When air and water temperatures increase during the season, use bolt-resistant (summer) varieties'; 'Water temperature > 26 °C may also favour bolting and leaf bitterness' (p. 172).",
           "effect": "Corroborates the practice (pick bolting-resistant cultivars in hot seasons). The named cultivar results stay single-source (Hochmuth 2017), so confidence stays low.",
           "corroboration_status_before": "single_source",
-          "approval_batch": "batch_048"
+          "approval_batch": "batch_048",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-07",
+            "scope": "Approval Batch 048 B3: corroboration single source to corroborated; confidence stays low; stays candidate",
+            "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+          }
         }
       },
       "added_date_local": "2026-12-03",
@@ -612,7 +630,13 @@
           "finding": "FAO TP 589 (Appendix 1, basil): temperature '18-30 °C, optimal 20-25 °C'; 'water temperatures higher than 21 °C, day and night, help to reduce plant stress and incidence of diseases' (pp. 169-170). It gives no cold-damage limit.",
           "effect": "Consistent with keeping basil above about 12 °C; FAO's lower growing limit (18 °C) is higher than the cold-damage limit. Corroboration status unchanged.",
           "corroboration_status_before": "corroborated",
-          "approval_batch": "batch_048"
+          "approval_batch": "batch_048",
+          "approval": {
+            "approved_by": "Ajit",
+            "approved_date_local": "2026-12-07",
+            "scope": "Approval Batch 048 B4: FAO basil temperatures added as consistent context; stays candidate",
+            "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+          }
         }
       },
       "added_date_local": "2026-12-03",

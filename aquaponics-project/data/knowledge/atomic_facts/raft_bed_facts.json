@@ -7,8 +7,7 @@
    "domain": "operations",
    "type": "design_reference",
    "confidence": "high",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "UVI commercial raft aquaponics"
    },
@@ -37,6 +36,12 @@
       "vt_spes_464_dwc",
       "fao_tp589_dwc_reproduction"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A1: accept RAFT_0001",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -57,7 +62,13 @@
    "certainty": {
     "level": "high",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A1: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"
@@ -68,8 +79,7 @@
    "domain": "operations",
    "type": "operating_guidance",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "UVI commercial raft aquaponics"
    },
@@ -97,6 +107,12 @@
       "rakocy_ista9_uvi_system",
       "fao_tp589_dwc_reproduction"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A2: accept RAFT_0002",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -117,7 +133,13 @@
    "certainty": {
     "level": "moderate",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A2: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"
@@ -128,8 +150,7 @@
    "domain": "operations",
    "type": "design_reference",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "hydroponic DWC raft ponds"
    },
@@ -158,6 +179,12 @@
       "srac_454_rakocy_masser_losordo",
       "bootstrap_farmer_dwg_raft"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A3: accept RAFT_0003",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -183,7 +210,13 @@
       "note": "hydroponic DWC guide, not aquaponics"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A3: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"
@@ -260,8 +293,7 @@
    "domain": "operations",
    "type": "test_result",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "aquaponic raft materials test"
    },
@@ -289,6 +321,12 @@
       "isover_eps_100_datasheet",
       "dow_styrofoam_lbh_x_datasheet"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A5: accept RAFT_0005",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -313,7 +351,13 @@
       "note": "summary page only; raft size and load test method not stated"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A5: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"
@@ -450,8 +494,7 @@
    "domain": "operations",
    "type": "operating_guidance",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "hydroponic farms, tropical"
    },
@@ -479,6 +522,12 @@
       "necafs_cleaning_sanitizing_2024",
       "currey_2021_produce_grower_water_culture"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A8: accept RAFT_0008",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -504,7 +553,13 @@
       "note": "hydroponic guidance without fish"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A8: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"
@@ -515,8 +570,7 @@
    "domain": "operations",
    "type": "threshold",
    "confidence": "high",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "freshwater aquatic life"
    },
@@ -543,6 +597,12 @@
       "epa_440_5_84_030_chlorine",
       "fao_tp589_dwc_reproduction"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A9: accept RAFT_0009",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -566,7 +626,13 @@
       "note": "general freshwater criterion, not tilapia-specific"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A9: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"
@@ -577,8 +643,7 @@
    "domain": "operations",
    "type": "operating_guidance",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "hydroponic water culture"
    },
@@ -606,6 +671,12 @@
       "necafs_cleaning_sanitizing_2024",
       "fao_tp589_dwc_reproduction"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A10: accept RAFT_0010",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -628,7 +699,13 @@
       "note": "hydroponic, not aquaponic"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 049)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 049)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-07",
+     "scope": "Approval Batch 049 A10: GRADE certainty as recorded, with the accepted truth",
+     "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-06",
    "approval_batch": "batch_049"

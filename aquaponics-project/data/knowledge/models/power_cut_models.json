@@ -1,15 +1,16 @@
 {
   "version": "power_cut_models_v0",
-  "status": "candidate",
-  "description": "Power cut model (candidate, Approval Batch 050): minutes from the start of a power cut until dissolved oxygen in a fish tank falls to each DO flag, by fish size, density and water temperature, and the backup that keeps the air running. Used by src/power_cut.py, the motor hook (scenario motor_control.power_cut) and the farm game. Every value points to a truth, a catalog part or a model choice. Scenario estimate, not validated. Not fish safety, not aeration adequacy.",
+  "status": "approved_for_scenario_use",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-07", "scope": "Approval Batch 050 B1-B4: time_to_do_limit and backup_air_supply approved for scenario use; power-cut game actions, countdown and backup fix approved as game content; problem guide 'Power cut' row approved as guide content", "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"},
+  "description": "Power cut model (approved for scenario use, Approval Batch 050): minutes from the start of a power cut until dissolved oxygen in a fish tank falls to each DO flag, by fish size, density and water temperature, and the backup that keeps the air running. Used by src/power_cut.py, the motor hook (scenario motor_control.power_cut) and the farm game. Every value points to a truth, a catalog part or a model choice. Scenario estimate, not validated. Not fish safety, not aeration adequacy.",
   "source_basis": "Fish O2 by size and temperature: FST_0009 table (approved for scenario use, Batch 036/046). Meal peak ratio: FST_0016 (Batch 046). DO flags: motor_control_models.json do_flags_mg_L (OWQ_0001, OWQ_0007). Calibration check: PWR_0001 (SRAC 452). Backup parts: data/catalog/candidates_batch_002_v0.jsonl (Batch 002).",
   "records": [
     {
       "model_id": "time_to_do_limit",
       "name": "Minutes to each DO flag in a power cut",
       "kind": "equation",
-      "status": "candidate_pending_user_review",
-      "approval_status": "pending_batch_050",
+      "status": "approved_for_scenario_use",
+      "approval_status": "approved_batch_050",
       "equation_text": "With the pump and the aerator off, each fish tank stands alone. DO falls at a constant rate: drop (mg/L/h) = fish O2 use (mg/kg/h) x density (kg/m3) / 1000. Minutes to a flag = (DO at the start - flag) / drop x 60. DO at the start is capped at saturation. Fish O2 use = FST_0009 table at the fish size and water temperature, times the case factor.",
       "inputs": {
         "cases": {
@@ -46,8 +47,8 @@
       "model_id": "backup_air_supply",
       "name": "Backup for the aerator in a power cut",
       "kind": "sizing_rule",
-      "status": "candidate_pending_user_review",
-      "approval_status": "pending_batch_050",
+      "status": "approved_for_scenario_use",
+      "approval_status": "approved_batch_050",
       "equation_text": "Only the aerator runs on backup (the pump stays off). Battery hours = battery Wh x inverter efficiency / (aerator rated W + inverter no-load W). Batteries needed for H hours = ceil(H x (aerator W + no-load W) / (battery Wh x efficiency)). A battery option works only if the inverter's continuous W covers the aerator's rated W. A generator covers any length while it has fuel. Minimum air = fish O2 use at rest / transfer per rated kW at the hold DO (src/motor_control.py transfer model, mid case): context for a smaller backup air pump.",
       "inputs": {
         "hold_do_mg_L": {"value": 3.5, "basis": "motor do_flags fish_chronic_growth_limit (OWQ_0001): a backup that holds DO here keeps the fish above the growth limit"},
