@@ -4,6 +4,27 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-07: Biofilter start-up weeks in a new unit (scenario estimate, not validated)
+
+Tags: #topic/nitrogen-cycle #species/tilapia
+
+New candidate model `src/biofilter_startup.py` ([[Project/Approvals/Approval Batch 051|Approval Batch 051]]). Answer note: [[Learnings/Biofilter Start-up|Biofilter Start-up]]. Starter unit (4,700 L fish tank in 4 tanks, 8,700 L water, 11.25 m² basil raft), pH 6.9, mid growth case; plants not counted as an N sink.
+
+| Start method | Ready, 28 °C (days) | Ready, 20 °C (days) | Peak nitrite with fish, 28 °C (mg N/L) |
+|---|---:|---:|---:|
+| Fishless, ammonia to 3 mg/L | 29 | 73 | 0.6 |
+| Seeded fishless | 13 | 41 | 0.6 |
+| 4 tanks of fingerlings on day 1 | 27 | over 84 | 27 |
+| Same, with test-and-act | 35 | 84 | 1.8 |
+| One tank on day 1 (staggered plan) | 28 | 74 | 7.5 |
+
+- **Every fish-in start gives a nitrite peak.** The nitrite bacteria start 1-2 weeks after the ammonia bacteria, so even one tank of fingerlings peaks near 7.5 mg N/L.
+- **At pH 6.9 nitrite, not ammonia, is the hazard.** Free ammonia stays under 0.068 mg N/L; at pH 7.6 fish-in starts pass it for 7-9 days.
+- **Test-and-act holds nitrite near 2 mg/L** but uses 12,000-21,000 L of water and delays ready by about a week.
+- **Water temperature sets the calendar:** about 2.1 times slower at 20 °C than at 28 °C.
+
+**Model limits:** growth rates fitted to guide cycling times (fast 21 / slow 42 days); no plant uptake; free-ammonia inhibition is a flag only; exposure is not fish deaths.
+
 ## 2026-12-07: Work hours per task, starter unit (scenario estimate, not validated)
 
 Tags: #topic/costs-economics #species/basil #species/lettuce #species/coriander #species/tilapia

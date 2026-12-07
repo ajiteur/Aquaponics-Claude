@@ -60,6 +60,13 @@ Each lesson has four lines:
 - **Check:** `ls` the folder after the write. Only the file you meant to write is there.
 
 
+## 2026-12-07: Run the mature state through a new pass rule before you fit to it
+
+- **What happened:** the first "ready" rule for the biofilter start-up asked for TAN at 1 mg/L or less at the full feed. The fit never converged: the mature starter unit itself runs near 1.5 mg/L TAN in the existing model, so no growth rate could pass the rule.
+- **Why:** the rule came from a guide's action level, and was not checked against the model's own mature steady state.
+- **Fix:** before you fit or bisect on a new pass/fail rule, run the mature (fully grown) case through it. If the mature case fails, change the rule or say why the model differs from the source.
+- **Check:** the model file states the mature value next to the rule (`biofilter_startup_models.json`, action_levels.tan_mg_l).
+
 ## 2026-12-06: Try the web-fetch tool when curl is blocked
 
 - **What happened:** `curl` could not download the Huisman carp thesis from `edepot.wur.nl`: the proxy refused the host. The web-fetch tool read the same PDF.

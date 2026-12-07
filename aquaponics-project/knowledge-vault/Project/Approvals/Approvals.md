@@ -59,6 +59,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 049|Approval Batch 049]]: approved as recommended by Ajit on 2026-12-07, raft beds: size, raft material, weight over time, cleaning, seven problem cards (RAFT_0001-0011)
 - [[Project/Approvals/Approval Batch 050|Approval Batch 050]]: approved as recommended by Ajit on 2026-12-07, fish survival time in a power cut, backup size and cost, game power-cut timer (PWR_0001-0005)
 - [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]]: Ajit's one reply of 2026-12-07 for Batches 048-050
+- [[Project/Approvals/Approval Batch 051|Approval Batch 051]]: waiting for Ajit, biofilter start-up weeks: cycling times, seeding, fish-in stocking, nitrite peak (BFS_0001-0014, model `biofilter_startup_v0`)
 - [[Project/Approvals/Approval Batch 052|Approval Batch 052]]: waiting for Ajit, work hours per farm task: task model, configurator owner-hours option (LAB_0001-0009)
 - [[Project/Approvals/Approval Batch 053|Approval Batch 053]]: waiting for Ajit, fish and plant diseases: 18 truths (DIS_0001-0018), 13 problem cards, UQ-026 (neem and pyrethrum)
 

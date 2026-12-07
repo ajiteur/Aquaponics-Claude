@@ -7,17 +7,17 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
-- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (21 truths)
-- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (19 truths)
+- [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (22 truths)
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (33 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
-- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (8 truths)
+- [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (10 truths)
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (13 truths)
 
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
 - [[Concepts/pH Operating Range|pH Operating Range]] (12 truths)
 - [[Concepts/Acid from Nitrification|Acid from Nitrification]] (9 truths)
-- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (9 truths)
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (10 truths)
 - [[Concepts/Source Water Alkalinity|Source Water Alkalinity]] (3 truths)
 - [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]] (4 truths)
 
@@ -35,9 +35,9 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (44 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (19 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (25 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (17 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (19 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (18 truths)
-- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (16 truths)
+- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (17 truths)
 - [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (23 truths)
 - [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (12 truths)
 
