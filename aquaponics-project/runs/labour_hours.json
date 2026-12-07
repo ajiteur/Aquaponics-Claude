@@ -1,0 +1,10 @@
+{
+  "label": "Work hours per farm task for the starter unit: basil, lettuce and coriander on the starter raft, fed by 4 staggered tilapia tanks",
+  "_how_to_edit": "area_m2 is the starter unit raft (11.25 m2, Batch 041 C4, data/game/farm_game_v0.json). fish_harvest_interval_days is the planting schedule result for 4 staggered tanks at 27 C (38.8 days, runs/planting_schedule.json): one tank is harvested and restocked each interval. Change both to your own unit. Hours only, not costed. Rules: data/knowledge/models/labour_task_models.json.",
+  "labour_hours": {
+    "area_m2": 11.25,
+    "planting_interval_days": 7,
+    "fish_harvest_interval_days": 38.8,
+    "crops": ["basil", "lettuce", "coriander"]
+  }
+}
