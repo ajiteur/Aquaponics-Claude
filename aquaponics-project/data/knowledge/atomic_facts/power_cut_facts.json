@@ -1,0 +1,279 @@
+{
+  "description": "Atomic facts on fish survival time in a power cut (2026-12-06): how fast DO falls in a still tank, the critical oxygen level of tilapia and carp, and backup measures with their cost. All candidates pending Ajit's review (Approval Batch 050). Reliability recorded per AGENTS.md 6A. Used by data/knowledge/models/power_cut_models.json.",
+  "facts": [
+    {
+      "fact_id": "PWR_0001",
+      "statement": "SRAC 452: 'it only takes a brief power failure to cause a catastrophic fish loss'; in a warmwater system at 84 F starting from saturated oxygen, 1/2 pound fish at 1/4 pound per gallon reach 3 ppm ('a stressful level for fish') in 'only 16 minutes', and 1 pound fish at 1 pound per gallon in 'less than 6 minutes'; an automatic transfer switch should start the backup generator, automatic phone alarms 'are inexpensive and are essential', and a tank of pure oxygen with a solenoid valve that opens automatically 'can provide sufficient dissolved oxygen to keep the fish alive during power failures'; respiration rises 'dramatically' as fish digest food.",
+      "domain": "operations",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "recirculating tank culture, warm water",
+        "scale": "commercial"
+      },
+      "qualifiers": {
+        "temperature_c": 28.9,
+        "system_type": "recirculating_aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "srac_452",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Masser MP, Rakocy J, Losordo TM (1999). Recirculating aquaculture tank production systems: management of recirculating systems. SRAC Publication No. 452, https://www.srac.msstate.edu/pdfs/Fact%20Sheets/452%20Recirculating%20Aquaculture%20Tank%20Production%20Systems-%20Management%20of%20Recirculating%20Systems.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "power cut thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Extension fact sheet (Tier 1 in the Source Trust Policy), quoted; read with the web-fetch tool.",
+        "confidence_reason": "A worked example, not a measurement: species, tank volume, O2 rate and feeding state are not stated. The times agree with the after-meal case of the FST_0009 table within about 20 percent.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_452",
+            "bergheim_2022_fishfarmingexpert_ras_oxygen",
+            "srac_282"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish survival time in a power cut.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-survival",
+          "pumps-aeration"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (power cut thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_050"
+    },
+    {
+      "fact_id": "PWR_0002",
+      "statement": "BioMarine/OxyVision (Bergheim 2022): for pre-smolt at 40 kg/m3 and 12 C with no emergency oxygen, DO falls below 5 mg/L 'less than one hour after the emergency situation arose', the critical level occurring 'after approximately 40 minutes' at routine consumption; 'extreme stress can cause a corresponding reduction within 15 minutes', with 'total oxygen deficiency after 25 minutes'.",
+      "domain": "operations",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "RAS, salmon pre-smolt",
+        "temperature": "12 C"
+      },
+      "qualifiers": {
+        "temperature_c": 12,
+        "system_type": "recirculating_aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "bergheim_2022_fishfarmingexpert_ras_oxygen",
+        "source_type": "trade_press",
+        "source_tier": "tier_3",
+        "citation": "Bergheim A (2022, 9 Aug). Buying time if things go wrong in a RAS. Fish Farming Expert (BioMarine, OxyVision), https://fishfarmingexpert.com/article/buying-time-if-things-go-wrong-in-a-ras"
+      },
+      "review_metadata": {
+        "reviewed_from": "power cut thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade article by a vendor of emergency oxygen (Tier 3); modelled times, not measured.",
+        "confidence_reason": "Salmon at 12 C, not tilapia; used only to show that stress roughly halves the time, as the meal peak does in the model.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_452"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish survival time in a power cut.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-survival"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (power cut thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_050"
+    },
+    {
+      "fact_id": "PWR_0003",
+      "statement": "Critical oxygen level ([O2]crit) of Nile tilapia (Oreochromis niloticus): 11 +/- 3 percent air saturation at 25 C for 301 +/- 46 g fish, and 19 percent at 35 C (Fernandes and Rantin 1989, converted from mmHg with 100 percent saturation = 159 mmHg, in a Conservation Physiology compilation table).",
+      "domain": "physiology",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "laboratory respirometry"
+      },
+      "qualifiers": {
+        "temperature_c": {
+          "low": 25,
+          "high": 35
+        },
+        "species": "tilapia",
+        "life_stage": "grow-out"
+      },
+      "source_metadata": {
+        "source_id": "fernandes_rantin_1989_via_conphys_cot029",
+        "source_type": "peer_reviewed_compilation",
+        "source_tier": "tier_1",
+        "citation": "Fernandes MN, Rantin FT (1989), as listed in Conservation Physiology 1(1), 2013, doi:10.1093/conphys/cot029, table 1, https://pmc.ncbi.nlm.nih.gov/articles/PMC4806625/table/COT029TB1"
+      },
+      "review_metadata": {
+        "reviewed_from": "power cut thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed compilation (Tier 1); only the table row was read, not the 1989 paper.",
+        "confidence_reason": "At 25 C, 11 percent saturation is about 0.9 mg/L, close to the 0.8 mg/L short-survival value of OWQ_0001; Seibel and Deutsch 2020 call tilapia Pcrit values 'inconsistent and highly variable' between studies.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fernandes_rantin_1989_via_conphys_cot029",
+            "srac_282",
+            "bergstedt_2021_cbp_a_257_110956"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish survival time in a power cut.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (power cut thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_050"
+    },
+    {
+      "fact_id": "PWR_0004",
+      "statement": "EIFAC T54 (Svobodova et al. 1993): cyprinids 'can thrive in water containing 6-8 mg per litre' and 'show signs of suffocation only, when the oxygen concentration falls to 1.5-2.0 mg per litre'; an increase in water temperature from 10 to 20 C 'at least doubles the oxygen demand'; carp oxygen requirement relative values: yearling = 1, two-year-old carp = 0.5-0.7, marketable carp = 0.3-0.4.",
+      "domain": "physiology",
+      "type": "requirement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "pond and tank culture, general"
+      },
+      "qualifiers": {
+        "species": "common_carp"
+      },
+      "source_metadata": {
+        "source_id": "eifac_t54_svobodova_1993",
+        "source_type": "intergovernmental_report",
+        "source_tier": "tier_1",
+        "citation": "Svobodova Z, Lloyd R, Machova J, Vykusova B (1993). Water quality and fish health. EIFAC Technical Paper T54, FAO, chapter 3, https://www.fao.org/4/t1623e/T1623E03.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "power cut thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical paper (Tier 1), quoted.",
+        "confidence_reason": "Cyprinids in general, not a carp-only test; no time to suffocation is given, so carp has no power-cut minutes.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "eifac_t54_svobodova_1993"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish survival time in a power cut.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "dissolved-oxygen-needs",
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (power cut thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_050"
+    },
+    {
+      "fact_id": "PWR_0005",
+      "statement": "Ebeling and Hightower (2010): a backup that ran emergency oxygen kept fish alive through a 20-minute outage with DO 'actually higher than normal'; costs (US, 2010): automated phone dialer 'U.S. $100 to $500', emergency oxygen system (cylinders, solenoid valve, tank diffusers) 'about U.S. $250', air pressure switch and relay 'U.S. $30', float switches 'U.S $10 to $20'; a backup generator with transfer switch is 'often too expensive to purchase and requires routine maintenance and upkeep'; without adequate backup, stressed fish 'after several weeks ... suffer from stress-induced diseases'.",
+      "domain": "economics",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small recirculating systems",
+        "market": "United States, 2010"
+      },
+      "qualifiers": {
+        "system_type": "recirculating_aquaculture"
+      },
+      "source_metadata": {
+        "source_id": "ebeling_hightower_2010_gaa_backup",
+        "source_type": "trade_magazine",
+        "source_tier": "tier_3",
+        "citation": "Ebeling JM, Hightower P (2010). Backup oxygen, power systems essential insurance. Global Aquaculture Advocate, March/April 2010, https://www.globalseafood.org/advocate/backup-oxygen-power-systems-essential-insurance/"
+      },
+      "review_metadata": {
+        "reviewed_from": "power cut thread (web reads 2026-12-06)",
+        "read_date_local": "2026-12-06",
+        "source_gate": "conditional",
+        "source_gate_reason": "Trade magazine (Tier 3) written by a RAS engineer; US prices from 2010.",
+        "confidence_reason": "Prices are old and US-only: context, not a local price. The measures agree with SRAC 452 (alarm, oxygen solenoid) and SRAC 282 (PRB_0006).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ebeling_hightower_2010_gaa_backup",
+            "srac_452",
+            "srac_282_tank_culture_tilapia_2009"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish survival time in a power cut.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "components-design",
+          "oxygen-water-quality"
+        ],
+        "concepts": [
+          "pumps-aeration",
+          "fish-survival"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (power cut thread), 2026-12-06"
+      },
+      "added_date_local": "2026-12-06",
+      "approval_batch": "batch_050"
+    }
+  ]
+}
