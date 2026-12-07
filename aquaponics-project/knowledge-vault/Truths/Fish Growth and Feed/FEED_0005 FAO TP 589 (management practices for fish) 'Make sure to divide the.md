@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # FEED_0005
 
 > FAO TP 589 (management practices for fish): 'Make sure to divide the feeding into morning and afternoon rations'; 'juvenile fish benefit from an additional lunch-time feeding'; 'Always remove any uneaten fish food after 30 minutes, and adjust the next feeding ration accordingly'; 'If there is no food left after 30 minutes, increase the ration; if there is a lot left, decrease the ration'; 'If their appetite declines, or if they stop feeding altogether, this is a major sign that something is wrong with the unit'; feeding should be adjusted 'or even' stopped 'during colder winter months'. The routine list says: 'Feed the fish (2-3 times a day if possible), remove uneaten feed and adjust feeding rates' and 'At each feeding, check the behaviour and appearance of the fish.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 A1: accept FEED_0005 (read in the FAO PDF)
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

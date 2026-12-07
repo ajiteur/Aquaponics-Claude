@@ -126,8 +126,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -165,6 +164,12 @@
             "100"
           ],
           "result": "All quotes match the FAO PDF word for word."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A8: accept NPRB_0003 (read in the FAO PDF; replaces Batch 045 A3 keep-candidate)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {

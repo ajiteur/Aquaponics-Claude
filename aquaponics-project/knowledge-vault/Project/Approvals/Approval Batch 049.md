@@ -1,6 +1,6 @@
 # Approval Batch 049
 
-Status: waiting for Ajit. Opened 2026-12-06 in the thread "Design and maintain the floating raft beds". Ajit asked for the raft bed size, what the plants grow on, how the raft carries the weight over time, and how and when to clean it. He approved option A (research plus raft bed calculator) on 2026-12-06. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved as recommended by Ajit on 2026-12-07 (06:21 Europe/Amsterdam, "All recommended"), with Batches 048-050 in one reply; see [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]]. Opened 2026-12-06 in the thread "Design and maintain the floating raft beds". Ajit asked for the raft bed size, what the plants grow on, how the raft carries the weight over time, and how and when to clean it. He approved option A (research plus raft bed calculator) on 2026-12-06. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/raft_bed_facts.json`. Model: `data/knowledge/models/raft_bed_models.json`, `src/raft_bed.py`. Run: `runs/raft_bed.json`. Prices: `data/catalog/candidates_batch_049_v0.jsonl`. Answer note: [[Learnings/Raft Beds|Raft Beds]].
 

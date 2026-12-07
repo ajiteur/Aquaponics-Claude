@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - topic/oxygen-water-quality
   - concept/fish-temperature-response
@@ -26,8 +26,6 @@ tags:
 # FEED_0023
 
 > FAO TP 589 on tilapia and temperature: 'Although tilapias briefly tolerate water temperatures extremes of 14 and 36 °C, they do not feed or grow below 17 °C, and they die below 12 °C. The ideal range is 27-30 °C' (p. 110). Table 7.1 gives Nile tilapia a vital range of 14-36 °C, an optimal range of 27-30 °C, dissolved oxygen >4 mg/litre, crude protein in feed 28-32 percent and growth to '600 grams in 6-8 months' (p. 109). Fish appetite 'is directly related to water temperature, particularly for tropical fish such as tilapia, so remember to adjust or even stop feeding during colder winter months' (p. 134). The troubleshooting table lists water temperature 'too high (>33 °C) or too low (<15 °C)': when too high, fish 'will stop eating'; when too low, 'some fish may not eat'; in winter, insulate and heat the tanks and 'reduce the amount of fish food' (p. 139).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 C2: accept FEED_0023
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

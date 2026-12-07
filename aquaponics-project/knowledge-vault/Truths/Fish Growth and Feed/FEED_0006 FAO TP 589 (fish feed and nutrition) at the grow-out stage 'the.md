@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
 ---
@@ -22,8 +22,6 @@ tags:
 # FEED_0006
 
 > FAO TP 589 (fish feed and nutrition): at the grow-out stage 'the feeding rate for most cultured fish (as discussed in this publication) is 1-2 percent of their body weight per day'; 'In general, fish eat all they need to eat in a 30 minute period. After this length of time, remove any food'; 'Feed should be stored in dark, dry, cool and secure conditions'; 'Warm wet fish feed can rot'; feed 'should not be stored for too long and should be purchased fresh and used immediately'; 'spoiled feed should never be fed to fish'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 A2: accept FEED_0006 (read in the FAO PDF)
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

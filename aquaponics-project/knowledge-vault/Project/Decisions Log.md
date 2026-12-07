@@ -9,6 +9,15 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Neem and pyrethrum are "not proven safe" in the guide** until UQ-026 is settled (proposed in [[Project/Approvals/Approval Batch 053|Approval Batch 053]] C1, waiting for Ajit). Bt on leaves and beneficial insects are the fixes all sources accept.
 - **Branch on PR #142's head**, because PR #142 owns the problem guide and the vault records. Batch number 053 from the coordinator's list (051 biofilter, 052 labour).
 
+## 2026-12-07: Approval Batches 048 to 050 approved
+
+- **Approve Batches 048, 049 and 050 as recommended.** Decided by Ajit ("All recommended", project chat, 2026-12-07 06:21 Europe/Amsterdam). Twenty truths are accepted. See [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]].
+- **FAO TP 589 truths read in the FAO PDF are accepted** (Batch 048 A1-A8). The reproduction rule of Batches 039 and 045 is met for them. RAFT_0004 was not in the PDF check, so it stays a candidate.
+- **Keep the SRAC 282 feeding plan and the UVI feed rate band as defaults** (Batch 048 D1, D2). FAO values are recorded as a small-unit context only.
+- **Rafts default to 2 x 4 ft and are rinsed wet** (Batch 049 C1, C2). Sanitise-and-dry is a switch for a food-safety plan.
+- **A night power cut uses the rest case and the backup holds 3.5 mg/L** (Batch 050 C1, C2). Indian battery hours are nameplate, an upper bound (C3).
+- **Decided but not built yet:** wire the Batch 049 prices into cost per kg with the set-up and spares work (044 C3).
+
 ## 2026-12-06: Find fish survival time in a power cut
 
 - **Answer persona question 1: minutes to low DO in a power cut, backup size and cost, and a game power-cut timer.** Ajit chose option C on the plan card (2026-12-06). Ajit had picked the question from the persona review ("All 4 questions are worth starting").

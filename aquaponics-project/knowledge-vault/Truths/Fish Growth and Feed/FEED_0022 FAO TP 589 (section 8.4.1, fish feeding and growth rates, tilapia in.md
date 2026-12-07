@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-feeding-ration
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # FEED_0022
 
 > FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in a 1 000 litre tank): 'newly stocked fingerling-sized fish weigh about 50 grams. Juvenile fish can be fed about 3 percent of their body weight per day'; 40 fingerlings 'would weigh 2 000 g, and together they would eat approximately 60 g of fish feed per day'; after 2-3 months the fish weigh 80-100 g each (3 200-4 000 g) and 'should be able to eat 80-100 g of feed per day' (about 2.5 percent, our arithmetic); at 500 g each (20 000 g) they 'eat 200 g of fish feed per day' (1 percent, our arithmetic). 'Continue to feed the fish as much as they will eat, but increase the ration slowly to prevent wasted food.' 'For tilapia grown in good water quality at 25 °C, it takes 6-8 months to grow from as stocking size of 50 g to a harvest size of 500 g.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 C1: accept FEED_0022
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

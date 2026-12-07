@@ -103,12 +103,18 @@ class RunFileTests(unittest.TestCase):
 
 
 class TruthTests(unittest.TestCase):
-    def test_truths_are_batch_049_candidates(self):
+    def test_truths_are_batch_049_truths(self):
+        # Approval Batch 049 (Ajit, 2026-12-07) accepted 7 of the 11; the rest stay candidates.
+        accepted = {"RAFT_0001", "RAFT_0002", "RAFT_0003", "RAFT_0005", "RAFT_0008", "RAFT_0009", "RAFT_0010"}
         facts = json.loads(FACTS.read_text(encoding="utf-8"))["facts"]
         self.assertEqual([f["fact_id"] for f in facts], [f"RAFT_{i:04d}" for i in range(1, len(facts) + 1)])
         for f in facts:
             self.assertEqual(f["approval_batch"], "batch_049")
-            self.assertEqual(f["status"], "provisional")
+            if f["fact_id"] in accepted:
+                self.assertEqual(f["status"], "accepted")
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
+            else:
+                self.assertEqual(f["status"], "provisional")
             self.assertIn(f["source_metadata"]["source_tier"], ("tier_1", "tier_2", "tier_3"))
             self.assertIn(f["review_metadata"]["corroboration"]["status"], ("corroborated", "single_source", "conflicting"))
 

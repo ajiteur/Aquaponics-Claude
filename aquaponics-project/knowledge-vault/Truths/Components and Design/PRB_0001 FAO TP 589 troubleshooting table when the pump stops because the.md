@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operating_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - topic/oxygen-water-quality
   - concept/pumps-aeration
@@ -24,8 +24,6 @@ tags:
 # PRB_0001
 
 > FAO TP 589 troubleshooting table: when the pump stops because the power is off, oxygen drops; options are a DC backup system where mains power is unreliable, pouring sump water into the fish tank by hand every 1-2 hours until power returns, or an elevated 200-litre container that slowly releases water to make bubbles. When the pump stops with the power on, it is broken, faulty or clogged: 'Check and clear any obstructions on pre-filter or in pipes', and swap a faulty pump quickly.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 A3: accept PRB_0001 (read in the FAO PDF)
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

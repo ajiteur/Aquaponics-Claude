@@ -1,6 +1,6 @@
 # Approval Batch 050
 
-Status: waiting for Ajit. Opened 2026-12-06 in the thread "Find fish survival time in a power cut". Ajit chose option C on 2026-12-06: minutes to low DO, backup size and cost, and a game power-cut timer. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep Tier 3, low-confidence or single-source truths as candidates.
+Status: approved as recommended by Ajit on 2026-12-07 (06:21 Europe/Amsterdam, "All recommended"), with Batches 048-050 in one reply; see [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]]. Opened 2026-12-06 in the thread "Find fish survival time in a power cut". Ajit chose option C on 2026-12-06: minutes to low DO, backup size and cost, and a game power-cut timer. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep Tier 3, low-confidence or single-source truths as candidates.
 
 Evidence: `data/knowledge/atomic_facts/power_cut_facts.json`. Model: `data/knowledge/models/power_cut_models.json`, `src/power_cut.py`. Run: `runs/power_cut.json` (`run.bat power_cut`). Answer note: [[Learnings/Fish Survival in a Power Cut|Fish Survival in a Power Cut]].
 

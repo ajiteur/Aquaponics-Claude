@@ -4,17 +4,17 @@ domain: "physiology"
 topic: "Oxygen and Water Quality"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fernandes_rantin_1989_via_conphys_cot029"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/power_cut_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - physiology
-  - candidate
+  - accepted
   - topic/oxygen-water-quality
   - topic/fish-growth-feed
   - concept/dissolved-oxygen-needs
@@ -25,8 +25,6 @@ tags:
 # PWR_0003
 
 > Critical oxygen level ([O2]crit) of Nile tilapia (Oreochromis niloticus): 11 +/- 3 percent air saturation at 25 C for 301 +/- 46 g fish, and 19 percent at 35 C (Fernandes and Rantin 1989, converted from mmHg with 100 percent saturation = 159 mmHg, in a Conservation Physiology compilation table).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 050 A3: accept PWR_0003
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 
