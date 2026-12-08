@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (16)
+## Truths (17)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -35,6 +35,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/NCD_0006 Johnny's Selected Seeds cilantro production guide germination|NCD_0006 Johnny's Selected Seeds cilantro production guide germination]] (provisional)
 - [[Truths/Plants and Light/NCD_0007 Lopez and Garcia (Produce Grower, February 2021), from Purdue trials|NCD_0007 Lopez and Garcia (Produce Grower, February 2021), from Purdue trials]] (provisional)
 - [[Truths/Plants and Light/NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug|NUR_0001 Ball Seed's vegetable and herb plug growing chart gives, for plug]] (provisional)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
 
 ## Related Notes
 

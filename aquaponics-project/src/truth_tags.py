@@ -97,6 +97,7 @@ CONCEPTS = {
     "aquaponics-principles": ("Aquaponics Principles", "system-basics"),
     "growing-methods": ("Growing Methods Compared", "system-basics"),
     "water-use": ("Water Use per kg", "system-basics"),
+    "species-legal-status": ("Species Legal Status by Market", "system-basics"),
 }
 SPECIES_CATALOG = PROJECT_ROOT / "data" / "catalog" / "species_sizing_v0.json"
 

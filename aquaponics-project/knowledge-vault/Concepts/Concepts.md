@@ -83,6 +83,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (9 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (30 truths)
 - [[Concepts/Water Use per kg|Water Use per kg]] (28 truths)
+- [[Concepts/Species Legal Status by Market|Species Legal Status by Market]] (11 truths)
 
 ## Related Notes
 

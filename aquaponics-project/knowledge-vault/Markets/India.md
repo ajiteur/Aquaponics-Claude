@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (34)
+## Truths (38)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -64,6 +64,13 @@ Check each note's context before reusing a value.
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Truths/Plants and Light/SLM_0003 At GKVK (UAS Bangalore) mean bright sunshine runs about 8.8 to 9.6|SLM_0003 At GKVK (UAS Bangalore) mean bright sunshine runs about 8.8 to 9.6]] (provisional)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/LEG_0001 The Department of Fisheries (Government of India), in its reply|LEG_0001 The Department of Fisheries (Government of India), in its reply]] (provisional)
+- [[Truths/System Basics/LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April|LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April]] (provisional)
+- [[Truths/System Basics/LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its|LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its]] (provisional)
+- [[Truths/System Basics/LEG_0011 MICoR (Australian Government export conditions database) for Lactuca|LEG_0011 MICoR (Australian Government export conditions database) for Lactuca]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 

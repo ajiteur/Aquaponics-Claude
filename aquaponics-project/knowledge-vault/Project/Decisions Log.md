@@ -6,6 +6,12 @@ Newest first. Each entry gives the decision, why, and who made it.
 
 - **One merge and one approval a day.** Decided by Ajit (2026-12-08 17:26 Europe/Amsterdam): "Let us use one combined PR per day and one fixed approval each day." The Gatekeeper folds all ready PRs into the daily PR and sends one fixed list. The daily PR and list go out at 17:00 Europe/Amsterdam (Ajit confirmed 2026-12-08). Work that is ready after the list goes into the next day's PR.
 
+## 2026-12-08: Filter species by legal status before ranking
+
+- **Build a legal-status register of fish and crops per market, and use it as a filter.** Asked by Ajit (project chat, 2026-12-08): "make a separate list of banned seeds and fishes in india and EU ... run it across decision making". Plan B approved by Ajit (2026-12-08): India national and four states, EU, Netherlands, plus where African catfish is legal and proven.
+- **A banned pair is not ranked; other statuses are shown.** Proposed by Claude. Why: a ranking must not show a combination a farm cannot legally run. "Not checked" is flagged, never read as allowed. See [[Project/Approvals/Approval Batch 056|Approval Batch 056]] B1-B3.
+- **Where catfish pays is decided by cost per kg, not by the register.** Proposed by Claude, after the Glados review. Why: India and the Netherlands are test markets only (2026-12-02).
+
 ## 2026-12-08: Approval Batches 051 to 055 approved
 
 - **Approve Batches 051 to 055 as recommended.** Decided by Ajit ("Approve as recommended", 2026-12-08 16:56 Europe/Amsterdam), after he merged PR #142 and tagged save-point-029. Twenty-five truths are accepted. See [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]].
