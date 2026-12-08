@@ -1,0 +1,684 @@
+{
+  "description": "Atomic facts for the species legal status register (may a fish or crop be farmed, or its seed imported, in a market), added 2026-12-08 (Approval Batch 056, candidates). Register: data/knowledge/regulatory/species_legal_status_v0.json; filter: src/species_legal.py. Reliability recorded per AGENTS.md 6A. Not legal advice.",
+  "facts": [
+    {
+      "fact_id": "LEG_0001",
+      "statement": "The Department of Fisheries (Government of India), in its reply affidavit to the National Green Tribunal in O.A. No. 718 of 2024 (3 July 2025), cites its letter of 19.12.1997 ('Unauthorised introduction of exotic magur and big head - controlling measures'), its letter of 10.01.2013 reaffirming the ban, and its letter of 20.02.2019 asking States to enforce the NGT Principal Bench judgment in O.A. No. 435 of 2018, which bans breeding and culture of exotic magur (Clarias gariepinus) in all States and Union Territories.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India (all States and UTs)"
+      },
+      "qualifiers": {
+        "species": "Clarias gariepinus"
+      },
+      "source_metadata": {
+        "source_id": "dof_ngt_affidavit_oa718_2024",
+        "source_type": "official_court_filing",
+        "source_tier": "tier_1",
+        "citation": "Department of Fisheries, MoFAH&D, Government of India. Reply affidavit on behalf of Respondent 5 in O.A. No. 718 of 2024 (NGT), 3 July 2025. https://www.greentribunal.gov.in/sites/default/files/news_updates/Reply%20Affidavit%20on%20behalf%20of%20R-%205%20in%20OA%20No%20718%20of%202024%20(NEWS%20ITEM%20TITLED%20SARVEKSHAN%20YAMUNA%20NADEE%20ME%20DESI%20PRAJATI%20KEE%20MACHHALIYAN%20GHATEE%20VIDESHI%20BADHEE%20SARVE.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Sworn filing of the national fisheries department to the NGT; read through the web-fetch tool (letter numbers quoted from it).",
+        "confidence_reason": "Ajit's claim (2026-12-08) is confirmed. A 2024 NGT order listing and trade press describe the same ban. Read method: web-fetch summary with quoted letter titles, not the PDF itself.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "dof_ngt_affidavit_oa718_2024",
+            "ngt_order_maa_durga_2024",
+            "seafoodsource_india_catfish"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through the web-fetch tool, not the PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0002",
+      "statement": "Guidelines for Responsible Farming of Tilapia in India (revised April 2020, Department of Fisheries): 'Farms of any size are allowed to do tilapia culture'; 'Farming of only Monosex male/sterile (through either hormonal manipulation or cross breeding)'; 'Nurseries should procure sex reversed tilapia (SRT) seed only from the registered hatcheries'; farmers 'shall apply to the State Fisheries Department in the prescribed Proforma'; 'Farms intending to undertake re-circulatory farming practice including RAS and BFT should register', 'with a stocking density of not more than 150 nos/m3' and 'provision of floating feeds'; 'the farm and hatchery should not have a direct connection to the natural streams and rivers and canals.'",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India"
+      },
+      "qualifiers": {
+        "species": "Oreochromis niloticus",
+        "system_type": "RAS / BFT"
+      },
+      "source_metadata": {
+        "source_id": "dof_tilapia_guidelines_2020",
+        "source_type": "official_guideline",
+        "source_tier": "tier_1",
+        "citation": "Department of Fisheries, MoFAH&D, Government of India (2020). Guidelines for Responsible Farming of Tilapia in India, revised April 2020. https://www.dof.gov.in/static/uploads/2025/08/5b11d46b28883fbf74f4738caae739ab.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official national guideline, read through the web-fetch tool (dof.gov.in blocked by the container proxy).",
+        "confidence_reason": "Single official document. An older undated version said 'Each Farm should not be less than 1.0 Acre water spread area'; the 2020 revision replaces it. Aquaponics is not named; RAS is the closest named system. State rules not checked.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "dof_tilapia_guidelines_2020"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "aquaponics not named; read through the web-fetch tool"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0003",
+      "statement": "The Union list of invasive alien species (Implementing Regulation (EU) 2016/1141, consolidated 7 August 2025) names 12 fish (Ameiurus melas, Channa argus, Fundulus heteroclitus, Gambusia affinis, Gambusia holbrooki, Lepomis gibbosus, Misgurnus anguillicaudatus, Misgurnus bipartitus, Morone americana, Perccottus glenii, Plotosus lineatus, Pseudorasbora parva). Clarias gariepinus, Oreochromis niloticus, Cyprinus carpio and Ipomoea aquatica are not on the list.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "European Union"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "eu_2016_1141_consolidated_2025",
+        "source_type": "official_regulation",
+        "source_tier": "tier_1",
+        "citation": "Commission Implementing Regulation (EU) 2016/1141 adopting the list of invasive alien species of Union concern, consolidated version 7 August 2025. https://eur-lex.europa.eu/eli/reg_impl/2016/1141/2025-08-07/eng/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "EUR-Lex consolidated text (documentation, no legal effect itself); list read through the web-fetch tool.",
+        "confidence_reason": "Closed official list; absence is clear. The aquatic plant count was not firm in the fetched reading (about 14), so it is not stated.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "eu_2016_1141_consolidated_2025"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "tilapia",
+          "common_carp",
+          "basil",
+          "lettuce",
+          "coriander"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0004",
+      "statement": "Council Regulation (EC) No 708/2007 (consolidated 2 April 2022), Article 2(5): 'This Regulation, except for Article 3, Article 4(1) and Article 4(2)(a), shall not apply to the species listed in Annex IV.' Annex IV Part A lists Clarias gariepinus (African catfish) and Cyprinus carpio (common carp); O. niloticus (Nile tilapia) is listed only in Part B (French overseas departments). Article 2(7): 'Chapters III to VI shall not apply to movements of alien or locally absent species' to closed aquaculture facilities, where transport prevents escape; Article 3(3) defines a 'Closed aquaculture facility' as 'a land-based facility' with water recirculation that prevents escape.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "European Union"
+      },
+      "qualifiers": {
+        "system_type": "closed aquaculture facility"
+      },
+      "source_metadata": {
+        "source_id": "eu_708_2007_consolidated_2022",
+        "source_type": "official_regulation",
+        "source_tier": "tier_1",
+        "citation": "Council Regulation (EC) No 708/2007 concerning use of alien and locally absent species in aquaculture, consolidated version 2 April 2022. https://eur-lex.europa.eu/eli/reg/2007/708/2022-04-02/eng/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "EUR-Lex consolidated regulation, quoted through the web-fetch tool.",
+        "confidence_reason": "Official text; the Dutch NVWA register of closed facilities (LEG_0005) shows catfish and tilapia farms working under Article 3(3).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "eu_708_2007_consolidated_2022",
+            "nvwa_exoten_aquacultuur_2017"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "tilapia",
+          "common_carp"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0005",
+      "statement": "NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan artikel 3, punt 3 van Verordening (EG) Nr. 708/2007' (January 2017): 28 firms; Afrikaanse meerval (Clarias gariepinus) 12 firms, tilapia (Oreochromis niloticus) 5, karper (Cyprinus carpio, incl. koi) 5, regenboogforel 7.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "Netherlands"
+      },
+      "qualifiers": {
+        "system_type": "closed aquaculture facility"
+      },
+      "source_metadata": {
+        "source_id": "nvwa_exoten_aquacultuur_2017",
+        "source_type": "official_register",
+        "source_tier": "tier_1",
+        "citation": "NVWA (January 2017). Aquacultuurbedrijven die exoten houden en voldoen aan artikel 3, punt 3 van Verordening (EG) Nr. 708/2007. https://www.nvwa.nl/binaries/nvwa/documenten/dier/visserij/aquacultuur/visbedrijven/lijst-met-bedrijven-met-exoten-in-gesloten-aquacultuurvoorzieningen/lijst-bedrijven-exoten-in-aquacultuur-nvwa-januari-2017.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official Dutch register with permit numbers, read through the web-fetch tool.",
+        "confidence_reason": "Official, but dated January 2017; the current count is not known.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nvwa_exoten_aquacultuur_2017"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "tilapia",
+          "common_carp"
+        ],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "2017 snapshot"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0006",
+      "statement": "The NVWA names a permit for fish farms: page 'Viskwekerij: vergunning', pointing to 'Vergunning aanvragen aquacultuurproductiebedrijven', and keeps a 'register vergunninghoudende aquacultuurproductiebedrijven'.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "Netherlands"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "nvwa_viskwekerij_vergunning",
+        "source_type": "official_web_page",
+        "source_tier": "tier_1",
+        "citation": "NVWA, 'Viskwekerij: vergunning' (permit page for fish farms). https://www.nvwa.nl/onderwerpen/erkenningen-registraties-en-vergunningen/aanvragen-en-informatie-per-bedrijfstype-product-of-activiteit/viskwekerij-vergunning"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official page, but only its heading and pointer could be read; the permit scope and any small-unit exemption are gaps.",
+        "confidence_reason": "The permit exists (page title plus register name); its conditions are not read.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "nvwa_viskwekerij_vergunning",
+            "nvwa_exoten_aquacultuur_2017"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "permit conditions not read"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0007",
+      "statement": "A Ministry of Marine Affairs and Fisheries (KKP) extract on invasive fish, based on Peraturan Menteri Kelautan dan Perikanan Nomor 19/PERMEN-KP/2020 (prohibits import, culture, circulation and export of harmful ('membahayakan') and detrimental ('merugikan') fish), does not list Clarias gariepinus or Oreochromis niloticus; it lists other tilapiines such as 'Tilapia sparrmanii (Smith, 1840)' and 'Coptodon zillii (Gervais, 1848)' as detrimental.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "Indonesia"
+      },
+      "qualifiers": {
+        "species": "Clarias gariepinus"
+      },
+      "source_metadata": {
+        "source_id": "kkp_ikan_invasif_extract",
+        "source_type": "official_document_extract",
+        "source_tier": "tier_1",
+        "citation": "KKP (Ministry of Marine Affairs and Fisheries, Indonesia). Ikan Invasif (extract with Lampiran 1 lists), PPID document. https://ppid.kkp.go.id/media/uploads/document_information_public/Ikan_Invasif.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official extract only; the annex of the regulation itself came back empty in the fetched copy.",
+        "confidence_reason": "Absence from a partial list. Read the full Lampiran of Permen KP 19/2020 before this is firm.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "kkp_ikan_invasif_extract"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "partial list"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0008",
+      "statement": "FAO Cultured Aquatic Species fact sheet for North African catfish (reproduced by The Fish Site, 2012): 'almost pan-African distribution'; 'Nigeria is by far the largest producer of farmed North' African catfish; in Europe 'African catfish are produced through recirculation aquaculture systems (RAS)' (Netherlands, Belgium); Egypt is named as a place where 'farming activities also occur'; adults have an 'air-breathing labyrinthic organ arising from gill arches'.",
+      "domain": "regulation",
+      "type": "production_context",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {},
+      "qualifiers": {
+        "species": "Clarias gariepinus"
+      },
+      "source_metadata": {
+        "source_id": "fao_casip_clarias_thefishsite",
+        "source_type": "fact_sheet_reproduction",
+        "source_tier": "tier_2",
+        "citation": "The Fish Site (2012). Cultured Aquatic Species: North African catfish, credited to the FAO Cultured Aquatic Species Information Programme. https://thefishsite.com/articles/cultured-aquatic-species-north-african-catfish"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO content through a trade-site reproduction (2012), not the FAO page itself.",
+        "confidence_reason": "FAO origin, corroborated for Nigeria by an Abuja aquaponic trial (GLB_0001) and for the Netherlands by the NVWA register (LEG_0005). Old (2012).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_casip_clarias_thefishsite",
+            "oladimeji_2020_fsn",
+            "nvwa_exoten_aquacultuur_2017"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "reproduction of the FAO sheet"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0009",
+      "statement": "European Commission aquaculture country page for Hungary: 'The most important intensively reared species is African catfish (Clarias gariepinus)'; total Hungarian aquaculture output 28.6 thousand tonnes in 2024 (all species; catfish volume not given).",
+      "domain": "regulation",
+      "type": "production_context",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "Hungary"
+      },
+      "qualifiers": {
+        "species": "Clarias gariepinus"
+      },
+      "source_metadata": {
+        "source_id": "ec_aquaculture_hungary",
+        "source_type": "official_web_page",
+        "source_tier": "tier_1",
+        "citation": "European Commission, EU aquaculture assistance mechanism: country information, Hungary. https://aquaculture.ec.europa.eu/country-information/hungary"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official EU page, read through the web-fetch tool.",
+        "confidence_reason": "Official statement of rank, no catfish volume.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "ec_aquaculture_hungary"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "imprecision",
+            "note": "no species volume"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0010",
+      "statement": "FAO/NACA Lecture Notes on Composite Fish Culture and its Extension in India (1985): 'common carp (Cyprinus carpio) in 1957 by CIFRI formed the other three component species in composite fish culture'; 'An association of the above six carps, therefore, ensures proper exploitation of the food niches in the pond.'",
+      "domain": "regulation",
+      "type": "production_context",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India"
+      },
+      "qualifiers": {
+        "species": "Cyprinus carpio"
+      },
+      "source_metadata": {
+        "source_id": "fao_naca_1985_composite_fish_culture_india",
+        "source_type": "technical_report",
+        "source_tier": "tier_2",
+        "citation": "FAO/NACA (1985). Lecture Notes on Composite Fish Culture and its Extension in India. NACA/TR/85/15. https://www.fao.org/4/AC229E/AC229E05.htm"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO/NACA technical notes, 1985; practice, not a legal text.",
+        "confidence_reason": "Shows common carp is standard Indian practice; no current legal text on common carp was read, so 'allowed' means 'no restriction found'.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "fao_naca_1985_composite_fish_culture_india"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "practice, not law; 1985"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0011",
+      "statement": "MICoR (Australian Government export conditions database) for Lactuca sativa seed to India: 'Import Permit | No'; 'Phytosanitary Certificate | Yes'; additional declaration (endorsement 1828) of freedom from listed pests, quarantine weed seeds and soil; 'All consignments must be free from India's Quarantine weed seeds as per schedule VIII of PQ order 2003'; legal basis cited as the Plant Quarantine (Regulation of Import into India) (Tenth Amendment) Order, 2019.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India",
+        "activity": "seed import"
+      },
+      "qualifiers": {
+        "species": "Lactuca sativa"
+      },
+      "source_metadata": {
+        "source_id": "micor_india_lactuca_seed",
+        "source_type": "official_database",
+        "source_tier": "tier_1",
+        "citation": "Australian Government DAFF, MICoR Plants: India, Lactuca sativa seed (reviewed 2026). https://micor.agriculture.gov.au/plants/india_in/lactuca-sativa-seed"
+      },
+      "review_metadata": {
+        "reviewed_from": "species legal register thread (web reads 2026-12-08)",
+        "read_date_local": "2026-12-08",
+        "research_report": "data/sources/research_reports/markdown/Species legal status by market.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Government database of another country recording India's conditions; the Indian order itself not read.",
+        "confidence_reason": "Official and reviewed in 2026, but second-hand for India.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "micor_india_lactuca_seed"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (species legal register thread), 2026-12-08"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "exporting-country database"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+      },
+      "added_date_local": "2026-12-08",
+      "approval_batch": "batch_056"
+    }
+  ]
+}
