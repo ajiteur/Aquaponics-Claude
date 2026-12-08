@@ -57,6 +57,7 @@ WATER_BALANCE_SCRIPT = PROJECT_ROOT / "src" / "water_balance.py"
 NURSERY_SCRIPT = PROJECT_ROOT / "src" / "nursery.py"
 REFERENCE_ET_SCRIPT = PROJECT_ROOT / "src" / "reference_et.py"
 EVAPORATIVE_COOLING_SCRIPT = PROJECT_ROOT / "src" / "evaporative_cooling.py"
+LABOUR_HOURS_SCRIPT = PROJECT_ROOT / "src" / "labour_hours.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -250,6 +251,23 @@ def water_line(s: dict, fmt) -> str:
             f" [transpiration basis: {w.get('transpiration_basis', 'n/a')}]"
             f" | L/kg plant {fmt(w.get('l_per_kg_plant'), 0)}, fish {fmt(w.get('l_per_kg_fish'), 0)},"
             f" both {fmt(w.get('l_per_kg_plant_and_fish'), 0)} (shared water: do not add)")
+
+
+def labour_task_hours(build: dict, drivers: dict, case: str, labour: dict, gaps: set) -> float | None:
+    """Owner hours per year from the task model (src/labour_hours.py, candidate, Batch 052). Hours only."""
+    import sys
+    if str(PROJECT_ROOT / "src") not in sys.path:
+        sys.path.insert(0, str(PROJECT_ROOT / "src"))
+    lh = load_module(LABOUR_HOURS_SCRIPT, "labour_hours")
+    unit = lh.unit_inputs(build["plant"], drivers["grow_area_m2"], fish_batches_per_yr=build.get("fish_batches_per_yr"))
+    unit["plant_kg_per_yr"] = drivers["plant_kg_yr"]
+    res = lh.unit_hours(unit)
+    if build.get("fish_batches_per_yr") is None:
+        gaps.add("labour task model: fish_batches_per_yr not given, so fish stocking hours are not counted")
+    labour["task_model"] = {"hours_per_week": res["hours_per_week"], "minutes_per_day": res["minutes_per_day"],
+                            "top_tasks": [t["label"] for t in res["tasks"][:3]],
+                            "gaps": [g["task_id"] for g in res["gaps"]]}
+    return res["hours_per_year"][{"low_cost": "low", "high_cost": "high"}.get(case, "mid")]
 
 
 def load_module(path: Path, name: str):
@@ -1347,7 +1365,9 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         per_m2 = pick(as_range(regime.get("hours_per_m2_yr")), case, "low")
         per_kg = pick(as_range(regime.get("hours_per_kg_output")), case, "low")
         hours = None
-        if per_m2 is not None:
+        if regime.get("task_model"):
+            hours = labour_task_hours(build, drivers, case, labour, gaps)
+        elif per_m2 is not None:
             hours = per_m2 * drivers["grow_area_m2"]
         elif per_kg is not None and drivers["plant_kg_yr"] is not None:
             hours = per_kg * (drivers["plant_kg_yr"] + (drivers["fish_kg_yr"] or 0))

@@ -1,0 +1,369 @@
+{
+  "model_id": "cycle_timeline_v0",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved_b1_pending_b2",
+  "approval_batch": "batch_054",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-08", "scope": "Approval Batch 054 B1: cycle_timeline_v0 steps, links, critical path and timeline approved for scenario use; C1 day 0 at the end of the build; C2 3 fill-and-test days, 7 as a sensitivity; C3 plant pace follows the feed; C4 first transplant on the first stocking day; C5 buy fingerlings by default, own nursery as a case; C6 game start-up in a later PR. Not covered: B2 supply_options and lead_time_levers, A7-A9 and the revised C5 (added after the list; next approval list)", "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"},
+  "label": "Full-cycle timeline: the steps from a built, empty unit to steady fish and plant harvests, with the order between steps (what must finish before what), lead times, slack and the critical path. Scenario estimate, not validated. Not fish safety.",
+  "_how_to_edit": "Rules for src/cycle_timeline.py. Durations come from the existing models (biofilter start-up, fish growth and stagger, fish nursery phase, planting schedule, crop catalog) or from the truths named here. A value with no source is null and is reported as a gap; the timeline then counts from the end of the last sourced step. The unit, crop, fish, water temperature and start method are inputs, not places.",
+  "steps": {
+    "build": {
+      "label": "Build the unit (tanks, plumbing, beds, pumps, shade or greenhouse)",
+      "days": {
+        "low": null,
+        "high": null
+      },
+      "kind": "gap",
+      "basis": "No source gives the build time of a small unit in days or person-hours (UMD EM-2023-0698 gives steps and 'up to four people' to place the tank, CYT_0005). Two commercial US case studies give the whole build-to-running time: Traders Hill Farms about 3 months, as little as 1 month (CYT_0001), and Lily Pad Farm January to May 2010, owners and volunteers (CYT_0002). These include greenhouse retrofit and acclimation, so they are reported as commercial context, not used as the starter-unit build time.",
+      "commercial_context_days": {
+        "low": 30,
+        "high": 150,
+        "truths": [
+          "CYT_0001",
+          "CYT_0002"
+        ]
+      },
+      "truths": [
+        "CYT_0001",
+        "CYT_0002",
+        "CYT_0005"
+      ]
+    },
+    "fill_and_test": {
+      "label": "Fill, run the pumps, fix leaks, let the chlorine go",
+      "days": {
+        "low": 2,
+        "high": 3
+      },
+      "kind": "sourced",
+      "basis": "FAO TP 589: 'cycle the water for at least two days in order to let any chlorine dissipate'; start cycling after 2-3 days with no problems (PRB_0004). Oklahoma State HLA-6729: dechlorinate two to three days with aeration (CYT_0003). UMD: 24 h of circulation removes chlorine (CYT_0005). Stellenbosch: test run a week before the fish (CYT_0004) is a longer, single-source option.",
+      "sensitivity_high_days": 7,
+      "truths": [
+        "PRB_0004",
+        "CYT_0003",
+        "CYT_0004",
+        "CYT_0005"
+      ]
+    },
+    "biofilter_cycling": {
+      "label": "Grow the biofilter bacteria (cycling)",
+      "days": "from src/biofilter_startup.py: ready_day for the start method, water temperature, pH and growth case",
+      "kind": "model",
+      "basis": "Candidate biofilter start-up model (Approval Batch 051, BFS_0001-0014).",
+      "truths": [
+        "BFS_0001",
+        "BFS_0003",
+        "BFS_0004",
+        "BFS_0006"
+      ]
+    },
+    "fish_supply": {
+      "label": "Fingerlings ready to stock",
+      "own_nursery_days": {
+        "value": 84,
+        "basis": "UVI nursery, 1 g to 50 g in 12 weeks (fish stage model phases.nursery, FST_0006).",
+        "truths": [
+          "FST_0006"
+        ]
+      },
+      "purchase_lead_days": {
+        "value": null,
+        "kind": "gap",
+        "basis": "No sourced supplier lead time for fingerling orders. Ask the hatchery (farm-visit question)."
+      },
+      "basis": "Each tank needs one batch of fingerlings on its stocking day. With an own nursery, the batch starts one nursery phase before that day. The ways to source fish are in supply_options.fish."
+    },
+    "first_sowing": {
+      "label": "Sow the first plant group in the nursery",
+      "days": "catalog sow_to_transplant_days of the crop (planting schedule model)",
+      "kind": "model",
+      "truths": [
+        "NUR_0002"
+      ],
+      "basis": "The ways to source plants are in supply_options.plants."
+    }
+  },
+  "order_rules": {
+    "stock_after_cycling": {
+      "text": "Fishless and seeded starts: stock the first tank when the biofilter is ready (ammonia and nitrite near zero, nitrate rising). Fish-in starts: stock the first tank on the first cycling day at a light load.",
+      "truths": [
+        "PRB_0004",
+        "CYT_0004",
+        "BFS_0010"
+      ]
+    },
+    "first_transplant": {
+      "options": {
+        "with_first_fish": "Transplant the first plant group on the day the first tank is stocked (FAO: plants and fish after the cycle is complete; Stellenbosch: seedlings after the fish are stocked).",
+        "during_cycling": "Transplant the first group a set number of days before the first fish (FAO: plants 'can be added a little bit earlier', with a risk of nutrient deficiencies; Traders Hill starts propagation about 1.5 months into construction and the nitrogen cycle about 2 weeks into propagation)."
+      },
+      "default": "with_first_fish",
+      "during_cycling_lead_days": {
+        "value": null,
+        "kind": "gap",
+        "basis": "No source gives how many days before the fish. A user input."
+      },
+      "truths": [
+        "CYT_0001",
+        "CYT_0004",
+        "CYT_0006"
+      ]
+    },
+    "stock_next_tank": {
+      "text": "Stock tank k+1 one stagger interval after tank k. Stagger interval = fish cycle days (stock to market) / number of tanks (Batch 041 C3 stagger rule, FFP_0008).",
+      "truths": [
+        "FFP_0008",
+        "FST_0005"
+      ]
+    },
+    "restock": "Restock a tank on the day it is harvested (FAO TP 589 staggered method, FST_0005; Lily Pad crib every 37 days, FFP_0008).",
+    "plant_pace": {
+      "options": {
+        "weekly": "Transplant one more planting group every planting interval from the first transplant until all groups are in (planting schedule default).",
+        "follow_feed": "Transplant the next group only when the daily feed covers the planted area at the low end of the crop's feed-ratio band (g feed per m2 per day). Plants then do not wait for nitrogen while the staggered tanks fill."
+      },
+      "default": "follow_feed",
+      "basis": "The grow-bed area is sized to the mean feed of a full, staggered unit (planting schedule method A). With one tank stocked, the feed is a small part of that mean. Ratio band per crop: catalog feeding_rate_ratio_g_per_m2_day (UVI 60-100)."
+    },
+    "steady_state": "Full rhythm starts on the later of (a) the first fish harvest (from then one tank is harvested and restocked each stagger interval) and (b) the first harvest of the last planting group (from then one group is harvested each planting interval). The timeline also reports the first day the daily feed reaches the mean feed of the full unit."
+  },
+  "sequencing_method": "Critical path method on finish-to-start links with a lag in days: earliest start = latest earliest-finish of the steps before it plus the lag; latest finish works back from the end milestone; slack = latest start - earliest start; the critical path is the chain of zero-slack steps. A loop or a missing step is an error.",
+  "limits": [
+    "Fish deaths are not applied: each tank keeps its stocked count (deaths: src/fish_mortality.py).",
+    "Plant growth does not respond to the low nitrogen of the first weeks; the follow-feed rule only stops planting groups that the feed cannot cover.",
+    "Build time of a small unit is a gap; the timeline counts from the end of the build.",
+    "Fingerling purchase lead time is a gap; an own nursery uses the UVI 84-day phase.",
+    "Tilapia only for the daily fish feed (carp has no daily growth model).",
+    "Water temperature, pH and start method are inputs. No location calendar.",
+    "No money: days, steps and feed only.",
+    "Lead-time levers: costs are gaps unless sourced; stocker fish keep the density count; fish-in with stockers is not run."
+  ],
+  "lead_time_levers": {
+    "_how_to_read": "Ways to cut the start-up lead time, each run as a case in runs/cycle_timeline.json (basil, starter unit, 28 C). Days saved = base full-rhythm day minus the case's. Costs are not counted unless a sourced price exists: a cost with no price is a gap. Scenario estimate, not validated.",
+    "levers": [
+      {
+        "id": "seeded_biofilter",
+        "how": "Start the biofilter with media from a working unit (about 10 % of the media in BFS_0012).",
+        "case": "seeded_start",
+        "days_saved_full_rhythm": 16,
+        "cost": "No purchase. Biosecurity risk: media from another system can carry pathogens in the biofilm (CYT_0007).",
+        "safer_option": "Grow your own seed media in a small container fed with plain household ammonia before the build ends (SRAC via CYT_0007).",
+        "truths": [
+          "BFS_0005",
+          "BFS_0012",
+          "CYT_0007"
+        ]
+      },
+      {
+        "id": "bottled_bacteria",
+        "how": "Add a commercial nitrifying-bacteria product.",
+        "case": null,
+        "days_saved_full_rhythm": null,
+        "cost": "Price is a gap.",
+        "note": "Not run: the sources conflict (BFS_0013 product helps, maker co-author; BFS_0014 no better than none; BFS_0012 slow). SRAC names a reputable product as the safe alternative to borrowed media (CYT_0007).",
+        "truths": [
+          "BFS_0012",
+          "BFS_0013",
+          "BFS_0014",
+          "CYT_0007"
+        ]
+      },
+      {
+        "id": "warm_cycling_water",
+        "how": "Heat the water to 30 C during fishless cycling only (bacteria range 17-34 C).",
+        "case": "lever_cycling_30c",
+        "days_saved_full_rhythm": 5,
+        "cost": "Heating energy for about 4 weeks: not run here (heat model, gap).",
+        "truths": [
+          "BFS_0001",
+          "BFS_0007"
+        ]
+      },
+      {
+        "id": "fish_in_light_start",
+        "how": "Stock one tank of fingerlings on the first cycling day.",
+        "case": "fish_in_stagger",
+        "days_saved_full_rhythm": 29,
+        "cost": "No purchase. Nitrite peak about 7.5 mg N/L; test-and-act holds it near 2 mg/L with 12-21 m3 of exchange water (Biofilter Start-up). Not fish safety.",
+        "truths": [
+          "BFS_0004",
+          "BFS_0010",
+          "CYT_0006"
+        ]
+      },
+      {
+        "id": "stocker_fingerlings",
+        "how": "Stock larger fingerlings: 79 g (UVI) or stocker size 100-150 g.",
+        "case": "lever_stock_100g / lever_stock_150g",
+        "days_saved_full_rhythm": {
+          "79_g": 36,
+          "100_g": 44,
+          "150_g": 78
+        },
+        "cost": "Price per stocker fish is a gap (ask the hatchery). The hatchery does the first weeks of growth.",
+        "note": "Fish per tank is held at the density count. The grow-bed area still uses the 50 g mean feed. Fish-in with stockers is not run: the start-up model uses its own fingerling load.",
+        "truths": [
+          "FISH_0006",
+          "CYT_0008"
+        ]
+      },
+      {
+        "id": "plant_whole_bed_with_iron",
+        "how": "Plant all groups weekly from the first fish and add chelated iron 1-2 mg/L for the first 3 months.",
+        "case": "plant_weekly",
+        "days_saved_full_rhythm": 16,
+        "cost": "Chelated iron price is a gap.",
+        "note": "Upper bound: the timeline does not slow plant growth when nitrogen is short, and FAO's iron dose does not add nitrogen. Feed is 8-25 g/m2/day for about 2 months.",
+        "truths": [
+          "CYT_0009"
+        ]
+      },
+      {
+        "id": "short_fill",
+        "how": "Fill and dechlorinate in 2 days (FAO minimum) instead of 3.",
+        "case": "lever_fill_2_days",
+        "days_saved_full_rhythm": 1,
+        "cost": "None.",
+        "truths": [
+          "PRB_0004"
+        ]
+      },
+      {
+        "id": "nurseries_during_build",
+        "how": "Start the plant nursery and any own fish nursery before the build is done.",
+        "case": "own_fish_nursery",
+        "days_saved_full_rhythm": 0,
+        "note": "Keeps the nurseries off the critical path; it does not shorten it. Traders Hill starts propagation 1.5 months into construction (CYT_0001).",
+        "truths": [
+          "CYT_0001",
+          "FST_0006"
+        ]
+      }
+    ],
+    "combined_case": {
+      "case": "lever_seeded_and_100g",
+      "days_saved_full_rhythm": 60,
+      "note": "Seeded biofilter plus 100 g stockers: full rhythm on day 144 instead of 204."
+    },
+    "_sources": "As supply_options: truths per lever; days saved are model outputs from these inputs, not source values."
+  },
+  "supply_options": {
+    "_how_to_read": "Ways to source fish and plants, as a choice for the timeline (inputs fish_supply and plant_supply). Each option says what it changes in the timeline, and its extra cost, risk and availability. Availability and prices depend on the market and the supplier, so they are inputs: null means not known yet (gap), never a guess. Add a new option here; the code reads it. Scenario estimate, not validated.",
+    "fish": {
+      "buy_fingerling_50g": {
+        "label": "Buy 50 g fingerlings",
+        "stock_g": 50,
+        "own_nursery_days": 0,
+        "nursery_waits_for_unit": false,
+        "extra_cost": "base",
+        "risk": "Base case (FAO TP 589 stocks about 50 g, FST_0005).",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": [
+          "FST_0005"
+        ]
+      },
+      "buy_juvenile_79g": {
+        "label": "Buy 79 g juveniles",
+        "stock_g": 79,
+        "own_nursery_days": 0,
+        "nursery_waits_for_unit": false,
+        "extra_cost": null,
+        "risk": "UVI stocking size (FISH_0006).",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": [
+          "FISH_0006"
+        ]
+      },
+      "buy_stocker_100g": {
+        "label": "Buy 100 g stockers",
+        "stock_g": 100,
+        "own_nursery_days": 0,
+        "nursery_waits_for_unit": false,
+        "extra_cost": null,
+        "risk": "Stocker size is grown by the hatchery at high density (CYT_0008); fewer suppliers may sell it.",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": [
+          "CYT_0008"
+        ]
+      },
+      "buy_stocker_150g": {
+        "label": "Buy 150 g stockers",
+        "stock_g": 150,
+        "own_nursery_days": 0,
+        "nursery_waits_for_unit": false,
+        "extra_cost": null,
+        "risk": "As 100 g stockers; heavier fish to transport.",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": [
+          "CYT_0008"
+        ]
+      },
+      "own_nursery_from_fry_separate": {
+        "label": "Buy 1 g fry, nurse them in a separate nursery (started before the build is done)",
+        "stock_g": 50,
+        "own_nursery_days": 84,
+        "nursery_waits_for_unit": false,
+        "extra_cost": "Fry are cheaper per fish than fingerlings, but the nursery needs its own tanks, water and work (prices: gap).",
+        "risk": "Nursery deaths are about 10 times the grow-out rate (fish deaths model, Batch 043).",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": [
+          "FST_0006"
+        ]
+      },
+      "own_nursery_from_fry_in_unit": {
+        "label": "Buy 1 g fry, nurse them in a tank of the new unit",
+        "stock_g": 50,
+        "own_nursery_days": 84,
+        "nursery_waits_for_unit": true,
+        "extra_cost": "As the separate nursery, but no separate water system.",
+        "risk": "As above. The nursery tank needs the biofilter, so the nursery starts only when the biofilter is ready.",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": [
+          "FST_0006"
+        ]
+      }
+    },
+    "plants": {
+      "seeds_separate_nursery": {
+        "label": "Sow seeds in a separate nursery (can start before the build is done)",
+        "nursery_days": "catalog sow_to_transplant_days",
+        "nursery_waits_for_unit": false,
+        "extra_cost": "base",
+        "risk": "Run a 10-seed germination test per seed lot (NPRB_0004).",
+        "availability": null,
+        "truths": [
+          "NUR_0002",
+          "NPRB_0004"
+        ]
+      },
+      "seeds_nursery_after_build": {
+        "label": "Sow seeds in a nursery that is ready only when the build is done",
+        "nursery_days": "catalog sow_to_transplant_days",
+        "nursery_waits_for_unit": true,
+        "extra_cost": "base",
+        "risk": "As above.",
+        "availability": null,
+        "truths": [
+          "NUR_0002"
+        ]
+      },
+      "buy_plugs": {
+        "label": "Buy nursery-grown seedlings (plugs) ready to transplant",
+        "nursery_days": 0,
+        "nursery_waits_for_unit": false,
+        "extra_cost": null,
+        "risk": "Bought plants can bring pests and diseases; check them before they go on the raft (not sourced yet).",
+        "availability": null,
+        "purchase_lead_days": null,
+        "truths": []
+      }
+    },
+    "_sources": "Each option lists its truths. The tier, confidence and citation of each truth are in data/knowledge/atomic_facts/ and in the vault note Learnings/Full Cycle Timeline.md, section 'Where the lead-time data comes from'. Prices, availability and purchase lead times are gaps (null)."
+  }
+}

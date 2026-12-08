@@ -1,0 +1,974 @@
+{
+ "description": "Atomic facts for biofilter start-up (cycling) in a new unit: cycling times, ammonia dose, seeding, fish-in stocking and action levels, nitrifier growth kinetics and free-ammonia inhibition, added 2026-12-07 (Approval Batch 051, candidates). Model rules are in data/knowledge/models/biofilter_startup_models.json. Reliability recorded per AGENTS.md 6A.",
+ "facts": [
+  {
+   "fact_id": "BFS_0001",
+   "statement": "FAO TP 589 (read through a grower guide that quotes it): biofilter cycling takes '3 to 5 weeks in normal conditions and up to two months in cool water', 'about 25 to 40 days in good conditions'; ammonia-oxidising bacteria start within 5 to 7 days of the first ammonia dose, and nitrite rises after another 5 to 7 days; the bacteria range is 17 to 34 C.",
+   "domain": "water_quality",
+   "type": "range",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics",
+    "temperature_c": "17-34"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_aquaponicsdiyer_reproduction",
+    "source_type": "grower_guide_quoting_fao",
+    "source_tier": "tier_3",
+    "citation": "AquaponicsDIYer Team, 'Fishless Cycling in Aquaponics, Step by Step', updated 3 October 2026, quoting Somerville et al. 2014, FAO Fisheries and Aquaculture Technical Paper 589. https://www.aquaponicsdiyer.com/fishless-cycling-aquaponics/"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "FAO TP 589 is Tier 1, but the PDF is blocked from the cloud container and Ajit's computer was offline; read through a grower guide's quotes, not the PDF.",
+    "confidence_reason": "The 3-6 week span agrees with PRB_0004 (FAO TP 589 management chapter, also read through a reproduction), Tyson and Simonne 3-4 weeks (BFS_0003) and Colorado Aquaponics 20-30 days (BFS_0004). The 5-7 + 5-7 day phases match Colorado's 10 + 10 days.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_somerville_2014",
+      "tyson_simonne_2014_hs1252",
+      "colorado_aquaponics_sawyer_slides"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "read through a reproduction"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0002",
+   "statement": "SRAC 4502 (DeLong and Losordo 2012), fishless start: 'Add sufficient ammonium hydroxide to raise the total ammonia level to between 3 and 5 mg/L'; 60 ml of 10 % household ammonia raises 3,785 L by about 1.6 mg/L; 'Increase system alkalinity to about 150 mg/L initially', with better Nitrobacter establishment 'at a higher alkalinity of about 200 to 250 mg/L'; pH 'A range of 6.8 to 7.2 is best'; temperature no more than 2 to 3 C above the culture temperature; worked example at 28 C. Losordo and DeLong (2015): 'The most effective way to introduce bacteria is to move media from an acclimated system'; ammonia rises then falls, and 'After a lag period, nitrite concentration begins to increase and then declines'.",
+   "domain": "water_quality",
+   "type": "design_reference",
+   "confidence": "high",
+   "status": "accepted",
+   "context": {
+    "system": "recirculating aquaculture",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "RAS",
+    "temperature_c": 28,
+    "ph": "6.8-7.2"
+   },
+   "source_metadata": {
+    "source_id": "srac_4502_delong_losordo_2012",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "DeLong DP, Losordo TM (2012). How to Start a Biofilter. SRAC Publication No. 4502. https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/SRAC-Publication-No.-4502-How-to-Start-a-Biofilter.pdf ; Losordo TM, DeLong DP (2015). Recirculating aquaculture technology, part 2. Global Aquaculture Advocate, 2 March 2015."
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "USDA regional aquaculture center fact sheet by RAS engineers.",
+    "confidence_reason": "The 3-5 mg/L dose matches Tyson and Simonne (BFS_0003) and the draft startup anchors in nitrification_models.json; the alkalinity and pH advice matches the existing draft record. Gives no start-up time in days.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "srac_4502_delong_losordo_2012",
+      "tyson_simonne_2014_hs1252",
+      "losordo_delong_2015_gaa_advocate_part2"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A2: accept BFS_0002",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "base-dosing"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0003",
+   "statement": "Tyson and Simonne (2014, UF/IFAS HS1252): 'Establishing nitrifying bacteria in a biofilter is a 3–4 week process'; sample schedule: day 3 'Add household ammonia to the aquaculture tank for a final concentration of 3–5 ppm total ammonia nitrogen (TAN)'; weeks 3-4 'When ammonia and nitrite levels have resolved to near zero, add fish'; nitrifier optimum 25-30 C.",
+   "domain": "water_quality",
+   "type": "range",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "aquaponics",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "tyson_simonne_2014_hs1252",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Tyson RV, Simonne EH (2014). A Practical Guide for Aquaponics as an Alternative Enterprise. UF/IFAS HS1252. Read from a copy at https://gofarmhawaii.org/wp-content/uploads/2020/11/A-Practical-Guide-for-Aquaponics-as-an-Alterna.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension guide; read from a full copy hosted by GoFarm Hawaii.",
+    "confidence_reason": "Agrees with FAO 3-5 weeks (BFS_0001) and Colorado 20-30 days (BFS_0004). No water temperature is given for the 3-4 weeks.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "tyson_simonne_2014_hs1252",
+      "fao_tp589_aquaponicsdiyer_reproduction",
+      "colorado_aquaponics_sawyer_slides"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A3: accept BFS_0003",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0004",
+   "statement": "Colorado Aquaponics (J.D. Sawyer slides 'Aquaponics: Growing Fish and Plants Together'): 'Rising Ammonia for 10 days', then nitrite rises and ammonia falls, 'Another 10 days, Nitrate levels rise, Nitrite levels fall', 'Total 20-30 days to stabilize'; with fish: 'Add fish at 20% of stocking density', 'Keep fish food to a minimum for the first 10 days', 'Add 20% more fish every 4-6 weeks for best outcome'.",
+   "domain": "water_quality",
+   "type": "range",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "aquaponics",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "colorado_aquaponics_sawyer_slides",
+    "source_type": "commercial_training_slides",
+    "source_tier": "tier_3",
+    "citation": "Sawyer JD (Colorado Aquaponics), 'Aquaponics: Growing Fish and Plants Together' (slides, no year), hosted by Texas A&M. https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/10/Aquaponics-Growing-Fish-and-Plants-Together.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Commercial trainer's slides, no data or method behind the numbers.",
+    "confidence_reason": "The 20-30 days and the 10 + 10 day phases agree with FAO (BFS_0001) and Tyson and Simonne (BFS_0003). The 20 % start stocking is higher than the FAO 1 kg/m3 (BFS_0010) for a 20 kg/m3 design.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "colorado_aquaponics_sawyer_slides",
+      "fao_tp589_aquaponicsdiyer_reproduction",
+      "tyson_simonne_2014_hs1252"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "fish-production-density"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0005",
+   "statement": "Carmignani and Bennett (1977, Aquaculture 11:85-88), closed aquaculture system: 'Seeding of new biological filters with nitrifying bacteria is effective in reducing activation time of the new filters'; seeded filters started in an average of 10.7 days against 22.2 days for unseeded controls.",
+   "domain": "water_quality",
+   "type": "measurement",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "closed aquaculture system",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "closed aquaculture system"
+   },
+   "source_metadata": {
+    "source_id": "carmignani_bennett_1977_aquaculture",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Carmignani GM, Bennett JP (1977). Rapid start-up of a biological filter in a closed aquaculture system. Aquaculture 11(1):85-88. doi:10.1016/0044-8486(77)90157-0"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed; read from the abstract only (temperature and seed size not in the abstract).",
+    "confidence_reason": "Losordo and DeLong (BFS_0002) and Bischoff et al. (BFS_0012: pre-colonised media nitrified 'almost immediately') agree that seeding shortens start-up. Abstract only, so the conditions are unknown.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "carmignani_bennett_1977_aquaculture",
+      "losordo_delong_2015_gaa_advocate_part2",
+      "bischoff_2015_gaa_advocate"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A5: accept BFS_0005",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "abstract only"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0006",
+   "statement": "Oklahoma State University fact sheet 'Nitrification and Maintenance in Media Bed Aquaponics': fishless, 'Check if nitrates are present up to 40 to 50 parts per million after 25 days' and 'at least four weeks is needed'; with fish 'two to six weeks' ('two to four weeks, depending on fish density, location, pH and climate'); 'Do not let the ammonia exceed 4 parts per million because this can crash the entire bacterial colony'; monitor ammonia, nitrite and nitrate 'daily for the next 15 days'.",
+   "domain": "water_quality",
+   "type": "range",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "media bed aquaponics",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "media bed aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "okstate_nitrification_media_bed",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "Oklahoma State University Extension, 'Nitrification and Maintenance in Media Bed Aquaponics' (no author or year on the page). https://extension.okstate.edu/fact-sheets/nitrification-and-maintenance-in-media-bed-aquaponics.html"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension fact sheet; no author or date shown.",
+    "confidence_reason": "The 4 ppm ceiling matches FAO's 4 mg/L (PRB_0004); the 25 days and 2-6 weeks agree with BFS_0001 and BFS_0003.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "okstate_nitrification_media_bed",
+      "fao_tp589_somerville_2014",
+      "tyson_simonne_2014_hs1252"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A6: accept BFS_0006",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "farm-routines-records"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0007",
+   "statement": "Van Hulle et al. (2007, J Chem Technol Biotechnol 82:471-480), ammonium oxidisers: chemostat maximum growth rate 1.0 +/- 0.2 per day (literature 1.5 per day at 35 C, pH 7); literature activation energies of 60-72 kJ/mol 'give' an Arrhenius coefficient between 0.085 and 0.1 per C; ammonia half-saturation 0.75 mg NH3-N/L; nitrous acid inhibition 2.04 mg HNO2-N/L.",
+   "domain": "water_quality",
+   "type": "measurement",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Sharon nitritation reactor",
+    "phase": "kinetics"
+   },
+   "qualifiers": {
+    "temperature_c": "about 30-40",
+    "system_type": "wastewater reactor"
+   },
+   "source_metadata": {
+    "source_id": "van_hulle_2007_jctb",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Van Hulle SWH, Volcke EIP, Lopez Teruel J, Donckels B, van Loosdrecht MCM, Vanrolleghem PA (2007). Influence of temperature and pH on the kinetics of the Sharon nitritation process. J Chem Technol Biotechnol 82:471-480. https://modeleau.fsg.ulaval.ca/fileadmin/modeleau/documents/Publications/pvr885.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed kinetics paper; full text read.",
+    "confidence_reason": "The coefficient is a literature range the authors cite (Hao et al. 2002), not their own fit. A warm wastewater reactor, not an aquaponic biofilm: used only for how growth speed changes with temperature. Bischoff et al. 10 weeks at 14.5-16 C (BFS_0012) against 3-5 weeks warm is in line with it.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "van_hulle_2007_jctb"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "wastewater reactor"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0008",
+   "statement": "Petersen et al. (2002, Journal of Hydroinformatics 4.1), ASM1 default autotroph values at 10 C: maximum specific growth rate 0.3 per day, decay 0.05 per day, K_NH 1.0 g NH4-N/m3, K_O,A 0.4 g O2/m3, yield 0.24 g cell COD per g N oxidised.",
+   "domain": "water_quality",
+   "type": "measurement",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "activated sludge model ASM1",
+    "phase": "kinetics"
+   },
+   "qualifiers": {
+    "temperature_c": 10,
+    "system_type": "wastewater model"
+   },
+   "source_metadata": {
+    "source_id": "petersen_2002_asm1_calibration",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Petersen B, Gernaey K, Henze M, Vanrolleghem PA (2002). Evaluation of an ASM1 model calibration procedure on a municipal-industrial wastewater treatment plant. Journal of Hydroinformatics 4(1). https://modeleau.fsg.ulaval.ca/fileadmin/modeleau/documents/Publications/pvr365.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed; the defaults are the IWA ASM1 values.",
+    "confidence_reason": "The decay-to-growth ratio (0.17) is used, not the absolute rates. Not checked against the original IWA report; wastewater sludge, not aquaponic biofilm.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "petersen_2002_asm1_calibration"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "wastewater model"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0009",
+   "statement": "Nowka, Daims and Spieck (2015, Appl Environ Microbiol 81:745-753), pure cultures of nitrite oxidisers: nitrite half-saturation Km 9 +/- 3 uM for 'Ca. Nitrospira defluvii' and N. moscoviensis and 27 +/- 11 uM for Nitrospira strain BS10, against 49-544 uM for Nitrobacter; generation times 32-37 h for Nitrospira and 13-43 h for Nitrobacter.",
+   "domain": "water_quality",
+   "type": "measurement",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "pure cultures",
+    "phase": "kinetics"
+   },
+   "qualifiers": {
+    "system_type": "laboratory culture"
+   },
+   "source_metadata": {
+    "source_id": "nowka_daims_spieck_2015_aem",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Nowka B, Daims H, Spieck E (2015). Comparison of oxidation kinetics of nitrite-oxidizing bacteria: nitrite availability as a key factor in niche differentiation. Appl Environ Microbiol 81(2):745-753. https://pmc.ncbi.nlm.nih.gov/articles/PMC4277589"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed, open full text with tables.",
+    "confidence_reason": "Measured values. 9-27 uM = 0.13-0.38 mg N/L. That Nitrospira, not Nitrobacter, dominates aquaculture biofilters is general knowledge in the field and not checked here.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "nowka_daims_spieck_2015_aem"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "nitrite-nitrate-limits"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0010",
+   "statement": "Grower guide quoting FAO TP 589, cycling with fish: 'no more than about 1 kg of fish per cubic meter (264 gallons), fed very lightly'; after stocking, FAO 'recommends water changes if either rises above 1 mg/L' (ammonia or nitrite). The guide itself advises to 'keep the ammonia at about 1 to 2 ppm' in a fishless start, to test every two or three days, and says borrowed media 'greatly decreases' the time; per FAO, bottled bacteria 'can be expensive and are ultimately unnecessary'.",
+   "domain": "water_quality",
+   "type": "range",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_aquaponicsdiyer_reproduction",
+    "source_type": "grower_guide_quoting_fao",
+    "source_tier": "tier_3",
+    "citation": "AquaponicsDIYer Team, 'Fishless Cycling in Aquaponics, Step by Step', updated 3 October 2026, quoting Somerville et al. 2014, FAO TP 589. https://www.aquaponicsdiyer.com/fishless-cycling-aquaponics/"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "FAO quotes read through a grower guide, not the PDF; the guide's own advice is Tier 3.",
+    "confidence_reason": "FAO PRB_0004 says to stock fewer fish if not cycled; Colorado gives 20 % of stocking density (BFS_0004); Bischoff et al. 'low density' (BFS_0012). The 1 mg/L water-change level conflicts with the model's mature TAN at full feed (about 1.5 mg/L), so the model uses the FAO 4 mg/L level for TAN.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_aquaponicsdiyer_reproduction",
+      "fao_tp589_somerville_2014",
+      "colorado_aquaponics_sawyer_slides",
+      "bischoff_2015_gaa_advocate"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "nitrite-nitrate-limits",
+     "fish-production-density"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "read through a reproduction"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0011",
+   "statement": "Liu and Capdeville (1994, Biotechnology Letters 16:309-314), nitrifying biofilm reactor: above a free ammonia level of 0.1 mg N/L 'the oxidative activity of Nitrobacter was significantly inhibited', so nitrite built up for a time; when free ammonia fell back below 0.1 mg N/L the population recovered quickly and nitrite was fully oxidised.",
+   "domain": "water_quality",
+   "type": "threshold",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "nitrifying biofilm reactor",
+    "phase": "inhibition"
+   },
+   "qualifiers": {
+    "system_type": "laboratory biofilm reactor"
+   },
+   "source_metadata": {
+    "source_id": "liu_capdeville_1994_biotechlett",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Liu Y, Capdeville B (1994). Some observations on free ammonia inhibition to Nitrobacter in nitrifying biofilm reactor. Biotechnology Letters 16:309-314. doi:10.1007/BF00134631"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed; read from the abstract only.",
+    "confidence_reason": "Inside the 0.1-1.0 mg/L free-ammonia range that Anthonisen et al. (1976) give for Nitrobacter inhibition (cited by Van Hulle et al. 2007, BFS_0007; Anthonisen not read here). The size of the slow-down is not given, so the model only flags it.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "liu_capdeville_1994_biotechlett",
+      "van_hulle_2007_jctb"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A11: accept BFS_0011",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "ammonia-toxicity"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "abstract only"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0012",
+   "statement": "Bischoff, Koch, Thon and Buck (2015, Global Aquaculture Advocate), marine RAS at 14.5-16.0 C: the system stocked with fish at low density 'was completed after 10 weeks'; pre-colonised media nitrified 'almost immediately after inoculation'; a commercial bacteria solution gave a slow rise of nitrite and nitrate, lower than the other systems; nitrite levelled at 0.2-0.4 mg/L. They advise inoculating new biofilters 'by stocking the intended culture species at low density for several weeks', depending on water temperature, and say used filter media in a low-biomass system starts nitrification quickly.",
+   "domain": "water_quality",
+   "type": "measurement",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "marine recirculating aquaculture",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "marine RAS",
+    "temperature_c": "14.5-16.0"
+   },
+   "source_metadata": {
+    "source_id": "bischoff_2015_gaa_advocate",
+    "source_type": "trade_magazine_research_summary",
+    "source_tier": "tier_2",
+    "citation": "Bischoff AA, Koch L, Thon M, Buck BH (2015). Biofilter inoculation in recirculating aquaculture systems. Global Aquaculture Advocate, 17 December 2015. https://www.globalseafood.org/advocate/biofilter-inoculation-in-recirculating-aquaculture-systems/"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Research summary by the authors in a trade magazine; marine, cool water.",
+    "confidence_reason": "Seeding result agrees with Carmignani and Bennett (BFS_0005). The 10 weeks at 15 C against 3-5 weeks warm fits the temperature coefficient of BFS_0007. Marine, so a context split, not a freshwater value.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "bischoff_2015_gaa_advocate",
+      "carmignani_bennett_1977_aquaculture",
+      "van_hulle_2007_jctb"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A12: accept BFS_0012",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "marine system"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0013",
+   "statement": "Kuhn and Drahos (2011, Global Aquaculture Advocate): 'It typically takes four to eight weeks to initiate a new biofilter using earlier techniques'; in a bench study of six 150 L RAS with new biofilters (white shrimp, 10-15 g/L salinity) a nitrifying bacteria product improved nitrification (no day counts in the article text).",
+   "domain": "water_quality",
+   "type": "range",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "recirculating aquaculture",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "RAS",
+    "species": "Litopenaeus vannamei"
+   },
+   "source_metadata": {
+    "source_id": "kuhn_drahos_2011_gaa_advocate",
+    "source_type": "trade_magazine_research_summary",
+    "source_tier": "tier_2",
+    "citation": "Kuhn DD, Drahos DJ (2011). Product improves nitrification in RAS. Global Aquaculture Advocate, 1 July 2011. https://www.globalseafood.org/advocate/product-improves-nitrification-in-ras/"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Trade article; the second author works for the product's maker (conflict of interest).",
+    "confidence_reason": "The 4-8 weeks is longer than the aquaponics guides (3-6 weeks, BFS_0001) and fits a mix of temperatures. The product claim conflicts with Bischoff et al. (BFS_0012) and Scagnelli et al. (BFS_0014), so no product effect is modelled.",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "kuhn_drahos_2011_gaa_advocate",
+      "bischoff_2015_gaa_advocate",
+      "scagnelli_2023_jepm_via_wikipedia"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "note": "maker's co-author"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  },
+  {
+   "fact_id": "BFS_0014",
+   "statement": "Scagnelli, Javier, Mitchell and Acierno (2023, Journal of Exotic Pet Medicine 44:22-26), read through Wikipedia: in controlled freshwater aquaria, four quick-start nitrifying products (Seachem Stability, API QuickStart, Imagitarium, Fluval Cycle) 'perform no better than using no products, at least over the first 14 days'.",
+   "domain": "water_quality",
+   "type": "measurement",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "freshwater aquaria",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "aquarium"
+   },
+   "source_metadata": {
+    "source_id": "scagnelli_2023_jepm_via_wikipedia",
+    "source_type": "peer_reviewed_article_via_encyclopedia",
+    "source_tier": "tier_3",
+    "citation": "Scagnelli AM, Javier J, Mitchell MA, Acierno MJ (2023). Efficacy of quick-start nitrifying products in controlled fresh-water aquaria. J Exotic Pet Med 44:22-26. Read through https://en.wikipedia.org/wiki/Fishless_cycling"
+   },
+   "review_metadata": {
+    "reviewed_from": "biofilter start-up thread (web reads 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Biofilter start-up weeks.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Peer-reviewed paper, but read only through a Wikipedia summary.",
+    "confidence_reason": "Bischoff et al. (BFS_0012) also found a commercial product slow; Kuhn and Drahos (BFS_0013) found the opposite with the maker as co-author. Product brands differ.",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "scagnelli_2023_jepm_via_wikipedia",
+      "bischoff_2015_gaa_advocate",
+      "kuhn_drahos_2011_gaa_advocate"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (biofilter start-up thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "read through an encyclopedia"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_051"
+  }
+ ]
+}

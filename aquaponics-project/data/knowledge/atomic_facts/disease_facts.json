@@ -1,0 +1,1002 @@
+{
+  "description": "Atomic facts on fish and plant diseases and pests (2026-12-07): signs, triggers and fish-safe fixes for tilapia, common carp, basil, lettuce and coriander. All candidates pending Ajit's review (Approval Batch 053). Reliability recorded per AGENTS.md 6A. Used by data/game/problem_guide_v0.json (areas fish_health and plant_health). Issues plus countermeasures, not model penalties: no disease-loss rate is sourced for tanks.",
+  "facts": [
+    {
+      "fact_id": "DIS_0001",
+      "statement": "FAO TP 589, fish health and disease: 'Overstocking, incorrect temperatures or pH, low DO and inappropriate feeding all cause stress'; 'Prevention is by far the best way to prevent disease in fish'; 'Antibacterial chemicals should never be added to an aquaponic unit', because antibacterial and antiparasite treatments harm the biofilter and the plants; sick fish go to 'a separate tank, sometimes called a quarantine or hospital tank'; a first salt bath of '1 kg of salt per 100 litres of water' for 20-30 minutes, then 1-2 g of salt per litre for 5-7 days in a second isolation tank, and salt water is not returned to the unit because it harms plants; new fish are quarantined 'in an isolation tank for 45 days'; 'In bad white-spot infections, all fish may need to be removed from the main aquaponic system', and treated for at least a week so the free parasites die without hosts.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "official_technical_manual",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589. Section 7.6 'Fish health and disease' (read in the FarmHub reproduction: https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/7-fish-in-aquaponics/fish-health-and-disease/)"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool on the FarmHub reproduction, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO Technical Paper (Tier 1); read from the FarmHub reproduction, quotes as returned by the web-fetch tool. Not yet checked against the FAO PDF pages.",
+        "confidence_reason": "Corroborated on the core rule (treat in a separate tank, no medicine in the unit) by Pattillo (DIS_0018) and on quarantine length by UF/IFAS FA213 (30 days, FFP_0009) and WOAH KHV (4 weeks to 2 months, DIS_0008). Medium because it was read from a mirror.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "pattillo_isu_aquaponics_pest",
+            "ufifas_fa213_tilv",
+            "woah_aquatic_manual_khv"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases",
+          "fish-survival"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0002",
+      "statement": "UF/IFAS FA057 (Yanong and Francis-Floyd, revised February 2024), 'Streptococcal Infections of Fish': 'Streptococcus agalactiae, isolated from tilapia world-wide'; signs include 'erratic swimming (such as spiraling or spinning); loss of buoyancy control; lethargy; darkening', and swollen eyes; outbreaks follow 'high water temperatures (e.g., during the summer), high stocking densities, harvesting or handling, and poor water quality'; treatment is antibiotic medicated feed (for example erythromycin) after a sensitivity test and with a veterinary prescription; 'Vaccines may be useful for facilities that have continual or cyclic outbreaks'; 'Remove dead fish as soon as possible to minimize oral transmission.'",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "accepted",
+      "context": {
+        "system": "aquaculture, all systems"
+      },
+      "qualifiers": {
+        "species": "tilapia"
+      },
+      "source_metadata": {
+        "source_id": "ufifas_fa057_strep",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Yanong RPE, Francis-Floyd R (2002, revised 2006 and February 2024). Streptococcal Infections of Fish. UF/IFAS EDIS FA057. https://ask.ifas.ufl.edu/publication/FA057/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension fact sheet (Tier 1), quoted.",
+        "confidence_reason": "The warm-water trigger agrees with the challenge trials in OWQ_0038 (highest deaths at 30-33 C) and with FAO's report of streptococcal infections in tilapia cages (FMORT_0003).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ufifas_fa057_strep",
+            "rodkhum_2011_thai_j_vet_med_41",
+            "fao_nile_tilapia_fact_sheet_rakocy"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A2: accept DIS_0002",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0003",
+      "statement": "SRAC 478 (Hanson, Hemstreet and Hawke, revised April 2019), Motile Aeromonas Septicemia: signs are 'deep ulcers, scale loss, fin erosion, or abscesses', and fish with septicemia 'often have hemorrhages' on skin, eyes and fins with a swollen abdomen; predisposing factors are 'temperature stress, stressful water quality conditions, poor nutritional factors, injury', and disease typically follows 'a handling event, temperature shock, water quality stressor, spawning, or aggression'; 'Preventing MAS requires optimizing aquaculture management to minimize stress and injury'; remove dead fish, handle fish in cool periods, use 1 to 5 g/L salt in hauling tanks; antibiotics only by veterinary feed directive; no commercial MAS vaccine is available.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "accepted",
+      "context": {
+        "system": "aquaculture, all systems"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "srac_478_mas",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Hanson LA, Hemstreet WG, Hawke JP (2019 revision). Motile Aeromonas Septicemia (MAS) in Fish. SRAC Publication No. 478. https://www.srac.msstate.edu/pdfs/Fact Sheets/478 Motile Aeromonas Septicemia (MAS) in Fish 2019.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "SRAC fact sheet (Tier 1), quoted.",
+        "confidence_reason": "UF/IFAS FA213 lists Aeromonas hydrophila among tilapia pathogens; FAO TP 589 (DIS_0001) names the same stress causes. Written for catfish, so the tilapia link is by the shared pathogen.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_478_mas",
+            "ufifas_fa213_tilv",
+            "fao_tp589_somerville_2014"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A3: accept DIS_0003",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0004",
+      "statement": "SRAC 479 (Durborow, Thune, Hawke and Camus, 1998), Columnaris disease (Flavobacterium columnare): signs are a 'pale white band encircling the body, often referred to as saddleback condition', bacteria that 'cover individual gill filaments', and a 'mucus-like growth of columnaris bacteria inside the fish's mouth'; it occurs 'when water temperatures are in the range of 25 to 32o C (77 to 90o F)'; 'Stressful conditions favoring columnaris disease include low oxygen, high ammonia, high nitrite'; pond treatments are potassium permanganate and oxytetracycline feed with a 21-day withdrawal; 'the occurrence of columnaris could be reduced by alleviating stress'.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "catfish and trout culture, ponds and tanks"
+      },
+      "qualifiers": {
+        "temperature_c": "25-32"
+      },
+      "source_metadata": {
+        "source_id": "srac_479_columnaris",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Durborow RM, Thune RL, Hawke JP, Camus AC (1998). Columnaris Disease: A Bacterial Infection Caused by Flavobacterium columnare. SRAC Publication No. 479. https://www.srac.msstate.edu/pdfs/Fact Sheets/479b Columnaris Disease- A Bacterial Infection Caused by Flavobacterium columnare.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "SRAC fact sheet (Tier 1), quoted.",
+        "confidence_reason": "Written for catfish and trout; tilapia are not named. UF/IFAS FA213 lists F. columnare among tilapia pathogens, so the link is by pathogen. Pond treatments do not transfer to a coupled unit (DIS_0001). Medium for tilapia use.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_479_columnaris",
+            "ufifas_fa213_tilv"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A4: accept DIS_0004",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0005",
+      "statement": "UF/IFAS (Francis-Floyd, Yanong and Pouder, revised 2026), 'Ichthyophthirius multifiliis (White Spot) Infections in Fish': 'The classic sign of an Ich infection is the presence of small white spots on the skin or fins'; 'At warm temperatures (75°F–79°F), the life cycle is completed in about 3 to 6 days'; 'only the free-swimming theronts are susceptible to chemical treatment', so treatments are repeated; options include '4–5 g/L (= 4–5 ppt) salt (sodium chloride) in a prolonged bath for 7 to 10 days' and formalin at 25 mg/L; 'Do not use copper sulfate if the total alkalinity is less than 50 mg/L'; 'a minimum 30-day quarantine period is recommended for new fish.'",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "accepted",
+      "context": {
+        "system": "aquaculture and aquaria"
+      },
+      "qualifiers": {
+        "temperature_c": "24-26"
+      },
+      "source_metadata": {
+        "source_id": "ufifas_cir920_ich",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Francis-Floyd R, Yanong RP, Pouder DB (1991, revised 2016, 2023 and May 2026). Ichthyophthirius multifiliis (White Spot) Infections in Fish. UF/IFAS EDIS CIR920 / FA006. https://ask.ifas.ufl.edu/publication/FA006/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension fact sheet (Tier 1), quoted.",
+        "confidence_reason": "FAO TP 589 (DIS_0001) agrees on removing all fish from the unit for white spot and treating for at least a week. Salt at 4-5 g/L is for a separate tank: the unit's plants are not built for it (DIS_0001).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ufifas_cir920_ich",
+            "fao_tp589_somerville_2014"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A5: accept DIS_0005",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0006",
+      "statement": "SRAC 4700 (Durborow, Wise and Terhune, 2003), saprolegniasis (winter fungus) of channel catfish: sign is 'brownish patches of cottony fungal growth on the skin'; it usually occurs when 'water temperatures are below 15 oC (59 oF)', with more risk after 'sudden decreases in temperature'; predisposing factors are 'Physical injuries caused by seining, handling or crowding' and 'Any condition that causes a loss of mucus'; 'Optimizing water quality and reducing stress' lessens it.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "catfish ponds"
+      },
+      "qualifiers": {
+        "temperature_c": "<15"
+      },
+      "source_metadata": {
+        "source_id": "srac_4700_saprolegnia",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Durborow RM, Wise DJ, Terhune JS (2003). Saprolegniasis (Winter Fungus) and Branchiomycosis of Commercially Cultured Channel Catfish. SRAC Publication No. 4700. https://www.srac.msstate.edu/pdfs/Fact Sheets/4700 Saprolegniasis-Winter Fungus- and Branchiomycosis of Commercially Cultured Channel Catfish.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "SRAC fact sheet (Tier 1), quoted.",
+        "confidence_reason": "Written for catfish. UF/IFAS FA213 lists water molds among tilapia pathogens, and FAO TP 589 names 'cotton-like lesions on the body' as a disease sign (DIS_0001). The 15 C trigger is below the tilapia feeding range (OWQ_0036), so in tilapia it is a cold-snap risk.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_4700_saprolegnia",
+            "ufifas_fa213_tilv",
+            "fao_tp589_somerville_2014"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A6: accept DIS_0006",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0007",
+      "statement": "Tilapia lake virus (TiLV). UF/IFAS FA213 (Al-Hussinee et al., revised August 2023): 'The disease can occur across a range of temperatures (15°C–30°C)', and 'a water temperature of 25°C is most commonly associated with spread'; signs are 'lethargy, loss of appetite, and decreased schooling behavior', popeye, darkened skin, ulcers, pale gills, swollen body and scale loss; 'Fish farmers are urged to purchase fingerlings only from tested TiLV-free sources'; 'A one-month quarantine period of any imported stocks held at 25°C should be implemented'. WOAH TiLV disease card (September 2022): 'approximately 90% mortality in red tilapia fingerlings within one months of stocking into cages' and 'Mortality just over 9% in medium to large sized Nile tilapia'; 'fingerlings were mainly affected'; 'direct horizontal transmission is an important route'; 'no published methods have been shown to be effective in limiting the impact of an outbreak'; 'Common disinfectants are effective against TiLV'.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "accepted",
+      "context": {
+        "system": "tilapia culture, cages, ponds and tanks"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "temperature_c": "15-30"
+      },
+      "source_metadata": {
+        "source_id": "ufifas_fa213_tilv",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Al-Hussinee L et al. (2019, revised August 2023). Tilapia Lake Virus (TiLV): a Globally Emerging Threat to Tilapia Aquaculture. UF/IFAS EDIS FA213. https://ask.ifas.ufl.edu/publication/FA213.pdf; WOAH (2022). Tilapia lake virus (TiLV) disease card, September 2022. https://woah.org/app/uploads/2022/11/a-woah-tilv-disease-card-sept-2022.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension paper and WOAH disease card (both Tier 1), quoted.",
+        "confidence_reason": "Two Tier 1 sources agree on fingerlings as the main victims, no cure and buying tested stock. The 90 % and 9 % are single outbreak reports, not rates for a unit.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ufifas_fa213_tilv",
+            "woah_tilv_disease_card_2022"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A7: accept DIS_0007",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases",
+          "fish-survival"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0008",
+      "statement": "WOAH Manual of Diagnostic Tests for Aquatic Animals, chapter 2.3.6, infection with koi herpesvirus (KHV): 'The disease is temperature dependent, occurring between 16 and 25°C'; 'Morbidity of affected populations can be 100%, and mortality 70‒80%'; signs include 'pale discolouration of the gills' and 'enophthalmia (sunken eyes)'; 'All varieties and subspecies of common carp (Cyprinus carpio)' are susceptible; 'survivors of KHVD are persistently infected with virus and may retain the virus for long periods'; control relies on 'avoiding exposure to the virus coupled with good hygiene and biosecurity practices'; 'A safe and effective vaccine is not currently widely available'; new fish are quarantined for at least 4 weeks to 2 months.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "carp culture, all systems"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "16-25"
+      },
+      "source_metadata": {
+        "source_id": "woah_aquatic_manual_khv",
+        "source_type": "official_standard",
+        "source_tier": "tier_1",
+        "citation": "WOAH. Manual of Diagnostic Tests for Aquatic Animals, Chapter 2.3.6 Infection with koi herpesvirus. https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/chapitre_koi_herpesvirus.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "WOAH international standard (Tier 1), quoted. KHV is a WOAH-listed disease.",
+        "confidence_reason": "Single source read, but an international standard. UF/IFAS VM113 could not be read (server error).",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "woah_aquatic_manual_khv"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases",
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0009",
+      "statement": "CFSPH (Spickler, 2007), Spring viremia of carp (SVC): clinical signs are most common when water is '17°C (63°F) or below', and fry can fall ill at up to 22-23 °C; 'Mortality rates up to 70% have been reported in young carp during outbreaks', and yearly losses in older fish are usually under 30 %; signs include 'abdominal distension, exophthalmia, inflammation or edema of the vent' and small bleeding spots on skin, gills and eyes; 'Vaccines for SVC are in development, but are not yet available'; 'good biosecurity and sanitation are necessary to prevent the virus from entering a farm', with SVC-free stock and lower stocking density in winter and early spring.",
+      "domain": "fish",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "carp culture, ponds"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "temperature_c": "<=17"
+      },
+      "source_metadata": {
+        "source_id": "cfsph_svc_2007",
+        "source_type": "university_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Spickler AR (2007). Spring Viremia of Carp. Center for Food Security and Public Health, Iowa State University. https://www.cfsph.iastate.edu/Factsheets/pdfs/spring_viremia_of_carp.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University animal-health fact sheet (Tier 1), quoted.",
+        "confidence_reason": "Single source, from 2007. SVC is WOAH-listed (WOAH chapter 2.3.9 found but not read). Medium because of age.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "cfsph_svc_2007"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases",
+          "fish-survival"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0010",
+      "statement": "Sahoo et al. (2013), Indian Journal of Fisheries 60(2), 'Estimation of loss due to argulosis in carp culture ponds in India': total loss from the fish louse Argulus was estimated at 'Rs 29524.40 (US$ 615) ha-1 year-1', counting deaths, lower growth and 'expenditure towards drugs/chemicals applied for treatment or prevention'; 'management of this disease should be given top priority'.",
+      "domain": "fish",
+      "type": "measurement",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "carp polyculture ponds",
+        "location": "India"
+      },
+      "qualifiers": {
+        "species": "common_carp",
+        "system_type": "pond"
+      },
+      "source_metadata": {
+        "source_id": "sahoo_2013_argulosis_loss",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_2",
+        "citation": "Sahoo PK, Mohanty J, Garnayak SK, Mohanty BR, Kar B, Prasanth H, Jena JK (2013). Estimation of loss due to argulosis in carp culture ponds in India. Indian Journal of Fisheries 60(2). https://epubs.icar.org.in/index.php/IJF/article/view/17126"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, abstract page only, 2026-12-07",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed ICAR journal (Tier 2); read from the abstract only.",
+        "confidence_reason": "Abstract only; pond culture, not tanks; a loss per hectare does not convert to a tank unit. Kept as evidence that argulosis is a costly carp problem in India, not as a model rate.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "sahoo_2013_argulosis_loss"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-diseases"
+        ],
+        "species": [
+          "common_carp"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0011",
+      "statement": "Cornell (McGrath, updated February 2021), managing basil downy mildew in the greenhouse: 'Yellow leaf tissue in bands delimited by large veins is distinctive for downy mildew', and growers should 'examine the underside of leaves for the pathogen's spores'; environmental controls are fans that 'keep leaves moving to prevent water deposition', 'dehumidification of air and heat to keep relative humidity in the plant canopy below 85%', and 'lighting at night to prevent spore production'; resistant varieties include 'Rutgers Devotion DMR, Rutgers Obsession DMR, Rutgers Passion DMR, and Rutgers Thunderstruck DMR', and 'Amazel and Prospera are other new highly-suppressive resistant varieties.'",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "accepted",
+      "context": {
+        "system": "greenhouse basil"
+      },
+      "qualifiers": {
+        "species": "basil"
+      },
+      "source_metadata": {
+        "source_id": "cornell_mcgrath_basil_dm_greenhouse",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "McGrath MT (2014, updated February 2021). Managing Basil Downy Mildew in the Greenhouse. Cornell Vegetable Program. https://www.vegetables.cornell.edu/files/2021/02/Basil-Downy-Mildew-Greenhouse.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension fact sheet (Tier 1), quoted.",
+        "confidence_reason": "UMass (OWQ_0046) gives the same humidity and leaf-wetness triggers; the in-repo greenhouse climate corroboration report cites both.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "cornell_mcgrath_basil_dm_greenhouse",
+            "umass_basil_downy_mildew"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A11: accept DIS_0011",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-pests-diseases"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0012",
+      "statement": "University of Maryland Extension (Brust, updated 22 October 2024), Fusarium wilt of basil: 'Initial symptoms usually include brown streaks starting on the lower areas of stems'; 'Wilted plants can develop a shepherd's crook and plants can suddenly lose their leaves'; 'The disease is spread by air or soil and can be seedborne'; 'There are now Fusarium resistant sweet basil cultivars available such as Aroma-2, Prospera and Obsession'; 'The best management practices include planting disease free basil seed.'",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "field and greenhouse basil"
+      },
+      "qualifiers": {
+        "species": "basil"
+      },
+      "source_metadata": {
+        "source_id": "umd_brust_basil_fusarium_2024",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Brust G (updated 22 October 2024). Fusarium Wilt of Basil. University of Maryland Extension. https://extension.umd.edu/resource/fusarium-wilt-basil"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension page (Tier 1), quoted.",
+        "confidence_reason": "Single source read; written for soil-grown basil. Whether the fungus spreads through a recirculating raft is not stated: a gap.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "umd_brust_basil_fusarium_2024"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-pests-diseases"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0013",
+      "statement": "UC IPM Pest Management Guidelines: Lettuce, downy mildew (Koike and Turini, updated 04/17): upper leaf surfaces show 'light green to yellow angular spots', with white growth of the pathogen below that later turns brown; infection needs 'Damp, cool conditions and moisture on leaves'; 'The most effective means of controlling downy mildew is to grow resistant cultivars', but the pathogen has 'multiple races (pathotypes)' and new races keep appearing; drip systems that cut leaf wetness and humidity 'may reduce the severity of the disease but will not prevent it'.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "field lettuce"
+      },
+      "qualifiers": {
+        "species": "lettuce"
+      },
+      "source_metadata": {
+        "source_id": "ucipm_lettuce_downy_mildew",
+        "source_type": "extension_guideline",
+        "source_tier": "tier_1",
+        "citation": "Koike ST, Turini TA (updated 04/17). Downy Mildew. UC IPM Pest Management Guidelines: Lettuce, UC ANR Publication 3450. https://ipm.ucanr.edu/agriculture/lettuce/downy-mildew/"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University IPM guideline (Tier 1), quoted.",
+        "confidence_reason": "Written for field lettuce. The in-repo greenhouse climate corroboration report gives an extension trigger of 5-7 h near-100 % humidity or leaf wetness with cool nights, which agrees on the moisture cause.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "ucipm_lettuce_downy_mildew",
+            "layer1_greenhouse_climate_disease_corroboration_report"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A13: accept DIS_0013",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-pests-diseases"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0014",
+      "statement": "Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science, greenhouse hydroponic lettuce 'Rex': tipburn's 'underlying cause is localized calcium deficiency in the actively growing region'; calcium movement is 'largely dependent on transpiration', and 'young, enclosed leaves' are most at risk; without fans tipburn reached a rating of 5.0 with 39 % of leaves affected at 28 days after transplant, while 'VAFs consistently minimized tipburn (by up to 100%)', with '≤7% burnt leaves in the central enclosed head'; a calcium-mobilizing biostimulant 'provided comparable tipburn mitigation' without a yield penalty.",
+      "domain": "plants",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "system": "greenhouse hydroponic lettuce"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "system_type": "hydroponic"
+      },
+      "source_metadata": {
+        "source_id": "moosavinezhad_meng_2025_tipburn",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_2",
+        "citation": "Moosavi-Nezhad M, Meng Q (2025). A calcium-mobilizing biostimulant provides tipburn control comparable to vertical airflow fans in greenhouse hydroponic lettuce 'Rex'. Frontiers in Plant Science, doi:10.3389/fpls.2025.1701667. https://pmc.ncbi.nlm.nih.gov/articles/PMC12699602/"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access article (Tier 2), quoted.",
+        "confidence_reason": "Cornell CEA (in the in-repo greenhouse climate report) gives the same cause: a humid head blocks airflow, cuts transpiration and calcium supply. One cultivar, one greenhouse; aquaponic water often has low calcium, which may raise the risk (not measured here).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "moosavinezhad_meng_2025_tipburn",
+            "layer1_greenhouse_climate_disease_corroboration_report"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A14: accept DIS_0014",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-pests-diseases",
+          "warm-water-lettuce"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0015",
+      "statement": "UC IPM Pest Management Guidelines: Cilantro and Parsley, bacterial leaf spot (Koike, Daugovish and Davis, updated 04/23): signs are 'water-soaked lesions on foliage, which then develop into spots that are varying shades of tan or brown', usually angular and limited by veins; 'The bacteria are likely seedborne'; water from rain, sprinklers, 'heavy dews and fogs will splash bacteria' onto healthy leaves; use seed indexed free of the pathogen or treated seed; 'Hot water seed treatment (122°F for 25 minutes) will significantly reduce seedborne inoculum' but may lower germination; a change from sprinkler to drip irrigation, or watering so foliage dries, may limit spread.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "field cilantro"
+      },
+      "qualifiers": {
+        "species": "coriander"
+      },
+      "source_metadata": {
+        "source_id": "ucipm_cilantro_bacterial_leaf_spot",
+        "source_type": "extension_guideline",
+        "source_tier": "tier_1",
+        "citation": "Koike ST, Daugovish O, Davis RM (updated 04/23). Bacterial Leaf Spot. UC IPM Pest Management Guidelines: Cilantro and Parsley, UC ANR Publication 3476. https://ipm.ucanr.edu/agriculture/cilantro-and-parsley/bacterial-leaf-spot/"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University IPM guideline (Tier 1), quoted.",
+        "confidence_reason": "Single source read (PNW Handbook and WSU pages found, not read). Field crop: in a raft there is no splash from irrigation, so seed is the main path in.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "ucipm_cilantro_bacterial_leaf_spot"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-pests-diseases"
+        ],
+        "species": [
+          "coriander"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0016",
+      "statement": "UMass Extension (Smith, 2013, page updated June 2026), twospotted spider mites: 'Light infestations cause stippling of leaves'; 'The webbing of infested plant parts is one of the most characteristic signs of heavy mite infestation'; 'The mite is most prolific at high temperatures (above 80°F) and at low humidity (20-40%)'; egg to adult takes 'as few as 7 days at 81°F and about 20 days at 64°F'; Phytoseiulus persimilis is 'the most effective predatory mite', but 'When temperatures are ≥86ºF (30ºC), P. persimilis cannot keep-up', and Neoseiulus californicus tolerates higher temperatures and lower humidity.",
+      "domain": "plants",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "greenhouse crops"
+      },
+      "qualifiers": {},
+      "source_metadata": {
+        "source_id": "umass_smith_tsm",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Smith T (2013). Twospotted Spider Mites. UMass Extension Greenhouse Crops and Floriculture. https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/twospotted-spider-mites"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University extension fact sheet (Tier 1), quoted.",
+        "confidence_reason": "Single source read (UConn biological control sheet found, not read). Written for ornamental greenhouses; predatory mites are fish-safe because nothing enters the water.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "umass_smith_tsm"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "plant-pests-diseases"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0017",
+      "statement": "Rašković et al. (2022), Frontiers in Marine Science 9:1055560, 'Botanical and microbial insecticides application in aquaponics - is there a risk for biofilter bacteria and fish?': pyrethrum, azadirachtin (neem) and spinosad were sprayed on plants in aquaponics; pyrethrum and spinosad were barely found in the water, and 'The results indicate a safe use of pyrethrum and spinosad in aquaponics setup'; azadirachtin reached the water, 'reduced nitrifying bacteria but not enough to stop nitrification', and in Nile tilapia caused liver lipid peroxidation and fewer white blood cells even at the lowest level, so 'azadirachtin has to be used with care, especially in coupled aquaponics systems.'",
+      "domain": "operations",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "coupled aquaponics, experimental"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "raskovic_2022_insecticides_aquaponics",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_2",
+        "citation": "Rašković B, Gebauer R, Folorunso EA, Božić G, Velíšek J, Dvořák P, Bořík A, Grabic R, Mráz J (2022). Botanical and microbial insecticides application in aquaponics - is there a risk for biofilter bacteria and fish? Frontiers in Marine Science 9:1055560. https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1055560/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed open-access article (Tier 2), quoted.",
+        "confidence_reason": "The only aquaponics trial found. It conflicts with KSU (DIS_0018), which lists neem as permitted and gives pyrethrum as an example of a poor choice: see UQ-026. Pyrethrum and spinosad were not tested on fish directly.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "raskovic_2022_insecticides_aquaponics",
+            "ksu_aquaponics_production_manual_2021"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "plant-pests-diseases",
+          "fish-diseases"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    },
+    {
+      "fact_id": "DIS_0018",
+      "statement": "Kentucky State University Aquaponics Production Manual (Hager, Bright, Dusci and Tidwell, 2021), section 8.3 Chemical Applications: permitted products include 'neem oil and extracts, soaps, pyrethrum-based products, and anything that is OMRI approved', but 'the impact on the fish and biofilter must be considered', a pyrethrum product toxic to fish is given as 'NOT a good choice for application', and 'Limiting contact between the chemical and water is critical'; Bacillus thuringiensis is 'harmless to birds, fish and mammals, whose acidic gut conditions negate the bacteria's effect'. Pattillo (Iowa State University aquaculture extension) adds that pesticides should not be used for insects or plant diseases because 'many are toxic to fish and none have been approved for use in food fish culture', lists insect screens, sticky traps, beneficial insects and Bt for caterpillars, and warns that fish therapeutants can harm the beneficial bacteria and be taken up by vegetables.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "aquaponics"
+      },
+      "qualifiers": {
+        "system_type": "aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "ksu_aquaponics_production_manual_2021",
+        "source_type": "university_manual",
+        "source_tier": "tier_1",
+        "citation": "Hager J, Bright LA, Dusci J, Tidwell J (2021). Aquaponics Production Manual: A Practical Handbook for Growers. Kentucky State University. Section 8.3 (FarmHub: https://learn.farmhub.ag/resources/aquaponics-production-manual/8-integrated-pest-management/8-3-chemical-applications/); Pattillo DA. Plant and pest management in aquaponics (workshop slides, Iowa State University). https://southcenters.osu.edu/sites/southc/files/site-library/site-documents/aquaext/workshops/water_quality2016/Plant%20and%20pest%20management%20in%20aquaponics.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "diseases thread (web reads 2026-12-07)",
+        "read_date_local": "2026-12-07",
+        "read_method": "web-fetch tool on the FarmHub reproduction and the OSU-hosted slides, 2026-12-07",
+        "source_gate": "trusted",
+        "source_gate_reason": "University aquaponics manual (Tier 1) read from the FarmHub reproduction; Pattillo slides are extension grey literature (Tier 3) and only corroborate.",
+        "confidence_reason": "Agrees with FAO TP 589 (NPRB_0003: strong pesticides can kill fish and bacteria). Conflicts with Rašković 2022 (DIS_0017) on neem and pyrethrum: UQ-026.",
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "ksu_aquaponics_production_manual_2021",
+            "pattillo_isu_aquaponics_pest",
+            "fao_tp589_somerville_2014",
+            "raskovic_2022_insecticides_aquaponics"
+          ]
+        },
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "plant-pests-diseases"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (diseases thread), 2026-12-07"
+      },
+      "added_date_local": "2026-12-07",
+      "approval_batch": "batch_053"
+    }
+  ]
+}

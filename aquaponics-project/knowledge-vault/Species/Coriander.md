@@ -9,13 +9,14 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (14)
+## Truths (16)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Truths/Costs and Economics/CORI_0007 Karnataka mandi prices for coriander leaves in May-September 2025|CORI_0007 Karnataka mandi prices for coriander leaves in May-September 2025]] (provisional)
 - [[Truths/Costs and Economics/CORI_0008 The French wholesale market news service (RNM) reported a September|CORI_0008 The French wholesale market news service (RNM) reported a September]] (provisional)
 - [[Truths/Costs and Economics/CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART|CORI_0009 Coriander sowing seed was listed at Rs 120-260 per kg on IndiaMART]] (provisional)
+- [[Truths/Costs and Economics/LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual|LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual]] (provisional)
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
@@ -28,6 +29,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CORI_0003 In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m|CORI_0003 In pipe hydroponics with zero slope (75 mm PVC tubes, holes 0.07 m]] (provisional)
 - [[Truths/Plants and Light/CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body|CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body]] (provisional)
 - [[Truths/Plants and Light/CORI_0006 The thousand-seed weight of coriander was 8.72-9.71 g (rising with|CORI_0006 The thousand-seed weight of coriander was 8.72-9.71 g (rising with]] (accepted, approved)
+- [[Truths/Plants and Light/DIS_0015 UC IPM Pest Management Guidelines Cilantro and Parsley, bacterial|DIS_0015 UC IPM Pest Management Guidelines Cilantro and Parsley, bacterial]] (provisional)
 - [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (accepted, approved)
 - [[Truths/Plants and Light/NCD_0005 Nguyen et al. (2019) raised coriander seedlings in sponge cubes (2.3|NCD_0005 Nguyen et al. (2019) raised coriander seedlings in sponge cubes (2.3]] (provisional)
 - [[Truths/Plants and Light/NCD_0006 Johnny's Selected Seeds cilantro production guide germination|NCD_0006 Johnny's Selected Seeds cilantro production guide germination]] (provisional)

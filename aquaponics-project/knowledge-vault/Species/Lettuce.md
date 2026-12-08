@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (66)
+## Truths (74)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -21,6 +21,11 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (accepted, approved)
+- [[Truths/Costs and Economics/LAB_0002 Zappernick et al. (2022), techno-economic analysis of a|LAB_0002 Zappernick et al. (2022), techno-economic analysis of a]] (provisional)
+- [[Truths/Costs and Economics/LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual|LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual]] (provisional)
+- [[Truths/Costs and Economics/LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic|LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic]] (accepted, approved)
+- [[Truths/Costs and Economics/LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a|LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a]] (provisional)
 - [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce|PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce]] (provisional)
@@ -54,6 +59,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
+- [[Truths/Plants and Light/DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and|DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and]] (accepted, approved)
+- [[Truths/Plants and Light/DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,|DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
 - [[Truths/Plants and Light/LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)|LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)]] (accepted, approved)
@@ -93,6 +100,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
+- [[Truths/System Basics/CYT_0004 Stellenbosch University (Stander, 'Build your own aquaponics system|CYT_0004 Stellenbosch University (Stander, 'Build your own aquaponics system]] (provisional)
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic|DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic]] (provisional)
 - [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (accepted, approved)

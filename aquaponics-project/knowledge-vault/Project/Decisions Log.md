@@ -2,6 +2,49 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: Approval Batches 051 to 055 approved
+
+- **Approve Batches 051 to 055 as recommended.** Decided by Ajit ("Approve as recommended", 2026-12-08 16:56 Europe/Amsterdam), after he merged PR #142 and tagged save-point-029. Twenty-five truths are accepted. See [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]].
+- **GLB_0017 stays a candidate.** The batch note said "Accept", but it has one source; the Gatekeeper's list recommended "keep", and Ajit approved that list.
+- **Batch 054 additions wait.** A7-A9, B2 (lead-time options) and the revised C5 came after the list, so they go on the next approval list.
+- **Decided but not built yet:** game start-up (051 C5, 054 C6), disease game events (053 C2), African catfish and water spinach in the many-species step (055 C1, C2).
+
+## 2026-12-08: Track the lead-time options as an input
+
+- **Research and test ways to cut the start-up lead time.** Asked by Ajit (project chat, 2026-12-08): "see what are methods to reduce these timings". Plan A approved by Ajit (decision card, 2026-12-08): research each method and run it as a timeline case.
+- **Keep every lead-time option as a tracked input, not a one-off ranking.** Asked by Ajit (project chat, 2026-12-08): "if we purchase fishes at a certain size vs fishlings ... purchase seeds vs purchasing post nursery". The options are `supply_options` in the timeline model; price and availability are market inputs and stay gaps until a supplier gives them.
+- **The default stays 50 g fingerlings and seeds** until Ajit decides ([[Project/Approvals/Approval Batch 054|Approval Batch 054]] C5).
+
+## 2026-12-08: Check Asian, African and leading countries for new methods
+
+- **Scan Asian and African sources in local languages for anything new.** Asked by Ajit (project chat, 2026-12-08). Ajit chose scope C first (leads list only).
+- **Judge the leads and profile the leading countries (option A).** Asked by Ajit (2026-12-08, "Do deep research and take a call whether these leads are really worth it"); plan option A chosen on a decision card: verdicts, country profiles, candidate truths (Batch 055), one PR.
+- **Proposed, not decided:** add African catfish as a third fish and water spinach as a warm-water crop. Choices wait in [[Project/Approvals/Approval Batch 055|Approval Batch 055]].
+
+## 2026-12-08: Build the full aquaponics cycle timeline with sequencing
+
+- **Show the whole cycle in one view, from an empty unit to steady harvests.** Asked by Ajit (project chat, 2026-12-08): "Do we have a lifecycle of plants and fishes or how the entire aquaponics cycle goes?"; he chose option 1 and added "make sure there is sequencing also done".
+- **Plan B approved by Ajit** (decision card, 2026-12-08): the timeline with step order and critical path, plus research on build and set-up times, one PR on the PR #145 head (biofilter start-up), because PRs #142 and #145 are not merged yet. The game days wait for a later PR.
+- **The Asia and Africa sources scan is a separate thread.** Model choices wait in [[Project/Approvals/Approval Batch 054|Approval Batch 054]].
+
+## 2026-12-07: Keep the current tools until a trigger is met
+
+- **Keep the current stack** (GitHub repo, Python engine, Obsidian vault, Claude threads, artifacts). Asked by Ajit; trigger list written 2026-12-07. Reason: a new tool costs setup and learning time, so a review starts only when a trigger in [[Project/Tool Triggers|Tool Triggers]] is met. A met trigger starts a review, not a purchase.
+- **The Gatekeeper checks the triggers at each save point** with `python scripts/check_tool_triggers.py`. The thresholds are judgements by Ajit and Claude, not sourced values.
+- **The question persona is now called Glados.** Named by Ajit (2026-12-07). See [[Project/Glados Question Persona|Glados Question Persona]].
+
+## 2026-12-07: Model the biofilter start-up weeks
+
+- **Model what happens before the biofilter is ready.** Asked by Ajit (project chat, 2026-12-06, "All 4 questions are worth starting"), question 15 of the [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]].
+- **Plan B approved by Ajit** (thread, 2026-12-07, "Execute plan B as recommended"): research plus a start-up model with a nitrite pool and a run over start methods, one PR. The farm game start-up waits for a later PR.
+- **The daily engine does not change.** The start-up is a separate run; `biofilter_maturity` stays 1.0. Model choices wait in [[Project/Approvals/Approval Batch 051|Approval Batch 051]].
+
+## 2026-12-07: Count work hours per farm task
+
+- **Build a task model for labour hours.** Ajit picked the persona question on labour hours (project chat, 2026-12-06, "All 4 questions are worth starting").
+- **Option A approved by Ajit** (thread, 2026-12-07, "Go"): sourced minutes per task, scaled by plants, kg, fish batches and days; hours only; shown in the configurator as owner hours, not costed. Option B (split whole-farm hours by task shares) was not chosen, because it does not scale with the unit.
+- **Own labour stays uncosted** until the logistics layer (Ajit, 2026-12-02). Model choices wait in [[Project/Approvals/Approval Batch 052|Approval Batch 052]].
+
 ## 2026-12-07: Approval Batches 048 to 050 approved
 
 - **Approve Batches 048, 049 and 050 as recommended.** Decided by Ajit ("All recommended", project chat, 2026-12-07 06:21 Europe/Amsterdam). Twenty truths are accepted. See [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]].
@@ -10,6 +53,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **Rafts default to 2 x 4 ft and are rinsed wet** (Batch 049 C1, C2). Sanitise-and-dry is a switch for a food-safety plan.
 - **A night power cut uses the rest case and the backup holds 3.5 mg/L** (Batch 050 C1, C2). Indian battery hours are nameplate, an upper bound (C3).
 - **Decided but not built yet:** wire the Batch 049 prices into cost per kg with the set-up and spares work (044 C3).
+
+## 2026-12-07: Spot and fix fish and plant diseases
+
+- **Answer persona question 9 with problem cards, not a model penalty.** Ajit chose option A on the plan (2026-12-07). Reason: no disease-loss rate for tank or aquaponic fish is sourced, so a penalty would be a guess.
+- **Do not repeat the nursery cards.** Damping-off, Pythium after transplant and seedling pests stay in the nursery area; the new cards cover grow-out and fish.
+- **Neem and pyrethrum are "not proven safe" in the guide** until UQ-026 is settled (proposed in [[Project/Approvals/Approval Batch 053|Approval Batch 053]] C1, waiting for Ajit). Bt on leaves and beneficial insects are the fixes all sources accept.
+- **Branch on PR #142's head**, because PR #142 owns the problem guide and the vault records. Batch number 053 from the coordinator's list (051 biofilter, 052 labour).
 
 ## 2026-12-06: Find fish survival time in a power cut
 

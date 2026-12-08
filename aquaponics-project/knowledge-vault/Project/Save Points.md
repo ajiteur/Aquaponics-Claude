@@ -17,6 +17,7 @@ Every line must hold on `main` before a save point is tagged.
 9. **Vault updated:** Status and Roadmap, Decisions Log, Simulation Findings Log, the [[Project/Feasibility Register|Feasibility Register]] and the [[Project/Simulation Progress Tracker|Simulation Progress Tracker]] reflect the merged work.
 10. **Logged and tagged:** an entry is added below, then an annotated tag `save-point-NNN` is pushed on the `main` commit.
 11. **Dashboard republished:** the [farm snapshot dashboard](https://claude.ai/artifact/9winETFYvRuTSquZjkkDxh) shows this save point. Follow the steps in "Republish the dashboard" below.
+12. **Tool triggers:** run `python scripts/check_tool_triggers.py` and answer its questions. Report met or near triggers to Ajit. See [[Project/Tool Triggers|Tool Triggers]].
 
 ## Republish the dashboard
 
@@ -56,6 +57,14 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 - The PR doesn't edit files that another open PR owns.
 
 ## Log
+
+### save-point-030 (2026-12-08)
+
+- **Commit:** the merge of PR #150 on `main`, which carried PRs #143-#149, the lead-time follow-up of #148 and the Batch 051-055 records.
+- **What it holds:** biofilter start-up weeks (Batch 051); work hours per farm task (052); 13 fish and plant disease cards (053); the full cycle timeline with lead-time options (054); leading countries and Asia-Africa leads (055); tests on every PR (GitHub Actions); the tool-trigger check. 275 truths accepted, 288 candidates.
+- **Checks:** on the PR head: 711 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers, CI green.
+- **Tool triggers:** T1 sources met (573 of 500): review a reference manager such as Zotero. Crops 3 of 20, fish 2 of 10, markets 2 of 5: not met.
+- **Open at this point:** Batch 054 A7-A9, B2 and revised C5; read BFS_0001, BFS_0010, CYT_0006, CYT_0009 and RAFT_0004 in the FAO PDF; the open items listed under save-point-029.
 
 ### save-point-029 (2026-12-07)
 

@@ -145,7 +145,7 @@ class EvidenceLinkTests(unittest.TestCase):
             for c in p["countermeasures"]:
                 self.assertTrue(c["basis"], p["problem_id"])
                 self.check_ids(c["basis"], p["problem_id"])
-        for area in ("fish_feeding", "pumps_aeration", "nursery", "raft_beds"):
+        for area in ("fish_feeding", "pumps_aeration", "nursery", "raft_beds", "fish_health", "plant_health"):
             phases = {p["phase"] for p in guide["problems"] if p["area"] == area}
             self.assertEqual(phases, {"setup", "operation"}, area)
 

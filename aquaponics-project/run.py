@@ -51,6 +51,9 @@ SENS_YEAR_SCRIPT = PROJECT_ROOT / "scripts" / "sensitivity_year.py"
 PLANTING_SCRIPT = PROJECT_ROOT / "scripts" / "planting_schedule.py"
 RAFT_BED_SCRIPT = PROJECT_ROOT / "scripts" / "raft_bed.py"
 POWER_CUT_MODULE = PROJECT_ROOT / "src" / "power_cut.py"
+LABOUR_HOURS_SCRIPT = PROJECT_ROOT / "scripts" / "labour_hours.py"
+BIOFILTER_STARTUP_SCRIPT = PROJECT_ROOT / "scripts" / "biofilter_startup.py"
+CYCLE_TIMELINE_SCRIPT = PROJECT_ROOT / "scripts" / "cycle_timeline.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -501,6 +504,30 @@ def run_power_cut(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, pc.summary_lines(result)
 
 
+def run_labour_hours(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Work hours per farm task, not costed (scripts/labour_hours.py)."""
+    lhs = load_module(LABOUR_HOURS_SCRIPT, "labour_hours_run")
+    result = lhs.run_spec({"labour_hours": spec})
+    (out_dir / "labour_hours.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result, lhs.summary_lines(result)
+
+
+def run_biofilter_startup(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Biofilter start-up weeks for each start method (scripts/biofilter_startup.py)."""
+    bss = load_module(BIOFILTER_STARTUP_SCRIPT, "biofilter_startup_run")
+    result = bss.run_spec({"biofilter_startup": spec})
+    (out_dir / "biofilter_startup.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result, bss.summary_lines(result)
+
+
+def run_cycle_timeline(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Full-cycle timeline with sequencing, day 0 to full rhythm (scripts/cycle_timeline.py)."""
+    cts = load_module(CYCLE_TIMELINE_SCRIPT, "cycle_timeline_run")
+    result = cts.run_spec({"cycle_timeline": spec})
+    (out_dir / "cycle_timeline.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result, cts.summary_lines(result)
+
+
 def run_sensitivity_year(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     """Rank open values by swing in cost per kg and fish cycles per year (scripts/sensitivity_year.py)."""
     sy = load_module(SENS_YEAR_SCRIPT, "sensitivity_year")
@@ -584,15 +611,24 @@ def run(run_file: Path) -> int:
     if spec.get("power_cut") is not None:
         _, pc_lines = run_power_cut(spec["power_cut"], out_dir)
         lines += pc_lines + [""]
+    if spec.get("labour_hours") is not None:
+        _, lh_lines = run_labour_hours(spec["labour_hours"], out_dir)
+        lines += lh_lines + [""]
+    if spec.get("biofilter_startup") is not None:
+        _, bs_lines = run_biofilter_startup(spec["biofilter_startup"], out_dir)
+        lines += bs_lines + [""]
+    if spec.get("cycle_timeline") is not None:
+        _, ct_lines = run_cycle_timeline(spec["cycle_timeline"], out_dir)
+        lines += ct_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
                                          "lighting_sweep", "levers_run", "fish_loop_check", "decoupled_loop_check",
                                          "decoupled_daily_check", "break_even_view", "configurator_grid",
                                          "nitrogen_balance_year", "sensitivity_year", "planting_schedule", "raft_bed",
-                                         "power_cut")):
+                                         "power_cut", "labour_hours", "biofilter_startup", "cycle_timeline")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
                        "'lighting_sweep', 'levers_run', 'fish_loop_check', 'decoupled_loop_check', "
                        "'decoupled_daily_check', 'break_even_view', 'configurator_grid', 'nitrogen_balance_year', "
-                       "'sensitivity_year', 'planting_schedule', 'raft_bed' or 'power_cut' block.")
+                       "'sensitivity_year', 'planting_schedule', 'raft_bed', 'power_cut', 'labour_hours', 'biofilter_startup' or 'cycle_timeline' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)

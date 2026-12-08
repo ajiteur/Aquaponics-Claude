@@ -1,0 +1,87 @@
+{
+  "model_id": "biofilter_startup_v0",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved",
+  "approval_batch": "batch_051",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-08", "scope": "Approval Batch 051 B1: biofilter_startup_v0 approved for scenario use; C1 fitted growth rates, three cases (21, 28, 42 days at 28 C); C2 TAN action level 4 mg/L; C3 free-ammonia slow-down a flag only; C4 no plant uptake in the first weeks; C5 game start-up in a later PR", "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"},
+  "label": "Biofilter start-up: ammonia and nitrite bacteria grow on what they oxidise, so TAN and nitrite peak in the first weeks of a new unit. Five start methods and a test-and-act rule. Scenario estimate, not validated. Not fish safety.",
+  "_how_to_edit": "Rules for src/biofilter_startup.py. The mature capacity, TAN saturation and the pH, temperature and DO factors come from data/knowledge/models/nitrification_models.json (biofilm_nitrification_capacity); the fish stock and feed from src/nitrogen_balance.py and src/feeding_schedule.py. Water temperature, pH, DO, volume and raft area are scenario inputs, not places. Evidence: BFS_ truths in data/knowledge/atomic_facts/biofilter_startup_facts.json. Replaces nothing: biofilter_maturity stays 1.0 in the daily engine.",
+  "equation_text": "removal_AOB = C_A x min(1, TAN/TAN_sat) x f_pH x f_T x f_DO; removal_NOB = C_N x NO2/(K_NO2 + NO2) x f_pH x f_T x f_DO; dC/dt = mu(T) x removal - b(T) x C, start_fraction x C_surface <= C <= C_surface; mu(T) = mu_ref x exp(k (T - T_ref)); b = b_over_mu x mu",
+  "temperature_response": {
+    "t_ref_c": 28.0,
+    "t_ref_basis": "Warm-water cycling times (BFS_0001-0004) are for good conditions near the nitrifier optimum 25-30 C (SRAC 454); the SRAC 4502 worked example runs at 28 C (BFS_0002).",
+    "k_per_c": {"low": 0.085, "mid": 0.0925, "high": 0.10},
+    "k_basis": "Ammonium oxidiser activation energy 60-72 kJ/mol gives an Arrhenius coefficient of 0.085-0.1 per C (Van Hulle et al. 2007, BFS_0007). Applied to both groups and to decay. The run uses mid.",
+    "truths": ["BFS_0007"]
+  },
+  "decay": {
+    "b_over_mu": {"value": 0.17},
+    "basis": "ASM1 default autotroph decay 0.05 per day against maximum growth 0.3 per day (Petersen et al. 2002, 10 C defaults, BFS_0008). Held as a ratio so decay follows the fitted growth rate.",
+    "truths": ["BFS_0008"]
+  },
+  "nitrite_oxidation": {
+    "k_no2_mg_n_l": {"value": 0.38, "range": {"low": 0.13, "high": 0.38}},
+    "basis": "Nitrospira (the main nitrite oxidiser in aquaculture biofilters) half-saturation 9-27 uM nitrite = 0.13-0.38 mg N/L (Nowka et al. 2015, BFS_0009). High end used: slower removal at low nitrite, so nitrite is on the high side.",
+    "truths": ["BFS_0009"]
+  },
+  "groups": {
+    "aob": {"name": "ammonia oxidisers (TAN to nitrite)",
+            "mu_ref_per_day": {"fast": 2.2037, "mid": 1.5908, "slow": 1.005}},
+    "nob": {"name": "nitrite oxidisers (nitrite to nitrate)",
+            "mu_ref_per_day": {"fast": 1.3288, "mid": 0.9484, "slow": 0.594}},
+    "fit_basis": "Fitted (src/biofilter_startup.fit_rates) so a fishless start at T_ref reaches the cycling times in calibration. These are effective in-filter rates, not pure-culture rates.",
+    "cross_check": "AOB mid 1.59 per day at 28 C equals the ASM1 autotroph default 0.8 per day at 20 C (Henze et al., via BFS_0008) scaled by k mid (0.8 x e^(0.0925 x 8) = 1.68). NOB mid 0.95 per day sits inside pure-culture Nitrobacter generation times of 13-43 h (0.39-1.28 per day) and above Nitrospira 32-37 h (0.45-0.52 per day) (Nowka et al. 2015, BFS_0009)."
+  },
+  "start_capacity_fraction": {
+    "unseeded": {"value": 0.0001, "basis": "Fitting constant: a new filter starts with almost no nitrifiers. The fitted growth rates absorb this choice (time to ready changes with the log of it)."},
+    "seeded": {"value": 0.0067, "basis": "Fitted (mid case; fast 0.0057, slow 0.0049) so a seeded fishless start is ready in 10.7/22.2 of the unseeded time (Carmignani and Bennett 1977, BFS_0005)."}
+  },
+  "calibration": {
+    "method": "fishless start at T_ref, dose to 3 mg/L TAN, starter unit (runs/biofilter_startup.json)",
+    "targets": {
+      "fast": {"aob_days": 9, "ready_days": 21},
+      "mid": {"aob_days": 12, "ready_days": 28},
+      "slow": {"aob_days": 18, "ready_days": 42}
+    },
+    "targets_basis": "Ready in 3-6 weeks (FAO TP 589, PRB_0004; BFS_0001), 3-4 weeks (Tyson and Simonne 2014, BFS_0003), 20-30 days (Colorado Aquaponics, BFS_0004), 22.2 days unseeded (BFS_0005). Ammonia falls after about 10 days and nitrite about 10 days later (BFS_0004); ammonia oxidisers start within 5-7 days and nitrite rises after another 5-7 days (FAO via a reproduction, BFS_0001). AOB time = 0.43 x ready time, from these.",
+    "seeded_ratio": {"value": 0.482, "basis": "10.7 / 22.2 days (BFS_0005)."},
+    "fitted": {"date": "2026-12-07", "unit": "starter unit (4,700 L fish tank, 8,700 L water, 11.25 m2 basil raft, pH 6.9, DO 5.5 mg/L)", "aob_mu_ref_per_day": {"fast": 2.2037, "mid": 1.5908, "slow": 1.005}, "nob_mu_ref_per_day": {"fast": 1.3288, "mid": 0.9484, "slow": 0.594}, "seeded_start_fraction": {"fast": 0.00571, "mid": 0.00667, "slow": 0.00485}}
+  },
+  "start_methods": {
+    "fishless": {
+      "dose_target_tan_mg_l": {"value": 3.0, "basis": "SRAC 4502 and Tyson and Simonne: raise total ammonia to 3-5 mg/L (BFS_0002, BFS_0003). Low end, because Oklahoma State warns that above 4 ppm the colony can crash (BFS_0006)."},
+      "dose_when_tan_below_mg_l": {"value": 1.0, "basis": "Grower guide: keep ammonia at about 1-2 ppm and dose again when it falls (BFS_0010)."}
+    },
+    "fish_in_light": {
+      "start_kg_m3": {"value": 1.0, "basis": "FAO TP 589 via a grower guide: no more than about 1 kg of fish per m3, fed very lightly, while cycling with fish (BFS_0010, conditional). Colorado Aquaponics gives 20 % of the stocking density (BFS_0004)."}
+    }
+  },
+  "ready_signs": {
+    "tan_mg_l": {"value": 1.0},
+    "nitrite_mg_n_l": {"value": 0.5},
+    "basis": "Cycling is complete 'when nitrate levels begin to rise and ammonia and nitrite levels fall close to zero' (FAO TP 589, PRB_0004); 'resolved to near zero' (BFS_0003). Read as: at the end of the day TAN 1 mg/L or less (the after-stocking water-change level quoted from FAO, BFS_0010; a mature filter in this model holds a 3 mg/L dose near 0.6 mg/L, not zero), nitrite 0.5 mg N/L or less, nitrate above 0.5 mg N/L, and in a fishless start a dose cleared the same day. A reading of the sources, not a sourced number.",
+    "full_capacity": "Separately, the day both bacteria groups reach 90 % of the capacity the full design feed can hold up (capped at the mature surface capacity)."
+  },
+  "action_levels": {
+    "tan_mg_l": {"value": 4.0, "basis": "FAO TP 589: change water if ammonia exceeds 4 mg/L (PRB_0004). A grower guide quoting FAO gives 1 mg/L after stocking (BFS_0010), but the mature starter unit at full feed already runs near 1.5 mg/L TAN in this model (TAN saturation 4 mg/L, low confidence), so 1 mg/L would trigger exchanges in a ready unit. Free ammonia, not TAN, sets the growth level (exposure_levels)."},
+    "nitrite_mg_n_l": {"value": 1.0, "basis": "Same rule (BFS_0010); aquaponics guides keep nitrite under 1 mg/L (OWQ_0028)."},
+    "rule": "Test each morning. If TAN or nitrite is above the action level: skip that day's meals and exchange water down to the action level (feed lightly or skip a meal, PRB_0004 problem card; FEED_0002)."
+  },
+  "exposure_levels": {
+    "nh3_n_growth_mg_l": {"value": 0.068, "basis": "Free ammonia above which tilapia intake falls in the growth model (El-Shafai 2004, growth_feed_model.ammonia_response, FISH_ truths)."},
+    "tan_exchange_mg_l": {"value": 4.0, "basis": "FAO TP 589: change water if ammonia exceeds 4 mg/L (PRB_0004)."},
+    "nitrite_guide_mg_n_l": {"value": 1.0, "basis": "Aquaponics guides: nitrite under 1 mg/L (OWQ_0028). Tilapia 96 h LC50 is 8 mg/L at 91 g and 81 mg/L at 4.4 g (OWQ_0026, FISH_0031)."}
+  },
+  "nob_free_ammonia_flag": {
+    "fa_mg_n_l": {"value": 0.1},
+    "basis": "Free ammonia above 0.1 mg N/L inhibits Nitrobacter in a nitrifying biofilm, which recovers when it falls back (Liu and Capdeville 1994, BFS_0011); Anthonisen et al. 1976 give 0.1-1.0 mg/L. Flag only: the size of the slow-down is not sourced, so it is not in the growth rule.",
+    "truths": ["BFS_0011"]
+  },
+  "run_defaults": {"days": 84},
+  "limits": [
+    "Plants are not an N sink here; TAN and nitrite are on the high side for a unit planted on day 1.",
+    "Growth rates are fitted to cycling times from guides, not measured in this unit. Run the fast and slow cases.",
+    "No free-ammonia or nitrous-acid slow-down of the bacteria, no sloughing, no carbon (heterotroph) competition.",
+    "Exposure days are not fish deaths and not fish safety."
+  ]
+}

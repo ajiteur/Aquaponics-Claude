@@ -7,7 +7,8 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Project/Decisions Log|Decisions Log]]: choices made and why
 - [[Project/Lessons for Agents|Lessons for Agents]]: process mistakes and their fixes. Every thread reads it first.
 - [[Project/Prompt Template|Prompt Template]]: the form for research prompts and thread briefs, with a worked example
-- [[Project/Ajit Question Persona|Ajit Question Persona]]: a prompt that asks new questions in Ajit's style and judges them; first run in [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]]
+- [[Project/Glados Question Persona|Glados Question Persona]]: Glados, a prompt that asks new questions in Ajit's style and judges them; runs in [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]] and [[Project/Glados Review 2026-12-07 Tool Triggers|Glados Review 2026-12-07 Tool Triggers]]
+- [[Project/Tool Triggers|Tool Triggers]]: when to review a new tool or platform (Zotero, a database, farm records software and more); checked at each save point
 - [[Project/Vault Structure Decisions|Vault Structure Decisions]]: why the vault is structured this way, what was rejected, and what to change when. Read before changing the structure.
 - [[Inbox/Inbox|Inbox]]: drop anything here and Claude will sort it
 - [[Project/How to Run Locally|How to Run Locally]]: run simulations and unit economics on your own PC

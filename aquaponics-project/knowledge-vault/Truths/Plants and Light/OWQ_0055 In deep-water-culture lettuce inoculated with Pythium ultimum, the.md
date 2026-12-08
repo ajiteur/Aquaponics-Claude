@@ -18,6 +18,7 @@ tags:
   - topic/plants-light
   - topic/oxygen-water-quality
   - concept/warm-water-lettuce
+  - concept/plant-pests-diseases
   - species/lettuce
 ---
 
@@ -56,4 +57,5 @@ tags:
 - [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 - [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]]
+- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]]
 - [[Species/Lettuce|Lettuce]]

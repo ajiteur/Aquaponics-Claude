@@ -17,7 +17,7 @@ How to read it: each factor has one row in the table, then a short section with 
 | [[#Power price and reliability]] | Pumps and air run 24 h; a cut stops aeration | Generator, inverter, battery or UPS | kWh × tariff (wired); backup kit not costed | Price wired; reliability missing |
 | [[#Water price]] | Make-up water replaces evaporation and losses | Rainwater tank, borewell (alternatives) | m³ per year × tariff | Wired |
 | [[#Land]] | Grow area needs about 2.3 times its size in land | None, but sets rent or purchase | Not costed | Ratio stored; no land price |
-| [[#Labour]] | Most published farms spend half their cost on labour | Automation (feeders, dosing) to save hours | Hours × wage (owner hours reported, not costed) | Wages stored; hours per task missing |
+| [[#Labour]] | Most published farms spend half their cost on labour | Automation (feeders, dosing) to save hours | Hours × wage (owner hours reported, not costed) | Wages stored; hours per task are a candidate model ([[Learnings/Labour Hours per Task|Labour Hours per Task]], Batch 052) |
 | [[#Subsidies and tax]] | Capital grants and VAT/GST change what is paid | None | VAT views wired; subsidy not applied | VAT wired; subsidy candidates only |
 
 ## Altitude
@@ -97,7 +97,7 @@ How to read it: each factor has one row in the table, then a short section with 
 - **Why:** labour was 48% of operating cost in the Hawaii farm and 62-67% in Purdue's farms ([[Truths/Costs and Economics/UE_0002 In the Hawaii model aquaponics farm, labour was 48% of year-1|UE_0002]], [[Truths/Costs and Economics/UE_0004 In Purdue's representative Indiana basil-and-tilapia aquaponics|UE_0004]], [[Truths/Costs and Economics/UE_0005 A 2022 techno-economic analysis of a tilapia-lettuce aquaponics|UE_0005]]). At the comparison exchange rate, the Dutch wage is more than 20 times the Karnataka one.
 - **Evidence:** NL €16-19/h, Karnataka ₹76.82/h (location inputs, low confidence). See [[Concepts/Labour|Labour]].
 - **Cost effect (scenario estimate):** the builds are owner-operated, so labour is reported, not costed: about 831 h a year mid. Priced at the local wage that would be about €6.1-7.2 per kg for lit Dutch basil (2,186 kg) and about ₹26 per kg in Karnataka (2,420 kg).
-- **Gaps:** hours per task (feeding, harvest, packing), and current state wage rates (only Telangana has one).
+- **Gaps:** hours per task now have a candidate model ([[Learnings/Labour Hours per Task|Labour Hours per Task]], Batch 052: about 3-9 h a week for the starter unit, not costed); raft wash, fish harvest and basil hours per kg stay weak. Current state wage rates (only Telangana has one).
 
 ## Subsidies and tax
 
