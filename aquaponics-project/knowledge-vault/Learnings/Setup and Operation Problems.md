@@ -14,7 +14,7 @@ Truths: PRB_0001-0007 (FAO TP 589 troubleshooting, components, start-up and rout
 
 | Problem | Signs | Short (0-24 h) | Medium (1-4 weeks) | Long (1-6 months) |
 |---|---|---|---|---|
-| **Fish stocked before the biofilter is ready** | Ammonia and nitrite rise in the first weeks; fish stressed. | Feed lightly or skip a meal. Change water if ammonia is above 4 mg/L. (PRB_0004; FEED_0002) | Test ammonia, nitrite and nitrate every 3-5 days until nitrate rises and ammonia and nitrite are near zero. (PRB_0004) | Next build: cycle the unit first, then stock (or stock fewer fish). (PRB_0004) |
+| **Fish stocked before the biofilter is ready** | Ammonia and nitrite rise in the first weeks; fish stressed. | Feed lightly or skip a meal. Change water if ammonia is above 4 mg/L. (PRB_0004; FEED_0002) | Test ammonia, nitrite and nitrate every 3-5 days until nitrate rises and ammonia and nitrite are near zero. (PRB_0004) | Next build: cycle the unit first, then stock (or stock fewer fish: at most about 1 kg/m³, or one tank of the staggered plan). (PRB_0004; BFS_0010; [[Learnings/Biofilter Start-up\|Biofilter Start-up]]) |
 | **Stocking shock and disease from new fish** | Fish hide, do not eat or die in the first days. | Match the temperature and pH and acclimatize the fish slowly. Withhold feed at least one day before moving fish. (PRB_0004; FEED_0012) | Keep a new batch apart from the other fish and check it for disease. (PRB_0006; PRB_0004) | Buy from a hatchery whose fingerlings you can check before you buy. (PRB_0004) |
 | **Big and small tilapia in one tank** | Small fish disappear; uneven growth. | Move the small fish into a floating frame or another tank. (PRB_0004) | Grade the fish by size at each move. (FST_0001) | Use phased tanks: nursery first, then grow-out. (FST_0001; FST_0006) |
 
@@ -71,6 +71,17 @@ Truths: PRB_0001-0007 (FAO TP 589 troubleshooting, components, start-up and rout
 | **Transplant shock** | Plants wilt or stall after they go into the beds. | Shade and check the plants for the first days. (NCD_0002) | Raise the seedling feed toward the production feed before transplant. (NCD_0002) | gap: no sourced step |
 | **Coriander bolts (flowers) early** | Flower stalks; few leaves. | Harvest early when it starts to bolt. (NCD_0006) | Keep days at 12 h or less where you control the light. (NCD_0007) | Grow bolt-resistant varieties and keep coriander cool. (NCD_0002; NCD_0006) |
 | **Algae and fungus gnats on plugs** | Green film on media; small flies. | Check the pH: algae can push it up. (NCD_0001) | Control insects: gnats can carry disease between trays. (NCD_0002) | gap: no sourced step |
+
+## Biofilter start-up
+
+Added 2026-12-07 ([[Project/Approvals/Approval Batch 051|Approval Batch 051]], candidates). Numbers come from the start-up model for the starter unit (scenario estimate, not validated). See [[Learnings/Biofilter Start-up|Biofilter Start-up]].
+
+| Problem | Signs | Short (0-24 h) | Medium (1-4 weeks) | Long (1-6 months) |
+|---|---|---|---|---|
+| **Nitrite spike in the first weeks with fish in** (setup) | Nitrite above 1 mg/L in weeks 2-4, after ammonia starts to fall; fish gasp or stop eating. The model gives 7-37 mg/L at 28 °C without action. | Skip the day's meals and change water until nitrite is 1 mg/L. Add salt to keep chloride 6-10 times the nitrite-N. (BFS_0010; OPG_0004; OWQ_0027) | Test daily for the first 15 days, then every 3-5 days until nitrate rises. (BFS_0006; PRB_0004) | Cycle without fish first, or seed with media from a working unit. (BFS_0002; BFS_0005; BFS_0010) |
+| **Cycling takes much longer than 4-6 weeks** (setup) | No nitrate after 4 weeks. The model gives about 4 weeks at 28 °C, 6 at 24 °C, 10 at 20 °C. | Keep pH near 7 and raise alkalinity to about 150 mg/L. (BFS_0002; BFS_0003) | Warm the water toward 25-30 °C, not more than 2-3 °C above the fish temperature. Add media from a working unit. (BFS_0002; BFS_0005; BFS_0012) | Start in the warm season or with a heater. Order fingerlings for the ready date. (BFS_0001; BFS_0007; model) |
+| **Fishless cycle stalls after too much ammonia** (setup) | Ammonia above 4 mg/L, or nitrite high for weeks. | Stop dosing above 4 mg/L. Change part of the water if nitrite is off the chart. (BFS_0006; BFS_0010) | Dose only to 1-3 mg/L TAN. Keep pH near 7, so less TAN is free ammonia. (BFS_0002; BFS_0010; BFS_0011) | Seed with media from a working unit; bottled bacteria gave mixed results. (BFS_0005; BFS_0012-0014) |
+| **Many fish added at once to a running unit** (operation) | Ammonia and nitrite rise again for a few days. | Feed the new fish lightly and test daily. (BFS_0004; BFS_0006) | Add fish one tank at a time. (BFS_0004; BFS_0012; FFP_0008) | Keep the staggered stocking plan. (FFP_0008; FST_0005) |
 
 ## Limits
 

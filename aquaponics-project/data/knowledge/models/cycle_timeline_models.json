@@ -1,0 +1,84 @@
+{
+  "model_id": "cycle_timeline_v0",
+  "status": "candidate",
+  "approval_status": "pending",
+  "approval_batch": "batch_054",
+  "label": "Full-cycle timeline: the steps from a built, empty unit to steady fish and plant harvests, with the order between steps (what must finish before what), lead times, slack and the critical path. Scenario estimate, not validated. Not fish safety.",
+  "_how_to_edit": "Rules for src/cycle_timeline.py. Durations come from the existing models (biofilter start-up, fish growth and stagger, fish nursery phase, planting schedule, crop catalog) or from the truths named here. A value with no source is null and is reported as a gap; the timeline then counts from the end of the last sourced step. The unit, crop, fish, water temperature and start method are inputs, not places.",
+  "steps": {
+    "build": {
+      "label": "Build the unit (tanks, plumbing, beds, pumps, shade or greenhouse)",
+      "days": {"low": null, "high": null},
+      "kind": "gap",
+      "basis": "No source gives the build time of a small unit in days or person-hours (UMD EM-2023-0698 gives steps and 'up to four people' to place the tank, CYT_0005). Two commercial US case studies give the whole build-to-running time: Traders Hill Farms about 3 months, as little as 1 month (CYT_0001), and Lily Pad Farm January to May 2010, owners and volunteers (CYT_0002). These include greenhouse retrofit and acclimation, so they are reported as commercial context, not used as the starter-unit build time.",
+      "commercial_context_days": {"low": 30, "high": 150, "truths": ["CYT_0001", "CYT_0002"]},
+      "truths": ["CYT_0001", "CYT_0002", "CYT_0005"]
+    },
+    "fill_and_test": {
+      "label": "Fill, run the pumps, fix leaks, let the chlorine go",
+      "days": {"low": 2, "high": 3},
+      "kind": "sourced",
+      "basis": "FAO TP 589: 'cycle the water for at least two days in order to let any chlorine dissipate'; start cycling after 2-3 days with no problems (PRB_0004). Oklahoma State HLA-6729: dechlorinate two to three days with aeration (CYT_0003). UMD: 24 h of circulation removes chlorine (CYT_0005). Stellenbosch: test run a week before the fish (CYT_0004) is a longer, single-source option.",
+      "sensitivity_high_days": 7,
+      "truths": ["PRB_0004", "CYT_0003", "CYT_0004", "CYT_0005"]
+    },
+    "biofilter_cycling": {
+      "label": "Grow the biofilter bacteria (cycling)",
+      "days": "from src/biofilter_startup.py: ready_day for the start method, water temperature, pH and growth case",
+      "kind": "model",
+      "basis": "Candidate biofilter start-up model (Approval Batch 051, BFS_0001-0014).",
+      "truths": ["BFS_0001", "BFS_0003", "BFS_0004", "BFS_0006"]
+    },
+    "fish_supply": {
+      "label": "Fingerlings ready to stock",
+      "own_nursery_days": {"value": 84, "basis": "UVI nursery, 1 g to 50 g in 12 weeks (fish stage model phases.nursery, FST_0006).", "truths": ["FST_0006"]},
+      "purchase_lead_days": {"value": null, "kind": "gap", "basis": "No sourced supplier lead time for fingerling orders. Ask the hatchery (farm-visit question)."},
+      "basis": "Each tank needs one batch of fingerlings on its stocking day. With an own nursery, the batch starts one nursery phase before that day."
+    },
+    "first_sowing": {
+      "label": "Sow the first plant group in the nursery",
+      "days": "catalog sow_to_transplant_days of the crop (planting schedule model)",
+      "kind": "model",
+      "truths": ["NUR_0002"]
+    }
+  },
+  "order_rules": {
+    "stock_after_cycling": {
+      "text": "Fishless and seeded starts: stock the first tank when the biofilter is ready (ammonia and nitrite near zero, nitrate rising). Fish-in starts: stock the first tank on the first cycling day at a light load.",
+      "truths": ["PRB_0004", "CYT_0004", "BFS_0010"]
+    },
+    "first_transplant": {
+      "options": {
+        "with_first_fish": "Transplant the first plant group on the day the first tank is stocked (FAO: plants and fish after the cycle is complete; Stellenbosch: seedlings after the fish are stocked).",
+        "during_cycling": "Transplant the first group a set number of days before the first fish (FAO: plants 'can be added a little bit earlier', with a risk of nutrient deficiencies; Traders Hill starts propagation about 1.5 months into construction and the nitrogen cycle about 2 weeks into propagation)."
+      },
+      "default": "with_first_fish",
+      "during_cycling_lead_days": {"value": null, "kind": "gap", "basis": "No source gives how many days before the fish. A user input."},
+      "truths": ["CYT_0001", "CYT_0004", "CYT_0006"]
+    },
+    "stock_next_tank": {
+      "text": "Stock tank k+1 one stagger interval after tank k. Stagger interval = fish cycle days (stock to market) / number of tanks (Batch 041 C3 stagger rule, FFP_0008).",
+      "truths": ["FFP_0008", "FST_0005"]
+    },
+    "restock": "Restock a tank on the day it is harvested (FAO TP 589 staggered method, FST_0005; Lily Pad crib every 37 days, FFP_0008).",
+    "plant_pace": {
+      "options": {
+        "weekly": "Transplant one more planting group every planting interval from the first transplant until all groups are in (planting schedule default).",
+        "follow_feed": "Transplant the next group only when the daily feed covers the planted area at the low end of the crop's feed-ratio band (g feed per m2 per day). Plants then do not wait for nitrogen while the staggered tanks fill."
+      },
+      "default": "follow_feed",
+      "basis": "The grow-bed area is sized to the mean feed of a full, staggered unit (planting schedule method A). With one tank stocked, the feed is a small part of that mean. Ratio band per crop: catalog feeding_rate_ratio_g_per_m2_day (UVI 60-100)."
+    },
+    "steady_state": "Full rhythm starts on the later of (a) the first fish harvest (from then one tank is harvested and restocked each stagger interval) and (b) the first harvest of the last planting group (from then one group is harvested each planting interval). The timeline also reports the first day the daily feed reaches the mean feed of the full unit."
+  },
+  "sequencing_method": "Critical path method on finish-to-start links with a lag in days: earliest start = latest earliest-finish of the steps before it plus the lag; latest finish works back from the end milestone; slack = latest start - earliest start; the critical path is the chain of zero-slack steps. A loop or a missing step is an error.",
+  "limits": [
+    "Fish deaths are not applied: each tank keeps its stocked count (deaths: src/fish_mortality.py).",
+    "Plant growth does not respond to the low nitrogen of the first weeks; the follow-feed rule only stops planting groups that the feed cannot cover.",
+    "Build time of a small unit is a gap; the timeline counts from the end of the build.",
+    "Fingerling purchase lead time is a gap; an own nursery uses the UVI 84-day phase.",
+    "Tilapia only for the daily fish feed (carp has no daily growth model).",
+    "Water temperature, pH and start method are inputs. No location calendar.",
+    "No money: days, steps and feed only."
+  ]
+}

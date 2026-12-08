@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (136)
+## Truths (154)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -22,6 +22,9 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002 SRAC 5006 states that, considering only profitability, hydroponic]] (accepted, approved)
+- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (provisional)
+- [[Truths/Costs and Economics/LAB_0002 Zappernick et al. (2022), techno-economic analysis of a|LAB_0002 Zappernick et al. (2022), techno-economic analysis of a]] (provisional)
+- [[Truths/Costs and Economics/LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a|LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a]] (provisional)
 - [[Truths/Costs and Economics/PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study|PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study]] (provisional)
 - [[Truths/Costs and Economics/PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts|PRC_0002 In a survey of 180 aquaculture farmers in six Kerala districts]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0003 The same Kerala survey names the drivers of live-fish prices|PRC_0003 The same Kerala survey names the drivers of live-fish prices]] (provisional)
@@ -50,6 +53,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),|DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,|DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,]] (provisional)
 - [[Truths/Fish Growth and Feed/FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';|FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained|FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (accepted, approved)
@@ -108,6 +113,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FST_0007 FAO AFFRIS Table 28 names tilapia stages by weight for intensive|FST_0007 FAO AFFRIS Table 28 names tilapia stages by weight for intensive]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3|FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per|FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per]] (provisional)
+- [[Truths/Fish Growth and Feed/GLB_0003 In a flood-and-drain aquaponic unit (1 m³ tank, 250 L mechanical|GLB_0003 In a flood-and-drain aquaponic unit (1 m³ tank, 250 L mechanical]] (provisional)
+- [[Truths/Fish Growth and Feed/GLB_0009 In 500 L tanks stocked at 400 fish per m³ (initial 5.92 ± 0.47 g) for|GLB_0009 In 500 L tanks stocked at 400 fish per m³ (initial 5.92 ± 0.47 g) for]] (provisional)
+- [[Truths/Fish Growth and Feed/GLB_0016 FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30|GLB_0016 FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30]] (provisional)
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
 - [[Truths/Fish Growth and Feed/OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg|OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
@@ -121,11 +129,14 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
+- [[Truths/Nitrogen Cycle/BFS_0004 Colorado Aquaponics (J.D. Sawyer slides 'Aquaponics Growing Fish and|BFS_0004 Colorado Aquaponics (J.D. Sawyer slides 'Aquaponics Growing Fish and]] (provisional)
+- [[Truths/Nitrogen Cycle/BFS_0010 Grower guide quoting FAO TP 589, cycling with fish 'no more than|BFS_0010 Grower guide quoting FAO TP 589, cycling with fish 'no more than]] (provisional)
 - [[Truths/Nitrogen Cycle/FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour|FISH_0031 Nile tilapia tolerate nitrite far better when small the 96-hour]] (accepted, approved)
 - [[Truths/Nitrogen Cycle/FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L|FISH_0032 A trade review gives, for fish in general, 0.3 to 0.5 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/FMORT_0008 Boyd (2013) lists a 96-hour LC50 of 2.88 mg per L NH3-N for tilapia|FMORT_0008 Boyd (2013) lists a 96-hour LC50 of 2.88 mg per L NH3-N for tilapia]] (provisional)
 - [[Truths/Nitrogen Cycle/FMORT_0009 In a 96-hour static test (ammonium chloride) on Nile tilapia|FMORT_0009 In a 96-hour static test (ammonium chloride) on Nile tilapia]] (provisional)
 - [[Truths/Nitrogen Cycle/FMORT_0010 For fertilised eggs and newly hatched larvae of Nile tilapia, the|FMORT_0010 For fertilised eggs and newly hatched larvae of Nile tilapia, the]] (provisional)
+- [[Truths/Nitrogen Cycle/GLB_0012 Submerged surface-flow constructed wetlands after a clarifier in a|GLB_0012 Submerged surface-flow constructed wetlands after a clarifier in a]] (provisional)
 - [[Truths/Nitrogen Cycle/NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50|NITR_0012 In tilapia aquaponics with tomato, basil or lettuce, about 45 to 50]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L|OWQ_0026 The 96-hour LC50 of nitrite for Nile tilapia fell from 81 mg per L]] (provisional)
 - [[Truths/Nitrogen Cycle/OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to|OWQ_0027 Chloride protects tilapia against nitrite raising chloride from 35 to]] (provisional)
@@ -158,6 +169,8 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Truths/Plants and Light/CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body|CORI_0004 In UAE greenhouse NFT units (tilapia fed 35% protein feed at 2% body]] (provisional)
+- [[Truths/Plants and Light/DIS_0017 Rašković et al. (2022), Frontiers in Marine Science 91055560,|DIS_0017 Rašković et al. (2022), Frontiers in Marine Science 91055560,]] (provisional)
+- [[Truths/Plants and Light/GLB_0008 In a 100 L-tank DFT aquaponic unit with Nile tilapia (30 fish, 8.0 g|GLB_0008 In a 100 L-tank DFT aquaponic unit with Nile tilapia (30 fish, 8.0 g]] (provisional)
 
 ### [[Truths/Published Systems/Published Systems|Published Systems]]
 
@@ -168,7 +181,12 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
+- [[Truths/System Basics/CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a|CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a]] (provisional)
+- [[Truths/System Basics/CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,|CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,]] (provisional)
+- [[Truths/System Basics/CYT_0006 FAO TP 589 section 5 (system cycling and starting a biofilter colony,|CYT_0006 FAO TP 589 section 5 (system cycling and starting a biofilter colony,]] (provisional)
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
+- [[Truths/System Basics/GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%|GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%]] (provisional)
+- [[Truths/System Basics/GLB_0011 Two intensive Egyptian tilapia farms (well water, concrete tanks of|GLB_0011 Two intensive Egyptian tilapia farms (well water, concrete tanks of]] (provisional)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
 - [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
 - [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the]] (accepted, approved)

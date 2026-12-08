@@ -7902,10 +7902,32 @@
           "unit_config_locations"
         ]
       }
+    },
+    {
+      "regime_id": "task_model_owner_uncosted",
+      "label": "Owner-operated, hours from the task model, reported but not costed",
+      "task_model": true,
+      "costed": false,
+      "source_ids": [
+        "tokunaga_2015_hawaii_aquaponics_economics",
+        "central_baltic_2023_aquaponics_compendium"
+      ],
+      "derivation": "Sum of task hours (src/labour_hours.py, data/knowledge/models/labour_task_models.json): fixed daily, weekly and monthly care plus seeding, transplant, harvest and packing per plant and per kg, and fish stocking per batch.",
+      "source_tier": "tier_2",
+      "source_gate": "conditional",
+      "source_gate_reason": "Task minutes mostly from one Tier 2 compendium; crop rates from Tier 1 and Tier 3 sources.",
+      "confidence": "low",
+      "confidence_reason": "Candidate model (Approval Batch 052); wide harvest range; raft wash and fish harvest are gaps.",
+      "corroboration": {
+        "status": "single_source",
+        "source_ids": [
+          "central_baltic_2023_aquaponics_compendium"
+        ]
+      }
     }
   ],
   "known_gaps": [
-    "Labour by task (feeding, harvest, packing, cleaning): no sourced split; labour is a whole-system rate.",
+    "Labour by task: candidate task model (regime task_model_owner_uncosted, Batch 052); raft wash, fish harvest and nursery care minutes are gaps.",
     "Seedling propagation (trays, media, germination losses), grow lights, back-up power, sensors and test kits, packaging and cold chain.",
     "Water held in NFT and media-bed grow units; NFT channel layout per m2; NFT and media-bed yields.",
     "Fish sale value and logistics/market costs (layered on later by design).",

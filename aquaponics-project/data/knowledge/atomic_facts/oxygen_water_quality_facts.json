@@ -2636,7 +2636,8 @@
           "oxygen-water-quality"
         ],
         "concepts": [
-          "water-temperature-limits"
+          "water-temperature-limits",
+          "fish-diseases"
         ],
         "species": [
           "tilapia"
@@ -2932,7 +2933,8 @@
         ],
         "concepts": [
           "water-temperature-limits",
-          "warm-water-lettuce"
+          "warm-water-lettuce",
+          "plant-pests-diseases"
         ],
         "species": [
           "lettuce",
@@ -3219,7 +3221,8 @@
           "energy-climate"
         ],
         "concepts": [
-          "water-temperature-limits"
+          "water-temperature-limits",
+          "plant-pests-diseases"
         ],
         "species": [
           "basil"
@@ -3840,7 +3843,8 @@
           "oxygen-water-quality"
         ],
         "concepts": [
-          "warm-water-lettuce"
+          "warm-water-lettuce",
+          "plant-pests-diseases"
         ],
         "species": [
           "lettuce"

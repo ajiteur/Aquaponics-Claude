@@ -1,0 +1,1113 @@
+{
+ "description": "Candidate truths from the leading-countries and Asia-Africa leads review (Batch 055, 2026-12-08). All provisional pending Ajit's review.",
+ "facts": [
+  {
+   "fact_id": "GLB_0001",
+   "statement": "In a coupled aquaponic system (800 L total, 200 L tanks, 50 juveniles per tank, 4 tanks, periwinkle-shell grow bed, 5% make-up water per day) at 27.83 °C in Abuja, Nigeria, Clarias gariepinus grew from 9.99 g to 685.25 g in 16 weeks with FCR 1.09 and 94.25% survival, fed a 45% crude-protein diet at 5% body weight; mean DO was 5.23 ppm.",
+   "domain": "fish",
+   "type": "growth_trial",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Clarias gariepinus",
+    "temperature_c": "27.83",
+    "system_type": "coupled media-bed aquaponics",
+    "scale": "experimental"
+   },
+   "source_metadata": {
+    "source_id": "oladimeji_2020_fsn",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Oladimeji SA, Okomoda VT, Olufeagba SO, Solomon SG, Abol-Munafi AB, Alabi KI, Ikhwanuddin M, Martins CO, Umaru J, Hassan A (2020). Aquaponics production of catfish and pumpkin: Comparison with conventional production systems. Food Science & Nutrition 8(5):2307-2315. doi:10.1002/fsn3.1512"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal, n = 4 tanks per system, full text read (PMC7215217).",
+    "confidence_reason": "Corroborated for Clarias growth and FCR by Endut 2016 (FCR 1.08-1.12) and Tran 2023 (4 g to 229 g in ~70 d). Downgraded: the paper's stated stocking density (0.25 g/L) and SGR (7.55 %/day) do not match its own data.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "oladimeji_2020_fsn",
+      "endut_2016_mjas",
+      "tran_2023_tnu_jst"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "feed-conversion",
+     "fish-survival"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "internal arithmetic errors in the source"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0002",
+   "statement": "In the same Nigerian trial, Clarias gariepinus in RAS reached 538.8 g with FCR 1.27 and 80.60% survival (DO 4.97 ppm), and in static tanks 398.8 g with FCR 2.55 and 59.24% survival (DO 3.34 ppm, NH3 3.34 mg/L), against 685.25 g, FCR 1.09 and 94.25% survival in aquaponics.",
+   "domain": "fish",
+   "type": "growth_trial",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Clarias gariepinus",
+    "temperature_c": "27.8-28.6",
+    "scale": "experimental"
+   },
+   "source_metadata": {
+    "source_id": "oladimeji_2020_fsn",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Oladimeji SA, Okomoda VT, Olufeagba SO, Solomon SG, Abol-Munafi AB, Alabi KI, Ikhwanuddin M, Martins CO, Umaru J, Hassan A (2020). Aquaponics production of catfish and pumpkin: Comparison with conventional production systems. Food Science & Nutrition 8(5):2307-2315. doi:10.1002/fsn3.1512"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal, same-site comparison of three systems.",
+    "confidence_reason": "Single study for the three-way comparison; design is sound but the source has arithmetic errors elsewhere. The '29% / 75% more efficient' headline is not explained by the authors and is not used.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "oladimeji_2020_fsn"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "feed-conversion",
+     "fish-survival"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "detail": "single study"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0003",
+   "statement": "In a flood-and-drain aquaponic unit (1 m³ tank, 250 L mechanical filter, 250 L Kaldnes biofilter, eight clay-pebble trays of 0.9 x 0.6 m, 27.4-31.1 °C, pH 7.5-8.3, 40% crude-protein feed) in Bac Lieu, Vietnam, Clarias gariepinus grew from 4.06 g to 228.99 g in about 70 days (92% survival); in separate runs, Oreochromis niloticus grew from 5.55 g to 78.83 g (90%) and Channa striata from 3.47 g to 88.18 g (87%).",
+   "domain": "fish",
+   "type": "growth_trial",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "temperature_c": "27.4-31.1",
+    "ph": "7.5-8.3",
+    "system_type": "flood-and-drain media bed",
+    "scale": "pilot"
+   },
+   "source_metadata": {
+    "source_id": "tran_2023_tnu_jst",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Tran Thi Bich Nhu, Nguyen Thi Hong Van, Tran Thi Be, Le My Phuong (2023). Xay dung mo hinh Aquaponics tai Truong Dai hoc Bac Lieu (Operating aquaponic system in Bac Lieu University). TNU Journal of Science and Technology 228(05):97-104. doi:10.34238/tnu-jst.7160"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Local peer-reviewed journal, descriptive, no replicates or statistics reported.",
+    "confidence_reason": "Clarias growth agrees with Oladimeji 2020 and Endut 2016. Species ran in different seasons (Aug 2019-Jun 2020), so the comparison between species is confounded; FCR and DO not reported.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "tran_2023_tnu_jst",
+      "oladimeji_2020_fsn",
+      "endut_2016_mjas"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "fish-survival",
+     "fish-temperature-response"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "no replicates"
+     },
+     {
+      "reason": "risk_of_bias",
+      "detail": "species in different seasons"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0004",
+   "statement": "The FAO African catfish hatchery handbook (FAO document AC182E, ch. 3) states that the adult Clarias gariepinus 'obtains 50% of its oxygen requirement from air', that brood-fish DO 'should not fall below 3 ppm', an optimum temperature of 26-28 °C for fingerlings and adults, and that temperatures 'below 22°C or above 36°C should be avoided' (stated for larvae and young fish).",
+   "domain": "fish",
+   "type": "species_tolerance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Clarias gariepinus"
+   },
+   "source_metadata": {
+    "source_id": "fao_ac182e_clarias_hatchery",
+    "source_type": "fao_manual",
+    "source_tier": "tier_2",
+    "citation": "FAO. Culture of the African catfish Clarias gariepinus: hatchery manual, FAO document AC182E, chapter 3. https://www.fao.org/4/ac182e/ac182e00.htm (author and year to verify; likely de Graaf & Janssen 1996, FAO Fish. Tech. Pap. 362)"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical manual.",
+    "confidence_reason": "Air-breathing is well established for Clarias; the author and year of AC182E were not confirmed, so confidence stays medium. No measured survival time in a power cut was found.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "fao_ac182e_clarias_hatchery"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "oxygen-water-quality",
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "dissolved-oxygen-needs",
+     "fish-temperature-response"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "citation details not verified"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0005",
+   "statement": "In a Clarias gariepinus + water spinach (Ipomoea aquatica) aquaponic recirculation system in Malaysia, catfish FCR was 1.08-1.12 (about 32 g to 230 g in 70 days, survival > 94%), water spinach yield averaged 3.56 kg/m² (3.50-3.80), and the planted trough removed 92.77% TAN and 81.47% NO3-N against 48.19% and 48.88% in the unplanted control (hydraulic loading 1.28 m/day).",
+   "domain": "plants",
+   "type": "growth_trial",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "system_type": "coupled aquaponic recirculation",
+    "scale": "experimental"
+   },
+   "source_metadata": {
+    "source_id": "endut_2016_mjas",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Endut A, Lananan F, Jusoh A, Wan Nik WN, Ali N (2016). Aquaponics recirculation system: a sustainable food source for the future water conserves and resources. Malaysian Journal of Applied Sciences 1(1):1-12."
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal; same group published Endut et al. 2009 and 2010 on this system.",
+    "confidence_reason": "Clarias growth corroborated by Oladimeji 2020 and Tran 2023; water spinach yield is of the same order as Tran 2023 (~2.6 kg/m² at 24 d, derived). Cycle length for the yield is not reported.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "endut_2016_mjas",
+      "oladimeji_2020_fsn",
+      "tran_2023_tnu_jst"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "plants-light",
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "warm-water-lettuce",
+     "nitrate-removal"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "detail": "yield cycle length not reported"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0006",
+   "statement": "PROSEA 8 (Vegetables) states for Ipomoea aquatica that 'at average temperatures below 23°C the growth rate is too slow to make it an economic crop', that optimum yields come in 'the lowland humid tropics, with stable high temperatures', and that 'Harvesting may start 20-30(-50) days after sowing'; FAO Ecocrop gives an optimal range of 15-35 °C and an absolute range of 10-40 °C (var. reptans).",
+   "domain": "plants",
+   "type": "species_tolerance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Ipomoea aquatica"
+   },
+   "source_metadata": {
+    "source_id": "prosea_8_ipomoea_aquatica",
+    "source_type": "reference_book",
+    "source_tier": "tier_2",
+    "citation": "Westphal E. Ipomoea aquatica Forsskal. In: Siemonsma JS, Kasem Piluek (eds.) (1993). Plant Resources of South-East Asia No. 8: Vegetables. Pudoc, Wageningen. Plus FAO Ecocrop entry for Ipomoea aquatica."
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Standard regional crop reference plus FAO database.",
+    "confidence_reason": "Context split: Ecocrop is a survival/growth range, PROSEA an economic-growth threshold. Both point to a warm-water crop, the opposite of lettuce.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "prosea_8_ipomoea_aquatica",
+      "fao_ecocrop_ipomoea_aquatica"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "plants-light"
+    ],
+    "concepts": [
+     "warm-water-lettuce",
+     "water-temperature-limits"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "inconsistency",
+      "detail": "two sources define the range differently"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0007",
+   "statement": "In the Bac Lieu flood-and-drain unit (27.4-31.1 °C), water spinach (Ipomoea aquatica) yielded 1,400 g per 0.9 x 0.6 m tray at 24 days and showed early leaf yellowing that was treated with a micronutrient foliar spray; watercress yielded 3,000 g per tray at 25 days.",
+   "domain": "plants",
+   "type": "growth_trial",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Ipomoea aquatica",
+    "temperature_c": "27.4-31.1",
+    "scale": "pilot"
+   },
+   "source_metadata": {
+    "source_id": "tran_2023_tnu_jst",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Tran Thi Bich Nhu, Nguyen Thi Hong Van, Tran Thi Be, Le My Phuong (2023). Xay dung mo hinh Aquaponics tai Truong Dai hoc Bac Lieu (Operating aquaponic system in Bac Lieu University). TNU Journal of Science and Technology 228(05):97-104. doi:10.34238/tnu-jst.7160"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Local peer-reviewed journal, descriptive, no replicates.",
+    "confidence_reason": "Yield per tray (about 2.6 kg/m² derived) is of the same order as Endut 2016 (3.56 kg/m²). Yellowing agrees with the known iron/micronutrient gap in coupled aquaponics.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "tran_2023_tnu_jst",
+      "endut_2016_mjas"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "plants-light"
+    ],
+    "concepts": [
+     "warm-water-lettuce"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "no replicates"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0008",
+   "statement": "In a 100 L-tank DFT aquaponic unit with Nile tilapia (30 fish, 8.0 g initial) at 28.97-29.97 °C and pH 7.67-7.90 in Thailand, water spinach height gain was 30.27-35.81 cm across 1-4 plants per cup with no significant difference (p > 0.05); tilapia FCR was 1.25-1.45 and survival 63.14-79.05%, also not significantly different.",
+   "domain": "plants",
+   "type": "growth_trial",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Ipomoea aquatica",
+    "temperature_c": "28.97-29.97",
+    "ph": "7.67-7.90",
+    "scale": "experimental"
+   },
+   "source_metadata": {
+    "source_id": "khwansakul_2024_jare_mju",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Khwansakul C (2024). Suitable density of morning glory together with Nile tilapia culture in an aquaponics system (in Thai). Journal of Agricultural Research and Extension (Maejo Univ.) 41(1):52-64. doi:10.14456/jare-mju.2024.5"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Regional peer-reviewed journal, n = 3, 40 days.",
+    "confidence_reason": "Shows water spinach grows in a ~29-30 °C tilapia loop; no fresh weight or yield, low fish survival, no significant treatment effect.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "khwansakul_2024_jare_mju"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "plants-light"
+    ],
+    "concepts": [
+     "warm-water-lettuce",
+     "planting-density"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "detail": "small n"
+     },
+     {
+      "reason": "indirectness",
+      "detail": "no yield reported"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0009",
+   "statement": "In 500 L tanks stocked at 400 fish/m³ (initial 5.92 ± 0.47 g) for 60 days with no water exchange, Nile tilapia FCR was 1.17 ± 0.02 (aquaponics), 1.06 ± 0.11 (biofloc) and 1.19 ± 0.01 (aquabioponics, aquaponics with biofloc at half the carbon dose); specific growth rate was 2.62, 2.16 and 2.58 %/day and survival 85.5, 80.5 and 84.67%; FCR differences were not significant.",
+   "domain": "fish",
+   "type": "growth_trial",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Oreochromis niloticus",
+    "system_type": "aquaponics / biofloc / aquabioponics",
+    "scale": "experimental"
+   },
+   "source_metadata": {
+    "source_id": "albani_2023_jai",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Albani RI, Budiardi T, Hadiroseyani Y, Ekasari J (2023). The production performance of Nile tilapia Oreochromis niloticus and mineral balance in aquaponic, biofloc, and aquabioponic culture systems. Jurnal Akuakultur Indonesia 22(1):66-79. doi:10.19027/jai.22.1.66-79"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed (IPB University), 3 treatments x 3 replicates, full text read.",
+    "confidence_reason": "Single source for these values; the crop was bok choy, not a repo crop. The authors call aquabioponics best, but their table shows plain aquaponics with the highest biomass and growth.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "albani_2023_jai"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed",
+     "system-basics"
+    ],
+    "concepts": [
+     "feed-conversion",
+     "growing-methods"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "detail": "short trial"
+     },
+     {
+      "reason": "imprecision",
+      "detail": "single source"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0010",
+   "statement": "In the same 60-day trial, feed phosphorus retained in fish was 3.97% (aquaponics), 3.67% (biofloc) and 3.39% (aquabioponics); feed P retained in bok choy was 5.19% (aquaponics) and 3.58% (aquabioponics); feed potassium retained in bok choy was 17.26% and 11.34%, and 30.75-35.85% of feed K stayed in the water across the three systems.",
+   "domain": "nutrients",
+   "type": "nutrient_balance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Oreochromis niloticus",
+    "scale": "experimental"
+   },
+   "source_metadata": {
+    "source_id": "albani_2023_jai",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Albani RI, Budiardi T, Hadiroseyani Y, Ekasari J (2023). The production performance of Nile tilapia Oreochromis niloticus and mineral balance in aquaponic, biofloc, and aquabioponic culture systems. Jurnal Akuakultur Indonesia 22(1):66-79. doi:10.19027/jai.22.1.66-79"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed, replicated, full text read.",
+    "confidence_reason": "Single source; no N balance reported; crop is bok choy. Useful as a P and K partition check for the nutrient model.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "albani_2023_jai"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics",
+     "plants-light"
+    ],
+    "concepts": [
+     "growing-methods",
+     "feed-to-plant-ratio"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "detail": "single source"
+     },
+     {
+      "reason": "indirectness",
+      "detail": "different crop"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0011",
+   "statement": "Two intensive Egyptian tilapia farms (well water, concrete tanks of 12-200 m³, paddlewheel aeration, 30-35 kg/m³ at harvest, effluent used to irrigate crops) 'required 2.7-3.1 m³ water/kg fish produced' (May-December 2010); drained fish water delivered N to irrigation at 2.170 and 0.610 kg/day and K at 3.760 and 0.770 kg/day on these two farms.",
+   "domain": "water",
+   "type": "water_use",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Oreochromis niloticus",
+    "system_type": "intensive tank, effluent to irrigation",
+    "scale": "commercial",
+    "location": "Egypt"
+   },
+   "source_metadata": {
+    "source_id": "vanderheijden_2012_gaa",
+    "source_type": "trade_magazine_research",
+    "source_tier": "tier_2",
+    "citation": "van der Heijden PGM, Nasr-Alla A, Kenawy D (2012). Water use at integrated aquaculture-agriculture farms: experiences with limited water resources in Egypt. Global Aquaculture Advocate, July/August 2012. https://www.globalseafood.org/advocate/water-use-at-integrated-aquaculture-agriculture-farms/"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Written by WorldFish/Wageningen researchers; field measurements; not peer-reviewed.",
+    "confidence_reason": "Four farms, one season. The WorldFish 2023 IAA report (Sadek et al.) supports the direction (less water after integration) but gives no L/kg value. Flow-through, not recirculating: a pond/tank benchmark, not an aquaponics value.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "vanderheijden_2012_gaa",
+      "worldfish_2023_iaa_egypt"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics"
+    ],
+    "concepts": [
+     "water-use"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "detail": "single season"
+     },
+     {
+      "reason": "risk_of_bias",
+      "detail": "not peer-reviewed"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0012",
+   "statement": "Submerged surface-flow constructed wetlands after a clarifier in a commercial tilapia RAS (> 35 kg/m³, > 36 months, about 25 °C, hydraulic loading 3.03 m/day) removed TSS 67.2%, TAN 46.0%, NO2-N 87.0% and NO3-N 40.6% by mass, with mass removal rates of 0.58 g TAN and 0.93 g NO3-N per m² per day; the wetlands appeared oxygen-limited above a TAN loading of 6.0 g/(m²·day).",
+   "domain": "components",
+   "type": "component_performance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Oreochromis niloticus",
+    "temperature_c": "about 25",
+    "system_type": "RAS + constructed wetland",
+    "scale": "commercial"
+   },
+   "source_metadata": {
+    "source_id": "zachritz_2008_aquaeng",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Zachritz WH, Hanson AT, Sauceda JA, Fitzsimmons KM (2008). Evaluation of submerged surface flow (SSF) constructed wetlands for recirculating tilapia production systems. Aquacultural Engineering 39(1):16-23. doi:10.1016/j.aquaeng.2008.05.001"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed engineering journal; abstract read.",
+    "confidence_reason": "Li et al. 2022 (bass ponds, vertical wetland) found 50.24% TN and 61.36% NH4-N removal, same order. The 99/95/84% removal in The Fish Site (2021) has no traceable source and is not used.",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "zachritz_2008_aquaeng",
+      "li_2022_fmars_wetland",
+      "thefishsite_2021_ecotech_africa"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "nitrogen-cycle",
+     "components-design"
+    ],
+    "concepts": [
+     "nitrate-removal",
+     "suspended-solids"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "abstract only"
+     },
+     {
+      "reason": "inconsistency",
+      "detail": "conflicting removal claims"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0013",
+   "statement": "In a farmer survey in south Zhejiang, China (2005-2010), rice-fish coculture required '68% less pesticide and 24% less chemical fertilizer than' rice monoculture with no difference in rice yield (P = 0.763); about 31.8% of N in rice grain and straw came from fish feed, while only 11.1% of fish-feed N was taken into the fish.",
+   "domain": "systems",
+   "type": "system_comparison",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "system_type": "rice-fish coculture",
+    "scale": "farm survey",
+    "location": "China"
+   },
+   "source_metadata": {
+    "source_id": "xie_2011_pnas",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Xie J, Hu L, Tang J, Wu X, Li N, Yuan Y, Yang H, Zhang J, Luo S, Chen X (2011). Ecological mechanisms underlying the sustainability of the agricultural heritage rice-fish coculture system. PNAS 108(50):E1381-E1387. doi:10.1073/pnas.1111043108"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "PNAS, full text read.",
+    "confidence_reason": "Hu et al. 2016 (Sci Rep 6:28728, 309 paired farms, 14 provinces) also finds rice yield kept below a fish-yield threshold (rice-carp 2.106 t/ha). Same research group, so not fully independent.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "xie_2011_pnas",
+      "hu_2016_scirep"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics"
+    ],
+    "concepts": [
+     "growing-methods"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0014",
+   "statement": "In an experimental in-pond raceway system in Alabama (channel/hybrid catfish with paddlefish and tilapia, March-November), each kg of live catfish needed 1.50 kg feed and released 51.7 g N and 9.7 g P; harvested catfish took up 34.0% of feed N and 37.1% of feed P.",
+   "domain": "systems",
+   "type": "nutrient_balance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "system_type": "in-pond raceway",
+    "scale": "experimental pond"
+   },
+   "source_metadata": {
+    "source_id": "brown_2012_jwas_iprs",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Brown TW, Boyd CE, Chappell JA (2012). Approximate water and chemical budgets for an experimental, in-pond raceway system. Journal of the World Aquaculture Society. doi:10.1111/j.1749-7345.2012.00576.x"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed; abstract read.",
+    "confidence_reason": "Catfish IPRS yield and FCR corroborated by Fantini-Hoag et al. 2022 (FCR 1.50-1.64 hybrid catfish). Energy per kg and solids capture share are not reported in any source read.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "brown_2012_jwas_iprs",
+      "fantini_hoag_2022_aqrep"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics",
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "growing-methods",
+     "plant-nitrogen-uptake"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "abstract only"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0015",
+   "statement": "In an unaerated 80 L budikdamber bucket (70 L water) stocked with 30-50 Clarias gariepinus (7-9 cm) in Indonesia, measured DO was 0.2-0.3 mg/L, ammonia 3.00-3.42 mg/L and temperature 25.6-26.1 °C, with 50% water exchange every 2 days; survival and growth were not reported.",
+   "domain": "water",
+   "type": "water_quality_observation",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "species": "Clarias gariepinus",
+    "temperature_c": "25.6-26.1",
+    "system_type": "bucket aquaponics, no aerator",
+    "scale": "household"
+   },
+   "source_metadata": {
+    "source_id": "florentia_2025_maiyah",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Florentia BIW, Anjaini J, Setiyaningsih L (2025). Jurnal Maiyah 4(1):9-21. doi:10.20884/1.maiyah.2025.4.1.14750"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Small local journal, weak design.",
+    "confidence_reason": "Other budikdamber sources conflict on water-change interval (3-4 d news quote vs 10-14 d community paper) and survival (Ngefak 2025 text vs figure). This value does not show the bucket is safe; it shows very low DO without aeration.",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "florentia_2025_maiyah",
+      "khodijah_2022_kultivasi",
+      "ngefak_2025_akuatik"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "oxygen-water-quality"
+    ],
+    "concepts": [
+     "dissolved-oxygen-needs"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "weak design"
+     },
+     {
+      "reason": "inconsistency",
+      "detail": "conflicting sources"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0016",
+   "statement": "FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30 percent DM basis during the optimum conditions for growth' and duckweed protein up to '~40 percent DM'; for Nile tilapia, 'The Azolla-free diet and the diet containing 15 percent Azolla produced the same growth performance' (Fiogbe et al. 2004), while other trials found growth 'inversely related to the increasing dietary incorporation of Azolla'.",
+   "domain": "fish",
+   "type": "feed_ingredient",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "source_metadata": {
+    "source_id": "fao_tp531_hasan_2009",
+    "source_type": "fao_technical_paper",
+    "source_tier": "tier_2",
+    "citation": "Hasan MR, Chakrabarti R (2009). Use of algae and aquatic macrophytes as feed in small-scale aquaculture: a review. FAO Fisheries and Aquaculture Technical Paper 531. ISBN 978-92-5-106420-7"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical review.",
+    "confidence_reason": "Review cites several trials; they conflict above low inclusion. Ghana farm claims (The Fish Site 2021) are not used.",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "fao_tp531_hasan_2009"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "fish-feeding-ration"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "inconsistency",
+      "detail": "conflicting trials at higher inclusion"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0017",
+   "statement": "Danish DTU Aqua 'model trout farm' Type 3 reached 95% recirculation and used about 3,600 L of water per kg fish, against about 50,000 L/kg for traditional flow-through farms; discharge per tonne of fish was 20 kg total N and 1.1 kg total P against 31.2 kg N and 2.9 kg P.",
+   "domain": "water",
+   "type": "water_use",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "system_type": "recirculated trout farm",
+    "scale": "commercial",
+    "location": "Denmark"
+   },
+   "source_metadata": {
+    "source_id": "jokumsen_svendsen_2010_dtu",
+    "source_type": "institute_report",
+    "source_tier": "tier_2",
+    "citation": "Jokumsen A, Svendsen LM (2010). Farming of Freshwater Rainbow Trout in Denmark. DTU Aqua Report No. 219-2010. https://core.ac.uk/download/13789094.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "National research institute report with monitored farm data; values read directly.",
+    "confidence_reason": "Monitored farm programme; a cold-water trout benchmark, so a context split from warm-water tilapia, not a direct input.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "jokumsen_svendsen_2010_dtu"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics",
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "water-use",
+     "nitrate-removal"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "high",
+    "downgrades": [],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  },
+  {
+   "fact_id": "GLB_0018",
+   "statement": "Lapere (2010) concluded that among four South African Garden Route case farms 'the majority of the farms are not economically viable', while a system 'could theoretically be an economically viable venture' if 'designed, built and managed correctly'; the thesis model set labour cost to zero for the case studies.",
+   "domain": "economics",
+   "type": "economic_assessment",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "qualifiers": {
+    "scale": "small commercial",
+    "location": "South Africa"
+   },
+   "source_metadata": {
+    "source_id": "lapere_2010_stellenbosch",
+    "source_type": "thesis",
+    "source_tier": "tier_2",
+    "citation": "Lapere P (2010). A techno-economic feasibility study into aquaponics in South Africa. MSc (Engineering Management) thesis, Stellenbosch University. https://scholar.sun.ac.za/items/1457c124-08b4-4025-bb06-93fc80521ceb"
+   },
+   "review_metadata": {
+    "reviewed_from": "leading countries + Asia-Africa leads thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Leading countries and Asia-Africa leads.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "MSc thesis, partial full text read, 2010 prices.",
+    "confidence_reason": "Direction agrees with Adeleke 2020 (UKZN PhD: fish-heavy revenue split not feasible) and UE_0010. Cost shares not extracted; zero labour weakens the result.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "lapere_2010_stellenbosch",
+      "adeleke_2020_ukzn"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "farm-economics-evidence"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (leading countries thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "detail": "partial read"
+     },
+     {
+      "reason": "risk_of_bias",
+      "detail": "labour set to zero"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 055)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_055"
+  }
+ ]
+}

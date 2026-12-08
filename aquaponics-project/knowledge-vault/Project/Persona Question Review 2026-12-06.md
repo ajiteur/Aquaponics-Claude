@@ -1,6 +1,6 @@
 # Persona Question Review 2026-12-06
 
-The first run of the [[Project/Ajit Question Persona|Ajit Question Persona]]. Claude wrote 15 questions in Ajit's style and judged each one with the persona checklist. Written by hand, 2026-12-06, on `main` after PR #129.
+The first run of the [[Project/Glados Question Persona|Glados Question Persona]]. Claude wrote 15 questions in Ajit's style and judged each one with the persona checklist. Written by hand, 2026-12-06, on `main` after PR #129.
 
 **Result.** 4 of 15 questions are worth picking up. 2 are worth a smaller part. 2 are already answered in the repo. 7 are not worth picking up now (2 not now, 5 reject). The rejects come from five thinking patterns, listed after the table.
 
@@ -54,5 +54,5 @@ These are suggestions for Ajit. None is started.
 
 ## Related Notes
 
-- [[Project/Ajit Question Persona|Ajit Question Persona]]
+- [[Project/Glados Question Persona|Glados Question Persona]]
 - [[Project/Project|Project]]

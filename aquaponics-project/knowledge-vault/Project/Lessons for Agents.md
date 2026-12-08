@@ -17,6 +17,48 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-08: Read the full text before you describe a lead
+
+- **What happened:** the quick leads list was written from abstracts. The full-text reads found five wrong points: a wrong year, trials called side by side that ran in different seasons, a figure credit taken as a source, and a crop that was not in the trial.
+- **Why:** a leads list was treated as a summary, and abstract wording was copied as fact.
+- **Fix:** label every abstract-only value "abstract only". Before a lead becomes a truth or a recommendation, read the full text and record the read method.
+- **Check:** each truth's confidence reason names the read method.
+
+## 2026-12-08: Check which thread owns each item in a cited message
+
+- **What happened:** a cited message from Ajit had two asks. Item 1 ("make sure there is sequencing") belonged to the timeline thread. The scan thread read it as its own ask and called its follow-up order "sequencing".
+- **Why:** the thread brief cited the whole message and did not say which item went to which thread.
+- **Fix:** when a cited message has more than one ask, check project memory or ask the coordinator which thread owns each item. Work only on your own item.
+- **Check:** the reply names only the asks that the thread owns.
+
+## 2026-12-08: The session URL mix-up happened again
+
+- **What happened:** the first cycle timeline commit carried the coordinator's session id, not this thread's. The check from the 2026-12-05 lesson caught it before the push, and the commit was amended.
+- **Why:** the attribution lines were typed from memory again. The coordinator's session id also appears in the thread brief, so it is easy to pick up.
+- **Fix:** write the commit message in a file. Copy the two attribution lines into it from the attribution note, not from the brief.
+- **Check:** `git log -1 --format=%B | tail -2` shows the session URL from the attribution note.
+
+## 2026-12-08: Claim the approval batch number with the coordinator at the start
+
+- **What happened:** two threads started on the same morning (cycle timeline, Asia and Africa scan). Both could take the next free number, Batch 054.
+- **Why:** each thread finds the next number by reading the Approvals folder on its own branch. Open PRs on other branches hold numbers that the folder on main does not show.
+- **Fix:** list the batch numbers on all open branches (`git ls-tree` per branch). Tell the coordinator the number you take before you write files.
+- **Check:** no two open PRs add the same `Approval Batch NNN.md`.
+
+## 2026-12-07: Re-ask the web-fetch tool for a quote before you use a number from its summary
+
+- **What happened:** the first web-fetch summary of the Hawaii farm PDF gave a 0.4 lb lettuce head weight inside its own arithmetic, not as a quote. A second fetch was needed to confirm that the paper states it.
+- **Why:** the web-fetch tool answers through a small model. It can mix the source's numbers with its own sums.
+- **Fix:** before a number from a web-fetch summary goes into a truth, ask the tool for the exact sentence. Label every sum you make "our arithmetic".
+- **Check:** each truth statement quotes the source; derived values in the model `basis` say "our arithmetic".
+
+## 2026-12-07: Use only real source ids in corroboration lists
+
+- **What happened:** the first draft of the disease truths listed made-up corroboration ids such as `owq_0038_sources` and `fao_tilapia_fact_sheet`. They were replaced with the real ids (`rodkhum_2011_thai_j_vet_med_41`, `fao_nile_tilapia_fact_sheet_rakocy`) before the commit.
+- **Why:** the ids were typed from memory of the truth, not read from the truth's `source_metadata.source_id`.
+- **Fix:** when an existing truth corroborates a new truth, copy that truth's `source_id` from canon. Look it up first (`grep -rn '"fact_id": "OWQ_0038"' -A30 data/knowledge/atomic_facts`).
+- **Check:** every id in `review_metadata.corroboration.source_ids` is the `source_id` of a truth in canon, or of a source named in the research report.
+
 ## 2026-12-06: Search the candidate catalog files for parts, not only components_v0.json
 
 - **What happened:** the power cut thread first found only four backup parts in `data/catalog/components_v0.json`, with no battery. The priced LiFePO4 batteries, the Victron inverter and the Luminous combos were in `data/catalog/candidates_batch_002_v0.jsonl`.
@@ -45,6 +87,13 @@ Each lesson has four lines:
 - **Fix:** put every path that has spaces in double quotes. For a new file in the shared folder, use the Write tool instead of a heredoc.
 - **Check:** `ls` the folder after the write. Only the file you meant to write is there.
 
+
+## 2026-12-07: Run the mature state through a new pass rule before you fit to it
+
+- **What happened:** the first "ready" rule for the biofilter start-up asked for TAN at 1 mg/L or less at the full feed. The fit never converged: the mature starter unit itself runs near 1.5 mg/L TAN in the existing model, so no growth rate could pass the rule.
+- **Why:** the rule came from a guide's action level, and was not checked against the model's own mature steady state.
+- **Fix:** before you fit or bisect on a new pass/fail rule, run the mature (fully grown) case through it. If the mature case fails, change the rule or say why the model differs from the source.
+- **Check:** the model file states the mature value next to the rule (`biofilter_startup_models.json`, action_levels.tan_mg_l).
 
 ## 2026-12-06: Try the web-fetch tool when curl is blocked
 

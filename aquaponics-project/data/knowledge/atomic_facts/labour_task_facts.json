@@ -1,0 +1,591 @@
+{
+ "description": "Candidate atomic facts on work hours per farm task in aquaponics (feeding, checks, tests, cleaning, seeding, transplant, harvest and packing, fish stocking), added 2026-12-07 (Approval Batch 052). Hours only, not costed. Model rules are in data/knowledge/models/labour_task_models.json. Reliability recorded per AGENTS.md 6A.",
+ "facts": [
+  {
+   "fact_id": "LAB_0001",
+   "statement": "Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000 gal tank and eight 384 sq ft raceways, 12,288 sq ft raceway in total), Table 8 'Weekly Labor Hours': 'Plant seeds' 4.68 h; 'Move plants from nursery bed to raceway' 4.68 h; 'Spraying' 1.66 h; 'Pest control' 1.39 h; 'Harvest' 5.78 h; 'Processing and packaging' 19.86 h; 'Delivering' 4.00 h; 'Stocking fish tank' 0.50 h; 'Feeding fish' 0.50 h; 'Breeding fish' 1.38 h; 'Feeding fingerling' 0.31 h; total 44.74 h/week. Lettuce 'is harvested and delivered twice a week'; 'At each harvesting cycle, 344 lbs. of lettuce and 81 lbs. of tilapia are harvested'; 'each head of lettuce weighs 0.4 lbs'; 89,549 heads per year; fish 'harvested once a week'.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Coupled DWC raceway model farm",
+    "crop": "lettuce plus tilapia",
+    "location": "Hawaii, tropical"
+   },
+   "qualifiers": {
+    "system_type": "coupled DWC raceway",
+    "scale": "commercial, 1,142 m2 raceway",
+    "species": "lettuce, tilapia",
+    "location": "Hawaii"
+   },
+   "source_metadata": {
+    "source_id": "tokunaga_2015_hawaii_aquaponics_economics",
+    "source_type": "institutional_report",
+    "source_tier": "tier_1",
+    "citation": "Tokunaga K, Tamaru C, Ako H, Leung P. Economics of Commercial Aquaponics in Hawaii. University of Hawaii at Manoa / CTSA (about 2013-2015). http://www.ctsa.org/files/publications/HawaiiAquaponicsEconomics_Nov13.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "University regional aquaculture center report built from visits to operating farms.",
+    "confidence_reason": "Itemised task table for a representative farm; the paper does not say whether the hours were measured or assumed. Per-plant rates in the model are our arithmetic (4.68 h / about 1,722 heads a week).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "tokunaga_2015_hawaii_aquaponics_economics",
+      "zipgrow_basil_chives_labour",
+      "zappernick_2022_tilapia_lettuce_tea"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [
+     "lettuce",
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "model farm, not one farm's records"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0002",
+   "statement": "Zappernick et al. (2022), techno-economic analysis of a tilapia-lettuce aquaponics system ('a 5300 L fish tank and a 62-63 m2 plant grow bed space', Central State University pilot): 'Lettuce can be harvested at a rate of about 30 plants per hour'; 'the daily maintenance (including waste removal and cleaning of filter tanks and grow bed)' 'requires about 1 h for every 2300 L of water in the fish tank'; total labour '791-797 h (90% C.R.: 589-1026)' per year, about 80% weekly lettuce harvest and 20% daily maintenance; fish fed twice daily by an automatic feeder; an automated analyser cut 'the daily water quality checks to twice weekly'.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Recirculating tilapia-lettuce aquaponics pilot",
+    "crop": "lettuce plus tilapia",
+    "location": "Ohio, USA"
+   },
+   "qualifiers": {
+    "system_type": "coupled aquaponics with grow bed",
+    "scale": "pilot, 5,300 L, 62-63 m2",
+    "species": "lettuce, tilapia",
+    "location": "Ohio"
+   },
+   "source_metadata": {
+    "source_id": "zappernick_2022_tilapia_lettuce_tea",
+    "source_type": "peer_reviewed_article",
+    "source_tier": "tier_1",
+    "citation": "Zappernick N, Nedunuri KV, Islam KR, Khanal S, Worley T, Laki SL, Shah A (2022). Techno-economic analysis of a recirculating tilapia-lettuce aquaponics system. Journal of Cleaner Production 365, 132753."
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF (OCR text), 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed; hours estimated from working hours at a university pilot plant.",
+    "confidence_reason": "Harvest rate is about 10 times slower than the Hawaii table implies (context split: pilot staff vs commercial crew). Total hours per m2 (12.7) agree with UVI (14.6).",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "tokunaga_2015_hawaii_aquaponics_economics",
+      "heidemann_bailey_2015_uvi_economics"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [
+     "lettuce",
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "inconsistency",
+      "note": "harvest rate differs about tenfold from Tokunaga"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0003",
+   "statement": "Central Baltic aquaponics compendium D3.5.1 (2023), Appendix 1 'Est. time (min)': feed fish and observe behaviour, at each feeding, about 5; check flow and aeration, daily, about 3; check temperature and DO, daily, about 3; purge the mechanical filter, every 3-5 days at 5-10 kg/m3 or daily at 15-20 kg/m3 or more, about 2; rinse foam, socks and sieve panels, weekly, about 10; water testing, weekly once mature, daily during commissioning, about 15; buffering, weekly or as needed, about 5; chelated iron, every 2-3 weeks, about 5; circulation pump inspection and descaling, every 4-8 weeks, about 20; aeration check, weekly, about 10; NFT channel or raft trough flushing, monthly or as needed, about 20; media bed flood-and-flush, quarterly, about 30; fish tank sludge export (no centre drain), weekly, about 10; meter calibration, about 10; room environment check, weekly, about 10; power-loss readiness test, monthly, about 15; records, daily or weekly, about 5; consumables and spares check, monthly, about 10. Fish introduction: 'float transport bags to equalise temperature for 20-30 minutes', then 'match water chemistry over another 20-30 minutes'.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Small to medium aquaponic systems (no size given for the table)"
+   },
+   "qualifiers": {
+    "system_type": "small to medium aquaponics",
+    "scale": "backyard to small commercial",
+    "location": "Baltic Sea region"
+   },
+   "source_metadata": {
+    "source_id": "central_baltic_2023_aquaponics_compendium",
+    "source_type": "project_report",
+    "source_tier": "tier_2",
+    "citation": "Interreg Central Baltic aquaponics project (2023). D 3.5.1 Compendium of aquaponics systems. https://centralbaltic.eu/wp-content/uploads/2023/05/D3.5.1-Compendium-system-design_final.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "EU-funded project compendium; estimates, not timed records; no system size for the table.",
+    "confidence_reason": "Only itemised source for routine care minutes. Frequencies agree with FAO TP 589 routine lists and UVI practice; the minutes themselves have no second source except the 5 min test-kit wait (LAB_0008).",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "central_baltic_2023_aquaponics_compendium"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "estimated minutes, no system size"
+     },
+     {
+      "reason": "indirectness",
+      "note": "no measured time study"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0004",
+   "statement": "Central Baltic aquaponics compendium D3.5.1 (2023): 'A small backyard unit can be kept tidy in 5-10 minutes per day'; for multi-tank systems totalling >5,000 L, 'the labour saved by automated drum filtration can be 30-60 minutes per day'.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Backyard unit; multi-tank systems over 5,000 L"
+   },
+   "qualifiers": {
+    "system_type": "small aquaponics",
+    "scale": "backyard; >5,000 L multi-tank"
+   },
+   "source_metadata": {
+    "source_id": "central_baltic_2023_aquaponics_compendium",
+    "source_type": "project_report",
+    "source_tier": "tier_2",
+    "citation": "Interreg Central Baltic aquaponics project (2023). D 3.5.1 Compendium of aquaponics systems."
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Project compendium; general statements.",
+    "confidence_reason": "Single source; a floor for daily care only (no crop work).",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "central_baltic_2023_aquaponics_compendium"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "general statement"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0005",
+   "statement": "Courtens, The Northeast Organic Vegetable Grower Harvest Manual (2022), harvest rates from participating growers: basil 'Cut individual stems with scissors', '60 bunches per hour @ approximately 150-400 hrs. per acre', 24 bunches per box; cilantro '3 - 4 bins per hour per person depending on quality of the crop'; head lettuce washing '150 - 240 heads per person per hour'; salad mix harvest '4-5 bins (8 lbs. per bin) per person per hour'. No bunch or bin mass is given for basil or cilantro.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Field organic vegetables",
+    "location": "US Northeast"
+   },
+   "qualifiers": {
+    "system_type": "field, organic",
+    "scale": "commercial vegetable farms",
+    "location": "US Northeast"
+   },
+   "source_metadata": {
+    "source_id": "courtens_2022_organic_harvest_manual",
+    "source_type": "grower_manual",
+    "source_tier": "tier_2",
+    "citation": "Courtens J-P (2022). The Northeast Organic Vegetable Grower Harvest Manual, 2022 Edition (SARE-funded). https://atinadiffley.com/wp-content/uploads/The-Organic-Grower-Harvest-Manual-2022-SARE-.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Grower-reported rates in a SARE-funded manual; field crops, not rafts.",
+    "confidence_reason": "Field context and no bunch mass, so the basil and cilantro rates cannot be turned into hours per kg. Kept as a context check.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "courtens_2022_organic_harvest_manual"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [
+     "basil",
+     "coriander",
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "field crops, not aquaponic rafts"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0006",
+   "statement": "ZipGrow (vendor article), basil and chives in a 1,000 sq ft (20 x 48 ft) vertical tower greenhouse: 'It can be managed in about 20 hours per week, including harvesting, packaging, and delivery'; itemised weekly: seed germination '240 seeds' 1 h; transplanting 'Seedlings into 30 towers' 4 h; feeding plants 2 h; sidewall venting 3.5 h; 'Harvesting and packaging' 8 h; total 18.5 h; yield 3.5 lb per tower per turn.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Vertical tower hydroponics (ZipGrow), greenhouse",
+    "crop": "basil, chives"
+   },
+   "qualifiers": {
+    "system_type": "vertical tower hydroponics",
+    "scale": "1,000 sq ft greenhouse"
+   },
+   "source_metadata": {
+    "source_id": "zipgrow_basil_chives_labour",
+    "source_type": "vendor_article",
+    "source_tier": "tier_3",
+    "citation": "ZipGrow. Greenhouse Business: Start-Up Costs, Profits, and Labor. https://zipgrow.com/greenhouse-business-start-up-costs-profits-and-labor/"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch HTML, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Vendor article selling the towers; itemised but not a study.",
+    "confidence_reason": "Tier 3; the 0.168 h/kg basil harvest and pack rate is our arithmetic and assumes one turn of 30 towers a week. Seeding rate (240/h) agrees with Tokunaga (about 368/h).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "zipgrow_basil_chives_labour",
+      "tokunaga_2015_hawaii_aquaponics_economics"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [
+     "basil"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "risk_of_bias",
+      "note": "vendor source"
+     },
+     {
+      "reason": "indirectness",
+      "note": "towers, not rafts"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0007",
+   "statement": "University of Kentucky Center for Crop Diversification, Hydroponic Lettuce (2024): 'Labor needs per 3,000-square foot greenhouse with eight turns (harvests) may average about 1,500 hours per year', 'or slightly more than 180 hours per turn'.",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Hydroponic greenhouse lettuce",
+    "location": "Kentucky, USA"
+   },
+   "qualifiers": {
+    "system_type": "hydroponic greenhouse",
+    "scale": "3,000 sq ft (279 m2)",
+    "species": "lettuce"
+   },
+   "source_metadata": {
+    "source_id": "uky_ccd_hydroponic_lettuce_2024",
+    "source_type": "extension_fact_sheet",
+    "source_tier": "tier_1",
+    "citation": "University of Kentucky Center for Crop Diversification (2024). Hydroponic Lettuce, CCD-CP-063. https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-063_hydroponic-lettuce.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension crop profile.",
+    "confidence_reason": "1,500 h / 279 m2 = 5.4 h/m2/yr (our arithmetic), between the Hawaii (2.0) and UVI (14.6) rates; no fish.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "uky_ccd_hydroponic_lettuce_2024",
+      "heidemann_bailey_2015_uvi_economics",
+      "tokunaga_2015_hawaii_aquaponics_economics"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [
+     "lettuce"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "whole-greenhouse average, no task split"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0008",
+   "statement": "API Freshwater Master Test Kit instructions: for ammonia, nitrite and nitrate, 'Wait 5 minutes for the color to develop.'",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Colour test kit (aquarium and aquaponics)"
+   },
+   "qualifiers": {
+    "system_type": "any",
+    "scale": "any"
+   },
+   "source_metadata": {
+    "source_id": "api_freshwater_master_test_kit",
+    "source_type": "product_instructions",
+    "source_tier": "tier_3",
+    "citation": "API (Mars Fishcare). Freshwater Master Test Kit, use and care instructions. https://image.chewy.com/is/content/catalog/94475_UseAndCareInstructions._V1503495331_.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF, 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Maker's instructions; sets the minimum wait, not the work time.",
+    "confidence_reason": "The 5 min wait per colour test agrees with about 15 min for a weekly test set (LAB_0003) when the tests run side by side.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "api_freshwater_master_test_kit",
+      "central_baltic_2023_aquaponics_compendium"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "wait time, not hands-on time"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  },
+  {
+   "fact_id": "LAB_0009",
+   "statement": "MFAT Pacific aquaponics research report (2013), case studies: a northern-Europe smallholding (300-400 rainbow trout a year plus herbs, brassicas and watercress): 'It takes about thirty hours a week each to run the entire business'; a large North American greenhouse (about 700 heads of lettuce a week, about 300 tilapia): 'Harvesting and delivering the lettuce takes six to nine hour a day, with cleaning and planting seedlings to be done as well.'",
+   "domain": "operations",
+   "type": "parameter",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "Case studies, small and large aquaponic businesses"
+   },
+   "qualifiers": {
+    "system_type": "mixed aquaponics businesses",
+    "scale": "smallholding; large greenhouse"
+   },
+   "source_metadata": {
+    "source_id": "mfat_2013_pacific_aquaponics_report",
+    "source_type": "government_report",
+    "source_tier": "tier_2",
+    "citation": "New Zealand Ministry of Foreign Affairs and Trade (2013). Aquaponics Research Project: the relevance of aquaponics to New Zealand aid programmes, particularly in the Pacific. https://www.mfat.govt.nz/assets/Aid-Prog-docs/Aid-approach-aquaponics-Pacific-report-2013.pdf"
+   },
+   "review_metadata": {
+    "reviewed_from": "labour hours thread (web-fetch PDF (section 8.1.7 Labour not reached), 2026-12-07)",
+    "read_date_local": "2026-12-07",
+    "research_report": "data/sources/research_reports/markdown/Labour hours per farm task.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "Government-commissioned review; case-study anecdotes.",
+    "confidence_reason": "Anecdotal case studies; whole-business hours include sales. The 6-9 h/day for 700 heads a week is far slower than Tokunaga (context split: direct sales and delivery).",
+    "corroboration": {
+     "status": "conflicting",
+     "source_ids": [
+      "tokunaga_2015_hawaii_aquaponics_economics"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "costs-economics"
+    ],
+    "concepts": [
+     "labour"
+    ],
+    "species": [
+     "lettuce",
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (labour hours thread), 2026-12-07"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "anecdotal case studies"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+   },
+   "added_date_local": "2026-12-07",
+   "approval_batch": "batch_052"
+  }
+ ]
+}

@@ -4,6 +4,67 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-08: Full cycle from build done to full rhythm (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce #species/coriander
+
+New candidate model `src/cycle_timeline.py` ([[Project/Approvals/Approval Batch 054|Approval Batch 054]]). Answer note: [[Learnings/Full Cycle Timeline|Full Cycle Timeline]]. Starter unit (4,700 L in 4 staggered tanks of 47 tilapia, feeding plan, 10.9 m² raft in weekly groups). Day 0 = build done.
+
+| Case (basil) | First fish in | First plant harvest | First fish harvest | Full rhythm |
+|---|---:|---:|---:|---:|
+| Fishless, 28 °C | 32 | 99 | 188 | 204 |
+| Seeded, 28 °C | 16 | 83 | 172 | 188 |
+| One tank on day 1, 28 °C | 3 | 70 | 159 | 175 |
+| Slow bacteria, 28 °C | 46 | 113 | 202 | 218 |
+| Fishless, 22 °C | 58 | 130 | 232 | 232 |
+
+- **Fill and cycling are always on the critical path;** the plant groups that wait for feed set the full-rhythm day for basil and lettuce (16 days after the first fish harvest).
+- **Planting the whole bed weekly from the first fish starves the plants:** 8-25 g feed per m² a day for about 2 months, against the 60-100 band. Following the feed keeps 65 or more.
+- **One fish tank feeds about one plant group** in the starter unit.
+- **An own 84-day fish nursery must start about 52 days before the build is done.**
+- Two commercial farms report about 7 months to the first fish (CYT_0001, CYT_0002); the model gives 156 days from stocking at 28 °C.
+
+**Model limits:** no fish deaths; plant growth does not respond to low nitrogen; build time and fingerling lead time are gaps; tilapia only.
+
+## 2026-12-07: Biofilter start-up weeks in a new unit (scenario estimate, not validated)
+
+Tags: #topic/nitrogen-cycle #species/tilapia
+
+New candidate model `src/biofilter_startup.py` ([[Project/Approvals/Approval Batch 051|Approval Batch 051]]). Answer note: [[Learnings/Biofilter Start-up|Biofilter Start-up]]. Starter unit (4,700 L fish tank in 4 tanks, 8,700 L water, 11.25 m² basil raft), pH 6.9, mid growth case; plants not counted as an N sink.
+
+| Start method | Ready, 28 °C (days) | Ready, 20 °C (days) | Peak nitrite with fish, 28 °C (mg N/L) |
+|---|---:|---:|---:|
+| Fishless, ammonia to 3 mg/L | 29 | 73 | 0.6 |
+| Seeded fishless | 13 | 41 | 0.6 |
+| 4 tanks of fingerlings on day 1 | 27 | over 84 | 27 |
+| Same, with test-and-act | 35 | 84 | 1.8 |
+| One tank on day 1 (staggered plan) | 28 | 74 | 7.5 |
+
+- **Every fish-in start gives a nitrite peak.** The nitrite bacteria start 1-2 weeks after the ammonia bacteria, so even one tank of fingerlings peaks near 7.5 mg N/L.
+- **At pH 6.9 nitrite, not ammonia, is the hazard.** Free ammonia stays under 0.068 mg N/L; at pH 7.6 fish-in starts pass it for 7-9 days.
+- **Test-and-act holds nitrite near 2 mg/L** but uses 12,000-21,000 L of water and delays ready by about a week.
+- **Water temperature sets the calendar:** about 2.1 times slower at 20 °C than at 28 °C.
+
+**Model limits:** growth rates fitted to guide cycling times (fast 21 / slow 42 days); no plant uptake; free-ammonia inhibition is a flag only; exposure is not fish deaths.
+
+## 2026-12-07: Work hours per task, starter unit (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #species/basil #species/lettuce #species/coriander #species/tilapia
+
+New candidate model `src/labour_hours.py` ([[Project/Approvals/Approval Batch 052|Approval Batch 052]]). Answer note: [[Learnings/Labour Hours per Task|Labour Hours per Task]]. Starter unit: 11.25 m² raft, 4 staggered tilapia tanks, one tank restocked every 38.8 days. Hours only, not costed.
+
+| Crop | h/week (low-high) | Mid min/day | h/m²/yr mid |
+|---|---:|---:|---:|
+| Basil | 3.2-6.6 | 42 | 22.8 |
+| Lettuce | 4.1-8.9 | 56 | 30.1 |
+| Coriander | 4.1-7.7 | 51 | 27.3 |
+
+- **Fixed care is most of the work.** Daily, weekly and monthly care is about 4.1 h a week mid, whatever the crop: 84 % of the basil hours.
+- **Small units cost more hours per m².** The starter unit needs 15-41 h/m²/yr against UVI 14.6 and Hawaii 2.0.
+- **Configurator, 100 m² basil:** 547 h/yr (Karnataka) and 401 h/yr (Netherlands) mid with the task model; cost per kg does not change.
+
+**Model limits:** raft wash, fish harvest and nursery care are gaps; routine care minutes come from one Tier 2 source; feeding is counted per unit, not per tank.
+
 ## 2026-12-06: Fish survival time in a power cut (scenario estimate, not validated)
 
 Tags: #topic/oxygen-water-quality #topic/components-design #species/tilapia #market/netherlands #market/india
