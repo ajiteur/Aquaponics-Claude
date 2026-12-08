@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-08: Zotero note and a Truths Table base
+
+**What was done:** hand-written [[Project/Zotero|Zotero]] note, and `Project/Truths Table.base`, an Obsidian Bases table of every note tagged `truth` (status, confidence, tier, gate, `source_id`). The base reads the properties the truth exporter already writes, so no exporter changed.
+
+**Why:** tool trigger T1 was met. Ajit wanted to cite Zotero items from Obsidian, and the truth `source_id` is the Zotero key.
+
+**Alternatives rejected:** Dataview (a community plugin; Bases is built in and does the same here); an exporter that writes Zotero links into truth notes (more code; the `source_id` property is already enough).
+
+**Mistakes made:** the first Zotero import lost the keys (see Lessons for Agents, 2026-12-08).
+
+**Future suggestions:** show a Zotero link in truth notes. Trigger: Ajit cites from Zotero often. Fill the 172 sources with no citation text. Trigger: a source-cleanup pass.
+
+**Sources consulted:** this note, the Decisions Log, [Obsidian Bases syntax](https://obsidian.md/help/bases/syntax).
+
 ## 2026-12-07: Fish Diseases and Parasites, and Plant Pests and Diseases concepts
 
 **What was done:** two new concepts in `src/truth_tags.py`: `fish-diseases` (Fish Diseases and Parasites, home topic Fish Growth and Feed) and `plant-pests-diseases` (Plant Pests and Diseases, home topic Plants and Light). Truths DIS_0001-0018 in `data/knowledge/atomic_facts/disease_facts.json`; no fact-id prefix rule, because DIS truths are fish or plant and each truth's first topic picks its folder. The concepts were also added to older truths that answer the same question (OWQ_0038, OWQ_0042, OWQ_0046, OWQ_0055, NPRB_0001-0003, NCD_0008). Hand-written [[Learnings/Fish and Plant Diseases|Fish and Plant Diseases]].

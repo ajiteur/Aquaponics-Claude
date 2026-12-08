@@ -40,6 +40,8 @@ When to review a new tool or platform. Written by hand. Built 2026-12-07 (asked 
 
 Already started: GitHub Actions to run the tests on every PR (separate thread, 2026-12-07).
 
+T1 acted on 2026-12-08: 573 sources, Zotero set up. See [[Project/Zotero|Zotero]].
+
 ## Status 2026-12-07
 
 | Id | Count | Threshold | Status |
