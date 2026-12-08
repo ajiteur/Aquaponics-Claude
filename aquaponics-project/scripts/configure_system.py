@@ -58,6 +58,7 @@ NURSERY_SCRIPT = PROJECT_ROOT / "src" / "nursery.py"
 REFERENCE_ET_SCRIPT = PROJECT_ROOT / "src" / "reference_et.py"
 EVAPORATIVE_COOLING_SCRIPT = PROJECT_ROOT / "src" / "evaporative_cooling.py"
 LABOUR_HOURS_SCRIPT = PROJECT_ROOT / "src" / "labour_hours.py"
+SPECIES_LEGAL_SCRIPT = PROJECT_ROOT / "src" / "species_legal.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -1679,6 +1680,7 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
         "gaps": sorted(set().union(*(set(c["gaps"]) for c in cases.values()))),
         "site_models": {k: v for k, v in site.items() if k != "gaps"},
         "market": market,
+        "species_legal": species_legal(build),
         "tax_view": build.get("tax_view", "as_listed"),
         "tax_views": tax_views(catalog, build, components, site),
         "not_included": SCOPE_NOTE,
@@ -1687,6 +1689,18 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
     if sim:
         result["simulation_check"] = simulation_check(catalog, build, cases["mid"], int(sim.get("days", 28)))
     return result
+
+
+def species_legal(build: dict) -> dict:
+    """Legal status of the build's plant and fish where it is priced (candidate register, Batch 056).
+    A banned species is reported here; the break-even view drops such pairs before ranking."""
+    spec = importlib.util.spec_from_file_location("species_legal", SPECIES_LEGAL_SCRIPT)
+    sl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sl)
+    out = {"plant": sl.legal_status(build["plant"], build["location"])}
+    if not is_hydroponic(build):
+        out["fish"] = sl.legal_status(build["fish"], build["location"])
+    return out
 
 
 def summary_lines(result: dict) -> list[str]:
@@ -1710,6 +1724,8 @@ def summary_lines(result: dict) -> list[str]:
          f"  NO-FISH HYDROPONIC BASELINE: {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur}), bought nutrients")
         + ("  [DECOUPLED: fish RAS + separate plant loop, top-up salts]" if is_decoupled(b) else ""),
         f"  labour: {mid['labour'].get('label', 'not chosen')}",
+        "  legal (" + b["location"] + "): " + "; ".join(f"{v['species']} {v['label'].lower()}"
+                                                      for v in result["species_legal"].values()),
         "",
         f"  Cost per kg of plant output (low cost / mid / high cost): {cur} {three('cost_per_kg_plant')}",
         f"  Cost per kg of all output, fish included:                 {cur} {three('cost_per_kg_all_output')}",
