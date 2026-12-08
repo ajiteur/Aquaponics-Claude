@@ -17,6 +17,20 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-08: The session URL mix-up happened again
+
+- **What happened:** the first cycle timeline commit carried the coordinator's session id, not this thread's. The check from the 2026-12-05 lesson caught it before the push, and the commit was amended.
+- **Why:** the attribution lines were typed from memory again. The coordinator's session id also appears in the thread brief, so it is easy to pick up.
+- **Fix:** write the commit message in a file. Copy the two attribution lines into it from the attribution note, not from the brief.
+- **Check:** `git log -1 --format=%B | tail -2` shows the session URL from the attribution note.
+
+## 2026-12-08: Claim the approval batch number with the coordinator at the start
+
+- **What happened:** two threads started on the same morning (cycle timeline, Asia and Africa scan). Both could take the next free number, Batch 054.
+- **Why:** each thread finds the next number by reading the Approvals folder on its own branch. Open PRs on other branches hold numbers that the folder on main does not show.
+- **Fix:** list the batch numbers on all open branches (`git ls-tree` per branch). Tell the coordinator the number you take before you write files.
+- **Check:** no two open PRs add the same `Approval Batch NNN.md`.
+
 ## 2026-12-07: Re-ask the web-fetch tool for a quote before you use a number from its summary
 
 - **What happened:** the first web-fetch summary of the Hawaii farm PDF gave a 0.4 lb lettuce head weight inside its own arithmetic, not as a quote. A second fetch was needed to confirm that the paper states it.

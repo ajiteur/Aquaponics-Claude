@@ -62,6 +62,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 051|Approval Batch 051]]: waiting for Ajit, biofilter start-up weeks: cycling times, seeding, fish-in stocking, nitrite peak (BFS_0001-0014, model `biofilter_startup_v0`)
 - [[Project/Approvals/Approval Batch 052|Approval Batch 052]]: waiting for Ajit, work hours per farm task: task model, configurator owner-hours option (LAB_0001-0009)
 - [[Project/Approvals/Approval Batch 053|Approval Batch 053]]: waiting for Ajit, fish and plant diseases: 18 truths (DIS_0001-0018), 13 problem cards, UQ-026 (neem and pyrethrum)
+- [[Project/Approvals/Approval Batch 054|Approval Batch 054]]: waiting for Ajit, full-cycle timeline: build and fill days, start-up order, commercial start-up times (CYT_0001-0006, model `cycle_timeline_v0`)
 
 ## Related Notes
 
