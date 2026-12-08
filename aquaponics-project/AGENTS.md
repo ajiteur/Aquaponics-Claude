@@ -373,6 +373,12 @@ Candidate future subagents:
 
 ## 8. Commit rules
 
+One merge and one approval a day (user rule, 2026-12-08):
+
+- A thread opens its PR against `main` and reports it ready. It does not ask the user to merge.
+- The Gatekeeper folds all ready PRs into one combined PR a day, with one approval list for all new batches.
+- The user merges that PR and answers that list once a day.
+
 Before commit:
 - confirm scope
 - confirm no unrelated files are staged

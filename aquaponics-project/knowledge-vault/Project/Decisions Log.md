@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: One combined PR and one approval list a day
+
+- **One merge and one approval a day.** Decided by Ajit (2026-12-08 17:26 Europe/Amsterdam): "Let us use one combined PR per day and one fixed approval each day." The Gatekeeper folds all ready PRs into the daily PR and sends one fixed list. Work that is ready after the list goes into the next day's PR.
+
 ## 2026-12-08: Approval Batches 051 to 055 approved
 
 - **Approve Batches 051 to 055 as recommended.** Decided by Ajit ("Approve as recommended", 2026-12-08 16:56 Europe/Amsterdam), after he merged PR #142 and tagged save-point-029. Twenty-five truths are accepted. See [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]].
