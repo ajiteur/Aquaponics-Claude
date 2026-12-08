@@ -98,7 +98,12 @@ class SourceTests(unittest.TestCase):
     def test_every_model_truth_exists_and_is_batch_052_candidate(self):
         facts = {f["fact_id"]: f for f in json.loads(FACTS.read_text(encoding="utf-8"))["facts"]}
         for f in facts.values():
-            self.assertEqual(f["status"], "provisional")
+            # Approval Batch 052 (Ajit, 2026-12-08) accepted these; the rest stay candidates.
+            if f["fact_id"] in {'LAB_0001', 'LAB_0007'}:
+                self.assertEqual(f["status"], "accepted")
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
+            else:
+                self.assertEqual(f["status"], "provisional")
             self.assertEqual(f["approval_batch"], "batch_052")
             self.assertIn(f["source_metadata"]["source_tier"], ("tier_1", "tier_2", "tier_3"))
             self.assertIn("corroboration", f["review_metadata"])

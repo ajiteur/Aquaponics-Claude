@@ -126,7 +126,12 @@ class TruthTests(unittest.TestCase):
         facts = json.loads(FACTS.read_text(encoding="utf-8"))["facts"]
         self.assertEqual(len(facts), 14)
         for f in facts:
-            self.assertEqual(f["status"], "provisional")
+            # Approval Batch 051 (Ajit, 2026-12-08) accepted these; the rest stay candidates.
+            if f["fact_id"] in {'BFS_0002', 'BFS_0003', 'BFS_0005', 'BFS_0006', 'BFS_0011', 'BFS_0012'}:
+                self.assertEqual(f["status"], "accepted")
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
+            else:
+                self.assertEqual(f["status"], "provisional")
             self.assertEqual(f["approval_batch"], "batch_051")
             self.assertIn("Batch 051", f["certainty"]["basis"])
             rm = f["review_metadata"]

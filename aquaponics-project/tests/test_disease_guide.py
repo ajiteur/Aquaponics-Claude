@@ -19,8 +19,13 @@ class DiseaseGuideTests(unittest.TestCase):
 
     def test_truths_are_candidates_with_reliability(self):
         for f in self.facts:
-            self.assertEqual(f["status"], "provisional", f["fact_id"])
-            self.assertEqual(f["provisional_reason"], "candidate_pending_user_review", f["fact_id"])
+            # Approval Batch 053 (Ajit, 2026-12-08) accepted these; the rest stay candidates.
+            if f["fact_id"] in {'DIS_0002', 'DIS_0003', 'DIS_0004', 'DIS_0005', 'DIS_0006', 'DIS_0007', 'DIS_0011', 'DIS_0013', 'DIS_0014'}:
+                self.assertEqual(f["status"], "accepted", f["fact_id"])
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit", f["fact_id"])
+            else:
+                self.assertEqual(f["status"], "provisional", f["fact_id"])
+                self.assertEqual(f["provisional_reason"], "candidate_pending_user_review", f["fact_id"])
             self.assertEqual(f["approval_batch"], "batch_053", f["fact_id"])
             self.assertIn(f["source_metadata"]["source_tier"], ("tier_1", "tier_2", "tier_3"), f["fact_id"])
             rm = f["review_metadata"]
