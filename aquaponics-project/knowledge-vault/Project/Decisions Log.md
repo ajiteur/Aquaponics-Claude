@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: Check Asian, African and leading countries for new methods
+
+- **Scan Asian and African sources in local languages for anything new.** Asked by Ajit (project chat, 2026-12-08). Ajit chose scope C first (leads list only).
+- **Judge the leads and profile the leading countries (option A).** Asked by Ajit (2026-12-08, "Do deep research and take a call whether these leads are really worth it"); plan option A chosen on a decision card: verdicts, country profiles, candidate truths (Batch 055), one PR.
+- **Proposed, not decided:** add African catfish as a third fish and water spinach as a warm-water crop. Choices wait in [[Project/Approvals/Approval Batch 055|Approval Batch 055]].
+
 ## 2026-12-06: Check the FAO TP 589 truths in the FAO PDF
 
 - **Read FAO TP 589 and firm up or correct the FEED, PRB and OPG candidates.** Approved by Ajit (project chat, 2026-12-06, "Do all 3").
