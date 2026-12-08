@@ -243,7 +243,8 @@
       "case": "lever_seeded_and_100g",
       "days_saved_full_rhythm": 60,
       "note": "Seeded biofilter plus 100 g stockers: full rhythm on day 144 instead of 204."
-    }
+    },
+    "_sources": "As supply_options: truths per lever; days saved are model outputs from these inputs, not source values."
   },
   "supply_options": {
     "_how_to_read": "Ways to source fish and plants, as a choice for the timeline (inputs fish_supply and plant_supply). Each option says what it changes in the timeline, and its extra cost, risk and availability. Availability and prices depend on the market and the supplier, so they are inputs: null means not known yet (gap), never a guess. Add a new option here; the code reads it. Scenario estimate, not validated.",
@@ -361,6 +362,7 @@
         "purchase_lead_days": null,
         "truths": []
       }
-    }
+    },
+    "_sources": "Each option lists its truths. The tier, confidence and citation of each truth are in data/knowledge/atomic_facts/ and in the vault note Learnings/Full Cycle Timeline.md, section 'Where the lead-time data comes from'. Prices, availability and purchase lead times are gaps (null)."
   }
 }
