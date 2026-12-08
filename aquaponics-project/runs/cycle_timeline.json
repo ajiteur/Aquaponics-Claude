@@ -1,0 +1,18 @@
+{
+  "label": "Full-cycle timeline with sequencing: from a built, empty starter unit to steady fish and plant harvests, for several start methods, fish supplies, planting paces and water temperatures",
+  "_how_to_edit": "The unit is the farm game starter unit (Batch 041 C1, C3, C4): feeding plan, 4,700 L fish tank in 4 staggered tanks. Day 0 is the end of the build (the build time of a small unit is a gap). Water temperatures are inputs, not places: 28 C is the tilapia optimum both test markets hold; 22 C shows an unheated, cooler unit. Case options: temp_c, start_method ({id, kind, seeded}), rate_case (fast, mid, slow), fish_supply (purchase, own_nursery), plant_pace (follow_feed, weekly), first_transplant (with_first_fish, during_cycling), fill_case (low, high). Rules: data/knowledge/models/cycle_timeline_models.json.",
+  "cycle_timeline": {
+    "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json",
+    "unit": {"fish_tank_volume_l": 4700, "fish_tanks": 4, "feeding": {"source": "feeding_schedule"}},
+    "crops": ["basil", "lettuce", "coriander"],
+    "cases": [
+      {"id": "base_fishless_28c", "temp_c": 28},
+      {"id": "own_fish_nursery", "temp_c": 28, "fish_supply": "own_nursery"},
+      {"id": "plant_weekly", "temp_c": 28, "plant_pace": "weekly", "_note": "All planting groups go in weekly from the first fish: the beds then wait for nitrogen."},
+      {"id": "seeded_start", "temp_c": 28, "start_method": {"id": "seeded", "kind": "fishless", "seeded": true}},
+      {"id": "fish_in_stagger", "temp_c": 28, "start_method": {"id": "fish_in_stagger", "kind": "fish_in_stagger"}},
+      {"id": "slow_bacteria", "temp_c": 28, "rate_case": "slow"},
+      {"id": "cool_22c", "temp_c": 22}
+    ]
+  }
+}
