@@ -59,11 +59,12 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 049|Approval Batch 049]]: approved as recommended by Ajit on 2026-12-07, raft beds: size, raft material, weight over time, cleaning, seven problem cards (RAFT_0001-0011)
 - [[Project/Approvals/Approval Batch 050|Approval Batch 050]]: approved as recommended by Ajit on 2026-12-07, fish survival time in a power cut, backup size and cost, game power-cut timer (PWR_0001-0005)
 - [[Project/Approvals/Approval Batches 048 to 050 (one reply)|Approval Batches 048 to 050 (one reply)]]: Ajit's one reply of 2026-12-07 for Batches 048-050
-- [[Project/Approvals/Approval Batch 051|Approval Batch 051]]: waiting for Ajit, biofilter start-up weeks: cycling times, seeding, fish-in stocking, nitrite peak (BFS_0001-0014, model `biofilter_startup_v0`)
-- [[Project/Approvals/Approval Batch 052|Approval Batch 052]]: waiting for Ajit, work hours per farm task: task model, configurator owner-hours option (LAB_0001-0009)
-- [[Project/Approvals/Approval Batch 053|Approval Batch 053]]: waiting for Ajit, fish and plant diseases: 18 truths (DIS_0001-0018), 13 problem cards, UQ-026 (neem and pyrethrum)
-- [[Project/Approvals/Approval Batch 054|Approval Batch 054]]: waiting for Ajit, full-cycle timeline: build and fill days, start-up order, commercial start-up times (CYT_0001-0006, model `cycle_timeline_v0`)
-- [[Project/Approvals/Approval Batch 055|Approval Batch 055]]: waiting for Ajit, leading countries and Asia-Africa leads: catfish, water spinach, aquabioponics, water per kg (GLB_0001-0018)
+- [[Project/Approvals/Approval Batch 051|Approval Batch 051]]: approved as recommended by Ajit on 2026-12-08, biofilter start-up weeks: cycling times, seeding, fish-in stocking, nitrite peak (BFS_0001-0014, model `biofilter_startup_v0`)
+- [[Project/Approvals/Approval Batch 052|Approval Batch 052]]: approved as recommended by Ajit on 2026-12-08, work hours per farm task: task model, configurator owner-hours option (LAB_0001-0009)
+- [[Project/Approvals/Approval Batch 053|Approval Batch 053]]: approved as recommended by Ajit on 2026-12-08, fish and plant diseases: 18 truths (DIS_0001-0018), 13 problem cards, UQ-026 (neem and pyrethrum)
+- [[Project/Approvals/Approval Batch 054|Approval Batch 054]]: A1-A6, B1, C1-C6 approved as recommended by Ajit on 2026-12-08; A7-A9, B2, revised C5 waiting for Ajit, full-cycle timeline: build and fill days, start-up order, commercial start-up times (CYT_0001-0006, model `cycle_timeline_v0`)
+- [[Project/Approvals/Approval Batch 055|Approval Batch 055]]: approved as recommended by Ajit on 2026-12-08, leading countries and Asia-Africa leads: catfish, water spinach, aquabioponics, water per kg (GLB_0001-0018)
+- [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]]: Ajit's one reply of 2026-12-08 for Batches 051-055
 
 ## Related Notes
 

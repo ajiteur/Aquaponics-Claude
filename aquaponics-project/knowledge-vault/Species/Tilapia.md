@@ -182,8 +182,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Truths/System Basics/CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a|CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a]] (provisional)
-- [[Truths/System Basics/CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,|CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,]] (provisional)
+- [[Truths/System Basics/CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a|CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a]] (accepted, approved)
+- [[Truths/System Basics/CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,|CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,]] (accepted, approved)
 - [[Truths/System Basics/CYT_0006 FAO TP 589 section 5 (system cycling and starting a biofilter colony,|CYT_0006 FAO TP 589 section 5 (system cycling and starting a biofilter colony,]] (provisional)
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%|GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%]] (provisional)

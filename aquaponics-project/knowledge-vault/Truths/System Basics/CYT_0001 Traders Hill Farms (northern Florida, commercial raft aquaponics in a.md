@@ -4,17 +4,17 @@ domain: "operations"
 topic: "System Basics"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "uky_aec_2015_04_traders_hill"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/cycle_timeline_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/published-systems
   - concept/system-sizing
@@ -26,8 +26,6 @@ tags:
 # CYT_0001
 
 > Traders Hill Farms (northern Florida, commercial raft aquaponics in a retrofitted poultry house; 4 rearing tanks 8 ft x 4 ft, about 50,000 gallons, 25,000 plants, 2,500 fish): construction can take as little as 1 month, but 'it typically takes about 3 months to build the system and to make it fully operational'; 'Plant propagation will begin taking place about a month and a half into the construction phase'; 'The nitrogen cycle will begin about 2 weeks into the propagation process'; new systems are inoculated with media from the farm's own system; 'produce harvests will begin within about 3-4 months of breaking ground for construction'; 'Fish are ready for harvesting and grading by month 7'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -53,7 +51,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 054 A1: accept CYT_0001
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

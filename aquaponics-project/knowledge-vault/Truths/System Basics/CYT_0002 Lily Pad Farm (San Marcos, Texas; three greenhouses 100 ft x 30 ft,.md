@@ -4,17 +4,17 @@ domain: "operations"
 topic: "System Basics"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "uky_aec_2015_03_lily_pad"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/cycle_timeline_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/published-systems
   - concept/system-sizing
@@ -25,8 +25,6 @@ tags:
 # CYT_0002
 
 > Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft, each with two rearing tanks and raft beds): 'The original aquaponic system was built by Adam and Susan, volunteers, and acquaintances between January and May of 2010'; 'By October of 2010, Lily Pad Farm began harvesting an average of 440 plants per week'; 'Within 7 months of stocking the first tank, they were able to begin harvesting tilapia for the first time'; for two more greenhouses (contracted out), 'After 6 to 7 months of building and acclimating the new systems', all three were in production.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -52,7 +50,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 054 A2: accept CYT_0002
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

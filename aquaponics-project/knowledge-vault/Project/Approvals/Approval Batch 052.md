@@ -1,6 +1,6 @@
 # Approval Batch 052
 
-Status: waiting for Ajit. Opened 2026-12-07 in the thread "Count work hours per farm task". Ajit picked the persona question on labour hours (2026-12-06) and approved option A, a task model, on 2026-12-07 ("Go"). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved as recommended by Ajit on 2026-12-08 (16:56 Europe/Amsterdam, "Approve as recommended"), with Batches 051-055 in one reply; see [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]]. Opened 2026-12-07 in the thread "Count work hours per farm task". Ajit picked the persona question on labour hours (2026-12-06) and approved option A, a task model, on 2026-12-07 ("Go"). Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/labour_task_facts.json`. Model: `data/knowledge/models/labour_task_models.json`, `src/labour_hours.py`. Run: `runs/labour_hours.json`. Answer note: [[Learnings/Labour Hours per Task|Labour Hours per Task]]. Hours only, not costed.
 

@@ -1,6 +1,6 @@
 # Approval Batch 053
 
-Status: waiting for Ajit. Opened 2026-12-07 in the thread "Spot and fix fish and plant diseases". Ajit chose option A on 2026-12-07: problem cards only, no disease penalty in the model. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep Tier 3, low-confidence, single-source or conflicting truths as candidates.
+Status: approved as recommended by Ajit on 2026-12-08 (16:56 Europe/Amsterdam, "Approve as recommended"), with Batches 051-055 in one reply; see [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]]. Opened 2026-12-07 in the thread "Spot and fix fish and plant diseases". Ajit chose option A on 2026-12-07: problem cards only, no disease penalty in the model. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep Tier 3, low-confidence, single-source or conflicting truths as candidates.
 
 Evidence: `data/knowledge/atomic_facts/disease_facts.json`. Cards: `data/game/problem_guide_v0.json` (areas `fish_health`, `plant_health`). Answer note: [[Learnings/Fish and Plant Diseases|Fish and Plant Diseases]]. Report: `data/sources/research_reports/markdown/Fish and plant diseases.md`.
 

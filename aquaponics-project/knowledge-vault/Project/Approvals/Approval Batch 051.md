@@ -1,6 +1,6 @@
 # Approval Batch 051
 
-Status: waiting for Ajit. Opened 2026-12-07 in the thread "Model biofilter start-up weeks". Question 15 of the [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]]: what happens in the first weeks before the biofilter is ready, and how many fish can go in on day 1. Ajit approved plan B (research plus a start-up model) on 2026-12-07. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
+Status: approved as recommended by Ajit on 2026-12-08 (16:56 Europe/Amsterdam, "Approve as recommended"), with Batches 051-055 in one reply; see [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]]. Opened 2026-12-07 in the thread "Model biofilter start-up weeks". Question 15 of the [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]]: what happens in the first weeks before the biofilter is ready, and how many fish can go in on day 1. Ajit approved plan B (research plus a start-up model) on 2026-12-07. Rule used: accept corroborated Tier 1 or Tier 2 truths with medium or high confidence; keep the rest as candidates.
 
 Evidence: `data/knowledge/atomic_facts/biofilter_startup_facts.json`. Model: `data/knowledge/models/biofilter_startup_models.json`, `src/biofilter_startup.py`. Run: `runs/biofilter_startup.json`. Answer note: [[Learnings/Biofilter Start-up|Biofilter Start-up]].
 

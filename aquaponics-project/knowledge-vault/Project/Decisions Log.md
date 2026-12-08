@@ -2,6 +2,13 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: Approval Batches 051 to 055 approved
+
+- **Approve Batches 051 to 055 as recommended.** Decided by Ajit ("Approve as recommended", 2026-12-08 16:56 Europe/Amsterdam), after he merged PR #142 and tagged save-point-029. Twenty-five truths are accepted. See [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]].
+- **GLB_0017 stays a candidate.** The batch note said "Accept", but it has one source; the Gatekeeper's list recommended "keep", and Ajit approved that list.
+- **Batch 054 additions wait.** A7-A9, B2 (lead-time options) and the revised C5 came after the list, so they go on the next approval list.
+- **Decided but not built yet:** game start-up (051 C5, 054 C6), disease game events (053 C2), African catfish and water spinach in the many-species step (055 C1, C2).
+
 ## 2026-12-08: Track the lead-time options as an input
 
 - **Research and test ways to cut the start-up lead time.** Asked by Ajit (project chat, 2026-12-08): "see what are methods to reduce these timings". Plan A approved by Ajit (decision card, 2026-12-08): research each method and run it as a timeline case.
