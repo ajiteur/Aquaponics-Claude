@@ -7,7 +7,7 @@ Process mistakes that happened in this project, and the fix for each. Written by
 ## 2026-12-08: Ask the user for one merge and one approval a day
 
 - **Mistake:** PRs and approval lists reached Ajit several times a day (PRs #140, #142, #150 and their lists on 2026-12-06 to 2026-12-08). Approval lists also changed after he saw them (Batch 054 A7-A9 came after his reply).
-- **Fix:** Ajit's rule (2026-12-08): one combined PR a day and one fixed approval list a day. Threads report ready PRs to the Gatekeeper. The Gatekeeper folds them and sends one list. Items that arrive after the list wait for the next day. See `AGENTS.md` section 8.
+- **Fix:** Ajit's rule (2026-12-08): one combined PR a day and one fixed approval list a day. Threads report ready PRs to the Gatekeeper. The Gatekeeper folds them and sends one list at 17:00 Europe/Amsterdam. Items that arrive after the list wait for the next day. See `AGENTS.md` section 8.
 
 This note is for process mistakes: git, PRs, naming, approvals and vault workflow. Model and evidence findings go in the [[Learnings/Simulation Findings Log|Simulation Findings Log]]. Choices go in the [[Project/Decisions Log|Decisions Log]].
 

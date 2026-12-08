@@ -377,6 +377,7 @@ One merge and one approval a day (user rule, 2026-12-08):
 
 - A thread opens its PR against `main` and reports it ready. It does not ask the user to merge.
 - The Gatekeeper folds all ready PRs into one combined PR a day, with one approval list for all new batches.
+- The Gatekeeper sends the daily PR and list at 17:00 Europe/Amsterdam (user, 2026-12-08).
 - The user merges that PR and answers that list once a day.
 
 Before commit:
