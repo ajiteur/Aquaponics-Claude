@@ -7,8 +7,7 @@
    "domain": "operations",
    "type": "range",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "commercial raft aquaponics",
     "scale": "commercial",
@@ -38,6 +37,12 @@
       "uky_aec_2015_04_traders_hill",
       "uky_aec_2015_03_lily_pad"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054 A1: accept CYT_0001",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -65,7 +70,13 @@
       "note": "commercial greenhouse farm, not a small starter unit"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 054)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"
@@ -76,8 +87,7 @@
    "domain": "operations",
    "type": "range",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "commercial raft aquaponics",
     "scale": "commercial",
@@ -107,6 +117,12 @@
       "uky_aec_2015_03_lily_pad",
       "uky_aec_2015_04_traders_hill"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054 A2: accept CYT_0002",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -133,7 +149,13 @@
       "note": "commercial greenhouse farm, not a small starter unit"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 054)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"
@@ -144,8 +166,7 @@
    "domain": "operations",
    "type": "guidance",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "media-bed aquaponics",
     "phase": "start-up"
@@ -173,6 +194,12 @@
       "fao_tp589_somerville_2014",
       "umd_em_2023_0698_low_cost_aquaponics"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054 A3: accept CYT_0003",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -197,7 +224,13 @@
       "note": "media-bed unit, not raft"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 054)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"
@@ -264,7 +297,13 @@
       "note": "popular article, no method"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 054)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"
@@ -330,7 +369,13 @@
       "note": "24 h vs 2-3 days in other sources"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 054)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"
@@ -396,7 +441,13 @@
       "note": "read through a reproduction"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 054)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 054: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"

@@ -1,8 +1,9 @@
 {
   "model_id": "cycle_timeline_v0",
-  "status": "candidate",
-  "approval_status": "pending",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved_b1_pending_b2",
   "approval_batch": "batch_054",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-08", "scope": "Approval Batch 054 B1: cycle_timeline_v0 steps, links, critical path and timeline approved for scenario use; C1 day 0 at the end of the build; C2 3 fill-and-test days, 7 as a sensitivity; C3 plant pace follows the feed; C4 first transplant on the first stocking day; C5 buy fingerlings by default, own nursery as a case; C6 game start-up in a later PR. Not covered: B2 supply_options and lead_time_levers, A7-A9 and the revised C5 (added after the list; next approval list)", "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"},
   "label": "Full-cycle timeline: the steps from a built, empty unit to steady fish and plant harvests, with the order between steps (what must finish before what), lead times, slack and the critical path. Scenario estimate, not validated. Not fish safety.",
   "_how_to_edit": "Rules for src/cycle_timeline.py. Durations come from the existing models (biofilter start-up, fish growth and stagger, fish nursery phase, planting schedule, crop catalog) or from the truths named here. A value with no source is null and is reported as a gap; the timeline then counts from the end of the last sourced step. The unit, crop, fish, water temperature and start method are inputs, not places.",
   "steps": {
