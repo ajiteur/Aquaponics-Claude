@@ -330,6 +330,13 @@ Each lesson has four lines:
 - **Fix:** run `git stash`, then `git pull`. Then compare the local `main` commit with the `main` commit on GitHub before you tag. After the tag, run `git stash pop` if the local edits are still needed.
 - **Check:** `git rev-parse save-point-NNN^{commit}` gives the same commit as `main` on GitHub.
 
+## 2026-12-08: Install Better BibTeX before a BibTeX import into Zotero
+
+- **What happened:** the first Zotero import lost the repo source ids. Better BibTeX, installed after the import, made new keys such as `AlabamaCooperativeExtension`.
+- **Why:** only the Better BibTeX importer keeps the keys from a `.bib` file.
+- **Fix:** install Better BibTeX first. If the keys are already wrong, delete the collection and its items, empty the trash, and import again.
+- **Check:** an item's Citation Key is its repo `source_id`.
+
 ## Related Notes
 
 - [[Project/Project|Project]]

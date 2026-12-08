@@ -1,0 +1,30 @@
+# Adds new repo sources to Ajit's Zotero library once a week (Monday 06:00 UTC), and on
+# demand. It only adds items; the repo stays the source of truth. Needs the repository
+# secrets ZOTERO_USER_ID and ZOTERO_API_KEY. See knowledge-vault/Project/Zotero.md.
+name: Zotero sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: aquaponics-project
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Add new sources to Zotero
+        env:
+          ZOTERO_USER_ID: ${{ secrets.ZOTERO_USER_ID }}
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+        run: python scripts/sync_sources_to_zotero.py

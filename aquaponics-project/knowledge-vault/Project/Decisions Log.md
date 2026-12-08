@@ -12,6 +12,13 @@ Newest first. Each entry gives the decision, why, and who made it.
 - **A banned pair is not ranked; other statuses are shown.** Proposed by Claude. Why: a ranking must not show a combination a farm cannot legally run. "Not checked" is flagged, never read as allowed. See [[Project/Approvals/Approval Batch 056|Approval Batch 056]] B1-B3.
 - **Where catfish pays is decided by cost per kg, not by the register.** Proposed by Claude, after the Glados review. Why: India and the Netherlands are test markets only (2026-12-02).
 
+## 2026-12-08: Use Zotero as a copy of the repo sources
+
+- **Set up Zotero for all 573 repo sources.** Tool trigger T1 was met. Ajit installed Zotero, Better BibTeX, the Connector and the Obsidian Zotero Integration plugin. Decided by Ajit.
+- **The repo stays the source of truth.** Zotero keys are the repo `source_id`. New sources enter the repo first. A weekly GitHub job adds them to Zotero through the Zotero web API. Proposed by Claude; Ajit chose automation over a weekly manual import.
+- **Link PDFs, do not copy them.** Zotero points to files in their original place, so the repo keeps one copy. Decided by Ajit on Claude's advice.
+- **One combined PR and one fixed approval each day.** Decided by Ajit, 2026-12-08.
+
 ## 2026-12-08: Approval Batches 051 to 055 approved
 
 - **Approve Batches 051 to 055 as recommended.** Decided by Ajit ("Approve as recommended", 2026-12-08 16:56 Europe/Amsterdam), after he merged PR #142 and tagged save-point-029. Twenty-five truths are accepted. See [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]].
