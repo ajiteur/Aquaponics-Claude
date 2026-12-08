@@ -4,6 +4,29 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-08: Lead-time options and levers (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/fish-growth-feed #species/tilapia #species/basil
+
+Lead-time options added to the cycle timeline ([[Project/Approvals/Approval Batch 054|Approval Batch 054]] B2). Answer note: [[Learnings/Full Cycle Timeline|Full Cycle Timeline]] section 5. Starter unit, basil, 28 °C; base full rhythm day 204, 8.0 bed crops in year 1.
+
+| Option | Full rhythm (day) | Days saved | Crops in year 1 |
+|---|---:|---:|---:|
+| Buy 150 g stockers | 126 | 78 | 10.2 |
+| Seeded biofilter + 100 g stockers | 144 | 60 | 9.8 |
+| Buy 100 g stockers | 160 | 44 | 9.2 |
+| Fish-in start | 175 | 29 | 9.2 |
+| Seeded biofilter | 188 | 16 | 8.8 |
+| Cycling at 30 °C | 199 | 5 | 8.2 |
+| Plugs instead of seeds | 204 | 0 | 8.0 |
+| Fry nursery inside the new unit | 288 | -84 | 5.0 |
+
+- **The fish size bought is the biggest lever:** the fish cycle is 156 days from 50 g, 119 from 100 g and 88 from 150 g.
+- **Plugs save time only when the nursery is on the critical path** (15 days to the first harvest in a fish-in start with the whole bed planted).
+- **Off-path steps save nothing:** an early nursery, plugs, a 2-day fill.
+
+**Model limits:** prices and availability per option are gaps; stockers keep the density fish count; the bed area still uses the 50 g mean feed; fish-in with stockers not run.
+
 ## 2026-12-08: Full cycle from build done to full rhythm (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce #species/coriander

@@ -8,7 +8,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
 - [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (22 truths)
-- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (37 truths)
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (38 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (10 truths)
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (13 truths)
@@ -19,7 +19,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Acid from Nitrification|Acid from Nitrification]] (9 truths)
 - [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (10 truths)
 - [[Concepts/Source Water Alkalinity|Source Water Alkalinity]] (3 truths)
-- [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]] (4 truths)
+- [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]] (5 truths)
 
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
@@ -35,17 +35,17 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (44 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (19 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (25 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (20 truths)
-- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (19 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (21 truths)
+- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (20 truths)
 - [[Concepts/Farm Routines and Records|Farm Routines and Records]] (17 truths)
-- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (14 truths)
+- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (15 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (11 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (11 truths)
 - [[Concepts/Planting Density|Planting Density]] (16 truths)
-- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (25 truths)
+- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (26 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (4 truths)
