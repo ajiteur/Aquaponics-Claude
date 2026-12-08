@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "species_tolerance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "prosea_8_ipomoea_aquatica"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/global_leads_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/warm-water-lettuce
   - concept/water-temperature-limits
@@ -23,8 +23,6 @@ tags:
 # GLB_0006
 
 > PROSEA 8 (Vegetables) states for Ipomoea aquatica that 'at average temperatures below 23°C the growth rate is too slow to make it an economic crop', that optimum yields come in 'the lowland humid tropics, with stable high temperatures', and that 'Harvesting may start 20-30(-50) days after sowing'; FAO Ecocrop gives an optimal range of 15-35 °C and an absolute range of 10-40 °C (var. reptans).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -44,7 +42,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 055 A6: accept GLB_0006
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

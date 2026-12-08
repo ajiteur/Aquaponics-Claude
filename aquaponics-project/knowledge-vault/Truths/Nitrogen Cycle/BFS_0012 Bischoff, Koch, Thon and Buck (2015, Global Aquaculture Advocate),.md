@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Nitrogen Cycle"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "bischoff_2015_gaa_advocate"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/biofilter_startup_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - concept/nitrification
 ---
@@ -22,8 +22,6 @@ tags:
 # BFS_0012
 
 > Bischoff, Koch, Thon and Buck (2015, Global Aquaculture Advocate), marine RAS at 14.5-16.0 C: the system stocked with fish at low density 'was completed after 10 weeks'; pre-colonised media nitrified 'almost immediately after inoculation'; a commercial bacteria solution gave a slow rise of nitrite and nitrate, lower than the other systems; nitrite levelled at 0.2-0.4 mg/L. They advise inoculating new biofilters 'by stocking the intended culture species at low density for several weeks', depending on water temperature, and say used filter media in a low-biomass system starts [[Reference/Explainers/Nitrification|nitrification]] quickly.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 051 A12: accept BFS_0012
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

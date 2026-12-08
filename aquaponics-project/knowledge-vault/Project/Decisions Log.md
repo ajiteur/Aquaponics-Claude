@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: Track the lead-time options as an input
+
+- **Research and test ways to cut the start-up lead time.** Asked by Ajit (project chat, 2026-12-08): "see what are methods to reduce these timings". Plan A approved by Ajit (decision card, 2026-12-08): research each method and run it as a timeline case.
+- **Keep every lead-time option as a tracked input, not a one-off ranking.** Asked by Ajit (project chat, 2026-12-08): "if we purchase fishes at a certain size vs fishlings ... purchase seeds vs purchasing post nursery". The options are `supply_options` in the timeline model; price and availability are market inputs and stay gaps until a supplier gives them.
+- **The default stays 50 g fingerlings and seeds** until Ajit decides ([[Project/Approvals/Approval Batch 054|Approval Batch 054]] C5).
+
 ## 2026-12-08: Check Asian, African and leading countries for new methods
 
 - **Scan Asian and African sources in local languages for anything new.** Asked by Ajit (project chat, 2026-12-08). Ajit chose scope C first (leads list only).

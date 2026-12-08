@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Nitrogen Cycle"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "carmignani_bennett_1977_aquaculture"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/biofilter_startup_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - concept/nitrification
 ---
@@ -22,8 +22,6 @@ tags:
 # BFS_0005
 
 > Carmignani and Bennett (1977, Aquaculture 11:85-88), closed aquaculture system: 'Seeding of new biological filters with nitrifying bacteria is effective in reducing activation time of the new filters'; seeded filters started in an average of 10.7 days against 22.2 days for unseeded controls.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 051 A5: accept BFS_0005
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

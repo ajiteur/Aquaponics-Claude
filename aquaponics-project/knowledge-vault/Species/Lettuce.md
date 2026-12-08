@@ -21,10 +21,10 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (provisional)
+- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (accepted, approved)
 - [[Truths/Costs and Economics/LAB_0002 Zappernick et al. (2022), techno-economic analysis of a|LAB_0002 Zappernick et al. (2022), techno-economic analysis of a]] (provisional)
 - [[Truths/Costs and Economics/LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual|LAB_0005 Courtens, The Northeast Organic Vegetable Grower Harvest Manual]] (provisional)
-- [[Truths/Costs and Economics/LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic|LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic]] (provisional)
+- [[Truths/Costs and Economics/LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic|LAB_0007 University of Kentucky Center for Crop Diversification, Hydroponic]] (accepted, approved)
 - [[Truths/Costs and Economics/LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a|LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a]] (provisional)
 - [[Truths/Costs and Economics/PRC_0014 The European Commission states that EU rules do not allow|PRC_0014 The European Commission states that EU rules do not allow]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
@@ -59,8 +59,8 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
-- [[Truths/Plants and Light/DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and|DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and]] (provisional)
-- [[Truths/Plants and Light/DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,|DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,]] (provisional)
+- [[Truths/Plants and Light/DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and|DIS_0013 UC IPM Pest Management Guidelines Lettuce, downy mildew (Koike and]] (accepted, approved)
+- [[Truths/Plants and Light/DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,|DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
 - [[Truths/Plants and Light/LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)|LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)]] (accepted, approved)

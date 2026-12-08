@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Nitrogen Cycle"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "okstate_nitrification_media_bed"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/biofilter_startup_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - concept/nitrification
   - concept/farm-routines-records
@@ -23,8 +23,6 @@ tags:
 # BFS_0006
 
 > Oklahoma State University fact sheet 'Nitrification and Maintenance in Media Bed Aquaponics': fishless, 'Check if nitrates are present up to 40 to 50 parts per million after 25 days' and 'at least four weeks is needed'; with fish 'two to six weeks' ('two to four weeks, depending on fish density, location, pH and climate'); 'Do not let the ammonia exceed 4 parts per million because this can crash the entire bacterial colony'; monitor ammonia, nitrite and nitrate 'daily for the next 15 days'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 051 A6: accept BFS_0006
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

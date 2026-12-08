@@ -4,17 +4,17 @@ domain: "systems"
 topic: "System Basics"
 type: "nutrient_balance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "brown_2012_jwas_iprs"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/global_leads_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - systems
-  - candidate
+  - accepted
   - topic/system-basics
   - topic/nitrogen-cycle
   - concept/growing-methods
@@ -24,8 +24,6 @@ tags:
 # GLB_0014
 
 > In an experimental in-pond raceway system in Alabama (channel/hybrid catfish with paddlefish and tilapia, March-November), each kg of live catfish needed 1.50 kg feed and released 51.7 g N and 9.7 g P; harvested catfish took up 34.0% of feed N and 37.1% of feed P.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -45,7 +43,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 055 A14: accept GLB_0014
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

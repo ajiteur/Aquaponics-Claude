@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (154)
+## Truths (155)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -22,7 +22,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 - [[Truths/Costs and Economics/CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5|CD_0009 India's NFDB GIFT tilapia RAS model costs one 90 m3 tank at Rs 1.5]] (provisional)
 - [[Truths/Costs and Economics/GM_0002 SRAC 5006 states that, considering only profitability, hydroponic|GM_0002 SRAC 5006 states that, considering only profitability, hydroponic]] (accepted, approved)
-- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (provisional)
+- [[Truths/Costs and Economics/LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000|LAB_0001 Tokunaga et al. (Hawaii model aquaponics farm, 4 systems of one 5,000]] (accepted, approved)
 - [[Truths/Costs and Economics/LAB_0002 Zappernick et al. (2022), techno-economic analysis of a|LAB_0002 Zappernick et al. (2022), techno-economic analysis of a]] (provisional)
 - [[Truths/Costs and Economics/LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a|LAB_0009 MFAT Pacific aquaponics research report (2013), case studies a]] (provisional)
 - [[Truths/Costs and Economics/PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study|PRC_0001 A 2022 Business Standard report, citing a CII-WorldFish tilapia study]] (provisional)
@@ -53,8 +53,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
-- [[Truths/Fish Growth and Feed/DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),|DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),]] (provisional)
-- [[Truths/Fish Growth and Feed/DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,|DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,]] (provisional)
+- [[Truths/Fish Growth and Feed/CYT_0008 USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer;|CYT_0008 USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer;]] (provisional)
+- [[Truths/Fish Growth and Feed/DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),|DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,|DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';|FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained|FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (accepted, approved)

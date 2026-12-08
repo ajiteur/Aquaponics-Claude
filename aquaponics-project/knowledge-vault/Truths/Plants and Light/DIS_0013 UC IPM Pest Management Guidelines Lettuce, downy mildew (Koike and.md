@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "ucipm_lettuce_downy_mildew"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/disease_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/plant-pests-diseases
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # DIS_0013
 
 > UC IPM Pest Management Guidelines: Lettuce, downy mildew (Koike and Turini, updated 04/17): upper leaf surfaces show 'light green to yellow angular spots', with white growth of the pathogen below that later turns brown; infection needs 'Damp, cool conditions and moisture on leaves'; 'The most effective means of controlling downy mildew is to grow resistant cultivars', but the pathogen has 'multiple races (pathotypes)' and new races keep appearing; drip systems that cut leaf wetness and humidity 'may reduce the severity of the disease but will not prevent it'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 053 A13: accept DIS_0013
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

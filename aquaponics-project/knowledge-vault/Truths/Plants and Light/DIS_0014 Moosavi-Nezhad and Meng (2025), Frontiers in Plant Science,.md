@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "moosavinezhad_meng_2025_tipburn"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/disease_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/plant-pests-diseases
   - concept/warm-water-lettuce
@@ -24,8 +24,6 @@ tags:
 # DIS_0014
 
 > Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science, greenhouse hydroponic lettuce 'Rex': tipburn's 'underlying cause is localized calcium deficiency in the actively growing region'; calcium movement is 'largely dependent on transpiration', and 'young, enclosed leaves' are most at risk; without fans tipburn reached a rating of 5.0 with 39 % of leaves affected at 28 days after transplant, while 'VAFs consistently minimized tipburn (by up to 100%)', with '≤7% burnt leaves in the central enclosed head'; a calcium-mobilizing biostimulant 'provided comparable tipburn mitigation' without a yield penalty.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 053 A14: accept DIS_0014
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

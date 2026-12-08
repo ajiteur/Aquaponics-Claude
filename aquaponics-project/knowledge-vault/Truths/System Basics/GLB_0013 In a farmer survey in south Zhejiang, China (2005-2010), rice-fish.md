@@ -4,17 +4,17 @@ domain: "systems"
 topic: "System Basics"
 type: "system_comparison"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "xie_2011_pnas"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/global_leads_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - systems
-  - candidate
+  - accepted
   - topic/system-basics
   - concept/growing-methods
 ---
@@ -22,8 +22,6 @@ tags:
 # GLB_0013
 
 > In a farmer survey in south Zhejiang, China (2005-2010), rice-fish coculture required '68% less pesticide and 24% less chemical fertilizer than' rice monoculture with no difference in rice yield (P = 0.763); about 31.8% of N in rice grain and straw came from fish feed, while only 11.1% of fish-feed N was taken into the fish.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -43,7 +41,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 055 A13: accept GLB_0013
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

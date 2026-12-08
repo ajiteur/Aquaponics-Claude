@@ -4,17 +4,17 @@ domain: "fish"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "ufifas_fa057_strep"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/disease_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - fish
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-diseases
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # DIS_0002
 
 > UF/IFAS FA057 (Yanong and Francis-Floyd, revised February 2024), 'Streptococcal Infections of Fish': 'Streptococcus agalactiae, isolated from tilapia world-wide'; signs include 'erratic swimming (such as spiraling or spinning); loss of buoyancy control; lethargy; darkening', and swollen eyes; outbreaks follow 'high water temperatures (e.g., during the summer), high stocking densities, harvesting or handling, and poor water quality'; treatment is antibiotic medicated feed (for example erythromycin) after a sensitivity test and with a veterinary prescription; 'Vaccines may be useful for facilities that have continual or cyclic outbreaks'; 'Remove dead fish as soon as possible to minimize oral transmission.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 053 A2: accept DIS_0002
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

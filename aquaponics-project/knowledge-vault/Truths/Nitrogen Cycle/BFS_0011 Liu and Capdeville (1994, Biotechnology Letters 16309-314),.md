@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Nitrogen Cycle"
 type: "threshold"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "liu_capdeville_1994_biotechlett"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/biofilter_startup_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - concept/nitrification
   - concept/ammonia-toxicity
@@ -23,8 +23,6 @@ tags:
 # BFS_0011
 
 > Liu and Capdeville (1994, Biotechnology Letters 16:309-314), nitrifying biofilm reactor: above a free ammonia level of 0.1 mg N/L 'the oxidative activity of Nitrobacter was significantly inhibited', so nitrite built up for a time; when free ammonia fell back below 0.1 mg N/L the population recovered quickly and nitrite was fully oxidised.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 051 A11: accept BFS_0011
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

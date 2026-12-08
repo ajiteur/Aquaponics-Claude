@@ -54,7 +54,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CROP_0005 UVI authors observed that a higher basil planting density than 8|CROP_0005 UVI authors observed that a higher basil planting density than 8]] (accepted, approved)
 - [[Truths/Plants and Light/CROP_0006 At UVI, batch basil production was not sustainable with the system's|CROP_0006 At UVI, batch basil production was not sustainable with the system's]] (accepted, approved)
 - [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of|CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of]] (accepted, approved)
-- [[Truths/Plants and Light/DIS_0011 Cornell (McGrath, updated February 2021), managing basil downy mildew|DIS_0011 Cornell (McGrath, updated February 2021), managing basil downy mildew]] (provisional)
+- [[Truths/Plants and Light/DIS_0011 Cornell (McGrath, updated February 2021), managing basil downy mildew|DIS_0011 Cornell (McGrath, updated February 2021), managing basil downy mildew]] (accepted, approved)
 - [[Truths/Plants and Light/DIS_0012 University of Maryland Extension (Brust, updated 22 October 2024),|DIS_0012 University of Maryland Extension (Brust, updated 22 October 2024),]] (provisional)
 - [[Truths/Plants and Light/NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the|NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the]] (provisional)
 - [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (accepted, approved)

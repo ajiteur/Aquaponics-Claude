@@ -4,17 +4,17 @@ domain: "water_quality"
 topic: "Nitrogen Cycle"
 type: "design_reference"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "srac_4502_delong_losordo_2012"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/biofilter_startup_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - water_quality
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - concept/nitrification
   - concept/base-dosing
@@ -23,8 +23,6 @@ tags:
 # BFS_0002
 
 > SRAC 4502 (DeLong and Losordo 2012), fishless start: 'Add sufficient ammonium hydroxide to raise the total ammonia level to between 3 and 5 mg/L'; 60 ml of 10 % household ammonia raises 3,785 L by about 1.6 mg/L; 'Increase system alkalinity to about 150 mg/L initially', with better Nitrobacter establishment 'at a higher alkalinity of about 200 to 250 mg/L'; pH 'A range of 6.8 to 7.2 is best'; temperature no more than 2 to 3 C above the culture temperature; worked example at 28 C. Losordo and DeLong (2015): 'The most effective way to introduce bacteria is to move media from an acclimated system'; ammonia rises then falls, and 'After a lag period, nitrite concentration begins to increase and then declines'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 051 A2: accept BFS_0002
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

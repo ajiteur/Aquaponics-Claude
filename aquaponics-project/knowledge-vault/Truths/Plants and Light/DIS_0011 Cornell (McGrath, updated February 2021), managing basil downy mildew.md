@@ -4,17 +4,17 @@ domain: "plants"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "cornell_mcgrath_basil_dm_greenhouse"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/disease_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - plants
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/plant-pests-diseases
   - species/basil
@@ -23,8 +23,6 @@ tags:
 # DIS_0011
 
 > Cornell (McGrath, updated February 2021), managing basil downy mildew in the greenhouse: 'Yellow leaf tissue in bands delimited by large veins is distinctive for downy mildew', and growers should 'examine the underside of leaves for the pathogen's spores'; environmental controls are fans that 'keep leaves moving to prevent water deposition', 'dehumidification of air and heat to keep relative humidity in the plant canopy below 85%', and 'lighting at night to prevent spore production'; resistant varieties include 'Rutgers Devotion DMR, Rutgers Obsession DMR, Rutgers Passion DMR, and Rutgers Thunderstruck DMR', and 'Amazel and Prospera are other new highly-suppressive resistant varieties.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 053 A11: accept DIS_0011
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

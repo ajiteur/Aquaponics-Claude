@@ -4,17 +4,17 @@ domain: "fish"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "srac_4700_saprolegnia"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/disease_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - fish
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-diseases
 ---
@@ -22,8 +22,6 @@ tags:
 # DIS_0006
 
 > SRAC 4700 (Durborow, Wise and Terhune, 2003), saprolegniasis (winter fungus) of channel catfish: sign is 'brownish patches of cottony fungal growth on the skin'; it usually occurs when 'water temperatures are below 15 oC (59 oF)', with more risk after 'sudden decreases in temperature'; predisposing factors are 'Physical injuries caused by seining, handling or crowding' and 'Any condition that causes a loss of mucus'; 'Optimizing water quality and reducing stress' lessens it.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 053 A6: accept DIS_0006
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

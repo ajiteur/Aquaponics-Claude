@@ -4,17 +4,17 @@ domain: "fish"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "srac_478_mas"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/disease_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - fish
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-diseases
 ---
@@ -22,8 +22,6 @@ tags:
 # DIS_0003
 
 > SRAC 478 (Hanson, Hemstreet and Hawke, revised April 2019), Motile Aeromonas Septicemia: signs are 'deep ulcers, scale loss, fin erosion, or abscesses', and fish with septicemia 'often have hemorrhages' on skin, eyes and fins with a swollen abdomen; predisposing factors are 'temperature stress, stressful water quality conditions, poor nutritional factors, injury', and disease typically follows 'a handling event, temperature shock, water quality stressor, spawning, or aggression'; 'Preventing MAS requires optimizing aquaculture management to minimize stress and injury'; remove dead fish, handle fish in cool periods, use 1 to 5 g/L salt in hauling tanks; antibiotics only by veterinary feed directive; no commercial MAS vaccine is available.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -47,7 +45,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 053 A3: accept DIS_0003
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

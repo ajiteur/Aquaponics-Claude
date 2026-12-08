@@ -108,7 +108,7 @@ class TimelineTests(unittest.TestCase):
         self.assertTrue(short)
 
     def test_own_nursery_starts_before_build_done(self):
-        r = ct.build(self.sc, FEED, "basil", temp_c=28, fish_supply="own_nursery")
+        r = ct.build(self.sc, FEED, "basil", temp_c=28, fish_supply="own_nursery_from_fry_separate")
         self.assertLess(r["milestones"]["fingerlings_start"], 0)
         self.assertEqual(r["milestones"]["first_fish_stocked"], self.base["milestones"]["first_fish_stocked"])
 
@@ -119,6 +119,32 @@ class TimelineTests(unittest.TestCase):
     def test_gaps_are_reported(self):
         self.assertTrue(any("build time" in g for g in self.base["gaps"]))
         self.assertTrue(any("purchase lead time" in g for g in self.base["gaps"]))
+
+    def test_nursery_in_unit_waits_for_the_biofilter(self):
+        r = ct.build(self.sc, FEED, "basil", temp_c=28, fish_supply="own_nursery_from_fry_in_unit")
+        self.assertEqual(r["milestones"]["first_fish_stocked"], self.base["milestones"]["first_fish_stocked"] + 84)
+
+    def test_bigger_fish_bought_shorten_the_fish_cycle(self):
+        r = ct.build(self.sc, FEED, "basil", temp_c=28, fish_supply="buy_stocker_100g")
+        self.assertLess(r["fish"]["cycle_days"], self.base["fish"]["cycle_days"])
+        self.assertLess(r["milestones"]["full_rhythm"], self.base["milestones"]["full_rhythm"])
+
+    def test_plugs_matter_only_when_the_nursery_is_on_the_path(self):
+        fi = {"id": "fish_in_stagger", "kind": "fish_in_stagger"}
+        kw = dict(temp_c=28, start_method=fi, plant_pace="weekly")
+        seeds = ct.build(self.sc, FEED, "basil", plant_supply="seeds_nursery_after_build", **kw)
+        plugs = ct.build(self.sc, FEED, "basil", plant_supply="buy_plugs", **kw)
+        self.assertLess(plugs["milestones"]["first_plant_harvest"], seeds["milestones"]["first_plant_harvest"])
+        base_plugs = ct.build(self.sc, FEED, "basil", temp_c=28, plant_supply="buy_plugs")
+        self.assertEqual(base_plugs["milestones"]["full_rhythm"], self.base["milestones"]["full_rhythm"])
+
+    def test_every_supply_option_runs_and_unknowns_are_gaps(self):
+        model = ct.load_model()
+        for fid in model["supply_options"]["fish"]:
+            r = ct.build(self.sc, FEED, "basil", temp_c=28, fish_supply=fid)
+            self.assertGreater(r["milestones"]["full_rhythm"], 0)
+        r = ct.build(self.sc, FEED, "basil", temp_c=28, plant_supply="buy_plugs")
+        self.assertTrue(any("availability is a gap" in g for g in r["gaps"]))
 
 
 class RunFileAndCanonTests(unittest.TestCase):
@@ -134,7 +160,7 @@ class RunFileAndCanonTests(unittest.TestCase):
 
     def test_truths_are_candidates_with_reliability(self):
         facts = json.loads(FACTS.read_text(encoding="utf-8"))["facts"]
-        self.assertEqual([f["fact_id"] for f in facts], [f"CYT_{i:04d}" for i in range(1, 7)])
+        self.assertEqual([f["fact_id"] for f in facts], [f"CYT_{i:04d}" for i in range(1, 10)])
         for f in facts:
             self.assertEqual(f["status"], "provisional")
             self.assertIn(f["source_metadata"]["source_tier"], ("tier_1", "tier_2", "tier_3"))

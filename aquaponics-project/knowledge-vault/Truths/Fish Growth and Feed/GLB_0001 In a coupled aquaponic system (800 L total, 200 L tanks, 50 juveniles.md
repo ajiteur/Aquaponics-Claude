@@ -4,17 +4,17 @@ domain: "fish"
 topic: "Fish Growth and Feed"
 type: "growth_trial"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "oladimeji_2020_fsn"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/global_leads_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - fish
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/feed-conversion
   - concept/fish-survival
@@ -23,8 +23,6 @@ tags:
 # GLB_0001
 
 > In a coupled aquaponic system (800 L total, 200 L tanks, 50 juveniles per tank, 4 tanks, periwinkle-shell grow bed, 5% make-up water per day) at 27.83 °C in Abuja, Nigeria, Clarias gariepinus grew from 9.99 g to 685.25 g in 16 weeks with FCR 1.09 and 94.25% survival, fed a 45% crude-protein diet at 5% body weight; mean DO was 5.23 ppm.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -44,7 +42,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 055 A1: accept GLB_0001
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Costs and Economics"
 type: "parameter"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "uky_ccd_hydroponic_lettuce_2024"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/labour_task_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-08"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/labour
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # LAB_0007
 
 > University of Kentucky Center for Crop Diversification, Hydroponic Lettuce (2024): 'Labor needs per 3,000-square foot greenhouse with eight turns (harvests) may average about 1,500 hours per year', 'or slightly more than 180 hours per turn'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-08.
+- Scope: Approval Batch 052 A7: accept LAB_0007
+- Record: Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)
 
 ## Contributes to
 
