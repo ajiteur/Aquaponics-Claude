@@ -4,6 +4,28 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-08: Full cycle from build done to full rhythm (scenario estimate, not validated)
+
+Tags: #topic/system-basics #topic/nitrogen-cycle #species/tilapia #species/basil #species/lettuce #species/coriander
+
+New candidate model `src/cycle_timeline.py` ([[Project/Approvals/Approval Batch 054|Approval Batch 054]]). Answer note: [[Learnings/Full Cycle Timeline|Full Cycle Timeline]]. Starter unit (4,700 L in 4 staggered tanks of 47 tilapia, feeding plan, 10.9 m² raft in weekly groups). Day 0 = build done.
+
+| Case (basil) | First fish in | First plant harvest | First fish harvest | Full rhythm |
+|---|---:|---:|---:|---:|
+| Fishless, 28 °C | 32 | 99 | 188 | 204 |
+| Seeded, 28 °C | 16 | 83 | 172 | 188 |
+| One tank on day 1, 28 °C | 3 | 70 | 159 | 175 |
+| Slow bacteria, 28 °C | 46 | 113 | 202 | 218 |
+| Fishless, 22 °C | 58 | 130 | 232 | 232 |
+
+- **Fill and cycling are always on the critical path;** the plant groups that wait for feed set the full-rhythm day for basil and lettuce (16 days after the first fish harvest).
+- **Planting the whole bed weekly from the first fish starves the plants:** 8-25 g feed per m² a day for about 2 months, against the 60-100 band. Following the feed keeps 65 or more.
+- **One fish tank feeds about one plant group** in the starter unit.
+- **An own 84-day fish nursery must start about 52 days before the build is done.**
+- Two commercial farms report about 7 months to the first fish (CYT_0001, CYT_0002); the model gives 156 days from stocking at 28 °C.
+
+**Model limits:** no fish deaths; plant growth does not respond to low nitrogen; build time and fingerling lead time are gaps; tilapia only.
+
 ## 2026-12-07: Biofilter start-up weeks in a new unit (scenario estimate, not validated)
 
 Tags: #topic/nitrogen-cycle #species/tilapia

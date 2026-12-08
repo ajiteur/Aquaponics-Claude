@@ -8,7 +8,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Nitrogen Cycle/Nitrogen Cycle|Nitrogen Cycle]]
 
 - [[Concepts/Ammonia Toxicity (NH3 and TAN)|Ammonia Toxicity (NH3 and TAN)]] (22 truths)
-- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (33 truths)
+- [[Concepts/Nitrification Rate and Biofilter Sizing|Nitrification Rate and Biofilter Sizing]] (37 truths)
 - [[Concepts/Nitrate Removal|Nitrate Removal]] (4 truths)
 - [[Concepts/Nitrite and Nitrate Limits|Nitrite and Nitrate Limits]] (10 truths)
 - [[Concepts/Plant Nitrogen Uptake|Plant Nitrogen Uptake]] (13 truths)
@@ -35,8 +35,8 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (44 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (19 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (25 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (19 truths)
-- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (18 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (20 truths)
+- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (19 truths)
 - [[Concepts/Farm Routines and Records|Farm Routines and Records]] (17 truths)
 - [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (14 truths)
 
@@ -45,7 +45,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (11 truths)
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (11 truths)
 - [[Concepts/Planting Density|Planting Density]] (16 truths)
-- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (22 truths)
+- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (25 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (4 truths)
@@ -60,14 +60,14 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
-- [[Concepts/Labour|Labour]] (5 truths)
+- [[Concepts/Labour|Labour]] (6 truths)
 - [[Concepts/Market Prices|Market Prices]] (34 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (8 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (6 truths)
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
-- [[Concepts/System Sizing Ratios|System Sizing Ratios]] (8 truths)
+- [[Concepts/System Sizing Ratios|System Sizing Ratios]] (11 truths)
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]] (16 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
 - [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (26 truths)

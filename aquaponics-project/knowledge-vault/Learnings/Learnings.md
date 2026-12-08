@@ -20,6 +20,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Planting Schedule|Planting Schedule]]: grow-bed area, planting groups, sowing dates and nursery size matched to staggered fish tanks; five more nursery problems
 - [[Learnings/Raft Beds|Raft Beds]]: raft bed size, what the plants grow on, how the raft carries the weight, and how and when to clean rafts and troughs; seven raft bed problems
 - [[Learnings/Biofilter Start-up|Biofilter Start-up]]: the first weeks of a new unit before the biofilter is ready: cycling time, nitrite peak, fish on day 1, start methods and countermeasures
+- [[Learnings/Full Cycle Timeline|Full Cycle Timeline]]: the whole cycle from a built, empty unit to steady fish and plant harvests, with step order, critical path and start-up countermeasures
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
 - [[Learnings/Farm Viability Inputs|Farm Viability Inputs]]: inputs for the shelved go/no-go, kept for history
 

@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: Build the full aquaponics cycle timeline with sequencing
+
+- **Show the whole cycle in one view, from an empty unit to steady harvests.** Asked by Ajit (project chat, 2026-12-08): "Do we have a lifecycle of plants and fishes or how the entire aquaponics cycle goes?"; he chose option 1 and added "make sure there is sequencing also done".
+- **Plan B approved by Ajit** (decision card, 2026-12-08): the timeline with step order and critical path, plus research on build and set-up times, one PR on the PR #145 head (biofilter start-up), because PRs #142 and #145 are not merged yet. The game days wait for a later PR.
+- **The Asia and Africa sources scan is a separate thread.** Model choices wait in [[Project/Approvals/Approval Batch 054|Approval Batch 054]].
+
 ## 2026-12-07: Model the biofilter start-up weeks
 
 - **Model what happens before the biofilter is ready.** Asked by Ajit (project chat, 2026-12-06, "All 4 questions are worth starting"), question 15 of the [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]].

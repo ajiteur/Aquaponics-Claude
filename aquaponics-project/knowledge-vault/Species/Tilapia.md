@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (137)
+## Truths (140)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -169,6 +169,9 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
+- [[Truths/System Basics/CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a|CYT_0001 Traders Hill Farms (northern Florida, commercial raft aquaponics in a]] (provisional)
+- [[Truths/System Basics/CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,|CYT_0002 Lily Pad Farm (San Marcos, Texas; three greenhouses 100 ft x 30 ft,]] (provisional)
+- [[Truths/System Basics/CYT_0006 FAO TP 589 section 5 (system cycling and starting a biofilter colony,|CYT_0006 FAO TP 589 section 5 (system cycling and starting a biofilter colony,]] (provisional)
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
 - [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
