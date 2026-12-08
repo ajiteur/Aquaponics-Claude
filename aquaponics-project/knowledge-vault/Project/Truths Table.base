@@ -1,0 +1,31 @@
+filters:
+  and:
+    - file.hasTag("truth")
+properties:
+  source_id:
+    displayName: Source (Zotero key)
+views:
+  - type: table
+    name: All truths
+    groupBy:
+      property: note.status
+      direction: ASC
+    order:
+      - file.name
+      - topic
+      - status
+      - confidence
+      - source_tier
+      - source_gate
+      - source_id
+  - type: table
+    name: Candidates
+    filters:
+      and:
+        - 'status != "accepted"'
+    order:
+      - file.name
+      - topic
+      - confidence
+      - source_tier
+      - source_id

@@ -8,6 +8,7 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Project/Lessons for Agents|Lessons for Agents]]: process mistakes and their fixes. Every thread reads it first.
 - [[Project/Prompt Template|Prompt Template]]: the form for research prompts and thread briefs, with a worked example
 - [[Project/Glados Question Persona|Glados Question Persona]]: Glados, a prompt that asks new questions in Ajit's style and judges them; runs in [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]] and [[Project/Glados Review 2026-12-07 Tool Triggers|Glados Review 2026-12-07 Tool Triggers]]
+- [[Project/Zotero|Zotero]]: the Zotero copy of all repo sources, how to import new sources, and the Obsidian citation link; [[Project/Truths Table.base|Truths Table]] lists every truth by status, tier and source
 - [[Project/Tool Triggers|Tool Triggers]]: when to review a new tool or platform (Zotero, a database, farm records software and more); checked at each save point
 - [[Project/Vault Structure Decisions|Vault Structure Decisions]]: why the vault is structured this way, what was rejected, and what to change when. Read before changing the structure.
 - [[Inbox/Inbox|Inbox]]: drop anything here and Claude will sort it
