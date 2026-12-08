@@ -92,6 +92,33 @@ Starter unit, basil, 28 °C. Days saved = 204 (base full-rhythm day) minus the o
 - **A fry nursery is free of lead time only when it is a separate system** started before the build is done. Inside the new unit, it waits for the biofilter and costs 84 days.
 - **Steps that do not move the critical path do not save time:** plugs, an early nursery, a shorter fill.
 
+### Where the lead-time data comes from
+
+Every input value of the options, with its source for cross-referencing. The truth ids are the notes under [[Truths/Truths|Truths]] (search the id in Obsidian). Tier and confidence are as recorded in canon on 2026-12-08. The days saved and crops in year 1 in the table above are **model outputs**, not source values: they come from `src/cycle_timeline.py` with these inputs.
+
+| Input value | Used for | Source | Truth | Tier | Confidence | Cross-check |
+|---|---|---|---|---|---|---|
+| 50 g fingerlings, 6-8 months to 500 g at 25 °C | base fish size | FAO TP 589 (Somerville et al. 2014) | FST_0005 | 1 | medium | corroborated |
+| 79 g stocking size (79 to 814 g in 24 weeks) | buy 79 g juveniles | UVI, Rakocy et al. 2004, ISTA 6 Table 1 | FISH_0006 | 2 | high | corroborated |
+| Stocker size 100-150 g | buy 100 or 150 g fish | USDA-ARS, Green et al., WAS abstract | CYT_0008 | 2 | medium | corroborated (FAO size bands) |
+| Fry nursery 1 to 50 g in 84 days | own fry nursery | UVI Aquaculture Nursery System web page | FST_0006 | 2 | medium | single source |
+| Nursery deaths about 10 times grow-out (0.20-0.34 % a day) | fry nursery risk | Suryadi et al. 2019 (one small trial) | FMORT_0004 | 3 | low | see fish deaths model |
+| Seeded filter ready in 10.7 days against 22.2 | seeded biofilter | Carmignani and Bennett 1977, Aquaculture 11 | BFS_0005 | 1 | medium | corroborated |
+| 10 % media from another RAS; bottled product slow | seeded biofilter, bottled bacteria | Bischoff et al. 2015, Global Aquaculture Advocate | BFS_0012 | 2 | medium | corroborated |
+| Borrowed media can carry pathogens; grow your own seed media | seeded biofilter risk | SRAC Biosecurity Part 2 (via The Fish Site, 2013) | CYT_0007 | 1 (reproduction) | medium | single source |
+| Bottled bacteria help / do not help | bottled bacteria | Kuhn and Drahos 2011; Scagnelli et al. 2023 | BFS_0013, BFS_0014 | 2, 3 | low | conflicting |
+| Bacteria work at 17-34 °C; cycling 3-6 weeks | warm cycling water, cycling time | FAO TP 589 via AquaponicsDIYer | BFS_0001 | 3 (Tier 1 via reproduction) | medium | corroborated |
+| About 9 % faster per °C (Arrhenius 0.085-0.1) | warm cycling water | Van Hulle et al. 2007, J Chem Technol Biotechnol | BFS_0007 | 1 | medium | single source |
+| Fish-in at about 1 kg/m³, fed lightly | fish-in start | FAO TP 589 via AquaponicsDIYer | BFS_0010 | 3 (Tier 1 via reproduction) | medium | corroborated |
+| Fill and let chlorine go at least 2 days, start after 2-3 days | fill and test | FAO TP 589 | PRB_0004 | 1 | medium | corroborated |
+| Plant when nitrate is detected; chelated iron 1-2 mg/L for 3 months | plant the whole bed | FAO TP 589 section 8 via FarmHub | CYT_0009 | 1 (reproduction) | medium | corroborated |
+| Nursery for 50 % of transplants; transplant at 2 weeks | seeds, nursery | Alabama Extension ANR-2954 | NUR_0002 | 2 | medium | corroborated |
+| 10-seed germination test per seed lot | seeds | University of Illinois Extension 2021 | NPRB_0004 | 2 | medium | corroborated |
+| Sow-to-transplant days per crop | seeds | crop catalogue `data/catalog/species_sizing_v0.json` | see catalogue entry | per entry | per entry | per entry |
+| Fish cycle and stagger days | all fish options | fish growth model and feeding plan (approved models) | model | | | |
+| Cycling days per start method | all start options | biofilter start-up model (Batch 051) | model | | | |
+| Prices, availability, purchase lead times | all options | none yet | gap | | | ask suppliers per market |
+
 ## 6. Countermeasures
 
 | Problem | Short term (days) | Medium term (weeks) | Long term (months) |
