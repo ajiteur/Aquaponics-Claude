@@ -50,7 +50,7 @@ def summary_lines(result: dict) -> list[str]:
         cyc = r["biofilter"]["ready_day_of_cycling"]
         lines.append(f"  {r['case']:<21} {r['inputs']['crop']:<10} {cyc:>6}  {m['first_fish_stocked']:>8}  "
                      f"{m['all_tanks_stocked']:>9}  {m['first_plant_harvest']:>9}  {m['all_groups_planted']:>10}  "
-                     f"{m['first_fish_harvest']:>8}  {str(m['feed_reaches_full_unit_mean']):>7}  {m['full_rhythm']:>6}")
+                     f"{m['first_fish_harvest']:>8}  {str(m['feed_reaches_full_unit_mean']):>7}  {m['full_rhythm']:>6}  {m['plant_bed_crops_year_1']:>6}")
     base = result["cases"][0]
     lines += ["", "  Critical path (" + base["case"] + ", " + base["inputs"]["crop"] + "): "
               + " -> ".join(base["sequencing"]["critical_path"]), "  Gaps:"]

@@ -400,6 +400,197 @@
    },
    "added_date_local": "2026-12-08",
    "approval_batch": "batch_054"
+  },
+  {
+   "fact_id": "CYT_0007",
+   "statement": "SRAC, 'Biosecurity in Aquaculture, Part 2: Recirculating Aquaculture Systems' (republished by The Fish Site, 30 September 2013): 'Media from another system or hardy fish of a different species and group can introduce disease-causing organisms'; pathogens 'can also survive within the biofilm (the \"slime layer\" on the media)'. As a clean seed, set up a small container with biomedia fed plain household ammonia (about 3 ppm, no additives) well before start-up, or use a commercial biofilter bacteria product from a reputable source; sample 'starter' fish for pathogens before stocking.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "recirculating aquaculture",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "RAS"
+   },
+   "source_metadata": {
+    "source_id": "srac_biosecurity_ras_part2",
+    "source_type": "extension_fact_sheet_reproduction",
+    "source_tier": "tier_1",
+    "citation": "Southern Regional Aquaculture Center. Biosecurity in Aquaculture, Part 2: Recirculating Aquaculture Systems. Republished at https://thefishsite.com/articles/biosecurity-in-aquaculture-part-2-recirculating-aquaculture-systems (30 September 2013)."
+   },
+   "review_metadata": {
+    "reviewed_from": "cycle timeline thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Full cycle timeline and build time.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "SRAC fact sheet (Tier 1) read through a trade-site reproduction; the SRAC authors are not named on the page.",
+    "confidence_reason": "The seeding benefit itself is corroborated (BFS_0005, BFS_0012); the disease warning is one fact sheet. Bischoff et al. found bottled bacteria slow (BFS_0012), so the 'reputable product' route is uncertain.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "srac_biosecurity_ras_part2"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics",
+     "nitrogen-cycle"
+    ],
+    "concepts": [
+     "nitrification",
+     "fish-survival"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (cycle timeline thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "read through a reproduction"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_054"
+  },
+  {
+   "fact_id": "CYT_0008",
+   "statement": "USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer; World Aquaculture Society meeting abstract, year not shown): tilapia fingerlings are 'often grown to stocker size (ca. 100-150 g/fish)' before the population is thinned for grow-out to market size; in a 78-day outdoor biofloc trial, 12.9 g hybrid tilapia stocked at 100-300 fish/m2 reached a mean of 155.2 to 81.4 g as density rose, with 94.5 % survival and 20.1-30.5 kg/m3.",
+   "domain": "operations",
+   "type": "range",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "outdoor biofloc tanks",
+    "phase": "nursery to stocker"
+   },
+   "qualifiers": {
+    "system_type": "biofloc",
+    "species": "tilapia (hybrid)",
+    "life_stage": "fingerling to stocker"
+   },
+   "source_metadata": {
+    "source_id": "usda_ars_green_stocker_tilapia_biofloc",
+    "source_type": "conference_abstract",
+    "source_tier": "tier_2",
+    "citation": "Green B, Rawles S, McEntire M, Ray C, Lange M, Farmer B. Production of stocker-size hybrid tilapia in an outdoor biofloc production system. World Aquaculture Society meeting abstract. https://www.was.org/meetings/ShowAbstract.aspx?Id=75805"
+   },
+   "review_metadata": {
+    "reviewed_from": "cycle timeline thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Full cycle timeline and build time.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Government research centre; conference abstract, not peer-reviewed in full.",
+    "confidence_reason": "Stocker size sits between the FAO fingerling band 30-100 g (fish stage model) and the 250 g grower band; UVI stocked 79 g (FISH_0006). Prices and availability of stockers are not given.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "usda_ars_green_stocker_tilapia_biofloc",
+      "fao_tp589_somerville_2014"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "fish-life-stages",
+     "fish-production-density"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (cycle timeline thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "biofloc stocker production, not aquaponics"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_054"
+  },
+  {
+   "fact_id": "CYT_0009",
+   "statement": "FAO TP 589 section 8 (management practices for plants, read through the FarmHub reproduction of the FAO text): 'Seedlings can be planted into the system as soon as nitrates are detected', or wait 3-4 weeks for nutrients to accrue; 'Some new aquaponic units experience iron deficiencies in the first 2-3 months of growing', and 'The recommendation is to add 1-2 mg/litre for the first 3 months of starting a unit' (chelated iron); stagger the planting so that nutrient levels do not drop before a single large harvest.",
+   "domain": "operations",
+   "type": "guidance",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "small-scale aquaponics",
+    "phase": "start-up"
+   },
+   "qualifiers": {
+    "system_type": "small-scale aquaponics"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp589_farmhub_reproduction",
+    "source_type": "official_technical_manual_reproduction",
+    "source_tier": "tier_1",
+    "citation": "Somerville C et al. (2014). FAO Fisheries and Aquaculture Technical Paper 589, section 8, as reproduced at https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/8-management-and-troubleshooting/management-practices-for-plants/"
+   },
+   "review_metadata": {
+    "reviewed_from": "cycle timeline thread (web reads 2026-12-08)",
+    "read_date_local": "2026-12-08",
+    "research_report": "data/sources/research_reports/markdown/Full cycle timeline and build time.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "FAO TP 589 is Tier 1, read through a reproduction (FAO host blocked from the container). Check in i4021e.pdf section 8.",
+    "confidence_reason": "Planting at first nitrate is earlier than the 'after the cycle' rule of section 5 (CYT_0006); both are FAO. Iron is the only supplement named for start-up; no nitrogen supplement is given.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "fao_tp589_farmhub_reproduction",
+      "okstate_nitrification_media_bed"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics",
+     "plants-light"
+    ],
+    "concepts": [
+     "seedling-nursery",
+     "ph-nutrient-availability"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (cycle timeline thread), 2026-12-08"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "read through a reproduction"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 054)"
+   },
+   "added_date_local": "2026-12-08",
+   "approval_batch": "batch_054"
   }
  ]
 }

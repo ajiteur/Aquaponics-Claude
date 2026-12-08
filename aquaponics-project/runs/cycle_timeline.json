@@ -1,18 +1,142 @@
 {
   "label": "Full-cycle timeline with sequencing: from a built, empty starter unit to steady fish and plant harvests, for several start methods, fish supplies, planting paces and water temperatures",
-  "_how_to_edit": "The unit is the farm game starter unit (Batch 041 C1, C3, C4): feeding plan, 4,700 L fish tank in 4 staggered tanks. Day 0 is the end of the build (the build time of a small unit is a gap). Water temperatures are inputs, not places: 28 C is the tilapia optimum both test markets hold; 22 C shows an unheated, cooler unit. Case options: temp_c, start_method ({id, kind, seeded}), rate_case (fast, mid, slow), fish_supply (purchase, own_nursery), plant_pace (follow_feed, weekly), first_transplant (with_first_fish, during_cycling), fill_case (low, high). Rules: data/knowledge/models/cycle_timeline_models.json.",
+  "_how_to_edit": "The unit is the farm game starter unit (Batch 041 C1, C3, C4): feeding plan, 4,700 L fish tank in 4 staggered tanks. Day 0 is the end of the build (the build time of a small unit is a gap). Water temperatures are inputs, not places: 28 C is the tilapia optimum both test markets hold; 22 C shows an unheated, cooler unit. Case options: temp_c, start_method ({id, kind, seeded}), rate_case (fast, mid, slow), fish_supply and plant_supply (option ids in supply_options of the model file), plant_pace (follow_feed, weekly), first_transplant (with_first_fish, during_cycling), fill_case (low, high), stock_g (fingerling size, g), cycling_temp_c (water temperature during cycling only). Lead-time levers are the cases after cool_22c (Batch 054 B2). Rules: data/knowledge/models/cycle_timeline_models.json.",
   "cycle_timeline": {
     "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json",
-    "unit": {"fish_tank_volume_l": 4700, "fish_tanks": 4, "feeding": {"source": "feeding_schedule"}},
-    "crops": ["basil", "lettuce", "coriander"],
+    "unit": {
+      "fish_tank_volume_l": 4700,
+      "fish_tanks": 4,
+      "feeding": {
+        "source": "feeding_schedule"
+      }
+    },
+    "crops": [
+      "basil",
+      "lettuce",
+      "coriander"
+    ],
     "cases": [
-      {"id": "base_fishless_28c", "temp_c": 28},
-      {"id": "own_fish_nursery", "temp_c": 28, "fish_supply": "own_nursery"},
-      {"id": "plant_weekly", "temp_c": 28, "plant_pace": "weekly", "_note": "All planting groups go in weekly from the first fish: the beds then wait for nitrogen."},
-      {"id": "seeded_start", "temp_c": 28, "start_method": {"id": "seeded", "kind": "fishless", "seeded": true}},
-      {"id": "fish_in_stagger", "temp_c": 28, "start_method": {"id": "fish_in_stagger", "kind": "fish_in_stagger"}},
-      {"id": "slow_bacteria", "temp_c": 28, "rate_case": "slow"},
-      {"id": "cool_22c", "temp_c": 22}
+      {
+        "id": "base_fishless_28c",
+        "temp_c": 28
+      },
+      {
+        "id": "own_fish_nursery",
+        "temp_c": 28,
+        "fish_supply": "own_nursery_from_fry_separate"
+      },
+      {
+        "id": "own_fish_nursery_in_unit",
+        "temp_c": 28,
+        "fish_supply": "own_nursery_from_fry_in_unit",
+        "_note": "The fry nursery is a tank of the new unit, so it starts when the biofilter is ready."
+      },
+      {
+        "id": "plant_weekly",
+        "temp_c": 28,
+        "plant_pace": "weekly",
+        "_note": "All planting groups go in weekly from the first fish: the beds then wait for nitrogen."
+      },
+      {
+        "id": "seeded_start",
+        "temp_c": 28,
+        "start_method": {
+          "id": "seeded",
+          "kind": "fishless",
+          "seeded": true
+        }
+      },
+      {
+        "id": "fish_in_stagger",
+        "temp_c": 28,
+        "start_method": {
+          "id": "fish_in_stagger",
+          "kind": "fish_in_stagger"
+        }
+      },
+      {
+        "id": "slow_bacteria",
+        "temp_c": 28,
+        "rate_case": "slow"
+      },
+      {
+        "id": "cool_22c",
+        "temp_c": 22
+      },
+      {
+        "id": "lever_fill_2_days",
+        "temp_c": 28,
+        "fill_case": "low",
+        "_note": "FAO minimum of 2 days to let chlorine go (PRB_0004)."
+      },
+      {
+        "id": "lever_cycling_30c",
+        "temp_c": 28,
+        "cycling_temp_c": 30,
+        "_note": "Heat the water to 30 C during fishless cycling only; inside the 17-34 C bacteria range (BFS_0001). Heating cost not counted."
+      },
+      {
+        "id": "lever_stock_79g",
+        "temp_c": 28,
+        "_note": "UVI grow-out stocking size (fish stage model, FISH_0006).",
+        "fish_supply": "buy_juvenile_79g"
+      },
+      {
+        "id": "lever_stock_100g",
+        "temp_c": 28,
+        "_note": "Low end of stocker size, 100-150 g (CYT_0008).",
+        "fish_supply": "buy_stocker_100g"
+      },
+      {
+        "id": "lever_stock_150g",
+        "temp_c": 28,
+        "_note": "High end of stocker size (CYT_0008).",
+        "fish_supply": "buy_stocker_150g"
+      },
+      {
+        "id": "lever_seeded_and_100g",
+        "temp_c": 28,
+        "start_method": {
+          "id": "seeded",
+          "kind": "fishless",
+          "seeded": true
+        },
+        "_note": "Two levers together: seeded biofilter and 100 g stockers.",
+        "fish_supply": "buy_stocker_100g"
+      },
+      {
+        "id": "plants_seeds_after_build",
+        "temp_c": 28,
+        "plant_supply": "seeds_nursery_after_build",
+        "_note": "The plant nursery is ready only when the build is done."
+      },
+      {
+        "id": "plants_buy_plugs",
+        "temp_c": 28,
+        "plant_supply": "buy_plugs"
+      },
+      {
+        "id": "fish_in_seeds_after_build",
+        "temp_c": 28,
+        "start_method": {
+          "id": "fish_in_stagger",
+          "kind": "fish_in_stagger"
+        },
+        "plant_supply": "seeds_nursery_after_build",
+        "_note": "Fish-in start with the whole bed planted weekly from day 3, so the nursery days are on the path.",
+        "plant_pace": "weekly"
+      },
+      {
+        "id": "fish_in_buy_plugs",
+        "temp_c": 28,
+        "start_method": {
+          "id": "fish_in_stagger",
+          "kind": "fish_in_stagger"
+        },
+        "plant_supply": "buy_plugs",
+        "plant_pace": "weekly",
+        "_note": "Fish-in start with the whole bed planted weekly from day 3, so the nursery days are on the path."
+      }
     ]
   }
 }

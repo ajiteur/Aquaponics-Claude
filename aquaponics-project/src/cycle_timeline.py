@@ -129,10 +129,15 @@ def feed_by_age(scenario: dict, feeding: dict, stock_g: float, market_g: float, 
 # --- timeline ----------------------------------------------------------------
 
 def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: float | None = None,
-          start_method: dict | None = None, rate_case: str = "mid", fish_supply: str = "purchase",
+          start_method: dict | None = None, rate_case: str = "mid", fish_supply: str = "buy_fingerling_50g",
+          plant_supply: str = "seeds_separate_nursery",
           first_transplant: str = "with_first_fish", plant_pace: str = "follow_feed", fill_case: str = "high",
-          horizon_days: int | None = None, model: dict | None = None) -> dict:
-    """Steps, order, critical path and a daily feed and planting timeline for one unit, crop and start method."""
+          horizon_days: int | None = None, stock_g: float | None = None, cycling_temp_c: float | None = None,
+          model: dict | None = None) -> dict:
+    """Steps, order, critical path and a daily feed and planting timeline for one unit, crop and start method.
+
+    stock_g: fingerling size at stocking (default: the fish stage model's smallest grow-out size). cycling_temp_c:
+    water temperature during cycling only (default: temp_c). Both are lead-time levers."""
     model = model or load_model()
     st = model["steps"]
     temp = float(temp_c if temp_c is not None else scenario["water_state"]["water_temperature_c"])
@@ -145,11 +150,24 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
     stagger = round(cycle / tanks)
     smodel = fish_stages.load_model()
     tilapia = smodel["species"]["tilapia"]
-    stock_g = tilapia["min_growout_stocking_g"]["low"]
+    fopt = model["supply_options"]["fish"][fish_supply]
+    popt = model["supply_options"]["plants"][plant_supply]
+    if stock_g is None and fopt["stock_g"] != tilapia["min_growout_stocking_g"]["low"]:
+        stock_g = fopt["stock_g"]
+    default_stock = tilapia["min_growout_stocking_g"]["low"]
     market_g = tilapia["market_size_g_by_channel"][nb.load_model()["defaults"]["market_channel"]]["low"]
+    if stock_g is not None and stock_g != default_stock:
+        cycle = nb.cycle_days(feeding, stock_g, market_g, lambda d: temp,
+                              scenario["water_state"]["dissolved_oxygen_mg_L"], fish_growth.load_model(),
+                              feeding_schedule.load_model())
+        stagger = round(cycle / tanks)
+        gaps.append(f"Fingerlings stocked at {stock_g:g} g: the fish cycle is {cycle} days; the grow-bed area still "
+                    f"uses the mean feed of {default_stock:g} g fingerlings.")
+    stock_g = stock_g or default_stock
 
     # biofilter
-    bf = biofilter_startup.run(copy.deepcopy(scenario), start_method, temp_c=temp, rate_case=rate_case,
+    bf_temp = float(cycling_temp_c) if cycling_temp_c is not None else temp
+    bf = biofilter_startup.run(copy.deepcopy(scenario), start_method, temp_c=bf_temp, rate_case=rate_case,
                                tanks=tanks, days=200)
     ready = bf["ready_day"]
     if ready is None:
@@ -161,18 +179,23 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
     interval = pmodel["planting_interval_days"]["value"]
     area = ps.area_by_ratio(fish["feed_g_day"]["mean"], crop, data)
     sched = ps.schedule(crop, area["mid_m2"], interval, model=pmodel, data=data)
-    sow_days = round(sched["nursery"]["lead_time_days"])
+    sow_days = round(sched["nursery"]["lead_time_days"]) if popt["nursery_days"] != 0 else 0
     crop_cycle = round(sched["cycle_days"])
     groups = sched["groups"]
     group_m2 = sched["group_area_m2"]
     ratio_low = area["ratio_band_g_m2_day"][0]
 
     fill = st["fill_and_test"]["days"][fill_case]
-    nursery_days = st["fish_supply"]["own_nursery_days"]["value"]
-    supply_days = nursery_days if fish_supply == "own_nursery" else st["fish_supply"]["purchase_lead_days"]["value"]
-    if supply_days is None:
-        gaps.append("Fingerling purchase lead time is a gap; counted as 0 days (order early).")
-        supply_days = 0
+    supply_days = fopt["own_nursery_days"] or fopt["purchase_lead_days"]
+    if not fopt["own_nursery_days"] and fopt["purchase_lead_days"] is None:
+        gaps.append(f"Fish purchase lead time ({fopt['label']}) is a gap; counted as 0 days (order early).")
+    supply_days = supply_days or 0
+    if popt["nursery_days"] == 0 and popt.get("purchase_lead_days") is None:
+        gaps.append(f"Plant purchase lead time ({popt['label']}) is a gap; counted as 0 days.")
+    for opt in (fopt, popt):
+        for field in ("extra_cost", "availability"):
+            if opt.get(field) is None:
+                gaps.append(f"{opt['label']}: {field.replace('_', ' ')} is a gap (market or supplier input).")
     lead = model["order_rules"]["first_transplant"]["during_cycling_lead_days"]["value"]
     if first_transplant == "during_cycling" and lead is None:
         gaps.append("First transplant during cycling: no sourced lead time; the with_first_fish rule is used.")
@@ -185,8 +208,12 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
     }
     first_stock_after = [["biofilter_cycling", 0]]
     for k in range(1, tanks + 1):
-        steps[f"fingerlings_{k}"] = {"label": f"Fingerlings for tank {k} ({fish_supply.replace('_', ' ')})",
-                                     "days": supply_days, "after": [], "lead": True}
+        if fopt["nursery_waits_for_unit"]:
+            steps[f"fingerlings_{k}"] = {"label": f"Fingerlings for tank {k} ({fopt['label']})",
+                                         "days": supply_days, "after": [["biofilter_cycling", 0]]}
+        else:
+            steps[f"fingerlings_{k}"] = {"label": f"Fingerlings for tank {k} ({fopt['label']})",
+                                         "days": supply_days, "after": [], "lead": True}
         after = first_stock_after if k == 1 else [[f"stock_tank_{k - 1}", stagger]]
         steps[f"stock_tank_{k}"] = {"label": f"Stock tank {k}", "days": 0,
                                     "after": after + [[f"fingerlings_{k}", 0]]}
@@ -230,7 +257,9 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
         transplant_days.append(d)
 
     for g, tday in enumerate(transplant_days, start=1):
-        steps[f"sow_group_{g}"] = {"label": f"Sow plant group {g}", "days": sow_days, "after": [], "lead": True}
+        steps[f"sow_group_{g}"] = ({"label": f"Sow plant group {g}", "days": sow_days, "after": []}
+                                   if popt["nursery_waits_for_unit"] else
+                                   {"label": f"Sow plant group {g}", "days": sow_days, "after": [], "lead": True})
         after = [[f"sow_group_{g}", 0]]
         if g == 1:
             after.append(["stock_tank_1", tday - first_tp])
@@ -244,9 +273,14 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
                                       [f"stock_tank_{tanks}", 0]]}
     cpm = critical_path(steps)
     s = cpm["steps"]
+    # a nursery that waits for the unit can push the transplants later than the feed rule asked for
+    transplant_days = [s[f"transplant_group_{g}"]["earliest_start"] for g in range(1, groups + 1)]
     full_day = s["full_rhythm"]["earliest_start"]
     mean_feed = fish["feed_g_day"]["mean"]
     feed_at_mean = next((d for d, f in enumerate(feed) if f >= mean_feed), None)
+
+    # whole-bed plant crops in the first 365 days from build done (group harvests / groups)
+    year1 = sum(len(range(t0 + crop_cycle, 365, slot)) for t0 in transplant_days) / groups
 
     # events
     events = [{"day": 0, "event": "build done: fill the unit"},
@@ -256,7 +290,7 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
         d0 = s[f"stock_tank_{k}"]["earliest_start"]
         if supply_days:
             events.append({"day": s[f"fingerlings_{k}"]["earliest_start"],
-                           "event": f"start fingerlings for tank {k} ({fish_supply.replace('_', ' ')})"})
+                           "event": f"start fingerlings for tank {k} ({fopt['label']})"})
         events.append({"day": d0, "event": f"stock tank {k}"})
         h = d0 + cycle
         while h <= full_day + stagger:
@@ -281,8 +315,9 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
     return {
         "estimate_status": "scenario_estimate", "label": LABEL,
         "inputs": {"crop": crop, "tanks": tanks, "water_temp_c": temp, "start_method": start_method["id"],
-                   "rate_case": rate_case, "fish_supply": fish_supply, "first_transplant": first_transplant,
-                   "plant_pace": plant_pace, "fill_days": fill, "fish_per_tank": per_tank},
+                   "rate_case": rate_case, "fish_supply": fish_supply, "plant_supply": plant_supply, "first_transplant": first_transplant,
+                   "plant_pace": plant_pace, "fill_days": fill, "fish_per_tank": per_tank,
+                   "cycling_temp_c": bf_temp},
         "fish": {"cycle_days": cycle, "stagger_days": stagger, "stock_g": stock_g, "market_g": market_g,
                  "mean_feed_g_day": mean_feed},
         "biofilter": {"ready_day_of_cycling": ready, "peak_nitrite_mg_n_l": bf["summary"]["peak_nitrite_mg_n_l"],
@@ -299,6 +334,8 @@ def build(scenario: dict, feeding: dict, crop: str, *, tanks: int = 4, temp_c: f
             "first_fish_harvest": s["first_fish_harvest"]["earliest_start"],
             "feed_reaches_full_unit_mean": feed_at_mean,
             "full_rhythm": full_day,
+            "plant_bed_crops_year_1": round(year1, 1),
+            "plant_bed_crops_per_year_full_rhythm": round(365.0 / slot, 1),
         },
         "sequencing": cpm,
         "events": events, "weekly": weekly, "gaps": gaps,

@@ -26,9 +26,23 @@ Research for the full-cycle timeline thread (2026-12-08, Approval Batch 054). Qu
 3. **Order: cycle first, then fish and plants together** (FAO, Oklahoma State, Stellenbosch). FAO allows plants a little earlier. Traders Hill starts its nursery during the build, so the seedlings are ready when the system is.
 4. **Commercial check:** both case studies report about 7 months from stocking (or from breaking ground) to the first fish harvest. The model gives 156 days from stocking at 28 °C for 50 g to 500 g.
 
+## Lead-time levers (second pass, 2026-12-08)
+
+Ajit asked for ways to cut the lead time and to keep every option tracked (fish size bought, seeds against plugs).
+
+| Source | Tier | Read by | What it gives |
+|---|---|---|---|
+| SRAC, Biosecurity in Aquaculture Part 2 (The Fish Site, 2013) | 1 (reproduction) | web-fetch | Borrowed media can carry pathogens; grow your own seed media with household ammonia, or use a reputable product (CYT_0007) |
+| Green et al., USDA-ARS, WAS abstract | 2 | web-fetch | Stocker size 100-150 g; 12.9 g to 81-155 g in 78 days (CYT_0008) |
+| FAO TP 589 section 8 via FarmHub | 1 (reproduction) | web-fetch | Plant when nitrate is detected; chelated iron 1-2 mg/L for 3 months (CYT_0009) |
+| Bischoff et al. 2015 (Global Aquaculture Advocate) | 2 | web-fetch | 10 % media replaced from another RAS; already canon as BFS_0012 |
+| Goddek and Vermeulen 2018 (PMC6405012) | 1 | web-fetch | Hydroponic nutrients added daily in a decoupled trial; no start-up advice, not used |
+
+No source gave prices or lead times for stockers, plugs or bottled bacteria. They stay gaps per market.
+
 ## Gaps
 
 - Build hours for a small unit (farm-visit question).
-- Fingerling purchase lead time (ask the hatchery).
+- Fingerling purchase lead time, and price and availability of each fish size and of plugs (ask suppliers per market).
 - How many days before the fish the first plants can go in.
 - FAO section 5 to be checked in `i4021e.pdf` on Ajit's computer.
