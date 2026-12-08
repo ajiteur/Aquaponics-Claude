@@ -4,17 +4,17 @@ domain: "biology"
 topic: "Fish Growth and Feed"
 type: "rule"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/fish_feeding_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - biology
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - concept/feed-conversion
@@ -23,8 +23,6 @@ tags:
 # FEED_0024
 
 > FAO TP 589 Box 3 'Simple steps for weighing fish': fill a 10 litre bucket with system water, weigh it (tare), 'Scoop 5 average size fish with a landing-net', weigh again, subtract the tare and divide by 5; 'Try to measure 10-20 percent of the fish (preferably no duplicates) for an accurate average'. 'As with all fish handling, weighing is easier in darkness to avoid stressing the fish.' FCR is 'Total feed / Total growth' over a period, with total growth as the average growth rate times the number of fish stocked (pp. 107-108). The monthly routine says 'Weigh a sample of fish and check thoroughly for any disease' (p. 136).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 C3: accept FEED_0024
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

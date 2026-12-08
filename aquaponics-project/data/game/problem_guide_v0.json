@@ -13,8 +13,17 @@
   "scope": "Approval Batch 041 B2: two nitrogen balance problem cards approved",
   "record": "Approval Batch 041, approved as recommended (project chat 2026-12-05 04:54 Europe/Amsterdam)"
  },
- "pending_049": {
-  "scope": "Seven raft bed cards (area raft_beds, station beds) are candidates for Approval Batch 049; not yet approved."
+ "approval_049": {
+  "approved_by": "Ajit",
+  "approved_date_local": "2026-12-07",
+  "scope": "Approval Batch 049 B2: seven raft bed cards (area raft_beds, station beds) approved as game and guide content",
+  "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+ },
+ "approval_050": {
+  "approved_by": "Ajit",
+  "approved_date_local": "2026-12-07",
+  "scope": "Approval Batch 050 B4: 'Power cut' row (minutes added, battery and oxygen cylinder fixes) approved as guide content",
+  "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
  },
  "_how_to_edit": "Game content, not canon. 'basis' names truth ids in data/knowledge/atomic_facts or a model file. 'action' (optional) is a game action the player can apply. 'game_rules' names problem cards in data/game/farm_game_v0.json that fire on the same issue.",
  "terms": {
@@ -458,7 +467,7 @@
    "station": "motors",
    "phase": "operation",
    "title": "Power cut",
-   "signs": "Pump and aerator stop; DO falls; fish can die within hours.",
+   "signs": "Pump and aerator stop; DO falls. A full warm tank (500 g fish, 20 kg/m3, 28 C) reaches 3.5 mg/L in about 35-70 min and 0.8 mg/L in about 55-110 min (power cut model, scenario estimate; after a meal the shorter time).",
    "causes": "Mains failure.",
    "countermeasures": [
     {
@@ -471,13 +480,16 @@
     },
     {
      "term": "medium",
-     "text": "Install a DC or battery backup for the air pump, and test the battery.",
-     "basis": "PRB_0001; PRB_0003; PRB_0007"
+     "text": "Install a battery and inverter for one small air pump (one 100 Ah LiFePO4 battery runs a 175 W air pump about 6 h), add a phone alarm, and test the battery.",
+     "basis": "PRB_0001; PRB_0003; PRB_0007; PWR_0001; PWR_0005; power_cut_models.json backup_air_supply",
+     "action": {
+      "backup_power": "battery"
+     }
     },
     {
      "term": "long",
-     "text": "Add a generator, alarms and a fast response plan.",
-     "basis": "PRB_0006; PRB_0007"
+     "text": "Add a generator with an automatic transfer switch, or an oxygen cylinder with a solenoid that opens when the air stops, and a fast response plan.",
+     "basis": "PRB_0006; PRB_0007; PWR_0001; PWR_0005"
     }
    ],
    "game_rules": [

@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (33)
+## Truths (34)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -58,6 +58,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/FMORT_0012 Common carp early fingerlings (about 0.8 g) had a critical thermal|FMORT_0012 Common carp early fingerlings (about 0.8 g) had a critical thermal]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as|FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C|FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C]] (provisional)
+- [[Truths/Oxygen and Water Quality/PWR_0004 EIFAC T54 (Svobodova et al. 1993) cyprinids 'can thrive in water|PWR_0004 EIFAC T54 (Svobodova et al. 1993) cyprinids 'can thrive in water]] (provisional)
 
 ## Related Notes
 

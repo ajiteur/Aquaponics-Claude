@@ -41,7 +41,13 @@
      "applies": "motor_control.aerator_mode. DO control switches on below 5.0 and off above 5.5 mg/L (motor_control_models.json). Off at night stops it from 20:00 to 06:00."},
     {"action_id": "pump_mode", "label": "Water pump", "station": "motors",
      "options": [{"value": "continuous", "label": "On 24 h"}, {"value": "off_at_night", "label": "Off at night"}],
-     "applies": "motor_control.pump_mode. With the pump off, the fish tank is not mixed with the rest of the water."}
+     "applies": "motor_control.pump_mode. With the pump off, the fish tank is not mixed with the rest of the water."},
+    {"action_id": "power_cut", "label": "Power cut tonight (test)", "station": "motors",
+     "options": [{"value": 0, "label": "None"}, {"value": 1, "label": "1 h"}, {"value": 2, "label": "2 h"}, {"value": 4, "label": "4 h"}, {"value": 8, "label": "8 h"}],
+     "applies": "motor_control.power_cut, tonight only, from the night start. Pump and aerator stop; each fish tank stands alone. The countdown shows the minutes to each DO flag in the fullest tank (src/power_cut.py, candidate, Batch 050). Cut length is a player choice; how often cuts happen is not modelled."},
+    {"action_id": "backup_power", "label": "Backup power", "station": "motors",
+     "options": [{"value": "none", "label": "None"}, {"value": "battery", "label": "Battery + inverter"}, {"value": "generator", "label": "Generator"}],
+     "applies": "Battery: one battery set runs the fewest air pumps that hold 3.5 mg/L (catalog parts for the site; it fails when the inverter is too small for the air pump). Generator: runs the full aerator for the whole cut (needs a person or an automatic switch to start; fuel not costed). Pump stays off on backup."}
   ],
   "priority": {
     "rule": "Problems show in this order: what is at risk first (fish survival, then water chemistry, then fish growth, then crop stress, then cost), then severity (high, warning, info). Each problem shows one recommended fix: its first countermeasure with an action that does not undo the fix of a problem above it. A fix that would undo one is held back and named.",
@@ -106,7 +112,8 @@
      "threshold_basis": "OWQ_0001 (SRAC 282): fish survive under 10 minutes at 0.8 mg/L; motor_control_models.json do_flags_mg_L",
      "countermeasures": [
        {"term": "short", "text": "Run the aerator 24 h now.", "action": {"aerator_mode": "continuous"}, "basis": "OWQ_0001; model mechanism: src/motor_control.py"},
-       {"term": "short", "text": "Skip feeding today: less feed uses less oxygen.", "action": {"feed": 0}, "basis": "OWQ_0009 feed-based oxygen budget"}
+       {"term": "short", "text": "Skip feeding today: less feed uses less oxygen.", "action": {"feed": 0}, "basis": "OWQ_0009 feed-based oxygen budget"},
+       {"term": "medium", "text": "Fit backup power for one air pump: a battery and inverter, or a generator with an automatic switch. Add a phone alarm.", "action": {"backup_power": "battery"}, "basis": "power_cut_models.json backup_air_supply; PWR_0001 (SRAC 452), PWR_0005"}
      ]},
     {"rule_id": "fish_appetite_low", "at_risk": "fish_growth", "title": "Fish appetite is below a full ration", "severity": "info",
      "reading": "fish.appetite_share", "compare": "below", "threshold_value": 1.0,

@@ -57,6 +57,13 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-029 (2026-12-07)
+
+- **Commit:** the merge of PR #142 on `main` (power cut model, Batch 050, plus the Batch 048-050 records), after PR #140 (which carried PRs #138 and #139).
+- **What it holds:** the FAO TP 589 truths checked in the FAO PDF, with four new tilapia feeding truths (Batch 048); a raft bed calculator with 7 raft cards and 4 prices (Batch 049); minutes to each DO limit in a power cut, a backup air supply and a game power-cut countdown (Batch 050). The game pack now also ships the Batch 002 catalog. 250 truths accepted, 245 candidates. 657 tests.
+- **Checks:** on the PR head: 657 tests OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers.
+- **Open at this point:** RAFT_0004 needs a read in the FAO PDF; wire the Batch 049 prices and set-up spares into cost per kg (044 C3); liner life 10/15 years (044 C2); water exchange per m² (045 C4).
+
 ### save-point-028 (2026-12-06)
 
 - **Commit:** the merge of the Batch 043-047 records PR on `main`, after PR #129 (which carried PRs #127, #128, #130, #131, #132, #133 and #135).

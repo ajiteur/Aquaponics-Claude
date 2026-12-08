@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Components and Design"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operating_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/components-design
   - concept/pumps-aeration
   - concept/system-sizing
@@ -23,8 +23,6 @@ tags:
 # PRB_0003
 
 > FAO TP 589 (essential components): 'Submersible water pumps will break if they are run without water; never run a pump dry'; without water movement 'fish can suffer and die within a few hours'; with the pump in the fish tank, lift it off the bottom 'so that the tank can never be pumped dry' and use a standpipe to keep a minimum level; the recommended layout puts the pump in a sump of 'between one-fourth and one-third of the volume of the fish tank', so leaks do not drain the fish tank; place the pump where it can be reached, and clean its internal filter every 2-3 weeks; 'up to 5 percent of the total flow rate can be lost at each pipe connection'; 'A 30 mm pipe has twice the flow of a 20 mm pipe'; for a 1 000 litre fish tank use 'at least two air lines, also called injectors, with air stones' in the fish tank and one in the biofilter; clean air stones first with a chlorine solution and then, if necessary, with a very mild acid, or replace them 'when the flow of bubbles is inconsistent'; 'a combination AC/DC air pump' keeps air running in a power cut; Venturi siphons 'can also serve as a redundancy for fish tank aeration if the air pump fails'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 A5: accept PRB_0003 (read in the FAO PDF)
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

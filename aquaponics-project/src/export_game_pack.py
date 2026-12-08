@@ -42,6 +42,7 @@ DATA_PATHS = (
     "data/knowledge/models",
     "data/catalog/components_v0.json",
     "data/catalog/species_sizing_v0.json",
+    "data/catalog/candidates_batch_002_v0.jsonl",  # backup parts for the power cut (src/power_cut.py)
     "data/game",
 )
 

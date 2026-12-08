@@ -311,8 +311,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -351,6 +350,12 @@
             "136"
           ],
           "result": "All quotes match the FAO PDF word for word."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A1: accept FEED_0005 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -370,7 +375,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
@@ -382,8 +393,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -420,6 +430,12 @@
             "108"
           ],
           "result": "All quotes match the FAO PDF. Wording made fuller: the 1-2 percent applies to 'most cultured fish (as discussed in this publication)' at grow-out (p. 108)."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A2: accept FEED_0006 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -437,7 +453,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
@@ -1571,8 +1593,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -1610,6 +1631,12 @@
             "133"
           ],
           "result": "New truth read in the FAO PDF."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C1: accept FEED_0022",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -1634,7 +1661,13 @@
             "note": "worked example, not a measured trial"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C5: GRADE certainty as recorded",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_048"
@@ -1645,8 +1678,7 @@
       "domain": "biology",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -1686,6 +1718,12 @@
             "139"
           ],
           "result": "New truth read in the FAO PDF."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C2: accept FEED_0023",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -1708,7 +1746,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C5: GRADE certainty as recorded",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_048"
@@ -1719,8 +1763,7 @@
       "domain": "biology",
       "type": "rule",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -1758,6 +1801,12 @@
             "136"
           ],
           "result": "New truth read in the FAO PDF."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C3: accept FEED_0024",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -1776,7 +1825,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C5: GRADE certainty as recorded",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_048"
@@ -1850,7 +1905,13 @@
             "note": "rule of thumb for small units, not a measured nutrient balance"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 048)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 C5: GRADE certainty as recorded",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-06",
       "approval_batch": "batch_048"

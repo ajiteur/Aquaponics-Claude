@@ -1,0 +1,13 @@
+{
+  "label": "Fish survival time in a power cut: minutes to each DO limit by fish size, density and water temperature, and the backup for the starter unit",
+  "_how_to_edit": "weights_g, densities_kg_m3 and water_temps_c are the grid; change them to your own tanks. starts: saturation (best case) or do_band_low (5.0 mg/L, a farm on DO control) or a number in mg/L. elevation_m lowers saturation. starter_unit_sites runs the backup sizing for the game's starter unit at each site (karnataka, netherlands). Rules: data/knowledge/models/power_cut_models.json. Cut length and cut frequency are not inputs here: the minutes say how long a cut the fish can take.",
+  "power_cut": {
+    "species": "tilapia",
+    "weights_g": [50, 150, 300, 500],
+    "densities_kg_m3": [10, 20, 40, 60],
+    "water_temps_c": [20, 25, 28, 30],
+    "starts": ["saturation", "do_band_low"],
+    "elevation_m": 0,
+    "starter_unit_sites": ["karnataka", "netherlands"]
+  }
+}

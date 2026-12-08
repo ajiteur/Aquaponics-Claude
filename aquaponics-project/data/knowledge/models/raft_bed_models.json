@@ -1,8 +1,9 @@
 {
   "model_id": "raft_bed_v0",
-  "status": "candidate",
-  "approval_status": "pending_user_review",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved",
   "approval_batch": "batch_049",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-07", "scope": "Approval Batch 049 B1: raft_bed_v0 approved for scenario use; C1 2 x 4 ft default raft, C2 rinse wet with sanitise-and-dry as a switch, C3 keep both wet cases and report the worse, C4 low-freeboard flag at half the raft thickness (low confidence, not sourced), C5 keep 10-year raft life, flagged", "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"},
   "label": "DWC floating raft bed: troughs, rafts, holes per crop, a lift and water-uptake check, spare rafts and a cleaning schedule. Scenario estimate, not validated.",
   "_how_to_edit": "Rules and design values for src/raft_bed.py. Crop density, cycle and yield come from data/catalog/species_sizing_v0.json; the bed area comes from the planting schedule (src/planting_schedule.py) or the run file. A new raft material or raft size is one entry here. Sources are the RAFT_ and MNT_ truths.",
   "raft_sizes": {

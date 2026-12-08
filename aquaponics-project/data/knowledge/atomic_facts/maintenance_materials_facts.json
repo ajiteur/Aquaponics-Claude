@@ -50,7 +50,13 @@
       "42",
       "43"
      ],
-     "result": "FAO quotes match the FAO PDF word for word."
+     "result": "FAO quotes match the FAO PDF word for word.",
+     "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-07",
+      "scope": "Approval Batch 048 A9: FAO citation and page update approved; values do not change",
+      "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+     }
     }
    },
    "contributes_to": {
@@ -272,7 +278,13 @@
       "50",
       "53"
      ],
-     "result": "FAO quotes match the FAO PDF word for word."
+     "result": "FAO quotes match the FAO PDF word for word.",
+     "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-07",
+      "scope": "Approval Batch 048 A9: FAO citation and page update approved; values do not change",
+      "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+     }
     }
    },
    "contributes_to": {
@@ -354,7 +366,13 @@
       "44",
       "50"
      ],
-     "result": "FAO quotes match the FAO PDF word for word. The OASE quotes come from the OASE manual and were not part of this check."
+     "result": "FAO quotes match the FAO PDF word for word. The OASE quotes come from the OASE manual and were not part of this check.",
+     "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-07",
+      "scope": "Approval Batch 048 A9: FAO citation and page update approved; values do not change",
+      "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+     }
     }
    },
    "contributes_to": {
@@ -641,7 +659,13 @@
      "pages": [
       "136"
      ],
-     "result": "FAO quotes match the FAO PDF word for word."
+     "result": "FAO quotes match the FAO PDF word for word.",
+     "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-07",
+      "scope": "Approval Batch 048 A9: FAO citation and page update approved; values do not change",
+      "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+     }
     }
    },
    "contributes_to": {
@@ -872,7 +896,13 @@
       "69",
       "70"
      ],
-     "result": "FAO quotes match the FAO PDF word for word."
+     "result": "FAO quotes match the FAO PDF word for word.",
+     "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-07",
+      "scope": "Approval Batch 048 A9: FAO citation and page update approved; values do not change",
+      "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+     }
     }
    },
    "contributes_to": {
@@ -1030,7 +1060,13 @@
       "58",
       "63"
      ],
-     "result": "FAO quotes match the FAO PDF word for word."
+     "result": "FAO quotes match the FAO PDF word for word.",
+     "approval": {
+      "approved_by": "Ajit",
+      "approved_date_local": "2026-12-07",
+      "scope": "Approval Batch 048 A9: FAO citation and page update approved; values do not change",
+      "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+     }
     }
    },
    "contributes_to": {

@@ -4,6 +4,25 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-06: Fish survival time in a power cut (scenario estimate, not validated)
+
+Tags: #topic/oxygen-water-quality #topic/components-design #species/tilapia #market/netherlands #market/india
+
+New candidate model `src/power_cut.py` ([[Project/Approvals/Approval Batch 050|Approval Batch 050]]). Answer note: [[Learnings/Fish Survival in a Power Cut|Fish Survival in a Power Cut]]. Tilapia, 500 g at 20 kg/m³, pump and aerator off.
+
+| Water, start DO | To 3.5 mg/L, rest / after a meal (min) | To 0.8 mg/L, rest / after a meal (min) |
+|---|---:|---:|
+| 25 °C, saturation | 123 / 61 | 193 / 96 |
+| 28 °C, saturation | 69 / 34 | 112 / 56 |
+| 30 °C, saturation | 52 / 26 | 86 / 43 |
+| 28 °C, DO control (5.0) | 24 / 12 | 67 / 33 |
+
+- **The SRAC 452 worked example matches the after-meal case** (19 vs 16 min; 6 vs under 6 min). The rest case is about twice as long.
+- **Density and warm water set the time.** Double the density, half the time.
+- **DO control cuts the margin.** It saves power but starts the cut near 5.0 mg/L.
+- **A small air pump is enough on backup.** About 91 W rated holds 3.5 mg/L for the harvest load. Netherlands: one 175 W pump on one LiFePO4 battery runs about 6.3 h (EUR 804-1,176). India: the 1.5 kW blower does not fit a 756 W inverter; a small pump would run up to about 20 h on one Luminous combo (upper bound; no small Indian pump in the catalog).
+- **Game:** a 4 h cut with no backup takes the fullest tank to 0 mg/L and fires do_critical; a 1 h cut only warns.
+
 ## 2026-12-06: Raft beds, lift and handling weight (scenario estimate, not validated)
 
 Tags: #topic/components-design #topic/plants-light #species/basil #species/lettuce #species/coriander

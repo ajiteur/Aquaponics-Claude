@@ -9,12 +9,12 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (135)
+## Truths (136)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Truths/Components and Design/CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a|CD_0001 The UVI commercial aquaponic system produced about 5 t of tilapia a]] (accepted, approved)
-- [[Truths/Components and Design/RAFT_0002 SRAC 454 on raft pests 'If tilapia fry gain access to the hydroponic|RAFT_0002 SRAC 454 on raft pests 'If tilapia fry gain access to the hydroponic]] (provisional)
+- [[Truths/Components and Design/RAFT_0002 SRAC 454 on raft pests 'If tilapia fry gain access to the hydroponic|RAFT_0002 SRAC 454 on raft pests 'If tilapia fry gain access to the hydroponic]] (accepted, approved)
 - [[Truths/Components and Design/RAFT_0004 FAO TP 589 (DWC technique, read from a reproduction) 'The recommended|RAFT_0004 FAO TP 589 (DWC technique, read from a reproduction) 'The recommended]] (provisional)
 - [[Truths/Components and Design/WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg|WAT_0016 In a pilot decoupled tilapia aquaponics RAS stocked at about 60 kg]] (provisional)
 
@@ -54,9 +54,9 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained|FEED_0002 NCRAC Fact Sheet 114 'Dissolved oxygen levels should be maintained]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3|FEED_0003 NCRAC Fact Sheet 114 Table 1 (standard pellet sizes for tilapia) 0-3]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured|FEED_0004 SRAC 282 Table 1 ('Suggested feed size and feeding of tank-cultured]] (accepted, approved)
-- [[Truths/Fish Growth and Feed/FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the|FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the]] (provisional)
-- [[Truths/Fish Growth and Feed/FEED_0022 FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in|FEED_0022 FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in]] (provisional)
-- [[Truths/Fish Growth and Feed/FEED_0023 FAO TP 589 on tilapia and temperature 'Although tilapias briefly|FEED_0023 FAO TP 589 on tilapia and temperature 'Although tilapias briefly]] (provisional)
+- [[Truths/Fish Growth and Feed/FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the|FEED_0005 FAO TP 589 (management practices for fish) 'Make sure to divide the]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FEED_0022 FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in|FEED_0022 FAO TP 589 (section 8.4.1, fish feeding and growth rates, tilapia in]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/FEED_0023 FAO TP 589 on tilapia and temperature 'Although tilapias briefly|FEED_0023 FAO TP 589 on tilapia and temperature 'Although tilapias briefly]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FFP_0001 An FAO fish-farm management manual tells farmers to check their fish|FFP_0001 An FAO fish-farm management manual tells farmers to check their fish]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved|FFP_0003 SRAC 282 the minimum water tests for tank tilapia are dissolved]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record|FFP_0005 The ASC Tilapia Standard v1.2 requires a certified farm to record]] (provisional)
@@ -153,6 +153,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,|OWQ_0034 Nile tilapia die in cold water at about 10-12 C FAO gives 11-12 C,]] (accepted, approved)
 - [[Truths/Oxygen and Water Quality/OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C|OWQ_0035 Nile tilapia critical thermal maximum is about 38.8-40 C (about 40 C]] (provisional)
 - [[Truths/Oxygen and Water Quality/PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about|PHB_0012 Short CO2 exposure depresses Nile tilapia resting metabolism (about]] (provisional)
+- [[Truths/Oxygen and Water Quality/PWR_0003 Critical oxygen level (O2crit) of Nile tilapia (Oreochromis|PWR_0003 Critical oxygen level (O2crit) of Nile tilapia (Oreochromis]] (accepted, approved)
 
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 

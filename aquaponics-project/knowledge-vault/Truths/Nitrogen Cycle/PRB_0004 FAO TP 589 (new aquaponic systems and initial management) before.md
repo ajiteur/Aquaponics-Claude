@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Nitrogen Cycle"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/operating_problem_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-07"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/nitrogen-cycle
   - topic/system-basics
   - concept/nitrification
@@ -24,8 +24,6 @@ tags:
 # PRB_0004
 
 > FAO TP 589 (new aquaponic systems and initial management): before stocking, check that the water pump, air pump and heaters work and fix leaks; 'cycle the water for at least two days in order to let any chlorine dissipate'; after 2-3 days with no problems start cycling, 'Normally, this is a 3-6 week process'; test ammonia, nitrite and nitrate every 3-5 days; change water if ammonia becomes 'harmful for bacteria (> 4 mg/litre)'; cycling is complete 'when nitrate levels begin to rise and ammonia and nitrite levels fall close to zero'. From the fish management section: wait to stock 'until the initial cycling process is totally completed' (or stock fewer fish), 'match the temperature and pH, and always acclimatize the fish slowly', check fingerlings from a hatchery for disease, and keep small fish apart because 'adult tilapia, catfish and trout will predate their smaller siblings'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-07.
+- Scope: Approval Batch 048 A6: accept PRB_0004 (read in the FAO PDF)
+- Record: Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)
 
 ## Contributes to
 

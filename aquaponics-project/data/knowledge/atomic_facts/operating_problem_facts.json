@@ -7,8 +7,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -44,6 +43,12 @@
             "138"
           ],
           "result": "All quotes and the three power-cut options match Table 8.4 (p. 138). The 200 litre container sits 'above the fish tank'."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A3: accept PRB_0001 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -63,7 +68,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
@@ -75,8 +86,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -113,6 +123,12 @@
             "138"
           ],
           "result": "Quotes match. Wording corrected: Table 8.4 calls the sign 'piping'; p. 109 defines piping as gasping for air at the surface."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A4: accept PRB_0002 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -132,7 +148,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
@@ -144,8 +166,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -186,6 +207,12 @@
             "53"
           ],
           "result": "Quotes match. Wording corrected: FAO asks for at least two air lines with air stones in a 1 000 litre fish tank (p. 51), mild acid only 'if necessary', and gives the sump size as one-fourth to one-third of the fish tank volume (p. 53)."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A5: accept PRB_0003 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -209,7 +236,13 @@
             "note": "rules of thumb"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
@@ -221,8 +254,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -260,6 +292,12 @@
             "135"
           ],
           "result": "Quotes match. Wording corrected: the 4 mg/litre ammonia limit is the level harmful for the nitrifying bacteria during cycling (p. 127)."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A6: accept PRB_0004 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -279,7 +317,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
@@ -291,8 +335,7 @@
       "domain": "operations",
       "type": "range",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "small-scale aquaponics"
       },
@@ -327,6 +370,12 @@
             "136"
           ],
           "result": "All quotes match the FAO PDF word for word."
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A7: accept PRB_0005 (read in the FAO PDF)",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -346,7 +395,13 @@
       "certainty": {
         "level": "moderate",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate change, Batch 048: reproduction downgrade removed after the FAO PDF check)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 048: reproduction downgrade removed after the FAO PDF check)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-07",
+          "scope": "Approval Batch 048 A10: reproduction downgrade removed, GRADE level stays moderate",
+          "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-05",
       "approval_batch": "batch_039",
