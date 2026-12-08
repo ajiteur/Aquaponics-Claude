@@ -20,3 +20,6 @@ data/simulation/results/local_runs/
 # local. The shared starting settings (graph colours and filter) live in
 # obsidian-defaults/; copy them in with: python scripts/setup_obsidian.py
 knowledge-vault/.obsidian/
+
+# Zotero import file, made by scripts/export_sources_to_zotero.py (regenerate, do not track)
+zotero/
