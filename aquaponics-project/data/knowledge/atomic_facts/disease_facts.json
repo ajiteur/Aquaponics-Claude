@@ -61,8 +61,7 @@
       "domain": "fish",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "aquaculture, all systems"
       },
@@ -90,7 +89,13 @@
             "fao_nile_tilapia_fact_sheet_rakocy"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A2: accept DIS_0002",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -115,8 +120,7 @@
       "domain": "fish",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "aquaculture, all systems"
       },
@@ -142,7 +146,13 @@
             "fao_tp589_somerville_2014"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A3: accept DIS_0003",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -165,8 +175,7 @@
       "domain": "fish",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "catfish and trout culture, ponds and tanks"
       },
@@ -193,7 +202,13 @@
             "ufifas_fa213_tilv"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A4: accept DIS_0004",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -216,8 +231,7 @@
       "domain": "fish",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "aquaculture and aquaria"
       },
@@ -244,7 +258,13 @@
             "fao_tp589_somerville_2014"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A5: accept DIS_0005",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -267,8 +287,7 @@
       "domain": "fish",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "catfish ponds"
       },
@@ -296,7 +315,13 @@
             "fao_tp589_somerville_2014"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A6: accept DIS_0006",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -319,8 +344,7 @@
       "domain": "fish",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "tilapia culture, cages, ponds and tanks"
       },
@@ -348,7 +372,13 @@
             "woah_tilv_disease_card_2022"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A7: accept DIS_0007",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -536,8 +566,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse basil"
       },
@@ -564,7 +593,13 @@
             "umass_basil_downy_mildew"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A11: accept DIS_0011",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -641,8 +676,7 @@
       "domain": "plants",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "field lettuce"
       },
@@ -669,7 +703,13 @@
             "layer1_greenhouse_climate_disease_corroboration_report"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A13: accept DIS_0013",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [
@@ -694,8 +734,7 @@
       "domain": "plants",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "greenhouse hydroponic lettuce"
       },
@@ -723,7 +762,13 @@
             "layer1_greenhouse_climate_disease_corroboration_report"
           ]
         },
-        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md"
+        "research_report": "data/sources/research_reports/markdown/Fish and plant diseases.md",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-08",
+          "scope": "Approval Batch 053 A14: accept DIS_0014",
+          "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+        }
       },
       "contributes_to": {
         "topics": [

@@ -7,8 +7,7 @@
    "domain": "operations",
    "type": "parameter",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "Coupled DWC raceway model farm",
     "crop": "lettuce plus tilapia",
@@ -40,6 +39,12 @@
       "zipgrow_basil_chives_labour",
       "zappernick_2022_tilapia_lettuce_tea"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052 A1: accept LAB_0001",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -65,7 +70,13 @@
       "note": "model farm, not one farm's records"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -133,7 +144,13 @@
       "note": "harvest rate differs about tenfold from Tokunaga"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -198,7 +215,13 @@
       "note": "no measured time study"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -258,7 +281,13 @@
       "note": "general statement"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -324,7 +353,13 @@
       "note": "field crops, not aquaponic rafts"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -392,7 +427,13 @@
       "note": "towers, not rafts"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -403,8 +444,7 @@
    "domain": "operations",
    "type": "parameter",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "Hydroponic greenhouse lettuce",
     "location": "Kentucky, USA"
@@ -434,6 +474,12 @@
       "heidemann_bailey_2015_uvi_economics",
       "tokunaga_2015_hawaii_aquaponics_economics"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052 A7: accept LAB_0007",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -458,7 +504,13 @@
       "note": "whole-greenhouse average, no task split"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -519,7 +571,13 @@
       "note": "wait time, not hands-on time"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"
@@ -582,7 +640,13 @@
       "note": "anecdotal case studies"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 052)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 052)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 052: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_052"

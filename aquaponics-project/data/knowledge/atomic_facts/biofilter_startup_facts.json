@@ -59,7 +59,13 @@
       "note": "read through a reproduction"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -70,8 +76,7 @@
    "domain": "water_quality",
    "type": "design_reference",
    "confidence": "high",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "recirculating aquaculture",
     "phase": "start-up"
@@ -101,6 +106,12 @@
       "tyson_simonne_2014_hs1252",
       "losordo_delong_2015_gaa_advocate_part2"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A2: accept BFS_0002",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -119,7 +130,13 @@
    "certainty": {
     "level": "high",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -130,8 +147,7 @@
    "domain": "water_quality",
    "type": "range",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "aquaponics",
     "phase": "start-up"
@@ -159,6 +175,12 @@
       "fao_tp589_aquaponicsdiyer_reproduction",
       "colorado_aquaponics_sawyer_slides"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A3: accept BFS_0003",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -176,7 +198,13 @@
    "certainty": {
     "level": "moderate",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -236,7 +264,13 @@
    "certainty": {
     "level": "low",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -247,8 +281,7 @@
    "domain": "water_quality",
    "type": "measurement",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "closed aquaculture system",
     "phase": "start-up"
@@ -276,6 +309,12 @@
       "losordo_delong_2015_gaa_advocate_part2",
       "bischoff_2015_gaa_advocate"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A5: accept BFS_0005",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -298,7 +337,13 @@
       "note": "abstract only"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -309,8 +354,7 @@
    "domain": "water_quality",
    "type": "range",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "media bed aquaponics",
     "phase": "start-up"
@@ -338,6 +382,12 @@
       "fao_tp589_somerville_2014",
       "tyson_simonne_2014_hs1252"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A6: accept BFS_0006",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -356,7 +406,13 @@
    "certainty": {
     "level": "moderate",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -417,7 +473,13 @@
       "note": "wastewater reactor"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -478,7 +540,13 @@
       "note": "wastewater model"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -534,7 +602,13 @@
    "certainty": {
     "level": "high",
     "downgrades": [],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -601,7 +675,13 @@
       "note": "read through a reproduction"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -612,8 +692,7 @@
    "domain": "water_quality",
    "type": "threshold",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "nitrifying biofilm reactor",
     "phase": "inhibition"
@@ -640,6 +719,12 @@
       "liu_capdeville_1994_biotechlett",
       "van_hulle_2007_jctb"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A11: accept BFS_0011",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -663,7 +748,13 @@
       "note": "abstract only"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -674,8 +765,7 @@
    "domain": "water_quality",
    "type": "measurement",
    "confidence": "medium",
-   "status": "provisional",
-   "provisional_reason": "candidate_pending_user_review",
+   "status": "accepted",
    "context": {
     "system": "marine recirculating aquaculture",
     "phase": "start-up"
@@ -704,6 +794,12 @@
       "carmignani_bennett_1977_aquaculture",
       "van_hulle_2007_jctb"
      ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051 A12: accept BFS_0012",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
     }
    },
    "contributes_to": {
@@ -726,7 +822,13 @@
       "note": "marine system"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -789,7 +891,13 @@
       "note": "maker's co-author"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"
@@ -851,7 +959,13 @@
       "note": "read through an encyclopedia"
      }
     ],
-    "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 051)"
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 051)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-08",
+     "scope": "Approval Batch 051: GRADE certainty as recorded",
+     "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+    }
    },
    "added_date_local": "2026-12-07",
    "approval_batch": "batch_051"

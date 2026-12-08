@@ -7923,6 +7923,12 @@
         "source_ids": [
           "central_baltic_2023_aquaponics_compendium"
         ]
+      },
+      "approval": {
+        "approved_by": "Ajit",
+        "approved_date_local": "2026-12-08",
+        "scope": "Approval Batch 052 B2: task_model_owner_uncosted approved as an option (hours reported, not costed); existing runs keep their regime",
+        "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
       }
     }
   ],

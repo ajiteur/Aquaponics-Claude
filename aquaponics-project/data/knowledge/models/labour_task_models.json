@@ -1,8 +1,9 @@
 {
   "model_id": "labour_tasks_v0",
-  "status": "candidate",
-  "approval_status": "pending_user_review",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved",
   "approval_batch": "batch_052",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-08", "scope": "Approval Batch 052 B1: labour_tasks_v0 approved for scenario use; C1 basil and coriander harvest rates as flagged ranges; C2 the configurator default stays owner_operated_uncosted", "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"},
   "label": "Work hours per farm task for one aquaponic unit: fixed daily, weekly and monthly care, plus crop and fish work that scales with plants, kg and fish batches. Hours only, not costed. Scenario estimate, not validated.",
   "_how_to_edit": "One entry per task. driver says what the task scales with: per_day (minutes each day), per_event with events_per_day or every_days (minutes each time), per_m2_week (hours per m2 of grow bed per week), per_seedling and per_transplant (hours per plant), per_kg (hours per kg harvested, by crop), per_fish_batch (hours per stocking). minutes or hours are {low, high}; the middle is the mean. A task with value null is a gap: it is listed, not counted. Unit inputs (area, crop, plants, kg, fish batches) come from src/planting_schedule.py and the run file. Sources are the LAB_ truths in data/knowledge/atomic_facts/labour_task_facts.json.",
   "scope_note": "Hours only. Cost per kg still leaves out own labour, transport, land and packaging until the logistics layer (Ajit, 2026-12-02). Delivery is a logistics task and is not counted here.",

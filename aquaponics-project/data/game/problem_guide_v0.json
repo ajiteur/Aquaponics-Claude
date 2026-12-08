@@ -7,7 +7,12 @@
   "scope": "Approval Batch 039 B5: problem guide approved as game and guide content",
   "record": "Approval Batches 039 and 040, approved as recommended (project chat 2026-12-05 04:32 Europe/Amsterdam)"
  },
- "approval_053": "Pending: fish_health and plant_health cards are candidates in Approval Batch 053 (2026-12-07).",
+ "approval_053": {
+  "approved_by": "Ajit",
+  "approved_date_local": "2026-12-08",
+  "scope": "Approval Batch 053 B1: 13 fish_health and plant_health cards approved as guide content; C1 neem and pyrethrum not proven safe (UQ-026); C2 disease game events in a later PR",
+  "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
+ },
  "approval_041": {
   "approved_by": "Ajit",
   "approved_date_local": "2026-12-05",
@@ -26,8 +31,11 @@
   "scope": "Approval Batch 050 B4: 'Power cut' row (minutes added, battery and oxygen cylinder fixes) approved as guide content",
   "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
  },
- "pending_051": {
-  "scope": "Four biofilter start-up cards (area biofilter_startup, station fish_tank) are candidates for Approval Batch 051; not yet approved. Numbers in them come from runs/biofilter_startup.json (scenario estimate, not validated)."
+ "approval_051": {
+  "approved_by": "Ajit",
+  "approved_date_local": "2026-12-08",
+  "scope": "Approval Batch 051 B2: four biofilter start-up cards and the sharper long fix on 'Fish stocked before the biofilter is ready' approved as game and guide content",
+  "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"
  },
  "_how_to_edit": "Game content, not canon. 'basis' names truth ids in data/knowledge/atomic_facts or a model file. 'action' (optional) is a game action the player can apply. 'game_rules' names problem cards in data/game/farm_game_v0.json that fire on the same issue.",
  "terms": {

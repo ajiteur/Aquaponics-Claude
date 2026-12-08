@@ -1,8 +1,9 @@
 {
   "model_id": "biofilter_startup_v0",
-  "status": "candidate",
-  "approval_status": "pending_user_review",
+  "status": "approved_for_scenario_use",
+  "approval_status": "approved",
   "approval_batch": "batch_051",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-08", "scope": "Approval Batch 051 B1: biofilter_startup_v0 approved for scenario use; C1 fitted growth rates, three cases (21, 28, 42 days at 28 C); C2 TAN action level 4 mg/L; C3 free-ammonia slow-down a flag only; C4 no plant uptake in the first weeks; C5 game start-up in a later PR", "record": "Approval Batches 051 to 055, approved as recommended (project chat 2026-12-08 16:56 Europe/Amsterdam)"},
   "label": "Biofilter start-up: ammonia and nitrite bacteria grow on what they oxidise, so TAN and nitrite peak in the first weeks of a new unit. Five start methods and a test-and-act rule. Scenario estimate, not validated. Not fish safety.",
   "_how_to_edit": "Rules for src/biofilter_startup.py. The mature capacity, TAN saturation and the pH, temperature and DO factors come from data/knowledge/models/nitrification_models.json (biofilm_nitrification_capacity); the fish stock and feed from src/nitrogen_balance.py and src/feeding_schedule.py. Water temperature, pH, DO, volume and raft area are scenario inputs, not places. Evidence: BFS_ truths in data/knowledge/atomic_facts/biofilter_startup_facts.json. Replaces nothing: biofilter_maturity stays 1.0 in the daily engine.",
   "equation_text": "removal_AOB = C_A x min(1, TAN/TAN_sat) x f_pH x f_T x f_DO; removal_NOB = C_N x NO2/(K_NO2 + NO2) x f_pH x f_T x f_DO; dC/dt = mu(T) x removal - b(T) x C, start_fraction x C_surface <= C <= C_surface; mu(T) = mu_ref x exp(k (T - T_ref)); b = b_over_mu x mu",
