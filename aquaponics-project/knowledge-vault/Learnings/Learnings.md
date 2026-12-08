@@ -24,6 +24,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Biofilter Start-up|Biofilter Start-up]]: the first weeks of a new unit before the biofilter is ready: cycling time, nitrite peak, fish on day 1, start methods and countermeasures
 - [[Learnings/Full Cycle Timeline|Full Cycle Timeline]]: the whole cycle from a built, empty unit to steady fish and plant harvests, with step order, critical path and start-up countermeasures
 - [[Learnings/Leading Countries and Leads|Leading Countries and Leads]]: which countries lead in aquaculture, aquaponics and hydroponics, why, and which Asian and African leads are worth adding
+- [[Learnings/Species Legal Status|Species Legal Status]]: which fish and crops each market bans or allows with conditions, the filter before ranking, and where African catfish is legal and proven
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
 - [[Learnings/Farm Viability Inputs|Farm Viability Inputs]]: inputs for the shelved go/no-go, kept for history
 

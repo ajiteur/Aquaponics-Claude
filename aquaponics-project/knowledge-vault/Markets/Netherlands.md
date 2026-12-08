@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/farm_viability_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (22)
+## Truths (27)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -47,6 +47,14 @@ Check each note's context before reusing a value.
 ### [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Truths/Plants and Light/SLM_0005 In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental|SLM_0005 In a Wageningen trial greenhouse (Katzin et al. 2020), supplemental]] (provisional, approved)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
+- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (provisional)
+- [[Truths/System Basics/LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan|LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan]] (provisional)
+- [[Truths/System Basics/LEG_0006 The NVWA names a permit for fish farms page 'Viskwekerij vergunning',|LEG_0006 The NVWA names a permit for fish farms page 'Viskwekerij vergunning',]] (provisional)
+- [[Truths/System Basics/LEG_0008 FAO Cultured Aquatic Species fact sheet for North African catfish|LEG_0008 FAO Cultured Aquatic Species fact sheet for North African catfish]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 

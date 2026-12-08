@@ -17,6 +17,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-08: Look for a newer version of a rule before you record it
+
+- **What happened:** the first copy of the India tilapia guidelines that was read set a 1.0 acre minimum farm size. A second copy on the same site was the April 2020 revision, which says "Farms of any size are allowed".
+- **Why:** search returned two versions of one guideline, and the first had no date.
+- **Fix:** for every legal or official rule, find the issue date and look for a later revision before you record it. Record the version you use and name the one it replaces.
+- **Check:** each register row names a dated source; superseded versions are listed as such in `sources`.
+
 ## 2026-12-08: Read the full text before you describe a lead
 
 - **What happened:** the quick leads list was written from abstracts. The full-text reads found five wrong points: a wrong year, trials called side by side that ran in different seasons, a figure credit taken as a source, and a crop that was not in the trial.

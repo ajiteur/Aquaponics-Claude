@@ -4,6 +4,18 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-08: Legal filter on the break-even view (scenario estimate, not validated)
+
+Tags: #topic/system-basics #species/tilapia #species/common_carp #species/basil #species/lettuce #species/coriander #market/india #market/netherlands
+
+The break-even view and the configurator now read the species legal register ([[Project/Approvals/Approval Batch 056|Approval Batch 056]]). Answer note: [[Learnings/Species Legal Status|Species Legal Status]].
+
+- **No pair ranked today is banned,** so no cost or margin changed.
+- **Karnataka:** tilapia "allowed with conditions" (India 2020 guidelines); carp "allowed, no restriction found"; basil, lettuce and coriander "not checked".
+- **Netherlands:** every fish "permit needed" (NVWA); the crops "allowed" (not on the EU invasive list).
+- **African catfish with basil in Karnataka** is dropped before any build runs (test case).
+- **Density check:** the starter unit's about 40 fish per m³ (our arithmetic) is under India's 150 fish per m³ cap for recirculating tilapia farms.
+
 ## 2026-12-08: Lead-time options and levers (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/fish-growth-feed #species/tilapia #species/basil

@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-08: Species Legal Status concept and a regulatory canon folder
+
+**What was done:** one new concept in `src/truth_tags.py`: `species-legal-status` (Species Legal Status by Market, home topic System Basics), for LEG_0001-0011. A new canon folder `data/knowledge/regulatory/` holds the register `species_legal_status_v0.json`. The hand-written answer note is `Learnings/Species Legal Status.md`.
+
+**Why:** eleven truths answer one question ("may this species be farmed in this market, and on which conditions?"). The register is canon that the break-even view and the configurator read, so it sits under `data/knowledge/`, not in `docs/`.
+
+**Alternatives rejected:** a new topic "Regulation" (one concept does not justify a topic yet); putting legal rows in `species_sizing_v0.json` (that catalog is biology and sizing; legal status is per market and changes on a different clock); a vault-only list (the filter must read it).
+
+**Mistakes made:** the first truth draft put `jurisdiction` and `activity` under `qualifiers`, which the tag test refuses; they moved to `context`.
+
+**Future suggestions:** make "Regulation" a topic when a second legal concept appears (permits, food safety, water discharge). Trigger: three or more legal truths outside species status. Generate a register note in the vault from the JSON if the register passes about 30 rows.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`, `tests/test_truth_tags.py`.
+
 ## 2026-12-07: Fish Diseases and Parasites, and Plant Pests and Diseases concepts
 
 **What was done:** two new concepts in `src/truth_tags.py`: `fish-diseases` (Fish Diseases and Parasites, home topic Fish Growth and Feed) and `plant-pests-diseases` (Plant Pests and Diseases, home topic Plants and Light). Truths DIS_0001-0018 in `data/knowledge/atomic_facts/disease_facts.json`; no fact-id prefix rule, because DIS truths are fish or plant and each truth's first topic picks its folder. The concepts were also added to older truths that answer the same question (OWQ_0038, OWQ_0042, OWQ_0046, OWQ_0055, NPRB_0001-0003, NCD_0008). Hand-written [[Learnings/Fish and Plant Diseases|Fish and Plant Diseases]].

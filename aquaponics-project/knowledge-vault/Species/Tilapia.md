@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (155)
+## Truths (160)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -189,6 +189,11 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/System Basics/GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%|GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%]] (provisional)
 - [[Truths/System Basics/GLB_0011 Two intensive Egyptian tilapia farms (well water, concrete tanks of|GLB_0011 Two intensive Egyptian tilapia farms (well water, concrete tanks of]] (provisional)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
+- [[Truths/System Basics/LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April|LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April]] (provisional)
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
+- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (provisional)
+- [[Truths/System Basics/LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan|LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan]] (provisional)
+- [[Truths/System Basics/LEG_0007 A Ministry of Marine Affairs and Fisheries (KKP) extract on invasive|LEG_0007 A Ministry of Marine Affairs and Fisheries (KKP) extract on invasive]] (provisional)
 - [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
 - [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the]] (accepted, approved)
 
