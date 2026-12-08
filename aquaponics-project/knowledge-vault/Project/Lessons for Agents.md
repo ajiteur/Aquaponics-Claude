@@ -17,6 +17,20 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-08: Read the full text before you describe a lead
+
+- **What happened:** the quick leads list was written from abstracts. The full-text reads found five wrong points: a wrong year, trials called side by side that ran in different seasons, a figure credit taken as a source, and a crop that was not in the trial.
+- **Why:** a leads list was treated as a summary, and abstract wording was copied as fact.
+- **Fix:** label every abstract-only value "abstract only". Before a lead becomes a truth or a recommendation, read the full text and record the read method.
+- **Check:** each truth's confidence reason names the read method.
+
+## 2026-12-08: Check which thread owns each item in a cited message
+
+- **What happened:** a cited message from Ajit had two asks. Item 1 ("make sure there is sequencing") belonged to the timeline thread. The scan thread read it as its own ask and called its follow-up order "sequencing".
+- **Why:** the thread brief cited the whole message and did not say which item went to which thread.
+- **Fix:** when a cited message has more than one ask, check project memory or ask the coordinator which thread owns each item. Work only on your own item.
+- **Check:** the reply names only the asks that the thread owns.
+
 ## 2026-12-08: The session URL mix-up happened again
 
 - **What happened:** the first cycle timeline commit carried the coordinator's session id, not this thread's. The check from the 2026-12-05 lesson caught it before the push, and the commit was amended.

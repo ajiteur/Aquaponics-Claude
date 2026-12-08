@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-08: Check Asian, African and leading countries for new methods
+
+- **Scan Asian and African sources in local languages for anything new.** Asked by Ajit (project chat, 2026-12-08). Ajit chose scope C first (leads list only).
+- **Judge the leads and profile the leading countries (option A).** Asked by Ajit (2026-12-08, "Do deep research and take a call whether these leads are really worth it"); plan option A chosen on a decision card: verdicts, country profiles, candidate truths (Batch 055), one PR.
+- **Proposed, not decided:** add African catfish as a third fish and water spinach as a warm-water crop. Choices wait in [[Project/Approvals/Approval Batch 055|Approval Batch 055]].
+
 ## 2026-12-08: Build the full aquaponics cycle timeline with sequencing
 
 - **Show the whole cycle in one view, from an empty unit to steady harvests.** Asked by Ajit (project chat, 2026-12-08): "Do we have a lifecycle of plants and fishes or how the entire aquaponics cycle goes?"; he chose option 1 and added "make sure there is sequencing also done".
