@@ -61,11 +61,11 @@ def apply_overrides(scenario: dict, overrides: dict | None) -> dict:
     return s
 
 
-def balanced_scenario(scenario: dict, plan: dict, crop: str, layout: dict) -> tuple[dict, dict]:
+def balanced_scenario(scenario: dict, plan: dict, crop: str, layout: dict, water_temp=None) -> tuple[dict, dict]:
     """Resize the fish tank so the plan's mean feed per m2 meets the middle of the UVI design band."""
     band = nb.feed_ratio_band(crop)
     target = (band["low"] + band["high"]) / 2.0
-    probe = nb.run(copy.deepcopy(scenario), plan, tanks=layout["tanks"], beds=layout["beds"])
+    probe = nb.run(copy.deepcopy(scenario), plan, tanks=layout["tanks"], beds=layout["beds"], water_temp=water_temp)
     factor = target / probe["feed_ratio"]["mean_g_m2_day"]
     s = copy.deepcopy(scenario)
     old_tank = s["system"]["fish_tank_volume_l"]
@@ -174,17 +174,23 @@ def run_spec(spec: dict) -> dict:
         base = apply_overrides(load(unit["scenario"]), unit.get("scenario_overrides"))
         nh3_limits = fish_nh3_limits(base)
         crop = unit["crop"]
+        water = None
+        if unit.get("water_temperature"):
+            # Monthly water from site climate (src/water_temperature.py, candidate Batch 057).
+            wt = unit["water_temperature"]
+            water = {"monthly_c": nb.water_temperature.monthly_water_c(wt["site_climate"], wt.get("structure_offset_c")),
+                     "start_day_of_year": wt.get("start_day_of_year", 0)}
         scenario, balance_note = base, None
         if unit.get("balance_to_design_ratio"):
             stag = next(lay for lay in cfg["layouts"] if lay["tanks"] > 1)
-            scenario, balance_note = balanced_scenario(base, plan, crop, stag)
+            scenario, balance_note = balanced_scenario(base, plan, crop, stag, water)
         p = prices(market_cfg["market"], bev_spec, crop, nb.fish_key(scenario)) if market_cfg else None
         rows = []
         for f in cfg["feeding_rules"]:
             for lay in cfg["layouts"]:
                 for shape in cfg.get("uptake_shapes", ["even"]):
                     res = nb.run(copy.deepcopy(scenario), feeding_rule(f), tanks=lay["tanks"], beds=lay["beds"],
-                                 uptake_shape=shape)
+                                 uptake_shape=shape, water_temp=water)
                     res.pop("daily")
                     res["fish"].pop("harvests")
                     row = {"feeding": f["id"], "layout": lay["id"], "uptake_shape": shape,
@@ -196,6 +202,7 @@ def run_spec(spec: dict) -> dict:
                         row["money"] = money(res, p)
                     rows.append(row)
         units.append({"unit": unit["id"], "label": unit.get("label"), "crop": crop, "scenario": unit["scenario"],
+                      "water_temperature_c_by_month": (water or {}).get("monthly_c"),
                       "scenario_overrides": unit.get("scenario_overrides"), "fish_nh3_limits_mg_L": nh3_limits,
                       "balanced": balance_note, "inputs": res["inputs"], "prices": p, "rows": rows})
     return {"estimate_status": "scenario_estimate", "label": nb.LABEL, "generated_by": "scripts/nitrogen_balance_year.py",

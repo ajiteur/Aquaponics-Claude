@@ -16,7 +16,15 @@
        "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json", "balance_to_design_ratio": true},
       {"id": "balanced_basil_carp", "label": "Balanced basil unit with common carp instead of tilapia (Batch 057 carp growth model)", "crop": "basil",
        "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
-       "scenario_overrides": {"fish_batch.species_id": "fish_common_carp"}, "_carp": "Stocked at 30 g, sold at 600 g (fish_stage_models.json, CARP_0006). Water held at the scenario's 28 C, which uses the carp table's 26+ C row (low confidence)."}
+       "scenario_overrides": {"fish_batch.species_id": "fish_common_carp"}, "_carp": "Stocked at 30 g, sold at 600 g (fish_stage_models.json, CARP_0006). Water held at the scenario's 28 C, which uses the carp table's 26+ C row (low confidence)."},
+      {"id": "balanced_basil_bengaluru_water", "label": "Balanced basil unit, tilapia, unheated water following Bengaluru monthly air (Batch 057)", "crop": "basil",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
+       "water_temperature": {"site_climate": "climate_normals_bengaluru_1991_2020"},
+       "_water": "Monthly water = monthly mean air (IMD normals) + 0 C structure offset (gap). src/water_temperature.py."},
+      {"id": "balanced_basil_carp_bengaluru_water", "label": "Balanced basil unit, common carp, unheated water following Bengaluru monthly air (Batch 057)", "crop": "basil",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
+       "scenario_overrides": {"fish_batch.species_id": "fish_common_carp"},
+       "water_temperature": {"site_climate": "climate_normals_bengaluru_1991_2020"}}
     ],
     "feeding_rules": [
       {"id": "old_1pct", "source": "fixed_pct", "pct_body_weight": 1.0,

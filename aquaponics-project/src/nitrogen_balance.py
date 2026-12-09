@@ -38,6 +38,7 @@ import fish_stages
 import nitrate_sinks
 import nitrification_model
 import simulate_day
+import water_temperature
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MODEL_PATH = PROJECT_ROOT / "data" / "knowledge" / "models" / "nitrogen_balance_models.json"
@@ -93,7 +94,11 @@ def growth_share(age_day: int, period: int, k: float) -> float:
 
 
 def temp_function(water: Any, default_c: float):
-    """Constant temperature, or {"winter_c", "summer_c", "start_day_of_year"} as a seasonal sine."""
+    """Constant temperature, {"monthly_c": [12 values], "start_day_of_year"} (src/water_temperature.py),
+    or {"winter_c", "summer_c", "start_day_of_year"} as a seasonal sine."""
+    if isinstance(water, dict) and "monthly_c" in water:
+        monthly, start = [float(t) for t in water["monthly_c"]], water.get("start_day_of_year", 0)
+        return lambda d: monthly[water_temperature.month_of_day(d, start)]
     if isinstance(water, dict):
         return lambda d: fish_growth.seasonal_temp_c(d, water["winter_c"], water["summer_c"],
                                                      water.get("start_day_of_year", 0))
