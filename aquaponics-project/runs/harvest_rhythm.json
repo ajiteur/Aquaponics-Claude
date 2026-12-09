@@ -13,6 +13,10 @@
       {"id": "purge_5_empty_7", "text": "5 purge days, then the tank stays empty 7 days for cleaning. Sensitivity value, not sourced: UVI restocks at once.", "harvest": {"purge_days": 5, "fallow_days": 7}},
       {"id": "sequential_4x3", "text": "Sequential rearing: 4 tanks, each with 3 age groups (FAO TP 589 three groups); the group at market size is graded out after 3 purge days.", "harvest": {"purge_days": 3, "cohorts_per_tank": 3}},
       {"id": "sequential_1x4", "text": "Sequential rearing in one big tank: 1 tank of 4,700 L with 4 age groups, 3 purge days.", "fish_tanks": 1, "harvest": {"purge_days": 3, "cohorts_per_tank": 4}}
-    ]
+    ],
+    "fifth_tank": {"without_purge_case": "restock_same_day", "purge_in_place_case": "purge_5_days",
+                   "tank_component_ids": {"netherlands": "fish_tank_ibc_1000l_used_nl", "india": "fish_tank_frp_750l_in"},
+                   "tank_unit_l": {"fish_tank_ibc_1000l_used_nl": 1000, "fish_tank_frp_750l_in": 750},
+                   "_basis": "Catalog grow tanks (1,000 L IBC NL, 750 L FRP India); count = grow-tank volume / tank size, rounded up."}
   }
 }

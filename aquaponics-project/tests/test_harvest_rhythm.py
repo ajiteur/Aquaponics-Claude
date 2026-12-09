@@ -97,9 +97,34 @@ class ScriptAndFactTests(unittest.TestCase):
         self.assertEqual(res["cases"][0]["vs_first_case"]["fish_harvest_kg_per_year_pct"], 0.0)
         self.assertTrue(load_script().summary_lines(res))
 
+    def test_parts_follow_the_pattern(self):
+        res = load_script().run_spec(json.loads(RUN_FILE.read_text(encoding="utf-8")))
+        by_id = {c["id"]: c for c in res["cases"]}
+        whole, seq = by_id["restock_same_day"], by_id["sequential_4x3"]
+        ids = lambda c: {p["part_id"] for p in c["parts"]}  # noqa: E731
+        self.assertIn("holding_tank", ids(whole))
+        self.assertNotIn("grader", ids(whole))
+        self.assertTrue({"purge_tank", "grader", "quarantine_tank", "stunning_tool"} <= ids(seq))
+        self.assertNotIn("holding_tank", ids(seq))
+        hold = next(p for p in whole["parts"] if p["part_id"] == "holding_tank")
+        self.assertEqual(hold["volume_l"], round(whole["fish_tank_volume_l_each"]))
+        self.assertGreater(seq["air_and_power_cut"]["backup_air_rated_w"], whole["air_and_power_cut"]["backup_air_rated_w"])
+        five = res["fifth_tank"]
+        self.assertGreater(five["fish_kg_per_year_recovered"], 0)
+        self.assertEqual(set(five["tank_price"]), {"netherlands", "india"})
+
+    def test_price_candidates_carry_tax_views_and_reliability(self):
+        lines = (ROOT / "data" / "catalog" / "candidates_batch_061_v0.jsonl").read_text(encoding="utf-8").splitlines()
+        for item in map(json.loads, lines):
+            self.assertEqual(item["status"], "candidate", item["item_id"])
+            self.assertIn(item["source_tier"], ("tier_1", "tier_2", "tier_3"))
+            self.assertIn(item["corroboration"]["status"], ("corroborated", "single_source", "conflicting"))
+            self.assertLessEqual(item["price_ex_vat"]["low"], item["price_incl_vat"]["high"])
+            self.assertFalse(item["wired_into_catalog"])
+
     def test_truths_are_candidates_with_reliability(self):
         facts = json.loads(FACTS.read_text(encoding="utf-8"))["facts"]
-        self.assertEqual([f["fact_id"] for f in facts], [f"HSOP_{i:04d}" for i in range(1, 9)])
+        self.assertEqual([f["fact_id"] for f in facts], [f"HSOP_{i:04d}" for i in range(1, 10)])
         for f in facts:
             self.assertEqual(f["status"], "provisional", f["fact_id"])
             self.assertEqual(f["provisional_reason"], "candidate_pending_user_review", f["fact_id"])
@@ -113,7 +138,8 @@ class ScriptAndFactTests(unittest.TestCase):
         known = set()
         for path in FACTS_DIR.glob("*.json"):
             known |= {f["fact_id"] for f in json.loads(path.read_text(encoding="utf-8")).get("facts", [])}
-        model = json.dumps(nb.load_model()["harvest_options"])
+        model = json.dumps(nb.load_model()["harvest_options"]) + (ROOT / "data" / "knowledge" / "models" /
+                                                                   "restock_parts_models.json").read_text(encoding="utf-8")
         guide = json.loads((ROOT / "data" / "game" / "problem_guide_v0.json").read_text(encoding="utf-8"))
         cards = json.dumps([p for p in guide["problems"]
                             if p["problem_id"] in ("stocking_shock", "sequential_rearing_stunted_fish")])

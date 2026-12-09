@@ -307,6 +307,7 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
                                "deaths", "dead_kg", "harvested_fish", "event_days")}
     fish_harvests, plant_harvests, daily = [], [], []
     biomass_start = None
+    peak = {"biomass_kg": -1.0}  # day of the largest fish load in the report (for aerator and backup sizing)
     for d in range(warmup + days):
         report = d >= warmup
         t = temp_for_day(d)
@@ -393,6 +394,13 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
         nh3_n, nh3 = chem["nh3_n_mg_L"], chem["nh3_mg_L"]
         if not report:
             continue
+        live = [(i % tanks + 1, c) for i, c in enumerate(cohorts) if c["active"]]
+        load_kg = sum(c["count"] * c["w"] for _, c in live) / 1000.0
+        if load_kg > peak["biomass_kg"]:
+            peak = {"day": d - warmup + 1, "biomass_kg": round(load_kg, 3),
+                    "cohorts": [{"tank": t, "tank_volume_l": round(per_tank_l, 1), "count": c["count"],
+                                 "average_weight_g": round(c["w"], 2),
+                                 "total_biomass_kg": round(c["count"] * c["w"] / 1000.0, 4)} for t, c in live]}
         g = volume_l / 1000.0
         tot["feed_g"] += feed_g
         tot["tan_g"] += tan_in
@@ -447,6 +455,7 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
             "lethal_event_tank_days": int(tot["event_days"]),
             "harvested_fish_per_year": round(tot["harvested_fish"] * per_year, 1),
             "max_density_share_of_limit": max((x["density_share_of_limit"] for x in daily), default=None),
+            "peak_load": peak if daily else None,
         },
         "plants": {
             "harvests": len(plant_harvests),
