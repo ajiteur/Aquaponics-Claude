@@ -6,7 +6,7 @@ Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...
 
 ## 2026-12-09: Any fish in the year run, site water temperature, coriander and iron (scenario estimate, not validated)
 
-Tags: #topic/fish-growth-feed #topic/water-quality #topic/plants-light #species/common_carp #species/tilapia #species/coriander #species/basil #market/india #market/netherlands
+Tags: #topic/fish-growth-feed #topic/energy-climate #topic/plants-light #species/common_carp #species/tilapia #species/coriander #species/basil #market/india #market/netherlands
 
 Run: `run.bat nitrogen_balance_year` after the four run-gap fixes ([[Project/Approvals/Approval Batch 057|Approval Batch 057]]). Plan: [[Project/Whole System Gap Audit|Whole System Gap Audit]].
 
