@@ -23,7 +23,7 @@ Model results are scenario estimates, not validated. Not fish safety.
 |---|---|---|---|
 | B1 | Year-run harvest options (`nitrogen_balance_models.json` `harvest_options`): purge days (3-5 as cases, default 0), empty days (default 0), age groups per tank (default 1) | FFP_0007, HSOP_0001-0003 | **Approve for scenario use**; defaults keep the approved Batch 041 run |
 | B2 | Run `harvest_rhythm` (6 cases) and its findings | Model | **Approve** as scenario estimates |
-| B3 | Two cards: "New fish sink or swim weakly after stocking", "Small fish pile up in a tank with several age groups" | HSOP_0001, HSOP_0002, HSOP_0004, FFP_0004, FFP_0008, FFP_0009 | **Approve** as guide content |
+| B3 | New card "Small fish pile up in a tank with several age groups"; acclimation steps added to the short fix of the existing card "Stocking shock and disease from new fish" | HSOP_0001, HSOP_0002, HSOP_0004, FFP_0004, FFP_0008, FFP_0009 | **Approve** as guide content |
 | B4 | Four SOP notes | Truths named per step | **Approve** as the current SOPs |
 
 ## C. Choices

@@ -22,6 +22,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-09: Search for an existing card before you add one
+
+- **What happened:** a new problem card `stocking_shock` was added to `data/game/problem_guide_v0.json`. A card with the same id and subject already existed. The guide tests did not check for unique ids, so the duplicate passed and was pushed in PR #155. It was found and merged into the old card in the next commit.
+- **Why:** the new card was written from the research, without a search of the guide by id and subject first.
+- **Fix:** before you add a card, search the guide for the id and for key words of its title. Extend the existing card when the subject is the same.
+- **Check:** `tests/test_harvest_rhythm.py` fails on a duplicate `problem_id`.
+
 ## 2026-12-09: Do not rewrite a hand-formatted JSON file with json.dumps
 
 - **What happened:** two cards were added to `data/game/problem_guide_v0.json` by loading and dumping the whole file. The dump reformatted many untouched lines (inline `{"feed": 0.5}` became 3 lines), so the diff touched unrelated cards. It was caught in the diff and redone before the commit.
