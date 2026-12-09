@@ -178,7 +178,7 @@ def run_spec(spec: dict) -> dict:
         if unit.get("balance_to_design_ratio"):
             stag = next(lay for lay in cfg["layouts"] if lay["tanks"] > 1)
             scenario, balance_note = balanced_scenario(base, plan, crop, stag)
-        p = prices(market_cfg["market"], bev_spec, crop, "tilapia") if market_cfg else None
+        p = prices(market_cfg["market"], bev_spec, crop, nb.fish_key(scenario)) if market_cfg else None
         rows = []
         for f in cfg["feeding_rules"]:
             for lay in cfg["layouts"]:

@@ -3,7 +3,7 @@
 Candidate model, pending review (Approval Batch 041). It joins the existing engine parts over a full year with
 fish harvest and restock and plant cut and replant:
 
-    fish      tilapia growth model (src/fish_growth.py), fed either a fixed % of body weight or the feeding
+    fish      the scenario fish's growth model (src/fish_growth.py; tilapia, common carp), fed either a fixed % of body weight or the feeding
               plan (src/feeding_schedule.py); harvested at market size and restocked the same day
     deaths    daily background rate plus lethal-limit events (src/fish_mortality.py, candidate Batch 043),
               mid case by default; mortality=None turns deaths off
@@ -101,21 +101,33 @@ def temp_function(water: Any, default_c: float):
     return lambda d: value
 
 
-def ration_pct(feeding: dict, weight_g: float, temp_c: float, do: float, nh3_n: float, fmodel: dict, gm: dict) -> float:
+def fish_key(scenario: dict) -> str:
+    """Species key of the scenario fish ("tilapia" when the scenario names none)."""
+    return ((scenario.get("fish_batch") or {}).get("species_id") or "fish_tilapia").removeprefix("fish_")
+
+
+def market_size_g(stage: dict, model: dict, species: str) -> float:
+    """Low end of the market size for the species' default channel (nitrogen_balance_models.json defaults)."""
+    channel = model["defaults"].get("market_channel_by_species", {}).get(species, model["defaults"]["market_channel"])
+    return stage["market_size_g_by_channel"][channel]["low"]
+
+
+def ration_pct(feeding: dict, weight_g: float, temp_c: float, do: float, nh3_n: float, fmodel: dict, gm: dict,
+               species: str = "tilapia") -> float:
     if feeding["source"] == "fixed_pct":
         return float(feeding["pct_body_weight"])
     if feeding["source"] == "feeding_schedule":
-        return feeding_schedule.ration("tilapia", weight_g, temp_c, do, nh3_n, fmodel, gm)["today_pct"]
+        return feeding_schedule.ration(species, weight_g, temp_c, do, nh3_n, fmodel, gm)["today_pct"]
     raise ValueError(f"unknown feeding source {feeding['source']!r}")
 
 
 def cycle_days(feeding: dict, stock_g: float, market_g: float, temp_for_day, do: float, gm: dict, fmodel: dict,
-               limit: int = 2000) -> int | None:
+               limit: int = 2000, species: str = "tilapia") -> int | None:
     """Days for one fish to grow from stock to market size at clean water (NH3 0). None if not within limit."""
     w = stock_g
     for d in range(limit):
         t = temp_for_day(d)
-        feed = w * ration_pct(feeding, w, t, do, 0.0, fmodel, gm) / 100.0
+        feed = w * ration_pct(feeding, w, t, do, 0.0, fmodel, gm, species) / 100.0
         w += fish_growth.fish_day(feed, w, t, gm, do_mg_l=do)["gain_g"]
         if w >= market_g:
             return d + 1
@@ -128,23 +140,24 @@ def staggered_cohorts(scenario: dict, feeding: dict, tanks: int, model: dict | N
     stagger rule), with their weights read off one fish grown at the scenario's water temperature, DO and clean
     water. Tank 1 is the newest."""
     model = model or load_model()
-    gm, fmodel, smodel = fish_growth.load_model(), feeding_schedule.load_model(), fish_stages.load_model()
-    tilapia = smodel["species"]["tilapia"]
-    stock_g = tilapia["min_growout_stocking_g"]["low"]
-    market_g = tilapia["market_size_g_by_channel"][model["defaults"]["market_channel"]]["low"]
-    limit = fish_stages.density_limit("tilapia", fish_stages.density_context(scenario, smodel), smodel)["high"]
+    fish = fish_key(scenario)
+    gm, fmodel, smodel = fish_growth.load_model(species=fish), feeding_schedule.load_model(), fish_stages.load_model()
+    stage = smodel["species"][fish]
+    stock_g = stage["min_growout_stocking_g"]["low"]
+    market_g = market_size_g(stage, model, fish)
+    limit = fish_stages.density_limit(fish, fish_stages.density_context(scenario, smodel), smodel)["high"]
     water = scenario["water_state"]
     temp, do = water.get("water_temperature_c", water.get("temperature_c")), water["dissolved_oxygen_mg_L"]
     tank_l = scenario["system"]["fish_tank_volume_l"] / tanks
     count = max(1, math.floor(limit * tank_l / 1000.0 * 1000.0 / market_g))
-    cyc = cycle_days(feeding, stock_g, market_g, lambda d: temp, do, gm, fmodel)
+    cyc = cycle_days(feeding, stock_g, market_g, lambda d: temp, do, gm, fmodel, species=fish)
     if cyc is None:
         raise ValueError("fish do not reach market size at the scenario conditions")
     ages = [round(i * cyc / tanks) for i in range(tanks)]
     weights, w = {}, stock_g
     for d in range(max(ages) + 1):
         weights[d] = w
-        feed = w * ration_pct(feeding, w, temp, do, 0.0, fmodel, gm) / 100.0
+        feed = w * ration_pct(feeding, w, temp, do, 0.0, fmodel, gm, fish) / 100.0
         w += fish_growth.fish_day(feed, w, temp, gm, do_mg_l=do)["gain_g"]
     return [{"tank": i + 1, "tank_volume_l": round(tank_l, 1), "count": count, "age_days": a,
              "average_weight_g": round(weights[a], 2), "total_biomass_kg": round(count * weights[a] / 1000.0, 4),
@@ -162,7 +175,8 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
     one tank and one bed (the check against the daily engine), and the scenario's own fish_mortality block.
     mortality is the fish deaths case ("low", "mid", "high") or None for no deaths."""
     model = model or load_model()
-    gm = fish_growth.load_model()
+    fish = fish_key(scenario)
+    gm = fish_growth.load_model(species=fish)
     fmodel = feeding_schedule.load_model()
     smodel = fish_stages.load_model()
     nmodel = nitrification_model.load_model()
@@ -180,11 +194,11 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
 
     # Fish design: stock and market size from the fish stage model, count so a tank reaches its density limit
     # at market size (the move rule), unless the caller fixes the count.
-    tilapia = smodel["species"]["tilapia"]
-    stock_g = stock_g or tilapia["min_growout_stocking_g"]["low"]
+    stage = smodel["species"][fish]
+    stock_g = stock_g or stage["min_growout_stocking_g"]["low"]
     context = density_context or fish_stages.density_context(scenario, smodel)
-    market_g = market_g or tilapia["market_size_g_by_channel"][model["defaults"]["market_channel"]]["low"]
-    limit_kg_m3 = fish_stages.density_limit("tilapia", context, smodel)["high"]
+    market_g = market_g or market_size_g(stage, model, fish)
+    limit_kg_m3 = fish_stages.density_limit(fish, context, smodel)["high"]
     if start_from_scenario:
         tanks, beds = 1, 1
         mcfg = scenario.get("fish_mortality") or {}
@@ -196,7 +210,7 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
     else:
         per_tank_count = max(1, math.floor(limit_kg_m3 * per_tank_l / 1000.0 * 1000.0 / market_g))
 
-    cyc = cycle_days(feeding, stock_g, market_g, temp_for_day, do, gm, fmodel)
+    cyc = cycle_days(feeding, stock_g, market_g, temp_for_day, do, gm, fmodel, species=fish)
     spacing = (cyc or 365) / tanks
     if days is None:
         days = math.ceil(365 / cyc) * cyc if cyc and not start_from_scenario else 365
@@ -249,12 +263,12 @@ def run(scenario: dict, feeding: dict, *, tanks: int = 1, beds: int = 1, uptake_
                     tot["stocked_kg"] += c["count"] * stock_g / 1000.0
             if not c["active"]:
                 continue
-            pct = ration_pct(feeding, c["w"], t, do, nh3_n, fmodel, gm)
+            pct = ration_pct(feeding, c["w"], t, do, nh3_n, fmodel, gm, fish)
             per_fish = c["w"] * pct / 100.0
             feed_g += per_fish * c["count"]
             c["w"] += fish_growth.fish_day(per_fish, c["w"], t, gm, do_mg_l=do, nh3_n_mg_l=nh3_n)["gain_g"]
             if mortality:
-                fm = fish_mortality.day_deaths("tilapia", c["count"], c["w"], mortality, carry=c.get("carry", 0.0),
+                fm = fish_mortality.day_deaths(fish, c["count"], c["w"], mortality, carry=c.get("carry", 0.0),
                                                nh3_n_mg_l=nh3_n, do_min_mg_l=do, temp_c=t, model=mmodel)
                 c["count"] -= fm["deaths"]
                 c["carry"] = fm["carry"]

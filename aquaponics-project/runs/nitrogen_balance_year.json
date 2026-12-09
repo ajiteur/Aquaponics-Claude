@@ -13,7 +13,10 @@
       {"id": "game_lettuce", "label": "Farm game starter unit: 2,000 L fish tank, 11.25 m2 lettuce raft", "crop": "lettuce",
        "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json"},
       {"id": "balanced_lettuce", "label": "Same raft, fish tank resized to the UVI design feed ratio", "crop": "lettuce",
-       "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json", "balance_to_design_ratio": true}
+       "scenario": "data/simulation/scenarios/lettuce_raft_crop_cycle.json", "balance_to_design_ratio": true},
+      {"id": "balanced_basil_carp", "label": "Balanced basil unit with common carp instead of tilapia (Batch 057 carp growth model)", "crop": "basil",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
+       "scenario_overrides": {"fish_batch.species_id": "fish_common_carp"}, "_carp": "Stocked at 30 g, sold at 600 g (fish_stage_models.json, CARP_0006). Water held at the scenario's 28 C, which uses the carp table's 26+ C row (low confidence)."}
     ],
     "feeding_rules": [
       {"id": "old_1pct", "source": "fixed_pct", "pct_body_weight": 1.0,
