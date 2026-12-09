@@ -4,17 +4,17 @@ domain: "market_prices"
 topic: "Costs and Economics"
 type: "market_price_report"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "eumofa_mh_7_2024"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/species_price_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - market_prices
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/market-prices
   - market/netherlands
@@ -23,8 +23,6 @@ tags:
 # SPP_0006
 
 > EUMOFA Monthly Highlights 7/2024: extra-EU import price of frozen catfish fillets (CN 03046200, mainly pangasius) from Viet Nam 2.85 EUR/kg in week 23/2024; range 2.12-3.95 EUR/kg in weeks 1-23 of 2024 and 1.83-3.95 EUR/kg from week 24/2021 to week 23/2024.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 058 A12: accept SPP_0006
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

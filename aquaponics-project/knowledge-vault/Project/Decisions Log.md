@@ -2,6 +2,12 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-09: Approval Batches 054 (additions), 056, 057, 058 and 061 approved
+
+- **Approve the daily list as recommended.** Decided by Ajit ("All recommended", 2026-12-09 18:22 Europe/Amsterdam), the first list under the one-PR-a-day rule. Nineteen truths are accepted. See [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]].
+- **Single-source and mirror-read truths stay candidates.** LEG_0002, 0003, 0005, 0013, 0014, SPP_0002, 0003 (one source each) and HSOP_0003, 0004 (FAO read through a mirror). The batch notes said "Accept"; the Gatekeeper's list recommended "keep", and Ajit approved that list.
+- **Decided but not built yet:** wire the Batch 058 prices when each species gets its run fields; water spinach and crop checks in India (056 C2); SOP steps as game actions (061 C5); pest work (061 E9).
+
 ## 2026-12-09: Write SOPs and model the harvest options (plan C)
 
 - **Four SOPs plus a partial-harvest option in the year run.** Asked by Ajit (2026-12-09): are there SOPs for harvest and stocking, and how does the unit keep running through a fish harvest. Ajit chose plan C on 2026-12-09: SOP notes from existing truths, research for the gaps (acclimation, killing, plant cut method), purge and empty days in the year run, and sequential rearing as a model option. Claude recommended plan A (without sequential rearing); Glados rated sequential rearing "not now" because staggered tanks already give a steady rhythm. Ajit chose to see it. See [[Project/Approvals/Approval Batch 061|Approval Batch 061]].

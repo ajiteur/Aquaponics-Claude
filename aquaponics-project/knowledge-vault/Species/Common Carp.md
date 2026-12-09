@@ -66,7 +66,7 @@ Check each note's context (system, location, temperature) before reusing a value
 ### [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
-- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (provisional)
+- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (accepted, approved)
 - [[Truths/System Basics/LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan|LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan]] (provisional)
 - [[Truths/System Basics/LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its|LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its]] (provisional)
 

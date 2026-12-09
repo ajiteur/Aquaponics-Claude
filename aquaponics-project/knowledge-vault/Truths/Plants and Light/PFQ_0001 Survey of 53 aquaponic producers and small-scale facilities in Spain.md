@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Plants and Light"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "suarez_caceres_2022_aquacult_int_30_517"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/problem_frequency_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/plant-pests-diseases
 ---
@@ -22,8 +22,6 @@ tags:
 # PFQ_0001
 
 > Survey of 53 aquaponic producers and small-scale facilities in Spain and Latin America (Suárez-Cáceres et al. 2022): 'The main pests affecting the crops were aphids (47.2%), white flies (32.1%)', 'mites (red spider…) (15.1%) and caterpillars (11.3%)'. About 9.4 % of respondents reported no pests. The share is of respondents that reported the pest; no period or rate per year is given.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 E1: accept PFQ_0001
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Plants and Light"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "suarez_caceres_2022_aquacult_int_30_517"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/problem_frequency_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/plant-pests-diseases
 ---
@@ -22,8 +22,6 @@ tags:
 # PFQ_0002
 
 > Same survey (Suárez-Cáceres et al. 2022): 'The main diseases in their crops were fungal related, 52.8% aerial (powdery mildew, botrytis, mildew, etc.) and 13.2% affected the roots.' '5.7% indicated bacterial and virus diseases.' Shares are of respondents; no period is given.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 E2: accept PFQ_0002
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

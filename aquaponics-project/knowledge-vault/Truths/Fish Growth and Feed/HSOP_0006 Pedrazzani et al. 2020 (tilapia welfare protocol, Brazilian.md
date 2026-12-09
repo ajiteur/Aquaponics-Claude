@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "measurement"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "pedrazzani_2020_front_vet_sci_7_606388"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/harvest_stocking_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # HSOP_0006
 
 > Pedrazzani et al. 2020 (tilapia welfare protocol, Brazilian semi-intensive farms) observed ice slurry, asphyxia in air and decapitation at slaughter; for decapitation, 'The average time for loss of OR and VER were 257.36 ± 121.42 and 301.87 ± 120.16 s, respectively.' The authors state that these methods 'do not promote instant unconsciousness' and 'cannot be considered humane'. They note uncertainty about the effectiveness of electrical stunning for tilapia as then developed.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 A6: accept HSOP_0006
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

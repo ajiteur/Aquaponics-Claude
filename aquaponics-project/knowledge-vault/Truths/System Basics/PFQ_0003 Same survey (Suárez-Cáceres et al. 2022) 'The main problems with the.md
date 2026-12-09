@@ -4,17 +4,17 @@ domain: "operations"
 topic: "System Basics"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "suarez_caceres_2022_aquacult_int_30_517"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/problem_frequency_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/system-basics
   - concept/fish-diseases
   - concept/maintenance-materials
@@ -23,8 +23,6 @@ tags:
 # PFQ_0003
 
 > Same survey (Suárez-Cáceres et al. 2022): 'The main problems with the animal production were fungal diseases (11.3%), poor water quality (17.0%) and algae (3.8%).' About 24.5 % reported no fish problems. 'The main problems reported by the respondents were regarding the maintenance of the systems (73.6%)', then 'a lack of knowledge or expertise (20.8%), economic issues (9.4%) and difficulties in the construction (7.5%).'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 E3: accept PFQ_0003
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

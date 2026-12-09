@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "srac_454_rakocy_masser_losordo_aquaponics"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/harvest_stocking_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
   - species/tilapia
@@ -23,8 +23,6 @@ tags:
 # HSOP_0002
 
 > In the UVI commercial-scale aquaponic system, 'Production is staggered so one of the rearing tanks is harvested every 6 weeks.' At harvest the rearing tank is drained and all of the fish are removed; 'The rearing tank is then refilled with the same water and immediately restocked with fingerlings.' 'An alternative method is to crowd the fish with screens and pump them to another tank with a fish pump.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 A2: accept HSOP_0002
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

@@ -16,13 +16,13 @@ Where the 574 truths sit, so you can see which areas are growing and which are t
 | [[Truths/Nitrogen Cycle/Nitrogen Cycle\|Nitrogen Cycle]] | 68 | 94 | 43 | 32 |
 | [[Truths/pH and Alkalinity/pH and Alkalinity\|pH and Alkalinity]] | 36 | 47 | 27 | 12 |
 | [[Truths/Oxygen and Water Quality/Oxygen and Water Quality\|Oxygen and Water Quality]] | 43 | 95 | 37 | 29 |
-| [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 125 | 163 | 75 | 35 |
-| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 88 | 115 | 48 | 40 |
+| [[Truths/Fish Growth and Feed/Fish Growth and Feed\|Fish Growth and Feed]] | 125 | 163 | 82 | 35 |
+| [[Truths/Plants and Light/Plants and Light\|Plants and Light]] | 88 | 115 | 52 | 40 |
 | [[Truths/Energy and Climate/Energy and Climate\|Energy and Climate]] | 41 | 56 | 22 | 23 |
-| [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 65 | 79 | 19 | 30 |
+| [[Truths/Costs and Economics/Costs and Economics\|Costs and Economics]] | 65 | 79 | 21 | 30 |
 | [[Truths/Components and Design/Components and Design\|Components and Design]] | 49 | 68 | 32 | 20 |
 | [[Truths/Published Systems/Published Systems\|Published Systems]] | 10 | 16 | 7 | 2 |
-| [[Truths/System Basics/System Basics\|System Basics]] | 49 | 69 | 26 | 21 |
+| [[Truths/System Basics/System Basics\|System Basics]] | 49 | 69 | 32 | 21 |
 
 ## Concepts, smallest first
 
@@ -50,33 +50,33 @@ Where the 574 truths sit, so you can see which areas are growing and which are t
 | [[Concepts/Nitrite and Nitrate Limits\|Nitrite and Nitrate Limits]] | Nitrogen Cycle | 10 | 2 |
 | [[Concepts/System Sizing Ratios\|System Sizing Ratios]] | Components and Design | 11 | 5 |
 | [[Concepts/Water Temperature Control and Measurement\|Water Temperature Control and Measurement]] | Oxygen and Water Quality | 11 | 2 |
-| [[Concepts/Basil Yield and Harvest\|Basil Yield and Harvest]] | Plants and Light | 12 | 7 |
+| [[Concepts/Basil Yield and Harvest\|Basil Yield and Harvest]] | Plants and Light | 12 | 8 |
 | [[Concepts/pH Operating Range\|pH Operating Range]] | pH and Alkalinity | 12 | 3 |
 | [[Concepts/Plant Nitrogen Uptake\|Plant Nitrogen Uptake]] | Nitrogen Cycle | 14 | 3 |
-| [[Concepts/Fish Diseases and Parasites\|Fish Diseases and Parasites]] | Fish Growth and Feed | 15 | 6 |
+| [[Concepts/Fish Diseases and Parasites\|Fish Diseases and Parasites]] | Fish Growth and Feed | 15 | 8 |
 | [[Concepts/Labour\|Labour]] | Costs and Economics | 15 | 4 |
 | [[Concepts/Oxygen Demand and Saturation\|Oxygen Demand and Saturation]] | Oxygen and Water Quality | 15 | 8 |
 | [[Concepts/Lettuce in Warm Water\|Lettuce in Warm Water]] | Plants and Light | 16 | 7 |
 | [[Concepts/Greenhouse Cooling\|Greenhouse Cooling]] | Energy and Climate | 17 | 9 |
 | [[Concepts/Planting Density\|Planting Density]] | Plants and Light | 17 | 13 |
-| [[Concepts/Species Legal Status by Market\|Species Legal Status by Market]] | System Basics | 17 | 0 |
-| [[Concepts/Plant Pests and Diseases\|Plant Pests and Diseases]] | Plants and Light | 18 | 7 |
+| [[Concepts/Species Legal Status by Market\|Species Legal Status by Market]] | System Basics | 17 | 5 |
+| [[Concepts/Plant Pests and Diseases\|Plant Pests and Diseases]] | Plants and Light | 18 | 9 |
 | [[Concepts/Pumps and Aeration\|Pumps and Aeration]] | Components and Design | 18 | 8 |
 | [[Concepts/Water Temperature Limits\|Water Temperature Limits]] | Oxygen and Water Quality | 21 | 7 |
 | [[Concepts/Ammonia Toxicity (NH3 and TAN)\|Ammonia Toxicity (NH3 and TAN)]] | Nitrogen Cycle | 22 | 13 |
 | [[Concepts/Feed Conversion (FCR)\|Feed Conversion (FCR)]] | Fish Growth and Feed | 22 | 12 |
-| [[Concepts/Fish Production per Tank Volume\|Fish Production per Tank Volume]] | Fish Growth and Feed | 22 | 7 |
-| [[Concepts/Farm Routines and Records\|Farm Routines and Records]] | Fish Growth and Feed | 23 | 11 |
-| [[Concepts/Fish Life Stages and Tank Moves\|Fish Life Stages and Tank Moves]] | Fish Growth and Feed | 24 | 11 |
+| [[Concepts/Fish Production per Tank Volume\|Fish Production per Tank Volume]] | Fish Growth and Feed | 22 | 8 |
+| [[Concepts/Farm Routines and Records\|Farm Routines and Records]] | Fish Growth and Feed | 23 | 16 |
+| [[Concepts/Fish Life Stages and Tank Moves\|Fish Life Stages and Tank Moves]] | Fish Growth and Feed | 24 | 14 |
 | [[Concepts/Fish Growth and Temperature\|Fish Growth and Temperature]] | Fish Growth and Feed | 27 | 12 |
-| [[Concepts/Maintenance and Safe Materials\|Maintenance and Safe Materials]] | Components and Design | 27 | 18 |
-| [[Concepts/Seedling Nursery and Transplant Readiness\|Seedling Nursery and Transplant Readiness]] | Plants and Light | 27 | 16 |
-| [[Concepts/Fish Survival and Deaths\|Fish Survival and Deaths]] | Fish Growth and Feed | 28 | 7 |
+| [[Concepts/Maintenance and Safe Materials\|Maintenance and Safe Materials]] | Components and Design | 27 | 19 |
+| [[Concepts/Seedling Nursery and Transplant Readiness\|Seedling Nursery and Transplant Readiness]] | Plants and Light | 27 | 17 |
+| [[Concepts/Fish Survival and Deaths\|Fish Survival and Deaths]] | Fish Growth and Feed | 28 | 8 |
 | [[Concepts/Water Use per kg\|Water Use per kg]] | System Basics | 28 | 11 |
 | [[Concepts/Dissolved Oxygen Needs\|Dissolved Oxygen Needs]] | Oxygen and Water Quality | 29 | 15 |
 | [[Concepts/Growing Methods Compared\|Growing Methods Compared]] | System Basics | 30 | 17 |
 | [[Concepts/Nitrification Rate and Biofilter Sizing\|Nitrification Rate and Biofilter Sizing]] | Nitrogen Cycle | 38 | 17 |
-| [[Concepts/Market Prices\|Market Prices]] | Costs and Economics | 44 | 9 |
+| [[Concepts/Market Prices\|Market Prices]] | Costs and Economics | 44 | 11 |
 | [[Concepts/Fish Feeding and Ration\|Fish Feeding and Ration]] | Fish Growth and Feed | 45 | 26 |
 
 ## Species and markets

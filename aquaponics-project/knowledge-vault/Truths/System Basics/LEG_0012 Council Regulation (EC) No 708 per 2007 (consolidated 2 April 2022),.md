@@ -4,17 +4,17 @@ domain: "regulation"
 topic: "System Basics"
 type: "legal_status"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "eu_708_2007_consolidated_2022"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/species_legal_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - regulation
-  - candidate
+  - accepted
   - topic/system-basics
   - concept/species-legal-status
   - market/netherlands
@@ -23,8 +23,6 @@ tags:
 # LEG_0012
 
 > Council Regulation (EC) No 708/2007 (consolidated 2 April 2022), Annex IV Part A lists 25 species, among them Oncorhynchus mykiss (rainbow trout), Clarias gariepinus (African catfish) and Cyprinus carpio (common carp). Pangasianodon hypophthalmus (striped catfish), Lates calcarifer (barramundi) and Labeo rohita (rohu) are not in Annex IV, so the alien-species rules apply to them; Article 2(7) exempts movements to a closed aquaculture facility (Article 3(3): land-based, 'involves recirculation of water', no escape).
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 058 A1: accept LEG_0012
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

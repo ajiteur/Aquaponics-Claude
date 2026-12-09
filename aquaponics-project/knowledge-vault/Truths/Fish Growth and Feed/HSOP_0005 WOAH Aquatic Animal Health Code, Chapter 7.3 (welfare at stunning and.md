@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "guidance"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "woah_aquatic_code_ch_7_3_stunning_killing"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/harvest_stocking_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/farm-routines-records
 ---
@@ -22,8 +22,6 @@ tags:
 # HSOP_0005
 
 > WOAH Aquatic Animal Health Code, Chapter 7.3 (welfare at stunning and killing of farmed fish): ice chilling in holding water, carbon dioxide in holding water, salt or ammonia baths, asphyxiation by removal from water and exsanguination without stunning 'have been shown to result in poor fish welfare' and should not be used where the stunning methods are feasible. Percussive stunning is 'a blow of sufficient strength to the head applied above or immediately adjacent to the brain'; electrical stunning applies 'an electrical current of sufficient strength and duration'. 'Fish should not be fasted (deprived of food) before killing for longer than is necessary.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -48,7 +46,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 A5: accept HSOP_0005
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

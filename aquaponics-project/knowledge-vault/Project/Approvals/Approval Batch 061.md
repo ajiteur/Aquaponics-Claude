@@ -1,6 +1,6 @@
 # Approval Batch 061
 
-Status: waiting for Ajit. Opened 2026-12-09 in the thread "Write harvest and stocking SOPs". Ajit chose plan C on 2026-12-09: SOPs from existing truths, research for the gaps, purge and empty days in the year run, and a partial-harvest option (sequential rearing). Notes: [[Project/SOP Fish Stocking|SOP Fish Stocking]], [[Project/SOP Fish Harvest|SOP Fish Harvest]], [[Project/SOP Plant Transplant|SOP Plant Transplant]], [[Project/SOP Plant Harvest|SOP Plant Harvest]]. Report: `data/sources/research_reports/markdown/Harvest and stocking practice.md`.
+Status: Approved as recommended by Ajit on 2026-12-09 (18:22 Europe/Amsterdam, "All recommended"); see [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]]. Opened 2026-12-09 in the thread "Write harvest and stocking SOPs". Ajit chose plan C on 2026-12-09: SOPs from existing truths, research for the gaps, purge and empty days in the year run, and a partial-harvest option (sequential rearing). Notes: [[Project/SOP Fish Stocking|SOP Fish Stocking]], [[Project/SOP Fish Harvest|SOP Fish Harvest]], [[Project/SOP Plant Transplant|SOP Plant Transplant]], [[Project/SOP Plant Harvest|SOP Plant Harvest]]. Report: `data/sources/research_reports/markdown/Harvest and stocking practice.md`.
 
 Model results are scenario estimates, not validated. Not fish safety.
 

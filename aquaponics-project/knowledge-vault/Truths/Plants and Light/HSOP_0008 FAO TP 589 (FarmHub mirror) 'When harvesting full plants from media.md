@@ -4,17 +4,17 @@ domain: "crop"
 topic: "Plants and Light"
 type: "guidance"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_tp589_somerville_2014"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/harvest_stocking_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - crop
-  - candidate
+  - accepted
   - topic/plants-light
   - concept/seedling-nursery
   - species/lettuce
@@ -23,8 +23,6 @@ tags:
 # HSOP_0008
 
 > FAO TP 589 (FarmHub mirror): 'When harvesting full plants from media beds (i.e. lettuce), make sure the entire root system is removed.' 'Leaving roots and leaves in the system can encourage disease.' Discarded roots go to a compost bin. Staggered planting 'allows for continual harvest and transplant'. SRAC 454: 'Lettuce production is usually staggered so that one crop is harvested each week, and a new one is immediately planted.'
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 A8: accept HSOP_0008
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

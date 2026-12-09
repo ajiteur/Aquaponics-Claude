@@ -4,17 +4,17 @@ domain: "regulation"
 topic: "System Basics"
 type: "production_context"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "fao_casip_clarias_thefishsite"
 source_tier: "tier_2"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/species_legal_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - regulation
-  - candidate
+  - accepted
   - topic/system-basics
   - concept/species-legal-status
   - market/netherlands
@@ -23,8 +23,6 @@ tags:
 # LEG_0008
 
 > FAO Cultured Aquatic Species fact sheet for North African catfish (reproduced by The Fish Site, 2012): 'almost pan-African distribution'; 'Nigeria is by far the largest producer of farmed North' African catfish; in Europe 'African catfish are produced through recirculation aquaculture systems (RAS)' (Netherlands, Belgium); Egypt is named as a place where 'farming activities also occur'; adults have an 'air-breathing labyrinthic organ arising from gill arches'.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Source
 
@@ -44,7 +42,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 056 A8: accept LEG_0008
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

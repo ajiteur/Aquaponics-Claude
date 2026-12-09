@@ -1,6 +1,6 @@
 # Approval Batch 056
 
-Status: waiting for Ajit. Opened 2026-12-08 in the thread "List banned fish and crops by market". Ajit asked for a list of banned fish and seeds in India and the EU, used as a filter before economic ranking, and a check of where African catfish grows legally (plan B, approved by Ajit 2026-12-08).
+Status: Approved as recommended by Ajit on 2026-12-09 (18:22 Europe/Amsterdam, "All recommended"); see [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]]. Opened 2026-12-08 in the thread "List banned fish and crops by market". Ajit asked for a list of banned fish and seeds in India and the EU, used as a filter before economic ranking, and a check of where African catfish grows legally (plan B, approved by Ajit 2026-12-08).
 
 Evidence: `data/knowledge/atomic_facts/species_legal_facts.json`. Register: `data/knowledge/regulatory/species_legal_status_v0.json`. Report: `data/sources/research_reports/markdown/Species legal status by market.md`. Answer note: [[Learnings/Species Legal Status|Species Legal Status]].
 

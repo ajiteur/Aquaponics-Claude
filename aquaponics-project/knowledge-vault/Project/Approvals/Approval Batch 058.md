@@ -1,6 +1,6 @@
 # Approval Batch 058
 
-Status: waiting for Ajit. Opened 2026-12-09 in the thread "Add many crops and fish to the catalogue". Scope: legal status and price card fields for the shortlist (Option A, 10 crops and 5 fish). The run fields wait for the gap audit template (Batch 057).
+Status: Approved as recommended by Ajit on 2026-12-09 (18:22 Europe/Amsterdam, "All recommended"); see [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]]. Opened 2026-12-09 in the thread "Add many crops and fish to the catalogue". Scope: legal status and price card fields for the shortlist (Option A, 10 crops and 5 fish). The run fields wait for the gap audit template (Batch 057).
 
 Evidence: `data/knowledge/atomic_facts/species_legal_facts.json` (LEG_0012-0017), `data/knowledge/atomic_facts/species_price_facts.json` (SPP_0001-0010). Register rows: `data/knowledge/regulatory/species_legal_status_v0.json`. Price lines: `data/catalog/candidates_batch_058_v0.jsonl`. Report: `data/sources/research_reports/markdown/Many species legal and price first pass.md`. Answer note: [[Learnings/Species Legal Status|Species Legal Status]] section 6.
 

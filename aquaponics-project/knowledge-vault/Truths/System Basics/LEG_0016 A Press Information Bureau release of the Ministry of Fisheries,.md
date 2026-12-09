@@ -4,17 +4,17 @@ domain: "regulation"
 topic: "System Basics"
 type: "legal_status"
 confidence: "high"
-status: "provisional"
+status: "accepted"
 source_id: "pib_coldwater_trout_2026"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/species_legal_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - regulation
-  - candidate
+  - accepted
   - topic/system-basics
   - concept/species-legal-status
   - market/india
@@ -23,8 +23,6 @@ tags:
 # LEG_0016
 
 > A Press Information Bureau release of the Ministry of Fisheries, Animal Husbandry and Dairying (18 October 2026) says trout production in India 'grew six-fold in the last decade' to nearly 5,000 MT a year, supported under PMMSY in Uttarakhand, Himachal Pradesh, Jammu and Kashmir, Ladakh, Sikkim and Arunachal Pradesh, with Munsyari (Uttarakhand) a hub for rainbow trout culture.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -49,7 +47,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 058 A5: accept LEG_0016
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

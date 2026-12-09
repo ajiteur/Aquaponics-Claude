@@ -30,7 +30,7 @@ Check each note's context before reusing a value.
 - [[Truths/Costs and Economics/PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)|PRC_0017 The French wholesale market news service (RNM, FranceAgriMer)]] (accepted, approved)
 - [[Truths/Costs and Economics/PRC_0018 Trade reports say European winter basil depends on air-freighted|PRC_0018 Trade reports say European winter basil depends on air-freighted]] (provisional)
 - [[Truths/Costs and Economics/SPP_0002 EUMOFA rainbow trout profile, ex-farm prices (EUR per kg) France 4.00|SPP_0002 EUMOFA rainbow trout profile, ex-farm prices (EUR per kg) France 4.00]] (provisional)
-- [[Truths/Costs and Economics/SPP_0006 EUMOFA Monthly Highlights 7 per 2024 extra-EU import price of frozen|SPP_0006 EUMOFA Monthly Highlights 7 per 2024 extra-EU import price of frozen]] (provisional)
+- [[Truths/Costs and Economics/SPP_0006 EUMOFA Monthly Highlights 7 per 2024 extra-EU import price of frozen|SPP_0006 EUMOFA Monthly Highlights 7 per 2024 extra-EU import price of frozen]] (accepted, approved)
 - [[Truths/Costs and Economics/SPP_0010 VBT (Belgian auction federation) weekly producer prices, week 43 of|SPP_0010 VBT (Belgian auction federation) weekly producer prices, week 43 of]] (provisional)
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices]] (provisional)
 
@@ -54,11 +54,11 @@ Check each note's context before reusing a value.
 ### [[Truths/System Basics/System Basics|System Basics]]
 
 - [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
-- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (provisional)
+- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (accepted, approved)
 - [[Truths/System Basics/LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan|LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan]] (provisional)
 - [[Truths/System Basics/LEG_0006 The NVWA names a permit for fish farms page 'Viskwekerij vergunning',|LEG_0006 The NVWA names a permit for fish farms page 'Viskwekerij vergunning',]] (provisional)
-- [[Truths/System Basics/LEG_0008 FAO Cultured Aquatic Species fact sheet for North African catfish|LEG_0008 FAO Cultured Aquatic Species fact sheet for North African catfish]] (provisional)
-- [[Truths/System Basics/LEG_0012 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0012 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (provisional)
+- [[Truths/System Basics/LEG_0008 FAO Cultured Aquatic Species fact sheet for North African catfish|LEG_0008 FAO Cultured Aquatic Species fact sheet for North African catfish]] (accepted, approved)
+- [[Truths/System Basics/LEG_0012 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0012 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (accepted, approved)
 - [[Truths/System Basics/LEG_0013 The Union list of invasive alien species of Union concern|LEG_0013 The Union list of invasive alien species of Union concern]] (provisional)
 - [[Truths/System Basics/LEG_0014 The NVWA register of aquaculture businesses holding alien species|LEG_0014 The NVWA register of aquaculture businesses holding alien species]] (provisional)
 

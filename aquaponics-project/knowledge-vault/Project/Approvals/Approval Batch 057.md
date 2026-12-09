@@ -1,6 +1,6 @@
 # Approval Batch 057
 
-Status: waiting for Ajit. Opened 2026-12-09 in the thread "Audit the whole system for gaps before adding species". Ajit chose option A on 2026-12-09: fix the four run gaps first, then populate many crops and fish. Plan and audit: [[Project/Whole System Gap Audit|Whole System Gap Audit]].
+Status: Approved as recommended by Ajit on 2026-12-09 (18:22 Europe/Amsterdam, "All recommended"); see [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]]. Opened 2026-12-09 in the thread "Audit the whole system for gaps before adding species". Ajit chose option A on 2026-12-09: fix the four run gaps first, then populate many crops and fish. Plan and audit: [[Project/Whole System Gap Audit|Whole System Gap Audit]].
 
 No new atomic truths. All items are model and profile values for scenario use. Model results are scenario estimates, not validated.
 

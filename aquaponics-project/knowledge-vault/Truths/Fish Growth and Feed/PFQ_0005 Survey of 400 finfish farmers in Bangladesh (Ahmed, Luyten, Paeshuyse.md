@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "finding"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "ahmed_luyten_paeshuyse_2025_aquacult_int_33_184"
 source_tier: "tier_1"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/problem_frequency_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-diseases
   - concept/fish-survival
@@ -23,8 +23,6 @@ tags:
 # PFQ_0005
 
 > Survey of 400 finfish farmers in Bangladesh (Ahmed, Luyten, Paeshuyse 2025), May 2020 to May 2022: 'about 69.50% (n=278) of the respondent farmers mentioned that they were afected by fsh disease occurrences'; 'The majority of the farmers (64%) reported low mortality' during disease events (22 % high mortality); 'Most farmers (83%) experienced disease occurrences between October and March.' Occurrence ranged from 8 % to 100 % between upazilas.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 061 E5: accept PFQ_0005
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

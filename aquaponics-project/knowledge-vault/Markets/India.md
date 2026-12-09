@@ -44,7 +44,7 @@ Check each note's context before reusing a value.
 - [[Truths/Costs and Economics/SPP_0004 Tridge price page for fresh rohu in India latest wholesale INR 181|SPP_0004 Tridge price page for fresh rohu in India latest wholesale INR 181]] (provisional)
 - [[Truths/Costs and Economics/SPP_0005 Mugaonkar, Kumar and Biradar (2019), survey of pangas (Pangasianodon|SPP_0005 Mugaonkar, Kumar and Biradar (2019), survey of pangas (Pangasianodon]] (provisional)
 - [[Truths/Costs and Economics/SPP_0007 Divu et al. (2024), Asian seabass mariculture in India current market|SPP_0007 Divu et al. (2024), Asian seabass mariculture in India current market]] (provisional)
-- [[Truths/Costs and Economics/SPP_0008 ICAR-CIBA seed sale list Asian seabass freshwater-acclimated seed Rs|SPP_0008 ICAR-CIBA seed sale list Asian seabass freshwater-acclimated seed Rs]] (provisional)
+- [[Truths/Costs and Economics/SPP_0008 ICAR-CIBA seed sale list Asian seabass freshwater-acclimated seed Rs|SPP_0008 ICAR-CIBA seed sale list Asian seabass freshwater-acclimated seed Rs]] (accepted, approved)
 - [[Truths/Costs and Economics/SPP_0009 OneIndia vegetable price page for Bangalore (8 December 2026) tomato|SPP_0009 OneIndia vegetable price page for Bangalore (8 December 2026) tomato]] (provisional)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
@@ -74,12 +74,12 @@ Check each note's context before reusing a value.
 
 ### [[Truths/System Basics/System Basics|System Basics]]
 
-- [[Truths/System Basics/LEG_0001 The Department of Fisheries (Government of India), in its reply|LEG_0001 The Department of Fisheries (Government of India), in its reply]] (provisional)
+- [[Truths/System Basics/LEG_0001 The Department of Fisheries (Government of India), in its reply|LEG_0001 The Department of Fisheries (Government of India), in its reply]] (accepted, approved)
 - [[Truths/System Basics/LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April|LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April]] (provisional)
 - [[Truths/System Basics/LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its|LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its]] (provisional)
 - [[Truths/System Basics/LEG_0011 MICoR (Australian Government export conditions database) for Lactuca|LEG_0011 MICoR (Australian Government export conditions database) for Lactuca]] (provisional)
 - [[Truths/System Basics/LEG_0015 The Department of Fisheries (Government of India) Annual Report 2025|LEG_0015 The Department of Fisheries (Government of India) Annual Report 2025]] (provisional)
-- [[Truths/System Basics/LEG_0016 A Press Information Bureau release of the Ministry of Fisheries,|LEG_0016 A Press Information Bureau release of the Ministry of Fisheries,]] (provisional)
+- [[Truths/System Basics/LEG_0016 A Press Information Bureau release of the Ministry of Fisheries,|LEG_0016 A Press Information Bureau release of the Ministry of Fisheries,]] (accepted, approved)
 - [[Truths/System Basics/LEG_0017 Gupta, Nigam and Kapila (2022), a review of underutilized plants|LEG_0017 Gupta, Nigam and Kapila (2022), a review of underutilized plants]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]

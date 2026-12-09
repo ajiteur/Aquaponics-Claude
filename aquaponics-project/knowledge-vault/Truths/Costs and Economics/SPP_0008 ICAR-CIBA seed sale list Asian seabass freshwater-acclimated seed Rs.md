@@ -4,17 +4,17 @@ domain: "market_prices"
 topic: "Costs and Economics"
 type: "market_price_report"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "icar_ciba_seed_sales"
 source_tier: "tier_1"
 source_gate: "conditional"
 source_file: "data/knowledge/atomic_facts/species_price_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - market_prices
-  - candidate
+  - accepted
   - topic/costs-economics
   - concept/market-prices
   - market/india
@@ -23,8 +23,6 @@ tags:
 # SPP_0008
 
 > ICAR-CIBA seed sale list: Asian seabass freshwater-acclimated seed Rs 5 per piece at 1.0-1.4 cm, Rs 8.5 at 1.5-1.9 cm, Rs 10.5 at 2.0-2.4 cm, and above 2.5 cm Rs 10.5 plus Rs 3.5 per cm. Undated page.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -51,7 +49,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 058 A14: accept SPP_0008
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 

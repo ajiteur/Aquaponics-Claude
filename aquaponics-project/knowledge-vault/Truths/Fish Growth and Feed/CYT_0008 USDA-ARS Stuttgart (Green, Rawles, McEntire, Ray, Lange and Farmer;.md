@@ -4,17 +4,17 @@ domain: "operations"
 topic: "Fish Growth and Feed"
 type: "range"
 confidence: "medium"
-status: "provisional"
+status: "accepted"
 source_id: "usda_ars_green_stocker_tilapia_biofloc"
 source_tier: "tier_2"
 source_gate: "trusted"
 source_file: "data/knowledge/atomic_facts/cycle_timeline_facts.json"
-approved_by: null
-approved_date: null
+approved_by: "Ajit"
+approved_date: "2026-12-09"
 tags:
   - truth
   - operations
-  - candidate
+  - accepted
   - topic/fish-growth-feed
   - concept/fish-life-stages
   - concept/fish-production-density
@@ -24,8 +24,6 @@ tags:
 # CYT_0008
 
 > USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer; World Aquaculture Society meeting abstract, year not shown): tilapia fingerlings are 'often grown to stocker size (ca. 100-150 g/fish)' before the population is thinned for grow-out to market size; in a 78-day outdoor biofloc trial, 12.9 g hybrid tilapia stocked at 100-300 fish/m2 reached a mean of 155.2 to 81.4 g as density rose, with 94.5 % survival and 20.1-30.5 kg/m3.
-
-**Candidate truth.** Not yet approved (`candidate_pending_user_review`).
 
 ## Context
 
@@ -50,7 +48,9 @@ tags:
 
 ## Approval
 
-- Not yet approved.
+- Accepted. Approved by Ajit on 2026-12-09.
+- Scope: Approval Batch 054 A8: accept CYT_0008
+- Record: Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)
 
 ## Contributes to
 
