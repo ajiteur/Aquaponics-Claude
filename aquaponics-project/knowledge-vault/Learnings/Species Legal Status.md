@@ -51,7 +51,7 @@ This table shows where catfish is legal and farmed. It does not say where it pay
 
 ## 4. Gaps
 
-- Crop culture in India: not checked (expected allowed).
+- Crop culture in India: water spinach checked 2026-12-09 (LEG_0017); the other crops are not checked.
 - State-level rules in the four Indian states.
 - NVWA permit conditions, and whether a small unit needs the full permit.
 - Whether a small aquaponic unit counts as a "closed aquaculture facility" in the EU.
@@ -77,6 +77,25 @@ Each row has a `recheck_by` date one year after it was read. One year is a judge
 | Indonesia list | KKP extract | Tier 1 (partial) |
 
 Full report: `data/sources/research_reports/markdown/Species legal status by market.md`.
+
+## 7. Many-species shortlist (added 2026-12-09)
+
+Candidates in [[Project/Approvals/Approval Batch 058|Approval Batch 058]]. Truths LEG_0012-0017. Prices for the same species are in `data/catalog/candidates_batch_058_v0.jsonl` (SPP_0001-0010).
+
+| Species | India | EU | Netherlands |
+|---|---|---|---|
+| Rainbow trout | Allowed (LEG_0015, LEG_0016) | Allowed, Annex IV (LEG_0012) | Permit needed |
+| Pangasius | Allowed, no ban found (LEG_0015, low confidence) | Conditions: closed facility (LEG_0012) | Permit needed |
+| Rohu | Allowed, native (LEG_0015) | Conditions: closed facility | Permit needed |
+| Barramundi | Allowed, native (LEG_0015) | Conditions: closed facility | Permit needed |
+| Water spinach | Allowed, no ban found (LEG_0017, low confidence) | Allowed (LEG_0003) | Allowed |
+| Pak choi, Swiss chard, mint, tomato, amaranth, kale, watercress, cucumber, pepper | Not checked | Allowed, not on the invasive list (LEG_0013) | Allowed |
+
+No new species is banned in India, the EU or the Netherlands. In the Netherlands, every fish needs the NVWA fish farm permit. Pangasius, rohu and barramundi also need a closed unit in the EU, like tilapia.
+
+**Conflict flagged.** The Department of Fisheries Annual Report 2025 says only GIFT tilapia is permitted in closed or confined water. The 2020 guideline (LEG_0002) says Nile tilapia or improved strains. The tilapia row is not changed (Batch 058 C2).
+
+Report: `data/sources/research_reports/markdown/Many species legal and price first pass.md`.
 
 ## Related Notes
 

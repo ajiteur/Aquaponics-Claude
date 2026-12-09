@@ -35,7 +35,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (45 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (22 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (27 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (21 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (22 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (20 truths)
 - [[Concepts/Farm Routines and Records|Farm Routines and Records]] (17 truths)
 - [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (27 truths)
@@ -63,7 +63,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (15 truths)
-- [[Concepts/Market Prices|Market Prices]] (34 truths)
+- [[Concepts/Market Prices|Market Prices]] (44 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (8 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (7 truths)
 
@@ -83,7 +83,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (9 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (30 truths)
 - [[Concepts/Water Use per kg|Water Use per kg]] (28 truths)
-- [[Concepts/Species Legal Status by Market|Species Legal Status by Market]] (11 truths)
+- [[Concepts/Species Legal Status by Market|Species Legal Status by Market]] (17 truths)
 
 ## Related Notes
 
