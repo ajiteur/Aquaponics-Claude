@@ -1,0 +1,12 @@
+{
+  "label": "Problem likelihood: farm-survey shares and model counts for every problem card of the farm game",
+  "_how_to_edit": "The year run reuses the starter unit and the harvest cases of runs/harvest_rhythm.json, plus the approved base case with unheated water from site climate normals (water = monthly air mean, src/water_temperature.py, Batch 057). Climates are inputs, not tuning. The start-up run reuses runs/biofilter_startup.json at the mid bacteria growth rate. Survey shares and classes: data/knowledge/models/problem_likelihood_models.json (candidate, Approval Batch 061 E).",
+  "problem_likelihood": {
+    "harvest_rhythm_run": "runs/harvest_rhythm.json",
+    "fish_species_file": "data/knowledge/species/fish/tilapia.json",
+    "unheated_climates": ["climate_normals_bengaluru_1991_2020", "climate_normals_de_bilt_1991_2020"],
+    "biofilter_startup_run": "runs/biofilter_startup.json",
+    "startup_methods": ["fish_in_fingerlings", "fish_in_stagger", "fish_in_light"],
+    "startup_temps_c": [28, 20]
+  }
+}
