@@ -36,6 +36,17 @@ Model results are scenario estimates, not validated. Not fish safety.
 | C4 | Open gaps: temperature limit at stocking, feeding on the stocking day, purge weight loss, empty days, stunning equipment and cost, chilling after killing, grading losses | **Approve** as the open list |
 | C5 | Next: SOP steps as game actions (harvest, purge, acclimate) in a later PR | **Approve** for the backlog |
 
+## D. Parts per restock pattern (Ajit chose plan A, 2026-12-09)
+
+| # | Item | Basis | Recommendation |
+|---|---|---|---|
+| D1 | HSOP_0009 FAO grading: why grade, box grader 60 x 40 x 40 cm, handle fish little, smooth nets | FAO training manual x6709e ch. 12, Tier 1, high, corroborated (SRAC 454) | **Accept** |
+| D2 | Model `restock_parts_v0`: parts per pattern, when needed, how sized | HSOP_0001-0002, HSOP_0005, HSOP_0009, FFP_0001, FFP_0004, FFP_0007, FFP_0009 | **Approve for scenario use** |
+| D3 | Five gear prices (`candidates_batch_061_v0.jsonl`): NL landing net EUR 13.99-23.95; India net Rs 500; NL scale EUR 12.99-18.99; India scale Rs 401 incl. GST; UK priest GBP 27.50 ex VAT (reference only) | Retail, Tier 3, low-medium | **Approve for scenario use**; not in cost per kg |
+| D4 | Backup air and power-cut minutes sized to the largest fish load per pattern | Batch 050 models | **Approve** |
+| D5 | A 5th tank for the purge: +6.6 kg fish, +7.2 kg basil a year; EUR 181.50 or Rs 37,000 | Model, catalog tanks | **Approve** as an option, not the base |
+| D6 | Open gaps: sump size, quarantine tank size, priest NL/India, electrical stunner, small grader, crowding screen, fish pump, purge-tank aeration | — | **Approve** as the open list |
+
 ## Related Notes
 
 - [[Project/Approvals/Approvals|Approvals]]

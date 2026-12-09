@@ -14,7 +14,7 @@ The hub for how this project runs. These notes are written by hand (by you or Cl
 - [[Inbox/Inbox|Inbox]]: drop anything here and Claude will sort it
 - [[Project/How to Run Locally|How to Run Locally]]: run simulations and unit economics on your own PC
 - [[Project/How to Add Components|How to Add Components]]: add parts, species and regions to the configurator
-- Standard operating procedures: [[Project/SOP Fish Stocking|SOP Fish Stocking]], [[Project/SOP Fish Harvest|SOP Fish Harvest]], [[Project/SOP Plant Transplant|SOP Plant Transplant]], [[Project/SOP Plant Harvest|SOP Plant Harvest]]; nursery rules in [[Project/Seedling Nursery Guide|Seedling Nursery Guide]]
+- Standard operating procedures: [[Project/SOP Fish Stocking|SOP Fish Stocking]], [[Project/SOP Fish Harvest|SOP Fish Harvest]], [[Project/SOP Plant Transplant|SOP Plant Transplant]], [[Project/SOP Plant Harvest|SOP Plant Harvest]]; parts per restock pattern in [[Project/Restock Patterns and Parts|Restock Patterns and Parts]]; nursery rules in [[Project/Seedling Nursery Guide|Seedling Nursery Guide]]
 - [[Learnings/Aquaponics MVP Operating Manual|Operating Manual]]: how work is done and what can be claimed
 - [[Project/Feasibility Register|Feasibility Register]]: what the evidence supports building now (kept by the Gatekeeper)
 - [[Project/Simulation Progress Tracker|Simulation Progress Tracker]]: which model pieces are built

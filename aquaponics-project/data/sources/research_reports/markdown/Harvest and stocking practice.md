@@ -21,6 +21,22 @@ Research report for the standard operating procedures (SOPs) on fish stocking, f
 | `jamaica_moa_healthy_tilapia` (already in canon) | Jamaica Fisheries Division brochure | 2 | Web read | Corroborates the acclimation steps |
 | `srac_393_jensen_1990` | SRAC 393, Jensen (1990), Transportation of warmwater fish: loading rates and tips by species | 1 | PDF text | Corroborates tempering times (catfish fry about 30 minutes; striped bass fry half an hour per 3 °F) |
 
+| `fao_x6709e_ch12_grading` | FAO training manual x6709e, ch. 12, Grading and sorting fish | 1 | FAO web page | Grading purpose, box grader, handling (HSOP_0009) |
+
+### Part prices (2026-12-09, Ajit chose plan A)
+
+| Item | Source | Tier | Price |
+|---|---|---|---|
+| NL landing net | `retail_nl_hornbach`, `retail_nl_nootica` | 3 | EUR 23.95 incl. VAT; EUR 13.99 (VAT not stated) |
+| India fish sample net | `retail_in_indiamart` | 3 | Rs 500 per piece (GST not stated) |
+| NL hanging scale 50 kg | `retail_nl_nootica` | 3 | EUR 12.99 sale, 18.99 normal (VAT not stated) |
+| India hanging scale 50 kg | `retail_in_moglix` | 3 | Rs 401 incl. GST (Rs 338 + Rs 63); a price-computing trade scale Rs 15,000 excl. taxes (IndiaMART) |
+| Fish priest (UK reference) | `retail_uk_maun` | 3 | GBP 27.50 ex VAT, GBP 33.00 incl. VAT |
+| Manual fish grader | Aquamerik (Quebec) | 3 | product range 1,563.29-2,014.94 "$" (currency not stated); not used |
+| Floating adjustable grader | Pentair AES | 3 | no price shown |
+
+No listing was found for: a priest in NL or India, an electrical stunner, a crowding screen, or a small fish pump.
+
 ## Findings
 
 1. **Three ways to stock tanks (SRAC 454).** Sequential rearing keeps several age groups in one tank and grades out the group at market size. Stock splitting halves a dense population. Multiple rearing units move fish to larger tanks. Same-size tanks that are never moved "do not use space efficiently in the early stages of growth". FAO TP 589 calls the multi-group tank "staggered stocking" (three cohorts).

@@ -36,8 +36,8 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (22 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (27 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (22 truths)
-- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (23 truths)
-- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (22 truths)
+- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (24 truths)
+- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (23 truths)
 - [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (27 truths)
 - [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (12 truths)
 
