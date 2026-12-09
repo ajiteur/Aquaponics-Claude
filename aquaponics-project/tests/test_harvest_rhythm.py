@@ -113,6 +113,11 @@ class ScriptAndFactTests(unittest.TestCase):
         self.assertGreater(five["fish_kg_per_year_recovered"], 0)
         self.assertEqual(set(five["tank_price"]), {"netherlands", "india"})
 
+    def test_problem_ids_are_unique(self):
+        guide = json.loads((ROOT / "data" / "game" / "problem_guide_v0.json").read_text(encoding="utf-8"))
+        ids = [p["problem_id"] for p in guide["problems"]]
+        self.assertEqual(len(ids), len(set(ids)))
+
     def test_price_candidates_carry_tax_views_and_reliability(self):
         lines = (ROOT / "data" / "catalog" / "candidates_batch_061_v0.jsonl").read_text(encoding="utf-8").splitlines()
         for item in map(json.loads, lines):
