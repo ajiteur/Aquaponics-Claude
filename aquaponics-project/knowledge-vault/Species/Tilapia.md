@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (160)
+## Truths (164)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -118,6 +118,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/GLB_0009 In 500 L tanks stocked at 400 fish per m³ (initial 5.92 ± 0.47 g) for|GLB_0009 In 500 L tanks stocked at 400 fish per m³ (initial 5.92 ± 0.47 g) for]] (provisional)
 - [[Truths/Fish Growth and Feed/GLB_0016 FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30|GLB_0016 FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30]] (provisional)
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
+- [[Truths/Fish Growth and Feed/HSOP_0001 SRAC 454 names three ways to stock fish tanks. 'Sequential rearing|HSOP_0001 SRAC 454 names three ways to stock fish tanks. 'Sequential rearing]] (provisional)
+- [[Truths/Fish Growth and Feed/HSOP_0002 In the UVI commercial-scale aquaponic system, 'Production is|HSOP_0002 In the UVI commercial-scale aquaponic system, 'Production is]] (provisional)
+- [[Truths/Fish Growth and Feed/HSOP_0003 FAO TP 589 (FarmHub mirror, paraphrased with short quotes) staggered|HSOP_0003 FAO TP 589 (FarmHub mirror, paraphrased with short quotes) staggered]] (provisional)
+- [[Truths/Fish Growth and Feed/HSOP_0006 Pedrazzani et al. 2020 (tilapia welfare protocol, Brazilian|HSOP_0006 Pedrazzani et al. 2020 (tilapia welfare protocol, Brazilian]] (provisional)
 - [[Truths/Fish Growth and Feed/OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg|OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)

@@ -36,17 +36,17 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (22 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (27 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (21 truths)
-- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (20 truths)
-- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (17 truths)
+- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (23 truths)
+- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (22 truths)
 - [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (27 truths)
 - [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (12 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (16 truths)
-- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (11 truths)
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (12 truths)
 - [[Concepts/Planting Density|Planting Density]] (17 truths)
-- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (26 truths)
+- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (27 truths)
 - [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]] (15 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)

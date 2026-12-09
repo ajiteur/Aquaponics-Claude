@@ -4,6 +4,18 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-09: Fish harvest rhythm: purge days, empty days, sequential rearing (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil
+
+Run: `run.bat harvest_rhythm` ([[Project/Approvals/Approval Batch 061|Approval Batch 061]]). Starter unit: 4,700 L in 4 tanks, feeding plan, 28 °C, basil bed 10.9 m², 4 weekly groups. Answer notes: [[Project/SOP Fish Harvest|SOP Fish Harvest]].
+
+- **The unit never restarts.** One tank of four is harvested every 39 days and restocked the same day. The other three tanks keep the feed at 63-100 g/m²/day.
+- **A 3-5 day purge costs little:** fish -2 to -3 % a year, basil -1 to -3 %, nitrate score 0.93-0.94.
+- **7 empty days after each harvest (sensitivity, not sourced)** cost fish -7 % and basil -6 %.
+- **Sequential rearing (4 tanks x 3 age groups)** gives 347 kg fish a year against 212 (+64 %), with a harvest every 13 days. The tank stays near its density limit all the time. The feed then needs a 17.8 m² bed, not 10.9. One big tank with 4 groups swings the feed to 181 g/m²/day and TAN to 7.1 mg/L.
+- Not modelled: grading stress, stunted fish, weight loss in the purge, oxygen for the higher biomass.
+
 ## 2026-12-09: Any fish in the year run, site water temperature, coriander and iron (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/energy-climate #topic/plants-light #species/common_carp #species/tilapia #species/coriander #species/basil #market/india #market/netherlands
