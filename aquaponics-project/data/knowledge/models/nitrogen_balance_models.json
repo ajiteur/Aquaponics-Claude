@@ -16,6 +16,15 @@
     "stagger_rule": "k tanks (or beds) start an equal share of one stock-to-market cycle (or growing period) apart. The report year starts after a warm-up of one fish cycle, so every staggered tank is running.",
     "held_constant": "pH, DO and (unless a seasonal sine is given) water temperature stay at the scenario values. No pH, alkalinity or oxygen budget is run here; those have their own models."
   },
+  "harvest_options": {
+    "_status": "candidate, Approval Batch 061 (B1). The defaults keep the approved Batch 041 run unchanged.",
+    "purge_days": {"value": 0, "sourced_range": [3, 5], "fact_ids": ["FFP_0007"],
+                   "basis": "Default 0 = the Batch 041 run. SRAC 282 purges tank tilapia 3-5 days with no feed before harvest (FFP_0007); run 3 and 5 as cases. In the purge days a cohort gets no feed and holds its weight (no sourced weight loss), and deaths still run."},
+    "fallow_days": {"value": 0, "fact_ids": ["HSOP_0002"],
+                    "basis": "UVI drains the tank at harvest, refills it with the same water and restocks it at once (SRAC 454, HSOP_0002): 0 days. Any other value is a sensitivity case, not sourced."},
+    "cohorts_per_tank": {"value": 1, "fact_ids": ["HSOP_0001", "HSOP_0003"],
+                         "basis": "1 = one age group per tank (UVI multiple tanks). Above 1 = sequential rearing: several age groups in one tank; the group at market size is graded out with nets and replaced with fingerlings (SRAC 454, HSOP_0001; FAO TP 589 staggered stocking, three groups in one tank, HSOP_0003). The count per group keeps the tank's peak load at the density limit. Grading stress, stunted fish and record errors (HSOP_0001) are not modelled; they are problem cards."}
+  },
   "plant_uptake_shape": {
     "equation_text": "cumulative share of one cycle's cut-mass gain at age t = (t / growing period)^k; daily N uptake = that day's gain x shoot dry matter x tissue N",
     "even_case": "k = 1: the same gain every day of the cycle. This is the daily engine (src/simulate_day.py) and the default.",

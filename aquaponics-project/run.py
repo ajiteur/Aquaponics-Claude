@@ -54,6 +54,7 @@ POWER_CUT_MODULE = PROJECT_ROOT / "src" / "power_cut.py"
 LABOUR_HOURS_SCRIPT = PROJECT_ROOT / "scripts" / "labour_hours.py"
 BIOFILTER_STARTUP_SCRIPT = PROJECT_ROOT / "scripts" / "biofilter_startup.py"
 CYCLE_TIMELINE_SCRIPT = PROJECT_ROOT / "scripts" / "cycle_timeline.py"
+HARVEST_RHYTHM_SCRIPT = PROJECT_ROOT / "scripts" / "harvest_rhythm.py"
 LABEL = "Scenario estimate, not validated."
 
 
@@ -512,6 +513,14 @@ def run_labour_hours(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     return result, lhs.summary_lines(result)
 
 
+def run_harvest_rhythm(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
+    """Fish harvest rhythm: purge days, empty days and sequential rearing (scripts/harvest_rhythm.py)."""
+    hrs = load_module(HARVEST_RHYTHM_SCRIPT, "harvest_rhythm_run")
+    result = hrs.run_spec({"harvest_rhythm": spec})
+    (out_dir / "harvest_rhythm.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result, hrs.summary_lines(result)
+
+
 def run_biofilter_startup(spec: dict, out_dir: Path) -> tuple[dict, list[str]]:
     """Biofilter start-up weeks for each start method (scripts/biofilter_startup.py)."""
     bss = load_module(BIOFILTER_STARTUP_SCRIPT, "biofilter_startup_run")
@@ -620,15 +629,19 @@ def run(run_file: Path) -> int:
     if spec.get("cycle_timeline") is not None:
         _, ct_lines = run_cycle_timeline(spec["cycle_timeline"], out_dir)
         lines += ct_lines + [""]
+    if spec.get("harvest_rhythm") is not None:
+        _, hr_lines = run_harvest_rhythm(spec["harvest_rhythm"], out_dir)
+        lines += hr_lines + [""]
     if all(spec.get(k) is None for k in ("simulation", "unit_economics", "configurator", "swaps", "sensitivity",
                                          "lighting_sweep", "levers_run", "fish_loop_check", "decoupled_loop_check",
                                          "decoupled_daily_check", "break_even_view", "configurator_grid",
                                          "nitrogen_balance_year", "sensitivity_year", "planting_schedule", "raft_bed",
-                                         "power_cut", "labour_hours", "biofilter_startup", "cycle_timeline")):
+                                         "power_cut", "labour_hours", "biofilter_startup", "cycle_timeline",
+                                         "harvest_rhythm")):
         raise RunError("The run file needs a 'simulation', 'unit_economics', 'configurator', 'swaps', 'sensitivity', "
                        "'lighting_sweep', 'levers_run', 'fish_loop_check', 'decoupled_loop_check', "
                        "'decoupled_daily_check', 'break_even_view', 'configurator_grid', 'nitrogen_balance_year', "
-                       "'sensitivity_year', 'planting_schedule', 'raft_bed', 'power_cut', 'labour_hours', 'biofilter_startup' or 'cycle_timeline' block.")
+                       "'sensitivity_year', 'planting_schedule', 'raft_bed', 'power_cut', 'labour_hours', 'biofilter_startup', 'cycle_timeline' or 'harvest_rhythm' block.")
 
     lines.append(f"Files written to {rel(out_dir)}/")
     text = "\n".join(lines)
