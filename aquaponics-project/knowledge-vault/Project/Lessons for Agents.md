@@ -358,6 +358,13 @@ Each lesson has four lines:
 - **Mistake:** the year run stopped with a KeyError when a crop had no uptake-shape entry.
 - **Fix:** when you add a species, run every run file unit that names it, not only the unit tests.
 
+## 2026-12-09: Script and module with the same name; group shares
+
+- **Mistake:** a new script put `scripts/` on `sys.path` to import `scripts/biofilter_startup.py`. That file has the same name as `src/biofilter_startup.py`, so one import hid the other.
+- **Fix:** load another script with `importlib.util.spec_from_file_location` under a new module name, as `run.py` does. Keep `src/` alone on `sys.path`.
+- **Mistake:** the first likelihood pass gave a card the class of a wider survey group (for example "fish disease" 69.5 % for Streptococcus alone).
+- **Fix:** label a group share as an upper bound (`up_to_...`). Give a plain class only when the survey names the problem itself.
+
 ## Related Notes
 
 - [[Project/Project|Project]]

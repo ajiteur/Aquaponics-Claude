@@ -4,6 +4,17 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-09: How often the game rules fire, and start-up nitrite days (scenario estimate, not validated)
+
+Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/energy-climate #species/tilapia #species/basil #market/india #market/netherlands
+
+Run: `run.bat problem_likelihood` ([[Project/Approvals/Approval Batch 061|Approval Batch 061]] E). Same starter unit as the harvest rhythm run. Answer note: [[Project/Problem Likelihood|Problem Likelihood]].
+
+- **Free NH3 and density rules fire on 0 days** in all 8 year-run cases (mature biofilter, 4 staggered tanks).
+- **Nitrate short (score under 1.0) on 97-100 % of days** with whole-tank restock; 0 % with sequential rearing. The basil bed sized by the UVI ratio stays mildly short of nitrate.
+- **Unheated water** (water = monthly air mean): below the tilapia band on 87 % of days in Bengaluru and 100 % in De Bilt. De Bilt gives no fish harvest.
+- **Start-up with fingerlings in all 4 tanks:** nitrite over the guide level on 19 days at 28 °C and 44 days at 20 °C. A staggered or light start: 15 days at 28 °C.
+
 ## 2026-12-09: Fish harvest rhythm: purge days, empty days, sequential rearing (scenario estimate, not validated)
 
 Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil
