@@ -51,7 +51,7 @@ class RegisterTest(unittest.TestCase):
     def test_truths_are_candidates(self):
         for f in json.loads(FACTS.read_text(encoding="utf-8"))["facts"]:
             self.assertEqual(f["status"], "provisional", f["fact_id"])
-            self.assertEqual(f["approval_batch"], "batch_056", f["fact_id"])
+            self.assertIn(f["approval_batch"], ("batch_056", "batch_058"), f["fact_id"])
 
 
 class StatusTest(unittest.TestCase):
@@ -60,6 +60,21 @@ class StatusTest(unittest.TestCase):
             r = sl.legal_status("african_catfish", region)
             self.assertEqual(r["status"], "banned", region)
             self.assertIn("LEG_0001", r["rules"][0]["truth_ids"])
+
+    def test_many_species_shortlist_rows(self):
+        """Batch 058: trout is Annex IV (allowed in the EU), the other new fish are alien (closed unit); the Dutch
+        fish-farm permit is the strictest level for every fish in the Netherlands. None of the new fish is banned in
+        India; the new crops are not on the EU invasive species list."""
+        self.assertEqual(sl.legal_status("rainbow_trout", "hungary")["status"], "allowed")
+        for fish in ("pangasius", "barramundi", "rohu"):
+            self.assertEqual(sl.legal_status(fish, "hungary")["status"], "conditions", fish)
+            self.assertEqual(sl.legal_status(fish, "netherlands")["status"], "permit_needed", fish)
+        for fish in ("rainbow_trout", "pangasius", "rohu", "barramundi"):
+            self.assertEqual(sl.legal_status(fish, "karnataka")["filter"], "keep", fish)
+        for crop in ("tomato", "kale", "watercress", "water_spinach"):
+            self.assertEqual(sl.legal_status(crop, "netherlands")["status"], "allowed", crop)
+        self.assertEqual(sl.legal_status("water_spinach", "india")["status"], "allowed")
+        self.assertEqual(sl.legal_status("kale", "india")["status"], "unknown")
 
     def test_state_chain_inherits_and_reports_unchecked_level(self):
         r = sl.legal_status("tilapia", "karnataka")

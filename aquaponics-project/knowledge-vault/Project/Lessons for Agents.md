@@ -302,6 +302,13 @@ Each lesson has four lines:
 - **Fix:** when you fold a PR into a combined PR, close the folded PR at once. Add a comment that names the combined PR.
 - **Check:** only the combined PR is open for that work.
 
+## 2026-12-09: Insert into hand-formatted JSON; do not dump the whole file again
+
+- **What happened:** adding rows to the legal register with `json.dump(indent=2)` rewrote the whole file. The diff showed about 1,000 changed lines for 10 new rows.
+- **Why:** the register keeps short objects on one line by hand. A full dump changes that layout.
+- **Fix:** read the file as text and insert the new items before the closing bracket of their section. Then load the file with `json.loads` to check it.
+- **Check:** `git diff --stat` shows only added lines for the new items.
+
 ## 2026-12-03: Confirm a PR is open before you push to it
 
 - **What happened:** approvals were pushed to a PR branch seconds after Ajit merged that PR. The new commits were not in the merge.

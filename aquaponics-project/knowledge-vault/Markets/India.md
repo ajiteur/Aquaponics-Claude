@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (38)
+## Truths (48)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -39,6 +39,13 @@ Check each note's context before reusing a value.
 - [[Truths/Costs and Economics/PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce|PRC_0019 Bengaluru B2B listings read in December 2026 priced iceberg lettuce]] (provisional)
 - [[Truths/Costs and Economics/PRC_0020 The HoReCa platform Hyperpure listed generic basil leaves at Rs 12|PRC_0020 The HoReCa platform Hyperpure listed generic basil leaves at Rs 12]] (provisional)
 - [[Truths/Costs and Economics/PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and|PRC_0021 Under Indian GST, fresh or chilled fish (HSN 0302) has a nil rate and]] (provisional)
+- [[Truths/Costs and Economics/SPP_0001 NFDB's model for rainbow trout in a medium recirculating system (RAS)|SPP_0001 NFDB's model for rainbow trout in a medium recirculating system (RAS)]] (provisional)
+- [[Truths/Costs and Economics/SPP_0003 ICAR-CIFA (Bhubaneswar) seed sale list from late June 2023 Jayanti|SPP_0003 ICAR-CIFA (Bhubaneswar) seed sale list from late June 2023 Jayanti]] (provisional)
+- [[Truths/Costs and Economics/SPP_0004 Tridge price page for fresh rohu in India latest wholesale INR 181|SPP_0004 Tridge price page for fresh rohu in India latest wholesale INR 181]] (provisional)
+- [[Truths/Costs and Economics/SPP_0005 Mugaonkar, Kumar and Biradar (2019), survey of pangas (Pangasianodon|SPP_0005 Mugaonkar, Kumar and Biradar (2019), survey of pangas (Pangasianodon]] (provisional)
+- [[Truths/Costs and Economics/SPP_0007 Divu et al. (2024), Asian seabass mariculture in India current market|SPP_0007 Divu et al. (2024), Asian seabass mariculture in India current market]] (provisional)
+- [[Truths/Costs and Economics/SPP_0008 ICAR-CIBA seed sale list Asian seabass freshwater-acclimated seed Rs|SPP_0008 ICAR-CIBA seed sale list Asian seabass freshwater-acclimated seed Rs]] (provisional)
+- [[Truths/Costs and Economics/SPP_0009 OneIndia vegetable price page for Bangalore (8 December 2026) tomato|SPP_0009 OneIndia vegetable price page for Bangalore (8 December 2026) tomato]] (provisional)
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
@@ -71,6 +78,9 @@ Check each note's context before reusing a value.
 - [[Truths/System Basics/LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April|LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April]] (provisional)
 - [[Truths/System Basics/LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its|LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its]] (provisional)
 - [[Truths/System Basics/LEG_0011 MICoR (Australian Government export conditions database) for Lactuca|LEG_0011 MICoR (Australian Government export conditions database) for Lactuca]] (provisional)
+- [[Truths/System Basics/LEG_0015 The Department of Fisheries (Government of India) Annual Report 2025|LEG_0015 The Department of Fisheries (Government of India) Annual Report 2025]] (provisional)
+- [[Truths/System Basics/LEG_0016 A Press Information Bureau release of the Ministry of Fisheries,|LEG_0016 A Press Information Bureau release of the Ministry of Fisheries,]] (provisional)
+- [[Truths/System Basics/LEG_0017 Gupta, Nigam and Kapila (2022), a review of underutilized plants|LEG_0017 Gupta, Nigam and Kapila (2022), a review of underutilized plants]] (provisional)
 
 ### [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
