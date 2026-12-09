@@ -23,7 +23,7 @@ Model results are scenario estimates, not validated. Not fish safety.
 |---|---|---|---|
 | B1 | Year-run harvest options (`nitrogen_balance_models.json` `harvest_options`): purge days (3-5 as cases, default 0), empty days (default 0), age groups per tank (default 1) | FFP_0007, HSOP_0001-0003 | **Approve for scenario use**; defaults keep the approved Batch 041 run |
 | B2 | Run `harvest_rhythm` (6 cases) and its findings | Model | **Approve** as scenario estimates |
-| B3 | Two cards: "New fish sink or swim weakly after stocking", "Small fish pile up in a tank with several age groups" | HSOP_0001, HSOP_0002, HSOP_0004, FFP_0004, FFP_0008, FFP_0009 | **Approve** as guide content |
+| B3 | New card "Small fish pile up in a tank with several age groups"; acclimation steps added to the short fix of the existing card "Stocking shock and disease from new fish" | HSOP_0001, HSOP_0002, HSOP_0004, FFP_0004, FFP_0008, FFP_0009 | **Approve** as guide content |
 | B4 | Four SOP notes | Truths named per step | **Approve** as the current SOPs |
 
 ## C. Choices
@@ -47,7 +47,24 @@ Model results are scenario estimates, not validated. Not fish safety.
 | D5 | A 5th tank for the purge: +6.6 kg fish, +7.2 kg basil a year; EUR 181.50 or Rs 37,000 | Model, catalog tanks | **Approve** as an option, not the base |
 | D6 | Open gaps: sump size, quarantine tank size, priest NL/India, electrical stunner, small grader, crowding screen, fish pump, purge-tank aeration | — | **Approve** as the open list |
 
+## E. Problem likelihood per card (Ajit chose plan A, 2026-12-09)
+
+Shares are of surveyed farms over each survey period, not a yearly chance for one unit. See [[Project/Problem Likelihood|Problem Likelihood]].
+
+| # | Item | Basis | Recommendation |
+|---|---|---|---|
+| E1 | PFQ_0001: crop pests, aphids 47.2 %, white flies 32.1 %, mites 15.1 %, caterpillars 11.3 % of 53 small units | Suárez-Cáceres 2022, Tier 1, medium, corroborated (Kiu 2025) | **Accept** |
+| E2 | PFQ_0002: crop diseases, aerial fungal 52.8 %, roots 13.2 %, bacterial and virus 5.7 % | Same survey, Tier 1, medium, corroborated | **Accept** |
+| E3 | PFQ_0003: fish problems (fungal 11.3 %, poor water quality 17.0 %, algae 3.8 %); maintenance 73.6 % | Same survey, Tier 1, medium, corroborated | **Accept** |
+| E4 | PFQ_0004: 13 Malaysian commercial farms; plant pests and diseases 92 %, nutrient and pH 62 %, fish pests and diseases 46 %, unstable power 23 % | Kiu 2025, Tier 2, low, 13 farms | **Keep as candidate** (small sample; power and nutrient shares have no second survey) |
+| E5 | PFQ_0005: 69.5 % of 400 Bangladesh pond farms had fish disease in 2 years; 64 % low mortality | Ahmed 2025, Tier 1, medium, corroborated (Kiu 2025, Ali 2020) | **Accept** (ponds, not tanks) |
+| E6 | Model `problem_likelihood_v0`: one entry per card; class bands (common 40 %+, occasional 10-40 %, rare under 10 %); group shares = upper bound only | Convention, not evidence | **Approve for game and guide use** |
+| E7 | Year-run rule days and start-up nitrite days (`run.bat problem_likelihood`) | Model, scenario estimate | **Approve** |
+| E8 | Open gaps: 30 cards without a source; no yearly rate per unit; no single-disease shares for tanks; DO, appetite and pH rules not in the year run; read Pattillo 2022 (Journal of Extension) next | — | **Approve** as the open list |
+| E9 | To-do: insects, pests and breeding problems with countermeasures (Ajit, 2026-12-09) | — | **Later**, as Ajit asked |
+
 ## Related Notes
 
 - [[Project/Approvals/Approvals|Approvals]]
 - [[Project/SOP Fish Harvest|SOP Fish Harvest]]
+- [[Project/Problem Likelihood|Problem Likelihood]]

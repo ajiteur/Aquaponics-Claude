@@ -38,8 +38,8 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (22 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (24 truths)
 - [[Concepts/Farm Routines and Records|Farm Routines and Records]] (23 truths)
-- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (27 truths)
-- [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (12 truths)
+- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (28 truths)
+- [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (15 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
@@ -47,7 +47,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (12 truths)
 - [[Concepts/Planting Density|Planting Density]] (17 truths)
 - [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (27 truths)
-- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]] (15 truths)
+- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]] (18 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (5 truths)
@@ -58,7 +58,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
 - [[Concepts/Heating Systems|Heating Systems]] (6 truths)
 - [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (17 truths)
-- [[Concepts/Energy Use|Energy Use]] (9 truths)
+- [[Concepts/Energy Use|Energy Use]] (10 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -72,7 +72,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (11 truths)
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]] (18 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
-- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (26 truths)
+- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (27 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
 

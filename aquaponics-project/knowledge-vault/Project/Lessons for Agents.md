@@ -22,6 +22,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-09: Search for an existing card before you add one
+
+- **What happened:** a new problem card `stocking_shock` was added to `data/game/problem_guide_v0.json`. A card with the same id and subject already existed. The guide tests did not check for unique ids, so the duplicate passed and was pushed in PR #155. It was found and merged into the old card in the next commit.
+- **Why:** the new card was written from the research, without a search of the guide by id and subject first.
+- **Fix:** before you add a card, search the guide for the id and for key words of its title. Extend the existing card when the subject is the same.
+- **Check:** `tests/test_harvest_rhythm.py` fails on a duplicate `problem_id`.
+
 ## 2026-12-09: Do not rewrite a hand-formatted JSON file with json.dumps
 
 - **What happened:** two cards were added to `data/game/problem_guide_v0.json` by loading and dumping the whole file. The dump reformatted many untouched lines (inline `{"feed": 0.5}` became 3 lines), so the diff touched unrelated cards. It was caught in the diff and redone before the commit.
@@ -357,6 +364,13 @@ Each lesson has four lines:
 - **Fix:** fit any free factor to one data set, then check the model against a second, held-out data set. Record both errors with the model.
 - **Mistake:** the year run stopped with a KeyError when a crop had no uptake-shape entry.
 - **Fix:** when you add a species, run every run file unit that names it, not only the unit tests.
+
+## 2026-12-09: Script and module with the same name; group shares
+
+- **Mistake:** a new script put `scripts/` on `sys.path` to import `scripts/biofilter_startup.py`. That file has the same name as `src/biofilter_startup.py`, so one import hid the other.
+- **Fix:** load another script with `importlib.util.spec_from_file_location` under a new module name, as `run.py` does. Keep `src/` alone on `sys.path`.
+- **Mistake:** the first likelihood pass gave a card the class of a wider survey group (for example "fish disease" 69.5 % for Streptococcus alone).
+- **Fix:** label a group share as an upper bound (`up_to_...`). Give a plain class only when the survey names the problem itself.
 
 ## Related Notes
 

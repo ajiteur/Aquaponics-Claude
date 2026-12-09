@@ -20,7 +20,7 @@ Asked by Ajit on 2026-12-09: "when fishes/plants are harvested or introduced are
 9. **If the pH differs by more than 0.5,** hold the fish for at least 24 hours in a small aerated tank with their own water. Add tank water slowly over the day. (HSOP_0004)
 10. **Float the closed bags** in the tank for at least 15 minutes. Do not open them yet. (HSOP_0004)
 11. **Mix the water.** Add small amounts of tank water to the bag over at least 15 minutes. (HSOP_0004)
-12. **Release the fish gently.** Check that they swim off. If they sink or swim weakly, see the card "New fish sink or swim weakly after stocking". (HSOP_0004; [[Learnings/Setup and Operation Problems|Setup and Operation Problems]])
+12. **Release the fish gently.** Check that they swim off. If they sink or swim weakly, see the card "Stocking shock and disease from new fish". (HSOP_0004; [[Learnings/Setup and Operation Problems|Setup and Operation Problems]])
 13. **Write the stock record:** date, tank, number, total and mean weight, and the source of the fish. (FFP_0004)
 
 ## In the days after

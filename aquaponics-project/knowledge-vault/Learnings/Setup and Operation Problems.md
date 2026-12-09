@@ -15,8 +15,7 @@ Truths: PRB_0001-0007 (FAO TP 589 troubleshooting, components, start-up and rout
 | Problem | Signs | Short (0-24 h) | Medium (1-4 weeks) | Long (1-6 months) |
 |---|---|---|---|---|
 | **Fish stocked before the biofilter is ready** | Ammonia and nitrite rise in the first weeks; fish stressed. | Feed lightly or skip a meal. Change water if ammonia is above 4 mg/L. (PRB_0004; FEED_0002) | Test ammonia, nitrite and nitrate every 3-5 days until nitrate rises and ammonia and nitrite are near zero. (PRB_0004) | Next build: cycle the unit first, then stock (or stock fewer fish: at most about 1 kg/m³, or one tank of the staggered plan). (PRB_0004; BFS_0010; [[Learnings/Biofilter Start-up\|Biofilter Start-up]]) |
-| **Stocking shock and disease from new fish** | Fish hide, do not eat or die in the first days. | Match the temperature and pH and acclimatize the fish slowly. Withhold feed at least one day before moving fish. (PRB_0004; FEED_0012) | Keep a new batch apart from the other fish and check it for disease. (PRB_0006; PRB_0004) | Buy from a hatchery whose fingerlings you can check before you buy. (PRB_0004) |
-| **New fish sink or swim weakly after stocking** | Fish stay at the bottom or swim weakly after release. | Float the closed bags at least 15 minutes, then add tank water over at least 15 more minutes. (HSOP_0004) | Test bag and tank pH; if they differ by more than 0.5, hold the fish 24 hours and mix slowly. (HSOP_0004) | Quarantine each new batch 30 days, then move it into the unit. (FFP_0009) |
+| **Stocking shock and disease from new fish** | Fish hide, do not eat or die in the first days. | Match the temperature and pH and acclimatize the fish slowly. Withhold feed at least one day before moving fish. Float the closed bags at least 15 minutes, then mix in tank water over at least 15 minutes; if the pH differs by more than 0.5, hold the fish 24 hours. (PRB_0004; FEED_0012; HSOP_0004) | Keep a new batch apart from the other fish and check it for disease. (PRB_0006; PRB_0004) | Buy from a hatchery whose fingerlings you can check before you buy. (PRB_0004) |
 | **Big and small tilapia in one tank** | Small fish disappear; uneven growth. | Move the small fish into a floating frame or another tank. (PRB_0004) | Grade the fish by size at each move. (FST_0001) | Use phased tanks: nursery first, then grow-out. (FST_0001; FST_0006) |
 
 ### During operation
@@ -93,6 +92,7 @@ Added 2026-12-07 ([[Project/Approvals/Approval Batch 051|Approval Batch 051]], c
 
 ## Related Notes
 
+- [[Project/Problem Likelihood|Problem Likelihood]]
 - [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]]
 - [[Project/Seedling Nursery Guide|Seedling Nursery Guide]]
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]]
