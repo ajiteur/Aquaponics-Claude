@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (37)
+## Truths (41)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -62,6 +62,13 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Oxygen and Water Quality/FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as|FST_0013 An FAO aeration chapter tabulates common carp oxygen consumption as]] (provisional)
 - [[Truths/Oxygen and Water Quality/FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C|FST_0014 Common carp early fingerlings (0.8 g) acclimated to 25, 30 and 35 C]] (provisional)
 - [[Truths/Oxygen and Water Quality/PWR_0004 EIFAC T54 (Svobodova et al. 1993) cyprinids 'can thrive in water|PWR_0004 EIFAC T54 (Svobodova et al. 1993) cyprinids 'can thrive in water]] (provisional)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
+- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (accepted, approved)
+- [[Truths/System Basics/LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan|LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan]] (provisional)
+- [[Truths/System Basics/LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its|LEG_0010 FAO per NACA Lecture Notes on Composite Fish Culture and its]] (provisional)
 
 ## Related Notes
 

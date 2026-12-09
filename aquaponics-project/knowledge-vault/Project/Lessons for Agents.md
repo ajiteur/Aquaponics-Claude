@@ -4,6 +4,11 @@ Process mistakes that happened in this project, and the fix for each. Written by
 
 **Every thread reads this note at the start of a session.** At the end of a session, add each new process mistake and its fix. This rule is in `AGENTS.md` sections 0A and 6A.
 
+## 2026-12-08: Ask the user for one merge and one approval a day
+
+- **Mistake:** PRs and approval lists reached Ajit several times a day (PRs #140, #142, #150 and their lists on 2026-12-06 to 2026-12-08). Approval lists also changed after he saw them (Batch 054 A7-A9 came after his reply).
+- **Fix:** Ajit's rule (2026-12-08): one combined PR a day and one fixed approval list a day. Threads report ready PRs to the Gatekeeper. The Gatekeeper folds them and sends one list at 17:00 Europe/Amsterdam. Items that arrive after the list wait for the next day. See `AGENTS.md` section 8.
+
 This note is for process mistakes: git, PRs, naming, approvals and vault workflow. Model and evidence findings go in the [[Learnings/Simulation Findings Log|Simulation Findings Log]]. Choices go in the [[Project/Decisions Log|Decisions Log]].
 
 ## Format
@@ -16,6 +21,27 @@ Each lesson has four lines:
 - **Check:** how to confirm the fix worked.
 
 ---
+
+## 2026-12-09: Search for an existing card before you add one
+
+- **What happened:** a new problem card `stocking_shock` was added to `data/game/problem_guide_v0.json`. A card with the same id and subject already existed. The guide tests did not check for unique ids, so the duplicate passed and was pushed in PR #155. It was found and merged into the old card in the next commit.
+- **Why:** the new card was written from the research, without a search of the guide by id and subject first.
+- **Fix:** before you add a card, search the guide for the id and for key words of its title. Extend the existing card when the subject is the same.
+- **Check:** `tests/test_harvest_rhythm.py` fails on a duplicate `problem_id`.
+
+## 2026-12-09: Do not rewrite a hand-formatted JSON file with json.dumps
+
+- **What happened:** two cards were added to `data/game/problem_guide_v0.json` by loading and dumping the whole file. The dump reformatted many untouched lines (inline `{"feed": 0.5}` became 3 lines), so the diff touched unrelated cards. It was caught in the diff and redone before the commit.
+- **Why:** the file keeps some short objects on one line; `json.dumps` with an indent cannot keep that.
+- **Fix:** add entries by text insertion at the end of the list, then check that the file still parses. Do not dump the whole file again.
+- **Check:** `git diff --stat` on the file shows only added lines.
+
+## 2026-12-08: Look for a newer version of a rule before you record it
+
+- **What happened:** the first copy of the India tilapia guidelines that was read set a 1.0 acre minimum farm size. A second copy on the same site was the April 2020 revision, which says "Farms of any size are allowed".
+- **Why:** search returned two versions of one guideline, and the first had no date.
+- **Fix:** for every legal or official rule, find the issue date and look for a later revision before you record it. Record the version you use and name the one it replaces.
+- **Check:** each register row names a dated source; superseded versions are listed as such in `sources`.
 
 ## 2026-12-08: Read the full text before you describe a lead
 
@@ -290,6 +316,13 @@ Each lesson has four lines:
 - **Fix:** when you fold a PR into a combined PR, close the folded PR at once. Add a comment that names the combined PR.
 - **Check:** only the combined PR is open for that work.
 
+## 2026-12-09: Insert into hand-formatted JSON; do not dump the whole file again
+
+- **What happened:** adding rows to the legal register with `json.dump(indent=2)` rewrote the whole file. The diff showed about 1,000 changed lines for 10 new rows.
+- **Why:** the register keeps short objects on one line by hand. A full dump changes that layout.
+- **Fix:** read the file as text and insert the new items before the closing bracket of their section. Then load the file with `json.loads` to check it.
+- **Check:** `git diff --stat` shows only added lines for the new items.
+
 ## 2026-12-03: Confirm a PR is open before you push to it
 
 - **What happened:** approvals were pushed to a PR branch seconds after Ajit merged that PR. The new commits were not in the merge.
@@ -324,6 +357,20 @@ Each lesson has four lines:
 - **Why:** only the Better BibTeX importer keeps the keys from a `.bib` file.
 - **Fix:** install Better BibTeX first. If the keys are already wrong, delete the collection and its items, empty the trash, and import again.
 - **Check:** an item's Citation Key is its repo `source_id`.
+
+## 2026-12-09: Check a new model against data it was not fitted on
+
+- **Mistake:** the first carp growth model used the FAO pond parameters as they were. It grew carp about twice as fast as tank trials (2 % a day against 0.8-1.5 %).
+- **Fix:** fit any free factor to one data set, then check the model against a second, held-out data set. Record both errors with the model.
+- **Mistake:** the year run stopped with a KeyError when a crop had no uptake-shape entry.
+- **Fix:** when you add a species, run every run file unit that names it, not only the unit tests.
+
+## 2026-12-09: Script and module with the same name; group shares
+
+- **Mistake:** a new script put `scripts/` on `sys.path` to import `scripts/biofilter_startup.py`. That file has the same name as `src/biofilter_startup.py`, so one import hid the other.
+- **Fix:** load another script with `importlib.util.spec_from_file_location` under a new module name, as `run.py` does. Keep `src/` alone on `sys.path`.
+- **Mistake:** the first likelihood pass gave a card the class of a wider survey group (for example "fish disease" 69.5 % for Streptococcus alone).
+- **Fix:** label a group share as an upper bound (`up_to_...`). Give a plain class only when the survey names the problem itself.
 
 ## Related Notes
 

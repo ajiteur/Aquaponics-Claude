@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (155)
+## Truths (164)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -53,7 +53,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)
-- [[Truths/Fish Growth and Feed/CYT_0008 USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer;|CYT_0008 USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer;]] (provisional)
+- [[Truths/Fish Growth and Feed/CYT_0008 USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer;|CYT_0008 USDA-ARS Stuttgart (Green, Rawles, McEntire, Ray, Lange and Farmer;]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),|DIS_0002 UF per IFAS FA057 (Yanong and Francis-Floyd, revised February 2024),]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,|DIS_0007 Tilapia lake virus (TiLV). UF per IFAS FA213 (Al-Hussinee et al.,]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';|FEED_0001 NCRAC Fact Sheet 114 'Fry should be fed as many as 8-10 times a day';]] (accepted, approved)
@@ -118,6 +118,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Fish Growth and Feed/GLB_0009 In 500 L tanks stocked at 400 fish per m³ (initial 5.92 ± 0.47 g) for|GLB_0009 In 500 L tanks stocked at 400 fish per m³ (initial 5.92 ± 0.47 g) for]] (provisional)
 - [[Truths/Fish Growth and Feed/GLB_0016 FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30|GLB_0016 FAO Technical Paper 531 reports Azolla crude protein of 'about 19-30]] (provisional)
 - [[Truths/Fish Growth and Feed/GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with|GM_0010 In tilapia feeding trials, replacing 25-75% of fishmeal protein with]] (provisional)
+- [[Truths/Fish Growth and Feed/HSOP_0001 SRAC 454 names three ways to stock fish tanks. 'Sequential rearing|HSOP_0001 SRAC 454 names three ways to stock fish tanks. 'Sequential rearing]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/HSOP_0002 In the UVI commercial-scale aquaponic system, 'Production is|HSOP_0002 In the UVI commercial-scale aquaponic system, 'Production is]] (accepted, approved)
+- [[Truths/Fish Growth and Feed/HSOP_0003 FAO TP 589 (FarmHub mirror, paraphrased with short quotes) staggered|HSOP_0003 FAO TP 589 (FarmHub mirror, paraphrased with short quotes) staggered]] (provisional)
+- [[Truths/Fish Growth and Feed/HSOP_0006 Pedrazzani et al. 2020 (tilapia welfare protocol, Brazilian|HSOP_0006 Pedrazzani et al. 2020 (tilapia welfare protocol, Brazilian]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg|OPG_0003 Tilapia guidance links feeding to dissolved oxygen keep DO above 5 mg]] (provisional)
 - [[Truths/Fish Growth and Feed/OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42|OWQ_0032 Nile tilapia have lethal temperature limits of about 11-12 C and 42]] (accepted, approved)
 - [[Truths/Fish Growth and Feed/OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more|OWQ_0036 Nile tilapia stop feeding below about 17.2 C and feed less with more]] (accepted, approved)
@@ -189,6 +193,11 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/System Basics/GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%|GLB_0010 In the same 60-day trial, feed phosphorus retained in fish was 3.97%]] (provisional)
 - [[Truths/System Basics/GLB_0011 Two intensive Egyptian tilapia farms (well water, concrete tanks of|GLB_0011 Two intensive Egyptian tilapia farms (well water, concrete tanks of]] (provisional)
 - [[Truths/System Basics/GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a|GM_0004 Decoupled (double-recirculation) aquaponics runs a fish RAS and a]] (accepted, approved)
+- [[Truths/System Basics/LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April|LEG_0002 Guidelines for Responsible Farming of Tilapia in India (revised April]] (provisional)
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
+- [[Truths/System Basics/LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),|LEG_0004 Council Regulation (EC) No 708 per 2007 (consolidated 2 April 2022),]] (accepted, approved)
+- [[Truths/System Basics/LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan|LEG_0005 NVWA list 'Aquacultuurbedrijven die exoten houden en voldoen aan]] (provisional)
+- [[Truths/System Basics/LEG_0007 A Ministry of Marine Affairs and Fisheries (KKP) extract on invasive|LEG_0007 A Ministry of Marine Affairs and Fisheries (KKP) extract on invasive]] (provisional)
 - [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
 - [[Truths/System Basics/WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the|WAT_0014 Decoupled ASTAF-PRO aquaponics minimises water use by condensing the]] (accepted, approved)
 

@@ -62,9 +62,14 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 051|Approval Batch 051]]: approved as recommended by Ajit on 2026-12-08, biofilter start-up weeks: cycling times, seeding, fish-in stocking, nitrite peak (BFS_0001-0014, model `biofilter_startup_v0`)
 - [[Project/Approvals/Approval Batch 052|Approval Batch 052]]: approved as recommended by Ajit on 2026-12-08, work hours per farm task: task model, configurator owner-hours option (LAB_0001-0009)
 - [[Project/Approvals/Approval Batch 053|Approval Batch 053]]: approved as recommended by Ajit on 2026-12-08, fish and plant diseases: 18 truths (DIS_0001-0018), 13 problem cards, UQ-026 (neem and pyrethrum)
-- [[Project/Approvals/Approval Batch 054|Approval Batch 054]]: A1-A6, B1, C1-C6 approved as recommended by Ajit on 2026-12-08; A7-A9, B2, revised C5 waiting for Ajit, full-cycle timeline: build and fill days, start-up order, commercial start-up times (CYT_0001-0006, model `cycle_timeline_v0`)
+- [[Project/Approvals/Approval Batch 054|Approval Batch 054]]: A1-A6, B1, C1-C6 approved as recommended by Ajit on 2026-12-08; A7-A9, B2, revised C5 approved as recommended on 2026-12-09, full-cycle timeline: build and fill days, start-up order, commercial start-up times (CYT_0001-0006, model `cycle_timeline_v0`)
 - [[Project/Approvals/Approval Batch 055|Approval Batch 055]]: approved as recommended by Ajit on 2026-12-08, leading countries and Asia-Africa leads: catfish, water spinach, aquabioponics, water per kg (GLB_0001-0018)
 - [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]]: Ajit's one reply of 2026-12-08 for Batches 051-055
+- [[Project/Approvals/Approval Batch 056|Approval Batch 056]]: approved as recommended by Ajit on 2026-12-09, species legal status by market: register, strictest-status rule, filter before ranking (LEG_0001-0011)
+- [[Project/Approvals/Approval Batch 057|Approval Batch 057]]: approved as recommended by Ajit on 2026-12-09, run gaps fixed before many species: carp growth, site water temperature, coriander, iron dose
+- [[Project/Approvals/Approval Batch 061|Approval Batch 061]]: approved as recommended by Ajit on 2026-12-09, harvest and stocking SOPs: stocking methods, acclimation, killing, basil cut, purge and empty days, sequential rearing, parts per restock pattern (HSOP_0001-0009), problem likelihood per card (PFQ_0001-0005)
+- [[Project/Approvals/Approval Batch 058|Approval Batch 058]]: approved as recommended by Ajit on 2026-12-09, many-species legal rows and first prices (LEG_0012-0017, SPP_0001-0010)
+- [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]]: Ajit's one reply of 2026-12-09 for the Batch 054 additions and Batches 056, 057, 058 and 061
 
 ## Related Notes
 

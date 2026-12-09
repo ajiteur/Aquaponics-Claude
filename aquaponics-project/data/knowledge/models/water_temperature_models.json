@@ -1,0 +1,74 @@
+{
+  "version": "0.1",
+  "status": "approved_for_scenario_use",
+  "approval_batch": "batch_057",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 057 B7-B8: monthly water temperature from site climate (offset 0 a gap, offsets as sensitivity) and fish fit per site approved for scenario use", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
+  "added_date_local": "2026-12-09",
+  "description": "Monthly water temperature from site climate normals, and the fit of each fish to it. Code: src/water_temperature.py. Scenario estimate, not validated. Not fish safety.",
+  "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A.",
+  "rule": {
+    "equation_text": "water_c[month] = monthly mean air temperature (t_mean_c, or (t_min_c + t_max_c) / 2 where only the extremes are printed) + structure_offset_c",
+    "scope": "Unheated and uncooled water, whole months. Not daily swings: tanks and ponds swing less than the air within a day.",
+    "basis_quotes": [
+      "Boyd 2010 (Global Aquaculture Advocate): 'When considered over periods longer than several days, water temperature closely tracks air temperature.' and 'if cool conditions persist for a few days, pond water temperature will equilibrate with the air temperature.'",
+      "FAO site selection for aquaculture, section 2.2 'Fish Pond Temperature': 'There is usually a close correlation between air temperature and pond water temperature'."
+    ],
+    "source_ids": [
+      "boyd_2010_gaa_water_temperature",
+      "fao_ac174e_site_selection_2_2"
+    ],
+    "sources": [
+      {
+        "source_id": "boyd_2010_gaa_water_temperature",
+        "citation": "Boyd CE (2010). Examining water temperature in aquaculture. Global Aquaculture Advocate, 1 May 2010, https://www.globalseafood.org/advocate/examining-water-temperature-aquaculture/ (read through the web-fetch tool 2026-12-09)",
+        "source_tier": "tier_3",
+        "source_type": "trade_article_by_academic"
+      },
+      {
+        "source_id": "fao_ac174e_site_selection_2_2",
+        "citation": "FAO, Site selection for aquaculture: physical features of water, section 2.2 Fish pond temperature, https://www.fao.org/4/ac174e/ac174e02.htm (read through the web-fetch tool 2026-12-09)",
+        "source_tier": "tier_1",
+        "source_type": "fao_training_manual"
+      }
+    ],
+    "structure_offset_c": {
+      "default": 0.0,
+      "status": "gap",
+      "gap": "No sourced offset between water in a polyhouse, glasshouse or shade net and outside mean air. The default 0 treats the water as following outside air. Run +/- offsets as sensitivity cases; a structure that traps heat makes water warmer than this.",
+      "sensitivity_cases_c": [
+        -2.0,
+        2.0,
+        4.0
+      ],
+      "sensitivity_basis": "Probe values to show how the fish fit moves, not evidence."
+    },
+    "source_metadata": {
+      "source_tier": "tier_1",
+      "source_type": "fao_training_manual"
+    },
+    "review_metadata": {
+      "source_gate": "conditional",
+      "source_gate_reason": "Both sources describe ponds and give no number. The rule uses them for whole months only, in tanks.",
+      "confidence": "low",
+      "confidence_reason": "Qualitative statements; no measured water-air difference for aquaponics tanks or covered structures was found. Evaporation cools open tanks and a cover warms them; both are missing.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "boyd_2010_gaa_water_temperature",
+          "fao_ac174e_site_selection_2_2"
+        ]
+      }
+    }
+  },
+  "fish_fit": {
+    "months_fed": "months with water at or above the growth model's feeding-stop temperature and below its upper limit (tilapia 17-39.7 C; carp 8-36.2 C)",
+    "months_in_band": "months inside the profile's preferred_temp_c (tilapia 27-30 C; carp 23-30 C, CARP_0001)",
+    "heat_to_band_k_months": "sum over months of (band low - water) where water is below it; a size of the heating need, not costed",
+    "cool_to_band_k_months": "the same above the band high end"
+  },
+  "gaps": [
+    "Water heat balance (tank losses, evaporation, sun through the cover) and the heater or chiller cost.",
+    "Daily swing inside a month; the year run uses one value per month.",
+    "Bengaluru normals print only daily max and min, so the mean is their average (IMD)."
+  ]
+}

@@ -1,4 +1,15 @@
-"""Tilapia growth from feed, FCR and water temperature.
+"""Fish growth from feed, FCR and water temperature, for any species with a growth_feed_model.
+
+Tilapia is the reference species. Other species (common carp from Batch 057) load their own
+profile with load_model(species="common_carp") and can use the generic options below:
+    intake_capacity.method "weight_temperature_table": a % body weight table by weight and
+        temperature band (temperature is in the table, so f_T is not applied again), 0 below the
+        feeding-stop temperature and at or above Tmax.
+    temperature_response.kind "fao_bioenergetic_tau": tau = exp(-4.6 x ((Topt - T)/(Topt - Tmin))^4)
+        below Topt and exp(-4.6 x ((T - Topt)/(Tmax - Topt))^4) from Topt (FAO W5268E, A3.5).
+    maintenance_feed.method "bioenergetic_fasting_catabolism": upkeep feed = kmin x exp(s x (T - Tmin))
+        x W_g^n x marginal FCR (FAO W5268E, A3.6: fasting catabolism; zero gain when b(1 - a) x eaten
+        equals it).
 
 Candidate model, pending review. Canon is the "growth_feed_model" block of
 data/knowledge/species/fish/tilapia.json. Two structures are kept:
@@ -39,11 +50,15 @@ import math
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-RUNTIME_PROFILE = PROJECT_ROOT / "data" / "simulation" / "species" / "fish" / "tilapia.json"
+SPECIES_DIR = PROJECT_ROOT / "data" / "simulation" / "species" / "fish"
+RUNTIME_PROFILE = SPECIES_DIR / "tilapia.json"
 MODEL_ID = "tilapia_feed_fcr_temperature"
 
 
-def load_model(path: Path = RUNTIME_PROFILE) -> dict:
+def load_model(path: Path = RUNTIME_PROFILE, species: str | None = None) -> dict:
+    """The growth_feed_model of a fish profile. species ("common_carp" or "fish_common_carp") picks its runtime profile."""
+    if species:
+        path = SPECIES_DIR / f"{species.removeprefix('fish_')}.json"
     model = json.loads(path.read_text(encoding="utf-8")).get("growth_feed_model")
     if not model:
         raise KeyError(f"growth_feed_model not found in {path}")
@@ -51,7 +66,14 @@ def load_model(path: Path = RUNTIME_PROFILE) -> dict:
 
 
 def temperature_factor(water_temp_c: float, model: dict) -> float:
-    points = model["temperature_response"]["points_c_factor"]
+    tr = model["temperature_response"]
+    if tr.get("kind") == "fao_bioenergetic_tau":
+        tmin, topt, tmax = tr["tmin_c"], tr["topt_c"], tr["tmax_c"]
+        if water_temp_c <= tmin or water_temp_c >= tmax:
+            return 0.0
+        x = (topt - water_temp_c) / (topt - tmin) if water_temp_c < topt else (water_temp_c - topt) / (tmax - topt)
+        return math.exp(-4.6 * x ** 4)
+    points = tr["points_c_factor"]
     if water_temp_c <= points[0][0] or water_temp_c >= points[-1][0]:
         return 0.0
     for (t0, f0), (t1, f1) in zip(points, points[1:]):
@@ -83,10 +105,31 @@ def structure(model: dict) -> str:
     return model.get("structure", {}).get("simulation_default", "fcr_over_temperature")
 
 
+def marginal_fcr_at(water_temp_c: float, model: dict) -> float:
+    """Marginal FCR; piecewise linear in water temperature when the model gives temperature_points_c_fcr
+    (held flat beyond the first and last point), else the single default."""
+    mf = model["ration_response"]["marginal_fcr"]
+    pts = mf.get("temperature_points_c_fcr")
+    if not pts:
+        return mf["simulation_default"]
+    if water_temp_c <= pts[0][0]:
+        return pts[0][1]
+    for (t0, f0), (t1, f1) in zip(pts, pts[1:]):
+        if water_temp_c <= t1:
+            return f0 + (f1 - f0) * (water_temp_c - t0) / (t1 - t0)
+    return pts[-1][1]
+
+
 def maintenance_feed_g(average_weight_g: float, water_temp_c: float, model: dict, m_ref: float | None = None) -> float:
     """Feed per fish per day that only covers upkeep (no gain)."""
     rr = model["ration_response"]
-    m = rr["maintenance_feed"]["simulation_default_g_per_kg08_day"] if m_ref is None else m_ref
+    mf = rr["maintenance_feed"]
+    if mf.get("method") == "bioenergetic_fasting_catabolism":
+        # m_ref, when given, replaces kmin (the sensitivity cases).
+        kmin = mf["kmin"]["simulation_default"] if m_ref is None else m_ref
+        catabolism = kmin * math.exp(mf["s_per_c"] * (water_temp_c - mf["tmin_c"])) * average_weight_g ** mf["n"]
+        return catabolism * rr["marginal_fcr"]["simulation_default"]
+    m = mf["simulation_default_g_per_kg08_day"] if m_ref is None else m_ref
     t = rr["maintenance_temperature_scaling"]
     return m * (average_weight_g / 1000.0) ** rr["maintenance_feed"]["body_weight_exponent"] * math.exp(
         t["s_per_c"] * (water_temp_c - t["reference_temp_c"]))
@@ -146,10 +189,34 @@ def ammonia_factor(nh3_n_mg_l: float | None, model: dict, case: str | None = Non
     return pts[-1][1]
 
 
+def load_intake_table(ic: dict) -> dict:
+    """The weight-by-temperature ration table named by intake_capacity (file + dotted key path)."""
+    node = json.loads((PROJECT_ROOT / ic["table_file"]).read_text(encoding="utf-8"))
+    for key in ic["table_path"].split("."):
+        node = node[key]
+    return node
+
+
+def table_pct(weight_g: float, temp_c: float, table: dict) -> float:
+    """% body weight a day from a weight-band by temperature-band table (last weight column above its top)."""
+    col = next((i for i, (lo, hi) in enumerate(table["weight_bands_g"]) if lo <= weight_g < hi),
+               len(table["weight_bands_g"]) - 1)
+    row = next(i for i, (lo, hi) in enumerate(table["temperature_bands_c"])
+               if (lo is None or temp_c >= lo) and (hi is None or temp_c < hi))
+    return float(table["pct_body_weight"][row][col])
+
+
 def intake_capacity_g(average_weight_g: float, water_temp_c: float, model: dict, do_mg_l: float | None = None,
                       nh3_n_mg_l: float | None = None) -> float:
-    """Most a fish eats per day: SRAC 282 high band at optimum, times f_T, times f_DO and f_NH3 when given."""
-    pct = feeding_rate_pct(average_weight_g, model, model["ration_response"]["intake_capacity"]["size_table_pick"])
+    """Most a fish eats per day: size table high band at optimum times f_T (or a weight-by-temperature table),
+    times f_DO and f_NH3 when given."""
+    ic = model["ration_response"]["intake_capacity"]
+    if ic.get("method") == "weight_temperature_table":
+        pct = table_pct(average_weight_g, water_temp_c, load_intake_table(ic)) * ic.get("table_fraction", 1.0)
+        open_ = ic["feeding_stops_below_c"] <= water_temp_c < model["temperature_response"]["tmax_c"]
+        return (average_weight_g * pct / 100.0 * (1.0 if open_ else 0.0)
+                * oxygen_factor(do_mg_l, average_weight_g, model) * ammonia_factor(nh3_n_mg_l, model))
+    pct = feeding_rate_pct(average_weight_g, model, ic["size_table_pick"])
     return (average_weight_g * pct / 100.0 * temperature_factor(water_temp_c, model)
             * oxygen_factor(do_mg_l, average_weight_g, model) * ammonia_factor(nh3_n_mg_l, model))
 
@@ -159,7 +226,7 @@ def fish_day(feed_offered_g: float, average_weight_g: float, water_temp_c: float
              do_mg_l: float | None = None, nh3_n_mg_l: float | None = None) -> dict:
     """One fish, one day, intake-limited structure. Grams in, grams out."""
     rr = model["ration_response"]
-    fcr_m = marginal_fcr or rr["marginal_fcr"]["simulation_default"]
+    fcr_m = marginal_fcr or marginal_fcr_at(water_temp_c, model)
     capacity = intake_capacity_g(average_weight_g, water_temp_c, model, do_mg_l, nh3_n_mg_l)
     eaten = min(feed_offered_g, capacity) if cap else feed_offered_g
     upkeep = maintenance_feed_g(average_weight_g, water_temp_c, model, m_ref)

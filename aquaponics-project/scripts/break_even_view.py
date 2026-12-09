@@ -45,6 +45,9 @@ lv = importlib.util.module_from_spec(_spec)
 sys.modules.setdefault("cost_levers", lv)
 _spec.loader.exec_module(lv)
 cs = lv.cs
+_lspec = importlib.util.spec_from_file_location("species_legal", PROJECT_ROOT / "src" / "species_legal.py")
+sl = importlib.util.module_from_spec(_lspec)
+_lspec.loader.exec_module(sl)
 ConfigError = cs.ConfigError
 CASES = cs.CASES
 LABEL = cs.LABEL
@@ -280,7 +283,8 @@ def run_view(spec: dict) -> dict:
     for market_id, m in (spec.get("markets") or {}).items():
         prices_spec = m.get("prices") or {}
         crops = []
-        for crop, build_file, fish in crop_fish_pairs(m):
+        pairs, excluded = sl.split_pairs(crop_fish_pairs(m), market_id)  # legal filter before any ranking
+        for crop, build_file, fish, legal in pairs:
             base = lv.load_base({"build_file": build_file})
             base["fish"] = fish
             if m.get("build_patch"):
@@ -302,8 +306,10 @@ def run_view(spec: dict) -> dict:
                 rows.append(row_for(unit, res, plant_price, fish_price, plant_up, fish_up))
             crops.append({"crop": crop, "fish": fish, "build_file": build_file, "build_id": base.get("build_id"),
                           "currency_code": currency, "plant_price": plant_price, "fish_price": fish_price,
-                          "plant_price_upside": plant_up, "fish_price_upside": fish_up, "units": rows})
-        markets.append({"market": market_id, "label": m.get("label", market_id), "crops": crops})
+                          "plant_price_upside": plant_up, "fish_price_upside": fish_up, "legal": legal,
+                          "units": rows})
+        markets.append({"market": market_id, "label": m.get("label", market_id), "crops": crops,
+                        "excluded_by_law": excluded})
     return {
         "estimate_status": "scenario_estimate",
         "label": f"{LABEL} {SCOPE}",
@@ -347,6 +353,9 @@ def summary_lines(res: dict) -> list[str]:
             lines.append(f"  {m['label'].upper()}  {c['crop']} + {c['fish']}  ({c['build_file']})")
             lines.append(f"    {c['crop']} price: {band_text(c['plant_price'], cur)}")
             lines.append(f"    {c['fish']} price: {band_text(c['fish_price'], cur)}")
+            if c.get("legal"):
+                lines.append(f"    legal: {c['crop']} {sl.flag_text(c['legal']['crop'])}; "
+                             f"{c['fish']} {sl.flag_text(c['legal']['fish'])}")
             for k, name in (("plant_price_upside", c["crop"]), ("fish_price_upside", c["fish"])):
                 if c.get(k):
                     lines.append(f"    {name} upside price: {band_text(c[k], cur)}")
@@ -364,6 +373,8 @@ def summary_lines(res: dict) -> list[str]:
                     lines.append(f"               break-even {c['fish']} price (mid): {fish_be_text(be['plant_price_low'])}"
                                  f" at the low and {fish_be_text(be['plant_price_high'])} at the high {c['crop']} price")
             lines.append("")
+        for x in m.get("excluded_by_law") or []:
+            lines.append(f"  {m['label'].upper()}  {x['crop']} + {x['fish']}: NOT RANKED, {x['reason']}")
     lines.append(f"  Not included: {SCOPE}")
     return lines
 

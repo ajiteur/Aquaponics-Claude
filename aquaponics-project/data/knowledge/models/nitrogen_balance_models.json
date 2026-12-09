@@ -10,9 +10,21 @@
   "defaults": {
     "market_channel": "small_scale_aquaponics",
     "_market_channel": "Key in data/knowledge/models/fish_stage_models.json market_size_g_by_channel (500 g, FST_0005).",
+    "market_channel_by_species": {"common_carp": "tropical_one_season"},
+    "_market_channel_by_species": "Default channel for a fish whose stage model has no small_scale_aquaponics size. Carp: 600-1,000 g in one season in subtropical and tropical culture (CARP_0006); the run uses the low end, 600 g. Candidate, Batch 057.",
     "fish_count_rule": "Stock each tank with as many fish as reach the density limit of the system context at market size (move rule, fish_stage_models.json). A run may fix the count instead.",
     "stagger_rule": "k tanks (or beds) start an equal share of one stock-to-market cycle (or growing period) apart. The report year starts after a warm-up of one fish cycle, so every staggered tank is running.",
     "held_constant": "pH, DO and (unless a seasonal sine is given) water temperature stay at the scenario values. No pH, alkalinity or oxygen budget is run here; those have their own models."
+  },
+  "harvest_options": {
+    "_status": "approved for scenario use, Approval Batch 061 (B1, Ajit 2026-12-09); C1 base case keeps no purge, 3 and 5 days as cases; C2 sequential rearing stays an option. The defaults keep the approved Batch 041 run unchanged.",
+    "_approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 061 B1-B2: harvest options and the harvest_rhythm run approved for scenario use; C1 no purge in the base case; C2 sequential rearing as an option; C4 open gaps list", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
+    "purge_days": {"value": 0, "sourced_range": [3, 5], "fact_ids": ["FFP_0007"],
+                   "basis": "Default 0 = the Batch 041 run. SRAC 282 purges tank tilapia 3-5 days with no feed before harvest (FFP_0007); run 3 and 5 as cases. In the purge days a cohort gets no feed and holds its weight (no sourced weight loss), and deaths still run."},
+    "fallow_days": {"value": 0, "fact_ids": ["HSOP_0002"],
+                    "basis": "UVI drains the tank at harvest, refills it with the same water and restocks it at once (SRAC 454, HSOP_0002): 0 days. Any other value is a sensitivity case, not sourced."},
+    "cohorts_per_tank": {"value": 1, "fact_ids": ["HSOP_0001", "HSOP_0003"],
+                         "basis": "1 = one age group per tank (UVI multiple tanks). Above 1 = sequential rearing: several age groups in one tank; the group at market size is graded out with nets and replaced with fingerlings (SRAC 454, HSOP_0001; FAO TP 589 staggered stocking, three groups in one tank, HSOP_0003). The count per group keeps the tank's peak load at the density limit. Grading stress, stunted fish and record errors (HSOP_0001) are not modelled; they are problem cards."}
   },
   "plant_uptake_shape": {
     "equation_text": "cumulative share of one cycle's cut-mass gain at age t = (t / growing period)^k; daily N uptake = that day's gain x shoot dry matter x tissue N",

@@ -1,0 +1,382 @@
+{
+ "description": "Atomic facts on how often aquaponics and fish-farm problems occur (2026-12-09): farm surveys of pests, plant and fish diseases, maintenance, nutrient and pH problems and power supply. Shares are of surveyed farms, not yearly rates. All candidates pending Ajit's review (Approval Batch 061 E). Reliability recorded per AGENTS.md 6A.",
+ "facts": [
+  {
+   "fact_id": "PFQ_0001",
+   "statement": "Survey of 53 aquaponic producers and small-scale facilities in Spain and Latin America (Suárez-Cáceres et al. 2022): 'The main pests affecting the crops were aphids (47.2%), white flies (32.1%)', 'mites (red spider…) (15.1%) and caterpillars (11.3%)'. About 9.4 % of respondents reported no pests. The share is of respondents that reported the pest; no period or rate per year is given.",
+   "domain": "operations",
+   "type": "finding",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "small-scale aquaponics, mostly hobby and demonstration",
+    "region": "Spain and Latin America"
+   },
+   "qualifiers": {
+    "system_type": "aquaponics (mixed designs)"
+   },
+   "source_metadata": {
+    "source_id": "suarez_caceres_2022_aquacult_int_30_517",
+    "source_type": "peer_reviewed_survey",
+    "source_tier": "tier_1",
+    "citation": "Suárez-Cáceres GP, Fernández-Cabanás VM, Lobillo-Eguíbar J, Pérez-Urrestarazu L (2022). Characterisation of aquaponic producers and small-scale facilities in Spain and Latin America. Aquaculture International 30: 517-532. https://doi.org/10.1007/s10499-021-00793-4 (n = 53 respondents)"
+   },
+   "review_metadata": {
+    "reviewed_from": "harvest and stocking SOPs thread, problem likelihood (web reads 2026-12-09)",
+    "read_date_local": "2026-12-09",
+    "research_report": "data/sources/research_reports/markdown/Problem likelihood and frequency.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal (Springer); online questionnaire, quotes checked on the article page.",
+    "confidence_reason": "Kiu et al. 2025 (PFQ_0004) also rank plant pests and diseases first (92 % of 13 Malaysian commercial farms). Self-selected small sample, no period, mostly small units: medium.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "suarez_caceres_2022_aquacult_int_30_517",
+      "kiu_teoh_ooi_2025_asmsj_20_2"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061 E1: accept PFQ_0001",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "plants-light"
+    ],
+    "concepts": [
+     "plant-pests-diseases"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "small-scale and hobby units, no period stated"
+     },
+     {
+      "reason": "imprecision",
+      "note": "n = 53, self-selected"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061: GRADE certainty as recorded",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-09",
+   "approval_batch": "batch_061"
+  },
+  {
+   "fact_id": "PFQ_0002",
+   "statement": "Same survey (Suárez-Cáceres et al. 2022): 'The main diseases in their crops were fungal related, 52.8% aerial (powdery mildew, botrytis, mildew, etc.) and 13.2% affected the roots.' '5.7% indicated bacterial and virus diseases.' Shares are of respondents; no period is given.",
+   "domain": "operations",
+   "type": "finding",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "small-scale aquaponics",
+    "region": "Spain and Latin America"
+   },
+   "qualifiers": {
+    "system_type": "aquaponics (mixed designs)"
+   },
+   "source_metadata": {
+    "source_id": "suarez_caceres_2022_aquacult_int_30_517",
+    "source_type": "peer_reviewed_survey",
+    "source_tier": "tier_1",
+    "citation": "Suárez-Cáceres GP, Fernández-Cabanás VM, Lobillo-Eguíbar J, Pérez-Urrestarazu L (2022). Characterisation of aquaponic producers and small-scale facilities in Spain and Latin America. Aquaculture International 30: 517-532. https://doi.org/10.1007/s10499-021-00793-4 (n = 53 respondents)"
+   },
+   "review_metadata": {
+    "reviewed_from": "harvest and stocking SOPs thread, problem likelihood (web reads 2026-12-09)",
+    "read_date_local": "2026-12-09",
+    "research_report": "data/sources/research_reports/markdown/Problem likelihood and frequency.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal; quotes checked on the article page.",
+    "confidence_reason": "Kiu et al. 2025 give 92 % for plant pests and diseases together (PFQ_0004); no second source splits leaf and root disease. Medium.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "suarez_caceres_2022_aquacult_int_30_517",
+      "kiu_teoh_ooi_2025_asmsj_20_2"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061 E2: accept PFQ_0002",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "plants-light"
+    ],
+    "concepts": [
+     "plant-pests-diseases"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "small-scale units, no period"
+     },
+     {
+      "reason": "imprecision",
+      "note": "n = 53"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061: GRADE certainty as recorded",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-09",
+   "approval_batch": "batch_061"
+  },
+  {
+   "fact_id": "PFQ_0003",
+   "statement": "Same survey (Suárez-Cáceres et al. 2022): 'The main problems with the animal production were fungal diseases (11.3%), poor water quality (17.0%) and algae (3.8%).' About 24.5 % reported no fish problems. 'The main problems reported by the respondents were regarding the maintenance of the systems (73.6%)', then 'a lack of knowledge or expertise (20.8%), economic issues (9.4%) and difficulties in the construction (7.5%).'",
+   "domain": "operations",
+   "type": "finding",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "small-scale aquaponics",
+    "region": "Spain and Latin America"
+   },
+   "qualifiers": {
+    "system_type": "aquaponics (mixed designs)"
+   },
+   "source_metadata": {
+    "source_id": "suarez_caceres_2022_aquacult_int_30_517",
+    "source_type": "peer_reviewed_survey",
+    "source_tier": "tier_1",
+    "citation": "Suárez-Cáceres GP, Fernández-Cabanás VM, Lobillo-Eguíbar J, Pérez-Urrestarazu L (2022). Characterisation of aquaponic producers and small-scale facilities in Spain and Latin America. Aquaculture International 30: 517-532. https://doi.org/10.1007/s10499-021-00793-4 (n = 53 respondents)"
+   },
+   "review_metadata": {
+    "reviewed_from": "harvest and stocking SOPs thread, problem likelihood (web reads 2026-12-09)",
+    "read_date_local": "2026-12-09",
+    "research_report": "data/sources/research_reports/markdown/Problem likelihood and frequency.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal; quotes checked on the article page.",
+    "confidence_reason": "Kiu et al. 2025 report fish pests and diseases on 46 % and technical problems on 23 % of commercial farms (PFQ_0004): same order for fish problems, a lower share for system problems. Medium.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "suarez_caceres_2022_aquacult_int_30_517",
+      "kiu_teoh_ooi_2025_asmsj_20_2"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061 E3: accept PFQ_0003",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics"
+    ],
+    "concepts": [
+     "fish-diseases",
+     "maintenance-materials"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "small-scale units, no period"
+     },
+     {
+      "reason": "imprecision",
+      "note": "n = 53"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061: GRADE certainty as recorded",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-09",
+   "approval_batch": "batch_061"
+  },
+  {
+   "fact_id": "PFQ_0004",
+   "statement": "Survey of 13 commercial aquaponics farms in Malaysia (Kiu, Teoh, Ooi 2025): 'The biggest challenge faced by the aquaponics farm based on this survey (Figure 5) was plant pests and diseases (92%)', then 'financial issues (77%), nutrient imbalance, pH instability (62%)', 'marketing (46%), lack of skilful workers (46%) and fish pests and diseases (46%)', 'lack of labour force (38%), unstable electric supply (23%)', 'weather and climate change, technical problems of their aquaponics systems (23%)', 'postharvest problems (15%), sourcing good quality fish fingerlings and crop seeds (8%)'. Shares are of farms naming the challenge; no period is given.",
+   "domain": "operations",
+   "type": "finding",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system": "commercial aquaponics farms",
+    "region": "Malaysia"
+   },
+   "qualifiers": {
+    "system_type": "aquaponics (mixed designs)"
+   },
+   "source_metadata": {
+    "source_id": "kiu_teoh_ooi_2025_asmsj_20_2",
+    "source_type": "peer_reviewed_survey",
+    "source_tier": "tier_2",
+    "citation": "Kiu QSC, Teoh CY, Ooi AL (2025). A Preliminary Study on the Current Status and Development of Commercial Aquaponics Farms in Malaysia. ASM Science Journal 20(2). https://www.akademisains.gov.my/asmsj/wp-content/uploads/sites/6/2025/11/70_commercial_aquaponics_farms.pdf (13 farms)"
+   },
+   "review_metadata": {
+    "reviewed_from": "harvest and stocking SOPs thread, problem likelihood (web reads 2026-12-09)",
+    "read_date_local": "2026-12-09",
+    "research_report": "data/sources/research_reports/markdown/Problem likelihood and frequency.md",
+    "source_gate": "conditional",
+    "source_gate_reason": "National academy journal, labelled a preliminary study; 13 farms only. Quotes checked in the PDF.",
+    "confidence_reason": "Pest and disease ranking agrees with Suárez-Cáceres et al. 2022 (PFQ_0001-0003). The power, nutrient and pH shares have no second survey: low.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "kiu_teoh_ooi_2025_asmsj_20_2",
+      "suarez_caceres_2022_aquacult_int_30_517"
+     ]
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "system-basics"
+    ],
+    "concepts": [
+     "plant-pests-diseases",
+     "fish-diseases",
+     "energy-use"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+   },
+   "certainty": {
+    "level": "low",
+    "downgrades": [
+     {
+      "reason": "imprecision",
+      "note": "13 farms"
+     },
+     {
+      "reason": "indirectness",
+      "note": "tropical commercial farms, no period"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061: GRADE certainty as recorded",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-09",
+   "approval_batch": "batch_061"
+  },
+  {
+   "fact_id": "PFQ_0005",
+   "statement": "Survey of 400 finfish farmers in Bangladesh (Ahmed, Luyten, Paeshuyse 2025), May 2020 to May 2022: 'about 69.50% (n=278) of the respondent farmers mentioned that they were afected by fsh disease occurrences'; 'The majority of the farmers (64%) reported low mortality' during disease events (22 % high mortality); 'Most farmers (83%) experienced disease occurrences between October and March.' Occurrence ranged from 8 % to 100 % between upazilas.",
+   "domain": "operations",
+   "type": "finding",
+   "confidence": "medium",
+   "status": "accepted",
+   "context": {
+    "system": "pond finfish farms",
+    "region": "Bangladesh",
+    "period": "May 2020 to May 2022"
+   },
+   "qualifiers": {
+    "system_type": "earthen ponds"
+   },
+   "source_metadata": {
+    "source_id": "ahmed_luyten_paeshuyse_2025_aquacult_int_33_184",
+    "source_type": "peer_reviewed_survey",
+    "source_tier": "tier_1",
+    "citation": "Ahmed F, Luyten W, Paeshuyse J (2025). Disease management and biosecurity adoption status in finfish aquaculture: insights from Bangladesh. Aquaculture International 33: 184. https://d-nb.info/1369329288/34 (n = 400 farmers)"
+   },
+   "review_metadata": {
+    "reviewed_from": "harvest and stocking SOPs thread, problem likelihood (web reads 2026-12-09)",
+    "read_date_local": "2026-12-09",
+    "research_report": "data/sources/research_reports/markdown/Problem likelihood and frequency.md",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal (Springer); large sample; quotes checked in the article text.",
+    "confidence_reason": "Kiu et al. 2025 give fish pests and diseases on 46 % of aquaponics farms; Ali 2020 (FFP_0010) found summer mortality on 37 % of Egyptian tilapia farms. Same order. Ponds, not tanks: medium.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "ahmed_luyten_paeshuyse_2025_aquacult_int_33_184",
+      "kiu_teoh_ooi_2025_asmsj_20_2",
+      "ali_2020_aquaculture_527_via_gsa"
+     ]
+    },
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061 E5: accept PFQ_0005",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "fish-diseases",
+     "fish-survival"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+   },
+   "certainty": {
+    "level": "moderate",
+    "downgrades": [
+     {
+      "reason": "indirectness",
+      "note": "earthen ponds, not recirculating tanks"
+     }
+    ],
+    "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+    "approval": {
+     "approved_by": "Ajit",
+     "approved_date_local": "2026-12-09",
+     "scope": "Approval Batch 061: GRADE certainty as recorded",
+     "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+    }
+   },
+   "added_date_local": "2026-12-09",
+   "approval_batch": "batch_061"
+  }
+ ]
+}

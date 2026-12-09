@@ -1,0 +1,270 @@
+{
+  "species_id": "fish_common_carp",
+  "scientific_name": "Cyprinus carpio",
+  "common_name": "Common carp",
+  "category": "fish",
+  "status": "candidate_profile",
+  "generated_at_utc": "2026-12-09T01:30:00Z",
+  "source_basis": {
+    "primary_sources": [
+      "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_commoncarp.htm",
+      "https://www.fao.org/4/W5268E/W5268E09.htm",
+      "https://edepot.wur.nl/200285"
+    ],
+    "canonical_owner": "data/knowledge/species/fish/common_carp.json",
+    "derived_from_simulation_path": "data/simulation/species/fish/common_carp.json",
+    "ownership_note": "Canonical profile in data/knowledge; data/simulation is the runtime mirror written by src/build_runtime_from_knowledge.py. Added 2026-12-09 (Approval Batch 057, approved 2026-12-09) so carp runs in the year simulation."
+  },
+  "environment": {
+    "preferred_pH": {
+      "min": 6.5,
+      "max": 9.0,
+      "unit": "pH",
+      "quote": "FAO CASIP: 'The optimal pH range is 6.5-9.0.'",
+      "source_id": "fao_casip_common_carp",
+      "source_tier": "tier_1"
+    },
+    "tolerated_pH": null,
+    "preferred_temp_c": {
+      "min": 23.0,
+      "max": 30.0,
+      "unit": "C",
+      "fact_ids": [
+        "CARP_0001"
+      ]
+    },
+    "tolerated_temp_c": null,
+    "minimum_dissolved_oxygen_mg_L": null,
+    "_gaps": "tolerated pH and temperature and a minimum DO for growth are not sourced for carp (FAO CASIP: survives 0.3-0.5 mg/L, a survival limit, not a culture target). The feeding plan's DO rules (FEED_0018) stand in for growth."
+  },
+  "chemistry_response": {
+    "unionized_nh3_warning_mg_L": null,
+    "unionized_nh3_critical_mg_L": null,
+    "_gaps": "No carp NH3 growth or warning level sourced yet (FAO CASIP has none). The year run skips the NH3 problem check for carp."
+  },
+  "simulation_weights": {
+    "pH_weight": 1.0,
+    "temperature_weight": 1.0,
+    "oxygen_weight": 1.0,
+    "ammonia_weight": 1.0
+  },
+  "growth_notes": [
+    "FAO CASIP: 'The daily growth of carp can be 2 to 4 percent of body weigh[t]' and 'The daily ration is approximately 3-5 percent of body weight' (two-summer-old pond fish)."
+  ],
+  "stress_notes": [
+    "FAO CASIP: spring viraemia outbreaks above 12 C; KHV between 17-25 C (see disease cards)."
+  ],
+  "evidence": [
+    {
+      "source_id": "fao_casip_common_carp",
+      "type": "official_reference_page",
+      "notes": "Growth temperature, pH, low-DO survival, ration and growth statements."
+    },
+    {
+      "source_id": "fao_w5268e_annex3",
+      "type": "fao_technical_paper",
+      "notes": "Bioenergetic model parameters for common carp (Table A3.1)."
+    },
+    {
+      "source_id": "huisman_1974_carp_thesis_wageningen",
+      "type": "doctoral_thesis",
+      "notes": "Tank rations, feed conversion and fasting loss at 23 C."
+    }
+  ],
+  "growth_feed_model": {
+    "model_id": "common_carp_feed_temperature",
+    "status": "approved_for_scenario_use",
+    "approval_batch": "batch_057",
+    "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 057 B2-B6: carp growth model, intake cap (FAO table x 0.78), feeding plan cap, market channel tropical_one_season 600 g, profile ranges pH 6.5-9.0 and 23-30 C approved for scenario use; C2 carp NH3 and DO limits and the table above 1 kg stay open gaps", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
+    "added_utc": "2026-12-09",
+    "evidence_policy": "Scenario estimate, not validated. Values from FAO W5268E (pond-calibrated, Poland 1969-1974) and Huisman 1974 (tanks, 23 C), with our arithmetic labelled. Not fish safety.",
+    "equation_text": "eaten = min(feed offered, intake capacity); intake capacity = FAO experimental carp table (% body weight by weight and temperature band, the feeding plan's own table) x 0.78 (Huisman 1974 fit) x f_DO x f_NH3 (both 1: no carp block yet), and 0 below 8 C (FEED_0009) or at or above Tmax 36.2 C; upkeep = kmin x exp(s x (T - Tmin)) x W_g^n x 1.52; gain = (eaten - upkeep) / marginal FCR(T), 2.5 at 17 C to 1.52 at 23 C.",
+    "structure": {
+      "simulation_default": "intake_limited_maintenance",
+      "options": [
+        "intake_limited_maintenance"
+      ],
+      "reason": "Same structure as tilapia (Batch 010), so every fish runs through one code path."
+    },
+    "ration_response": {
+      "intake_capacity": {
+        "method": "weight_temperature_table",
+        "table_file": "data/knowledge/models/feeding_schedule_models.json",
+        "table_path": "species.common_carp.ration",
+        "feeding_stops_below_c": 8.0,
+        "rule": "The production-optimal carp table (FEED_0008, FEED_0013, approved Batch 047) times the fitted fraction (0.78) is the most a carp eats per day. Temperature is already in the table, so f_T is not applied again. No feed below 8 C (FEED_0009) and none at or above Tmax.",
+        "cross_check": "Huisman 1974 gives the maximum-growth ration as about 9 % at 23 C and 4 % at 17 C for about 30-40 g carp (section V:1:4-5); the table gives 8 % (23-26 C, 20-50 g) and 5 % (17-20 C). The table sits a little under maximum growth, as a production ration should.",
+        "fact_ids": [
+          "FEED_0008",
+          "FEED_0013",
+          "FEED_0009"
+        ],
+        "table_fraction": 0.78,
+        "table_fraction_basis": "Fitted (in-sample) to Huisman 1974 Tabel X and XIII, 12 tank groups of 32-68 g carp at 23 C fed 1-10 % a day for 1-4 weeks (ration re-based weekly): the full table as intake made fish fed 7-10 % grow 3.8-4.2 %/day against the measured 2.6-3.9 %/day. A fraction of 0.78 gives the lowest error on end weight (RMS log error 0.078 against 0.143 at 1.0; our arithmetic, scripted fit). The feeding plan offers no more than this capacity, as for tilapia."
+      },
+      "marginal_fcr": {
+        "simulation_default": 1.52,
+        "basis": "1 / (b x (1 - a)) with b = 0.7129 (efficiency of assimilation) and a = 0.0786 (feeding catabolism) for common carp, FAO W5268E Annex 3 Table A3.1 (our arithmetic: 1.522).",
+        "source_metadata": {
+          "source_id": "fao_w5268e_annex3",
+          "citation": "FAO (1996) W5268E, Annex 3 'Bioenergetic growth model', Table A3.1 best-fit parameters (Bolte, Nath and Ernst 1995 model), https://www.fao.org/4/W5268E/W5268E09.htm (read through the web-fetch tool 2026-12-09)",
+          "source_tier": "tier_1",
+          "source_type": "fao_technical_paper"
+        },
+        "review_metadata": {
+          "source_gate": "trusted",
+          "source_gate_reason": "FAO technical paper parameter table.",
+          "confidence": "medium",
+          "confidence_reason": "Same route as the tilapia value (1.49, approved Batch 010). Pond-calibrated; whole-cycle FCR 1.43-1.55 in carp RAS and aquaponics (CARP_0002, CARP_0005) is close, which it should be when upkeep is small. Temperature points fitted to one thesis (in-sample).",
+          "corroboration": {
+            "status": "corroborated",
+            "source_ids": [
+              "fao_w5268e_annex3",
+              "mihaly_karnai_2025_carp_ras_hungary",
+              "maucieri_2019_carp_aquaponics_plos_one"
+            ]
+          }
+        },
+        "temperature_points_c_fcr": [
+          [
+            17.0,
+            2.5
+          ],
+          [
+            23.0,
+            1.52
+          ]
+        ],
+        "temperature_basis": "Huisman 1974 Tabel XII (17 C, 30-46 g): growth 0.3 %/day at 1 % feed and 1.1 %/day at 3 %, so about 2.5 g feed per extra g gain (our arithmetic: 2 % more feed for 0.8 % more growth); with it the model matches the four 17 C groups (1.05-1.45 against 1.1-1.2 %/day; 0.27 against 0.3). At 23 C the FAO 1.52 fits Huisman's low and middle rations. Straight line between, held flat outside 17-23 C (no data). Unlike tilapia (Batch 010: cool water cuts appetite, not conversion), carp in Huisman's tanks converted worse in cool water."
+      },
+      "maintenance_feed": {
+        "method": "bioenergetic_fasting_catabolism",
+        "kmin": {
+          "simulation_default": 0.0104,
+          "sensitivity_high": 0.017,
+          "unit": "g^(1-n)/day"
+        },
+        "n": 0.5166,
+        "s_per_c": 0.0027,
+        "tmin_c": 10.1,
+        "basis": "FAO W5268E Annex 3 Table A3.1, common carp: kmin 0.0104, n 0.5166, s 0.0027, Tmin 10.1; k = kmin exp[s (T - Tmin)] (equation A3.6). Upkeep feed = k W^n x marginal FCR (our arithmetic). At 40 g and 23 C this is 0.28 % of body weight a day.",
+        "sensitivity_high_basis": "Huisman 1974 Tabel XIII, 23 C, about 40-43 g carp, 4 weeks: 1 % a day gave +0.6 %/day wet-weight growth; no feed gave -0.5 %/day. A straight line between them crosses zero growth at about 0.45 % a day (our arithmetic); kmin 0.017 gives that upkeep at 40 g and 23 C (our arithmetic). Wet weight in a short trial includes water changes, so this is a high case, not the default.",
+        "source_metadata": {
+          "source_id": "fao_w5268e_annex3",
+          "citation": "FAO (1996) W5268E, Annex 3 'Bioenergetic growth model', Table A3.1 best-fit parameters (Bolte, Nath and Ernst 1995 model), https://www.fao.org/4/W5268E/W5268E09.htm (read through the web-fetch tool 2026-12-09)",
+          "source_tier": "tier_1",
+          "source_type": "fao_technical_paper"
+        },
+        "review_metadata": {
+          "source_gate": "trusted",
+          "source_gate_reason": "FAO technical paper parameter table; Huisman thesis read through the web-fetch tool.",
+          "confidence": "low",
+          "confidence_reason": "Two routes give 0.28 and 0.45 % a day at 40 g and 23 C. The FAO fit is pond-calibrated on 1-2 year carp; Huisman is wet weight over 4 weeks with a scrambled OCR table.",
+          "corroboration": {
+            "status": "conflicting",
+            "source_ids": [
+              "fao_w5268e_annex3",
+              "huisman_1974_carp_thesis_wageningen"
+            ]
+          }
+        }
+      }
+    },
+    "feed_conversion_ratio": {
+      "simulation_default": null,
+      "range": {
+        "min": 1.43,
+        "max": 1.55
+      },
+      "basis": "Whole-cycle FCR to check against, not an input: 1.43 in RAS grow-out at 20-22 C (CARP_0002) and 1.55 in low-density aquaponics at a median 21.2 C (CARP_0005).",
+      "fact_ids": [
+        "CARP_0002",
+        "CARP_0005"
+      ]
+    },
+    "temperature_response": {
+      "kind": "fao_bioenergetic_tau",
+      "tmin_c": 10.1,
+      "topt_c": 30.6,
+      "tmax_c": 36.2,
+      "basis": "FAO W5268E Annex 3 Table A3.1 temperature scalars for common carp and equation A3.5. Used for Tmax (no feed at or above 36.2 C) and for reports; intake below Tmax follows the table.",
+      "source_metadata": {
+        "source_id": "fao_w5268e_annex3",
+        "citation": "FAO (1996) W5268E, Annex 3 'Bioenergetic growth model', Table A3.1 best-fit parameters (Bolte, Nath and Ernst 1995 model), https://www.fao.org/4/W5268E/W5268E09.htm (read through the web-fetch tool 2026-12-09)",
+        "source_tier": "tier_1",
+        "source_type": "fao_technical_paper"
+      },
+      "review_metadata": {
+        "source_gate": "trusted",
+        "source_gate_reason": "FAO technical paper.",
+        "confidence": "medium",
+        "confidence_reason": "Topt 30.6 C sits at the top of the FAO CASIP best-growth band 23-30 C (CARP_0001).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_w5268e_annex3",
+            "fao_casip_common_carp"
+          ]
+        }
+      }
+    },
+    "validation": {
+      "maucieri_2019_aquaponics": {
+        "start_g": 169.0,
+        "days": 133,
+        "water_temp_c": 21.2,
+        "sgr_pct_day": {
+          "low_density": 0.79,
+          "high_density": 0.68
+        },
+        "fcr": {
+          "low_density": 1.55,
+          "high_density": 1.86
+        },
+        "fact_ids": [
+          "CARP_0005"
+        ],
+        "note": "The trial ration is not in canon, so the check compares growth at the table ration (an upper case).",
+        "result": "At the full plan ration the model grows 169 g to about 1,011 g (SGR 1.34 %/day); the trial got 0.68-0.79 %/day. A 1.5 % ration in the model gives 0.76 %/day, so the trial was probably fed well below the table (its ration is not in canon)."
+      },
+      "huisman_1974_tanks_in_sample": {
+        "groups": 16,
+        "rms_log_error_end_weight_23c": 0.078,
+        "note": "In-sample: the table fraction and the 17 C FCR were fitted to these groups. Not a validation.",
+        "fact_ids": [
+          "FEED_0013"
+        ]
+      },
+      "mihaly_karnai_2025_ras_held_out": {
+        "start_g": 124,
+        "end_g_observed": 2941,
+        "days": 215,
+        "water_temp_c": "20-22",
+        "fcr_observed": 1.43,
+        "model_end_g": {
+          "20c": 1715,
+          "21c": 2124,
+          "22c": 2755
+        },
+        "model_fcr_eaten": {
+          "20c": 2.07,
+          "21c": 1.9,
+          "22c": 1.72
+        },
+        "basis": "Start and end weight from biomass 2.1 and 50 kg/m3 at 17 fish/m3 (CARP_0003, our arithmetic). Model fed by the plan (capped table).",
+        "result": "End weight 6-42 % low; FCR 20-45 % high. The table stops at 1 kg, so 1-3 kg fish keep the last column (gap).",
+        "fact_ids": [
+          "CARP_0002",
+          "CARP_0003"
+        ]
+      }
+    },
+    "gaps": [
+      "No carp DO or NH3 intake response (f_DO and f_NH3 are 1); the feeding plan's DO stop and cap rules act instead.",
+      "No carp oxygen use by size (fish_stage_models.json gap), so carp keeps the feed-based fish O2 term in aeration sizing (motor_control_models.json).",
+      "Upkeep conflicts between FAO (0.28 %) and Huisman (0.45 %) at 40 g, 23 C.",
+      "The intake table stops at 1,000 g; heavier fish keep the last column.",
+      "Fitted to one tank thesis at 17 and 23 C (30-70 g fish); no tank growth data for carp above 23 C or above 100 g in canon."
+    ]
+  }
+}

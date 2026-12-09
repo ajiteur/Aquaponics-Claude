@@ -22,8 +22,10 @@ def plan(weight, temp, do=None, count=100):
 class CarpRationTests(unittest.TestCase):
     def test_table_matches_huisman_at_23c(self):
         # Huisman 1974 at 23 C: 10, 8, 5, 4 %; the table (23-26 C row) is within 2 points.
+        # The plan itself is capped at the growth model's intake capacity (Batch 057), so check the table.
+        table = fsch.load_model()["species"]["common_carp"]["ration"]
         for weight, huisman in ((5.0, 10.0), (15.0, 8.0), (60.0, 5.0), (500.0, 4.0)):
-            self.assertLessEqual(abs(plan(weight, 23.0)["ration_pct_bw"] - huisman), 2.0)
+            self.assertLessEqual(abs(fsch.carp_table_pct(weight, 23.0, table) - huisman), 2.0)
 
     def test_efficient_low_case_where_sourced(self):
         self.assertEqual(plan(15.0, 23.0)["efficient_ration_pct_bw"], 3.0)

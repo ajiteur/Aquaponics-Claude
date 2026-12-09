@@ -62,11 +62,7 @@ def pellet(species: str, weight_g: float, model: dict) -> str | None:
 
 def carp_table_pct(weight_g: float, temp_c: float, ration: dict) -> float:
     """FAO experimental carp table: % body weight a day for this weight and temperature (last column above 1 kg)."""
-    col = next((i for i, (lo, hi) in enumerate(ration["weight_bands_g"]) if lo <= weight_g < hi),
-               len(ration["weight_bands_g"]) - 1)
-    row = next(i for i, (lo, hi) in enumerate(ration["temperature_bands_c"])
-               if (lo is None or temp_c >= lo) and (hi is None or temp_c < hi))
-    return float(ration["pct_body_weight"][row][col])
+    return fish_growth.table_pct(weight_g, temp_c, ration)
 
 
 def carp_efficient_pct(weight_g: float, temp_c: float, ration: dict) -> float | None:
@@ -112,6 +108,15 @@ def ration(species: str, weight_g: float, temp_c: float, do_mg_l: float | None, 
         reasons.append(f"water {temp_c:g} C is below {stop:g} C: carp stop feeding (FEED_0009)")
     elif today < full:
         reasons.append(f"water {temp_c:g} C: the table ration is lower than in warm water (FEED_0008, FEED_0013)")
+    gm = growth_model or (fish_growth.load_model(species=species)
+                          if (fish_growth.SPECIES_DIR / f"{species}.json").exists() else None)
+    if gm and today > 0:
+        # Candidate (Batch 057): offer no more than the growth model's intake capacity, as for tilapia.
+        capacity = fish_growth.intake_capacity_g(weight_g, temp_c, gm, do_mg_l, nh3_n_mg_l) / weight_g * 100.0
+        if capacity < today:
+            today = capacity
+            reasons.append(f"ration capped at the intake capacity {capacity:.2f} % of body weight "
+                           f"(table x {gm['ration_response']['intake_capacity'].get('table_fraction', 1.0):g}, Huisman 1974 fit)")
     if do_mg_l is not None and do_mg_l <= do_stop:
         today = 0.0
         reasons.append(f"DO {do_mg_l:g} mg/L is at or below {do_stop:g}: stop feeding carp (FEED_0018, low confidence)")

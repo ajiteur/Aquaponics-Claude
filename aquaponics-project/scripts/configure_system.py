@@ -58,6 +58,7 @@ NURSERY_SCRIPT = PROJECT_ROOT / "src" / "nursery.py"
 REFERENCE_ET_SCRIPT = PROJECT_ROOT / "src" / "reference_et.py"
 EVAPORATIVE_COOLING_SCRIPT = PROJECT_ROOT / "src" / "evaporative_cooling.py"
 LABOUR_HOURS_SCRIPT = PROJECT_ROOT / "src" / "labour_hours.py"
+SPECIES_LEGAL_SCRIPT = PROJECT_ROOT / "src" / "species_legal.py"
 DAYS_IN_MONTH = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
 BASE_SIM_SCENARIO = PROJECT_ROOT / "data" / "simulation" / "scenarios" / "basil_raft_crop_cycle.json"
 
@@ -1270,6 +1271,16 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         add_running("feed", "Fish feed", drivers["feed_kg_yr"], "kg/yr", "fish_feed_price_per_kg")
         add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr",
                     fingerling_input(catalog, build, region))
+    if not hydroponic:
+        # Candidate (Batch 057): coupled and decoupled fish loops dose chelated iron to hold about 2 mg/L Fe
+        # (SRAC 454, FAO 589). Lower bound: make-up water refilled to the target; plant uptake and chelate
+        # breakdown are not counted (no sourced rate). K and Ca come with the pH base (KOH, Ca(OH)2).
+        fe_target = rule_value(catalog, build, "iron_target_fe_mg_per_l", case)
+        fe_frac = rule_value(catalog, build, "iron_chelate_fe_mass_fraction", case)
+        fe_kg = (drivers["makeup_water_m3_yr"] * fe_target / 1000.0 / fe_frac
+                 if None not in (fe_target, fe_frac, drivers.get("makeup_water_m3_yr")) and fe_frac else None)
+        add_running("iron_chelate", "Iron chelate (Fe-DTPA), lower bound", fe_kg, "kg/yr", "iron_chelate_fe_dtpa_price_per_kg")
+        gaps.add("iron chelate: dose is a lower bound (make-up water refilled to 2 mg/L Fe); plant Fe uptake and chelate loss not sourced")
     add_running("seeds", "Seeds / plant starts", drivers["plants_started_per_yr"], "plants/yr", f"{build['plant']}_seed_price_each")
     add_running("water", "Make-up water", drivers["makeup_water_m3_yr"], "m3/yr", "water_price_per_m3")
     if build.get("propagation", {}).get("enabled"):
@@ -1679,6 +1690,7 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
         "gaps": sorted(set().union(*(set(c["gaps"]) for c in cases.values()))),
         "site_models": {k: v for k, v in site.items() if k != "gaps"},
         "market": market,
+        "species_legal": species_legal(build),
         "tax_view": build.get("tax_view", "as_listed"),
         "tax_views": tax_views(catalog, build, components, site),
         "not_included": SCOPE_NOTE,
@@ -1687,6 +1699,18 @@ def build_result(build: dict, components_path: Path = DEFAULT_COMPONENTS,
     if sim:
         result["simulation_check"] = simulation_check(catalog, build, cases["mid"], int(sim.get("days", 28)))
     return result
+
+
+def species_legal(build: dict) -> dict:
+    """Legal status of the build's plant and fish where it is priced (candidate register, Batch 056).
+    A banned species is reported here; the break-even view drops such pairs before ranking."""
+    spec = importlib.util.spec_from_file_location("species_legal", SPECIES_LEGAL_SCRIPT)
+    sl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sl)
+    out = {"plant": sl.legal_status(build["plant"], build["location"])}
+    if not is_hydroponic(build):
+        out["fish"] = sl.legal_status(build["fish"], build["location"])
+    return out
 
 
 def summary_lines(result: dict) -> list[str]:
@@ -1710,6 +1734,8 @@ def summary_lines(result: dict) -> list[str]:
          f"  NO-FISH HYDROPONIC BASELINE: {b['plant']}, {b['grow_architecture']}, {b['region']} (prices for {b['location']}, {cur}), bought nutrients")
         + ("  [DECOUPLED: fish RAS + separate plant loop, top-up salts]" if is_decoupled(b) else ""),
         f"  labour: {mid['labour'].get('label', 'not chosen')}",
+        "  legal (" + b["location"] + "): " + "; ".join(f"{v['species']} {v['label'].lower()}"
+                                                      for v in result["species_legal"].values()),
         "",
         f"  Cost per kg of plant output (low cost / mid / high cost): {cur} {three('cost_per_kg_plant')}",
         f"  Cost per kg of all output, fish included:                 {cur} {three('cost_per_kg_all_output')}",

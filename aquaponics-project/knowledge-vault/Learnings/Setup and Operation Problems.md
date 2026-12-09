@@ -15,13 +15,14 @@ Truths: PRB_0001-0007 (FAO TP 589 troubleshooting, components, start-up and rout
 | Problem | Signs | Short (0-24 h) | Medium (1-4 weeks) | Long (1-6 months) |
 |---|---|---|---|---|
 | **Fish stocked before the biofilter is ready** | Ammonia and nitrite rise in the first weeks; fish stressed. | Feed lightly or skip a meal. Change water if ammonia is above 4 mg/L. (PRB_0004; FEED_0002) | Test ammonia, nitrite and nitrate every 3-5 days until nitrate rises and ammonia and nitrite are near zero. (PRB_0004) | Next build: cycle the unit first, then stock (or stock fewer fish: at most about 1 kg/m³, or one tank of the staggered plan). (PRB_0004; BFS_0010; [[Learnings/Biofilter Start-up\|Biofilter Start-up]]) |
-| **Stocking shock and disease from new fish** | Fish hide, do not eat or die in the first days. | Match the temperature and pH and acclimatize the fish slowly. Withhold feed at least one day before moving fish. (PRB_0004; FEED_0012) | Keep a new batch apart from the other fish and check it for disease. (PRB_0006; PRB_0004) | Buy from a hatchery whose fingerlings you can check before you buy. (PRB_0004) |
+| **Stocking shock and disease from new fish** | Fish hide, do not eat or die in the first days. | Match the temperature and pH and acclimatize the fish slowly. Withhold feed at least one day before moving fish. Float the closed bags at least 15 minutes, then mix in tank water over at least 15 minutes; if the pH differs by more than 0.5, hold the fish 24 hours. (PRB_0004; FEED_0012; HSOP_0004) | Keep a new batch apart from the other fish and check it for disease. (PRB_0006; PRB_0004) | Buy from a hatchery whose fingerlings you can check before you buy. (PRB_0004) |
 | **Big and small tilapia in one tank** | Small fish disappear; uneven growth. | Move the small fish into a floating frame or another tank. (PRB_0004) | Grade the fish by size at each move. (FST_0001) | Use phased tanks: nursery first, then grow-out. (FST_0001; FST_0006) |
 
 ### During operation
 
 | Problem | Signs | Short (0-24 h) | Medium (1-4 weeks) | Long (1-6 months) |
 |---|---|---|---|---|
+| **Small fish pile up in a tank with several age groups** (sequential rearing) | At each grading some fish stay small and escape the net; counts drift from the records. | At each grading, take out the stunted fish too, and record each group. (HSOP_0001; FFP_0004) | Grade with nets and a grader; check the remaining fish for disease in the next days. (HSOP_0001) | Keep one age group per tank and stagger the tanks. (HSOP_0002; FFP_0008) |
 | **Too much feed** | Feed left after 30 minutes; ammonia rises; DO falls. | Remove uneaten feed after 30 minutes and cut the next meal. (FEED_0005; FEED_0006) | Update the ration to fish size: weekly from 5 to 30 g, every two weeks above 30 g. (FEED_0003) | Spread the ration over the day (10-12 h) with more meals or a timed feeder. (FEED_0004) |
 | **Feeding when oxygen is low** | Fish gasp at the surface or ignore feed; DO below 5 mg/L. | Stop feeding below 3 mg/L DO. Feed less between 3 and 5 mg/L. (FEED_0002) | Feed in daylight, after the morning DO has recovered. (FEED_0007; FEED_0005) | Size the aerator for the peak and keep it on at night. (OWQ_0001; model: src/motor_control.py) |
 | **Fish stop eating** | Feed is left over; fish are slow. | Stop feeding and test DO, ammonia, nitrite and pH. (PRB_0002; FEED_0005) | Fix the stressor, then feed the plan ration again. (PRB_0002; FEED_0002) | Keep the water in the fish's growth range. (OWQ_0036; OWQ_0037) |
@@ -91,6 +92,7 @@ Added 2026-12-07 ([[Project/Approvals/Approval Batch 051|Approval Batch 051]], c
 
 ## Related Notes
 
+- [[Project/Problem Likelihood|Problem Likelihood]]
 - [[Learnings/Fish Feeding Schedule|Fish Feeding Schedule]]
 - [[Project/Seedling Nursery Guide|Seedling Nursery Guide]]
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]]

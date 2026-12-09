@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (74)
+## Truths (77)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -63,6 +63,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,|DIS_0014 Moosavi-Nezhad and Meng (2025), Frontiers in Plant Science,]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and|GM_0008 In a 28-day greenhouse comparison of DWC, NFT, vertical tower and]] (accepted, approved)
 - [[Truths/Plants and Light/GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly|GM_0014 Root-zone inorganic carbon raised hydroponic lettuce growth modestly]] (provisional)
+- [[Truths/Plants and Light/HSOP_0008 FAO TP 589 (FarmHub mirror) 'When harvesting full plants from media|HSOP_0008 FAO TP 589 (FarmHub mirror) 'When harvesting full plants from media]] (accepted, approved)
 - [[Truths/Plants and Light/LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)|LET_0001 In a Cornell aquaponic raft trial, butterhead lettuce (cv. Flandria)]] (accepted, approved)
 - [[Truths/Plants and Light/LET_0002 In the same trial, aquaponic butterhead lettuce at pH 6.95 averaged|LET_0002 In the same trial, aquaponic butterhead lettuce at pH 6.95 averaged]] (accepted, approved)
 - [[Truths/Plants and Light/LET_0004 SRAC 454 design examples for the UVI raft system grow Bibb lettuce at|LET_0004 SRAC 454 design examples for the UVI raft system grow Bibb lettuce at]] (accepted, approved)
@@ -104,6 +105,8 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/System Basics/DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,|DEC_0001 In decoupled aquaponics (Nile tilapia RAS fed 37% crude protein feed,]] (accepted, approved)
 - [[Truths/System Basics/DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic|DEC_0002 In two lettuce (var. Sucrine) trials, a complemented aquaponic]] (provisional)
 - [[Truths/System Basics/GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop|GM_0001 A meta-analysis of 22 studies (50 effect sizes) found aquaponic crop]] (accepted, approved)
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
+- [[Truths/System Basics/LEG_0011 MICoR (Australian Government export conditions database) for Lactuca|LEG_0011 MICoR (Australian Government export conditions database) for Lactuca]] (provisional)
 - [[Truths/System Basics/WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,|WAT_0001 In a 3-month comparison of three tilapia-lettuce aquaponic systems,]] (accepted, approved)
 - [[Truths/System Basics/WAT_0009 A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L per kg per y of|WAT_0009 A model of lettuce in Yuma, Arizona gave 20 ± 3.8 L per kg per y of]] (accepted, approved)
 - [[Truths/System Basics/WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with|WAT_0012 A coupled flathead grey mullet-lettuce aquaponic unit of 7.1 m3 with]] (provisional)

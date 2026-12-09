@@ -23,6 +23,20 @@ Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. 
 
 ---
 
+## 2026-12-08: Species Legal Status concept and a regulatory canon folder
+
+**What was done:** one new concept in `src/truth_tags.py`: `species-legal-status` (Species Legal Status by Market, home topic System Basics), for LEG_0001-0011. A new canon folder `data/knowledge/regulatory/` holds the register `species_legal_status_v0.json`. The hand-written answer note is `Learnings/Species Legal Status.md`.
+
+**Why:** eleven truths answer one question ("may this species be farmed in this market, and on which conditions?"). The register is canon that the break-even view and the configurator read, so it sits under `data/knowledge/`, not in `docs/`.
+
+**Alternatives rejected:** a new topic "Regulation" (one concept does not justify a topic yet); putting legal rows in `species_sizing_v0.json` (that catalog is biology and sizing; legal status is per market and changes on a different clock); a vault-only list (the filter must read it).
+
+**Mistakes made:** the first truth draft put `jurisdiction` and `activity` under `qualifiers`, which the tag test refuses; they moved to `context`.
+
+**Future suggestions:** make "Regulation" a topic when a second legal concept appears (permits, food safety, water discharge). Trigger: three or more legal truths outside species status. Generate a register note in the vault from the JSON if the register passes about 30 rows.
+
+**Sources consulted:** this note, the Decisions Log, `src/truth_tags.py`, `tests/test_truth_tags.py`.
+
 ## 2026-12-08: Zotero note and a Truths Table base
 
 **What was done:** hand-written [[Project/Zotero|Zotero]] note, and `Project/Truths Table.base`, an Obsidian Bases table of every note tagged `truth` (status, confidence, tier, gate, `source_id`). The base reads the properties the truth exporter already writes, so no exporter changed.

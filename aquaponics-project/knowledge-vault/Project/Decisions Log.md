@@ -2,6 +2,34 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-09: Approval Batches 054 (additions), 056, 057, 058 and 061 approved
+
+- **Approve the daily list as recommended.** Decided by Ajit ("All recommended", 2026-12-09 18:22 Europe/Amsterdam), the first list under the one-PR-a-day rule. Nineteen truths are accepted. See [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]].
+- **Single-source and mirror-read truths stay candidates.** LEG_0002, 0003, 0005, 0013, 0014, SPP_0002, 0003 (one source each) and HSOP_0003, 0004 (FAO read through a mirror). The batch notes said "Accept"; the Gatekeeper's list recommended "keep", and Ajit approved that list.
+- **Decided but not built yet:** wire the Batch 058 prices when each species gets its run fields; water spinach and crop checks in India (056 C2); SOP steps as game actions (061 C5); pest work (061 E9).
+
+## 2026-12-09: Write SOPs and model the harvest options (plan C)
+
+- **Four SOPs plus a partial-harvest option in the year run.** Asked by Ajit (2026-12-09): are there SOPs for harvest and stocking, and how does the unit keep running through a fish harvest. Ajit chose plan C on 2026-12-09: SOP notes from existing truths, research for the gaps (acclimation, killing, plant cut method), purge and empty days in the year run, and sequential rearing as a model option. Claude recommended plan A (without sequential rearing); Glados rated sequential rearing "not now" because staggered tanks already give a steady rhythm. Ajit chose to see it. See [[Project/Approvals/Approval Batch 061|Approval Batch 061]].
+- **Pest and breeding problems later.** Asked by Ajit (2026-12-09): "add insects and other issues that we will face when breeding and how to counter them", then "Actually let us do pest work later. Let us just add to the to do list." On the to-do list in [[Project/Status and Roadmap|Status and Roadmap]] (2za). Decided by Ajit.
+- **Likelihood for every problem card (plan A).** Asked by Ajit (2026-12-09): how likely the problems are and how often. Ajit chose plan A on 2026-12-09: farm-survey shares plus year-run rule days for all 60 cards, gaps marked. Group shares count only as an upper bound. Plan B (sources only) and C (top 15 cards) were rejected. See [[Project/Problem Likelihood|Problem Likelihood]].
+- **List the parts each restock pattern needs (plan A).** Asked by Ajit (2026-12-09): which infrastructure choices depend on how the restock happens. Ajit chose plan A on 2026-12-09: a parts table per pattern, backup air sized to the largest fish load, prices for harvest gear, and a 5th tank compared with purging in place. Not wired into cost per kg; that waits for the set-up cost step (Batch 044 C3). See [[Project/Restock Patterns and Parts|Restock Patterns and Parts]].
+- **Defaults keep the approved run.** Proposed by Claude. No purge, same-day restock and one age group per tank stay the default, so earlier results do not change. Why: a purge and sequential rearing are choices for Ajit to approve.
+
+## 2026-12-09: Fix four run gaps before adding many species
+
+- **Fix first, then populate (option A).** Asked by Ajit (2026-12-09): check the whole system, including all stages, before populating crops and fish. Ajit chose option A on 2026-12-09. The audit found four gaps that keep a new species out of the year run: tilapia-only fish growth, fixed water temperature, no plant template (coriander), and no iron, potassium or calcium dose. Why: without the fixes a new species is a card only, not a run. Option B (cards now, fixes in parallel) and C (all 12 gaps first) were rejected. See [[Project/Whole System Gap Audit|Whole System Gap Audit]] and [[Project/Approvals/Approval Batch 057|Approval Batch 057]].
+
+## 2026-12-08: One combined PR and one approval list a day
+
+- **One merge and one approval a day.** Decided by Ajit (2026-12-08 17:26 Europe/Amsterdam): "Let us use one combined PR per day and one fixed approval each day." The Gatekeeper folds all ready PRs into the daily PR and sends one fixed list. The daily PR and list go out at 17:00 Europe/Amsterdam (Ajit confirmed 2026-12-08). Work that is ready after the list goes into the next day's PR.
+
+## 2026-12-08: Filter species by legal status before ranking
+
+- **Build a legal-status register of fish and crops per market, and use it as a filter.** Asked by Ajit (project chat, 2026-12-08): "make a separate list of banned seeds and fishes in india and EU ... run it across decision making". Plan B approved by Ajit (2026-12-08): India national and four states, EU, Netherlands, plus where African catfish is legal and proven.
+- **A banned pair is not ranked; other statuses are shown.** Proposed by Claude. Why: a ranking must not show a combination a farm cannot legally run. "Not checked" is flagged, never read as allowed. See [[Project/Approvals/Approval Batch 056|Approval Batch 056]] B1-B3.
+- **Where catfish pays is decided by cost per kg, not by the register.** Proposed by Claude, after the Glados review. Why: India and the Netherlands are test markets only (2026-12-02).
+
 ## 2026-12-08: Use Zotero as a copy of the repo sources
 
 - **Set up Zotero for all 573 repo sources.** Tool trigger T1 was met. Ajit installed Zotero, Better BibTeX, the Connector and the Obsidian Zotero Integration plugin. Decided by Ajit.

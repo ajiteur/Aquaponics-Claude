@@ -4,6 +4,56 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-09: How often the game rules fire, and start-up nitrite days (scenario estimate, not validated)
+
+Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/energy-climate #species/tilapia #species/basil #market/india #market/netherlands
+
+Run: `run.bat problem_likelihood` ([[Project/Approvals/Approval Batch 061|Approval Batch 061]] E). Same starter unit as the harvest rhythm run. Answer note: [[Project/Problem Likelihood|Problem Likelihood]].
+
+- **Free NH3 and density rules fire on 0 days** in all 8 year-run cases (mature biofilter, 4 staggered tanks).
+- **Nitrate short (score under 1.0) on 97-100 % of days** with whole-tank restock; 0 % with sequential rearing. The basil bed sized by the UVI ratio stays mildly short of nitrate.
+- **Unheated water** (water = monthly air mean): below the tilapia band on 87 % of days in Bengaluru and 100 % in De Bilt. De Bilt gives no fish harvest.
+- **Start-up with fingerlings in all 4 tanks:** nitrite over the guide level on 19 days at 28 °C and 44 days at 20 °C. A staggered or light start: 15 days at 28 °C.
+
+## 2026-12-09: Fish harvest rhythm: purge days, empty days, sequential rearing (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/nitrogen-cycle #species/tilapia #species/basil
+
+Run: `run.bat harvest_rhythm` ([[Project/Approvals/Approval Batch 061|Approval Batch 061]]). Starter unit: 4,700 L in 4 tanks, feeding plan, 28 °C, basil bed 10.9 m², 4 weekly groups. Answer notes: [[Project/SOP Fish Harvest|SOP Fish Harvest]].
+
+- **The unit never restarts.** One tank of four is harvested every 39 days and restocked the same day. The other three tanks keep the feed at 63-100 g/m²/day.
+- **A 3-5 day purge costs little:** fish -2 to -3 % a year, basil -1 to -3 %, nitrate score 0.93-0.94.
+- **7 empty days after each harvest (sensitivity, not sourced)** cost fish -7 % and basil -6 %.
+- **Sequential rearing (4 tanks x 3 age groups)** gives 347 kg fish a year against 212 (+64 %), with a harvest every 13 days. The tank stays near its density limit all the time. The feed then needs a 17.8 m² bed, not 10.9. One big tank with 4 groups swings the feed to 181 g/m²/day and TAN to 7.1 mg/L.
+- Not modelled: grading stress, stunted fish, weight loss in the purge.
+- **Parts per pattern** ([[Project/Restock Patterns and Parts|Restock Patterns and Parts]]): sequential rearing needs 78-96 W of backup air against 52 W, for 70-90 kg of fish against 48 kg. Minutes to 3.5 mg/L in a power cut stay at 30-34 (rest). A 5th tank that takes the purge recovers about 6.6 kg fish and 7.2 kg basil a year.
+
+## 2026-12-09: Any fish in the year run, site water temperature, coriander and iron (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/energy-climate #topic/plants-light #species/common_carp #species/tilapia #species/coriander #species/basil #market/india #market/netherlands
+
+Run: `run.bat nitrogen_balance_year` after the four run-gap fixes ([[Project/Approvals/Approval Batch 057|Approval Batch 057]]). Plan: [[Project/Whole System Gap Audit|Whole System Gap Audit]].
+
+- **Common carp now grows day by day.** At 28 °C, 30 g to 600 g takes about 93 days. The balanced basil + carp unit gives about 221 kg fish and 250 kg basil a year. The balanced tilapia unit takes 156 days and gives about 212 kg fish.
+- **Carp model check (held out):** against a Hungarian RAS trial the model ends 6-42 % light and its FCR is 20-45 % high. Treat carp growth as conservative.
+- **Bengaluru, unheated water (outside air, offset 0):** water 21.7-28.1 °C by month. Tilapia is fed all year but sits in its preferred band only 2 months; 159 days a cycle. Carp is in its band 9 months; 114 days a cycle.
+- **De Bilt, unheated water:** tilapia is fed 2 months a year, carp 7.
+- **Coriander now runs:** about 310-321 kg a year on 11.25 m², no nitrogen limit. The nitrate anchor is a gap, so the N score is held at 1.
+- **Iron:** a coupled unit now shows a Fe-DTPA line (Karnataka basil about 4.5 kg a year, lower bound). Its price is a gap, so cost per kg does not change yet.
+- The water offset for a polyhouse or glasshouse is not sourced. Run offsets as sensitivity cases.
+
+## 2026-12-08: Legal filter on the break-even view (scenario estimate, not validated)
+
+Tags: #topic/system-basics #species/tilapia #species/common_carp #species/basil #species/lettuce #species/coriander #market/india #market/netherlands
+
+The break-even view and the configurator now read the species legal register ([[Project/Approvals/Approval Batch 056|Approval Batch 056]]). Answer note: [[Learnings/Species Legal Status|Species Legal Status]].
+
+- **No pair ranked today is banned,** so no cost or margin changed.
+- **Karnataka:** tilapia "allowed with conditions" (India 2020 guidelines); carp "allowed, no restriction found"; basil, lettuce and coriander "not checked".
+- **Netherlands:** every fish "permit needed" (NVWA); the crops "allowed" (not on the EU invasive list).
+- **African catfish with basil in Karnataka** is dropped before any build runs (test case).
+- **Density check:** the starter unit's about 40 fish per m³ (our arithmetic) is under India's 150 fish per m³ cap for recirculating tilapia farms.
+
 ## 2026-12-08: Lead-time options and levers (scenario estimate, not validated)
 
 Tags: #topic/system-basics #topic/fish-growth-feed #species/tilapia #species/basil

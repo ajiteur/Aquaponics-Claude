@@ -1,0 +1,166 @@
+{
+  "species_id": "plant_coriander",
+  "scientific_name": "Coriandrum sativum",
+  "common_name": "Coriander, leaf (cilantro)",
+  "category": "plant",
+  "status": "candidate_profile",
+  "generated_at_utc": "2026-12-09T03:00:00Z",
+  "source_basis": {
+    "primary_sources": [
+      "https://www.omafra.gov.on.ca/cropop/en/herbs/culinary/cilan.html",
+      "data/knowledge/atomic_facts/coriander_facts.json"
+    ],
+    "canonical_owner": "data/knowledge/species/plants/coriander.json",
+    "derived_from_simulation_path": "data/simulation/species/plants/coriander.json",
+    "ownership_note": "Canonical profile in data/knowledge; runtime mirror written by src/build_runtime_from_knowledge.py. Added 2026-12-09 (Approval Batch 057, approved 2026-12-09) so coriander runs in the daily engine and the year run. One 'plant' is one plug cell of about 15 seeds (one bunch)."
+  },
+  "environment": {
+    "preferred_pH": {
+      "min": 6.5,
+      "max": 7.5,
+      "unit": "pH",
+      "quote": "OMAFRA: 'Soil pH: 6.5-7.5'",
+      "source": {
+        "source_id": "omafra_cilantro_coriander_crop_profile",
+        "citation": "Ontario Ministry of Agriculture, Food and Rural Affairs (OMAFRA), 'Cilantro and Coriander' crop profile, https://www.omafra.gov.on.ca/cropop/en/herbs/culinary/cilan.html (read through the web-fetch tool 2026-12-09)",
+        "source_tier": "tier_1",
+        "source_type": "government_crop_profile"
+      }
+    },
+    "tolerated_pH": {
+      "min": 6.5,
+      "max": 7.5,
+      "unit": "pH",
+      "assumption": "No tolerated pH range sourced. Set equal to the preferred range, so the score falls to 0 at the band edge (conservative rule, not a measured limit)."
+    },
+    "preferred_temp_c": {
+      "min": 18.0,
+      "max": 27.0,
+      "unit": "C",
+      "quote": "OMAFRA: 'Optimal Temperature Range: 18-27°C'",
+      "source": {
+        "source_id": "omafra_cilantro_coriander_crop_profile",
+        "citation": "Ontario Ministry of Agriculture, Food and Rural Affairs (OMAFRA), 'Cilantro and Coriander' crop profile, https://www.omafra.gov.on.ca/cropop/en/herbs/culinary/cilan.html (read through the web-fetch tool 2026-12-09)",
+        "source_tier": "tier_1",
+        "source_type": "government_crop_profile"
+      },
+      "corroboration": "CORI_0001: raft trial at a 23 C target average daily temperature, inside the band."
+    },
+    "tolerated_temp_c": {
+      "min": 18.0,
+      "max": 27.0,
+      "unit": "C",
+      "assumption": "No tolerated air temperature range sourced; set equal to the preferred range (conservative rule). OMAFRA: 'Frost tolerant' (survival, not growth)."
+    },
+    "review_metadata": {
+      "source_gate": "trusted",
+      "source_gate_reason": "Provincial government crop profile, quoted; soil pH, not solution pH.",
+      "confidence": "low",
+      "confidence_reason": "Field-crop values applied to water culture. Aquaponic coriander grew at pH 6.75-7.15 (CORI_0004 source), inside this band.",
+      "corroboration": {
+        "status": "corroborated",
+        "source_ids": [
+          "omafra_cilantro_coriander_crop_profile",
+          "li_2024_horttech_herb_sowing_density",
+          "al_jenaid_2026_coriander_nft_uae"
+        ]
+      }
+    }
+  },
+  "nutrient_response": {
+    "nitrate_demand_level": "not_sourced",
+    "aquaponics_nitrateN_anchor_mg_L": null,
+    "nitrate_anchor_gap": "No nitrate level at which coriander reaches full growth in aquaponics is sourced. The engine then gives coriander a nitrate score of 1 (no N limit), so N shortage does not slow it. Context: in UAE aquaponic NFT coriander grew more than hydroponic coriander while nitrate rose from about 12 to 19 mg/L (Al Jenaid 2026; unit form, NO3 or NO3-N, not stated).",
+    "shoot_n_uptake_model": {
+      "equation_text": "n_uptake_g_day = fresh_shoot_gain_g_day * shoot_dry_matter_fraction * tissue_n_fraction_of_dry_mass",
+      "shoot_dry_matter_fraction": {
+        "simulation_default": 0.087,
+        "range": {
+          "min": 0.087,
+          "max": 0.11
+        },
+        "basis": "CORI_0001 (Li et al. 2024): dry matter fell from 11% at 1 seed to 8.7% at 10 seeds per cell; the profile's cell holds about 15 seeds, so 0.087 is the default.",
+        "fact_ids": [
+          "CORI_0001"
+        ]
+      },
+      "tissue_n_fraction_of_dry_mass": {
+        "simulation_default": 0.0592,
+        "range": {
+          "min": 0.0394,
+          "max": 0.0592
+        },
+        "basis": "CORI_0005 (Clade et al. 2025): control plants 5.92% N; sufficiency range 3.94-5.48%. Default is the well-fed control.",
+        "fact_ids": [
+          "CORI_0005"
+        ]
+      },
+      "cross_check": "0.087 x 0.0592 = 5.15 g N per kg fresh (our arithmetic), inside the approved 3.43-6.51 (hydroponic_n_need_g_per_kg_fresh, Batch 035 B9)."
+    }
+  },
+  "simulation_weights": {
+    "pH_weight": 1.0,
+    "temperature_weight": 1.0,
+    "nitrate_weight": 1.0
+  },
+  "growth_notes": [
+    "One 15-seed cell is grown and harvested once, then replanted (CORI_0001)."
+  ],
+  "stress_notes": [
+    "Days of 12 h or less delay flowering (nursery_condition_models.json coriander light note)."
+  ],
+  "validation_benchmarks": {
+    "aquaponics_context": {
+      "yield_anchor_kg_m2_batch": 1.22,
+      "crop_cycle_context": {
+        "planting_density_plants_m2": 48.4,
+        "growing_period_days": 16,
+        "yield_anchor_basis": "Fresh mass per raft cycle: 48.4 cells/m2 x 25.2 g per 15-seed cell = 1.22 kg/m2 per 16 days in the raft (CORI_0001, our arithmetic; the same anchor as the sizing catalogue high end). Hydroponic raft, not aquaponic: no per-m2 aquaponic coriander yield was found.",
+        "single_harvest": true,
+        "harvest_note": "Harvested once as a bunch per cell and replanted. Bunch mass is not saleable_harvest_mass_kg.",
+        "context": {
+          "system": "glass greenhouse deep-water-culture raft (hydroponic)",
+          "location": "US greenhouse (Li et al. 2024, HortTechnology)",
+          "air_temperature_c_context": "23 C target average daily temperature",
+          "cultivar": "Santo"
+        },
+        "fact_ids": [
+          "CORI_0001"
+        ],
+        "corroboration": {
+          "status": "conflicting",
+          "source_ids": [
+            "li_2024_horttech_herb_sowing_density",
+            "rbeaa_2016_coriander_dft_brackish"
+          ],
+          "note": "Pipe hydroponics gave 0.90 kg/m2 per 25 days (CORI_0003); the sizing catalogue keeps 13.1-27.8 kg/m2/yr as its range."
+        }
+      }
+    }
+  },
+  "evidence": [
+    {
+      "source_id": "omafra_cilantro_coriander_crop_profile",
+      "type": "government_crop_profile",
+      "notes": "pH and temperature bands."
+    },
+    {
+      "source_id": "li_2024_horttech_herb_sowing_density",
+      "type": "peer_reviewed_article",
+      "notes": "Raft yield per cell, dry matter (CORI_0001)."
+    },
+    {
+      "source_id": "clade_2025_coriander_nutrient_disorders",
+      "type": "peer_reviewed_article",
+      "notes": "Leaf tissue N (CORI_0005)."
+    }
+  ],
+  "gaps": [
+    "No aquaponic nitrate anchor (nitrate score held at 1).",
+    "No tolerated pH or temperature ranges.",
+    "No light response (DLI) curve.",
+    "No root-zone temperature limit."
+  ],
+  "approval_batch": "batch_057",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 057 B9-B10: coriander profile approved for scenario use (tolerated = preferred as a labelled assumption; nitrate anchor and light response stay gaps)", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"}
+}

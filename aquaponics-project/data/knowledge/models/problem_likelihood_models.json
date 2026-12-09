@@ -1,0 +1,379 @@
+{
+ "model_id": "problem_likelihood_v0",
+ "label": "How likely each problem card is: farm-survey shares and year-run rule counts (approved, Approval Batch 061 E)",
+ "status": "approved_for_scenario_use",
+ "approval_batch": "batch_061",
+ "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 061 E6-E7: problem_likelihood_v0 approved for game and guide use (class bands a convention; group shares an upper bound); year-run rule days and start-up nitrite days approved as scenario estimates; E8 open gaps list; E9 pests later", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
+ "_how_to_edit": "One entry per problem_id of data/game/problem_guide_v0.json (a test checks this). 'survey' lists farm-survey shares from truths PFQ_0001-0005; scope 'card' = the survey names this problem, 'group' = the survey names a wider group that holds it (the share is an upper bound for the card). 'model_event' names a start-up result of src/biofilter_startup.py. Game-rule day counts come from the year run (scripts/problem_likelihood.py). Leave a card empty when no source exists: it is a gap, never a guess.",
+ "classes": {
+  "_note": "The class bands are a planning convention for the game and the guide, not evidence (like the short/medium/long terms).",
+  "survey": {
+   "common": "40 % or more of surveyed farms reported it",
+   "occasional": "10 % to under 40 %",
+   "rare": "under 10 %"
+  },
+  "model_days": {
+   "common": "the linked game rule fires on 10 % or more of the days in at least one run case",
+   "occasional": "1 % to under 10 %",
+   "rare": "more than 0 and under 1 %",
+   "not_triggered": "0 days in every run case"
+  },
+  "every_start": "the start-up model shows it at each fish-in start of a new unit",
+  "gap": "no survey share, no rule count and no start-up result",
+  "order": "card class = survey class when a survey names the problem; else up_to_<class> from a group share; else every_start; else model-days class; else gap",
+  "up_to": "up_to_common, up_to_occasional, up_to_rare: the survey names only a wider group that holds the problem (for example 'fish pests and diseases'), so the group share is an upper bound for this card"
+ },
+ "survey_scope": "Shares are of surveyed farms that named the problem, over the survey's own period (often not stated). They are not a yearly probability for one unit.",
+ "fact_ids": [
+  "PFQ_0001",
+  "PFQ_0002",
+  "PFQ_0003",
+  "PFQ_0004",
+  "PFQ_0005",
+  "BFS_0010",
+  "HSOP_0001"
+ ],
+ "cards": {
+  "fish_stocked_before_cycling": {
+   "model_event": "biofilter_startup"
+  },
+  "nitrite_spike_new_unit": {
+   "model_event": "biofilter_startup"
+  },
+  "cycling_slow_cool_water": {
+   "model_event": "biofilter_startup_cool"
+  },
+  "fishless_cycle_overdosed": {},
+  "big_stock_added_at_once": {
+   "model_event": "biofilter_startup"
+  },
+  "stocking_shock": {},
+  "mixed_sizes_cannibalism": {},
+  "overfeeding": {},
+  "feeding_at_low_oxygen": {},
+  "fish_not_eating": {},
+  "cold_water_appetite": {},
+  "spoiled_feed": {},
+  "off_flavour": {},
+  "fish_and_plants_out_of_step": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "nutrient imbalance, pH instability",
+     "share_pct": 62,
+     "scope": "group"
+    }
+   ]
+  },
+  "too_few_fish_for_plants": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "nutrient imbalance, pH instability",
+     "share_pct": 62,
+     "scope": "group"
+    }
+   ]
+  },
+  "pump_undersized": {},
+  "pump_dry_or_tank_drained": {},
+  "single_air_source": {},
+  "power_cut": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "unstable electric supply",
+     "share_pct": 23,
+     "scope": "card"
+    }
+   ]
+  },
+  "pump_clogged": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0003",
+     "item": "problems with the maintenance of the systems",
+     "share_pct": 73.6,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0004",
+     "item": "technical problems of the aquaponics systems",
+     "share_pct": 23,
+     "scope": "group"
+    }
+   ]
+  },
+  "air_stones_clogged": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0003",
+     "item": "problems with the maintenance of the systems",
+     "share_pct": 73.6,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0004",
+     "item": "technical problems of the aquaponics systems",
+     "share_pct": 23,
+     "scope": "group"
+    }
+   ]
+  },
+  "accidental_unplugging": {},
+  "leak": {},
+  "roots_block_pipes": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0003",
+     "item": "problems with the maintenance of the systems",
+     "share_pct": 73.6,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0004",
+     "item": "technical problems of the aquaponics systems",
+     "share_pct": 23,
+     "scope": "group"
+    }
+   ]
+  },
+  "wrong_germination_temperature": {},
+  "humidity_cover": {},
+  "full_strength_feed_on_seed": {},
+  "coriander_transplant": {},
+  "damping_off": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0002",
+     "item": "fungal diseases that affected the roots",
+     "share_pct": 13.2,
+     "scope": "group"
+    }
+   ]
+  },
+  "leggy_seedlings": {},
+  "overgrown_seedlings": {},
+  "transplant_shock": {},
+  "coriander_bolting": {},
+  "algae_gnats": {},
+  "seedlings_short_on_transplant_day": {},
+  "old_seed_low_germination": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "sourcing good quality fish fingerlings and crop seeds",
+     "share_pct": 8,
+     "scope": "group"
+    }
+   ]
+  },
+  "lettuce_seed_heat": {},
+  "root_rot_warm_water": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0002",
+     "item": "fungal diseases that affected the roots",
+     "share_pct": 13.2,
+     "scope": "group"
+    }
+   ]
+  },
+  "pests_on_seedlings": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0001",
+     "item": "aphids",
+     "share_pct": 47.2,
+     "scope": "card"
+    },
+    {
+     "fact_id": "PFQ_0001",
+     "item": "white flies",
+     "share_pct": 32.1,
+     "scope": "card"
+    }
+   ]
+  },
+  "raft_board_soaks_or_breaks": {},
+  "raft_too_heavy_to_lift": {},
+  "trough_liner_leak": {},
+  "roots_eaten_in_beds": {},
+  "sludge_under_rafts": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0003",
+     "item": "problems with the maintenance of the systems",
+     "share_pct": 73.6,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0004",
+     "item": "technical problems of the aquaponics systems",
+     "share_pct": 23,
+     "scope": "group"
+    }
+   ]
+  },
+  "rafts_dirty_after_harvest": {},
+  "sanitiser_reaches_fish_water": {},
+  "virus_from_new_fingerlings": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "fish pests and diseases (13 commercial aquaponics farms, Malaysia)",
+     "share_pct": 46,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0005",
+     "item": "fish disease occurrence in 2 years (400 pond farms, Bangladesh)",
+     "share_pct": 69.5,
+     "scope": "group"
+    }
+   ]
+  },
+  "strep_in_warm_water": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "fish pests and diseases (13 commercial aquaponics farms, Malaysia)",
+     "share_pct": 46,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0005",
+     "item": "fish disease occurrence in 2 years (400 pond farms, Bangladesh)",
+     "share_pct": 69.5,
+     "scope": "group"
+    }
+   ]
+  },
+  "sores_and_white_patches": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "fish pests and diseases (13 commercial aquaponics farms, Malaysia)",
+     "share_pct": 46,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0005",
+     "item": "fish disease occurrence in 2 years (400 pond farms, Bangladesh)",
+     "share_pct": 69.5,
+     "scope": "group"
+    }
+   ]
+  },
+  "white_spot_parasite": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "fish pests and diseases (13 commercial aquaponics farms, Malaysia)",
+     "share_pct": 46,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0005",
+     "item": "fish disease occurrence in 2 years (400 pond farms, Bangladesh)",
+     "share_pct": 69.5,
+     "scope": "group"
+    }
+   ]
+  },
+  "cotton_fungus_cold_water": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0003",
+     "item": "fungal diseases of the fish",
+     "share_pct": 11.3,
+     "scope": "card"
+    }
+   ]
+  },
+  "carp_spring_virus": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "fish pests and diseases (13 commercial aquaponics farms, Malaysia)",
+     "share_pct": 46,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0005",
+     "item": "fish disease occurrence in 2 years (400 pond farms, Bangladesh)",
+     "share_pct": 69.5,
+     "scope": "group"
+    }
+   ]
+  },
+  "seed_brings_disease": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0002",
+     "item": "bacterial and virus diseases of the crops",
+     "share_pct": 5.7,
+     "scope": "group"
+    }
+   ]
+  },
+  "basil_downy_mildew": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0002",
+     "item": "aerial fungal diseases (powdery mildew, botrytis, mildew)",
+     "share_pct": 52.8,
+     "scope": "group"
+    }
+   ]
+  },
+  "lettuce_downy_mildew": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0002",
+     "item": "aerial fungal diseases (powdery mildew, botrytis, mildew)",
+     "share_pct": 52.8,
+     "scope": "group"
+    }
+   ]
+  },
+  "lettuce_tipburn": {},
+  "coriander_leaf_spot": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0002",
+     "item": "bacterial and virus diseases of the crops",
+     "share_pct": 5.7,
+     "scope": "group"
+    }
+   ]
+  },
+  "spider_mites": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0001",
+     "item": "mites (red spider)",
+     "share_pct": 15.1,
+     "scope": "card"
+    }
+   ]
+  },
+  "pest_spray_harms_fish": {
+   "survey": [
+    {
+     "fact_id": "PFQ_0004",
+     "item": "plant pests and diseases",
+     "share_pct": 92,
+     "scope": "group"
+    },
+    {
+     "fact_id": "PFQ_0001",
+     "item": "aphids",
+     "share_pct": 47.2,
+     "scope": "group"
+    }
+   ]
+  },
+  "sequential_rearing_stunted_fish": {}
+ }
+}

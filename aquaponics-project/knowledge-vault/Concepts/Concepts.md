@@ -35,19 +35,19 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (45 truths)
 - [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (22 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (27 truths)
-- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (21 truths)
-- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (20 truths)
-- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (17 truths)
-- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (27 truths)
-- [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (12 truths)
+- [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (22 truths)
+- [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (24 truths)
+- [[Concepts/Farm Routines and Records|Farm Routines and Records]] (23 truths)
+- [[Concepts/Fish Survival and Deaths|Fish Survival and Deaths]] (28 truths)
+- [[Concepts/Fish Diseases and Parasites|Fish Diseases and Parasites]] (15 truths)
 
 ## [[Truths/Plants and Light/Plants and Light|Plants and Light]]
 
 - [[Concepts/Lettuce in Warm Water|Lettuce in Warm Water]] (16 truths)
-- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (11 truths)
+- [[Concepts/Basil Yield and Harvest|Basil Yield and Harvest]] (12 truths)
 - [[Concepts/Planting Density|Planting Density]] (17 truths)
-- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (26 truths)
-- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]] (15 truths)
+- [[Concepts/Seedling Nursery and Transplant Readiness|Seedling Nursery and Transplant Readiness]] (27 truths)
+- [[Concepts/Plant Pests and Diseases|Plant Pests and Diseases]] (18 truths)
 - [[Concepts/Daylight and DLI|Daylight and DLI]] (7 truths)
 - [[Concepts/Supplemental Lighting|Supplemental Lighting]] (4 truths)
 - [[Concepts/Feed-to-Plant Ratio|Feed-to-Plant Ratio]] (5 truths)
@@ -58,12 +58,12 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
 - [[Concepts/Heating Systems|Heating Systems]] (6 truths)
 - [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (17 truths)
-- [[Concepts/Energy Use|Energy Use]] (9 truths)
+- [[Concepts/Energy Use|Energy Use]] (10 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (15 truths)
-- [[Concepts/Market Prices|Market Prices]] (34 truths)
+- [[Concepts/Market Prices|Market Prices]] (44 truths)
 - [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (8 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (7 truths)
 
@@ -72,7 +72,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (11 truths)
 - [[Concepts/Pumps and Aeration|Pumps and Aeration]] (18 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
-- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (26 truths)
+- [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (27 truths)
 
 ## [[Truths/Published Systems/Published Systems|Published Systems]]
 
@@ -83,6 +83,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (9 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (30 truths)
 - [[Concepts/Water Use per kg|Water Use per kg]] (28 truths)
+- [[Concepts/Species Legal Status by Market|Species Legal Status by Market]] (17 truths)
 
 ## Related Notes
 

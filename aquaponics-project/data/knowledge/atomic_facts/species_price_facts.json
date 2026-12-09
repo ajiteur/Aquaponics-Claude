@@ -1,0 +1,755 @@
+{
+  "description": "Atomic facts for seed, fingerling and sale prices of the many-species shortlist (not yet in the species catalog), added 2026-12-09 (Approval Batch 058, candidates). Price lines for scenario use: data/catalog/candidates_batch_058_v0.jsonl. Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "SPP_0001",
+      "statement": "NFDB's model for rainbow trout in a medium recirculating system (RAS): seed Rs 10 per piece at 10 g, 100 fish per m3, harvest at 250 g after 8-10 months, FCR 1:1.5, survival 80 %, feed Rs 110/kg, sale price Rs 500/kg. Optimum water temperature 5-18 °C, tolerance 0-27 °C. The model's own net result for one crop is -Rs 0.88 lakh (medium) and +Rs 0.31 lakh (large).",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India (national planning model)",
+        "year": "not stated",
+        "channel": "planning sale price",
+        "product_form": "whole fish, 250 g"
+      },
+      "qualifiers": {
+        "species": "Oncorhynchus mykiss"
+      },
+      "source_metadata": {
+        "source_id": "nfdb_trout_ras_brochure",
+        "source_type": "official_planning_brochure",
+        "source_tier": "tier_1",
+        "citation": "National Fisheries Development Board (NFDB). Trout Culture Brochure (RAS).",
+        "url": "https://nfdb.gov.in/PDF/01_Trout%20Culture%20Brochure%20(RAS).pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official scheme model; planning figures, not measured prices. Undated.",
+        "confidence_reason": "One official planning source. The sale price is a planning figure; no market series was read.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nfdb_trout_ras_brochure"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics",
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "market-prices",
+          "fish-production-density"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "planning model, undated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0002",
+      "statement": "EUMOFA rainbow trout profile, ex-farm prices (EUR/kg): France 4.00 (2021), 4.29 (2022), 5.04 (2023); Italy 3.34, 3.28, 5.90; Denmark 3.38, 4.06, 4.24. Wholesale fresh whole gutted, France (Rungis): 7.92 (2024), 7.74 (2025 Jan-Oct). The page gives no Dutch price.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "France, Italy, Denmark (EU)",
+        "year": "2021-2025",
+        "channel": "ex-farm and wholesale",
+        "product_form": "whole fish"
+      },
+      "qualifiers": {
+        "species": "Oncorhynchus mykiss"
+      },
+      "source_metadata": {
+        "source_id": "eumofa_rainbow_trout_profile",
+        "source_type": "official_market_observatory",
+        "source_tier": "tier_1",
+        "citation": "EUMOFA (European Market Observatory for Fisheries and Aquaculture Products). Species profile: rainbow trout.",
+        "url": "https://fishery-aquaculture-market-observatory.ec.europa.eu/en/country-and-species-profiles/species-profiles/rainbow-trout"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official EU market observatory, read through the web-fetch tool.",
+        "confidence_reason": "Official series from three countries. Used for the Netherlands only as an EU proxy: no Dutch ex-farm price was found.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "eumofa_rainbow_trout_profile"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "EU countries other than the Netherlands"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0003",
+      "statement": "ICAR-CIFA (Bhubaneswar) seed sale list from late June 2023: Jayanti rohu fingerlings 61-100 mm Rs 4,000 per 1,000; advance fry 41-60 mm Rs 1,500 per 1,000; fry 31-40 mm Rs 400 per 1,000.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India (ICAR-CIFA, Odisha)",
+        "year": "2023",
+        "channel": "hatchery seed sale",
+        "product_form": "fry and fingerlings"
+      },
+      "qualifiers": {
+        "species": "Labeo rohita"
+      },
+      "source_metadata": {
+        "source_id": "icar_cifa_seed_sale_2023",
+        "source_type": "official_price_list",
+        "source_tier": "tier_1",
+        "citation": "ICAR-Central Institute of Freshwater Aquaculture. Seed sale notice, 2023.",
+        "url": "https://cifa.nic.in/node/93"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Research institute's own sale price list.",
+        "confidence_reason": "Official institute price for an improved strain; private hatchery prices may differ. Not corroborated.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "icar_cifa_seed_sale_2023"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "one institute hatchery, improved strain"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0004",
+      "statement": "Tridge price page for fresh rohu in India: latest wholesale INR 181/kg (fair average quality, 27 October 2025); the same date also lists INR 230/kg and INR 300/kg. 2025 range USD 2.09-3.27/kg.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India",
+        "year": "2025",
+        "channel": "wholesale",
+        "product_form": "fresh whole fish"
+      },
+      "qualifiers": {
+        "species": "Labeo rohita"
+      },
+      "source_metadata": {
+        "source_id": "tridge_fresh_rohu_india",
+        "source_type": "commercial_price_aggregator",
+        "source_tier": "tier_3",
+        "citation": "Tridge. Fresh rohu prices, India.",
+        "url": "https://dir.tridge.com/prices/fresh-rohu/IN"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Commercial aggregator; market and method not stated.",
+        "confidence_reason": "One commercial aggregator. NFDB weekly price reports (Tier 1) were blocked from this environment.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "tridge_fresh_rohu_india"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "aggregator, market not stated"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0005",
+      "statement": "Mugaonkar, Kumar and Biradar (2019), survey of pangas (Pangasianodon hypophthalmus) farms in Krishna and West Godavari, Andhra Pradesh, 2011-12: price received Rs 37.97/kg (large farms and overall) and Rs 38.51/kg (small farms); cost of production Rs 25.67/kg overall (22.46 small, 26.74 large); yield 36,314 kg/ha.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Andhra Pradesh, India",
+        "year": "2011-12",
+        "channel": "farm-gate",
+        "product_form": "whole fish, pond culture"
+      },
+      "qualifiers": {
+        "species": "Pangasianodon hypophthalmus"
+      },
+      "source_metadata": {
+        "source_id": "mugaonkar_2019_pangas_economics",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Mugaonkar P, Kumar NR, Biradar RS (2019). Economics and determinants of Pangas catfish production in India. Fishery Technology 56(1).",
+        "url": "https://epubs.icar.org.in/index.php/FT/article/view/86502"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed survey, but the data are from 2011-12.",
+        "confidence_reason": "Peer-reviewed, but 14 years old; the source itself shows two inconsistent prices. Use only as a historic floor.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "mugaonkar_2019_pangas_economics"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "2011-12 prices"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "two prices in Table 4"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0006",
+      "statement": "EUMOFA Monthly Highlights 7/2024: extra-EU import price of frozen catfish fillets (CN 03046200, mainly pangasius) from Viet Nam 2.85 EUR/kg in week 23/2024; range 2.12-3.95 EUR/kg in weeks 1-23 of 2024 and 1.83-3.95 EUR/kg from week 24/2021 to week 23/2024.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "location": "EU (import from Viet Nam)",
+        "year": "2021-2024",
+        "channel": "import",
+        "product_form": "frozen fillets"
+      },
+      "qualifiers": {
+        "species": "Pangasianodon hypophthalmus"
+      },
+      "source_metadata": {
+        "source_id": "eumofa_mh_7_2024",
+        "source_type": "official_market_observatory",
+        "source_tier": "tier_1",
+        "citation": "EUMOFA Monthly Highlights No. 7/2024.",
+        "url": "https://eumofa.eu/documents/20124/132355/MH+7+2024_Final_EN_.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official EU market observatory, read through the web-fetch tool.",
+        "confidence_reason": "Official series; it is the import price a Dutch grower competes with, not a farm-gate price, and it is for fillets, not whole fish. CBI (2020) gives an ex-importer price of about EUR 3.19/kg, which agrees.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "eumofa_mh_7_2024",
+            "cbi_pangasius_europe"
+          ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058 A12: accept SPP_0006",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "import fillet price, not farm-gate whole fish"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0007",
+      "statement": "Divu et al. (2024), Asian seabass mariculture in India: current market price US$ 6.95-9.15 per kg; seed US$ 0.37-0.49 per piece (US$ 0.12 in 2010); average harvest weight 996.62 g (0.45-1.3 kg).",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "India (sea cage culture)",
+        "year": "2024",
+        "channel": "market price",
+        "product_form": "whole fish, about 1 kg"
+      },
+      "qualifiers": {
+        "species": "Lates calcarifer"
+      },
+      "source_metadata": {
+        "source_id": "divu_2024_seabass_mariculture",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Divu DN, Mojjada SK, Sudhakaran PO, et al. (2024). Implications of feed and seed costs in Asian seabass mariculture in the face of climate change. Frontiers in Sustainable Food Systems 8.",
+        "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1352131/full"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed; sea cage context, prices given in US dollars.",
+        "confidence_reason": "Peer-reviewed and recent. Prices are kept in US dollars as the source gives them; no exchange rate is applied here. The study's own selling price (US$ 2.28/kg) is far lower, so the band is wide.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "divu_2024_seabass_mariculture"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "sea cage, not freshwater tank"
+          },
+          {
+            "reason": "inconsistency",
+            "note": "study's own sale price far lower"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0008",
+      "statement": "ICAR-CIBA seed sale list: Asian seabass freshwater-acclimated seed Rs 5 per piece at 1.0-1.4 cm, Rs 8.5 at 1.5-1.9 cm, Rs 10.5 at 2.0-2.4 cm, and above 2.5 cm Rs 10.5 plus Rs 3.5 per cm. Undated page.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "medium",
+      "status": "accepted",
+      "context": {
+        "location": "India (ICAR-CIBA, Chennai)",
+        "year": "not stated",
+        "channel": "hatchery seed sale",
+        "product_form": "fry"
+      },
+      "qualifiers": {
+        "species": "Lates calcarifer"
+      },
+      "source_metadata": {
+        "source_id": "icar_ciba_seed_sales",
+        "source_type": "official_price_list",
+        "source_tier": "tier_1",
+        "citation": "ICAR-Central Institute of Brackishwater Aquaculture. Seed Sales.",
+        "url": "https://ciba.icar.gov.in/?p=9235"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Institute price list; undated.",
+        "confidence_reason": "Official, and the same order of magnitude as Divu et al. 2024 (US$ 0.37-0.49 per piece). Undated.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "icar_ciba_seed_sales",
+            "divu_2024_seabass_mariculture"
+          ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058 A14: accept SPP_0008",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "undated list"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0009",
+      "statement": "OneIndia vegetable price page for Bangalore (8 December 2026): tomato Rs 48/kg (Bangalore tomato Rs 52/kg), capsicum Rs 45/kg, cucumber Rs 32/kg, amaranth leaves Rs 38/kg, green chilli Rs 40-93/kg (two rows). Mint is listed as Rs 10 per kg and Rs 10 per bunch, so the mint unit is unclear.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Bengaluru, Karnataka, India",
+        "year": "2026",
+        "channel": "retail (page does not say)",
+        "product_form": "fresh"
+      },
+      "qualifiers": {
+        "species": "Solanum lycopersicum; Capsicum annuum; Cucumis sativus; Amaranthus; Mentha"
+      },
+      "source_metadata": {
+        "source_id": "oneindia_bangalore_veg_2026_12_08",
+        "source_type": "news_price_aggregator",
+        "source_tier": "tier_3",
+        "citation": "OneIndia. Vegetables price in Bangalore today, page dated 8 December 2026.",
+        "url": "https://www.oneindia.com/vegetables-price-in-bangalore.html"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "News aggregator; source market and price level (retail or wholesale) not stated; page dates disagree (8 Dec vs 29 Nov 2026).",
+        "confidence_reason": "One aggregator, one day; seasonal prices swing widely. Mint left out because the unit is unclear. Coriander on the same page (Rs 210/kg) is above the approved Karnataka band, which suggests a retail level.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "oneindia_bangalore_veg_2026_12_08"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "aggregator, price level unclear"
+          },
+          {
+            "reason": "imprecision",
+            "note": "one day"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "SPP_0010",
+      "statement": "VBT (Belgian auction federation) weekly producer prices, week 43 of 2025 (20-26 October): cucumber EUR 0.574 per piece (week 42: 0.579), sweet pepper EUR 0.663/kg (0.839), tomato rows EUR 0.906/kg (1.219) and EUR 1.397/kg (1.306), loose and truss not clearly assigned; basil EUR 1.095 per unit.",
+      "domain": "market_prices",
+      "type": "market_price_report",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "location": "Belgium (proxy for North-West European greenhouse market)",
+        "year": "2025",
+        "channel": "auction producer price",
+        "product_form": "fresh, per piece or kg"
+      },
+      "qualifiers": {
+        "species": "Cucumis sativus; Capsicum annuum; Solanum lycopersicum"
+      },
+      "source_metadata": {
+        "source_id": "vbt_prijsinfo_2025_w43",
+        "source_type": "official_statistics_publication",
+        "source_tier": "tier_2",
+        "citation": "Departement Landbouw en Visserij (Vlaanderen), weekly price info vegetables, week 43 2025 (source: VBT).",
+        "url": "https://landbouwcijfers.vlaanderen.be/sites/default/files/2025-10/ME_20251027_VBT_PrijsinfoWebstie_w43_Groenten.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Auction federation data published by the Flemish government; Belgian, not Dutch; one week; VAT basis not stated (producer prices are normally ex VAT).",
+        "confidence_reason": "One week of a seasonal crop, Belgian auction. Tomato rows are misaligned in the read. Dutch auction prices were not found.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "vbt_prijsinfo_2025_w43"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "costs-economics"
+        ],
+        "concepts": [
+          "market-prices"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "Belgium, one week"
+          },
+          {
+            "reason": "imprecision",
+            "note": "tomato row alignment unclear"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    }
+  ]
+}

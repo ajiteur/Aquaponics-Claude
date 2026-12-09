@@ -74,7 +74,9 @@ class TilapiaPlanTests(unittest.TestCase):
 class CarpPlanTests(unittest.TestCase):
     def test_table_and_stop(self):
         p = fsch.daily_plan("fish_common_carp", 30.0, 50, 24.0)
-        self.assertEqual(p["ration_pct_bw"], 8.0)
+        # Table 8 % (FEED_0008), capped at the growth model's intake capacity 8 x 0.78 (Batch 057).
+        self.assertEqual(fsch.carp_table_pct(30.0, 24.0, fsch.load_model()["species"]["common_carp"]["ration"]), 8.0)
+        self.assertAlmostEqual(p["ration_pct_bw"], 6.24, places=2)
         self.assertEqual(p["confidence"], "low")
         self.assertTrue(any("UQ-025" in r for r in p["reasons"]))
         self.assertEqual(fsch.daily_plan("fish_common_carp", 30.0, 50, 7.0)["status"], "stopped")

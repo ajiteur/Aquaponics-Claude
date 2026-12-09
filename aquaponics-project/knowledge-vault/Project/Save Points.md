@@ -58,6 +58,14 @@ The Gatekeeper checks every PR for these before giving a merge verdict:
 
 ## Log
 
+### save-point-031 (2026-12-09)
+
+- **Commit:** the merge of PR #156 on `main`, the first daily PR. It carried PRs #151, #153, #154 and #155 and the records of the 2026-12-09 approval list.
+- **What it holds:** species legal status register and filter (Batch 056); run gaps fixed before many species: any fish in the year run, carp growth, monthly water temperature, coriander profile, iron dose (057); legal rows and first prices for the many-species shortlist (058); harvest and stocking SOPs, harvest options, parts per restock pattern and problem likelihood (061); lead-time options (054 additions); the one-PR-a-day rule; the weekly Zotero sync. 294 truths accepted, 310 candidates.
+- **Checks:** on the PR head: full test suite OK, `check_mvp_integrity.py --quick` PASS, runtime sync dry run no changes, all five vault exporters nothing to write, no conflict markers, CI green.
+- **Tool triggers:** T1 sources met (reviewed: Zotero set up 2026-12-08). Crops 3 of 20, fish 2 of 10, markets 2 of 5: not met.
+- **Open at this point:** read BFS_0001, BFS_0010, CYT_0006, CYT_0009, RAFT_0004, HSOP_0003 and HSOP_0004 in the FAO PDF; wire the Batch 058 prices; source-id clean-up (one id with spaces, sources without citation text); the open items listed under save-point-030.
+
 ### save-point-030 (2026-12-08)
 
 - **Commit:** the merge of PR #150 on `main`, which carried PRs #143-#149, the lead-time follow-up of #148 and the Batch 051-055 records.

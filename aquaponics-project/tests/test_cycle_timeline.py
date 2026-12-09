@@ -162,8 +162,8 @@ class RunFileAndCanonTests(unittest.TestCase):
         facts = json.loads(FACTS.read_text(encoding="utf-8"))["facts"]
         self.assertEqual([f["fact_id"] for f in facts], [f"CYT_{i:04d}" for i in range(1, 10)])
         for f in facts:
-            # Approval Batch 054 (Ajit, 2026-12-08) accepted CYT_0001-0003; the rest stay candidates.
-            if f["fact_id"] in {"CYT_0001", "CYT_0002", "CYT_0003"}:
+            # Approval Batch 054 (Ajit, 2026-12-08 and 2026-12-09) accepted CYT_0001-0003 and CYT_0008; the rest stay candidates.
+            if f["fact_id"] in {"CYT_0001", "CYT_0002", "CYT_0003", "CYT_0008"}:
                 self.assertEqual(f["status"], "accepted")
                 self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
             else:

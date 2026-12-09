@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (55)
+## Truths (57)
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
@@ -56,6 +56,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Plants and Light/CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of|CROP_0007 UVI daily feed input was about 81.4 and 99.6 g of fish feed per m2 of]] (accepted, approved)
 - [[Truths/Plants and Light/DIS_0011 Cornell (McGrath, updated February 2021), managing basil downy mildew|DIS_0011 Cornell (McGrath, updated February 2021), managing basil downy mildew]] (accepted, approved)
 - [[Truths/Plants and Light/DIS_0012 University of Maryland Extension (Brust, updated 22 October 2024),|DIS_0012 University of Maryland Extension (Brust, updated 22 October 2024),]] (provisional)
+- [[Truths/Plants and Light/HSOP_0007 UVI batch and staggered basil trials (Rakocy et al. 2004) 'The main|HSOP_0007 UVI batch and staggered basil trials (Rakocy et al. 2004) 'The main]] (accepted, approved)
 - [[Truths/Plants and Light/NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the|NCD_0001 Johnny's Selected Seeds' hydroponic seed-starting guide 'Remove the]] (provisional)
 - [[Truths/Plants and Light/NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs|NCD_0002 CAFRE (Northern Ireland) guide to hydroponic leafy salads and herbs]] (accepted, approved)
 - [[Truths/Plants and Light/NCD_0004 Walters and Lopez (2022) grew sweet basil 'Nufar' seedlings for 14|NCD_0004 Walters and Lopez (2022) grew sweet basil 'Nufar' seedlings for 14]] (accepted, approved)
@@ -83,6 +84,10 @@ Check each note's context (system, location, temperature) before reusing a value
 - [[Truths/Published Systems/VR3_0003 In an aquaponic floating raft at 20 plants per m2, two-week-old basil|VR3_0003 In an aquaponic floating raft at 20 plants per m2, two-week-old basil]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was|VR3_0004 In a hydroponic basil trial at 23 plants per m2, fresh yield was]] (accepted, approved)
 - [[Truths/Published Systems/VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a|VR3_0005 In a backyard tilapia unit with gravel ebb-and-flow beds in a]] (provisional)
+
+### [[Truths/System Basics/System Basics|System Basics]]
+
+- [[Truths/System Basics/LEG_0003 The Union list of invasive alien species (Implementing Regulation|LEG_0003 The Union list of invasive alien species (Implementing Regulation]] (provisional)
 
 ## Related Notes
 
