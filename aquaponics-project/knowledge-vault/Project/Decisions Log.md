@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-09: Fix four run gaps before adding many species
+
+- **Fix first, then populate (option A).** Asked by Ajit (2026-12-09): check the whole system, including all stages, before populating crops and fish. Ajit chose option A on 2026-12-09. The audit found four gaps that keep a new species out of the year run: tilapia-only fish growth, fixed water temperature, no plant template (coriander), and no iron, potassium or calcium dose. Why: without the fixes a new species is a card only, not a run. Option B (cards now, fixes in parallel) and C (all 12 gaps first) were rejected. See [[Project/Whole System Gap Audit|Whole System Gap Audit]] and [[Project/Approvals/Approval Batch 057|Approval Batch 057]].
+
 ## 2026-12-08: One combined PR and one approval list a day
 
 - **One merge and one approval a day.** Decided by Ajit (2026-12-08 17:26 Europe/Amsterdam): "Let us use one combined PR per day and one fixed approval each day." The Gatekeeper folds all ready PRs into the daily PR and sends one fixed list. The daily PR and list go out at 17:00 Europe/Amsterdam (Ajit confirmed 2026-12-08). Work that is ready after the list goes into the next day's PR.

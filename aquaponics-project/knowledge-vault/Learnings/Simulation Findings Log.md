@@ -4,6 +4,20 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-09: Any fish in the year run, site water temperature, coriander and iron (scenario estimate, not validated)
+
+Tags: #topic/fish-growth-feed #topic/water-quality #topic/plants-light #species/common_carp #species/tilapia #species/coriander #species/basil #market/india #market/netherlands
+
+Run: `run.bat nitrogen_balance_year` after the four run-gap fixes ([[Project/Approvals/Approval Batch 057|Approval Batch 057]]). Plan: [[Project/Whole System Gap Audit|Whole System Gap Audit]].
+
+- **Common carp now grows day by day.** At 28 °C, 30 g to 600 g takes about 93 days. The balanced basil + carp unit gives about 221 kg fish and 250 kg basil a year. The balanced tilapia unit takes 156 days and gives about 212 kg fish.
+- **Carp model check (held out):** against a Hungarian RAS trial the model ends 6-42 % light and its FCR is 20-45 % high. Treat carp growth as conservative.
+- **Bengaluru, unheated water (outside air, offset 0):** water 21.7-28.1 °C by month. Tilapia is fed all year but sits in its preferred band only 2 months; 159 days a cycle. Carp is in its band 9 months; 114 days a cycle.
+- **De Bilt, unheated water:** tilapia is fed 2 months a year, carp 7.
+- **Coriander now runs:** about 310-321 kg a year on 11.25 m², no nitrogen limit. The nitrate anchor is a gap, so the N score is held at 1.
+- **Iron:** a coupled unit now shows a Fe-DTPA line (Karnataka basil about 4.5 kg a year, lower bound). Its price is a gap, so cost per kg does not change yet.
+- The water offset for a polyhouse or glasshouse is not sourced. Run offsets as sensitivity cases.
+
 ## 2026-12-08: Legal filter on the break-even view (scenario estimate, not validated)
 
 Tags: #topic/system-basics #species/tilapia #species/common_carp #species/basil #species/lettuce #species/coriander #market/india #market/netherlands

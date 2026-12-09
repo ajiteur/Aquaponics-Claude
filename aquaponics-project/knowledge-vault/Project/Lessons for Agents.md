@@ -337,6 +337,13 @@ Each lesson has four lines:
 - **Fix:** install Better BibTeX first. If the keys are already wrong, delete the collection and its items, empty the trash, and import again.
 - **Check:** an item's Citation Key is its repo `source_id`.
 
+## 2026-12-09: Check a new model against data it was not fitted on
+
+- **Mistake:** the first carp growth model used the FAO pond parameters as they were. It grew carp about twice as fast as tank trials (2 % a day against 0.8-1.5 %).
+- **Fix:** fit any free factor to one data set, then check the model against a second, held-out data set. Record both errors with the model.
+- **Mistake:** the year run stopped with a KeyError when a crop had no uptake-shape entry.
+- **Fix:** when you add a species, run every run file unit that names it, not only the unit tests.
+
 ## Related Notes
 
 - [[Project/Project|Project]]

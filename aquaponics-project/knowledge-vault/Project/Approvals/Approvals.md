@@ -65,6 +65,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 054|Approval Batch 054]]: A1-A6, B1, C1-C6 approved as recommended by Ajit on 2026-12-08; A7-A9, B2, revised C5 waiting for Ajit, full-cycle timeline: build and fill days, start-up order, commercial start-up times (CYT_0001-0006, model `cycle_timeline_v0`)
 - [[Project/Approvals/Approval Batch 055|Approval Batch 055]]: approved as recommended by Ajit on 2026-12-08, leading countries and Asia-Africa leads: catfish, water spinach, aquabioponics, water per kg (GLB_0001-0018)
 - [[Project/Approvals/Approval Batches 051 to 055 (one reply)|Approval Batches 051 to 055 (one reply)]]: Ajit's one reply of 2026-12-08 for Batches 051-055
+- [[Project/Approvals/Approval Batch 057|Approval Batch 057]]: waits for Ajit (2026-12-09), run gaps fixed before many species: carp growth, site water temperature, coriander, iron dose
 
 ## Related Notes
 
