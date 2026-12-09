@@ -5,6 +5,7 @@ Newest first. Each entry gives the decision, why, and who made it.
 ## 2026-12-09: Write SOPs and model the harvest options (plan C)
 
 - **Four SOPs plus a partial-harvest option in the year run.** Asked by Ajit (2026-12-09): are there SOPs for harvest and stocking, and how does the unit keep running through a fish harvest. Ajit chose plan C on 2026-12-09: SOP notes from existing truths, research for the gaps (acclimation, killing, plant cut method), purge and empty days in the year run, and sequential rearing as a model option. Claude recommended plan A (without sequential rearing); Glados rated sequential rearing "not now" because staggered tanks already give a steady rhythm. Ajit chose to see it. See [[Project/Approvals/Approval Batch 061|Approval Batch 061]].
+- **List the parts each restock pattern needs (plan A).** Asked by Ajit (2026-12-09): which infrastructure choices depend on how the restock happens. Ajit chose plan A on 2026-12-09: a parts table per pattern, backup air sized to the largest fish load, prices for harvest gear, and a 5th tank compared with purging in place. Not wired into cost per kg; that waits for the set-up cost step (Batch 044 C3). See [[Project/Restock Patterns and Parts|Restock Patterns and Parts]].
 - **Defaults keep the approved run.** Proposed by Claude. No purge, same-day restock and one age group per tank stay the default, so earlier results do not change. Why: a purge and sequential rearing are choices for Ajit to approve.
 
 ## 2026-12-09: Fix four run gaps before adding many species

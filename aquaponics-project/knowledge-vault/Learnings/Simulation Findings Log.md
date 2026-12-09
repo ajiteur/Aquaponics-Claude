@@ -14,7 +14,8 @@ Run: `run.bat harvest_rhythm` ([[Project/Approvals/Approval Batch 061|Approval B
 - **A 3-5 day purge costs little:** fish -2 to -3 % a year, basil -1 to -3 %, nitrate score 0.93-0.94.
 - **7 empty days after each harvest (sensitivity, not sourced)** cost fish -7 % and basil -6 %.
 - **Sequential rearing (4 tanks x 3 age groups)** gives 347 kg fish a year against 212 (+64 %), with a harvest every 13 days. The tank stays near its density limit all the time. The feed then needs a 17.8 m² bed, not 10.9. One big tank with 4 groups swings the feed to 181 g/m²/day and TAN to 7.1 mg/L.
-- Not modelled: grading stress, stunted fish, weight loss in the purge, oxygen for the higher biomass.
+- Not modelled: grading stress, stunted fish, weight loss in the purge.
+- **Parts per pattern** ([[Project/Restock Patterns and Parts|Restock Patterns and Parts]]): sequential rearing needs 78-96 W of backup air against 52 W, for 70-90 kg of fish against 48 kg. Minutes to 3.5 mg/L in a power cut stay at 30-34 (rest). A 5th tank that takes the purge recovers about 6.6 kg fish and 7.2 kg basil a year.
 
 ## 2026-12-09: Any fish in the year run, site water temperature, coriander and iron (scenario estimate, not validated)
 

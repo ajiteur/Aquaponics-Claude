@@ -61,6 +61,7 @@ Several age groups share one tank. At each harvest you grade out the group at ma
 
 ## Related Notes
 
+- [[Project/Restock Patterns and Parts|Restock Patterns and Parts]]: the parts each pattern needs, with sizes and prices
 - [[Project/SOP Fish Stocking|SOP Fish Stocking]]
 - [[Learnings/Nitrogen Balance|Nitrogen Balance]]
 - [[Learnings/Fish Farm Practice|Fish Farm Practice]]
