@@ -22,6 +22,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-09: Do not rewrite a hand-formatted JSON file with json.dumps
+
+- **What happened:** two cards were added to `data/game/problem_guide_v0.json` by loading and dumping the whole file. The dump reformatted many untouched lines (inline `{"feed": 0.5}` became 3 lines), so the diff touched unrelated cards. It was caught in the diff and redone before the commit.
+- **Why:** the file keeps some short objects on one line; `json.dumps` with an indent cannot keep that.
+- **Fix:** add entries by text insertion at the end of the list, then check that the file still parses. Do not dump the whole file again.
+- **Check:** `git diff --stat` on the file shows only added lines.
+
 ## 2026-12-08: Look for a newer version of a rule before you record it
 
 - **What happened:** the first copy of the India tilapia guidelines that was read set a 1.0 acre minimum farm size. A second copy on the same site was the April 2020 revision, which says "Farms of any size are allowed".

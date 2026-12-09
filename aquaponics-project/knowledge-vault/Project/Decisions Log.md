@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-09: Write SOPs and model the harvest options (plan C)
+
+- **Four SOPs plus a partial-harvest option in the year run.** Asked by Ajit (2026-12-09): are there SOPs for harvest and stocking, and how does the unit keep running through a fish harvest. Ajit chose plan C on 2026-12-09: SOP notes from existing truths, research for the gaps (acclimation, killing, plant cut method), purge and empty days in the year run, and sequential rearing as a model option. Claude recommended plan A (without sequential rearing); Glados rated sequential rearing "not now" because staggered tanks already give a steady rhythm. Ajit chose to see it. See [[Project/Approvals/Approval Batch 061|Approval Batch 061]].
+- **Defaults keep the approved run.** Proposed by Claude. No purge, same-day restock and one age group per tank stay the default, so earlier results do not change. Why: a purge and sequential rearing are choices for Ajit to approve.
+
 ## 2026-12-09: Fix four run gaps before adding many species
 
 - **Fix first, then populate (option A).** Asked by Ajit (2026-12-09): check the whole system, including all stages, before populating crops and fish. Ajit chose option A on 2026-12-09. The audit found four gaps that keep a new species out of the year run: tilapia-only fish growth, fixed water temperature, no plant template (coriander), and no iron, potassium or calcium dose. Why: without the fixes a new species is a card only, not a run. Option B (cards now, fixes in parallel) and C (all 12 gaps first) were rejected. See [[Project/Whole System Gap Audit|Whole System Gap Audit]] and [[Project/Approvals/Approval Batch 057|Approval Batch 057]].

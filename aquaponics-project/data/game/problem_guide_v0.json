@@ -31,6 +31,7 @@
   "scope": "Approval Batch 050 B4: 'Power cut' row (minutes added, battery and oxygen cylinder fixes) approved as guide content",
   "record": "Approval Batches 048 to 050, approved as recommended (project chat 2026-12-07 06:21 Europe/Amsterdam)"
  },
+ "candidate_061": {"status": "candidate pending Ajit's review", "scope": "Approval Batch 061 B3: 2 fish_feeding cards (stocking_shock, sequential_rearing_stunted_fish)"},
  "approval_051": {
   "approved_by": "Ajit",
   "approved_date_local": "2026-12-08",
@@ -1702,6 +1703,62 @@
      "term": "long",
      "text": "Treat neem (azadirachtin) and pyrethrum as not proven safe until UQ-026 is settled. Never put fish medicines or plant sprays into the unit.",
      "basis": "DIS_0017; DIS_0018; DIS_0001"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "stocking_shock",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "setup",
+   "title": "New fish sink or swim weakly after stocking",
+   "signs": "After release, the new fish stay at the bottom or swim weakly instead of swimming off into deeper water.",
+   "causes": "Stress from transport or from a fast change in temperature or pH at stocking.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "Float the closed bags for at least 15 minutes. Then add tank water to the bag over at least 15 more minutes.",
+     "basis": "HSOP_0004"
+    },
+    {
+     "term": "medium",
+     "text": "Test the pH of the bag water and the tank water. If they differ by more than 0.5, hold the fish in their own water for at least 24 hours and add tank water slowly.",
+     "basis": "HSOP_0004"
+    },
+    {
+     "term": "long",
+     "text": "Hold each new batch in a quarantine tank for 30 days, then move it into the unit.",
+     "basis": "FFP_0009"
+    }
+   ],
+   "game_rules": []
+  },
+  {
+   "gaps": [],
+   "problem_id": "sequential_rearing_stunted_fish",
+   "area": "fish_feeding",
+   "station": "fish_tank",
+   "phase": "operation",
+   "title": "Small fish pile up in a tank with several age groups",
+   "signs": "At each grading some fish stay small and escape the net. The fish count and the tank load drift away from the records.",
+   "causes": "Sequential rearing: several age groups share one tank, and stunted fish avoid capture. Each grading also stresses the fish that stay.",
+   "countermeasures": [
+    {
+     "term": "short",
+     "text": "At each grading, take out the stunted fish too, and record the count and weight of each group.",
+     "basis": "HSOP_0001; FFP_0004"
+    },
+    {
+     "term": "medium",
+     "text": "Grade with nets and a grader in the cool of the day, and check the remaining fish for disease in the next days.",
+     "basis": "HSOP_0001"
+    },
+    {
+     "term": "long",
+     "text": "Keep one age group per tank and stagger the tanks (UVI: one tank every 6 weeks).",
+     "basis": "HSOP_0002; FFP_0008"
     }
    ],
    "game_rules": []

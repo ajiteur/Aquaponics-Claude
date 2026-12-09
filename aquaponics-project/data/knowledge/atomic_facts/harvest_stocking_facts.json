@@ -1,0 +1,492 @@
+{
+  "description": "Atomic facts on harvest and stocking practice for the standard operating procedures (2026-12-09): stocking methods (sequential rearing, stock splitting, multiple tanks), the UVI harvest and same-day restock, fish acclimation at stocking, welfare at killing, basil cut-and-regrow and whole-plant harvest. All candidates pending Ajit's review (Approval Batch 061). Reliability recorded per AGENTS.md 6A.",
+  "facts": [
+    {
+      "fact_id": "HSOP_0001",
+      "statement": "SRAC 454 names three ways to stock fish tanks. 'Sequential rearing involves the culture of several age groups (multiple cohorts) of fish in the same rearing tank.' 'When one age group reaches marketable size, it is selectively harvested with nets and a grading system' and 'an equal number of fingerlings are immediately restocked in the same tank.' Its problems: 'the periodic harvests stress the remaining fish and could trigger disease outbreaks', 'stunted fish avoid capture and accumulate in the system, wasting space and feed', and 'it is difficult to maintain accurate stock records over time.' Stock splitting halves a dense population when the tank reaches its critical standing crop; with multiple rearing units the whole population moves to larger tanks. Same-size tanks that are never moved: 'This system does not use space efficiently in the early stages of growth, but the fish are never disturbed'.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "recirculating tank culture and aquaponics"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "recirculating tank culture"
+      },
+      "source_metadata": {
+        "source_id": "srac_454_rakocy_masser_losordo_aquaponics",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Rakocy JE, Masser MP, Losordo TM (2006). Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture. SRAC Publication 454 (revision 2006). https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional extension fact sheet by the UVI system's authors; quoted from the PDF text.",
+        "confidence_reason": "FAO TP 589 describes the same multi-cohort tank as 'staggered stocking' (HSOP_0003). The space trade-off matches the model: one age group per tank reaches the density limit only at harvest.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454_rakocy_masser_losordo_aquaponics",
+            "fao_tp589_somerville_2014"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-life-stages",
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0002",
+      "statement": "In the UVI commercial-scale aquaponic system, 'Production is staggered so one of the rearing tanks is harvested every 6 weeks.' At harvest the rearing tank is drained and all of the fish are removed; 'The rearing tank is then refilled with the same water and immediately restocked with fingerlings.' 'An alternative method is to crowd the fish with screens and pump them to another tank with a fish pump.'",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "UVI commercial-scale aquaponics, 4 rearing tanks"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "UVI coupled DWC raft"
+      },
+      "source_metadata": {
+        "source_id": "srac_454_rakocy_masser_losordo_aquaponics",
+        "source_type": "extension_fact_sheet",
+        "source_tier": "tier_1",
+        "citation": "Rakocy JE, Masser MP, Losordo TM (2006). Recirculating Aquaculture Tank Production Systems: Aquaponics - Integrating Fish and Plant Culture. SRAC Publication 454 (revision 2006). https://pods.okstate.edu/fact-sheets/SRAC-454pod.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Regional extension fact sheet by the UVI system's authors; quoted from the PDF text.",
+        "confidence_reason": "Matches the UVI commercial-scale system description of four tanks on a 24-week cycle (FFP_0008). Same-day restock means 0 empty days; no source gives empty days for cleaning.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "srac_454_rakocy_masser_losordo_aquaponics",
+            "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0003",
+      "statement": "FAO TP 589 (FarmHub mirror, paraphrased with short quotes): staggered stocking keeps 'three age classes, or cohorts, within the same tank'. In its example, about 30 fingerlings of about 50 g are stocked and the mature fish (about 500 g) are harvested and restocked about every three months, so the tank's total fish mass stays between about 10 and 25 kg (mean 17 kg). In a progressive-harvest example, fish are taken out over the season so total biomass stays below 20 kg/m3. With mixed-sex tilapia, harvest the females first, because they breed from about five months.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics, one fish tank"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "un_agency_technical_paper",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589. Read on the FarmHub mirror (reproduced with permission): https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO TP 589 is Tier 1, but it was read on a mirror, and the tool gave paraphrase for most of the section, not word-for-word text.",
+        "confidence_reason": "SRAC 454 describes the same multi-cohort method as sequential rearing (HSOP_0001). The time to 500 g came back inconsistent from the mirror read (months against weeks), so it is not used.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "srac_454_rakocy_masser_losordo_aquaponics"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-life-stages"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through a mirror, partly paraphrased"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0004",
+      "statement": "FAO TP 589 (FarmHub mirror) on stocking new fish: 'The pH of the culture water and transport water should ideally be tested.' 'If the pH values are more than 0.5 different, then the fish will need at least 24 hours to adjust', in a small aerated tank of their original water with water from the new tank added slowly over a day. Float the sealed bags in the culture water: 'This should be done for at least 15 minutes.' Then 'small amounts of water should be added from the culture water to the transport water with the fish', again over 'at least 15 minutes'. No temperature limit in degrees is given.",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "small-scale aquaponics",
+        "phase": "stocking"
+      },
+      "qualifiers": {
+        "system_type": "small-scale aquaponics",
+        "life_stage": "fingerling"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "un_agency_technical_paper",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589. Read on the FarmHub mirror (reproduced with permission): https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO TP 589 is Tier 1, read on a mirror that states it is reproduced with permission; short quotes checked.",
+        "confidence_reason": "The Jamaica Fisheries Division tilapia brochure gives the same steps (float the closed bags, mix the water gradually, release) and 15-20 minutes for every 10 degrees of difference (unit cut off in the read). SRAC 393 tempers catfish fry about 30 minutes in the bag; times differ by species and size.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "jamaica_moa_healthy_tilapia",
+            "srac_393_jensen_1990"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "fish-life-stages",
+          "farm-routines-records"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through a mirror"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0005",
+      "statement": "WOAH Aquatic Animal Health Code, Chapter 7.3 (welfare at stunning and killing of farmed fish): ice chilling in holding water, carbon dioxide in holding water, salt or ammonia baths, asphyxiation by removal from water and exsanguination without stunning 'have been shown to result in poor fish welfare' and should not be used where the stunning methods are feasible. Percussive stunning is 'a blow of sufficient strength to the head applied above or immediately adjacent to the brain'; electrical stunning applies 'an electrical current of sufficient strength and duration'. 'Fish should not be fasted (deprived of food) before killing for longer than is necessary.'",
+      "domain": "operations",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "farmed fish for human consumption",
+        "phase": "harvest"
+      },
+      "qualifiers": {
+        "life_stage": "market size"
+      },
+      "source_metadata": {
+        "source_id": "woah_aquatic_code_ch_7_3_stunning_killing",
+        "source_type": "intergovernmental_standard",
+        "source_tier": "tier_1",
+        "citation": "World Organisation for Animal Health (WOAH). Aquatic Animal Health Code, Chapter 7.3: Welfare aspects of stunning and killing of farmed fish for human consumption. https://www.woah.org/fileadmin/Home/eng/Health_standards/aahc/current/chapitre_welfare_stunning_killing.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Intergovernmental animal health standard; quoted from the chapter text.",
+        "confidence_reason": "Pedrazzani et al. 2020 (HSOP_0006) found the same methods (ice slurry, asphyxia, decapitation) on tilapia farms and judged them not humane. The fasting rule limits the purge in FFP_0007 (3-5 days) to what is needed.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "woah_aquatic_code_ch_7_3_stunning_killing",
+            "pedrazzani_2020_front_vet_sci_7_606388"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0006",
+      "statement": "Pedrazzani et al. 2020 (tilapia welfare protocol, Brazilian semi-intensive farms) observed ice slurry, asphyxia in air and decapitation at slaughter; for decapitation, 'The average time for loss of OR and VER were 257.36 ± 121.42 and 301.87 ± 120.16 s, respectively.' The authors state that these methods 'do not promote instant unconsciousness' and 'cannot be considered humane'. They note uncertainty about the effectiveness of electrical stunning for tilapia as then developed.",
+      "domain": "operations",
+      "type": "measurement",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "semi-intensive tilapia ponds, Brazil",
+        "phase": "slaughter"
+      },
+      "qualifiers": {
+        "species": "tilapia",
+        "life_stage": "market size",
+        "system_type": "semi-intensive ponds"
+      },
+      "source_metadata": {
+        "source_id": "pedrazzani_2020_front_vet_sci_7_606388",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Pedrazzani AS, Quintiliano MH, Bolfe F, Sans ECO, Molento CFM (2020). Tilapia On-Farm Welfare Assessment Protocol for Semi-intensive Production Systems. Frontiers in Veterinary Science 7: 606388. https://pmc.ncbi.nlm.nih.gov/articles/PMC7723968"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed article; quoted from the open-access text.",
+        "confidence_reason": "Agrees with WOAH Chapter 7.3 (HSOP_0005). Farm observations from one country and one system type (ponds), so medium.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "pedrazzani_2020_front_vet_sci_7_606388",
+            "woah_aquatic_code_ch_7_3_stunning_killing"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "fish-growth-feed"
+        ],
+        "concepts": [
+          "farm-routines-records"
+        ],
+        "species": [
+          "tilapia"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "pond farms, not tank or aquaponics"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0007",
+      "statement": "UVI batch and staggered basil trials (Rakocy et al. 2004): 'The main stem was cut at a height of 15 cm, which left sufficient leaves for re-growth.' In the batch trial 'The plants were harvested three times by cutting and allowed to re-grow before a fourth and final harvest.' In the staggered trial 'Every week one fourth of the growing area (53.5 m2) was planted with basil seedlings', grown 28 days, cut at 15 cm and regrown for a second harvest; staggered production needs extra labour to replace seedlings lost to mortality.",
+      "domain": "crop",
+      "type": "guidance",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "UVI raft aquaponics, 2002 trials"
+      },
+      "qualifiers": {
+        "species": "basil",
+        "system_type": "UVI coupled DWC raft"
+      },
+      "source_metadata": {
+        "source_id": "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
+        "source_type": "peer_reviewed_article",
+        "source_tier": "tier_1",
+        "citation": "Rakocy JE, Shultz RC, Bailey DS, Thoman ES (2004). Aquaponic production of tilapia and basil: comparing a batch and staggered cropping system. Acta Horticulturae 648: 63-69. Read: https://archive.uvi.edu/files/documents/Research_and_Public_Service/AES/Aquaculture/Tilapia_and_Basil.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Peer-reviewed trial report (Acta Horticulturae) by the UVI group; quoted from the UVI copy.",
+        "confidence_reason": "FAO TP 589 also says to start harvesting basil when the plant is 15 cm (NUR fact from fao_tp589_somerville_2014); crop_cycle_facts already holds the 28-day staggered cycle.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
+            "fao_tp589_somerville_2014"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "basil-yield-harvest"
+        ],
+        "species": [
+          "basil"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    },
+    {
+      "fact_id": "HSOP_0008",
+      "statement": "FAO TP 589 (FarmHub mirror): 'When harvesting full plants from media beds (i.e. lettuce), make sure the entire root system is removed.' 'Leaving roots and leaves in the system can encourage disease.' Discarded roots go to a compost bin. Staggered planting 'allows for continual harvest and transplant'. SRAC 454: 'Lettuce production is usually staggered so that one crop is harvested each week, and a new one is immediately planted.'",
+      "domain": "crop",
+      "type": "guidance",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "system": "media bed and raft aquaponics",
+        "phase": "harvest"
+      },
+      "qualifiers": {
+        "species": "lettuce",
+        "system_type": "small-scale aquaponics"
+      },
+      "source_metadata": {
+        "source_id": "fao_tp589_somerville_2014",
+        "source_type": "un_agency_technical_paper",
+        "source_tier": "tier_1",
+        "citation": "Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014). Small-scale aquaponic food production. FAO Fisheries and Aquaculture Technical Paper 589. Read on the FarmHub mirror (reproduced with permission): https://learn.farmhub.ag/resources/small-scale-aquaponic-food-production/"
+      },
+      "review_metadata": {
+        "reviewed_from": "harvest and stocking SOPs thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Harvest and stocking practice.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "FAO TP 589 is Tier 1, read on a mirror; short quotes checked. SRAC 454 quote read from the Arizona copy.",
+        "confidence_reason": "Two Tier 1 sources agree on weekly whole-plant harvest with immediate replanting. The root-removal advice is written for media beds; on rafts the whole plant is lifted out with its roots by design.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "fao_tp589_somerville_2014",
+            "srac_454_rakocy_masser_losordo_aquaponics"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "plants-light"
+        ],
+        "concepts": [
+          "seedling-nursery"
+        ],
+        "species": [
+          "lettuce"
+        ],
+        "markets": [],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (harvest and stocking SOPs thread), 2026-12-09"
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through a mirror; media-bed wording"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_061"
+    }
+  ]
+}

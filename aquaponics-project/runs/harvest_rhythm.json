@@ -1,0 +1,18 @@
+{
+  "label": "Fish harvest rhythm: how the starter unit keeps running through each fish harvest (purge days, empty-tank days, sequential rearing)",
+  "_how_to_edit": "The unit is the farm game starter unit (Batch 041 C1, C3, C4): feeding plan, 4,700 L fish tank, basil bed sized by the UVI feed ratio, 4 weekly plant groups. Each case sets the harvest options of src/nitrogen_balance.py (candidate, Approval Batch 061, data/knowledge/models/nitrogen_balance_models.json harvest_options). The first case is the comparison base.",
+  "harvest_rhythm": {
+    "unit": {"scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "crop": "basil",
+             "fish_tank_volume_l": 4700, "fish_tanks": 4, "plant_groups": 4, "water_temp_c": 28,
+             "feeding": {"source": "feeding_schedule"},
+             "_basis": "Approval Batch 041 C1, C3, C4 (data/game/farm_game_v0.json starter_unit); 28 C is inside the tilapia optimum both test markets hold (SRAC 282)."},
+    "cases": [
+      {"id": "restock_same_day", "text": "Approved run: 4 tanks, harvest at market size, restock the same day (UVI, SRAC 454).", "harvest": {}},
+      {"id": "purge_3_days", "text": "As above, with 3 purge days with no feed before each harvest (FFP_0007 low end).", "harvest": {"purge_days": 3}},
+      {"id": "purge_5_days", "text": "As above, with 5 purge days (FFP_0007 high end).", "harvest": {"purge_days": 5}},
+      {"id": "purge_5_empty_7", "text": "5 purge days, then the tank stays empty 7 days for cleaning. Sensitivity value, not sourced: UVI restocks at once.", "harvest": {"purge_days": 5, "fallow_days": 7}},
+      {"id": "sequential_4x3", "text": "Sequential rearing: 4 tanks, each with 3 age groups (FAO TP 589 three groups); the group at market size is graded out after 3 purge days.", "harvest": {"purge_days": 3, "cohorts_per_tank": 3}},
+      {"id": "sequential_1x4", "text": "Sequential rearing in one big tank: 1 tank of 4,700 L with 4 age groups, 3 purge days.", "fish_tanks": 1, "harvest": {"purge_days": 3, "cohorts_per_tank": 4}}
+    ]
+  }
+}
