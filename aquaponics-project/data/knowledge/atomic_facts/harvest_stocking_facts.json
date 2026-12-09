@@ -7,8 +7,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "recirculating tank culture and aquaponics"
       },
@@ -35,6 +34,12 @@
             "srac_454_rakocy_masser_losordo_aquaponics",
             "fao_tp589_somerville_2014"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 A1: accept HSOP_0001",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -55,7 +60,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -66,8 +77,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "UVI commercial-scale aquaponics, 4 rearing tanks"
       },
@@ -94,6 +104,12 @@
             "srac_454_rakocy_masser_losordo_aquaponics",
             "uvi_commercial_scale_aquaponic_system_rakocy_bailey_shultz_danaher"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 A2: accept HSOP_0002",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -113,7 +129,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -176,7 +198,13 @@
             "note": "read through a mirror, partly paraphrased"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -240,7 +268,13 @@
             "note": "read through a mirror"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -251,8 +285,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "farmed fish for human consumption",
         "phase": "harvest"
@@ -279,6 +312,12 @@
             "woah_aquatic_code_ch_7_3_stunning_killing",
             "pedrazzani_2020_front_vet_sci_7_606388"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 A5: accept HSOP_0005",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -296,7 +335,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -307,8 +352,7 @@
       "domain": "operations",
       "type": "measurement",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "semi-intensive tilapia ponds, Brazil",
         "phase": "slaughter"
@@ -337,6 +381,12 @@
             "pedrazzani_2020_front_vet_sci_7_606388",
             "woah_aquatic_code_ch_7_3_stunning_killing"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 A6: accept HSOP_0006",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -361,7 +411,13 @@
             "note": "pond farms, not tank or aquaponics"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -372,8 +428,7 @@
       "domain": "crop",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "UVI raft aquaponics, 2002 trials"
       },
@@ -400,6 +455,12 @@
             "rakocy_2004_uvi_tilapia_basil_acta_hort_648",
             "fao_tp589_somerville_2014"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 A7: accept HSOP_0007",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -419,7 +480,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -430,8 +497,7 @@
       "domain": "crop",
       "type": "guidance",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "media bed and raft aquaponics",
         "phase": "harvest"
@@ -459,6 +525,12 @@
             "fao_tp589_somerville_2014",
             "srac_454_rakocy_masser_losordo_aquaponics"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 A8: accept HSOP_0008",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -483,7 +555,13 @@
             "note": "read through a mirror; media-bed wording"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"
@@ -494,8 +572,7 @@
       "domain": "operations",
       "type": "guidance",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "system": "freshwater fish culture",
         "phase": "grading"
@@ -522,6 +599,12 @@
             "fao_x6709e_ch12_grading",
             "srac_454_rakocy_masser_losordo_aquaponics"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061 D1: accept HSOP_0009",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -545,7 +628,13 @@
             "note": "pond manual"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 061)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 061)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 061: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_061"

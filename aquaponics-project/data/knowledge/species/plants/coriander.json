@@ -12,7 +12,7 @@
     ],
     "canonical_owner": "data/knowledge/species/plants/coriander.json",
     "derived_from_simulation_path": "data/simulation/species/plants/coriander.json",
-    "ownership_note": "Canonical profile in data/knowledge; runtime mirror written by src/build_runtime_from_knowledge.py. Added 2026-12-09 (Approval Batch 057, candidate) so coriander runs in the daily engine and the year run. One 'plant' is one plug cell of about 15 seeds (one bunch)."
+    "ownership_note": "Canonical profile in data/knowledge; runtime mirror written by src/build_runtime_from_knowledge.py. Added 2026-12-09 (Approval Batch 057, approved 2026-12-09) so coriander runs in the daily engine and the year run. One 'plant' is one plug cell of about 15 seeds (one bunch)."
   },
   "environment": {
     "preferred_pH": {
@@ -161,5 +161,6 @@
     "No light response (DLI) curve.",
     "No root-zone temperature limit."
   ],
-  "approval_batch": "batch_057"
+  "approval_batch": "batch_057",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 057 B9-B10: coriander profile approved for scenario use (tolerated = preferred as a labelled assumption; nitrate anchor and light response stay gaps)", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"}
 }

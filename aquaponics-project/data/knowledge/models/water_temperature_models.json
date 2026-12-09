@@ -1,7 +1,8 @@
 {
   "version": "0.1",
-  "status": "candidate_pending_user_review",
+  "status": "approved_for_scenario_use",
   "approval_batch": "batch_057",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 057 B7-B8: monthly water temperature from site climate (offset 0 a gap, offsets as sensitivity) and fish fit per site approved for scenario use", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
   "added_date_local": "2026-12-09",
   "description": "Monthly water temperature from site climate normals, and the fit of each fish to it. Code: src/water_temperature.py. Scenario estimate, not validated. Not fish safety.",
   "evidence_policy": "Trusted Source Map and Source Trust Policy for Aquaponics Layer 1; reliability fields per AGENTS.md 6A.",

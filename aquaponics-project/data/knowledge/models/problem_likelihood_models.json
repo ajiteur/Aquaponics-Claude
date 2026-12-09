@@ -1,8 +1,9 @@
 {
  "model_id": "problem_likelihood_v0",
- "label": "How likely each problem card is: farm-survey shares and year-run rule counts (candidate, Approval Batch 061 E)",
- "status": "candidate",
+ "label": "How likely each problem card is: farm-survey shares and year-run rule counts (approved, Approval Batch 061 E)",
+ "status": "approved_for_scenario_use",
  "approval_batch": "batch_061",
+ "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 061 E6-E7: problem_likelihood_v0 approved for game and guide use (class bands a convention; group shares an upper bound); year-run rule days and start-up nitrite days approved as scenario estimates; E8 open gaps list; E9 pests later", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
  "_how_to_edit": "One entry per problem_id of data/game/problem_guide_v0.json (a test checks this). 'survey' lists farm-survey shares from truths PFQ_0001-0005; scope 'card' = the survey names this problem, 'group' = the survey names a wider group that holds it (the share is an upper bound for the card). 'model_event' names a start-up result of src/biofilter_startup.py. Game-rule day counts come from the year run (scripts/problem_likelihood.py). Leave a card empty when no source exists: it is a gap, never a guess.",
  "classes": {
   "_note": "The class bands are a planning convention for the game and the guide, not evidence (like the short/medium/long terms).",

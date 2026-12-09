@@ -17,7 +17,8 @@
     "held_constant": "pH, DO and (unless a seasonal sine is given) water temperature stay at the scenario values. No pH, alkalinity or oxygen budget is run here; those have their own models."
   },
   "harvest_options": {
-    "_status": "candidate, Approval Batch 061 (B1). The defaults keep the approved Batch 041 run unchanged.",
+    "_status": "approved for scenario use, Approval Batch 061 (B1, Ajit 2026-12-09); C1 base case keeps no purge, 3 and 5 days as cases; C2 sequential rearing stays an option. The defaults keep the approved Batch 041 run unchanged.",
+    "_approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 061 B1-B2: harvest options and the harvest_rhythm run approved for scenario use; C1 no purge in the base case; C2 sequential rearing as an option; C4 open gaps list", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
     "purge_days": {"value": 0, "sourced_range": [3, 5], "fact_ids": ["FFP_0007"],
                    "basis": "Default 0 = the Batch 041 run. SRAC 282 purges tank tilapia 3-5 days with no feed before harvest (FFP_0007); run 3 and 5 as cases. In the purge days a cohort gets no feed and holds its weight (no sourced weight loss), and deaths still run."},
     "fallow_days": {"value": 0, "fact_ids": ["HSOP_0002"],

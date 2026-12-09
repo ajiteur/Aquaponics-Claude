@@ -7,8 +7,7 @@
       "domain": "regulation",
       "type": "legal_status",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "jurisdiction": "India (all States and UTs)"
       },
@@ -35,6 +34,12 @@
             "ngt_order_maa_durga_2024",
             "seafoodsource_india_catfish"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056 A1: accept LEG_0001",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -59,7 +64,13 @@
             "note": "read through the web-fetch tool, not the PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -123,7 +134,13 @@
             "note": "aquaponics not named; read through the web-fetch tool"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -183,7 +200,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -194,8 +217,7 @@
       "domain": "regulation",
       "type": "legal_status",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "jurisdiction": "European Union"
       },
@@ -221,6 +243,12 @@
             "eu_708_2007_consolidated_2022",
             "nvwa_exoten_aquacultuur_2017"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056 A4: accept LEG_0004",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -243,7 +271,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -307,7 +341,13 @@
             "note": "2017 snapshot"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -367,7 +407,13 @@
             "note": "permit conditions not read"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -428,7 +474,13 @@
             "note": "partial list"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -439,8 +491,7 @@
       "domain": "regulation",
       "type": "production_context",
       "confidence": "medium",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {},
       "qualifiers": {
         "species": "Clarias gariepinus"
@@ -465,6 +516,12 @@
             "oladimeji_2020_fsn",
             "nvwa_exoten_aquacultuur_2017"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056 A8: accept LEG_0008",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -489,7 +546,13 @@
             "note": "reproduction of the FAO sheet"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -548,7 +611,13 @@
             "note": "no species volume"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -611,7 +680,13 @@
             "note": "practice, not law; 1985"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -675,7 +750,13 @@
             "note": "exporting-country database"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 056)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 056)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 056: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
@@ -686,8 +767,7 @@
       "domain": "regulation",
       "type": "legal_status",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "jurisdiction": "European Union"
       },
@@ -714,6 +794,12 @@
             "eu_708_2007_consolidated_2022",
             "nvwa_exoten_aquacultuur_2017"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058 A1: accept LEG_0012",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -739,7 +825,13 @@
             "note": "read through the web-fetch tool, not the PDF"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_058"
@@ -802,7 +894,13 @@
             "note": "read through the web-fetch tool"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_058"
@@ -866,7 +964,13 @@
             "note": "2017 register; may be out of date"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_058"
@@ -932,7 +1036,13 @@
             "note": "names culture species; not a list of legally permitted species"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_058"
@@ -943,8 +1053,7 @@
       "domain": "regulation",
       "type": "legal_status",
       "confidence": "high",
-      "status": "provisional",
-      "provisional_reason": "candidate_pending_user_review",
+      "status": "accepted",
       "context": {
         "jurisdiction": "India (coldwater states)",
         "year": "2026"
@@ -972,6 +1081,12 @@
             "pib_coldwater_trout_2026",
             "dof_annual_report_2025"
           ]
+        },
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058 A5: accept LEG_0016",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
         }
       },
       "contributes_to": {
@@ -992,7 +1107,13 @@
       "certainty": {
         "level": "high",
         "downgrades": [],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_058"
@@ -1055,7 +1176,13 @@
             "note": "names location of use, not legal status"
           }
         ],
-        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+        "basis": "GRADE level from confidence with downgrades named for this truth (approved, Batch 058)",
+        "approval": {
+          "approved_by": "Ajit",
+          "approved_date_local": "2026-12-09",
+          "scope": "Approval Batch 058: GRADE certainty as recorded",
+          "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"
+        }
       },
       "added_date_local": "2026-12-09",
       "approval_batch": "batch_058"

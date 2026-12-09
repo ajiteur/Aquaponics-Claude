@@ -13,7 +13,7 @@
     ],
     "canonical_owner": "data/knowledge/species/fish/common_carp.json",
     "derived_from_simulation_path": "data/simulation/species/fish/common_carp.json",
-    "ownership_note": "Canonical profile in data/knowledge; data/simulation is the runtime mirror written by src/build_runtime_from_knowledge.py. Added 2026-12-09 (Approval Batch 057, candidate) so carp runs in the year simulation."
+    "ownership_note": "Canonical profile in data/knowledge; data/simulation is the runtime mirror written by src/build_runtime_from_knowledge.py. Added 2026-12-09 (Approval Batch 057, approved 2026-12-09) so carp runs in the year simulation."
   },
   "environment": {
     "preferred_pH": {
@@ -73,8 +73,9 @@
   ],
   "growth_feed_model": {
     "model_id": "common_carp_feed_temperature",
-    "status": "candidate_pending_user_review",
+    "status": "approved_for_scenario_use",
     "approval_batch": "batch_057",
+    "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 057 B2-B6: carp growth model, intake cap (FAO table x 0.78), feeding plan cap, market channel tropical_one_season 600 g, profile ranges pH 6.5-9.0 and 23-30 C approved for scenario use; C2 carp NH3 and DO limits and the table above 1 kg stay open gaps", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
     "added_utc": "2026-12-09",
     "evidence_policy": "Scenario estimate, not validated. Values from FAO W5268E (pond-calibrated, Poland 1969-1974) and Huisman 1974 (tanks, 23 C), with our arithmetic labelled. Not fish safety.",
     "equation_text": "eaten = min(feed offered, intake capacity); intake capacity = FAO experimental carp table (% body weight by weight and temperature band, the feeding plan's own table) x 0.78 (Huisman 1974 fit) x f_DO x f_NH3 (both 1: no carp block yet), and 0 below 8 C (FEED_0009) or at or above Tmax 36.2 C; upkeep = kmin x exp(s x (T - Tmin)) x W_g^n x 1.52; gain = (eaten - upkeep) / marginal FCR(T), 2.5 at 17 C to 1.52 at 23 C.",

@@ -1,9 +1,10 @@
 {
   "version": "0.1",
   "model_id": "restock_parts_v0",
-  "status": "candidate",
+  "status": "approved_for_scenario_use",
   "approval_batch": "batch_061",
-  "description": "Parts each restock pattern needs (candidate, Approval Batch 061 D). Asked by Ajit on 2026-12-09: which infrastructure choices depend on how the restock happens. Used by scripts/harvest_rhythm.py. Each part names when it is needed, how it is sized, its truths and its catalog prices. Scenario estimate, not validated. Not fish safety, not aeration adequacy.",
+  "approval": {"approved_by": "Ajit", "approved_date_local": "2026-12-09", "scope": "Approval Batch 061 D2-D5: restock_parts_v0 approved for scenario use; backup air sized to the largest fish load per pattern; 5th purge tank as an option, not the base; D6 open gaps list", "record": "Approval Batches 054 (additions), 056, 057, 058 and 061, approved as recommended (project chat 2026-12-09 18:22 Europe/Amsterdam)"},
+  "description": "Parts each restock pattern needs (approved, Approval Batch 061 D). Asked by Ajit on 2026-12-09: which infrastructure choices depend on how the restock happens. Used by scripts/harvest_rhythm.py. Each part names when it is needed, how it is sized, its truths and its catalog prices. Scenario estimate, not validated. Not fish safety, not aeration adequacy.",
   "code": "scripts/harvest_rhythm.py",
   "added_date_local": "2026-12-09",
   "patterns": {
