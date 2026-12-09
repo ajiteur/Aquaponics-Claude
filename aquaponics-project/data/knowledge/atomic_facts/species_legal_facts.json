@@ -679,6 +679,386 @@
       },
       "added_date_local": "2026-12-08",
       "approval_batch": "batch_056"
+    },
+    {
+      "fact_id": "LEG_0012",
+      "statement": "Council Regulation (EC) No 708/2007 (consolidated 2 April 2022), Annex IV Part A lists 25 species, among them Oncorhynchus mykiss (rainbow trout), Clarias gariepinus (African catfish) and Cyprinus carpio (common carp). Pangasianodon hypophthalmus (striped catfish), Lates calcarifer (barramundi) and Labeo rohita (rohu) are not in Annex IV, so the alien-species rules apply to them; Article 2(7) exempts movements to a closed aquaculture facility (Article 3(3): land-based, 'involves recirculation of water', no escape).",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "European Union"
+      },
+      "qualifiers": {
+        "species": "Oncorhynchus mykiss; Pangasianodon hypophthalmus; Lates calcarifer; Labeo rohita"
+      },
+      "source_metadata": {
+        "source_id": "eu_708_2007_consolidated_2022",
+        "source_type": "official_regulation",
+        "source_tier": "tier_1",
+        "citation": "Council Regulation (EC) No 708/2007 concerning use of alien and locally absent species in aquaculture, consolidated version 2 April 2022.",
+        "url": "https://eur-lex.europa.eu/eli/reg/2007/708/2022-04-02/eng/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "EUR-Lex consolidated text, read through the web-fetch tool.",
+        "confidence_reason": "Closed official list. The Dutch register (LEG_0014) agrees for trout. Whether a small aquaponic unit meets Article 3(3) is not checked (same gap as tilapia, LEG_0004).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "eu_708_2007_consolidated_2022",
+            "nvwa_exoten_aquacultuur_2017"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through the web-fetch tool, not the PDF"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "LEG_0013",
+      "statement": "The Union list of invasive alien species of Union concern (Implementing Regulation (EU) 2016/1141, consolidated 7 August 2025) does not list Ipomoea aquatica, Amaranthus, Brassica (incl. pak choi and kale), Beta vulgaris (Swiss chard), Mentha, Nasturtium officinale (watercress), Solanum lycopersicum, Cucumis sativus or Capsicum. Its fish entries do not include Pangasius, Lates, Labeo or Oncorhynchus mykiss as listed species.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "European Union"
+      },
+      "qualifiers": {
+        "species": "Ipomoea aquatica; Amaranthus; Brassica; Beta vulgaris; Mentha; Nasturtium officinale; Solanum lycopersicum; Cucumis sativus; Capsicum"
+      },
+      "source_metadata": {
+        "source_id": "eu_2016_1141_consolidated_2025",
+        "source_type": "official_regulation",
+        "source_tier": "tier_1",
+        "citation": "Commission Implementing Regulation (EU) 2016/1141 adopting the list of invasive alien species of Union concern, consolidated version 7 August 2025.",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2016/1141/2025-08-07/eng/pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "EUR-Lex consolidated text (no legal effect itself), read through the web-fetch tool.",
+        "confidence_reason": "Absence from a closed official list. Seed marketing and plant health rules (e.g. for tomato and pepper seed) are not checked here.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "eu_2016_1141_consolidated_2025"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "read through the web-fetch tool"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "LEG_0014",
+      "statement": "The NVWA register of aquaculture businesses holding alien species under Article 3(3) of Regulation 708/2007 (January 2017) lists 7 firms with Oncorhynchus mykiss (rainbow trout), 12 with Clarias gariepinus, 5 with Oreochromis niloticus and 5 with Cyprinus carpio; it lists no firm with Lates calcarifer, Pangasius or Labeo rohita.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "Netherlands",
+        "year": "2017"
+      },
+      "qualifiers": {
+        "species": "Oncorhynchus mykiss; Lates calcarifer; Pangasius; Labeo rohita"
+      },
+      "source_metadata": {
+        "source_id": "nvwa_exoten_aquacultuur_2017",
+        "source_type": "official_register",
+        "source_tier": "tier_1",
+        "citation": "NVWA (January 2017). Aquacultuurbedrijven die exoten houden en voldoen aan artikel 3, punt 3 van Verordening (EG) Nr. 708/2007.",
+        "url": "https://www.nvwa.nl/binaries/nvwa/documenten/dier/visserij/aquacultuur/visbedrijven/lijst-met-bedrijven-met-exoten-in-gesloten-aquacultuurvoorzieningen/lijst-bedrijven-exoten-in-aquacultuur-nvwa-januari-2017.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official register, read through the web-fetch tool.",
+        "confidence_reason": "Official, but nine years old. Absence of barramundi, pangasius and rohu firms in 2017 does not mean they are not allowed in a closed unit.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "nvwa_exoten_aquacultuur_2017"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "netherlands"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "moderate",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "2017 register; may be out of date"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "LEG_0015",
+      "statement": "The Department of Fisheries (Government of India) Annual Report 2025 names 'catfishes (Pangasius, Magur)' and 'Indian Major Carps (Catla, Rohu, Mrigal)' among major culture species (section 2.3.5), says 'Commercial farming of high value cold water species like exotic rain bow trout has been taken up successfully' (2.3.8), and names sea bass for brackish and saline culture (2.3.2, 2.3.9). It also states: 'Government of India has permitted only culture of Genetically Improved Farmed Tilapia in closed or confined water resources' (3.1.10).",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "medium",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India (national)",
+        "year": "2025"
+      },
+      "qualifiers": {
+        "species": "Pangasianodon hypophthalmus; Labeo rohita; Oncorhynchus mykiss; Lates calcarifer"
+      },
+      "source_metadata": {
+        "source_id": "dof_annual_report_2025",
+        "source_type": "official_report",
+        "source_tier": "tier_1",
+        "citation": "Department of Fisheries, MoFAH&D, Government of India. Annual Report 2025.",
+        "url": "https://www.dof.gov.in/static/uploads/2025/08/4686b6bf87e0a1844293531a7ad72c74.pdf"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Official annual report, read through the web-fetch tool (pages 16-31). It names species under culture; it is not a legal list of permitted species.",
+        "confidence_reason": "Official, and trout is corroborated by PIB (LEG_0016). No ban on these four species was found. The tilapia sentence ('only GIFT') differs from the 2020 guideline (LEG_0002, 'Nile tilapia or improved strains'): flagged as a wording conflict, tilapia row not changed.",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "dof_annual_report_2025",
+            "pib_coldwater_trout_2026",
+            "globalseafood_2016_non_native_india"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "names culture species; not a list of legally permitted species"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "LEG_0016",
+      "statement": "A Press Information Bureau release of the Ministry of Fisheries, Animal Husbandry and Dairying (18 October 2026) says trout production in India 'grew six-fold in the last decade' to nearly 5,000 MT a year, supported under PMMSY in Uttarakhand, Himachal Pradesh, Jammu and Kashmir, Ladakh, Sikkim and Arunachal Pradesh, with Munsyari (Uttarakhand) a hub for rainbow trout culture.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "high",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India (coldwater states)",
+        "year": "2026"
+      },
+      "qualifiers": {
+        "species": "Oncorhynchus mykiss"
+      },
+      "source_metadata": {
+        "source_id": "pib_coldwater_trout_2026",
+        "source_type": "official_press_release",
+        "source_tier": "tier_1",
+        "citation": "Press Information Bureau, Ministry of Fisheries, Animal Husbandry and Dairying, release ID 2324891, 18 October 2026.",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2324891"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "trusted",
+        "source_gate_reason": "Official government release, read through the web-fetch tool.",
+        "confidence_reason": "Government scheme support shows that rainbow trout culture is allowed. Corroborated by the DoF Annual Report 2025 (LEG_0015).",
+        "corroboration": {
+          "status": "corroborated",
+          "source_ids": [
+            "pib_coldwater_trout_2026",
+            "dof_annual_report_2025"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "high",
+        "downgrades": [],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
+    },
+    {
+      "fact_id": "LEG_0017",
+      "statement": "Gupta, Nigam and Kapila (2022), a review of underutilized plants cultivated and conserved in India, list water spinach (Ipomoea aquatica) with the location 'Kerala and Tamil Nadu' (Table 1). No Indian rule against growing it was found.",
+      "domain": "regulation",
+      "type": "legal_status",
+      "confidence": "low",
+      "status": "provisional",
+      "provisional_reason": "candidate_pending_user_review",
+      "context": {
+        "jurisdiction": "India"
+      },
+      "qualifiers": {
+        "species": "Ipomoea aquatica"
+      },
+      "source_metadata": {
+        "source_id": "gupta_2022_underutilized_plants_india",
+        "source_type": "peer_reviewed_review",
+        "source_tier": "tier_1",
+        "citation": "Gupta R, Nigam A, Kapila R (2022). Cultivation and conservation of underutilized medicinal and agricultural plants in India. Proc. Natl. Acad. Sci. India Sect. B 92(4):741-745.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9340702"
+      },
+      "review_metadata": {
+        "reviewed_from": "many species thread (web reads 2026-12-09)",
+        "read_date_local": "2026-12-09",
+        "research_report": "data/sources/research_reports/markdown/Many species legal and price first pass.md",
+        "source_gate": "conditional",
+        "source_gate_reason": "Peer-reviewed, but it only names where the plant is found or used; it is not a legal text.",
+        "confidence_reason": "Absence of a ban is not proof. India has no national list that bans growing vegetables, and none naming water spinach was found; seed import rules (PQ Order 2003) not checked.",
+        "corroboration": {
+          "status": "single_source",
+          "source_ids": [
+            "gupta_2022_underutilized_plants_india"
+          ]
+        }
+      },
+      "contributes_to": {
+        "topics": [
+          "system-basics"
+        ],
+        "concepts": [
+          "species-legal-status"
+        ],
+        "species": [],
+        "markets": [
+          "india"
+        ],
+        "tag_basis": "reviewed",
+        "reviewed_by": "Claude (many species thread), 2026-12-09",
+        "species_note": "Species not yet in data/catalog/species_sizing_v0.json; the species tag is added when the species enters the catalog (see qualifiers.species)."
+      },
+      "certainty": {
+        "level": "very_low",
+        "downgrades": [
+          {
+            "reason": "indirectness",
+            "note": "names location of use, not legal status"
+          }
+        ],
+        "basis": "GRADE level from confidence with downgrades named for this truth (candidate, Batch 058)"
+      },
+      "added_date_local": "2026-12-09",
+      "approval_batch": "batch_058"
     }
   ]
 }
