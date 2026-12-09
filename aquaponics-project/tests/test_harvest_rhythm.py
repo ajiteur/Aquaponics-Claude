@@ -131,8 +131,13 @@ class ScriptAndFactTests(unittest.TestCase):
         facts = json.loads(FACTS.read_text(encoding="utf-8"))["facts"]
         self.assertEqual([f["fact_id"] for f in facts], [f"HSOP_{i:04d}" for i in range(1, 10)])
         for f in facts:
-            self.assertEqual(f["status"], "provisional", f["fact_id"])
-            self.assertEqual(f["provisional_reason"], "candidate_pending_user_review", f["fact_id"])
+            # Approval Batch 061 (Ajit, 2026-12-09) kept HSOP_0003 and HSOP_0004 as candidates (FAO via a mirror).
+            if f["fact_id"] in {"HSOP_0003", "HSOP_0004"}:
+                self.assertEqual(f["status"], "provisional", f["fact_id"])
+                self.assertEqual(f["provisional_reason"], "candidate_pending_user_review", f["fact_id"])
+            else:
+                self.assertEqual(f["status"], "accepted", f["fact_id"])
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit", f["fact_id"])
             self.assertEqual(f["approval_batch"], "batch_061", f["fact_id"])
             rm = f["review_metadata"]
             self.assertIn(rm["source_gate"], ("trusted", "conditional"))

@@ -50,7 +50,9 @@ class RegisterTest(unittest.TestCase):
 
     def test_truths_are_candidates(self):
         for f in json.loads(FACTS.read_text(encoding="utf-8"))["facts"]:
-            self.assertEqual(f["status"], "provisional", f["fact_id"])
+            # Approval Batches 056 and 058 (Ajit, 2026-12-09) accepted five; the rest stay candidates.
+            accepted = {"LEG_0001", "LEG_0004", "LEG_0008", "LEG_0012", "LEG_0016"}
+            self.assertEqual(f["status"], "accepted" if f["fact_id"] in accepted else "provisional", f["fact_id"])
             self.assertIn(f["approval_batch"], ("batch_056", "batch_058"), f["fact_id"])
 
 

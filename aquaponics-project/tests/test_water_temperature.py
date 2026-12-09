@@ -16,7 +16,8 @@ import water_temperature as wt  # noqa: E402
 class WaterTemperatureTests(unittest.TestCase):
     def test_model_is_candidate_with_reliability_fields(self):
         m = wt.load_model()
-        self.assertEqual(m["status"], "candidate_pending_user_review")
+        self.assertEqual(m["status"], "approved_for_scenario_use")  # Approval Batch 057 B7 (Ajit, 2026-12-09)
+        self.assertEqual(m["approval"]["approved_by"], "Ajit")
         rv = m["rule"]["review_metadata"]
         for key in ("source_gate", "confidence", "confidence_reason", "corroboration"):
             self.assertIn(key, rv)

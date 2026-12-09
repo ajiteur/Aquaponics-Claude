@@ -41,7 +41,7 @@ class CarpModelTests(unittest.TestCase):
         canon = json.loads(CANON.read_text(encoding="utf-8"))
         runtime = json.loads(RUNTIME.read_text(encoding="utf-8"))
         self.assertEqual(canon["growth_feed_model"], runtime["growth_feed_model"])
-        self.assertEqual(self.m["status"], "candidate_pending_user_review")
+        self.assertEqual(self.m["status"], "approved_for_scenario_use")  # Approval Batch 057 B2 (Ajit, 2026-12-09)
         self.assertEqual(self.m["approval_batch"], "batch_057")
         for block in (self.m["ration_response"]["marginal_fcr"], self.m["ration_response"]["maintenance_feed"],
                       self.m["temperature_response"]):

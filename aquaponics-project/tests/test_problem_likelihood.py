@@ -42,8 +42,13 @@ class ModelFileTests(unittest.TestCase):
 
     def test_truths_are_candidates_with_reliability(self):
         for f in load(FACTS)["facts"]:
-            self.assertEqual(f["status"], "provisional")
-            self.assertEqual(f["provisional_reason"], "candidate_pending_user_review")
+            # Approval Batch 061 E (Ajit, 2026-12-09) kept PFQ_0004 as a candidate.
+            if f["fact_id"] == "PFQ_0004":
+                self.assertEqual(f["status"], "provisional")
+                self.assertEqual(f["provisional_reason"], "candidate_pending_user_review")
+            else:
+                self.assertEqual(f["status"], "accepted", f["fact_id"])
+                self.assertEqual(f["review_metadata"]["approval"]["approved_by"], "Ajit")
             r = f["review_metadata"]
             for key in ("source_gate", "source_gate_reason", "confidence_reason", "corroboration"):
                 self.assertTrue(r.get(key), (f["fact_id"], key))
