@@ -1271,6 +1271,16 @@ def evaluate_case(catalog: Catalog, build: dict, case: str, components: list[dic
         add_running("feed", "Fish feed", drivers["feed_kg_yr"], "kg/yr", "fish_feed_price_per_kg")
         add_running("fingerlings", "Fingerlings", drivers["fingerlings_per_yr"], "fish/yr",
                     fingerling_input(catalog, build, region))
+    if not hydroponic:
+        # Candidate (Batch 057): coupled and decoupled fish loops dose chelated iron to hold about 2 mg/L Fe
+        # (SRAC 454, FAO 589). Lower bound: make-up water refilled to the target; plant uptake and chelate
+        # breakdown are not counted (no sourced rate). K and Ca come with the pH base (KOH, Ca(OH)2).
+        fe_target = rule_value(catalog, build, "iron_target_fe_mg_per_l", case)
+        fe_frac = rule_value(catalog, build, "iron_chelate_fe_mass_fraction", case)
+        fe_kg = (drivers["makeup_water_m3_yr"] * fe_target / 1000.0 / fe_frac
+                 if None not in (fe_target, fe_frac, drivers.get("makeup_water_m3_yr")) and fe_frac else None)
+        add_running("iron_chelate", "Iron chelate (Fe-DTPA), lower bound", fe_kg, "kg/yr", "iron_chelate_fe_dtpa_price_per_kg")
+        gaps.add("iron chelate: dose is a lower bound (make-up water refilled to 2 mg/L Fe); plant Fe uptake and chelate loss not sourced")
     add_running("seeds", "Seeds / plant starts", drivers["plants_started_per_yr"], "plants/yr", f"{build['plant']}_seed_price_each")
     add_running("water", "Make-up water", drivers["makeup_water_m3_yr"], "m3/yr", "water_price_per_m3")
     if build.get("propagation", {}).get("enabled"):

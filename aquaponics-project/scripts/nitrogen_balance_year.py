@@ -189,6 +189,8 @@ def run_spec(spec: dict) -> dict:
         for f in cfg["feeding_rules"]:
             for lay in cfg["layouts"]:
                 for shape in cfg.get("uptake_shapes", ["even"]):
+                    if shape != "even" and crop not in model["plant_uptake_shape"]["crops"]:
+                        continue  # no sourced uptake shape for this crop (gap): run it with the even shape only
                     res = nb.run(copy.deepcopy(scenario), feeding_rule(f), tanks=lay["tanks"], beds=lay["beds"],
                                  uptake_shape=shape, water_temp=water)
                     res.pop("daily")

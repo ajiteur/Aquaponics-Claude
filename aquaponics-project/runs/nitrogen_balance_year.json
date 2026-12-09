@@ -24,7 +24,11 @@
       {"id": "balanced_basil_carp_bengaluru_water", "label": "Balanced basil unit, common carp, unheated water following Bengaluru monthly air (Batch 057)", "crop": "basil",
        "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
        "scenario_overrides": {"fish_batch.species_id": "fish_common_carp"},
-       "water_temperature": {"site_climate": "climate_normals_bengaluru_1991_2020"}}
+       "water_temperature": {"site_climate": "climate_normals_bengaluru_1991_2020"}},
+      {"id": "balanced_coriander", "label": "Coriander raft (Batch 057 coriander profile), tilapia tank resized to the UVI design feed ratio", "crop": "coriander",
+       "scenario": "data/simulation/scenarios/basil_raft_crop_cycle_ph_swing.json", "balance_to_design_ratio": true,
+       "scenario_overrides": {"plant_crop.species_id": "plant_coriander", "plant_crop.plant_count": 545},
+       "_plants": "545 cells = 11.25 m2 x 48.4 cells/m2 (CORI_0001, our arithmetic). No coriander nitrate anchor: N does not limit it (gap)."}
     ],
     "feeding_rules": [
       {"id": "old_1pct", "source": "fixed_pct", "pct_body_weight": 1.0,
