@@ -1,0 +1,354 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "processes",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "What happens in the unit over time. Each process names the model or code that computes it. process_models/*.yaml point here.",
+  "types": {
+    "process": {
+      "label": "Process",
+      "parent": null,
+      "definition": "A change over time that a model computes.",
+      "records_in": [],
+      "concepts": []
+    },
+    "feeding": {
+      "label": "Feeding",
+      "parent": "process",
+      "definition": "Fish get feed by ration and meal times.",
+      "records_in": [
+        "src/feeding_schedule.py",
+        "data/knowledge/models/feeding_schedule_models.json"
+      ],
+      "concepts": [
+        "fish-feeding-ration"
+      ]
+    },
+    "fish_growth": {
+      "label": "Fish growth",
+      "parent": "process",
+      "definition": "Fish gain weight from feed, set by ration, temperature, DO and NH3.",
+      "records_in": [
+        "src/fish_growth.py",
+        "data/knowledge/species/fish/*.json#growth_feed_model"
+      ],
+      "concepts": [
+        "fish-temperature-response",
+        "feed-conversion"
+      ]
+    },
+    "fish_excretion": {
+      "label": "Fish excretion",
+      "parent": "process",
+      "definition": "Feed N not kept in fish leaves as TAN; feed solids leave as faeces.",
+      "records_in": [
+        "src/feed_waste_tan_loads.py"
+      ],
+      "concepts": [
+        "nitrification",
+        "suspended-solids"
+      ]
+    },
+    "fish_respiration": {
+      "label": "Fish respiration",
+      "parent": "process",
+      "definition": "Fish use O2 and release CO2, by size, temperature and after meals.",
+      "records_in": [
+        "src/oxygen_aeration.py",
+        "data/knowledge/models/fish_stage_models.json"
+      ],
+      "concepts": [
+        "oxygen-demand",
+        "dissolved-co2"
+      ]
+    },
+    "fish_death": {
+      "label": "Fish deaths",
+      "parent": "process",
+      "definition": "Fish die by phase base rate and by lethal-limit events.",
+      "records_in": [
+        "src/fish_mortality.py",
+        "data/knowledge/models/fish_mortality_models.json"
+      ],
+      "concepts": [
+        "fish-survival"
+      ]
+    },
+    "nitrification": {
+      "label": "Nitrification",
+      "parent": "process",
+      "definition": "Bacteria turn TAN into nitrite and nitrate; uses O2 and alkalinity.",
+      "records_in": [
+        "src/nitrification_model.py",
+        "data/knowledge/models/nitrification_models.json"
+      ],
+      "concepts": [
+        "nitrification",
+        "nitrification-acidity"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_12834"
+    },
+    "biofilter_startup": {
+      "label": "Biofilter start-up (cycling)",
+      "parent": "process",
+      "definition": "The bacteria population grows until the biofilter handles the full feed.",
+      "records_in": [
+        "src/biofilter_startup.py",
+        "data/knowledge/models/biofilter_startup_models.json"
+      ],
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    "nitrate_removal": {
+      "label": "Nitrate removal",
+      "parent": "process",
+      "definition": "Nitrate leaves by plant uptake, water exchange or denitrification.",
+      "records_in": [
+        "src/nitrate_sinks.py"
+      ],
+      "concepts": [
+        "nitrate-removal"
+      ]
+    },
+    "plant_n_uptake": {
+      "label": "Plant N uptake",
+      "parent": "process",
+      "definition": "Plants take up nitrate-N as they grow.",
+      "records_in": [
+        "src/nitrogen_balance.py",
+        "data/knowledge/models/nitrogen_balance_models.json"
+      ],
+      "concepts": [
+        "plant-nitrogen-uptake",
+        "feed-to-plant-ratio"
+      ]
+    },
+    "plant_growth": {
+      "label": "Plant growth",
+      "parent": "process",
+      "definition": "Plants gain fresh mass, set by light, temperature, N and density.",
+      "records_in": [
+        "src/simulate_crop_cycle.py",
+        "data/knowledge/species/plants/*.json#yield_response_model"
+      ],
+      "concepts": [
+        "basil-yield-harvest",
+        "daylight-dli",
+        "warm-water-lettuce"
+      ]
+    },
+    "propagation": {
+      "label": "Propagation (nursery)",
+      "parent": "process",
+      "definition": "Seeds germinate and grow to transplant size in the nursery.",
+      "records_in": [
+        "src/nursery.py",
+        "data/knowledge/models/nursery_condition_models.json"
+      ],
+      "concepts": [
+        "seedling-nursery"
+      ]
+    },
+    "aeration": {
+      "label": "Aeration (O2 transfer)",
+      "parent": "process",
+      "definition": "Aerators move O2 into the water. Nitrification O2 demand is not total O2 demand.",
+      "records_in": [
+        "src/oxygen_aeration.py",
+        "src/motor_control.py",
+        "data/knowledge/models/pump_aeration_models.json"
+      ],
+      "concepts": [
+        "oxygen-demand",
+        "pumps-aeration"
+      ]
+    },
+    "base_dosing": {
+      "label": "Base dosing",
+      "parent": "process",
+      "definition": "A base is added to hold pH and alkalinity.",
+      "records_in": [
+        "src/ph_buffer.py"
+      ],
+      "concepts": [
+        "base-dosing"
+      ]
+    },
+    "solids_capture": {
+      "label": "Solids capture",
+      "parent": "process",
+      "definition": "Filters take solids out of the water.",
+      "records_in": [
+        "data/knowledge/models/solids_models.json"
+      ],
+      "concepts": [
+        "suspended-solids"
+      ]
+    },
+    "water_balance": {
+      "label": "Water balance",
+      "parent": "process",
+      "definition": "Water in (make-up) and out (transpiration, evaporation, exchange, sludge).",
+      "records_in": [
+        "src/water_balance.py",
+        "src/reference_et.py"
+      ],
+      "concepts": [
+        "water-use"
+      ]
+    },
+    "heating": {
+      "label": "Heating",
+      "parent": "process",
+      "definition": "Heat added to hold water or air temperature.",
+      "records_in": [
+        "src/heat_demand.py",
+        "data/knowledge/models/greenhouse_heat_models.json"
+      ],
+      "concepts": [
+        "greenhouse-heat-demand",
+        "heating-systems",
+        "water-temperature-control"
+      ]
+    },
+    "cooling": {
+      "label": "Cooling",
+      "parent": "process",
+      "definition": "Heat removed (shade, fan-pad, other) to hold temperature.",
+      "records_in": [
+        "src/evaporative_cooling.py"
+      ],
+      "concepts": [
+        "greenhouse-cooling",
+        "water-temperature-control"
+      ]
+    },
+    "lighting": {
+      "label": "Supplemental lighting",
+      "parent": "process",
+      "definition": "Lamps add light when daylight is short.",
+      "records_in": [
+        "data/knowledge/models/plant_system_models.json"
+      ],
+      "concepts": [
+        "supplemental-lighting",
+        "daylight-dli"
+      ]
+    },
+    "energy_use": {
+      "label": "Energy use",
+      "parent": "process",
+      "definition": "Electricity and fuel used by pumps, aerators, heat and light.",
+      "records_in": [
+        "src/mvp_operating_cost_pressure.py"
+      ],
+      "concepts": [
+        "energy-use"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "id": "process_uses_model",
+      "from": "process",
+      "to": "model",
+      "label": "is computed by"
+    },
+    {
+      "id": "nitrification_runs_on_biofilter",
+      "from": "nitrification",
+      "to": "biofilter",
+      "label": "runs on",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "aeration_done_by_aerator",
+      "from": "aeration",
+      "to": "aerator",
+      "label": "is done by",
+      "concepts": [
+        "pumps-aeration"
+      ]
+    },
+    {
+      "id": "solids_capture_done_by_filter",
+      "from": "solids_capture",
+      "to": "solids_filter",
+      "label": "is done by",
+      "concepts": [
+        "suspended-solids"
+      ]
+    },
+    {
+      "id": "heating_done_by_heater",
+      "from": "heating",
+      "to": "heater",
+      "label": "is done by",
+      "concepts": [
+        "heating-systems"
+      ]
+    },
+    {
+      "id": "lighting_done_by_lamp",
+      "from": "lighting",
+      "to": "grow_light",
+      "label": "is done by",
+      "concepts": [
+        "supplemental-lighting"
+      ]
+    },
+    {
+      "id": "aeration_supplies_oxygen",
+      "from": "aeration",
+      "to": "dissolved_oxygen",
+      "label": "supplies",
+      "concepts": [
+        "oxygen-demand"
+      ]
+    },
+    {
+      "id": "solids_capture_removes_solids",
+      "from": "solids_capture",
+      "to": "suspended_solids",
+      "label": "removes",
+      "concepts": [
+        "suspended-solids"
+      ]
+    },
+    {
+      "id": "energy_use_by_component",
+      "from": "energy_use",
+      "to": "component",
+      "label": "is drawn by",
+      "concepts": [
+        "energy-use"
+      ]
+    },
+    {
+      "id": "propagation_feeds_group",
+      "from": "propagation",
+      "to": "plant_group",
+      "label": "supplies seedlings to",
+      "concepts": [
+        "seedling-nursery"
+      ]
+    },
+    {
+      "id": "fish_growth_moves_stage",
+      "from": "fish_growth",
+      "to": "fish_life_stage",
+      "label": "moves fish to the next",
+      "concepts": [
+        "fish-life-stages"
+      ]
+    }
+  ]
+}

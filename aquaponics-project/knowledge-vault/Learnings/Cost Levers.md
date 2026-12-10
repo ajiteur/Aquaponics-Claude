@@ -104,6 +104,7 @@ From Reddit r/aquaponics (2024), permies.com (2012-2016), the Open Source Ecolog
 
 ## Related Notes
 
+- [[Learnings/Adjacent Field Solutions|Adjacent Field Solutions]]: priced rooftop PV, hydrated lime and variable-speed pumps from adjacent fields (2026-12-10)
 - [[Learnings/Learnings|Learnings]]
 - [[Learnings/Location Factors|Location Factors]]
 - [[Learnings/Swap Trade-offs|Swap Trade-offs]]

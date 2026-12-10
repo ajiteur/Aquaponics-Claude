@@ -15,6 +15,7 @@ Value decisions (approvals, model choices) go in the [[Project/Decisions Log|Dec
 | Concepts | `Concepts/<Concept>.md` | `src/export_hubs_to_vault.py` | One note per question, with a table of its truths. |
 | Truths | `Truths/<Topic>/<id> <title>.md` | `src/export_truths_to_vault.py` | One note per truth, with reliability fields and links to its topics, concepts, species and markets. |
 | Cross-cuts | `Species/`, `Markets/` | `src/export_hubs_to_vault.py` | One hub per species and per market. |
+| Ontology | `Ontology/`, `Ontology/Types/` | `src/export_ontology.py` | A hub with diagrams, one note per type, and the Species Template. Source: `data/knowledge/ontology/*.yaml`. |
 | Catalog | `Components/` | `src/export_catalog_to_vault.py` | Parts and running prices per market. |
 | Registers | `Sources/Source Register.md`, `Learnings/contradictions_log.md` | `src/export_registers_to_vault.py` | Sources and open questions. |
 | Hand-written | `Home.md`, `Project/**`, `Inbox/**`, the Findings Log | People and Claude | Decisions, status, approvals, findings. |
@@ -22,6 +23,30 @@ Value decisions (approvals, model choices) go in the [[Project/Decisions Log|Dec
 Tags (from canon): `#topic/...`, `#concept/...`, `#species/...`, `#market/...`. Vocabularies live in `src/truth_tags.py`; `tests/test_truth_tags.py` fails on an unknown or missing tag.
 
 ---
+
+## 2026-12-10: Ontology layer (types, links, species template, OWL copy)
+
+**What was done**
+
+- Filled the 7 empty files in `data/knowledge/ontology/` and added `knowledge.yaml`: 95 types and 87 relations. Each type names where its records live and which concepts it maps to.
+- Added a species template (card and run fields) and GBIF ids for 17 species.
+- `src/ontology.py` checks the ontology against the data. `src/export_ontology.py` writes an OWL (Turtle) copy and the `Ontology/` notes. `tests/test_ontology.py` fails on a stale note, an unknown concept or type, a missing record field, or a catalog species without its card fields.
+
+**Why:** Ajit asked for an ontology before many species go in (2026-12-10). He chose option C: Obsidian as the readable front end, YAML and OWL as the back end for agents, fewer tokens per decision.
+
+**Alternatives rejected:** B (one note, not enforced). A without OWL was the recommendation; Ajit chose C.
+
+**Mistakes avoided:** CI installs no packages, so PyYAML is not there. The files hold a JSON body (valid YAML 1.2) instead of free YAML. `harvest_saleability.yaml` stays full YAML and is not read by the ontology code.
+
+**Future suggestions and their triggers**
+
+| Suggestion | Do it when | Why not now |
+|---|---|---|
+| Load the OWL copy into a triple store or reasoner | A tool needs queries across types (tool trigger T-database) | No tool reads it yet. |
+| AGROVOC links for the remaining types | A type is shared with an outside dataset | 16 core types are linked; the rest have no outside user. |
+| Split `Ontology/Types/` by file | The folder passes about 150 notes | 95 notes today. |
+
+**Sources consulted:** GBIF species/match API and AGROVOC REST search (read 2026-12-10); W3C OWL 2 and SKOS vocabularies (general knowledge).
 
 ## 2026-12-08: Species Legal Status concept and a regulatory canon folder
 

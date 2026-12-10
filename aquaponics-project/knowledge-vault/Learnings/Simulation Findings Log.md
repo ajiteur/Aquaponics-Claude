@@ -4,6 +4,18 @@ What the simulation shows, newest first. These are **scenario estimates, not val
 
 Each entry starts with a `Tags:` line saying what it contributes to (`#topic/...`, `#species/...`, `#market/...`, same vocabulary as the truths; see [[Reference/How to Read the Graph|How to Read the Graph]]). New entries must carry one.
 
+## 2026-12-10: Solutions from adjacent fields, cost per kg per lever (scenario estimate, not validated)
+
+Tags: #topic/costs-economics #topic/energy-climate #topic/components-design #topic/ph-alkalinity #species/tilapia #species/basil #market/india #market/netherlands
+
+Run: `run.bat adjacent_fields` ([[Project/Approvals/Approval Batch 062|Approval Batch 062]]). Base unit: 100 m² tilapia + basil DWC raft, mid case, Karnataka INR 147.14 and Netherlands EUR 36.01 per kg of basil. Answer note: [[Learnings/Adjacent Field Solutions|Adjacent Field Solutions]].
+
+- **Rooftop PV sized to the year's 19,675 kWh (11.8 kW):** INR 13.7-32.4 less per kg (9-22 %); INR 3.2-4.3 lakh more build cost. The high end needs net metering at the energy charge (rule not read).
+- **Hydrated lime for half to all of the KOH:** INR 9.0-20.6 less per kg (6-14 %). K supply to basil is not modelled.
+- **DO-controlled blower:** INR 4.2-9.1 less (3-6 %). **Variable-speed pump:** INR 0-7.8 less. **PV sized to the average load:** INR 2.6-6.2 less. **Sludge water return:** INR 0-4.1 less.
+- **Netherlands double screen:** EUR 0-8.9 less per kg (0-25 %).
+- PV and DO control cut the same kWh; do not add them.
+
 ## 2026-12-09: How often the game rules fire, and start-up nitrite days (scenario estimate, not validated)
 
 Tags: #topic/nitrogen-cycle #topic/fish-growth-feed #topic/energy-climate #species/tilapia #species/basil #market/india #market/netherlands

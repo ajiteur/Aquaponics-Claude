@@ -21,6 +21,7 @@ What the model shows and what is still open. Simulation output here is a scenari
 - [[Learnings/Raft Beds|Raft Beds]]: raft bed size, what the plants grow on, how the raft carries the weight, and how and when to clean rafts and troughs; seven raft bed problems
 - [[Learnings/Fish Survival in a Power Cut|Fish Survival in a Power Cut]]: minutes until DO is too low in a power cut, by fish size, density and temperature; backup size and cost; game countdown
 - [[Learnings/Labour Hours per Task|Labour Hours per Task]]: hours per week by task for the starter unit; fixed daily care is most of the work; hours only, not costed
+- [[Learnings/Adjacent Field Solutions|Adjacent Field Solutions]]: what wastewater, RAS, pool, solar, greenhouse, poultry and cold-chain practice would change in cost per kg, ranked
 - [[Learnings/Biofilter Start-up|Biofilter Start-up]]: the first weeks of a new unit before the biofilter is ready: cycling time, nitrite peak, fish on day 1, start methods and countermeasures
 - [[Learnings/Full Cycle Timeline|Full Cycle Timeline]]: the whole cycle from a built, empty unit to steady fish and plant harvests, with step order, critical path and start-up countermeasures
 - [[Learnings/Leading Countries and Leads|Leading Countries and Leads]]: which countries lead in aquaculture, aquaponics and hydroponics, why, and which Asian and African leads are worth adding

@@ -36,8 +36,9 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/PHB_0015 Carbon dioxide and pH cycle daily in fish ponds in daylight|PHB_0015]]: Carbon dioxide and pH cycle daily in fish ponds: in daylight photosynthesis lowers CO2 and raises pH, at night respiration raises CO2 and lowers pH; the pH of well-buffered pond water normally fluctuates between 6.5 and 9, and a desirable total alkalinity for fish culture is 75-200 mg/L as CaCO3.
 - [[Truths/pH and Alkalinity/PHB_0016 The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan;|PHB_0016]]: The CO2 Henry constant at 25 C is log KH = -1.47 (Stumm & Morgan; WATEQ4F -1.468), and the 2023 global mean atmospheric CO2 was 419.31 ppm (NOAA GML); together they give about 0.62 mg/L dissolved CO2 in water at equilibrium with outdoor air at 1 atm and 25 C.
 
-## Candidate truths (19)
+## Candidate truths (20)
 
+- [[Truths/pH and Alkalinity/ADJ_0007 Brune (2018, World Aquaculture) nitrification theory gives 'an|ADJ_0007]]: Brune (2018, World Aquaculture): nitrification theory gives 'an alkalinity demand of 500 g of NaHCO3 per kg of 35-percent protein feed', but 'observed alkalinity demand in recirculating aquaculture systems is only 250 g/kg feed'; denitrification returns alkalinity, which 'can represent a 5-10 percent savings on the cost of feed' by cutting lime or water use.
 - [[Truths/pH and Alkalinity/PHB_0003 UVI's recorded base use works out to about 11 to 13 g of base per kg|PHB_0003]]: UVI's recorded base use works out to about 11 to 13 g of base per kg of feed (our arithmetic), roughly one-fifteenth of what nitrification stoichiometry alone (about 0.2 kg CaCO3 per kg of 32 percent protein feed) would need; denitrification in the filter tanks, plant nitrate uptake and how fish ammonia excretion is counted are the likely reasons.
 - [[Truths/pH and Alkalinity/PHB_0004 Under routine base dosing, UVI water alkalinity averaged 113.2 mg per|PHB_0004]]: Under routine base dosing, UVI water alkalinity averaged 113.2 mg/L as CaCO3 (range 65.6 to 206.7) in batch basil and 88.6 (65.6 to 115.6) in staggered basil, with pH 7.4 and 7.1.
 - [[Truths/pH and Alkalinity/PHB_0006 In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g|PHB_0006]]: In perlite biofilters with cucumber, TAN removal was 19, 31 and 80 g/m3/day at pH 6, 7 and 8, so nitrification ran about four times faster at pH 8 than at pH 6.
@@ -58,10 +59,12 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/pH and Alkalinity/PROV_PARAM_0005 At pH 6.2, nitrification begins to slow down|PROV_PARAM_0005]]: At pH 6.2, nitrification begins to slow down.
 - [[Truths/pH and Alkalinity/PROV_WARN_0001 The moderate pH range of 6.8 to 7.2 may be too restrictive for all|PROV_WARN_0001]]: The moderate pH range of 6.8 to 7.2 may be too restrictive for all situations and systems.
 
-## Also relevant here (11)
+## Also relevant here (13)
 
 Filed under another topic, but tagged with this one too.
 
+- [[Truths/Costs and Economics/ADJ_0006 IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on|ADJ_0006]]: IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on 2026-12-10 showed prices of Rs 2 to 30 per kg at 82-99 % purity from eight sellers (two specialty listings at Rs 200 and 250 per kg); no listing stated GST.
+- [[Truths/Oxygen and Water Quality/ADJ_0013 Goddek et al. (2018, Aquacultural Engineering 8310-19), RAS sludge in|ADJ_0013]]: Goddek et al. (2018, Aquacultural Engineering 83:10-19), RAS sludge in sequential UASB-EGSB reactors: only COD reduction differed significantly between reactor types; a reactor that turned acidic showed that 'a pH below 6 was able to significantly increase the mineralization and mobilization of nutrients', recovering roughly 25 % more P, K and Ca; the authors suggest this could cut pH-control additives in the hydroponic loop.
 - [[Truths/Nitrogen Cycle/CORE_0004 When microbes convert ammonia to nitrate, hydrogen ions are released|CORE_0004]]: When microbes convert ammonia to nitrate, hydrogen ions are released.
 - [[Truths/Nitrogen Cycle/CORE_0015 During nitrification, hydrogen ions are released|CORE_0015]]: During nitrification, hydrogen ions are released.
 - [[Truths/Nitrogen Cycle/CORE_0017 The ratio of NH3 to NH4+ in water depends on pH|CORE_0017]]: The ratio of NH3 to NH4+ in water depends on pH.

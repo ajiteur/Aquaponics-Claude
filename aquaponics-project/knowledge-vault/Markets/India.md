@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/india_state_location_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (48)
+## Truths (53)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -21,6 +21,9 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
+- [[Truths/Costs and Economics/ADJ_0006 IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on|ADJ_0006 IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on]] (provisional)
+- [[Truths/Costs and Economics/ADJ_0008 KERC distributed solar PV tariff order of 25 Aug 2026 (applies to 30|ADJ_0008 KERC distributed solar PV tariff order of 25 Aug 2026 (applies to 30]] (provisional)
+- [[Truths/Costs and Economics/ADJ_0009 An IndiaMART listing (Zewa Ecosystems, Thrissur, Kerala) offered|ADJ_0009 An IndiaMART listing (Zewa Ecosystems, Thrissur, Kerala) offered]] (provisional)
 - [[Truths/Costs and Economics/CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6|CARP_0009 The KVAFSU fisheries centre at Hebbal, Bengaluru (rate list of 6]] (accepted, approved)
 - [[Truths/Costs and Economics/CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of|CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of]] (provisional)
 - [[Truths/Costs and Economics/CARP_0011 The NFDB weekly fish price report for 24-30 March 2025 shows an|CARP_0011 The NFDB weekly fish price report for 24-30 March 2025 shows an]] (provisional)
@@ -49,6 +52,7 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
+- [[Truths/Energy and Climate/ADJ_0017 A Puducherry DSTE-funded trial (Sundaram, 2014) of three|ADJ_0017 A Puducherry DSTE-funded trial (Sundaram, 2014) of three]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0002 Bengaluru city (IMD 43295) 1991-2020 normals mean daily maximum 26.9|HEAT_0002 Bengaluru city (IMD 43295) 1991-2020 normals mean daily maximum 26.9]] (accepted, approved)
 - [[Truths/Energy and Climate/HEAT_0003 Bengaluru record lows since 1901 fall below 10 C in January (7.8),|HEAT_0003 Bengaluru record lows since 1901 fall below 10 C in January (7.8),]] (provisional)
 - [[Truths/Energy and Climate/HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or|HEAT_0009 Naturally ventilated polyhouses in India typically have no heating or]] (accepted, approved)
@@ -60,6 +64,7 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
+- [[Truths/Fish Growth and Feed/ADJ_0011 FAO Fisheries and Aquaculture Technical Paper 578 (2013, Indian major|ADJ_0011 FAO Fisheries and Aquaculture Technical Paper 578 (2013, Indian major]] (provisional)
 - [[Truths/Fish Growth and Feed/FFP_0011 An FAO survey of 106 Indian major carp farmers in Andhra Pradesh|FFP_0011 An FAO survey of 106 Indian major carp farmers in Andhra Pradesh]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3|FST_0008 The NFDB GIFT tilapia RAS model stocks 6,000 fingerlings in one 90 m3]] (provisional)
 - [[Truths/Fish Growth and Feed/FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per|FST_0015 An ICAR Indian Farming article states that 200-250 GIFT tilapia per]] (provisional)

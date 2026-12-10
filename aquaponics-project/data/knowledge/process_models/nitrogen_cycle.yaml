@@ -1,0 +1,4 @@
+# Pointer file. The process types and the models that compute them are in
+# data/knowledge/ontology/processes.yaml (see knowledge-vault/Ontology/Ontology.md).
+ontology_file: processes
+process_types: [nitrification, biofilter_startup, nitrate_removal, plant_n_uptake]

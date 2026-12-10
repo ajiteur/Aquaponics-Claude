@@ -1,0 +1,4 @@
+# Pointer file. The process types and the models that compute them are in
+# data/knowledge/ontology/processes.yaml (see knowledge-vault/Ontology/Ontology.md).
+ontology_file: processes
+process_types: [feeding, fish_growth, fish_excretion, fish_respiration, fish_death]

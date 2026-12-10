@@ -1,0 +1,183 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "operations",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "What people do on the farm: tasks, routines, SOPs, schedules and records.",
+  "types": {
+    "task": {
+      "label": "Farm task",
+      "parent": null,
+      "definition": "One unit of work with hours per week or per event.",
+      "records_in": [
+        "data/knowledge/models/labour_task_models.json",
+        "src/labour_hours.py"
+      ],
+      "concepts": [
+        "labour"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_4128"
+    },
+    "sop": {
+      "label": "Standard operating procedure",
+      "parent": null,
+      "definition": "A written step list for one task (stocking, harvest, transplant).",
+      "records_in": [
+        "knowledge-vault/Project/SOP *.md"
+      ],
+      "concepts": [
+        "farm-routines-records"
+      ]
+    },
+    "feeding_plan": {
+      "label": "Feeding plan",
+      "parent": null,
+      "definition": "Ration, meal times and stop rules per species and size.",
+      "records_in": [
+        "data/knowledge/models/feeding_schedule_models.json"
+      ],
+      "concepts": [
+        "fish-feeding-ration"
+      ]
+    },
+    "planting_schedule": {
+      "label": "Planting schedule",
+      "parent": null,
+      "definition": "When each planting group is sown, moved and cut.",
+      "records_in": [
+        "data/knowledge/models/planting_schedule_models.json",
+        "src/planting_schedule.py"
+      ],
+      "concepts": [
+        "planting-density",
+        "seedling-nursery"
+      ]
+    },
+    "cycle_timeline": {
+      "label": "Cycle timeline",
+      "parent": null,
+      "definition": "Sequence of start-up and steady-state events from day 0.",
+      "records_in": [
+        "data/knowledge/models/cycle_timeline_models.json",
+        "src/cycle_timeline.py"
+      ],
+      "concepts": [
+        "aquaponics-principles"
+      ]
+    },
+    "stocking_event": {
+      "label": "Stocking event",
+      "parent": null,
+      "definition": "Fish of one cohort go into a tank.",
+      "records_in": [
+        "knowledge-vault/Project/SOP Fish Stocking.md"
+      ],
+      "concepts": [
+        "fish-life-stages"
+      ]
+    },
+    "harvest_event": {
+      "label": "Harvest event",
+      "parent": null,
+      "definition": "Fish or plants leave the unit for sale.",
+      "records_in": [
+        "knowledge-vault/Project/SOP Fish Harvest.md",
+        "knowledge-vault/Project/SOP Plant Harvest.md"
+      ],
+      "concepts": [
+        "basil-yield-harvest"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_3500"
+    },
+    "farm_record": {
+      "label": "Farm record",
+      "parent": null,
+      "definition": "A logged measurement or event (water test, feed, deaths, harvest).",
+      "records_in": [
+        "data/knowledge/atomic_facts/fish_farm_practice_facts.json",
+        "schemas/farm_day_snapshot.schema.json"
+      ],
+      "concepts": [
+        "farm-routines-records"
+      ]
+    },
+    "maintenance_task": {
+      "label": "Maintenance task",
+      "parent": "task",
+      "definition": "Cleaning, part replacement and checks on a schedule.",
+      "records_in": [
+        "data/catalog/candidates_batch_044_v0.jsonl"
+      ],
+      "concepts": [
+        "maintenance-materials"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "id": "task_follows_sop",
+      "from": "task",
+      "to": "sop",
+      "label": "follows"
+    },
+    {
+      "id": "task_works_on_component",
+      "from": "task",
+      "to": "component",
+      "label": "works on"
+    },
+    {
+      "id": "plan_feeds_cohort",
+      "from": "feeding_plan",
+      "to": "fish_cohort",
+      "label": "sets meals for",
+      "concepts": [
+        "fish-feeding-ration"
+      ]
+    },
+    {
+      "id": "schedule_places_group",
+      "from": "planting_schedule",
+      "to": "plant_group",
+      "label": "places"
+    },
+    {
+      "id": "stocking_starts_cohort",
+      "from": "stocking_event",
+      "to": "fish_cohort",
+      "label": "starts"
+    },
+    {
+      "id": "harvest_ends_cohort",
+      "from": "harvest_event",
+      "to": "fish_cohort",
+      "label": "ends"
+    },
+    {
+      "id": "harvest_ends_group",
+      "from": "harvest_event",
+      "to": "plant_group",
+      "label": "ends"
+    },
+    {
+      "id": "record_measures_variable",
+      "from": "farm_record",
+      "to": "water_variable",
+      "label": "measures",
+      "concepts": [
+        "farm-routines-records"
+      ]
+    },
+    {
+      "id": "task_has_labour_regime",
+      "from": "task",
+      "to": "labour_regime",
+      "label": "is costed by"
+    }
+  ]
+}

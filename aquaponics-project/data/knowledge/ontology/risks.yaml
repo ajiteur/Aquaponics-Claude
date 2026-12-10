@@ -1,0 +1,191 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "risks",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "What can go wrong, how it shows, why, how likely, and what to do (short, medium, long term). Problems are framed as issues plus countermeasures, not model penalties.",
+  "types": {
+    "problem": {
+      "label": "Problem",
+      "parent": null,
+      "definition": "Something that can go wrong in setup or operation, with signs, causes and countermeasures.",
+      "records_in": [
+        "data/game/problem_guide_v0.json",
+        "data/knowledge/atomic_facts/operating_problem_facts.json"
+      ],
+      "concepts": [
+        "fish-diseases",
+        "plant-pests-diseases"
+      ],
+      "record_check": {
+        "file": "data/game/problem_guide_v0.json",
+        "list_path": "problems",
+        "id_field": "problem_id",
+        "required_fields": [
+          "problem_id",
+          "area",
+          "phase",
+          "title",
+          "signs",
+          "causes",
+          "countermeasures"
+        ],
+        "enum_from": {
+          "area": "areas"
+        },
+        "countermeasure_terms_from": "terms"
+      }
+    },
+    "countermeasure": {
+      "label": "Countermeasure",
+      "parent": null,
+      "definition": "An action against a problem, by term: short, medium or long.",
+      "records_in": [
+        "data/game/problem_guide_v0.json#problems.countermeasures"
+      ],
+      "concepts": []
+    },
+    "pathogen_or_pest": {
+      "label": "Pathogen or pest",
+      "parent": "organism",
+      "definition": "A disease agent, parasite or insect that harms fish or plants.",
+      "records_in": [
+        "data/knowledge/atomic_facts/disease_facts.json"
+      ],
+      "concepts": [
+        "fish-diseases",
+        "plant-pests-diseases"
+      ]
+    },
+    "fish_disease": {
+      "label": "Fish disease",
+      "parent": "problem",
+      "definition": "A disease of fish.",
+      "records_in": [
+        "data/knowledge/atomic_facts/disease_facts.json"
+      ],
+      "concepts": [
+        "fish-diseases"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_2920"
+    },
+    "plant_disease": {
+      "label": "Plant disease or pest damage",
+      "parent": "problem",
+      "definition": "A disease or pest damage of plants.",
+      "records_in": [
+        "data/knowledge/atomic_facts/disease_facts.json"
+      ],
+      "concepts": [
+        "plant-pests-diseases"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_5962"
+    },
+    "lethal_limit_event": {
+      "label": "Lethal-limit event",
+      "parent": "problem",
+      "definition": "A water condition past a lethal limit (NH3, DO, temperature).",
+      "records_in": [
+        "data/knowledge/models/fish_mortality_models.json"
+      ],
+      "concepts": [
+        "fish-survival",
+        "ammonia-toxicity"
+      ]
+    },
+    "power_cut": {
+      "label": "Power cut",
+      "parent": "problem",
+      "definition": "Loss of power to pumps and aerators.",
+      "records_in": [
+        "data/knowledge/models/power_cut_models.json",
+        "src/power_cut.py"
+      ],
+      "concepts": [
+        "dissolved-oxygen-needs"
+      ]
+    },
+    "likelihood": {
+      "label": "Likelihood class",
+      "parent": null,
+      "definition": "How often a problem happens, from surveys or the model, or a named gap.",
+      "records_in": [
+        "data/knowledge/models/problem_likelihood_models.json"
+      ],
+      "concepts": [
+        "farm-routines-records"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "id": "problem_countered_by",
+      "from": "problem",
+      "to": "countermeasure",
+      "label": "is countered by"
+    },
+    {
+      "id": "problem_has_likelihood",
+      "from": "problem",
+      "to": "likelihood",
+      "label": "has"
+    },
+    {
+      "id": "problem_affects_organism",
+      "from": "problem",
+      "to": "organism",
+      "label": "harms"
+    },
+    {
+      "id": "problem_at_component",
+      "from": "problem",
+      "to": "component",
+      "label": "shows at"
+    },
+    {
+      "id": "pathogen_causes_problem",
+      "from": "pathogen_or_pest",
+      "to": "problem",
+      "label": "causes",
+      "concepts": [
+        "fish-diseases",
+        "plant-pests-diseases"
+      ]
+    },
+    {
+      "id": "countermeasure_uses_component",
+      "from": "countermeasure",
+      "to": "component",
+      "label": "may need"
+    },
+    {
+      "id": "countermeasure_uses_task",
+      "from": "countermeasure",
+      "to": "task",
+      "label": "is done as"
+    },
+    {
+      "id": "power_cut_stops_aeration",
+      "from": "power_cut",
+      "to": "aeration",
+      "label": "stops",
+      "concepts": [
+        "dissolved-oxygen-needs"
+      ]
+    },
+    {
+      "id": "variable_triggers_event",
+      "from": "water_variable",
+      "to": "lethal_limit_event",
+      "label": "past a limit triggers",
+      "concepts": [
+        "fish-survival"
+      ]
+    }
+  ]
+}
