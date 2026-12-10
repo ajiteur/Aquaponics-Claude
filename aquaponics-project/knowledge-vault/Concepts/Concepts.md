@@ -16,24 +16,24 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/pH and Alkalinity/pH and Alkalinity|pH and Alkalinity]]
 
 - [[Concepts/pH Operating Range|pH Operating Range]] (12 truths)
-- [[Concepts/Acid from Nitrification|Acid from Nitrification]] (9 truths)
-- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (10 truths)
+- [[Concepts/Acid from Nitrification|Acid from Nitrification]] (10 truths)
+- [[Concepts/Alkalinity and Base Dosing|Alkalinity and Base Dosing]] (12 truths)
 - [[Concepts/Source Water Alkalinity|Source Water Alkalinity]] (3 truths)
-- [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]] (5 truths)
+- [[Concepts/pH and Nutrient Availability|pH and Nutrient Availability]] (6 truths)
 
 ## [[Truths/Oxygen and Water Quality/Oxygen and Water Quality|Oxygen and Water Quality]]
 
 - [[Concepts/Dissolved CO2|Dissolved CO2]] (8 truths)
 - [[Concepts/Dissolved Oxygen Needs|Dissolved Oxygen Needs]] (29 truths)
 - [[Concepts/Oxygen Demand and Saturation|Oxygen Demand and Saturation]] (15 truths)
-- [[Concepts/Suspended Solids|Suspended Solids]] (6 truths)
+- [[Concepts/Suspended Solids|Suspended Solids]] (8 truths)
 - [[Concepts/Water Temperature Limits|Water Temperature Limits]] (21 truths)
 - [[Concepts/Water Temperature Control and Measurement|Water Temperature Control and Measurement]] (11 truths)
 
 ## [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
-- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (45 truths)
-- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (22 truths)
+- [[Concepts/Fish Feeding and Ration|Fish Feeding and Ration]] (47 truths)
+- [[Concepts/Feed Conversion (FCR)|Feed Conversion (FCR)]] (24 truths)
 - [[Concepts/Fish Growth and Temperature|Fish Growth and Temperature]] (27 truths)
 - [[Concepts/Fish Production per Tank Volume|Fish Production per Tank Volume]] (22 truths)
 - [[Concepts/Fish Life Stages and Tank Moves|Fish Life Stages and Tank Moves]] (24 truths)
@@ -55,22 +55,22 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 ## [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
 - [[Concepts/Site Climate Data|Site Climate Data]] (7 truths)
-- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (5 truths)
-- [[Concepts/Heating Systems|Heating Systems]] (6 truths)
-- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (17 truths)
-- [[Concepts/Energy Use|Energy Use]] (10 truths)
+- [[Concepts/Greenhouse Heat Demand|Greenhouse Heat Demand]] (6 truths)
+- [[Concepts/Heating Systems|Heating Systems]] (8 truths)
+- [[Concepts/Greenhouse Cooling|Greenhouse Cooling]] (19 truths)
+- [[Concepts/Energy Use|Energy Use]] (14 truths)
 
 ## [[Truths/Costs and Economics/Costs and Economics|Costs and Economics]]
 
 - [[Concepts/Labour|Labour]] (15 truths)
-- [[Concepts/Market Prices|Market Prices]] (44 truths)
-- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (8 truths)
+- [[Concepts/Market Prices|Market Prices]] (47 truths)
+- [[Concepts/Capital Costs and Depreciation|Capital Costs and Depreciation]] (9 truths)
 - [[Concepts/Farm Economics Evidence|Farm Economics Evidence]] (7 truths)
 
 ## [[Truths/Components and Design/Components and Design|Components and Design]]
 
 - [[Concepts/System Sizing Ratios|System Sizing Ratios]] (11 truths)
-- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (18 truths)
+- [[Concepts/Pumps and Aeration|Pumps and Aeration]] (23 truths)
 - [[Concepts/Greenhouse Structures|Greenhouse Structures]] (3 truths)
 - [[Concepts/Maintenance and Safe Materials|Maintenance and Safe Materials]] (27 truths)
 
@@ -82,7 +82,7 @@ answer one question, in a table. Concepts are picked by hand (see [[Project/Vaul
 
 - [[Concepts/Aquaponics Principles|Aquaponics Principles]] (9 truths)
 - [[Concepts/Growing Methods Compared|Growing Methods Compared]] (30 truths)
-- [[Concepts/Water Use per kg|Water Use per kg]] (28 truths)
+- [[Concepts/Water Use per kg|Water Use per kg]] (30 truths)
 - [[Concepts/Species Legal Status by Market|Species Legal Status by Market]] (17 truths)
 
 ## Related Notes

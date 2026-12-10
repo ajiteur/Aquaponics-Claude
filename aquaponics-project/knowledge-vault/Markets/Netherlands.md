@@ -13,7 +13,7 @@ Check each note's context before reusing a value.
 - Scenario inputs: `data/scenarios/farm_viability_inputs_v0.json`
 - Run it yourself: [[Project/How to Run Locally|How to Run Locally]]
 
-## Truths (33)
+## Truths (34)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -36,6 +36,7 @@ Check each note's context before reusing a value.
 
 ### [[Truths/Energy and Climate/Energy and Climate|Energy and Climate]]
 
+- [[Truths/Energy and Climate/ADJ_0015 Janse, van Weel and de Zwart (2015, WUR report GTB-1361) in a 2014|ADJ_0015 Janse, van Weel and de Zwart (2015, WUR report GTB-1361) in a 2014]] (provisional)
 - [[Truths/Energy and Climate/CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of|CD_0008 An unlit Dutch sweet-pepper greenhouse used about 21 to 30 m3 of]] (provisional)
 - [[Truths/Energy and Climate/CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a|CD_0011 Air-water heat pumps in Dutch greenhouse case studies reach a]] (accepted, approved)
 - [[Truths/Energy and Climate/CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers|CD_0012 Burning 1 m3 of Dutch natural gas in a greenhouse boiler delivers]] (accepted, approved)

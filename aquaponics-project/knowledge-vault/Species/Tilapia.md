@@ -9,7 +9,7 @@ Check each note's context (system, location, temperature) before reusing a value
 - Open questions: [[Learnings/contradictions_log|Open Questions and Contradictions]]
 - Model findings: [[Learnings/Simulation Findings Log|Simulation Findings Log]]
 
-## Truths (164)
+## Truths (165)
 
 ### [[Truths/Components and Design/Components and Design|Components and Design]]
 
@@ -50,6 +50,7 @@ Check each note's context (system, location, temperature) before reusing a value
 
 ### [[Truths/Fish Growth and Feed/Fish Growth and Feed|Fish Growth and Feed]]
 
+- [[Truths/Fish Growth and Feed/ADJ_0010 Gougbedji et al. (2022, Animals 121700) meta-analysis of black|ADJ_0010 Gougbedji et al. (2022, Animals 121700) meta-analysis of black]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of|CUT_0002 In a 48-day trial, Nile tilapia juveniles (about 21 g) fed 70% of]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein|CUT_0003 Dried duckweed replaced 50% (11 dry weight) of a 40% crude-protein]] (provisional)
 - [[Truths/Fish Growth and Feed/CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with|CUT_0006 Aquaponics growers on forums describe cutting bought fish feed with]] (provisional)

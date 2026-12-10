@@ -32,8 +32,11 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Costs and Economics/UE_0009 In an international survey of 257 commercial aquaponics operations,|UE_0009]]: In an international survey of 257 commercial aquaponics operations, profitability was associated with aquaponics being the primary income, warmer climate zones (USDA 7-13), sales of USD 5,000 or more, greater knowledge, and non-food sales.
 - [[Truths/Costs and Economics/UE_0010 SRAC 5006 (Engle 2015) summarises that in published studies the fish|UE_0010]]: SRAC 5006 (Engle 2015) summarises that in published studies the fish portion of aquaponics was often not profitable, while lettuce and basil could be, and that a premium market is essential.
 
-## Candidate truths (47)
+## Candidate truths (50)
 
+- [[Truths/Costs and Economics/ADJ_0006 IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on|ADJ_0006]]: IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on 2026-12-10 showed prices of Rs 2 to 30 per kg at 82-99 % purity from eight sellers (two specialty listings at Rs 200 and 250 per kg); no listing stated GST.
+- [[Truths/Costs and Economics/ADJ_0008 KERC distributed solar PV tariff order of 25 Aug 2026 (applies to 30|ADJ_0008]]: KERC distributed solar PV tariff order of 25 Aug 2026 (applies to 30 Jun 2029): for consumers other than domestic 1-10 kW, capital cost Rs 27,090 per kW (non-DCR) and Rs 36,015 per kW (DCR), inclusive of taxes and GST; levelised tariff Rs 2.34 and Rs 3.11 per kWh; CUF 19 %; O&M 1 % of capital cost a year (escalating 5.72 %); useful life 25 years; net metering from 1 kW to 1,000 kW (excluding domestic 1-10 kW).
+- [[Truths/Costs and Economics/ADJ_0009 An IndiaMART listing (Zewa Ecosystems, Thrissur, Kerala) offered|ADJ_0009]]: An IndiaMART listing (Zewa Ecosystems, Thrissur, Kerala) offered black soldier fly larvae meal at 60 % protein for Rs 195 per kg excluding taxes, in 25 kg packs, on 2026-12-10.
 - [[Truths/Costs and Economics/CARP_0007 The Hungarian carp RAS model sold carp ex-farm at 5.061 EUR per kg|CARP_0007]]: The Hungarian carp RAS model sold carp ex-farm at 5.061 EUR/kg (2024) against a unit production cost of 5.47 EUR/kg, a loss of 0.41 EUR/kg; break-even sale price 5.47 EUR/kg; grow-out feed 0.886 EUR/kg; electricity 0.218 EUR/kWh.
 - [[Truths/Costs and Economics/CARP_0008 Ex-farm prices of live common carp in Hungary were 1.91-2.38 EUR per|CARP_0008]]: Ex-farm prices of live common carp in Hungary were 1.91-2.38 EUR/kg in October 2010-2015 (2.25 EUR/kg in September 2015; about 1.95-1.97 EUR/kg in 2012-2015). The study covers Hungary, Germany, the Czech Republic and Poland; it does not mention the Netherlands.
 - [[Truths/Costs and Economics/CARP_0010 In a 2021 survey of composite carp culture in Odisha, the price of|CARP_0010]]: In a 2021 survey of composite carp culture in Odisha, "the price of fish at the farm gate level is Rs 140 kg-1" and retailers sold at Rs 200 kg-1.
@@ -82,10 +85,11 @@ Start here: each concept note gathers the truths that answer one question, in a 
 - [[Truths/Costs and Economics/UE_0006 CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices|UE_0006]]: CBI's 2024 herbs study lists Dutch importing-wholesaler basil prices of EUR 7.50 (Kenya), 8.00 (Ethiopia) and 9.25 (Israel) per kg box, dated March 2020.
 - [[Truths/Costs and Economics/UE_0008 Flemish VBT auction weekly realised producer prices for lettuce|UE_0008]]: Flemish VBT auction weekly realised producer prices for lettuce ('Sla') ranged from about EUR 0.19 (week 24, 2025) to EUR 0.72 (week 24, 2024) per unit, probably per head.
 
-## Also relevant here (14)
+## Also relevant here (15)
 
 Filed under another topic, but tagged with this one too.
 
+- [[Truths/Fish Growth and Feed/ADJ_0011 FAO Fisheries and Aquaculture Technical Paper 578 (2013, Indian major|ADJ_0011]]: FAO Fisheries and Aquaculture Technical Paper 578 (2013, Indian major carps in Andhra Pradesh): the feed-supply estimate assumes 'an FCR of 3:1 is attained when using mash feeds'; 2009/2010 average ingredient prices were de-oiled rice bran INR 6.6 and groundnut cake INR 17.9 per kg; local mills charge INR 2 per kg to pellet a farmer's mix.
 - [[Truths/Components and Design/CD_0005 In the UVI economic study, tanks were depreciated over 20 years,|CD_0005]]: In the UVI economic study, tanks were depreciated over 20 years, liner, rafts, hydroponic tank walls, blowers, PVC and other parts over 10 years, and the circulating pump over 5 years (2014 prices, total build about USD 40,500).
 - [[Truths/Components and Design/CD_0006 In the UVI build, PVC parts, other parts and equipment were about USD|CD_0006]]: In the UVI build, PVC parts, other parts and equipment were about USD 10,900 of USD 40,500, about 37% on top of the tanks, pumps, blowers, liner and rafts.
 - [[Truths/Components and Design/CD_0007 Dutch Venlo glasshouse investment for structure, glass, screens and|CD_0007]]: Dutch Venlo glasshouse investment for structure, glass, screens and fans was about EUR 50 to 63 per m2 in 2017 builder quotes, with a 16-year structure life; heating installation not included.
