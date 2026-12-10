@@ -70,6 +70,7 @@ Each approval batch is one list of values and truths put to Ajit at once, with a
 - [[Project/Approvals/Approval Batch 061|Approval Batch 061]]: approved as recommended by Ajit on 2026-12-09, harvest and stocking SOPs: stocking methods, acclimation, killing, basil cut, purge and empty days, sequential rearing, parts per restock pattern (HSOP_0001-0009), problem likelihood per card (PFQ_0001-0005)
 - [[Project/Approvals/Approval Batch 058|Approval Batch 058]]: approved as recommended by Ajit on 2026-12-09, many-species legal rows and first prices (LEG_0012-0017, SPP_0001-0010)
 - [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]]: Ajit's one reply of 2026-12-09 for the Batch 054 additions and Batches 056, 057, 058 and 061
+- [[Project/Approvals/Approval Batch 063|Approval Batch 063]]: waits for Ajit, project ontology: 95 types, 87 relations, species template, GBIF and AGROVOC ids, OWL copy
 
 ## Related Notes
 

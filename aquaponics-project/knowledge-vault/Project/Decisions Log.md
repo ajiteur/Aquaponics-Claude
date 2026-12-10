@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-10: Build the project ontology before adding species (option C)
+
+- **Ontology first, then many species.** Asked by Ajit (2026-12-10): "Wouldn't that be helpful before we populate?" Claude recommended option A (types, links, template, test, vault notes). Ajit chose option C (A plus an OWL copy). His reason: "Obsidian can work as the front end where it would be readable for me and backend would be readable for you. It'll also hopefully make decision making easier and use lesser tokens." Option B (one note) was rejected. See [[Project/Approvals/Approval Batch 063|Approval Batch 063]] and [[Ontology/Ontology|Ontology]].
+- **No values in the ontology.** Proposed by Claude. Types, links and fields only; values stay in canon with their source. Outside ids (GBIF, AGROVOC) identify names, they are not evidence.
+
 ## 2026-12-09: Approval Batches 054 (additions), 056, 057, 058 and 061 approved
 
 - **Approve the daily list as recommended.** Decided by Ajit ("All recommended", 2026-12-09 18:22 Europe/Amsterdam), the first list under the one-PR-a-day rule. Nineteen truths are accepted. See [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]].

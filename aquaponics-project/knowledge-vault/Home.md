@@ -6,6 +6,7 @@
 - [[Concepts/Concepts|Concepts]]: one note per question (topic, then concept, then truths), each with a table of its truths
 - [[Truths/Truths|Truths]]: evidence-backed facts, one note each, filed by topic
 - [[Species/Species|Species]]: tilapia, basil and lettuce hubs
+- [[Ontology/Ontology|Ontology]]: map of what exists in the farm model and how it links; the [[Ontology/Species Template|Species Template]] shows what a new species needs
 - [[Markets/Markets|Markets]]: Netherlands and India hubs
 - [[Learnings/Location Factors|Location Factors]]: why the site matters, the equipment each local condition forces, and its cost per kg
 - [[Learnings/Learnings|Learnings]]: what the model shows, trade-offs, open questions
@@ -33,7 +34,7 @@
 - Truths, Concepts, Components, Species, Markets, Atomic Truths, Source Register and Open Questions are [[Reference/Glossary and Naming Conventions#Derived|derived]] exports. Don't edit them by hand.
 - Project, Learnings logs and Inbox notes are written by hand.
 - Every truth and findings entry is tagged with the topics, concepts, species and markets it contributes to (`src/truth_tags.py`).
-- Exports: `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`, `src/export_catalog_to_vault.py`, `src/export_hubs_to_vault.py`, `src/export_coverage_to_vault.py` and `src/export_obsidian_vault.py` (Atomic Truths). Re-run them after a canon or catalog change.
+- Exports: `src/export_truths_to_vault.py`, `src/export_registers_to_vault.py`, `src/export_catalog_to_vault.py`, `src/export_hubs_to_vault.py`, `src/export_coverage_to_vault.py`, `src/export_ontology.py` (Ontology) and `src/export_obsidian_vault.py` (Atomic Truths). Re-run them after a canon or catalog change.
 
 ## Related Notes
 
