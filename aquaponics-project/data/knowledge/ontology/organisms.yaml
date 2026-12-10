@@ -1,0 +1,519 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "organisms",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "Living things in the unit: fish, plants and the nitrifying bacteria, and how they are grouped (stages, cohorts, planting groups). Pests and pathogens are in risks.",
+  "types": {
+    "organism": {
+      "label": "Organism",
+      "parent": null,
+      "definition": "A living thing that the unit keeps or depends on.",
+      "records_in": [],
+      "concepts": []
+    },
+    "fish_species": {
+      "label": "Fish species",
+      "parent": "organism",
+      "definition": "A fish species that the unit can stock. One record per species; markets, prices and legal status are separate records.",
+      "records_in": [
+        "data/catalog/species_sizing_v0.json#fish",
+        "data/knowledge/species/fish/*.json",
+        "data/knowledge/regulatory/species_legal_status_v0.json#species"
+      ],
+      "concepts": [
+        "fish-temperature-response",
+        "fish-production-density",
+        "dissolved-oxygen-needs"
+      ],
+      "record_check": {
+        "file": "data/catalog/species_sizing_v0.json",
+        "list_path": "fish",
+        "id_field": "species_key",
+        "required_fields": [
+          "species_key",
+          "canon_ref",
+          "common_name",
+          "vault_name",
+          "status",
+          "sizing"
+        ]
+      }
+    },
+    "plant_species": {
+      "label": "Plant species",
+      "parent": "organism",
+      "definition": "A crop species that the unit can grow. One record per species; markets, prices and legal status are separate records.",
+      "records_in": [
+        "data/catalog/species_sizing_v0.json#plants",
+        "data/knowledge/species/plants/*.json",
+        "data/knowledge/regulatory/species_legal_status_v0.json#species"
+      ],
+      "concepts": [
+        "planting-density",
+        "warm-water-lettuce"
+      ],
+      "record_check": {
+        "file": "data/catalog/species_sizing_v0.json",
+        "list_path": "plants",
+        "id_field": "species_key",
+        "required_fields": [
+          "species_key",
+          "canon_ref",
+          "common_name",
+          "vault_name",
+          "status",
+          "simulation_supported",
+          "sizing"
+        ]
+      }
+    },
+    "nitrifying_bacteria": {
+      "label": "Nitrifying bacteria",
+      "parent": "organism",
+      "definition": "The bacteria community on the biofilter media that turns TAN into nitrite and nitrite into nitrate.",
+      "records_in": [
+        "data/knowledge/models/nitrification_models.json",
+        "data/knowledge/models/biofilter_startup_models.json"
+      ],
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    "fish_life_stage": {
+      "label": "Fish life stage",
+      "parent": null,
+      "definition": "A size band of a fish species (fry, fingerling, juvenile, grow-out, market) with its own density limit and tank.",
+      "records_in": [
+        "data/knowledge/models/fish_stage_models.json"
+      ],
+      "concepts": [
+        "fish-life-stages"
+      ]
+    },
+    "fish_cohort": {
+      "label": "Fish cohort",
+      "parent": null,
+      "definition": "A batch of fish of one species, stocked together into one tank and harvested together.",
+      "records_in": [
+        "src/nitrogen_balance.py",
+        "data/knowledge/models/nitrogen_balance_models.json"
+      ],
+      "concepts": [
+        "fish-production-density",
+        "fish-survival"
+      ]
+    },
+    "plant_group": {
+      "label": "Planting group",
+      "parent": null,
+      "definition": "Plants of one species sown or transplanted on the same day into one bed area.",
+      "records_in": [
+        "data/knowledge/models/planting_schedule_models.json"
+      ],
+      "concepts": [
+        "planting-density",
+        "seedling-nursery"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "id": "cohort_of_species",
+      "from": "fish_cohort",
+      "to": "fish_species",
+      "label": "is a batch of"
+    },
+    {
+      "id": "cohort_in_stage",
+      "from": "fish_cohort",
+      "to": "fish_life_stage",
+      "label": "is in stage",
+      "concepts": [
+        "fish-life-stages"
+      ]
+    },
+    {
+      "id": "stage_of_species",
+      "from": "fish_life_stage",
+      "to": "fish_species",
+      "label": "is a stage of"
+    },
+    {
+      "id": "group_of_species",
+      "from": "plant_group",
+      "to": "plant_species",
+      "label": "is a group of"
+    },
+    {
+      "id": "fish_eats_feed",
+      "from": "fish_species",
+      "to": "fish_feed",
+      "label": "eats",
+      "process": "feeding",
+      "concepts": [
+        "fish-feeding-ration"
+      ]
+    },
+    {
+      "id": "fish_uses_oxygen",
+      "from": "fish_species",
+      "to": "dissolved_oxygen",
+      "label": "uses",
+      "process": "fish_respiration",
+      "concepts": [
+        "oxygen-demand",
+        "dissolved-oxygen-needs"
+      ]
+    },
+    {
+      "id": "fish_releases_co2",
+      "from": "fish_species",
+      "to": "dissolved_co2",
+      "label": "releases",
+      "process": "fish_respiration",
+      "concepts": [
+        "dissolved-co2"
+      ]
+    },
+    {
+      "id": "fish_tolerates_temperature",
+      "from": "fish_species",
+      "to": "water_temperature",
+      "label": "has limits for",
+      "concepts": [
+        "water-temperature-limits"
+      ]
+    },
+    {
+      "id": "fish_tolerates_nh3",
+      "from": "fish_species",
+      "to": "unionized_ammonia",
+      "label": "has limits for",
+      "concepts": [
+        "ammonia-toxicity"
+      ]
+    },
+    {
+      "id": "bacteria_convert_tan",
+      "from": "nitrifying_bacteria",
+      "to": "tan",
+      "label": "convert",
+      "process": "nitrification",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "bacteria_make_nitrate",
+      "from": "nitrifying_bacteria",
+      "to": "nitrate",
+      "label": "make",
+      "process": "nitrification",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "bacteria_use_oxygen",
+      "from": "nitrifying_bacteria",
+      "to": "dissolved_oxygen",
+      "label": "use",
+      "process": "nitrification",
+      "concepts": [
+        "oxygen-demand"
+      ]
+    },
+    {
+      "id": "bacteria_use_alkalinity",
+      "from": "nitrifying_bacteria",
+      "to": "alkalinity",
+      "label": "use up",
+      "process": "nitrification",
+      "concepts": [
+        "nitrification-acidity"
+      ]
+    },
+    {
+      "id": "plant_takes_up_nitrate",
+      "from": "plant_species",
+      "to": "nitrate",
+      "label": "takes up",
+      "process": "plant_n_uptake",
+      "concepts": [
+        "plant-nitrogen-uptake"
+      ]
+    },
+    {
+      "id": "plant_takes_up_nutrients",
+      "from": "plant_species",
+      "to": "nutrient_element",
+      "label": "takes up",
+      "process": "plant_growth",
+      "concepts": [
+        "ph-nutrient-availability"
+      ]
+    },
+    {
+      "id": "plant_needs_light",
+      "from": "plant_species",
+      "to": "daylight",
+      "label": "needs",
+      "process": "plant_growth",
+      "concepts": [
+        "daylight-dli"
+      ]
+    },
+    {
+      "id": "plant_transpires_water",
+      "from": "plant_species",
+      "to": "make_up_water",
+      "label": "transpires",
+      "process": "water_balance",
+      "concepts": [
+        "water-use"
+      ]
+    },
+    {
+      "id": "species_has_legal_status",
+      "from": "organism",
+      "to": "legal_status",
+      "label": "has legal status",
+      "concepts": [
+        "species-legal-status"
+      ]
+    },
+    {
+      "id": "species_has_price",
+      "from": "organism",
+      "to": "price",
+      "label": "has price"
+    }
+  ],
+  "species_template": {
+    "fish": [
+      {
+        "field": "sizing",
+        "level": "card",
+        "check": "sizing:fcr,annual_production_kg_per_m3_tank,harvest_weight_kg,survival_fraction"
+      },
+      {
+        "field": "scientific name",
+        "level": "card",
+        "check": "legal_species:scientific_name"
+      },
+      {
+        "field": "legal status per market",
+        "level": "card",
+        "check": "legal_entries"
+      },
+      {
+        "field": "sale price",
+        "level": "card",
+        "check": "price:sale_price"
+      },
+      {
+        "field": "fingerling price",
+        "level": "card",
+        "check": "price:fingerling_price"
+      },
+      {
+        "field": "stage sizes and density limits",
+        "level": "run",
+        "check": "model_mentions:fish_stage_models.json"
+      },
+      {
+        "field": "feeding plan",
+        "level": "run",
+        "check": "model_mentions:feeding_schedule_models.json"
+      },
+      {
+        "field": "deaths by phase",
+        "level": "run",
+        "check": "model_mentions:fish_mortality_models.json"
+      },
+      {
+        "field": "species profile: pH, temperature, DO",
+        "level": "run",
+        "check": "profile:environment.preferred_temp_c,environment.minimum_dissolved_oxygen_mg_L,environment.preferred_pH"
+      },
+      {
+        "field": "NH3 limits",
+        "level": "run",
+        "check": "profile:chemistry_response.unionized_nh3_critical_mg_L"
+      },
+      {
+        "field": "growth model (ration, FCR, temperature)",
+        "level": "run",
+        "check": "profile:growth_feed_model"
+      }
+    ],
+    "plants": [
+      {
+        "field": "sizing: cycle, density, yield",
+        "level": "card",
+        "check": "sizing:cycle_days,planting_density_plants_per_m2,yield_kg_per_m2_yr"
+      },
+      {
+        "field": "water use (Kc, L/kg)",
+        "level": "card",
+        "check": "sizing:crop_coefficient_kc,evapotranspiration_l_per_kg_fresh"
+      },
+      {
+        "field": "nursery days",
+        "level": "card",
+        "check": "sizing:sow_to_transplant_days,nursery_cell_density_per_m2"
+      },
+      {
+        "field": "scientific name",
+        "level": "card",
+        "check": "legal_species:scientific_name"
+      },
+      {
+        "field": "legal status per market",
+        "level": "card",
+        "check": "legal_entries"
+      },
+      {
+        "field": "sale price",
+        "level": "card",
+        "check": "price:sale_price,wholesale_price"
+      },
+      {
+        "field": "seed price",
+        "level": "card",
+        "check": "price:seed_price"
+      },
+      {
+        "field": "species profile: pH, temperature",
+        "level": "run",
+        "check": "profile:environment.preferred_pH,environment.preferred_temp_c"
+      },
+      {
+        "field": "N uptake shape",
+        "level": "run",
+        "check": "profile:nutrient_response.shoot_n_uptake_model"
+      },
+      {
+        "field": "nursery conditions",
+        "level": "run",
+        "check": "model_mentions:nursery_condition_models.json"
+      },
+      {
+        "field": "labour minutes",
+        "level": "run",
+        "check": "model_mentions:labour_task_models.json"
+      },
+      {
+        "field": "engine runs it daily",
+        "level": "run",
+        "check": "sizing_flag:simulation_supported"
+      }
+    ]
+  },
+  "species_external_ids": {
+    "_source": "GBIF Backbone Taxonomy, species/match API, read 2026-12-10 by the ontology thread. A key identifies the name; it is not evidence for any value.",
+    "tilapia": {
+      "gbif_key": 4285694,
+      "gbif_name": "Oreochromis niloticus (Linnaeus, 1758)",
+      "gbif_status": "ACCEPTED"
+    },
+    "common_carp": {
+      "gbif_key": 4286975,
+      "gbif_name": "Cyprinus carpio Linnaeus, 1758",
+      "gbif_status": "ACCEPTED"
+    },
+    "african_catfish": {
+      "gbif_key": 5202793,
+      "gbif_name": "Clarias gariepinus (Burchell, 1822)",
+      "gbif_status": "ACCEPTED"
+    },
+    "rainbow_trout": {
+      "gbif_key": 5204019,
+      "gbif_name": "Oncorhynchus mykiss (Walbaum, 1792)",
+      "gbif_status": "ACCEPTED"
+    },
+    "pangasius": {
+      "gbif_key": 2340714,
+      "gbif_name": "Pangasianodon hypophthalmus (Sauvage, 1878)",
+      "gbif_status": "ACCEPTED"
+    },
+    "rohu": {
+      "gbif_key": 5206083,
+      "gbif_name": "Labeo rohita (Hamilton, 1822)",
+      "gbif_status": "ACCEPTED"
+    },
+    "barramundi": {
+      "gbif_key": 2393172,
+      "gbif_name": "Lates calcarifer (Bloch, 1790)",
+      "gbif_status": "ACCEPTED"
+    },
+    "basil": {
+      "gbif_key": 2927096,
+      "gbif_name": "Ocimum basilicum L.",
+      "gbif_status": "ACCEPTED"
+    },
+    "lettuce": {
+      "gbif_key": 7403263,
+      "gbif_name": "Lactuca sativa L.",
+      "gbif_status": "ACCEPTED"
+    },
+    "coriander": {
+      "gbif_key": 3034871,
+      "gbif_name": "Coriandrum sativum L.",
+      "gbif_status": "ACCEPTED"
+    },
+    "water_spinach": {
+      "gbif_key": 2928525,
+      "gbif_name": "Ipomoea aquatica Forssk.",
+      "gbif_status": "ACCEPTED"
+    },
+    "tomato": {
+      "gbif_key": 2930137,
+      "gbif_name": "Solanum lycopersicum L.",
+      "gbif_status": "ACCEPTED"
+    },
+    "watercress": {
+      "gbif_key": 7701037,
+      "gbif_name": "Nasturtium officinale R.Br.",
+      "gbif_status": "ACCEPTED"
+    },
+    "cucumber": {
+      "gbif_key": 2874569,
+      "gbif_name": "Cucumis sativus L.",
+      "gbif_status": "ACCEPTED"
+    },
+    "pepper": {
+      "gbif_key": 2932944,
+      "gbif_name": "Capsicum annuum L.",
+      "gbif_status": "ACCEPTED"
+    },
+    "pak_choi": {
+      "gbif_key": 3042702,
+      "gbif_name": "Brassica rapa subsp. chinensis (L.) Hanelt",
+      "gbif_status": "SYNONYM"
+    },
+    "kale": {
+      "gbif_key": 3042870,
+      "gbif_name": "Brassica oleracea var. sabellica L.",
+      "gbif_status": "SYNONYM"
+    },
+    "swiss_chard": {
+      "gbif_key": null,
+      "gap": "Cultivar group, not a GBIF taxon; not looked up."
+    },
+    "mint": {
+      "gbif_key": null,
+      "gap": "Mentha spp. is a genus; pick the species first."
+    },
+    "amaranth": {
+      "gbif_key": null,
+      "gap": "Amaranthus spp. is a genus; pick the species first."
+    }
+  }
+}

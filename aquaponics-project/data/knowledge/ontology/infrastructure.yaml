@@ -1,0 +1,305 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "infrastructure",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "Physical parts of the unit and how they are put together. Each component type maps to one catalog category, so a new part needs no new type.",
+  "types": {
+    "component": {
+      "label": "Component",
+      "parent": null,
+      "definition": "A buyable part of the unit, with a price per market.",
+      "records_in": [
+        "data/catalog/components_v0.json",
+        "data/catalog/candidates_batch_*_v0.jsonl"
+      ],
+      "concepts": [
+        "capital-costs",
+        "maintenance-materials"
+      ],
+      "record_check": {
+        "file": "data/catalog/components_v0.json",
+        "list_path": "components",
+        "id_field": "component_id",
+        "required_fields": [
+          "component_id",
+          "name",
+          "category",
+          "function",
+          "region",
+          "currency_code",
+          "status",
+          "capex_per_unit",
+          "lifetime_years",
+          "price_reliability"
+        ],
+        "category_field": "category"
+      }
+    },
+    "fish_tank": {
+      "label": "Fish tank",
+      "parent": "component",
+      "definition": "Holds fish cohorts.",
+      "records_in": [],
+      "concepts": [
+        "fish-production-density"
+      ],
+      "catalog_category": "fish_tank"
+    },
+    "grow_unit": {
+      "label": "Grow unit",
+      "parent": "component",
+      "definition": "Holds plants: raft (DWC), media bed or NFT.",
+      "records_in": [
+        "data/knowledge/models/raft_bed_models.json"
+      ],
+      "concepts": [
+        "planting-density"
+      ],
+      "catalog_category": "grow_unit"
+    },
+    "biofilter": {
+      "label": "Biofilter",
+      "parent": "component",
+      "definition": "Media where nitrifying bacteria live.",
+      "records_in": [],
+      "concepts": [
+        "nitrification"
+      ],
+      "catalog_category": "biofilter"
+    },
+    "solids_filter": {
+      "label": "Solids filter",
+      "parent": "component",
+      "definition": "Takes solids out (settler, swirl, drum).",
+      "records_in": [],
+      "concepts": [
+        "suspended-solids"
+      ],
+      "catalog_category": "solids_filter"
+    },
+    "water_pump": {
+      "label": "Water pump",
+      "parent": "component",
+      "definition": "Moves water around the loop.",
+      "records_in": [],
+      "concepts": [
+        "pumps-aeration"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_6370",
+      "catalog_category": "water_pump"
+    },
+    "aerator": {
+      "label": "Aerator",
+      "parent": "component",
+      "definition": "Air pump and diffusers that add O2.",
+      "records_in": [],
+      "concepts": [
+        "pumps-aeration"
+      ],
+      "catalog_category": "aeration"
+    },
+    "backup_power": {
+      "label": "Backup power",
+      "parent": "component",
+      "definition": "Battery, inverter or generator for power cuts.",
+      "records_in": [
+        "data/knowledge/models/power_cut_models.json"
+      ],
+      "concepts": [
+        "pumps-aeration"
+      ],
+      "catalog_category": "backup_power"
+    },
+    "heater": {
+      "label": "Heater",
+      "parent": "component",
+      "definition": "Adds heat to water or air.",
+      "records_in": [],
+      "concepts": [
+        "heating-systems"
+      ],
+      "catalog_category": "heating"
+    },
+    "grow_light": {
+      "label": "Grow light",
+      "parent": "component",
+      "definition": "Lamp for supplemental light.",
+      "records_in": [],
+      "concepts": [
+        "supplemental-lighting"
+      ],
+      "catalog_category": "lighting"
+    },
+    "shading": {
+      "label": "Shading",
+      "parent": "component",
+      "definition": "Shade net or screen that cuts heat and light.",
+      "records_in": [],
+      "concepts": [
+        "greenhouse-cooling"
+      ],
+      "catalog_category": "shading"
+    },
+    "structure": {
+      "label": "Structure",
+      "parent": "component",
+      "definition": "Greenhouse, tunnel or building around the unit.",
+      "records_in": [],
+      "concepts": [
+        "greenhouse-structures"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_3379",
+      "catalog_category": "structure"
+    },
+    "monitoring": {
+      "label": "Monitoring device",
+      "parent": "component",
+      "definition": "Meter, probe or test kit.",
+      "records_in": [],
+      "concepts": [
+        "farm-routines-records"
+      ],
+      "catalog_category": "monitoring"
+    },
+    "water_treatment": {
+      "label": "Water treatment",
+      "parent": "component",
+      "definition": "UV, dosing or other water treatment part.",
+      "records_in": [],
+      "concepts": [
+        "maintenance-materials"
+      ],
+      "catalog_category": "water_treatment"
+    },
+    "harvest_postharvest": {
+      "label": "Harvest and post-harvest gear",
+      "parent": "component",
+      "definition": "Nets, scales, crates, cold storage.",
+      "records_in": [
+        "data/knowledge/models/restock_parts_models.json"
+      ],
+      "concepts": [
+        "maintenance-materials"
+      ],
+      "catalog_category": "harvest_postharvest"
+    },
+    "unit_design": {
+      "label": "Unit design",
+      "parent": null,
+      "definition": "A set of components in one layout: coupled or decoupled, raft or media, sized by a feed-to-plant ratio.",
+      "records_in": [
+        "data/catalog/components_v0.json#design_rules",
+        "src/decoupled_loop.py",
+        "data/knowledge/models/plant_system_models.json"
+      ],
+      "concepts": [
+        "system-sizing",
+        "feed-to-plant-ratio",
+        "aquaponics-principles",
+        "growing-methods"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_9001000"
+    },
+    "site": {
+      "label": "Site",
+      "parent": null,
+      "definition": "A place where a unit stands: climate, water source, power supply. A site is in one market.",
+      "records_in": [
+        "data/knowledge/parameters/greenhouse_climate.json",
+        "data/knowledge/models/water_temperature_models.json"
+      ],
+      "concepts": [
+        "site-climate"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "id": "design_has_component",
+      "from": "unit_design",
+      "to": "component",
+      "label": "is built from",
+      "concepts": [
+        "system-sizing"
+      ]
+    },
+    {
+      "id": "tank_holds_cohort",
+      "from": "fish_tank",
+      "to": "fish_cohort",
+      "label": "holds"
+    },
+    {
+      "id": "grow_unit_holds_group",
+      "from": "grow_unit",
+      "to": "plant_group",
+      "label": "holds"
+    },
+    {
+      "id": "biofilter_hosts_bacteria",
+      "from": "biofilter",
+      "to": "nitrifying_bacteria",
+      "label": "hosts",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "pump_moves_water",
+      "from": "water_pump",
+      "to": "unit_design",
+      "label": "circulates water in"
+    },
+    {
+      "id": "backup_powers_aerator",
+      "from": "backup_power",
+      "to": "aerator",
+      "label": "powers in a cut",
+      "concepts": [
+        "pumps-aeration"
+      ]
+    },
+    {
+      "id": "site_in_market",
+      "from": "site",
+      "to": "market",
+      "label": "is in"
+    },
+    {
+      "id": "site_has_climate",
+      "from": "site",
+      "to": "air_climate",
+      "label": "has",
+      "concepts": [
+        "site-climate"
+      ]
+    },
+    {
+      "id": "site_supplies_water",
+      "from": "site",
+      "to": "make_up_water",
+      "label": "supplies"
+    },
+    {
+      "id": "design_at_site",
+      "from": "unit_design",
+      "to": "site",
+      "label": "stands at"
+    },
+    {
+      "id": "component_has_price",
+      "from": "component",
+      "to": "price",
+      "label": "has price",
+      "concepts": [
+        "capital-costs"
+      ]
+    }
+  ]
+}
