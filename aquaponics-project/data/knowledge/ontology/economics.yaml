@@ -1,0 +1,206 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "economics",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "Markets, prices, taxes, costs and legal status. Markets are records, never types: the model stays location-agnostic. Scenario outputs are not canon.",
+  "types": {
+    "market": {
+      "label": "Market",
+      "parent": null,
+      "definition": "A jurisdiction with its own prices, taxes, currency and rules (country or state).",
+      "records_in": [
+        "data/knowledge/regulatory/species_legal_status_v0.json#jurisdictions",
+        "data/catalog/components_v0.json#tax_rules"
+      ],
+      "concepts": [
+        "market-prices"
+      ]
+    },
+    "price": {
+      "label": "Price",
+      "parent": null,
+      "definition": "A price for one item in one market, with VAT basis, source tier and confidence.",
+      "records_in": [
+        "data/catalog/components_v0.json#running_inputs",
+        "data/catalog/candidates_batch_*_v0.jsonl",
+        "data/knowledge/atomic_facts/species_price_facts.json"
+      ],
+      "concepts": [
+        "market-prices"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_6178",
+      "record_check": {
+        "file": "data/catalog/components_v0.json",
+        "list_path": "running_inputs",
+        "id_field": "input_id",
+        "required_fields": [
+          "input_id",
+          "region",
+          "unit",
+          "value",
+          "source_tier",
+          "confidence",
+          "corroboration"
+        ]
+      }
+    },
+    "sales_channel": {
+      "label": "Sales channel",
+      "parent": null,
+      "definition": "Who buys and in what form (bulk, live direct, wholesale).",
+      "records_in": [
+        "data/knowledge/business/channel_assumptions.json"
+      ],
+      "concepts": [
+        "market-prices"
+      ]
+    },
+    "tax_rule": {
+      "label": "Tax rule",
+      "parent": null,
+      "definition": "VAT or GST rate per market and item class.",
+      "records_in": [
+        "data/catalog/components_v0.json#tax_rules"
+      ],
+      "concepts": [
+        "market-prices"
+      ]
+    },
+    "labour_regime": {
+      "label": "Labour regime",
+      "parent": null,
+      "definition": "How labour hours are counted and costed.",
+      "records_in": [
+        "data/catalog/components_v0.json#labour_regimes"
+      ],
+      "concepts": [
+        "labour"
+      ]
+    },
+    "capex_item": {
+      "label": "Capital cost",
+      "parent": null,
+      "definition": "One-off cost of a component, spread over its life.",
+      "records_in": [
+        "data/knowledge/business/capex_models.json"
+      ],
+      "concepts": [
+        "capital-costs"
+      ]
+    },
+    "running_cost": {
+      "label": "Running cost",
+      "parent": null,
+      "definition": "Cost per year of feed, power, water, base, seed, fingerlings.",
+      "records_in": [
+        "data/knowledge/business/cost_models.json"
+      ],
+      "concepts": [
+        "energy-use",
+        "market-prices"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_6202"
+    },
+    "cost_per_kg_scenario": {
+      "label": "Cost per kg (scenario estimate)",
+      "parent": null,
+      "definition": "Scenario estimate output; never canon. Excludes transport, own labour, land and packaging.",
+      "records_in": [
+        "src/run_tradeoff_matrix.py",
+        "src/find_viable_scenarios.py"
+      ],
+      "concepts": [
+        "farm-economics-evidence"
+      ]
+    },
+    "legal_status": {
+      "label": "Legal status",
+      "parent": null,
+      "definition": "Whether a species may be cultured or its seed imported in a market.",
+      "records_in": [
+        "data/knowledge/regulatory/species_legal_status_v0.json#entries",
+        "src/species_legal.py"
+      ],
+      "concepts": [
+        "species-legal-status"
+      ],
+      "record_check": {
+        "file": "data/knowledge/regulatory/species_legal_status_v0.json",
+        "list_path": "entries",
+        "id_field": "species",
+        "required_fields": [
+          "species",
+          "jurisdiction",
+          "activity",
+          "status",
+          "source_ids",
+          "source_tier",
+          "confidence",
+          "checked_date"
+        ]
+      }
+    }
+  },
+  "relations": [
+    {
+      "id": "price_in_market",
+      "from": "price",
+      "to": "market",
+      "label": "applies in"
+    },
+    {
+      "id": "price_has_tax_rule",
+      "from": "price",
+      "to": "tax_rule",
+      "label": "is taxed by"
+    },
+    {
+      "id": "price_via_channel",
+      "from": "price",
+      "to": "sales_channel",
+      "label": "is paid in"
+    },
+    {
+      "id": "legal_status_in_market",
+      "from": "legal_status",
+      "to": "market",
+      "label": "applies in",
+      "concepts": [
+        "species-legal-status"
+      ]
+    },
+    {
+      "id": "capex_from_component",
+      "from": "capex_item",
+      "to": "component",
+      "label": "is the cost of",
+      "concepts": [
+        "capital-costs"
+      ]
+    },
+    {
+      "id": "scenario_uses_price",
+      "from": "cost_per_kg_scenario",
+      "to": "price",
+      "label": "uses"
+    },
+    {
+      "id": "scenario_for_design",
+      "from": "cost_per_kg_scenario",
+      "to": "unit_design",
+      "label": "is computed for"
+    },
+    {
+      "id": "running_cost_from_process",
+      "from": "running_cost",
+      "to": "process",
+      "label": "comes from"
+    }
+  ]
+}

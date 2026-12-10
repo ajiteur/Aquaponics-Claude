@@ -1,0 +1,336 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "chemicals",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "Water chemistry and the physical conditions of the water and air: nitrogen forms, oxygen, CO2, pH, alkalinity, nutrients, solids, temperature, light and the inputs that change them (feed, base, make-up water).",
+  "types": {
+    "water_variable": {
+      "label": "Water or air variable",
+      "parent": null,
+      "definition": "A measured or modelled condition of the water or the air around the plants.",
+      "records_in": [],
+      "concepts": []
+    },
+    "tan": {
+      "label": "TAN (total ammonia nitrogen)",
+      "parent": "water_variable",
+      "definition": "NH3-N plus NH4+-N. A load (g/day) is not a concentration (mg/L).",
+      "records_in": [
+        "src/feed_waste_tan_loads.py",
+        "src/mvp_tan_nh3_risk.py"
+      ],
+      "concepts": [
+        "ammonia-toxicity"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_349"
+    },
+    "unionized_ammonia": {
+      "label": "Un-ionized ammonia (NH3)",
+      "parent": "water_variable",
+      "definition": "The toxic share of TAN. pH and temperature set the share.",
+      "records_in": [
+        "src/mvp_tan_nh3_risk.py"
+      ],
+      "concepts": [
+        "ammonia-toxicity"
+      ]
+    },
+    "nitrite": {
+      "label": "Nitrite",
+      "parent": "water_variable",
+      "definition": "NO2-, the middle step of nitrification.",
+      "records_in": [],
+      "concepts": [
+        "nitrite-nitrate-limits"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_5190"
+    },
+    "nitrate": {
+      "label": "Nitrate",
+      "parent": "water_variable",
+      "definition": "NO3-, the end product of nitrification and the main N source for plants.",
+      "records_in": [],
+      "concepts": [
+        "nitrite-nitrate-limits",
+        "nitrate-removal"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_5187"
+    },
+    "dissolved_oxygen": {
+      "label": "Dissolved oxygen (DO)",
+      "parent": "water_variable",
+      "definition": "O2 in the water. Measured DO is not aeration adequacy.",
+      "records_in": [
+        "data/knowledge/models/oxygen_aeration_models.json"
+      ],
+      "concepts": [
+        "dissolved-oxygen-needs",
+        "oxygen-demand"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_36106"
+    },
+    "dissolved_co2": {
+      "label": "Dissolved CO2",
+      "parent": "water_variable",
+      "definition": "CO2 in the water from fish and bacteria respiration.",
+      "records_in": [],
+      "concepts": [
+        "dissolved-co2"
+      ]
+    },
+    "ph": {
+      "label": "pH",
+      "parent": "water_variable",
+      "definition": "Acidity of the water. Sets the NH3 share and nutrient availability.",
+      "records_in": [
+        "src/ph_buffer.py",
+        "src/ph_swing.py"
+      ],
+      "concepts": [
+        "ph-operating-range",
+        "ph-nutrient-availability"
+      ]
+    },
+    "alkalinity": {
+      "label": "Alkalinity",
+      "parent": "water_variable",
+      "definition": "Acid-buffering capacity of the water (as CaCO3). Nitrification uses it up.",
+      "records_in": [
+        "src/ph_buffer.py"
+      ],
+      "concepts": [
+        "nitrification-acidity",
+        "source-water-alkalinity"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_8721"
+    },
+    "nutrient_element": {
+      "label": "Plant nutrient element",
+      "parent": "water_variable",
+      "definition": "A plant nutrient other than N, for example Fe, K, Ca, Mg, P.",
+      "records_in": [
+        "data/catalog/components_v0.json#running_inputs"
+      ],
+      "concepts": [
+        "ph-nutrient-availability"
+      ]
+    },
+    "suspended_solids": {
+      "label": "Suspended solids",
+      "parent": "water_variable",
+      "definition": "Uneaten feed and faeces in the water. Dry-solids potential is not TSS or wet sludge.",
+      "records_in": [
+        "data/knowledge/models/solids_models.json",
+        "src/mvp_aeration_solids_context.py"
+      ],
+      "concepts": [
+        "suspended-solids"
+      ]
+    },
+    "water_temperature": {
+      "label": "Water temperature",
+      "parent": "water_variable",
+      "definition": "Temperature of the system water; fish-tank scope is not the whole-system average.",
+      "records_in": [
+        "data/knowledge/models/water_temperature_models.json",
+        "src/water_temperature.py"
+      ],
+      "concepts": [
+        "water-temperature-limits",
+        "water-temperature-control"
+      ]
+    },
+    "air_climate": {
+      "label": "Air climate",
+      "parent": "water_variable",
+      "definition": "Air temperature, humidity and solar radiation at the site, by month.",
+      "records_in": [
+        "data/knowledge/models/greenhouse_climate_models.json",
+        "data/knowledge/parameters/greenhouse_climate.json"
+      ],
+      "concepts": [
+        "site-climate"
+      ]
+    },
+    "daylight": {
+      "label": "Daylight (DLI)",
+      "parent": "water_variable",
+      "definition": "Daily light integral reaching the plants, from sun and lamps.",
+      "records_in": [
+        "src/reference_et.py"
+      ],
+      "concepts": [
+        "daylight-dli",
+        "supplemental-lighting"
+      ]
+    },
+    "fish_feed": {
+      "label": "Fish feed",
+      "parent": null,
+      "definition": "Pelleted feed given to the fish. The only daily N input in a coupled unit.",
+      "records_in": [
+        "data/knowledge/models/feeding_schedule_models.json",
+        "data/catalog/components_v0.json#running_inputs"
+      ],
+      "concepts": [
+        "fish-feeding-ration",
+        "feed-conversion"
+      ],
+      "agrovoc": "http://aims.fao.org/aos/agrovoc/c_e6171222"
+    },
+    "base_dose_chemical": {
+      "label": "Base (pH buffer) chemical",
+      "parent": null,
+      "definition": "A base added to restore alkalinity, for example KOH or Ca(OH)2.",
+      "records_in": [
+        "src/ph_buffer.py",
+        "data/catalog/components_v0.json#running_inputs"
+      ],
+      "concepts": [
+        "base-dosing"
+      ]
+    },
+    "make_up_water": {
+      "label": "Make-up water",
+      "parent": null,
+      "definition": "Water added to replace losses (transpiration, evaporation, exchange, sludge).",
+      "records_in": [
+        "src/water_balance.py"
+      ],
+      "concepts": [
+        "water-use",
+        "source-water-alkalinity"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "id": "feed_releases_tan",
+      "from": "fish_feed",
+      "to": "tan",
+      "label": "releases (through the fish)",
+      "process": "fish_excretion",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "feed_makes_solids",
+      "from": "fish_feed",
+      "to": "suspended_solids",
+      "label": "makes",
+      "process": "fish_excretion",
+      "concepts": [
+        "suspended-solids"
+      ]
+    },
+    {
+      "id": "ph_sets_nh3_share",
+      "from": "ph",
+      "to": "unionized_ammonia",
+      "label": "sets the share of",
+      "concepts": [
+        "ammonia-toxicity"
+      ]
+    },
+    {
+      "id": "temperature_sets_nh3_share",
+      "from": "water_temperature",
+      "to": "unionized_ammonia",
+      "label": "sets the share of",
+      "concepts": [
+        "ammonia-toxicity"
+      ]
+    },
+    {
+      "id": "tan_becomes_nitrite",
+      "from": "tan",
+      "to": "nitrite",
+      "label": "becomes",
+      "process": "nitrification",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "nitrite_becomes_nitrate",
+      "from": "nitrite",
+      "to": "nitrate",
+      "label": "becomes",
+      "process": "nitrification",
+      "concepts": [
+        "nitrification"
+      ]
+    },
+    {
+      "id": "base_restores_alkalinity",
+      "from": "base_dose_chemical",
+      "to": "alkalinity",
+      "label": "restores",
+      "process": "base_dosing",
+      "concepts": [
+        "base-dosing"
+      ]
+    },
+    {
+      "id": "alkalinity_buffers_ph",
+      "from": "alkalinity",
+      "to": "ph",
+      "label": "buffers",
+      "concepts": [
+        "ph-operating-range"
+      ]
+    },
+    {
+      "id": "ph_sets_nutrient_availability",
+      "from": "ph",
+      "to": "nutrient_element",
+      "label": "sets availability of",
+      "concepts": [
+        "ph-nutrient-availability"
+      ]
+    },
+    {
+      "id": "make_up_water_brings_alkalinity",
+      "from": "make_up_water",
+      "to": "alkalinity",
+      "label": "brings",
+      "concepts": [
+        "source-water-alkalinity"
+      ]
+    },
+    {
+      "id": "climate_drives_water_temperature",
+      "from": "air_climate",
+      "to": "water_temperature",
+      "label": "drives",
+      "concepts": [
+        "site-climate"
+      ]
+    },
+    {
+      "id": "temperature_sets_growth",
+      "from": "water_temperature",
+      "to": "fish_growth",
+      "label": "sets the rate of",
+      "concepts": [
+        "fish-temperature-response"
+      ]
+    },
+    {
+      "id": "temperature_sets_do_saturation",
+      "from": "water_temperature",
+      "to": "dissolved_oxygen",
+      "label": "sets saturation of",
+      "concepts": [
+        "oxygen-demand"
+      ]
+    }
+  ]
+}

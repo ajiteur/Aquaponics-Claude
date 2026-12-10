@@ -1,0 +1,141 @@
+# Canonical ontology file (see docs/ontology_contract.md).
+# The body is JSON, which is also valid YAML 1.2, so the standard-library check can read it.
+# Edit by hand and keep it JSON. Then run: python scripts/check_ontology.py
+#   and python src/export_ontology.py (writes the OWL file and the vault notes).
+{
+  "ontology_file": "knowledge",
+  "version": "0.1.0",
+  "status": "candidate",
+  "approval_batch": "063",
+  "approval_status": "pending_user_review",
+  "scope": "The evidence layer: truths, sources, concepts, topics, models and approval batches. It says how a value is known, not what the farm is.",
+  "types": {
+    "truth": {
+      "label": "Truth (atomic fact)",
+      "parent": null,
+      "definition": "One evidence-backed statement with source tier, confidence and corroboration.",
+      "records_in": [
+        "data/knowledge/atomic_facts/*.json",
+        "schemas/atomic_fact.schema.json"
+      ],
+      "concepts": [
+        "validation-datasets"
+      ]
+    },
+    "source": {
+      "label": "Source",
+      "parent": null,
+      "definition": "A paper, report, listing or dataset that a truth cites.",
+      "records_in": [
+        "data/sources/",
+        "schemas/source_record.schema.json"
+      ],
+      "concepts": []
+    },
+    "concept": {
+      "label": "Concept",
+      "parent": null,
+      "definition": "A question that several truths answer. Fixed list in src/truth_tags.py CONCEPTS.",
+      "records_in": [
+        "src/truth_tags.py#CONCEPTS",
+        "knowledge-vault/Concepts/"
+      ],
+      "concepts": []
+    },
+    "topic": {
+      "label": "Topic",
+      "parent": null,
+      "definition": "A top-level subject folder. Fixed list in src/truth_tags.py TOPICS.",
+      "records_in": [
+        "src/truth_tags.py#TOPICS"
+      ],
+      "concepts": []
+    },
+    "model": {
+      "label": "Model",
+      "parent": null,
+      "definition": "Rules and parameters that compute a process; status and approval batch per file.",
+      "records_in": [
+        "data/knowledge/models/*.json",
+        "data/knowledge/process_models/*.yaml"
+      ],
+      "concepts": []
+    },
+    "published_system": {
+      "label": "Published system",
+      "parent": null,
+      "definition": "A real farm or trial with published data, used to check the model.",
+      "records_in": [
+        "data/knowledge/validation/"
+      ],
+      "concepts": [
+        "validation-datasets"
+      ]
+    },
+    "approval_batch": {
+      "label": "Approval batch",
+      "parent": null,
+      "definition": "A list of candidate items that Ajit approves together.",
+      "records_in": [
+        "knowledge-vault/Project/Approvals/"
+      ],
+      "concepts": []
+    },
+    "contradiction": {
+      "label": "Contradiction ticket",
+      "parent": null,
+      "definition": "Two sources disagree in the same context.",
+      "records_in": [
+        "schemas/contradiction_ticket.schema.json"
+      ],
+      "concepts": []
+    }
+  },
+  "relations": [
+    {
+      "id": "truth_cites_source",
+      "from": "truth",
+      "to": "source",
+      "label": "cites"
+    },
+    {
+      "id": "truth_answers_concept",
+      "from": "truth",
+      "to": "concept",
+      "label": "answers"
+    },
+    {
+      "id": "concept_in_topic",
+      "from": "concept",
+      "to": "topic",
+      "label": "is in"
+    },
+    {
+      "id": "model_uses_truth",
+      "from": "model",
+      "to": "truth",
+      "label": "uses"
+    },
+    {
+      "id": "model_validated_by",
+      "from": "model",
+      "to": "published_system",
+      "label": "is checked against",
+      "concepts": [
+        "validation-datasets"
+      ]
+    },
+    {
+      "id": "truth_approved_in",
+      "from": "truth",
+      "to": "approval_batch",
+      "label": "is approved in"
+    },
+    {
+      "id": "contradiction_between",
+      "from": "contradiction",
+      "to": "truth",
+      "label": "is between"
+    }
+  ]
+}
