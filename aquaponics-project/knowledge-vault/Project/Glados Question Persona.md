@@ -6,6 +6,7 @@ Runs so far:
 
 - [[Project/Persona Question Review 2026-12-06|Persona Question Review 2026-12-06]]: 15 questions about the simulation.
 - [[Project/Glados Review 2026-12-07 Tool Triggers|Glados Review 2026-12-07 Tool Triggers]]: the tool-adoption trigger list.
+- [[Project/Glados Review 2026-12-10 Adjacent Fields|Glados Review 2026-12-10 Adjacent Fields]]: the adjacent-field lever list.
 
 **Limit.** The persona copies Ajit's style and focus, not his knowledge. It can repeat his blind spots. The checklist is there to catch them. A question that passes the checklist is a candidate for a thread, not a decision.
 

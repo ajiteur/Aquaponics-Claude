@@ -22,6 +22,13 @@ Each lesson has four lines:
 
 ---
 
+## 2026-12-10: Ask the web-fetch tool for the title line before you cite a PDF
+
+- **What happened:** a web-fetch summary of a ULiège PDF named Goddek et al. (2018) but quoted aerobic-reactor results (47 % TS, 78 % COD) that seem to come from a different Delaide paper. A second fetch for the title and abstract showed the mismatch, and the numbers were dropped.
+- **Why:** repository file names and the tool's summary can belong to different papers; the small model fills gaps from other text.
+- **Fix:** before you cite a PDF, ask the tool to print the title, author and journal lines verbatim. Use only numbers that the abstract or a quoted sentence of that paper gives.
+- **Check:** each truth's `source_id` matches the title line, and its confidence reason names the read method.
+
 ## 2026-12-09: Search for an existing card before you add one
 
 - **What happened:** a new problem card `stocking_shock` was added to `data/game/problem_guide_v0.json`. A card with the same id and subject already existed. The guide tests did not check for unique ids, so the duplicate passed and was pushed in PR #155. It was found and merged into the old card in the next commit.

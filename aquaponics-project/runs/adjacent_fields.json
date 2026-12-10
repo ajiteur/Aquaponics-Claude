@@ -1,0 +1,154 @@
+{
+  "label": "Adjacent-field solutions: what each would change in cost per kg of plant for the base unit (Approval Batch 062). Scenario estimate, not validated.",
+  "_how_to_edit": "Each lever reads its cost line from the configurator build (mid case) and applies a fraction or price from a truth. Every number here names its origin: a truth id (ADJ_/PHB_/CUT_), a chemistry constant, or 'our arithmetic'. A lever with no sourced fraction uses 0 as its low end and says so. Never type a price here without a truth or an approved input behind it.",
+  "adjacent_fields": {
+    "builds": {
+      "karnataka": "runs/configure_basil_dwc_karnataka.json",
+      "netherlands": "runs/configure_basil_dwc_nl.json"
+    },
+    "levers": [
+      {
+        "lever_id": "lime_for_koh",
+        "field": "water treatment and RAS (lime dosing)",
+        "market": "karnataka",
+        "line": "ph_base",
+        "kind": "base_swap",
+        "share_swapped": {
+          "low": 0.5,
+          "high": 1.0,
+          "origin": "low: UVI dosed Ca(OH)2 and KOH in about equal amounts (PHB_0002); high: all base as lime (K then comes from feed only)"
+        },
+        "lime_price_per_kg": {
+          "low": 5.0,
+          "high": 20.0,
+          "origin": "ADJ_0006: the Bengaluru listings cluster at Rs 5-20/kg (outliers Rs 2 and Rs 30-250 left out)"
+        },
+        "equivalent_mass_ratio": {
+          "value": 0.6603,
+          "origin": "chemistry constant: Ca(OH)2 37.05 g per equivalent / KOH 56.11 g per equivalent"
+        },
+        "_quantity": "The build line counts the base as KOH mass (kg/yr)."
+      },
+      {
+        "lever_id": "do_controlled_blower",
+        "field": "wastewater treatment and pond aquaculture",
+        "market": "karnataka",
+        "line": "aeration",
+        "kind": "energy_fraction",
+        "fraction_saved": {
+          "low": 0.16,
+          "high": "oxygen_balance",
+          "origin": "low: ADJ_0001 worked example (our arithmetic); high: blower runs only for the build's own oxygen-balance demand (Batch 013 model, mid case)"
+        }
+      },
+      {
+        "lever_id": "variable_speed_pump",
+        "field": "pool equipment and RAS (variable-speed drives)",
+        "market": "karnataka",
+        "line": "water_pump",
+        "kind": "energy_fraction",
+        "fraction_saved": {
+          "low": 0.0,
+          "high": 0.6,
+          "origin": "low: 0, because the build's flow is set by its turnover rule and may not drop; high: ADJ_0004 measured pump saving (cube rule, ADJ_0005)"
+        }
+      },
+      {
+        "lever_id": "solar_pv_self_use",
+        "field": "solar pumping and rooftop solar",
+        "market": "karnataka",
+        "kind": "solar",
+        "sizing": "average_load",
+        "capex_per_kw": {
+          "low": 27090,
+          "high": 36015,
+          "origin": "ADJ_0008 KERC non-DCR and DCR capital cost, incl. GST"
+        },
+        "cuf": {
+          "value": 0.19,
+          "origin": "ADJ_0008"
+        },
+        "life_years": {
+          "value": 25,
+          "origin": "ADJ_0008"
+        },
+        "om_fraction_of_capex": {
+          "value": 0.01,
+          "origin": "ADJ_0008 (escalation left out, as for every part in the configurator)"
+        },
+        "levelised_tariff_per_kwh": {
+          "low": 2.34,
+          "high": 3.11,
+          "origin": "ADJ_0008 KERC levelised tariff (includes the regulator's return on capital); the low saving uses the higher tariff"
+        },
+        "_sizing": "PV kW = average load kW, so output never exceeds the 24 h load and all of it is used on site (our arithmetic)."
+      },
+      {
+        "lever_id": "solar_pv_net_zero",
+        "field": "solar pumping and rooftop solar",
+        "market": "karnataka",
+        "kind": "solar",
+        "sizing": "annual_kwh",
+        "capex_per_kw": {
+          "low": 27090,
+          "high": 36015,
+          "origin": "ADJ_0008"
+        },
+        "cuf": {
+          "value": 0.19,
+          "origin": "ADJ_0008"
+        },
+        "life_years": {
+          "value": 25,
+          "origin": "ADJ_0008"
+        },
+        "om_fraction_of_capex": {
+          "value": 0.01,
+          "origin": "ADJ_0008"
+        },
+        "levelised_tariff_per_kwh": {
+          "low": 2.34,
+          "high": 3.11,
+          "origin": "ADJ_0008"
+        },
+        "_sizing": "PV sized to the year's kWh. Upper bound: assumes net metering credits each exported kWh at the energy charge. The settlement rule in the KERC 2026 Regulations is not read (gap)."
+      },
+      {
+        "lever_id": "sludge_water_return",
+        "field": "wastewater treatment (dewatering bags, digesters)",
+        "market": "karnataka",
+        "line": "water",
+        "kind": "sludge_water",
+        "fraction_returned": {
+          "low": 0.0,
+          "high": 1.0,
+          "origin": "bounds only: no sourced share of sludge water that can go back (ADJ_0012 filtrate needed more treatment)"
+        }
+      },
+      {
+        "lever_id": "duckweed_feed",
+        "field": "pond aquaculture and duck/poultry farming",
+        "market": "karnataka",
+        "line": "feed",
+        "kind": "feed_fraction",
+        "fraction_saved": {
+          "low": 0.0,
+          "high": 0.33,
+          "origin": "high: CUT_0002 (33 % less commercial feed with 30 % fresh duckweed, 48-day trial); low: 0, because grow area and labour are not costed"
+        }
+      },
+      {
+        "lever_id": "double_screen",
+        "field": "greenhouse horticulture",
+        "market": "netherlands",
+        "line": "heating",
+        "kind": "energy_fraction",
+        "fraction_saved": {
+          "low": 0.0,
+          "high": 0.44,
+          "origin": "high: ADJ_0015 (double vs single screen, Jan-May, cucumber); low: 0, because the build's own screen setting decides how much is left to save"
+        }
+      }
+    ]
+  }
+}

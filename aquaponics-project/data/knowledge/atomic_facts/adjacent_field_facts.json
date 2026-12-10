@@ -1,0 +1,858 @@
+{
+ "description": "Adjacent-field solutions (2026-12-10, thread 'Borrow solutions from adjacent fields', option C): wastewater, RAS and pond aquaculture, pool equipment, rooftop solar, insect feed, greenhouses, poultry cooling and cold chain. All candidates in Approval Batch 062.",
+ "facts": [
+  {
+   "fact_id": "ADJ_0001",
+   "statement": "US DOE Wastewater Tipsheet #3 (Dec 2021): aeration is 'often accounting for more than half of the plant's energy'; recommended DO 'typically range from 1.0 to 2.0 milligrams per liter'; its worked example of automatic DO control falls from 1,065,482 to 892,479 kWh/yr (about 16 %, our arithmetic).",
+   "domain": "engineering",
+   "type": "design_rule",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "municipal wastewater activated sludge",
+    "scale": "treatment plant",
+    "adjacent_field": "wastewater treatment"
+   },
+   "source_metadata": {
+    "source_id": "doe_wastewater_tipsheet3_do_2021",
+    "section_id": "whole tipsheet",
+    "source_type": "government_guidance",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://industrialapplications.lbl.gov/sites/default/files/2023-08/Tipsheet%203%20-%20Optimize%20Dissolved%20Oxygen%20-%20Final.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "US Department of Energy guidance (official).",
+    "confidence_reason": "Official source, but a wastewater plant at DO 1-2 mg/L, not fish water held near 5 mg/L; the 16 % is one worked example.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "doe_wastewater_tipsheet3_do_2021",
+      "boyd_2014_advocate_aeration_automation"
+     ]
+    },
+    "cross_check_note": "Boyd (2014) reports 'considerable' energy saved by DO-switched pond aerators, with no figure."
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "energy-climate"
+    ],
+    "concepts": [
+     "pumps-aeration",
+     "energy-use"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0002",
+   "statement": "US DOE Wastewater Tipsheet #1 (Dec 2021): fine-bubble diffusers transfer about 6.5 lb O2/hp-hr against about 2.0 for coarse-bubble diffusers and 2.0-3.0 for mechanical aerators; fine-bubble systems 'require diffuser cleaning every two to five years' and membrane change-out every eight to twelve years.",
+   "domain": "engineering",
+   "type": "design_rule",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "municipal wastewater aeration basins",
+    "scale": "treatment plant (deep basins)",
+    "adjacent_field": "wastewater treatment"
+   },
+   "source_metadata": {
+    "source_id": "doe_wastewater_tipsheet1_fine_bubble_2021",
+    "section_id": "whole tipsheet",
+    "source_type": "government_guidance",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://industrialapplications.lbl.gov/sites/default/files/2023-08/Tipsheet%201%20-%20Fine%20Bubble%20-%20Final.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "US Department of Energy guidance (official).",
+    "confidence_reason": "Rated values in deep wastewater basins; transfer falls in shallow fish tanks (under 1.5 m), so the ratio, not the absolute value, is what carries over.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "doe_wastewater_tipsheet1_fine_bubble_2021"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "pumps-aeration"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0003",
+   "statement": "Boyd (2014, Global Aquaculture Advocate): 'Automatic systems can be used to turn aerators on and off in response to upper and lower dissolved-oxygen concentration set points', and 'considerable energy can be saved by using aerator automation systems'; no saving figure is given.",
+   "domain": "operations",
+   "type": "practice",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "shrimp and fish ponds",
+    "adjacent_field": "pond aquaculture"
+   },
+   "source_metadata": {
+    "source_id": "boyd_2014_advocate_aeration_automation",
+    "section_id": "article text",
+    "source_type": "trade_magazine_by_researchers",
+    "source_tier": "tier_2"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://www.globalseafood.org/advocate/species-pond-size-define-aeration-approaches/",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "conditional",
+    "source_gate_reason": "Trade magazine article by an Auburn University researcher; no numbers.",
+    "confidence_reason": "Qualitative only; ponds have photosynthetic oxygen by day, a tank unit has little.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "boyd_2014_advocate_aeration_automation",
+      "doe_wastewater_tipsheet3_do_2021"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "components-design"
+    ],
+    "concepts": [
+     "pumps-aeration"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0004",
+   "statement": "UF/IFAS EDIS FA247 (Neff, Cassiano, Alo and Watson): fitting variable frequency drives at a Florida aquaculture facility cut pump energy use by about 60 % and blower energy use by 25 %; 'Decreasing the speed of an electric motor by 20% will result in reduction of power consumption by nearly 50%'.",
+   "domain": "engineering",
+   "type": "measured_outcome",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "aquaculture research facility (tanks, RAS)",
+    "adjacent_field": "recirculating aquaculture",
+    "region": "Florida, USA"
+   },
+   "source_metadata": {
+    "source_id": "neff_ufifas_fa247_vfd",
+    "section_id": "publication text",
+    "source_type": "extension_publication",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://edis.ifas.ufl.edu/publication/FA247",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension publication.",
+    "confidence_reason": "One facility; the page does not say how far the pumps were oversized before, and gives no VFD price. Publication year not read on the page (DOAJ lists an EDIS issue of Oct 2022).",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "neff_ufifas_fa247_vfd",
+      "energy_star_pool_pumps"
+     ]
+    },
+    "cross_check_note": "ENERGY STAR pool-pump page gives the same speed-power rule (half speed, one-eighth energy)."
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "energy-climate"
+    ],
+    "concepts": [
+     "pumps-aeration",
+     "energy-use"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0005",
+   "statement": "ENERGY STAR (US EPA) pool pumps page: 'reducing pump speed by one-half allows the pump to use just one-eighth as much energy'; single-speed pumps run at the speed the pool cleaner needs, while filtration 'only requires half the flow rate'; certified variable-speed pumps are said to use '70 percent less energy'.",
+   "domain": "engineering",
+   "type": "design_rule",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "residential swimming pool filtration",
+    "adjacent_field": "pool and spa equipment"
+   },
+   "source_metadata": {
+    "source_id": "energy_star_pool_pumps",
+    "section_id": "product page",
+    "source_type": "government_programme_page",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://www.energystar.gov/products/pool_pumps",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "US EPA ENERGY STAR programme page.",
+    "confidence_reason": "The cube rule holds only for friction-dominated loops; a pump that must lift water (static head) saves less when slowed.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "energy_star_pool_pumps",
+      "neff_ufifas_fa247_vfd"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "components-design",
+     "energy-climate"
+    ],
+    "concepts": [
+     "pumps-aeration",
+     "energy-use"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0006",
+   "statement": "IndiaMART Bengaluru hydrated lime (calcium hydroxide) listings on 2026-12-10 showed prices of Rs 2 to 30 per kg at 82-99 % purity from eight sellers (two specialty listings at Rs 200 and 250 per kg); no listing stated GST.",
+   "domain": "economics",
+   "type": "price_observation",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "region": "Bengaluru, Karnataka, India",
+    "adjacent_field": "water treatment chemicals",
+    "price_basis": "seller list price, GST not stated"
+   },
+   "source_metadata": {
+    "source_id": "indiamart_bengaluru_hydrated_lime_2026",
+    "section_id": "city listing page",
+    "source_type": "marketplace_listing",
+    "source_tier": "tier_3"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://m.indiamart.com/city/bengaluru/hydrated-lime.html?biz=10",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "conditional",
+    "source_gate_reason": "Marketplace listings; sellers set their own prices; some per-tonne prices converted by the fetch tool.",
+    "confidence_reason": "Many sellers agree on Rs 5-20/kg, but grade (food, water-treatment or construction), pack size and GST are not stated.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "indiamart_bengaluru_hydrated_lime_2026"
+     ]
+    },
+    "cross_check_note": "The repo's KOH price (IndiaMART, Rs 70-99/kg) comes from the same marketplace type."
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "costs-economics",
+     "ph-alkalinity"
+    ],
+    "concepts": [
+     "market-prices",
+     "base-dosing"
+    ],
+    "species": [],
+    "markets": [
+     "india"
+    ],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0007",
+   "statement": "Brune (2018, World Aquaculture): nitrification theory gives 'an alkalinity demand of 500 g of NaHCO3 per kg of 35-percent protein feed', but 'observed alkalinity demand in recirculating aquaculture systems is only 250 g/kg feed'; denitrification returns alkalinity, which 'can represent a 5-10 percent savings on the cost of feed' by cutting lime or water use.",
+   "domain": "chemistry",
+   "type": "process_relation",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "recirculating aquaculture with denitrification",
+    "adjacent_field": "recirculating aquaculture"
+   },
+   "source_metadata": {
+    "source_id": "brune_2018_world_aquaculture_alkalinity",
+    "section_id": "article text",
+    "source_type": "trade_magazine_by_researchers",
+    "source_tier": "tier_2"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://www.was.org/Magazine/2018/04/60/",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "conditional",
+    "source_gate_reason": "World Aquaculture Society magazine article by a university researcher.",
+    "confidence_reason": "Matches the repo's finding that real base use is far below stoichiometry (PHB_0003); denitrification removes nitrate that the plants need, so it fits a fish-only loop, not a coupled unit.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "brune_2018_world_aquaculture_alkalinity",
+      "rakocy_ista6_uvi_update"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "ph-alkalinity"
+    ],
+    "concepts": [
+     "base-dosing",
+     "nitrification-acidity"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0008",
+   "statement": "KERC distributed solar PV tariff order of 25 Aug 2026 (applies to 30 Jun 2029): for consumers other than domestic 1-10 kW, capital cost Rs 27,090 per kW (non-DCR) and Rs 36,015 per kW (DCR), inclusive of taxes and GST; levelised tariff Rs 2.34 and Rs 3.11 per kWh; CUF 19 %; O&M 1 % of capital cost a year (escalating 5.72 %); useful life 25 years; net metering from 1 kW to 1,000 kW (excluding domestic 1-10 kW).",
+   "domain": "economics",
+   "type": "regulated_value",
+   "confidence": "high",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "region": "Karnataka, India",
+    "adjacent_field": "solar pumping and rooftop solar",
+    "consumer": "non-domestic"
+   },
+   "source_metadata": {
+    "source_id": "kerc_dspv_tariff_order_2026_08_25",
+    "section_id": "tariff order text and tables",
+    "source_type": "regulator_order",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://srtpv.bescom.org/document/KERC%20Tariff%20Order%20from%2025.08.2026.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "State regulator order hosted by the distribution company BESCOM.",
+    "confidence_reason": "Official regulator values, corroborated by trade press; the settlement rules for net metering are in the 2026 Regulations, not read.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "kerc_dspv_tariff_order_2026_08_25",
+      "solarquarter_2026_kerc_dspv_tariffs"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "costs-economics",
+     "energy-climate"
+    ],
+    "concepts": [
+     "capital-costs",
+     "energy-use"
+    ],
+    "species": [],
+    "markets": [
+     "india"
+    ],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0009",
+   "statement": "An IndiaMART listing (Zewa Ecosystems, Thrissur, Kerala) offered black soldier fly larvae meal at 60 % protein for Rs 195 per kg excluding taxes, in 25 kg packs, on 2026-12-10.",
+   "domain": "economics",
+   "type": "price_observation",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "region": "Kerala, India",
+    "adjacent_field": "insect farming for feed"
+   },
+   "source_metadata": {
+    "source_id": "indiamart_zewa_bsf_meal_2026",
+    "section_id": "product listing",
+    "source_type": "marketplace_listing",
+    "source_tier": "tier_3"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://www.indiamart.com/proddetail/premium-insect-meal-60-protein-bsf-meal-2854163144088.html",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "conditional",
+    "source_gate_reason": "One seller's list price.",
+    "confidence_reason": "Single listing; it is a protein ingredient, not a complete feed.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "indiamart_zewa_bsf_meal_2026"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "costs-economics",
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "market-prices",
+     "fish-feeding-ration"
+    ],
+    "species": [],
+    "markets": [
+     "india"
+    ],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0010",
+   "statement": "Gougbedji et al. (2022, Animals 12:1700) meta-analysis of black soldier fly meal in fish diets: 'High substitutions can be considered without necessarily worrying about an adverse effect'; for Oreochromis niloticus none of the growth, FCR or body-composition effect estimates was statistically significant.",
+   "domain": "biology",
+   "type": "meta_analysis",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "species": "several fish incl. Nile tilapia",
+    "adjacent_field": "insect farming for feed"
+   },
+   "source_metadata": {
+    "source_id": "gougbedji_2022_animals_bsf_meta",
+    "section_id": "abstract, results and conclusion",
+    "source_type": "peer_reviewed",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://orbi.uliege.be/bitstream/2268/292820/1/animals-12-01700.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed meta-analysis.",
+    "confidence_reason": "Meta-analysis, but the paper names no safe maximum and replaces fishmeal, not whole feed.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "gougbedji_2022_animals_bsf_meta"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed"
+    ],
+    "concepts": [
+     "fish-feeding-ration",
+     "feed-conversion"
+    ],
+    "species": [
+     "tilapia"
+    ],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0011",
+   "statement": "FAO Fisheries and Aquaculture Technical Paper 578 (2013, Indian major carps in Andhra Pradesh): the feed-supply estimate assumes 'an FCR of 3:1 is attained when using mash feeds'; 2009/2010 average ingredient prices were de-oiled rice bran INR 6.6 and groundnut cake INR 17.9 per kg; local mills charge INR 2 per kg to pellet a farmer's mix.",
+   "domain": "economics",
+   "type": "practice",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "region": "Andhra Pradesh, India",
+    "species": "Indian major carps",
+    "system_type": "earthen ponds",
+    "adjacent_field": "pond aquaculture"
+   },
+   "source_metadata": {
+    "source_id": "fao_tp578_2013_andhra_carp_feeding",
+    "section_id": "pp. 22, 26, 28",
+    "source_type": "official_report",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://fao.org/4/i3146e/i3146e.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the PDF text (first 100,000 characters)",
+    "source_gate": "trusted",
+    "source_gate_reason": "FAO technical paper.",
+    "confidence_reason": "Official, but 2009/2010 prices and pond culture with natural food; the 3:1 FCR is an assumption in the text, not a measurement.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "fao_tp578_2013_andhra_carp_feeding"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "fish-growth-feed",
+     "costs-economics"
+    ],
+    "concepts": [
+     "feed-conversion",
+     "market-prices"
+    ],
+    "species": [],
+    "markets": [
+     "india"
+    ],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0012",
+   "statement": "Losordo and Guerdat (2014, Global Aquaculture Advocate): a geotextile bag with flocculant removed 96 % of suspended solids, 50 % of total nitrogen and 37 % of total phosphorus from RAS effluent in one pass; the filtrate (44 mg/L TSS, 93 mg/L TN, 18 mg/L TP) 'required more treatment before discharge'.",
+   "domain": "engineering",
+   "type": "measured_outcome",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "RAS effluent / sludge",
+    "adjacent_field": "wastewater treatment"
+   },
+   "source_metadata": {
+    "source_id": "losordo_guerdat_2014_geotextile",
+    "section_id": "article text and Table 1",
+    "source_type": "trade_magazine_by_researchers",
+    "source_tier": "tier_2"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://www.globalseafood.org/advocate/geotextile-bag-flocculant-technology-capture-ras-waste/",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "conditional",
+    "source_gate_reason": "Trade magazine article by NC State researchers.",
+    "confidence_reason": "Measured, but one system; the filtrate was not reused in the trial.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "losordo_guerdat_2014_geotextile"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "oxygen-water-quality",
+     "system-basics"
+    ],
+    "concepts": [
+     "suspended-solids",
+     "water-use"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0013",
+   "statement": "Goddek et al. (2018, Aquacultural Engineering 83:10-19), RAS sludge in sequential UASB-EGSB reactors: only COD reduction differed significantly between reactor types; a reactor that turned acidic showed that 'a pH below 6 was able to significantly increase the mineralization and mobilization of nutrients', recovering roughly 25 % more P, K and Ca; the authors suggest this could cut pH-control additives in the hydroponic loop.",
+   "domain": "chemistry",
+   "type": "measured_outcome",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "lab-scale anaerobic sludge reactors for multi-loop aquaponics",
+    "adjacent_field": "wastewater treatment (anaerobic digestion)"
+   },
+   "source_metadata": {
+    "source_id": "goddek_2018_aqueng_uasb_egsb",
+    "section_id": "abstract",
+    "source_type": "peer_reviewed",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://orbi.uliege.be/bitstream/2268/227696/1/N%C2%B0678-Delaide%20Jijakli.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "abstract only, via web-fetch summary",
+    "source_gate": "trusted",
+    "source_gate_reason": "Peer-reviewed journal paper.",
+    "confidence_reason": "Abstract only (read through a web-fetch summary); lab scale, 21-day runs, few replicates.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "goddek_2018_aqueng_uasb_egsb"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "oxygen-water-quality",
+     "ph-alkalinity"
+    ],
+    "concepts": [
+     "suspended-solids",
+     "ph-nutrient-availability"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0014",
+   "statement": "US DOE Energy Saver (swimming pool covers): 'evaporation is by far the largest source of energy loss'; a cover gives heating savings of '50%–70%', cuts make-up water '30%–50%' and chemical use '35%–60%'.",
+   "domain": "engineering",
+   "type": "design_rule",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "heated swimming pools",
+    "adjacent_field": "pool and spa equipment"
+   },
+   "source_metadata": {
+    "source_id": "doe_energy_saver_pool_covers",
+    "section_id": "web page",
+    "source_type": "government_guidance",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://www.energy.gov/node/1266136",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "US Department of Energy consumer guidance.",
+    "confidence_reason": "Official guidance ranges, not one measurement; a pool is open water outdoors, a fish tank sits in a greenhouse.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "doe_energy_saver_pool_covers"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "energy-climate",
+     "system-basics"
+    ],
+    "concepts": [
+     "heating-systems",
+     "water-use"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0015",
+   "statement": "Janse, van Weel and de Zwart (2015, WUR report GTB-1361): in a 2014 Dutch cucumber trial, a greenhouse with a double highly-insulating screen needed 44 % less heating energy from January to May than one with a single energy screen; the extra screen layers cost some light.",
+   "domain": "engineering",
+   "type": "measured_outcome",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "Venlo glasshouse, cucumber",
+    "region": "Netherlands",
+    "adjacent_field": "greenhouse horticulture"
+   },
+   "source_metadata": {
+    "source_id": "janse_2015_wur_gtb1361_screens",
+    "section_id": "summary and English abstract",
+    "source_type": "research_institute_report",
+    "source_tier": "tier_2"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://edepot.wur.nl/351440",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "Wageningen University & Research report.",
+    "confidence_reason": "Measured in a commercial-scale trial, but one crop and one season.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "janse_2015_wur_gtb1361_screens"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "energy-climate"
+    ],
+    "concepts": [
+     "greenhouse-heat-demand",
+     "heating-systems"
+    ],
+    "species": [],
+    "markets": [
+     "netherlands"
+    ],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0016",
+   "statement": "University of Kentucky poultry guide (Chapter 9, Evaporative Cooling Systems): 'Evaporative cooling pads are currently the most effective and efficient systems for cooling broiler houses'; fogging-pad systems are an intermediate, cheaper option; bleed off about 5-10 % of the pad water flow to stop salt and dirt build-up.",
+   "domain": "engineering",
+   "type": "design_rule",
+   "confidence": "medium",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "system_type": "broiler houses",
+    "adjacent_field": "poultry housing"
+   },
+   "source_metadata": {
+    "source_id": "uky_poultry_ch9_evaporative_cooling",
+    "section_id": "chapter page",
+    "source_type": "extension_publication",
+    "source_tier": "tier_1"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://afs.mgcafe.uky.edu/poultry/chapter-9-evaporative-cooling-systems",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "trusted",
+    "source_gate_reason": "University extension guide.",
+    "confidence_reason": "Extension guidance from a humid US climate; agrees with HEAT_0013 on evaporative cooling limits.",
+    "corroboration": {
+     "status": "corroborated",
+     "source_ids": [
+      "uky_poultry_ch9_evaporative_cooling"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "energy-climate"
+    ],
+    "concepts": [
+     "greenhouse-cooling"
+    ],
+    "species": [],
+    "markets": [],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  },
+  {
+   "fact_id": "ADJ_0017",
+   "statement": "A Puducherry DSTE-funded trial (Sundaram, 2014) of three brick-and-sand zero energy cool chambers (165 x 115 x 67.5 cm) found 'a temperature difference of 3o C to 9o C and an increase in RH by 10 to 18 per cent' against ambient; materials for the three chambers cost Rs 9,150 plus Rs 4,500 labour.",
+   "domain": "engineering",
+   "type": "measured_outcome",
+   "confidence": "low",
+   "status": "provisional",
+   "provisional_reason": "candidate_pending_user_review",
+   "context": {
+    "region": "Puducherry, India",
+    "adjacent_field": "post-harvest cold chain"
+   },
+   "source_metadata": {
+    "source_id": "sundaram_2014_py_zecc",
+    "section_id": "project report",
+    "source_type": "government_funded_project_report",
+    "source_tier": "tier_2"
+   },
+   "review_metadata": {
+    "reviewed_from": "https://dste.py.gov.in/sites/default/files/Dr_V_Sundaram.pdf",
+    "read_date_local": "2026-12-10",
+    "read_method": "web fetch of the full page",
+    "source_gate": "conditional",
+    "source_gate_reason": "State-funded project report, not peer-reviewed.",
+    "confidence_reason": "One small trial on vegetables (no herbs); 2013-14 costs.",
+    "corroboration": {
+     "status": "single_source",
+     "source_ids": [
+      "sundaram_2014_py_zecc"
+     ]
+    }
+   },
+   "added_date_local": "2026-12-10",
+   "contributes_to": {
+    "topics": [
+     "energy-climate"
+    ],
+    "concepts": [
+     "greenhouse-cooling"
+    ],
+    "species": [],
+    "markets": [
+     "india"
+    ],
+    "tag_basis": "reviewed",
+    "reviewed_by": "Claude, adjacent-fields scan 2026-12-10"
+   },
+   "approval_batch": "batch_062"
+  }
+ ]
+}

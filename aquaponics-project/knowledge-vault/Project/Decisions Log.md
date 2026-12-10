@@ -2,6 +2,11 @@
 
 Newest first. Each entry gives the decision, why, and who made it.
 
+## 2026-12-10: Scan all nine adjacent fields for cost levers (option C)
+
+- **Broad scan of nine fields.** Asked by Ajit (2026-12-09): find solutions from adjacent fields that use the same devices or a similar environment, and compare them for our unit. Claude proposed a narrow scan of the four largest cost lines (option A). Ajit chose option C, all nine fields, on 2026-12-10. Result: [[Learnings/Adjacent Field Solutions|Adjacent Field Solutions]], [[Project/Approvals/Approval Batch 062|Approval Batch 062]].
+- **No model change in this batch.** Proposed by Claude. The levers run beside the configurator; the base build and the daily engine are unchanged. Why: each lever needs Ajit's approval and, for lime, a K balance first.
+
 ## 2026-12-09: Approval Batches 054 (additions), 056, 057, 058 and 061 approved
 
 - **Approve the daily list as recommended.** Decided by Ajit ("All recommended", 2026-12-09 18:22 Europe/Amsterdam), the first list under the one-PR-a-day rule. Nineteen truths are accepted. See [[Project/Approvals/Approval Batches 054 to 061 (one reply)|Approval Batches 054 to 061 (one reply)]].
